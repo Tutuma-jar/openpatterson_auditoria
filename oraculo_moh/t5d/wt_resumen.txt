@@ -1,0 +1,20 @@
+check 24a472f 0
+check 2a48700 0
+check 09ea2af 0
+check 162b340 0
+check 741aadd 0
+check d84623b 0
+ crates/sim/src/enemigo.rs | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+e1 101
+ crates/sim/src/enemigo.rs | 1 -
+ 1 file changed, 1 deletion(-)
+e2 0
+ crates/sim/src/proyectil.rs   | 9 ++++++++-
+ tools/oraculo/tests/t5_m03.rs | 2 +-
+ 2 files changed, 9 insertions(+), 2 deletions(-)
+culatazo 101
+ tools/oraculo/tests/t5_m03.rs | 3 ---
+ 1 file changed, 3 deletions(-)
+casco 101
+FIN

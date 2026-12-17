@@ -1,0 +1,42 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T2R3_extra\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T2R3_extra\crates\game)
+    Finished `release` profile [optimized] target(s) in 13.20s
+     Running tests\t2r3_scan.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_antes\release\build\game/b69a8524459d180f\out\t2r3_scan-b69a8524459d180f.exe)
+
+running 1 test
+T2R3 1_1: defs 41 con anim 15; props ["0x1770:13", "0x1771:1", "0x1772:3", "0x1776:3", "0x1777:2"]; 0x1F por campo {1: 7, 19: 4}
+T2R3 1_2: defs 34 con anim 12; props ["0x1770:12", "0x1777:8", "0x1779:1"]; 0x1F por campo {1: 7, 19: 6}
+T2R3 1_3: defs 26 con anim 8; props ["0x1777:1", "0x1778:3"]; 0x1F por campo {1: 3, 19: 8}
+T2R3 2_1: defs 33 con anim 11; props ["0x1776:5", "0x1777:47"]; 0x1F por campo {1: 7, 19: 4}
+T2R3 2_2: defs 40 con anim 12; props ["0x1770:5", "0x1776:2", "0x1777:6", "0x1778:6"]; 0x1F por campo {1: 7, 19: 6}
+T2R3 2_3: defs 36 con anim 10; props ["0x1770:19", "0x1772:4", "0x1776:3", "0x1778:2", "0x1779:1"]; 0x1F por campo {1: 3, 19: 8}
+T2R3 2_4: defs 32 con anim 8; props ["0x1777:6", "0x1778:6", "0x1779:7"]; 0x1F por campo {1: 3, 19: 8}
+T2R3 3_1: defs 40 con anim 11; props ["0x1770:14", "0x1776:4", "0x1777:8", "0x1778:2"]; 0x1F por campo {1: 3, 19: 6}
+T2R3 3_2: defs 39 con anim 8; props ["0x1770:12", "0x1777:47", "0x1778:2"]; 0x1F por campo {1: 3, 19: 8}
+T2R3 3_3: defs 40 con anim 8; props ["0x1770:21", "0x1777:55", "0x1778:1"]; 0x1F por campo {1: 3, 19: 8}
+T2R3 3_4: defs 39 con anim 9; props ["0x1775:1", "0x1778:6", "0x1779:1"]; 0x1F por campo {1: 3, 19: 8}
+T2R3 4_1: defs 33 con anim 11; props ["0x1772:12", "0x1776:2", "0x1778:3", "0x177a:1"]; 0x1F por campo {1: 3, 19: 8}
+T2R3 4_2: defs 35 con anim 9; props ["0x1770:49", "0x1776:2", "0x1777:2", "0x1779:1"]; 0x1F por campo {1: 3, 19: 8}
+T2R3 4_3: defs 33 con anim 9; props ["0x1775:2"]; 0x1F por campo {1: 3, 19: 8}
+T2R3 5_1: defs 28 con anim 9; props ["0x1770:34", "0x1775:2", "0x1776:1", "0x1777:53", "0x1778:8"]; 0x1F por campo {1: 3, 3: 12, 19: 6}
+T2R3 5_2: defs 32 con anim 12; props ["0x1770:8", "0x1772:1", "0x1775:2", "0x1776:2", "0x1777:2", "0x1778:6"]; 0x1F por campo {1: 5, 19: 6}
+T2R3 5_3: defs 32 con anim 10; props ["0x1770:35", "0x1775:5", "0x1777:8", "0x1778:1"]; 0x1F por campo {1: 5, 19: 6}
+T2R3 5_4: defs 42 con anim 11; props ["0x1770:45", "0x1772:2", "0x1776:1", "0x1777:1", "0x1778:4", "0x1779:1"]; 0x1F por campo {1: 5, 19: 6}
+T2R3 7_1: defs 36 con anim 13; props ["0x1770:12", "0x1772:1", "0x1777:4", "0x1778:4"]; 0x1F por campo {1: 7, 19: 8}
+T2R3 7_2: defs 40 con anim 11; props ["0x1770:11", "0x1776:1", "0x1777:18"]; 0x1F por campo {1: 5, 19: 8}
+T2R3 7_3: defs 41 con anim 12; props ["0x1770:25", "0x1777:23"]; 0x1F por campo {1: 7, 19: 8}
+T2R3 9_1: defs 37 con anim 12; props ["0x1770:19", "0x1775:1", "0x1776:6", "0x1778:1"]; 0x1F por campo {1: 3, 19: 8}
+T2R3 9_2: defs 37 con anim 9; props ["0x1770:22", "0x1776:1", "0x1777:2"]; 0x1F por campo {1: 3, 19: 8}
+T2R3 9_4: defs 33 con anim 10; props ["0x1770:9", "0x1772:1", "0x1774:1"]; 0x1F por campo {1: 6, 19: 11}
+T2R3 12_1: defs 36 con anim 4; props []; 0x1F por campo {19: 8}
+T2R3 12_2: defs 36 con anim 4; props []; 0x1F por campo {19: 8}
+T2R3 12_3: defs 36 con anim 4; props []; 0x1F por campo {19: 8}
+T2R3 12_4: defs 36 con anim 4; props []; 0x1F por campo {19: 8}
+T2R3 12_5: defs 36 con anim 4; props []; 0x1F por campo {19: 8}
+T2R3 12_6: defs 36 con anim 4; props []; 0x1F por campo {19: 8}
+T2R3 niveles 30
+test t2r3_scan ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.26s
+
+scan 0

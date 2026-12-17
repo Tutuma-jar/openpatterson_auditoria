@@ -1,0 +1,32 @@
+# crates/sim/src/acople.rs
+# - '        self.pos = std::array::from_fn(|k| (w[k] + base[k]) << 16);'
+# + '        self.pos = std::array::from_fn(|k| (w[k] + base[k] + 1) << 16);'
+    Finished `release` profile [optimized] target(s) in 0.61s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 1 test
+test enemy_place_attachment ... Enemy_PlaceAttachment: 4 llamadas comparadas (0 sin el azar del tono); saltadas {}
+  1_1 llamada 1 (paso 34): pos: port [-500563968, 17235968, 1036845056], nativo [-500629504, 17170432, 1036779520]
+  1_1 llamada 2 (paso 34): pos: port [-502071296, 15794176, 1035599872], nativo [-502136832, 15728640, 1035534336]
+  1_1 llamada 3 (paso 35): pos: port [-500432896, 17432576, 1036124160], nativo [-500498432, 17367040, 1036058624]
+  1_1 llamada 4 (paso 35): pos: port [-502202368, 15859712, 1035468800], nativo [-502267904, 15794176, 1035403264]
+  1_1 llamada 5 (paso 36): pos: port [-500629504, 17694720, 1035337728], nativo [-500695040, 17629184, 1035272192]
+  1_1 llamada 6 (paso 36): pos: port [-502464512, 16121856, 1035206656], nativo [-502530048, 16056320, 1035141120]
+  1_1 llamada 7 (paso 37): pos: port [-501022720, 18087936, 1034616832], nativo [-501088256, 18022400, 1034551296]
+  1_1 llamada 8 (paso 37): pos: port [-502792192, 16515072, 1035010048], nativo [-502857728, 16449536, 1034944512]
+  1_1 llamada 9 (paso 38): pos: port [-501547008, 20185088, 1033961472], nativo [-501612544, 20119552, 1033895936]
+  1_1 llamada 10 (paso 38): pos: port [-503185408, 18612224, 1034878976], nativo [-503250944, 18546688, 1034813440]
+
+thread 'enemy_place_attachment' (20872) panicked at tools\oraculo\tests\t5_m03.rs:147:9:
+Enemy_PlaceAttachment: 1436 llamadas distintas del nativo; la primera: 1_1 llamada 1 (paso 34): pos: port [-500563968, 17235968, 1036845056], nativo [-500629504, 17170432, 1036779520]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    enemy_place_attachment
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 28 filtered out; finished in 4.05s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

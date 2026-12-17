@@ -1,0 +1,30 @@
+cargo test --release -p oraculo --test t8_m07 --no-fail-fast
+
+running 18 tests
+test decal_init_prim ... ok
+test camera_init ... ok
+test camera_shake ... ok
+test camara_de_la_muerte ... ok
+test camera_reset_offsets ... ok
+test camera_vista_animada ... ok
+test sky_fill_gradient_alt ... ok
+test camera_step_offsets ... ok
+test moon_draw ... ok
+test camera_build_matrix ... ok
+test objdef_init_from_tsp ... ok
+test sky_fill_gradient ... ok
+test stars_init ... ok
+test flash_init ... ok
+test camera_update_primer_paso ... ok
+test camera_from_anim ... ok
+test camera_pose_model ... ok
+test camera_update_muerte ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 26.87s
+
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T8R_mut\crates\render)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T8R_mut\crates\app)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T8R_mut\tools\oraculo)
+    Finished `release` profile [optimized] target(s) in 12.20s
+     Running tests\t8_m07.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision_tmp\release\build\oraculo/0663fef4808a7a37\out\t8_m07-0663fef4808a7a37.exe)
+

@@ -1,0 +1,889 @@
+# inl_Rand src/level/inlines.h:114 static firma: s32 n:s32
+llamada 1 paso=362
+  desde Grenade_Create
+  arg n:s32=4096
+  gte rot=44,0,4096,0,4096,0,-4096,0,44 tras=-2812,263,-278 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1527
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1176224989 -> 2948356178
+llamada 2 paso=365
+  desde Projectile_OnCollide
+  arg n:s32=2
+  gte rot=-2479,-108,-735,0,-362,-1,-2377,-123,-711 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1025614880 -> 1477759449
+llamada 3 paso=373
+  desde Projectile_OnCollide
+  arg n:s32=2
+  gte rot=-2813,116,-660,0,28,0,-2858,191,-650 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1067689886 -> 3086267007
+llamada 4 paso=376
+  desde Projectile_OnCollide
+  arg n:s32=2
+  gte rot=-2919,224,-636,0,-45,-1,-2949,231,-628 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 785179212 -> 2901914261
+llamada 5 paso=377
+  desde Projectile_Update
+  arg n:s32=2
+  gte rot=-75,187,-4092,0,4092,188,4095,3,-75 tras=61,145,-162 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 303996842 -> 3006003099
+llamada 6 paso=379
+  desde Grenade_Create
+  arg n:s32=4096
+  gte rot=0,0,8208,50,5126,0,-8198,80,0 tras=61,-95,-162 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3389
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2349586232 -> 3924681489
+llamada 7 paso=395
+  desde Projectile_OnCollide
+  arg n:s32=2
+  gte rot=-1109,104,-199,0,4096,0,-1004,154,-198 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 507719396 -> 2201788237
+llamada 8 paso=397
+  desde Projectile_OnCollide
+  arg n:s32=2
+  gte rot=-934,161,-198,0,4096,0,-864,163,-197 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 468154882 -> 1212661523
+llamada 9 paso=398
+  desde Projectile_Update
+  arg n:s32=2
+  gte rot=934,0,-3988,0,4096,0,3988,0,934 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1047942480 -> 4064338761
+llamada 10 paso=399
+  desde Projectile_Update
+  arg n:s32=2
+  gte rot=934,0,-3988,0,4096,0,3988,0,934 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1600469359 -> 276002428
+llamada 11 paso=401
+  desde Projectile_Update
+  arg n:s32=2
+  gte rot=934,0,-3988,0,4096,0,3988,0,934 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 4210444122 -> 3996515723
+llamada 12 paso=402
+  desde Projectile_Update
+  arg n:s32=2
+  gte rot=934,0,-3988,0,4096,0,3988,0,934 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1153400424 -> 3397169793
+llamada 13 paso=403
+  desde Projectile_Update
+  arg n:s32=2
+  gte rot=934,0,-3988,0,4096,0,3988,0,934 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 104955686 -> 2617567079
+llamada 14 paso=451
+  desde Explosion_Create
+  arg n:s32=2
+  gte rot=-44,276,-4087,0,4087,276,4096,2,-44 tras=61,145,-162 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 4118674902 -> 2474670167
+llamada 15 paso=451
+  desde Explosion_Create
+  arg n:s32=2
+  gte rot=-44,276,-4087,0,4087,276,4096,2,-44 tras=61,145,-162 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 4120648527 -> 1373889244
+llamada 16 paso=451
+  desde Explosion_Create
+  arg n:s32=2
+  gte rot=-44,276,-4087,0,4087,276,4096,2,-44 tras=61,145,-162 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2584195444 -> 2702186141
+llamada 17 paso=451
+  desde Explosion_Create
+  arg n:s32=2
+  gte rot=-44,276,-4087,0,4087,276,4096,2,-44 tras=61,145,-162 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 208436309 -> 382797418
+llamada 18 paso=451
+  desde Explosion_Create
+  arg n:s32=2
+  gte rot=-44,276,-4087,0,4087,276,4096,2,-44 tras=61,145,-162 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 304609474 -> 2430351059
+llamada 19 paso=451
+  desde Explosion_Create
+  arg n:s32=2
+  gte rot=-44,276,-4087,0,4087,276,4096,2,-44 tras=61,145,-162 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1047113035 -> 3637367592
+llamada 20 paso=451
+  desde Explosion_Create
+  arg n:s32=2
+  gte rot=-44,276,-4087,0,4087,276,4096,2,-44 tras=61,145,-162 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2887638848 -> 1312669305
+llamada 21 paso=451
+  desde Explosion_Create
+  arg n:s32=2
+  gte rot=-44,276,-4087,0,4087,276,4096,2,-44 tras=61,145,-162 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 4050895793 -> 1607495830
+llamada 22 paso=451
+  desde Explosion_PlaySound
+  arg n:s32=2
+  gte rot=-44,276,-4087,0,4087,276,4096,2,-44 tras=61,145,-162 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 924657712 -> 2663967913
+llamada 23 paso=451
+  desde Explosion_PlaySound
+  arg n:s32=2
+  gte rot=-44,276,-4087,0,4087,276,4096,2,-44 tras=61,145,-162 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3344855598 -> 2811548111
+llamada 24 paso=452
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=-1893,1264,-3406,2785,2970,-444,2333,-2520,-2233 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2394907567 -> 2687955900
+llamada 25 paso=452
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=-1893,1264,-3406,2785,2970,-444,2333,-2520,-2233 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2687955900 -> 890322757
+llamada 26 paso=452
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=-1893,1264,-3406,2785,2970,-444,2333,-2520,-2233 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 890322757 -> 1308436122
+llamada 27 paso=452
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=-1893,1264,-3406,2785,2970,-444,2333,-2520,-2233 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1308436122 -> 1269337035
+llamada 28 paso=452
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=-1893,1264,-3406,2785,2970,-444,2333,-2520,-2233 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1269337035 -> 995987368
+llamada 29 paso=452
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=-1893,1264,-3406,2785,2970,-444,2333,-2520,-2233 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 995987368 -> 2357955265
+llamada 30 paso=452
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=-1893,1264,-3406,2785,2970,-444,2333,-2520,-2233 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2357955265 -> 2918650470
+llamada 31 paso=452
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=-1893,1264,-3406,2785,2970,-444,2333,-2520,-2233 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2918650470 -> 2058492327
+llamada 32 paso=453
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1351995641 -> 3473672254
+llamada 33 paso=453
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3473672254 -> 4036400799
+llamada 34 paso=453
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 4036400799 -> 805094380
+llamada 35 paso=453
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 805094380 -> 3873014709
+llamada 36 paso=453
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3873014709 -> 1673292362
+llamada 37 paso=453
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1673292362 -> 3738697147
+llamada 38 paso=453
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3738697147 -> 1793602264
+llamada 39 paso=453
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1793602264 -> 1869325873
+llamada 40 paso=454
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 90962426 -> 109038507
+llamada 41 paso=454
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 109038507 -> 2780430856
+llamada 42 paso=454
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2780430856 -> 3607199137
+llamada 43 paso=454
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3607199137 -> 191871942
+llamada 44 paso=454
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 191871942 -> 1793947527
+llamada 45 paso=454
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1793947527 -> 2599499444
+llamada 46 paso=454
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2599499444 -> 2056737501
+llamada 47 paso=454
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2056737501 -> 2174471762
+llamada 48 paso=454
+  desde inl_RandSigned
+  arg n:s32=262144
+  gte rot=2792,0,2997,0,4096,0,-2997,0,2792 tras=-1892,222,537 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=27904
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2174471762 -> 228590883
+llamada 49 paso=454
+  desde inl_RandSigned
+  arg n:s32=262144
+  gte rot=2792,0,2997,0,4096,0,-2997,0,2792 tras=-1892,222,537 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=-43480
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 228590883 -> 1791298080
+llamada 50 paso=454
+  desde inl_RandSigned
+  arg n:s32=262144
+  gte rot=2792,0,2997,0,4096,0,-2997,0,2792 tras=-1892,222,537 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=-25128
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1791298080 -> 1941651417
+llamada 51 paso=455
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1941651417 -> 3473178014
+llamada 52 paso=455
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3473178014 -> 3378761855
+llamada 53 paso=455
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3378761855 -> 2856364108
+llamada 54 paso=455
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2856364108 -> 2811691157
+llamada 55 paso=455
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2811691157 -> 2780222890
+llamada 56 paso=455
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2780222890 -> 2943284635
+llamada 57 paso=455
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2943284635 -> 3522559288
+llamada 58 paso=455
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3522559288 -> 1781797137
+llamada 59 paso=456
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1781797137 -> 2575606390
+llamada 60 paso=456
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2575606390 -> 1681739895
+llamada 61 paso=456
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1681739895 -> 3484005604
+llamada 62 paso=456
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3484005604 -> 3971460429
+llamada 63 paso=456
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3971460429 -> 1469083650
+llamada 64 paso=456
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1469083650 -> 1848409363
+llamada 65 paso=456
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1848409363 -> 113195856
+llamada 66 paso=456
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 113195856 -> 1398722889
+llamada 67 paso=457
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1398722889 -> 3399060046
+llamada 68 paso=457
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3399060046 -> 3520583535
+llamada 69 paso=457
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3520583535 -> 3949247612
+llamada 70 paso=457
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3949247612 -> 792344837
+llamada 71 paso=457
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 792344837 -> 940047706
+llamada 72 paso=457
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 940047706 -> 406092683
+llamada 73 paso=457
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 406092683 -> 612312168
+llamada 74 paso=457
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 612312168 -> 3618267265
+llamada 75 paso=458
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3618267265 -> 565744934
+llamada 76 paso=458
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 565744934 -> 2590852455
+llamada 77 paso=458
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2590852455 -> 3763740436
+llamada 78 paso=458
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3763740436 -> 3751510973
+llamada 79 paso=458
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3751510973 -> 2022235570
+llamada 80 paso=458
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2022235570 -> 2944323843
+llamada 81 paso=458
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2944323843 -> 3355449472
+llamada 82 paso=458
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-3052,246,-605 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3355449472 -> 2726403769
+llamada 83 paso=468
+  desde Explosion_Create
+  arg n:s32=2
+  gte rot=-44,283,-4086,0,4086,283,4096,3,-44 tras=61,145,-162 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3267244897 -> 1017749126
+llamada 84 paso=468
+  desde Explosion_Create
+  arg n:s32=2
+  gte rot=-44,283,-4086,0,4086,283,4096,3,-44 tras=61,145,-162 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2478831710 -> 1562219583
+llamada 85 paso=468
+  desde Explosion_Create
+  arg n:s32=2
+  gte rot=-44,283,-4086,0,4086,283,4096,3,-44 tras=61,145,-162 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2104740919 -> 2618353060
+llamada 86 paso=468
+  desde Explosion_Create
+  arg n:s32=2
+  gte rot=-44,283,-4086,0,4086,283,4096,3,-44 tras=61,145,-162 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2112439612 -> 2010313413
+llamada 87 paso=468
+  desde Explosion_Create
+  arg n:s32=2
+  gte rot=-44,283,-4086,0,4086,283,4096,3,-44 tras=61,145,-162 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3755586941 -> 3232533618
+llamada 88 paso=468
+  desde Explosion_Create
+  arg n:s32=2
+  gte rot=-44,283,-4086,0,4086,283,4096,3,-44 tras=61,145,-162 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1578973130 -> 1772911931
+llamada 89 paso=468
+  desde Explosion_Create
+  arg n:s32=2
+  gte rot=-44,283,-4086,0,4086,283,4096,3,-44 tras=61,145,-162 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2120177843 -> 3910237808
+llamada 90 paso=468
+  desde Explosion_Create
+  arg n:s32=2
+  gte rot=-44,283,-4086,0,4086,283,4096,3,-44 tras=61,145,-162 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3425872776 -> 2500241697
+llamada 91 paso=468
+  desde Explosion_PlaySound
+  arg n:s32=2
+  gte rot=-44,283,-4086,0,4086,283,4096,3,-44 tras=61,145,-162 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2379742051 -> 3307234144
+llamada 92 paso=468
+  desde Explosion_PlaySound
+  arg n:s32=2
+  gte rot=-44,283,-4086,0,4086,283,4096,3,-44 tras=61,145,-162 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 156352537 -> 3433863390
+llamada 93 paso=469
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=783,-156,4017,-3709,1551,783,-1553,-3787,155 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 83484222 -> 3792614559
+llamada 94 paso=469
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=783,-156,4017,-3709,1551,783,-1553,-3787,155 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3792614559 -> 3443886572
+llamada 95 paso=469
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=783,-156,4017,-3709,1551,783,-1553,-3787,155 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3443886572 -> 791269813
+llamada 96 paso=469
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=783,-156,4017,-3709,1551,783,-1553,-3787,155 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 791269813 -> 4189167690
+llamada 97 paso=469
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=783,-156,4017,-3709,1551,783,-1553,-3787,155 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 4189167690 -> 850656187
+llamada 98 paso=469
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=783,-156,4017,-3709,1551,783,-1553,-3787,155 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 850656187 -> 2599901400
+llamada 99 paso=469
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=783,-156,4017,-3709,1551,783,-1553,-3787,155 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2599901400 -> 3883062321
+llamada 100 paso=469
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=783,-156,4017,-3709,1551,783,-1553,-3787,155 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3883062321 -> 393312022
+llamada 101 paso=470
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 370847738 -> 542591403
+llamada 102 paso=470
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 542591403 -> 3269371912
+llamada 103 paso=470
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3269371912 -> 3459263393
+llamada 104 paso=470
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3459263393 -> 391369158
+llamada 105 paso=470
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 391369158 -> 4257142151
+llamada 106 paso=470
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 4257142151 -> 2629450932
+llamada 107 paso=470
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2629450932 -> 553836765
+llamada 108 paso=470
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 553836765 -> 4138419282
+llamada 109 paso=471
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 4138419282 -> 3744023331
+llamada 110 paso=471
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3744023331 -> 1729654816
+llamada 111 paso=471
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1729654816 -> 810659289
+llamada 112 paso=471
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 810659289 -> 76895134
+llamada 113 paso=471
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 76895134 -> 1027796607
+llamada 114 paso=471
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1027796607 -> 795110988
+llamada 115 paso=471
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 795110988 -> 1646677653
+llamada 116 paso=471
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1646677653 -> 310315946
+llamada 117 paso=472
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 310315946 -> 3307336603
+llamada 118 paso=472
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3307336603 -> 210772792
+llamada 119 paso=472
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 210772792 -> 3110747921
+llamada 120 paso=472
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3110747921 -> 1771714678
+llamada 121 paso=472
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1771714678 -> 2502045303
+llamada 122 paso=472
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2502045303 -> 281033444
+llamada 123 paso=472
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 281033444 -> 606255949
+llamada 124 paso=472
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 606255949 -> 1651074562
+llamada 125 paso=473
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1651074562 -> 1803631379
+llamada 126 paso=473
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1803631379 -> 2847416656
+llamada 127 paso=473
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2847416656 -> 1902952265
+llamada 128 paso=473
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1902952265 -> 3909869646
+llamada 129 paso=473
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3909869646 -> 582645103
+llamada 130 paso=473
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 582645103 -> 2617639548
+llamada 131 paso=473
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2617639548 -> 2872641285
+llamada 132 paso=473
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2872641285 -> 4199134042
+llamada 133 paso=474
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 4199134042 -> 2544040331
+llamada 134 paso=474
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2544040331 -> 2230241896
+llamada 135 paso=474
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2230241896 -> 1338510977
+llamada 136 paso=474
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1338510977 -> 3848252198
+llamada 137 paso=474
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3848252198 -> 3578110823
+llamada 138 paso=474
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3578110823 -> 2400855316
+llamada 139 paso=474
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2400855316 -> 2800095677
+llamada 140 paso=474
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2800095677 -> 3733672882
+llamada 141 paso=475
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3733672882 -> 578752259
+llamada 142 paso=475
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 578752259 -> 3321790080
+llamada 143 paso=475
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3321790080 -> 786894009
+llamada 144 paso=475
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 786894009 -> 777451774
+llamada 145 paso=475
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 777451774 -> 1297717343
+llamada 146 paso=475
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1297717343 -> 873267884
+llamada 147 paso=475
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 873267884 -> 3714235253
+llamada 148 paso=475
+  desde Explosion_UpdateParts
+  arg n:s32=4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-849,164,-197 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3714235253 -> 161851146

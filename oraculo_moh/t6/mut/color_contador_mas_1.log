@@ -1,0 +1,51 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\game)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\app)
+    Finished `release` profile [optimized] target(s) in 27.56s
+     Running tests\t6_m05.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t6w\release\build\oraculo/e2e8770449dec669\out\t6_m05-e2e8770449dec669.exe)
+
+running 2 tests
+Scene_Update: 28 llamadas comparadas; saltadas {}
+  1_1 llamada 1 (paso 1)
+  1_2 llamada 1 (paso 1)
+  1_3 llamada 1 (paso 1)
+  2_1 llamada 1 (paso 1)
+  2_2 llamada 1 (paso 1)
+  2_3 llamada 1 (paso 1)
+  2_4 llamada 1 (paso 1)
+  3_1 llamada 1 (paso 1)
+  3_2 llamada 1 (paso 1)
+  3_3 llamada 1 (paso 1)
+
+thread 'scene_update' (18740) panicked at tools\oraculo\tests\t6_m05.rs:121:9:
+Scene_Update: 25 de 28 llamadas distintas
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test scene_update ... FAILED
+Scene_UpdateAnimColors: 47480 llamadas comparadas; saltadas {}
+  1_1 llamada 1 (paso 1)
+  1_1 llamada 2 (paso 2)
+  1_1 llamada 3 (paso 3)
+  1_1 llamada 4 (paso 4)
+  1_1 llamada 5 (paso 5)
+  1_1 llamada 6 (paso 6)
+  1_1 llamada 7 (paso 7)
+  1_1 llamada 8 (paso 8)
+  1_1 llamada 9 (paso 9)
+  1_1 llamada 10 (paso 10)
+
+thread 'scene_update_anim_colors' (31664) panicked at tools\oraculo\tests\t6_m05.rs:121:9:
+Scene_UpdateAnimColors: 32650 de 47480 llamadas distintas
+test scene_update_anim_colors ... FAILED
+
+failures:
+
+failures:
+    scene_update
+    scene_update_anim_colors
+
+test result: FAILED. 0 passed; 2 failed; 0 ignored; 0 measured; 8 filtered out; finished in 5.30s
+
+error: test failed, to rerun pass `-p oraculo --test t6_m05`

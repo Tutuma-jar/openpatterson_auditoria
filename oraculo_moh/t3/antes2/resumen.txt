@@ -1,0 +1,7 @@
+ninguna t3=0 oraculo=0  | 27 grabaciones frente al nativo: 0 iguales, 0 cambian respecto a su .estado
+fija t3=101 oraculo=1 test player_on_damage ... FAILED test result: FAILED. 7 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.59s  | 27 grabaciones frente al nativo: 0 iguales, 1 cambian respecto a su .estado
+mira2p t3=101 oraculo=1 test mira_level2p ... FAILED test result: FAILED. 7 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.57s  | 27 grabaciones frente al nativo: 0 iguales, 2 cambian respecto a su .estado
+stats t3=101 oraculo=1 test estadisticas_level2p ... FAILED test result: FAILED. 7 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.57s  | 27 grabaciones frente al nativo: 0 iguales, 2 cambian respecto a su .estado
+1
+pie t3=101 oraculo=1 test player_stand ... FAILED test result: FAILED. 7 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.49s  | 27 grabaciones frente al nativo: 0 iguales, 1 cambian respecto a su .estado
+FIN

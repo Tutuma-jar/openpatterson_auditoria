@@ -1,0 +1,94 @@
+    Finished `release` profile [optimized] target(s) in 0.51s
+     Running tests\t6_m05.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision_tmp\release\build\oraculo/e2e8770449dec669\out\t6_m05-e2e8770449dec669.exe)
+
+running 10 tests
+Objective_Add: 123 llamadas comparadas; saltadas {}
+test objective_add ... ok
+1_1: directos 64 de 64 (port 64); cola 2 de 2 (port 2)
+1_1: 123 campos, 125 valores
+FixedGun_Update (cabeceo): 39 llamadas comparadas; saltadas {}
+test fixed_gun_update_cabeceo ... ok
+Trigger_InCylinder: 66022 llamadas comparadas; saltadas {}
+test trigger_in_cylinder ... ok
+Trigger_InBox: 13696 llamadas comparadas; saltadas {}
+test trigger_in_box ... ok
+1_2: directos 100 de 100 (port 100); cola 4 de 4 (port 4)
+1_2: 163 campos, 168 valores
+1_3: directos 82 de 163 (port 82); cola 7 de 8 (port 13)
+1_3: 135 campos, 141 valores
+2_1: directos 81 de 81 (port 81); cola 13 de 13 (port 13)
+2_1: 118 campos, 125 valores
+2_2: directos 53 de 53 (port 53); cola 15 de 15 (port 15)
+2_2: 95 campos, 109 valores
+2_3: directos 100 de 100 (port 100); cola 18 de 18 (port 18)
+2_3: 171 campos, 181 valores
+2_4: directos 51 de 51 (port 51); cola 0 de 0 (port 0)
+2_4: 78 campos, 82 valores
+3_1: directos 89 de 89 (port 89); cola 4 de 4 (port 4)
+Trigger_Contains: 79718 llamadas comparadas; saltadas {}
+test trigger_contains ... ok
+3_1: 172 campos, 177 valores
+3_2: directos 115 de 115 (port 115); cola 15 de 15 (port 15)
+3_2: 163 campos, 183 valores
+3_3: directos 152 de 152 (port 152); cola 3 de 3 (port 3)
+3_3: 212 campos, 216 valores
+3_4: directos 52 de 52 (port 52); cola 0 de 0 (port 0)
+Scene_Update: 28 llamadas comparadas; saltadas {}
+test scene_update ... ok
+4_1: directos 123 de 245 (port 123); cola 2 de 2 (port 2)
+3_4: 89 campos, 94 valores
+4_1: 225 campos, 226 valores
+4_2: directos 167 de 167 (port 168); cola 10 de 10 (port 10)
+Scene_UpdateAnimColors: 47480 llamadas comparadas; saltadas {}
+test scene_update_anim_colors ... ok
+Entity_ShareTag: 11328 llamadas comparadas; saltadas {}
+test entity_share_tag ... ok
+4_2: 260 campos, 268 valores
+4_3: directos 163 de 174 (port 248); cola 7 de 17 (port 19)
+4_3: 142 campos, 150 valores
+5_1: directos 207 de 415 (port 208); cola 7 de 14 (port 7)
+5_1: 314 campos, 323 valores
+5_3: directos 130 de 388 (port 259); cola 3 de 6 (port 6)
+  evento 130: solo en el nativo, paso 1180 (0, Some(Jugador(0)), None, None, None, None)
+5_3: 195 campos, 197 valores
+5_4: directos 251 de 251 (port 501); cola 0 de 0 (port 0)
+5_4: 187 campos, 195 valores
+7_1: directos 209 de 209 (port 209); cola 4 de 6 (port 6)
+7_1: 179 campos, 183 valores
+7_2: directos 86 de 171 (port 86); cola 2 de 4 (port 2)
+7_3: directos 101 de 101 (port 101); cola 0 de 0 (port 0)
+7_2: 138 campos, 141 valores
+9_2: directos 205 de 308 (port 308); cola 5 de 10 (port 10)
+7_3: 162 campos, 165 valores
+9_4: directos 70 de 70 (port 70); cola 1 de 1 (port 1)
+9_2: 173 campos, 179 valores
+apuntar_1_1: directos 64 de 64 (port 64); cola 2 de 2 (port 2)
+apuntar_level2p_12_1: directos 88 de 88 (port 88); cola 0 de 0 (port 0)
+9_4: 93 campos, 111 valores
+apuntar_stick_1_1: directos 64 de 64 (port 64); cola 2 de 2 (port 2)
+apuntar_1_1: 123 campos, 125 valores
+apuntar_level2p_12_1: 104 campos, 187 valores
+arma_fija_9_4: directos 70 de 73 (port 74); cola 2 de 19 (port 147)
+apuntar_stick_1_1: 123 campos, 125 valores
+lanzar_stick_1_1: directos 64 de 64 (port 64); cola 1 de 1 (port 1)
+level2p_12_1: directos 88 de 88 (port 88); cola 0 de 0 (port 0)
+
+thread 'guiones_eventos' (31632) panicked at tools\oraculo\tests\t6_m05.rs:595:5:
+1 diferencias
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test guiones_eventos ... FAILED
+arma_fija_9_4: 93 campos, 111 valores
+lanzar_stick_1_1: 124 campos, 126 valores
+level2p_12_1: 104 campos, 187 valores
+test guiones_estado ... ok
+
+failures:
+
+failures:
+    guiones_eventos
+
+test result: FAILED. 9 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 11.12s
+
+error: test failed, to rerun pass `-p oraculo --test t6_m05`
+error: 1 target failed:
+    `-p oraculo --test t6_m05`

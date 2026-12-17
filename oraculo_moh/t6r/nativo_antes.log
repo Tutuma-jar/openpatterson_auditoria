@@ -1,0 +1,23 @@
+M  tools/nativo/src/mem.rs
+   Compiling nativo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_n\tools\nativo)
+    Finished `release` profile [optimized + debuginfo] target(s) in 46.54s
+     Running tests\arma_fija.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision_nativo_antes\i686-pc-windows-msvc\release\build\nativo/282157a26de40d2c\out\arma_fija-282157a26de40d2c.exe)
+
+running 1 test
+
+thread 'muere_subido_al_arma_fija_sin_caer' (4412) panicked at tests\arma_fija.rs:46:5:
+assertion `left == right` failed: 
+  left: Some(-1073741819)
+ right: Some(0)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test muere_subido_al_arma_fija_sin_caer ... FAILED
+
+failures:
+
+failures:
+    muere_subido_al_arma_fija_sin_caer
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.63s
+
+error: test failed, to rerun pass `--test arma_fija`
+salida 101

@@ -1,0 +1,25 @@
+
+running 1 test
+test burst_spawn ... FAILED
+
+failures:
+
+---- burst_spawn stdout ----
+
+thread 'burst_spawn' (14716) panicked at tools\oraculo\tests\t7_m06.rs:1419:13:
+assertion `left == right` failed: cohete_7_1 paso 178: normal [-12093, -19582, -23322]
+  left: [24960, -16128, 29440]
+ right: [-1515, -2453, -2921]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    burst_spawn
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 23 filtered out; finished in 0.01s
+
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\crates\app)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\tools\oraculo)
+    Finished `release` profile [optimized] target(s) in 26.30s
+     Running tests\t7_m06.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t7w\release\build\oraculo/030c67ae62df3524\out\t7_m06-030c67ae62df3524.exe)
+error: test failed, to rerun pass `-p oraculo --test t7_m06`

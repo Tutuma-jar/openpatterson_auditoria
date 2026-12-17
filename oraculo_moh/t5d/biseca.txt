@@ -1,0 +1,6 @@
+1889a0f: grabaciones/piloto_4_1.opgrab: nivel 4_1, 5400 pasos; último:   5400 0A41B922357D6D76 | 04496371 01CE0000 0264E173 31A0000 00000000 620000 0 8 999 grabaciones/piloto_4_1.opgrab: igual (5400 pasos) 
+24a472f: grabaciones/piloto_4_1.opgrab: nivel 4_1, 5400 pasos; último:   5400 0A41B922357D6D76 | 04496371 01CE0000 0264E173 31A0000 00000000 620000 0 8 999 grabaciones/piloto_4_1.opgrab: igual (5400 pasos) 
+2a48700: grabaciones/piloto_4_1.opgrab: nivel 4_1, 5400 pasos; último:   5400 0A41B922357D6D76 | 04496371 01CE0000 0264E173 31A0000 00000000 620000 0 8 999 grabaciones/piloto_4_1.opgrab: igual (5400 pasos) 
+162b340: grabaciones/piloto_4_1.opgrab: distinta desde el paso 4560   esperada:   4560 B5346ADD2E04C353 | 1660291A 024C0000 0272ED9A 45F0000 00000000 080000 0 8 999   obtenida:   4560 016C63B97238C8DF | 1660291A 024C0000 0272ED9A 45F0000 00000000 080000 0 8 999 
+741aadd: grabaciones/piloto_4_1.opgrab: distinta desde el paso 4560   esperada:   4560 B5346ADD2E04C353 | 1660291A 024C0000 0272ED9A 45F0000 00000000 080000 0 8 999   obtenida:   4560 016C63B97238C8DF | 1660291A 024C0000 0272ED9A 45F0000 00000000 080000 0 8 999 
+FIN

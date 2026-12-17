@@ -1,0 +1,14 @@
+fmt 0
+clippy 0
+wasm 0
+test 101
+t3 0
+t2 127
+t1 0
+todas 101
+oraculo 0
+FIN
+nfmt 0
+nclippy 101
+ntest 0
+FIN2

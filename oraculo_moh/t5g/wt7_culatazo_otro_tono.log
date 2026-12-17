@@ -1,0 +1,30 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz5\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz5\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz5\tools\oraculo)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz5\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz5\crates\net)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz5\crates\app)
+    Finished `release` profile [optimized] target(s) in 47.71s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 2 tests
+test dog_on_damage ... Dog_OnDamage: 103 llamadas comparadas (0 sin el azar del tono); saltadas {}
+Dog_OnDamage: 0 campos de voz sin dato en mem; 0 sonidos sin voz libre en el nativo; 0 cascos con la velocidad en planta del nativo
+ok
+test enemy_on_damage ... Enemy_OnDamage: 559 llamadas comparadas (2 sin el azar del tono); saltadas {}
+  4_3 llamada 114 (paso 1500, sin el azar del tono): voz 4 (azar del tono): port 12288, nativo 13107
+  9_2 llamada 31 (paso 1147, sin el azar del tono): voz 10 (azar del tono): port 12288, nativo 13107
+
+thread 'enemy_on_damage' (34524) panicked at tools\oraculo\tests\t5_m03.rs:147:9:
+Enemy_OnDamage: 2 llamadas distintas del nativo; la primera: 4_3 llamada 114 (paso 1500, sin el azar del tono): voz 4 (azar del tono): port 12288, nativo 13107
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    enemy_on_damage
+
+test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 27 filtered out; finished in 3.74s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

@@ -1,0 +1,29 @@
+
+running 1 test
+test fundidos_de_pantalla ... FAILED
+
+failures:
+
+---- fundidos_de_pantalla stdout ----
+
+thread 'fundidos_de_pantalla' (29968) panicked at tools\oraculo\tests\t7_m06.rs:1825:29:
+assertion `left == right` failed: nivel_1_3: fundido 00180009, paso 1563 (fundido 52)
+  left: Some(0)
+ right: None
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    fundidos_de_pantalla
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 28 filtered out; finished in 0.00s
+
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7b\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7b\crates\game)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7b\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7b\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7b\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7b\crates\app)
+    Finished `release` profile [optimized] target(s) in 22.40s
+     Running tests\t7_m06.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t7w\release\build\oraculo/030c67ae62df3524\out\t7_m06-030c67ae62df3524.exe)
+error: test failed, to rerun pass `-p oraculo --test t7_m06`

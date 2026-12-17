@@ -1,0 +1,16 @@
+    Finished `release` profile [optimized] target(s) in 0.34s
+     Running tests\t3_m01.rs (target\release\build\oraculo/d2e37b4c2fe26cd3\out\t3_m01-d2e37b4c2fe26cd3.exe)
+
+running 9 tests
+test estadisticas_level2p ... ok
+test inl_dist_vec ... ok
+test inl_dist_xz ... ok
+test inl_to_sv ... ok
+test mira_level2p ... ok
+test mira_stick ... ok
+test player_on_damage ... ok
+test player_scale ... ok
+test player_stand ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.53s
+

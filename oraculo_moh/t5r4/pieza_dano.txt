@@ -1,0 +1,7 @@
+103 ('Dog_OnDamage', 'no golpea', 'sin daño', 'jugador')
+3 ('Enemy_OnDamage', 'golpea', 'con daño', 'jugador')
+36 ('Enemy_OnDamage', 'golpea', 'con daño', 'otro')
+33 ('Enemy_OnDamage', 'no golpea', 'con daño', 'jugador')
+479 ('Enemy_OnDamage', 'no golpea', 'sin daño', 'jugador')
+10 ('Enemy_OnDamage', 'part<0')
+no golpea con daño: [('Enemy_OnDamage', '4_3', 115, 1501, 1, 327680), ('Enemy_OnDamage', '4_3', 116, 1502, 1, 327680), ('Enemy_OnDamage', '4_3', 123, 1514, 1, 327680), ('Enemy_OnDamage', '4_3', 124, 1515, 1, 327680), ('Enemy_OnDamage', '4_3', 125, 1516, 1, 327680), ('Enemy_OnDamage', '4_3', 126, 1517, 1, 327680), ('Enemy_OnDamage', '4_3', 127, 1518, 1, 327680), ('Enemy_OnDamage', '4_3', 128, 1519, 1, 327680), ('Enemy_OnDamage', '9_2', 9, 1113, 1, 327680), ('Enemy_OnDamage', '9_2', 10, 1114, 1, 327680), ('Enemy_OnDamage', '9_2', 11, 1115, 1, 327680), ('Enemy_OnDamage', '9_2', 12, 1116, 1, 327680), ('Enemy_OnDamage', '9_2', 13, 1117, 1, 327680), ('Enemy_OnDamage', '9_2', 14, 1118, 1, 327680), ('Enemy_OnDamage', '9_2', 15, 1119, 1, 327680), ('Enemy_OnDamage', '9_2', 16, 1120, 1, 327680), ('Enemy_OnDamage', '9_2', 17, 1121, 1, 327680), ('Enemy_OnDamage', '9_2', 18, 1122, 1, 327680), ('Enemy_OnDamage', '9_2', 19, 1123, 1, 327680), ('Enemy_OnDamage', '9_2', 20, 1124, 1, 327680)] 33

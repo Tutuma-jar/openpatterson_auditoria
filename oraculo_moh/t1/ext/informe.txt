@@ -1,0 +1,6 @@
+Imagen: C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue
+
+formato  archivos        bytes  salidas  fallos
+EXE             1       174080        2       0
+
+0 fallos en 0.0 s

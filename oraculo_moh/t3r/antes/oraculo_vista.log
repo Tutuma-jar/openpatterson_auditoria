@@ -1,0 +1,520 @@
+    Finished `release` profile [optimized] target(s) in 0.19s
+     Running `C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_antes\release\replay.exe oraculo 'C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue'`
+grabaciones/oraculo\apuntar_1_1.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 1687282666 port 3692236519
+grabaciones/oraculo\level2p_12_1.opgrab: como estaba; primera diferencia: paso 1 jugador.obj.health: nativo 2097152 port 8388608
+grabaciones/oraculo\nivel_1_1.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 1687282666 port 3692236519
+grabaciones/oraculo\nivel_1_2.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 rand.semilla: nativo 699525189 port 4252610049
+  antes:   obj(13F4).pos.z: desde el paso 1216 (1 pasos): paso 1216 obj[00180008].pos.z: nativo -479301632 port -476530416
+  antes:   obj(1402).rot.y: desde el paso 15 (525 pasos): paso 15 obj[00060005].rot.y: nativo -90898432 port -65732608
+  ahora:   obj(13F4).pos.z: desde el paso 1216 (1 pasos): paso 1216 obj[00180008].pos.z: nativo -479301632 port -476720784
+  ahora:   obj(1402).rot.y: desde el paso 15 (694 pasos): paso 15 obj[00060005].rot.y: nativo -90898432 port -65732608
+grabaciones/oraculo\nivel_1_3.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+grabaciones/oraculo\nivel_2_1.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+grabaciones/oraculo\nivel_2_2.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3818017060 port 3692236519
+grabaciones/oraculo\nivel_2_3.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3895810960 port 4252610049
+grabaciones/oraculo\nivel_2_4.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3216810172 port 104486194
+grabaciones/oraculo\nivel_3_1.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 1608365197 port 4252610049
+grabaciones/oraculo\nivel_3_2.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 785130577 port 4252610049
+grabaciones/oraculo\nivel_3_3.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+grabaciones/oraculo\nivel_3_4.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 rand.semilla: nativo 3267959153 port 1694718090
+  ahora:   jugador.ctl.yaw: desde el paso 22 (1778 pasos): paso 22 jugador.ctl.yaw: nativo -4456448 port 262012928
+grabaciones/oraculo\nivel_4_1.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 rand.semilla: nativo 3909086526 port 4252610049
+  antes:   g.g_LevelHits: desde el paso 122 (1655 pasos): paso 122 g.g_LevelHits: nativo 1 port 0
+  antes:   g.g_LevelHitsTaken: desde el paso 404 (1315 pasos): paso 404 g.g_LevelHitsTaken: nativo 1 port 0
+  antes:   g.g_LevelKills: desde el paso 187 (1379 pasos): paso 187 g.g_LevelKills: nativo 0 port 1
+  antes:   g.g_LevelMelee: desde el paso 1418 (382 pasos): paso 1418 g.g_LevelMelee: nativo 8 port 7
+  antes:   jugador.ctl.ammo[0]: desde el paso 1268 (443 pasos): paso 1268 jugador.ctl.ammo[0]: nativo 0 port 8
+  antes:   jugador.ctl.clip[0]: desde el paso 1269 (528 pasos): paso 1269 jugador.ctl.clip[0]: nativo 0 port 8
+  antes:   jugador.ctl.knockFrames: desde el paso 404 (276 pasos): paso 404 jugador.ctl.knockFrames: nativo 8 port 0
+  antes:   jugador.ctl.lastHitBy: desde el paso 404 (1315 pasos): paso 404 jugador.ctl.lastHitBy: nativo 5108 port -1
+  antes:   jugador.ctl.yaw: desde el paso 125 (1675 pasos): paso 125 jugador.ctl.yaw: nativo 80150528 port 80216064
+  antes:   jugador.obj.floorY: desde el paso 268 (1520 pasos): paso 268 jugador.obj.floorY: nativo 34340864 port 34275328
+  antes:   jugador.obj.health: desde el paso 404 (1315 pasos): paso 404 jugador.obj.health: nativo 7733248 port 8388608
+  antes:   jugador.obj.onGround: desde el paso 1275 (12 pasos): paso 1275 jugador.obj.onGround: nativo 0 port 1
+  antes:   jugador.obj.pos.x: desde el paso 265 (1535 pasos): paso 265 jugador.obj.pos.x: nativo 114276795 port 114236411
+  antes:   jugador.obj.pos.y: desde el paso 268 (1520 pasos): paso 268 jugador.obj.pos.y: nativo 34340864 port 34275328
+  antes:   jugador.obj.pos.z: desde el paso 265 (1535 pasos): paso 265 jugador.obj.pos.z: nativo 59637505 port 59615781
+  antes:   jugador.obj.vel.x: desde el paso 1322 (38 pasos): paso 1322 jugador.obj.vel.x: nativo 0 port 2293760
+  antes:   jugador.obj.vel.y: desde el paso 1276 (11 pasos): paso 1276 jugador.obj.vel.y: nativo 131072 port 0
+  antes:   jugador.obj.vel.z: desde el paso 266 (109 pasos): paso 266 jugador.obj.vel.z: nativo 0 port 2293760
+  antes:   obj(0065).pos.x: desde el paso 296 (984 pasos): paso 296 obj[0026000A].pos.x: nativo 187498496 port 170655744
+  antes:   obj(0065).pos.y: desde el paso 296 (984 pasos): paso 296 obj[0026000A].pos.y: nativo 39059456 port 26214400
+  antes:   obj(0065).pos.z: desde el paso 296 (984 pasos): paso 296 obj[0026000A].pos.z: nativo 30081024 port 9043968
+  antes:   obj(13F6).pos.x: desde el paso 76 (60 pasos): paso 76 obj[000B0005].pos.x: nativo 155516928 port 154992640
+  antes:   obj(13F6).pos.y: desde el paso 76 (60 pasos): paso 76 obj[000B0005].pos.y: nativo 22282240 port 23068672
+  antes:   obj(13F6).pos.z: desde el paso 76 (60 pasos): paso 76 obj[000B0005].pos.z: nativo 45809664 port 44236800
+  antes:   obj(1402).floorY: desde el paso 19 (834 pasos): paso 19 obj[00090003].floorY: nativo 0 port 40173568
+  antes:   obj(1402).health: desde el paso 122 (493 pasos): paso 122 obj[000A0004].health: nativo 360448 port 524288
+  antes:   obj(1402).pos.x: desde el paso 23 (863 pasos): paso 23 obj[00090003].pos.x: nativo 163905536 port 163971072
+  antes:   obj(1402).pos.y: desde el paso 29 (832 pasos): paso 29 obj[00090003].pos.y: nativo 42205184 port 42139648
+  antes:   obj(1402).pos.z: desde el paso 21 (863 pasos): paso 21 obj[00090003].pos.z: nativo 33554432 port 33619968
+  antes:   obj(1402).prevPos.x: desde el paso 24 (861 pasos): paso 24 obj[00090003].prevPos.x: nativo 163905536 port 163971072
+  antes:   obj(1402).prevPos.y: desde el paso 30 (830 pasos): paso 30 obj[00090003].prevPos.y: nativo 42205184 port 42139648
+  antes:   obj(1402).prevPos.z: desde el paso 22 (861 pasos): paso 22 obj[00090003].prevPos.z: nativo 33554432 port 33619968
+  antes:   obj(1402).rot.y: desde el paso 20 (887 pasos): paso 20 obj[00090003].rot.y: nativo -56557568 port -47644672
+  antes:   objetos de tipo 0065: desde el paso 221 (1011 pasos): paso 221 objetos de tipo 0065: nativo 0 port 1
+  antes:   objetos de tipo 13F4: desde el paso 288 (30 pasos): paso 288 objetos de tipo 13F4: nativo 1 port 0
+  antes:   objetos de tipo 13F6: desde el paso 122 (63 pasos): paso 122 objetos de tipo 13F6: nativo 0 port 1
+  antes:   objetos de tipo 1402: desde el paso 337 (1138 pasos): paso 337 objetos de tipo 1402: nativo 2 port 1
+  antes:   sin pareja nativo obj[00090003]: desde el paso 337 (12 pasos)
+  antes:   sin pareja nativo obj[000A0004]: desde el paso 593 (1126 pasos)
+  antes:   sin pareja nativo obj[001E0005]: desde el paso 232 (1 pasos)
+  antes:   sin pareja nativo obj[0026000A]: desde el paso 1280 (138 pasos)
+  antes:   sin pareja nativo obj[003D0019]: desde el paso 443 (1 pasos)
+  antes:   sin pareja nativo obj[0062000D]: desde el paso 736 (13 pasos)
+  antes:   sin pareja port obj[port:0065:0]: desde el paso 221 (873 pasos)
+  antes:   sin pareja port obj[port:13F6:0]: desde el paso 122 (17 pasos)
+  antes: 1799 pasos; sonidos: 1576 iguales; 211 pedidos en el nativo, 175 en el port
+  ahora:   g.g_LevelHits: desde el paso 122 (997 pasos): paso 122 g.g_LevelHits: nativo 1 port 0
+  ahora:   g.g_LevelHitsTaken: desde el paso 404 (1396 pasos): paso 404 g.g_LevelHitsTaken: nativo 1 port 0
+  ahora:   g.g_LevelKills: desde el paso 187 (103 pasos): paso 187 g.g_LevelKills: nativo 0 port 1
+  ahora:   g.g_LevelMelee: desde el paso 1418 (350 pasos): paso 1418 g.g_LevelMelee: nativo 8 port 7
+  ahora:   jugador.ctl.ammo[0]: desde el paso 1276 (83 pasos): paso 1276 jugador.ctl.ammo[0]: nativo 0 port 8
+  ahora:   jugador.ctl.clip[0]: desde el paso 1277 (510 pasos): paso 1277 jugador.ctl.clip[0]: nativo 0 port 8
+  ahora:   jugador.ctl.knockFrames: desde el paso 404 (339 pasos): paso 404 jugador.ctl.knockFrames: nativo 8 port 0
+  ahora:   jugador.ctl.lastHitBy: desde el paso 404 (256 pasos): paso 404 jugador.ctl.lastHitBy: nativo 5108 port -1
+  ahora:   jugador.ctl.yaw: desde el paso 74 (1726 pasos): paso 74 jugador.ctl.yaw: nativo 76152832 port 77201408
+  ahora:   jugador.obj.floorY: desde el paso 268 (1499 pasos): paso 268 jugador.obj.floorY: nativo 34340864 port 34275328
+  ahora:   jugador.obj.health: desde el paso 404 (1396 pasos): paso 404 jugador.obj.health: nativo 7733248 port 8388608
+  ahora:   jugador.obj.onGround: desde el paso 1249 (18 pasos): paso 1249 jugador.obj.onGround: nativo 1 port 0
+  ahora:   jugador.obj.pos.x: desde el paso 87 (1713 pasos): paso 87 jugador.obj.pos.x: nativo 110380731 port 110360315
+  ahora:   jugador.obj.pos.y: desde el paso 268 (1499 pasos): paso 268 jugador.obj.pos.y: nativo 34340864 port 34275328
+  ahora:   jugador.obj.pos.z: desde el paso 87 (1713 pasos): paso 87 jugador.obj.pos.z: nativo 59143121 port 59158485
+  ahora:   jugador.obj.vel.x: desde el paso 1321 (44 pasos): paso 1321 jugador.obj.vel.x: nativo 0 port 2097152
+  ahora:   jugador.obj.vel.y: desde el paso 1250 (16 pasos): paso 1250 jugador.obj.vel.y: nativo 0 port 131072
+  ahora:   jugador.obj.vel.z: desde el paso 101 (112 pasos): paso 101 jugador.obj.vel.z: nativo 2097152 port 0
+  ahora:   obj(0065).pos.x: desde el paso 296 (980 pasos): paso 296 obj[0026000A].pos.x: nativo 187498496 port 170983424
+  ahora:   obj(0065).pos.y: desde el paso 296 (980 pasos): paso 296 obj[0026000A].pos.y: nativo 39059456 port 39649280
+  ahora:   obj(0065).pos.z: desde el paso 296 (980 pasos): paso 296 obj[0026000A].pos.z: nativo 30081024 port 9043968
+  ahora:   obj(13F6).pos.x: desde el paso 76 (60 pasos): paso 76 obj[000B0005].pos.x: nativo 155516928 port 154599424
+  ahora:   obj(13F6).pos.y: desde el paso 76 (59 pasos): paso 76 obj[000B0005].pos.y: nativo 22282240 port 23068672
+  ahora:   obj(13F6).pos.z: desde el paso 76 (60 pasos): paso 76 obj[000B0005].pos.z: nativo 45809664 port 43122688
+  ahora:   obj(1402).floorY: desde el paso 19 (1951 pasos): paso 19 obj[00090003].floorY: nativo 0 port 40173568
+  ahora:   obj(1402).health: desde el paso 122 (790 pasos): paso 122 obj[000A0004].health: nativo 360448 port 524288
+  ahora:   obj(1402).instance: desde el paso 337 (11 pasos): paso 337 obj[00090003].instance: nativo 0 port 1
+  ahora:   obj(1402).pos.x: desde el paso 23 (1989 pasos): paso 23 obj[00090003].pos.x: nativo 163905536 port 163971072
+  ahora:   obj(1402).pos.y: desde el paso 29 (1949 pasos): paso 29 obj[00090003].pos.y: nativo 42205184 port 42139648
+  ahora:   obj(1402).pos.z: desde el paso 21 (1991 pasos): paso 21 obj[00090003].pos.z: nativo 33554432 port 33619968
+  ahora:   obj(1402).prevPos.x: desde el paso 24 (1987 pasos): paso 24 obj[00090003].prevPos.x: nativo 163905536 port 163971072
+  ahora:   obj(1402).prevPos.y: desde el paso 30 (1947 pasos): paso 30 obj[00090003].prevPos.y: nativo 42205184 port 42139648
+  ahora:   obj(1402).prevPos.z: desde el paso 22 (1989 pasos): paso 22 obj[00090003].prevPos.z: nativo 33554432 port 33619968
+  ahora:   obj(1402).rot.y: desde el paso 20 (2013 pasos): paso 20 obj[00090003].rot.y: nativo -56557568 port -47644672
+  ahora:   objetos de tipo 0065: desde el paso 221 (217 pasos): paso 221 objetos de tipo 0065: nativo 0 port 1
+  ahora:   objetos de tipo 13F4: desde el paso 259 (63 pasos): paso 259 objetos de tipo 13F4: nativo 0 port 1
+  ahora:   objetos de tipo 13F6: desde el paso 122 (69 pasos): paso 122 objetos de tipo 13F6: nativo 0 port 1
+  ahora:   objetos de tipo 1402: desde el paso 337 (93 pasos): paso 337 objetos de tipo 1402: nativo 2 port 1
+  ahora:   sin pareja nativo obj[00090003]: desde el paso 348 (1 pasos)
+  ahora:   sin pareja nativo obj[000A0004]: desde el paso 337 (11 pasos)
+  ahora:   sin pareja nativo obj[0026000A]: desde el paso 1276 (142 pasos)
+  ahora:   sin pareja nativo obj[0062000D]: desde el paso 735 (14 pasos)
+  ahora:   sin pareja nativo obj[006A000E]: desde el paso 801 (1 pasos)
+  ahora:   sin pareja port obj[port:0065:0]: desde el paso 221 (75 pasos)
+  ahora:   sin pareja port obj[port:13F4:0]: desde el paso 259 (33 pasos)
+  ahora:   sin pareja port obj[port:13F6:0]: desde el paso 122 (23 pasos)
+  ahora:   sin pareja port obj[port:1402:0]: desde el paso 1719 (81 pasos)
+  ahora: 1799 pasos; sonidos: 1541 iguales; 211 pedidos en el nativo, 216 en el port
+grabaciones/oraculo\nivel_4_2.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+grabaciones/oraculo\nivel_4_3.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+  antes:   g.g_LevelHitsTaken: desde el paso 284 (1006 pasos): paso 284 g.g_LevelHitsTaken: nativo 1 port 0
+  antes:   g.g_LevelKills: desde el paso 1500 (300 pasos): paso 1500 g.g_LevelKills: nativo 1 port 0
+  antes:   g.g_LevelMelee: desde el paso 780 (278 pasos): paso 780 g.g_LevelMelee: nativo 18 port 0
+  antes:   jugador.ctl.knockFrames: desde el paso 284 (436 pasos): paso 284 jugador.ctl.knockFrames: nativo 8 port 0
+  antes:   jugador.ctl.lastHitBy: desde el paso 284 (352 pasos): paso 284 jugador.ctl.lastHitBy: nativo 5108 port -1
+  antes:   jugador.ctl.yaw: desde el paso 267 (1532 pasos): paso 267 jugador.ctl.yaw: nativo 199688192 port 200605696
+  antes:   jugador.obj.floorY: desde el paso 642 (912 pasos): paso 642 jugador.obj.floorY: nativo 1835008 port 1900544
+  antes:   jugador.obj.health: desde el paso 284 (904 pasos): paso 284 jugador.obj.health: nativo 7733248 port 8388608
+  antes:   jugador.obj.move.x: desde el paso 1379 (102 pasos): paso 1379 jugador.obj.move.x: nativo -65536 port 0
+  antes:   jugador.obj.move.z: desde el paso 1379 (102 pasos): paso 1379 jugador.obj.move.z: nativo -131072 port 0
+  antes:   jugador.obj.onGround: desde el paso 780 (16 pasos): paso 780 jugador.obj.onGround: nativo 1 port 0
+  antes:   jugador.obj.pos.x: desde el paso 271 (1528 pasos): paso 271 jugador.obj.pos.x: nativo -96563015 port -96558919
+  antes:   jugador.obj.pos.y: desde el paso 642 (926 pasos): paso 642 jugador.obj.pos.y: nativo 1835008 port 1900544
+  antes:   jugador.obj.pos.z: desde el paso 267 (1532 pasos): paso 267 jugador.obj.pos.z: nativo 144322584 port 144371736
+  antes:   jugador.obj.speed: desde el paso 783 (136 pasos): paso 783 jugador.obj.speed: nativo 0 port 2097152
+  antes:   jugador.obj.vel.x: desde el paso 864 (27 pasos): paso 864 jugador.obj.vel.x: nativo 2293760 port 0
+  antes:   jugador.obj.vel.y: desde el paso 780 (16 pasos): paso 780 jugador.obj.vel.y: nativo 0 port 131072
+  antes:   jugador.obj.vel.z: desde el paso 783 (171 pasos): paso 783 jugador.obj.vel.z: nativo 0 port 2097152
+  antes:   obj(0065).pos.x: desde el paso 1518 (2 pasos): paso 1518 obj[003A0005].pos.x: nativo -109969408 port -42336256
+  antes:   obj(0065).pos.y: desde el paso 1518 (2 pasos): paso 1518 obj[003A0005].pos.y: nativo 1769472 port 1900544
+  antes:   obj(0065).pos.z: desde el paso 1518 (2 pasos): paso 1518 obj[003A0005].pos.z: nativo 333840384 port 329711616
+  antes:   obj(13F3).pos.x: desde el paso 1782 (18 pasos): paso 1782 obj[005E000B].pos.x: nativo -44605440 port -201526848
+  antes:   obj(13F3).pos.y: desde el paso 1782 (18 pasos): paso 1782 obj[005E000B].pos.y: nativo 1900544 port -18350080
+  antes:   obj(13F3).pos.z: desde el paso 1782 (18 pasos): paso 1782 obj[005E000B].pos.z: nativo 135098368 port 301435328
+  antes:   obj(13F4).pos.x: desde el paso 1406 (2 pasos): paso 1406 obj[0047000B].pos.x: nativo -226545664 port -131117952
+  antes:   obj(13F4).pos.y: desde el paso 1406 (2 pasos): paso 1406 obj[0047000B].pos.y: nativo -5586944 port -9303552
+  antes:   obj(13F4).pos.z: desde el paso 1406 (2 pasos): paso 1406 obj[0047000B].pos.z: nativo 183709696 port 146024832
+  antes:   obj(1402).floorY: desde el paso 26 (1643 pasos): paso 26 obj[00080006].floorY: nativo 0 port 1835008
+  antes:   obj(1402).health: desde el paso 1335 (271 pasos): paso 1335 obj[00430008].health: nativo 524288 port 262144
+  antes:   obj(1402).instance: desde el paso 819 (2641 pasos): paso 819 obj[003B0006].instance: nativo 4 port 0
+  antes:   obj(1402).maxHealth: desde el paso 1335 (121 pasos): paso 1335 obj[00430008].maxHealth: nativo 524288 port 262144
+  antes:   obj(1402).onGround: desde el paso 1430 (4 pasos): paso 1430 obj[0045000A].onGround: nativo 1 port 0
+  antes:   obj(1402).pos.x: desde el paso 29 (3577 pasos): paso 29 obj[00080006].pos.x: nativo -112918528 port -112984064
+  antes:   obj(1402).pos.y: desde el paso 26 (1645 pasos): paso 26 obj[00080006].pos.y: nativo 65536 port 1835008
+  antes:   obj(1402).pos.z: desde el paso 59 (3767 pasos): paso 59 obj[00080006].pos.z: nativo 145555456 port 145031168
+  antes:   obj(1402).prevPos.x: desde el paso 30 (3570 pasos): paso 30 obj[00080006].prevPos.x: nativo -112918528 port -112984064
+  antes:   obj(1402).prevPos.y: desde el paso 27 (1647 pasos): paso 27 obj[00080006].prevPos.y: nativo 65536 port 1835008
+  antes:   obj(1402).prevPos.z: desde el paso 60 (3759 pasos): paso 60 obj[00080006].prevPos.z: nativo 145555456 port 145031168
+  antes:   obj(1402).rot.y: desde el paso 56 (3450 pasos): paso 56 obj[00080006].rot.y: nativo 63373312 port 76283904
+  antes:   obj(1402).vel.y: desde el paso 1431 (3 pasos): paso 1431 obj[0045000A].vel.y: nativo 0 port 131072
+  antes:   obj(1402).velScale: desde el paso 112 (299 pasos): paso 112 obj[00080006].velScale: nativo 62352 port 65536
+  antes:   objetos de tipo 0031: desde el paso 631 (142 pasos): paso 631 objetos de tipo 0031: nativo 2 port 0
+  antes:   objetos de tipo 0065: desde el paso 25 (481 pasos): paso 25 objetos de tipo 0065: nativo 2 port 3
+  antes:   objetos de tipo 13F3: desde el paso 423 (274 pasos): paso 423 objetos de tipo 13F3: nativo 1 port 0
+  antes:   objetos de tipo 1402: desde el paso 25 (512 pasos): paso 25 objetos de tipo 1402: nativo 0 port 2
+  antes:   sin pareja nativo obj[00050003]: desde el paso 780 (10 pasos)
+  antes:   sin pareja nativo obj[00060004]: desde el paso 780 (10 pasos)
+  antes:   sin pareja nativo obj[00070005]: desde el paso 780 (10 pasos)
+  antes:   sin pareja nativo obj[00080006]: desde el paso 780 (10 pasos)
+  antes:   sin pareja nativo obj[00090007]: desde el paso 780 (10 pasos)
+  antes:   sin pareja nativo obj[000C0008]: desde el paso 780 (10 pasos)
+  antes:   sin pareja nativo obj[000D0009]: desde el paso 780 (10 pasos)
+  antes:   sin pareja nativo obj[0028000E]: desde el paso 681 (4 pasos)
+  antes:   sin pareja nativo obj[003B0006]: desde el paso 1308 (69 pasos)
+  antes:   sin pareja nativo obj[00430008]: desde el paso 1276 (59 pasos)
+  antes:   sin pareja nativo obj[00440009]: desde el paso 1276 (84 pasos)
+  antes:   sin pareja nativo obj[0045000A]: desde el paso 1338 (91 pasos)
+  antes:   sin pareja nativo obj[0053000F]: desde el paso 1581 (34 pasos)
+  antes:   sin pareja nativo obj[00580010]: desde el paso 1614 (1 pasos)
+  antes:   sin pareja nativo obj[005E000B]: desde el paso 1716 (66 pasos)
+  antes:   sin pareja port obj[port:0065:1]: desde el paso 815 (470 pasos)
+  antes:   sin pareja port obj[port:13F4:0]: desde el paso 255 (59 pasos)
+  antes:   sin pareja port obj[port:13F4:1]: desde el paso 424 (2 pasos)
+  antes:   sin pareja port obj[port:1402:0]: desde el paso 25 (200 pasos)
+  antes:   sin pareja port obj[port:1402:1]: desde el paso 25 (349 pasos)
+  antes:   sin pareja port obj[port:1402:2]: desde el paso 1597 (160 pasos)
+  antes:   sin pareja port obj[port:1402:3]: desde el paso 1536 (61 pasos)
+  antes:   sin pareja port obj[port:1402:4]: desde el paso 1650 (79 pasos)
+  antes:   sin pareja port obj[port:1402:5]: desde el paso 1456 (165 pasos)
+  antes:   sin pareja port obj[port:1402:6]: desde el paso 1456 (33 pasos)
+  antes: 1798 pasos; sonidos: 1388 iguales; 275 pedidos en el nativo, 307 en el port
+  ahora:   g.g_LevelHitsTaken: desde el paso 284 (891 pasos): paso 284 g.g_LevelHitsTaken: nativo 1 port 0
+  ahora:   g.g_LevelKills: desde el paso 1304 (270 pasos): paso 1304 g.g_LevelKills: nativo 0 port 1
+  ahora:   g.g_LevelMelee: desde el paso 766 (252 pasos): paso 766 g.g_LevelMelee: nativo 18 port 0
+  ahora:   jugador.ctl.knockFrames: desde el paso 284 (431 pasos): paso 284 jugador.ctl.knockFrames: nativo 8 port 0
+  ahora:   jugador.ctl.lastHitBy: desde el paso 284 (290 pasos): paso 284 jugador.ctl.lastHitBy: nativo 5108 port -1
+  ahora:   jugador.ctl.yaw: desde el paso 262 (1537 pasos): paso 262 jugador.ctl.yaw: nativo 204931072 port 205127680
+  ahora:   jugador.obj.floorY: desde el paso 602 (749 pasos): paso 602 jugador.obj.floorY: nativo 1835008 port 1900544
+  ahora:   jugador.obj.health: desde el paso 284 (804 pasos): paso 284 jugador.obj.health: nativo 7733248 port 8388608
+  ahora:   jugador.obj.move.x: desde el paso 1349 (111 pasos): paso 1349 jugador.obj.move.x: nativo 0 port -65536
+  ahora:   jugador.obj.move.z: desde el paso 1348 (112 pasos): paso 1348 jugador.obj.move.z: nativo 0 port -65536
+  ahora:   jugador.obj.onGround: desde el paso 766 (24 pasos): paso 766 jugador.obj.onGround: nativo 1 port 0
+  ahora:   jugador.obj.pos.x: desde el paso 264 (1535 pasos): paso 264 jugador.obj.pos.x: nativo -80510791 port -80506695
+  ahora:   jugador.obj.pos.y: desde el paso 602 (674 pasos): paso 602 jugador.obj.pos.y: nativo 1835008 port 1900544
+  ahora:   jugador.obj.pos.z: desde el paso 262 (1537 pasos): paso 262 jugador.obj.pos.z: nativo 144015384 port 144023576
+  ahora:   jugador.obj.speed: desde el paso 783 (143 pasos): paso 783 jugador.obj.speed: nativo 0 port 2097152
+  ahora:   jugador.obj.vel.x: desde el paso 864 (10 pasos): paso 864 jugador.obj.vel.x: nativo 2293760 port 0
+  ahora:   jugador.obj.vel.y: desde el paso 766 (24 pasos): paso 766 jugador.obj.vel.y: nativo 0 port 131072
+  ahora:   jugador.obj.vel.z: desde el paso 783 (159 pasos): paso 783 jugador.obj.vel.z: nativo 0 port 2097152
+  ahora:   obj(0031).pos.x: desde el paso 1603 (12 pasos): paso 1603 obj[0053000F].pos.x: nativo -238485504 port -195571999
+  ahora:   obj(0031).pos.y: desde el paso 1603 (12 pasos): paso 1603 obj[0053000F].pos.y: nativo -12845056 port 1900544
+  ahora:   obj(0031).pos.z: desde el paso 1603 (12 pasos): paso 1603 obj[0053000F].pos.z: nativo 180748288 port 242478141
+  ahora:   obj(0065).pos.x: desde el paso 1518 (1 pasos): paso 1518 obj[004B000B].pos.x: nativo -229179392 port -74711040
+  ahora:   obj(0065).pos.y: desde el paso 1518 (1 pasos): paso 1518 obj[004B000B].pos.y: nativo 1900544 port -65536
+  ahora:   obj(0065).pos.z: desde el paso 1518 (1 pasos): paso 1518 obj[004B000B].pos.z: nativo 187236352 port 146997248
+  ahora:   obj(13F4).pos.x: desde el paso 684 (1 pasos): paso 684 obj[0028000E].pos.x: nativo -5111808 port -136546048
+  ahora:   obj(13F4).pos.y: desde el paso 684 (1 pasos): paso 684 obj[0028000E].pos.y: nativo 344064 port -8048832
+  ahora:   obj(13F4).pos.z: desde el paso 684 (1 pasos): paso 684 obj[0028000E].pos.z: nativo 154157056 port 147217504
+  ahora:   obj(1402).floorY: desde el paso 26 (1330 pasos): paso 26 obj[00080006].floorY: nativo 0 port 1835008
+  ahora:   obj(1402).health: desde el paso 1500 (150 pasos): paso 1500 obj[0045000A].health: nativo 0 port 524288
+  ahora:   obj(1402).instance: desde el paso 819 (2708 pasos): paso 819 obj[003B0006].instance: nativo 4 port 0
+  ahora:   obj(1402).onGround: desde el paso 1277 (4 pasos): paso 1277 obj[00440009].onGround: nativo 0 port 1
+  ahora:   obj(1402).pos.x: desde el paso 29 (3780 pasos): paso 29 obj[00080006].pos.x: nativo -112918528 port -112984064
+  ahora:   obj(1402).pos.y: desde el paso 26 (1332 pasos): paso 26 obj[00080006].pos.y: nativo 65536 port 1835008
+  ahora:   obj(1402).pos.z: desde el paso 59 (3920 pasos): paso 59 obj[00080006].pos.z: nativo 145555456 port 145031168
+  ahora:   obj(1402).prevPos.x: desde el paso 30 (3775 pasos): paso 30 obj[00080006].prevPos.x: nativo -112918528 port -112984064
+  ahora:   obj(1402).prevPos.y: desde el paso 27 (1331 pasos): paso 27 obj[00080006].prevPos.y: nativo 65536 port 1835008
+  ahora:   obj(1402).prevPos.z: desde el paso 60 (3910 pasos): paso 60 obj[00080006].prevPos.z: nativo 145555456 port 145031168
+  ahora:   obj(1402).rot.y: desde el paso 56 (3801 pasos): paso 56 obj[00080006].rot.y: nativo 63373312 port 76283904
+  ahora:   obj(1402).vel.y: desde el paso 1278 (3 pasos): paso 1278 obj[00440009].vel.y: nativo 131072 port 0
+  ahora:   obj(1402).velScale: desde el paso 112 (291 pasos): paso 112 obj[00080006].velScale: nativo 62352 port 65536
+  ahora:   objetos de tipo 0031: desde el paso 631 (296 pasos): paso 631 objetos de tipo 0031: nativo 2 port 0
+  ahora:   objetos de tipo 0065: desde el paso 25 (496 pasos): paso 25 objetos de tipo 0065: nativo 2 port 3
+  ahora:   objetos de tipo 13F3: desde el paso 423 (470 pasos): paso 423 objetos de tipo 13F3: nativo 1 port 0
+  ahora:   objetos de tipo 1402: desde el paso 25 (703 pasos): paso 25 objetos de tipo 1402: nativo 0 port 2
+  ahora:   sin pareja nativo obj[00050003]: desde el paso 766 (24 pasos)
+  ahora:   sin pareja nativo obj[00060004]: desde el paso 766 (24 pasos)
+  ahora:   sin pareja nativo obj[00070005]: desde el paso 766 (24 pasos)
+  ahora:   sin pareja nativo obj[00080006]: desde el paso 766 (24 pasos)
+  ahora:   sin pareja nativo obj[00090007]: desde el paso 766 (24 pasos)
+  ahora:   sin pareja nativo obj[000C0008]: desde el paso 766 (24 pasos)
+  ahora:   sin pareja nativo obj[000D0009]: desde el paso 766 (24 pasos)
+  ahora:   sin pareja nativo obj[0028000E]: desde el paso 681 (3 pasos)
+  ahora:   sin pareja nativo obj[00380003]: desde el paso 1726 (74 pasos)
+  ahora:   sin pareja nativo obj[003A0005]: desde el paso 1726 (74 pasos)
+  ahora:   sin pareja nativo obj[003B0006]: desde el paso 1726 (74 pasos)
+  ahora:   sin pareja nativo obj[00430008]: desde el paso 1726 (74 pasos)
+  ahora:   sin pareja nativo obj[00440009]: desde el paso 1726 (74 pasos)
+  ahora:   sin pareja nativo obj[0047000B]: desde el paso 1406 (1 pasos)
+  ahora:   sin pareja nativo obj[0053000F]: desde el paso 1581 (22 pasos)
+  ahora:   sin pareja nativo obj[00580010]: desde el paso 1613 (2 pasos)
+  ahora:   sin pareja nativo obj[005A000A]: desde el paso 1726 (28 pasos)
+  ahora:   sin pareja nativo obj[005E000B]: desde el paso 1716 (84 pasos)
+  ahora:   sin pareja nativo obj[005F000C]: desde el paso 1756 (44 pasos)
+  ahora:   sin pareja port obj[port:0031:0]: desde el paso 1301 (166 pasos)
+  ahora:   sin pareja port obj[port:0065:1]: desde el paso 815 (397 pasos)
+  ahora:   sin pareja port obj[port:0065:3]: desde el paso 1335 (390 pasos)
+  ahora:   sin pareja port obj[port:13F3:0]: desde el paso 1212 (178 pasos)
+  ahora:   sin pareja port obj[port:13F4:0]: desde el paso 255 (58 pasos)
+  ahora:   sin pareja port obj[port:13F4:1]: desde el paso 424 (3 pasos)
+  ahora:   sin pareja port obj[port:1402:0]: desde el paso 25 (165 pasos)
+  ahora:   sin pareja port obj[port:1402:1]: desde el paso 25 (396 pasos)
+  ahora:   sin pareja port obj[port:1402:2]: desde el paso 1099 (273 pasos)
+  ahora:   sin pareja port obj[port:1402:3]: desde el paso 1099 (192 pasos)
+  ahora:   sin pareja port obj[port:1402:4]: desde el paso 1303 (75 pasos)
+  ahora:   sin pareja port obj[port:1402:5]: desde el paso 1611 (115 pasos)
+  ahora:   sin pareja port obj[port:1402:6]: desde el paso 1303 (151 pasos)
+  ahora: 1798 pasos; sonidos: 1352 iguales; 275 pedidos en el nativo, 327 en el port
+grabaciones/oraculo\nivel_5_1.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 rand.semilla: nativo 58176131 port 3692236519
+  antes:   g.g_LevelHits: desde el paso 447 (1286 pasos): paso 447 g.g_LevelHits: nativo 1 port 0
+  antes:   g.g_LevelHitsTaken: desde el paso 409 (1391 pasos): paso 409 g.g_LevelHitsTaken: nativo 1 port 0
+  antes:   g.g_LevelShots: desde el paso 1063 (683 pasos): paso 1063 g.g_LevelShots: nativo 0 port 15
+  antes:   jugador.ctl.ammo[0]: desde el paso 1063 (684 pasos): paso 1063 jugador.ctl.ammo[0]: nativo 15 port 0
+  antes:   jugador.ctl.clip[0]: desde el paso 1064 (683 pasos): paso 1064 jugador.ctl.clip[0]: nativo 7 port 0
+  antes:   jugador.ctl.knockFrames: desde el paso 409 (439 pasos): paso 409 jugador.ctl.knockFrames: nativo 8 port 0
+  antes:   jugador.ctl.lastHitBy: desde el paso 409 (778 pasos): paso 409 jugador.ctl.lastHitBy: nativo 5108 port -1
+  antes:   jugador.ctl.yaw: desde el paso 3 (1797 pasos): paso 3 jugador.ctl.yaw: nativo 45613056 port 46399488
+  antes:   jugador.obj.floorY: desde el paso 8 (1489 pasos): paso 8 jugador.obj.floorY: nativo 11206656 port 11272192
+  antes:   jugador.obj.health: desde el paso 409 (1391 pasos): paso 409 jugador.obj.health: nativo 7733248 port 8388608
+  antes:   jugador.obj.onGround: desde el paso 1063 (5 pasos): paso 1063 jugador.obj.onGround: nativo 0 port 1
+  antes:   jugador.obj.pos.y: desde el paso 8 (1486 pasos): paso 8 jugador.obj.pos.y: nativo 11206656 port 11272192
+  antes:   jugador.obj.speed: desde el paso 1746 (1 pasos): paso 1746 jugador.obj.speed: nativo 2293760 port 2097152
+  antes:   jugador.obj.vel.x: desde el paso 1013 (162 pasos): paso 1013 jugador.obj.vel.x: nativo 0 port 2097152
+  antes:   jugador.obj.vel.y: desde el paso 1063 (5 pasos): paso 1063 jugador.obj.vel.y: nativo 131072 port 0
+  antes:   jugador.obj.vel.z: desde el paso 760 (309 pasos): paso 760 jugador.obj.vel.z: nativo 2293760 port 0
+  antes:   obj(13F4).pos.x: desde el paso 407 (14 pasos): paso 407 obj[003A0014].pos.x: nativo -216907776 port -277422592
+  antes:   obj(13F4).pos.y: desde el paso 407 (14 pasos): paso 407 obj[003A0014].pos.y: nativo -495616 port 5845696
+  antes:   obj(13F4).pos.z: desde el paso 407 (14 pasos): paso 407 obj[003A0014].pos.z: nativo -289882112 port -330375536
+  antes:   obj(13F6).pos.x: desde el paso 194 (50 pasos): paso 194 obj[0010000F].pos.x: nativo -307757056 port -308543488
+  antes:   obj(13F6).pos.y: desde el paso 194 (48 pasos): paso 194 obj[0010000F].pos.y: nativo 1179648 port 1114112
+  antes:   obj(13F6).pos.z: desde el paso 194 (50 pasos): paso 194 obj[0010000F].pos.z: nativo -354025472 port -353632256
+  antes:   obj(1402).floorY: desde el paso 188 (2485 pasos): paso 188 obj[000E000D].floorY: nativo 0 port 11337728
+  antes:   obj(1402).health: desde el paso 447 (616 pasos): paso 447 obj[000F000E].health: nativo 425984 port 524288
+  antes:   obj(1402).instance: desde el paso 1133 (1284 pasos): paso 1133 obj[0063001B].instance: nativo 2 port 0
+  antes:   obj(1402).pos.x: desde el paso 189 (2657 pasos): paso 189 obj[000F000E].pos.x: nativo -162594816 port -162725888
+  antes:   obj(1402).pos.y: desde el paso 188 (2487 pasos): paso 188 obj[000F000E].pos.y: nativo 8126464 port 9568256
+  antes:   obj(1402).pos.z: desde el paso 189 (2998 pasos): paso 189 obj[000F000E].pos.z: nativo -260571136 port -260898816
+  antes:   obj(1402).prevPos.x: desde el paso 190 (2655 pasos): paso 190 obj[000F000E].prevPos.x: nativo -162594816 port -162725888
+  antes:   obj(1402).prevPos.y: desde el paso 189 (2485 pasos): paso 189 obj[000F000E].prevPos.y: nativo 8126464 port 9568256
+  antes:   obj(1402).prevPos.z: desde el paso 190 (2996 pasos): paso 190 obj[000F000E].prevPos.z: nativo -260571136 port -260898816
+  antes:   obj(1402).rot.y: desde el paso 188 (2982 pasos): paso 188 obj[000F000E].rot.y: nativo 134217728 port -121634816
+  antes:   obj(1770).health: desde el paso 448 (844 pasos): paso 448 obj[000D000C].health: nativo 196608 port 98304
+  antes:   objetos de tipo 0031: desde el paso 200 (391 pasos): paso 200 objetos de tipo 0031: nativo 1 port 0
+  antes:   objetos de tipo 0065: desde el paso 1063 (94 pasos): paso 1063 objetos de tipo 0065: nativo 0 port 1
+  antes:   objetos de tipo 13F3: desde el paso 335 (178 pasos): paso 335 objetos de tipo 13F3: nativo 1 port 0
+  antes:   objetos de tipo 13F4: desde el paso 326 (132 pasos): paso 326 objetos de tipo 13F4: nativo 0 port 1
+  antes:   objetos de tipo 13F6: desde el paso 198 (32 pasos): paso 198 objetos de tipo 13F6: nativo 1 port 0
+  antes:   objetos de tipo 1402: desde el paso 187 (96 pasos): paso 187 objetos de tipo 1402: nativo 0 port 2
+  antes:   objetos de tipo 1770: desde el paso 187 (485 pasos): paso 187 objetos de tipo 1770: nativo 1 port 2
+  antes:   objetos de tipo 1776: desde el paso 1063 (57 pasos): paso 1063 objetos de tipo 1776: nativo 0 port 1
+  antes:   sin pareja nativo obj[0010000F]: desde el paso 198 (2 pasos)
+  antes:   sin pareja nativo obj[00170014]: desde el paso 225 (3 pasos)
+  antes:   sin pareja nativo obj[001B0017]: desde el paso 239 (3 pasos)
+  antes:   sin pareja nativo obj[001F001A]: desde el paso 253 (2 pasos)
+  antes:   sin pareja nativo obj[00470015]: desde el paso 503 (2 pasos)
+  antes:   sin pareja nativo obj[0054000F]: desde el paso 950 (3 pasos)
+  antes:   sin pareja nativo obj[005F0017]: desde el paso 1746 (8 pasos)
+  antes:   sin pareja nativo obj[00600018]: desde el paso 1746 (25 pasos)
+  antes:   sin pareja nativo obj[0063001B]: desde el paso 1746 (25 pasos)
+  antes:   sin pareja nativo obj[0064001C]: desde el paso 1746 (25 pasos)
+  antes:   sin pareja port obj[port:13F4:0]: desde el paso 326 (105 pasos)
+  antes:   sin pareja port obj[port:13F4:1]: desde el paso 514 (8 pasos)
+  antes:   sin pareja port obj[port:13F6:0]: desde el paso 214 (20 pasos)
+  antes:   sin pareja port obj[port:1770:0]: desde el paso 1063 (484 pasos)
+  antes:   sin pareja port obj[port:1770:1]: desde el paso 187 (484 pasos)
+  antes: 1799 pasos; sonidos: 1474 iguales; 248 pedidos en el nativo, 197 en el port
+  ahora:   g.g_LevelHits: desde el paso 214 (1017 pasos): paso 214 g.g_LevelHits: nativo 0 port 1
+  ahora:   g.g_LevelHitsTaken: desde el paso 368 (1159 pasos): paso 368 g.g_LevelHitsTaken: nativo 0 port 1
+  ahora:   g.g_LevelShots: desde el paso 1063 (168 pasos): paso 1063 g.g_LevelShots: nativo 0 port 15
+  ahora:   jugador.ctl.ammo[0]: desde el paso 1063 (169 pasos): paso 1063 jugador.ctl.ammo[0]: nativo 15 port 0
+  ahora:   jugador.ctl.clip[0]: desde el paso 1064 (168 pasos): paso 1064 jugador.ctl.clip[0]: nativo 7 port 0
+  ahora:   jugador.ctl.knockFrames: desde el paso 368 (470 pasos): paso 368 jugador.ctl.knockFrames: nativo 0 port 8
+  ahora:   jugador.ctl.lastHitBy: desde el paso 368 (530 pasos): paso 368 jugador.ctl.lastHitBy: nativo -1 port 5108
+  ahora:   jugador.ctl.yaw: desde el paso 3 (1796 pasos): paso 3 jugador.ctl.yaw: nativo 45613056 port 46399488
+  ahora:   jugador.obj.floorY: desde el paso 8 (1494 pasos): paso 8 jugador.obj.floorY: nativo 11206656 port 11272192
+  ahora:   jugador.obj.health: desde el paso 368 (1159 pasos): paso 368 jugador.obj.health: nativo 8388608 port 7733248
+  ahora:   jugador.obj.move.x: desde el paso 1357 (15 pasos): paso 1357 jugador.obj.move.x: nativo 0 port -65536
+  ahora:   jugador.obj.move.z: desde el paso 1357 (15 pasos): paso 1357 jugador.obj.move.z: nativo 0 port -65536
+  ahora:   jugador.obj.onGround: desde el paso 1063 (6 pasos): paso 1063 jugador.obj.onGround: nativo 0 port 1
+  ahora:   jugador.obj.pos.y: desde el paso 8 (1503 pasos): paso 8 jugador.obj.pos.y: nativo 11206656 port 11272192
+  ahora:   jugador.obj.speed: desde el paso 928 (232 pasos): paso 928 jugador.obj.speed: nativo 2293760 port 0
+  ahora:   jugador.obj.vel.x: desde el paso 928 (181 pasos): paso 928 jugador.obj.vel.x: nativo 2293760 port 0
+  ahora:   jugador.obj.vel.y: desde el paso 1063 (6 pasos): paso 1063 jugador.obj.vel.y: nativo 131072 port 0
+  ahora:   jugador.obj.vel.z: desde el paso 928 (463 pasos): paso 928 jugador.obj.vel.z: nativo 2293760 port 0
+  ahora:   obj(13F6).pos.x: desde el paso 194 (53 pasos): paso 194 obj[0010000F].pos.x: nativo -307757056 port -307953664
+  ahora:   obj(13F6).pos.y: desde el paso 194 (50 pasos): paso 194 obj[0010000F].pos.y: nativo 1179648 port 1114112
+  ahora:   obj(13F6).pos.z: desde el paso 194 (53 pasos): paso 194 obj[0010000F].pos.z: nativo -354025472 port -354811904
+  ahora:   obj(1402).floorY: desde el paso 188 (2803 pasos): paso 188 obj[000E000D].floorY: nativo 0 port 11337728
+  ahora:   obj(1402).health: desde el paso 240 (880 pasos): paso 240 obj[000F000E].health: nativo 524288 port 425984
+  ahora:   obj(1402).instance: desde el paso 1133 (1226 pasos): paso 1133 obj[0063001B].instance: nativo 2 port 0
+  ahora:   obj(1402).pos.x: desde el paso 189 (2902 pasos): paso 189 obj[000F000E].pos.x: nativo -162594816 port -162725888
+  ahora:   obj(1402).pos.y: desde el paso 188 (2808 pasos): paso 188 obj[000F000E].pos.y: nativo 8126464 port 9568256
+  ahora:   obj(1402).pos.z: desde el paso 189 (2941 pasos): paso 189 obj[000F000E].pos.z: nativo -260571136 port -260898816
+  ahora:   obj(1402).prevPos.x: desde el paso 190 (2899 pasos): paso 190 obj[000F000E].prevPos.x: nativo -162594816 port -162725888
+  ahora:   obj(1402).prevPos.y: desde el paso 189 (2806 pasos): paso 189 obj[000F000E].prevPos.y: nativo 8126464 port 9568256
+  ahora:   obj(1402).prevPos.z: desde el paso 190 (2939 pasos): paso 190 obj[000F000E].prevPos.z: nativo -260571136 port -260898816
+  ahora:   obj(1402).rot.y: desde el paso 188 (2924 pasos): paso 188 obj[000F000E].rot.y: nativo 134217728 port -121634816
+  ahora:   obj(1770).health: desde el paso 214 (1742 pasos): paso 214 obj[000D000C].health: nativo 196608 port 98304
+  ahora:   objetos de tipo 0031: desde el paso 200 (480 pasos): paso 200 objetos de tipo 0031: nativo 1 port 0
+  ahora:   objetos de tipo 0065: desde el paso 1063 (123 pasos): paso 1063 objetos de tipo 0065: nativo 0 port 1
+  ahora:   objetos de tipo 13F3: desde el paso 335 (267 pasos): paso 335 objetos de tipo 13F3: nativo 1 port 0
+  ahora:   objetos de tipo 13F4: desde el paso 364 (69 pasos): paso 364 objetos de tipo 13F4: nativo 0 port 1
+  ahora:   objetos de tipo 13F6: desde el paso 199 (32 pasos): paso 199 objetos de tipo 13F6: nativo 1 port 0
+  ahora:   objetos de tipo 1402: desde el paso 187 (125 pasos): paso 187 objetos de tipo 1402: nativo 0 port 2
+  ahora:   objetos de tipo 1770: desde el paso 187 (564 pasos): paso 187 objetos de tipo 1770: nativo 1 port 2
+  ahora:   objetos de tipo 1776: desde el paso 1063 (60 pasos): paso 1063 objetos de tipo 1776: nativo 0 port 1
+  ahora:   sin pareja nativo obj[0010000F]: desde el paso 199 (1 pasos)
+  ahora:   sin pareja nativo obj[00170014]: desde el paso 227 (1 pasos)
+  ahora:   sin pareja nativo obj[001B0017]: desde el paso 240 (2 pasos)
+  ahora:   sin pareja nativo obj[003A0014]: desde el paso 407 (2 pasos)
+  ahora:   sin pareja nativo obj[003F0016]: desde el paso 434 (2 pasos)
+  ahora:   sin pareja nativo obj[00470015]: desde el paso 502 (3 pasos)
+  ahora:   sin pareja nativo obj[004A0017]: desde el paso 512 (2 pasos)
+  ahora:   sin pareja nativo obj[004B000F]: desde el paso 568 (2 pasos)
+  ahora:   sin pareja nativo obj[0052000F]: desde el paso 871 (2 pasos)
+  ahora:   sin pareja nativo obj[0054000F]: desde el paso 947 (6 pasos)
+  ahora:   sin pareja nativo obj[00570010]: desde el paso 1055 (3 pasos)
+  ahora:   sin pareja nativo obj[005F0017]: desde el paso 1231 (11 pasos)
+  ahora:   sin pareja nativo obj[00600018]: desde el paso 1231 (54 pasos)
+  ahora:   sin pareja nativo obj[00610019]: desde el paso 1231 (54 pasos)
+  ahora:   sin pareja nativo obj[0062001A]: desde el paso 1231 (54 pasos)
+  ahora:   sin pareja nativo obj[0063001B]: desde el paso 1231 (54 pasos)
+  ahora:   sin pareja nativo obj[0064001C]: desde el paso 1231 (54 pasos)
+  ahora:   sin pareja port obj[port:0031:0]: desde el paso 551 (89 pasos)
+  ahora:   sin pareja port obj[port:13F3:0]: desde el paso 462 (89 pasos)
+  ahora:   sin pareja port obj[port:13F4:0]: desde el paso 364 (28 pasos)
+  ahora:   sin pareja port obj[port:13F6:0]: desde el paso 268 (23 pasos)
+  ahora:   sin pareja port obj[port:1770:0]: desde el paso 1063 (509 pasos)
+  ahora:   sin pareja port obj[port:1770:1]: desde el paso 187 (509 pasos)
+  ahora: 1799 pasos; sonidos: 1464 iguales; 248 pedidos en el nativo, 204 en el port
+grabaciones/oraculo\nivel_5_3.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+  antes:   jugador.ctl.yaw: desde el paso 183 (1616 pasos): paso 183 jugador.ctl.yaw: nativo 60162048 port 60227584
+  antes:   jugador.obj.move.x: desde el paso 220 (134 pasos): paso 220 jugador.obj.move.x: nativo 0 port -589824
+  antes:   jugador.obj.move.z: desde el paso 220 (135 pasos): paso 220 jugador.obj.move.z: nativo 0 port -327680
+  antes:   obj(0031).pos.x: desde el paso 268 (70 pasos): paso 268 obj[000D0009].pos.x: nativo 36990976 port 4996131
+  antes:   obj(0031).pos.z: desde el paso 268 (70 pasos): paso 268 obj[000D0009].pos.z: nativo -6066176 port -2708351
+  antes:   obj(13F3).pos.z: desde el paso 179 (73 pasos): paso 179 obj[000B0007].pos.z: nativo -6639616 port -10388352
+  ahora:   jugador.ctl.yaw: desde el paso 146 (1653 pasos): paso 146 jugador.ctl.yaw: nativo 64946176 port 66912256
+  ahora:   jugador.obj.move.x: desde el paso 220 (17 pasos): paso 220 jugador.obj.move.x: nativo 0 port -524288
+  ahora:   jugador.obj.move.z: desde el paso 220 (136 pasos): paso 220 jugador.obj.move.z: nativo 0 port -327680
+  ahora:   obj(0031).pos.x: desde el paso 268 (70 pasos): paso 268 obj[000D0009].pos.x: nativo 36990976 port 5008005
+  ahora:   obj(0031).pos.z: desde el paso 268 (70 pasos): paso 268 obj[000D0009].pos.z: nativo -6066176 port -2849364
+  ahora:   obj(13F3).pos.z: desde el paso 179 (73 pasos): paso 179 obj[000B0007].pos.z: nativo -6639616 port -10396800
+grabaciones/oraculo\nivel_5_4.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 1962007293 port 104486194
+grabaciones/oraculo\nivel_7_1.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 rand.semilla: nativo 1963836353 port 4252610049
+  antes:   g.g_LevelHits: desde el paso 199 (912 pasos): paso 199 g.g_LevelHits: nativo 0 port 1
+  antes:   g.g_LevelHitsTaken: desde el paso 328 (735 pasos): paso 328 g.g_LevelHitsTaken: nativo 1 port 0
+  antes:   g.g_LevelKills: desde el paso 242 (415 pasos): paso 242 g.g_LevelKills: nativo 0 port 1
+  antes:   g.g_LevelMelee: desde el paso 1510 (290 pasos): paso 1510 g.g_LevelMelee: nativo 1 port 0
+  antes:   jugador.ctl.ammo[0]: desde el paso 521 (956 pasos): paso 521 jugador.ctl.ammo[0]: nativo 16 port 8
+  antes:   jugador.ctl.clip[0]: desde el paso 762 (1038 pasos): paso 762 jugador.ctl.clip[0]: nativo 8 port 7
+  antes:   jugador.ctl.knockFrames: desde el paso 328 (420 pasos): paso 328 jugador.ctl.knockFrames: nativo 8 port 0
+  antes:   jugador.ctl.lastHitBy: desde el paso 328 (392 pasos): paso 328 jugador.ctl.lastHitBy: nativo 5108 port -1
+  antes:   jugador.obj.floorY: desde el paso 137 (1521 pasos): paso 137 jugador.obj.floorY: nativo -11272192 port -11337728
+  antes:   jugador.obj.health: desde el paso 328 (736 pasos): paso 328 jugador.obj.health: nativo 7733248 port 8388608
+  antes:   jugador.obj.pos.y: desde el paso 137 (1502 pasos): paso 137 jugador.obj.pos.y: nativo -11272192 port -11337728
+  antes:   jugador.obj.speed: desde el paso 785 (2 pasos): paso 785 jugador.obj.speed: nativo 0 port 2097152
+  antes:   jugador.obj.vel.x: desde el paso 628 (3 pasos): paso 628 jugador.obj.vel.x: nativo 2293760 port 0
+  antes:   jugador.obj.vel.z: desde el paso 160 (43 pasos): paso 160 jugador.obj.vel.z: nativo 0 port 2293760
+  antes:   obj(13F4).pos.x: desde el paso 280 (2 pasos): paso 280 obj[0019000A].pos.x: nativo 315392 port 46156352
+  antes:   obj(13F4).pos.y: desde el paso 280 (2 pasos): paso 280 obj[0019000A].pos.y: nativo -12840960 port -21830560
+  antes:   obj(13F4).pos.z: desde el paso 280 (2 pasos): paso 280 obj[0019000A].pos.z: nativo -838049792 port -869987968
+  antes:   obj(13F6).pos.x: desde el paso 172 (65 pasos): paso 172 obj[000B000A].pos.x: nativo 107675648 port 105054208
+  antes:   obj(13F6).pos.y: desde el paso 172 (65 pasos): paso 172 obj[000B000A].pos.y: nativo -17170432 port -18546688
+  antes:   obj(13F6).pos.z: desde el paso 172 (65 pasos): paso 172 obj[000B000A].pos.z: nativo -898367488 port -899481600
+  antes:   obj(1402).floorY: desde el paso 13 (1758 pasos): paso 13 obj[00090008].floorY: nativo 0 port -10354688
+  antes:   obj(1402).health: desde el paso 199 (822 pasos): paso 199 obj[000A0009].health: nativo 524288 port 360448
+  antes:   obj(1402).instance: desde el paso 1759 (82 pasos): paso 1759 obj[00D10003].instance: nativo 4 port 0
+  antes:   obj(1402).pos.x: desde el paso 17 (1922 pasos): paso 17 obj[00090008].pos.x: nativo -56229888 port -56295424
+  antes:   obj(1402).pos.y: desde el paso 18 (1756 pasos): paso 18 obj[000A0009].pos.y: nativo -10027008 port -10092544
+  antes:   obj(1402).pos.z: desde el paso 15 (1945 pasos): paso 15 obj[00090008].pos.z: nativo -789970944 port -790102016
+  antes:   obj(1402).prevPos.x: desde el paso 18 (1920 pasos): paso 18 obj[00090008].prevPos.x: nativo -56229888 port -56295424
+  antes:   obj(1402).prevPos.y: desde el paso 19 (1754 pasos): paso 19 obj[000A0009].prevPos.y: nativo -10027008 port -10092544
+  antes:   obj(1402).prevPos.z: desde el paso 16 (1943 pasos): paso 16 obj[00090008].prevPos.z: nativo -789970944 port -790102016
+  antes:   obj(1402).rot.y: desde el paso 14 (1950 pasos): paso 14 obj[00090008].rot.y: nativo 65798144 port 81133568
+  antes:   obj(1402).velScale: desde el paso 837 (6 pasos): paso 837 obj[0032000E].velScale: nativo 65536 port 60854
+  antes:   objetos de tipo 0065: desde el paso 262 (86 pasos): paso 262 objetos de tipo 0065: nativo 0 port 1
+  antes:   objetos de tipo 13F4: desde el paso 200 (125 pasos): paso 200 objetos de tipo 13F4: nativo 0 port 1
+  antes:   objetos de tipo 13F6: desde el paso 179 (253 pasos): paso 179 objetos de tipo 13F6: nativo 0 port 1
+  antes:   objetos de tipo 1402: desde el paso 359 (431 pasos): paso 359 objetos de tipo 1402: nativo 2 port 1
+  antes:   sin pareja nativo obj[0033000F]: desde el paso 517 (3 pasos)
+  antes:   sin pareja nativo obj[004E001B]: desde el paso 676 (3 pasos)
+  antes:   sin pareja nativo obj[0070001B]: desde el paso 838 (2 pasos)
+  antes:   sin pareja nativo obj[00800003]: desde el paso 900 (3 pasos)
+  antes:   sin pareja nativo obj[00950003]: desde el paso 1054 (14 pasos)
+  antes:   sin pareja nativo obj[00BB0009]: desde el paso 1370 (8 pasos)
+  antes:   sin pareja nativo obj[00BF000C]: desde el paso 1392 (7 pasos)
+  antes:   sin pareja nativo obj[00C3000F]: desde el paso 1414 (7 pasos)
+  antes:   sin pareja nativo obj[00C70012]: desde el paso 1436 (7 pasos)
+  antes:   sin pareja nativo obj[00CA0014]: desde el paso 1460 (5 pasos)
+  antes:   sin pareja nativo obj[00CD0016]: desde el paso 1482 (5 pasos)
+  antes:   sin pareja nativo obj[00D10003]: desde el paso 1746 (13 pasos)
+  antes:   sin pareja nativo obj[00D20004]: desde el paso 1746 (13 pasos)
+  antes:   sin pareja port obj[port:0065:0]: desde el paso 262 (86 pasos)
+  antes:   sin pareja port obj[port:13F4:0]: desde el paso 200 (57 pasos)
+  antes:   sin pareja port obj[port:13F6:0]: desde el paso 179 (106 pasos)
+  antes:   sin pareja port obj[port:1402:0]: desde el paso 859 (349 pasos)
+  antes:   sin pareja port obj[port:1402:1]: desde el paso 859 (349 pasos)
+  antes:   sin pareja port obj[port:1402:2]: desde el paso 859 (349 pasos)
+  antes: 1799 pasos; sonidos: 1393 iguales; 289 pedidos en el nativo, 284 en el port
+  ahora:   g.g_LevelHits: desde el paso 199 (913 pasos): paso 199 g.g_LevelHits: nativo 0 port 1
+  ahora:   g.g_LevelHitsTaken: desde el paso 328 (861 pasos): paso 328 g.g_LevelHitsTaken: nativo 1 port 0
+  ahora:   g.g_LevelKills: desde el paso 242 (740 pasos): paso 242 g.g_LevelKills: nativo 0 port 1
+  ahora:   g.g_LevelMelee: desde el paso 1160 (464 pasos): paso 1160 g.g_LevelMelee: nativo 0 port 1
+  ahora:   jugador.ctl.ammo[0]: desde el paso 521 (908 pasos): paso 521 jugador.ctl.ammo[0]: nativo 16 port 8
+  ahora:   jugador.ctl.clip[0]: desde el paso 762 (998 pasos): paso 762 jugador.ctl.clip[0]: nativo 8 port 7
+  ahora:   jugador.ctl.knockFrames: desde el paso 328 (434 pasos): paso 328 jugador.ctl.knockFrames: nativo 8 port 0
+  ahora:   jugador.ctl.lastHitBy: desde el paso 328 (518 pasos): paso 328 jugador.ctl.lastHitBy: nativo 5108 port -1
+  ahora:   jugador.obj.floorY: desde el paso 137 (1503 pasos): paso 137 jugador.obj.floorY: nativo -11272192 port -11337728
+  ahora:   jugador.obj.health: desde el paso 328 (862 pasos): paso 328 jugador.obj.health: nativo 7733248 port 8388608
+  ahora:   jugador.obj.pos.y: desde el paso 137 (1498 pasos): paso 137 jugador.obj.pos.y: nativo -11272192 port -11337728
+  ahora:   jugador.obj.speed: desde el paso 785 (3 pasos): paso 785 jugador.obj.speed: nativo 0 port 2097152
+  ahora:   jugador.obj.vel.x: desde el paso 628 (5 pasos): paso 628 jugador.obj.vel.x: nativo 2293760 port 0
+  ahora:   jugador.obj.vel.z: desde el paso 160 (46 pasos): paso 160 jugador.obj.vel.z: nativo 0 port 2293760
+  ahora:   obj(13F4).pos.x: desde el paso 280 (4 pasos): paso 280 obj[0019000A].pos.x: nativo 315392 port 46156352
+  ahora:   obj(13F4).pos.y: desde el paso 280 (4 pasos): paso 280 obj[0019000A].pos.y: nativo -12840960 port -21830560
+  ahora:   obj(13F4).pos.z: desde el paso 280 (4 pasos): paso 280 obj[0019000A].pos.z: nativo -838049792 port -869987968
+  ahora:   obj(13F6).pos.x: desde el paso 172 (75 pasos): paso 172 obj[000B000A].pos.x: nativo 107675648 port 105054208
+  ahora:   obj(13F6).pos.y: desde el paso 172 (75 pasos): paso 172 obj[000B000A].pos.y: nativo -17170432 port -18546688
+  ahora:   obj(13F6).pos.z: desde el paso 172 (75 pasos): paso 172 obj[000B000A].pos.z: nativo -898367488 port -899481600
+  ahora:   obj(1402).floorY: desde el paso 13 (1748 pasos): paso 13 obj[00090008].floorY: nativo 0 port -10354688
+  ahora:   obj(1402).health: desde el paso 199 (898 pasos): paso 199 obj[000A0009].health: nativo 524288 port 360448
+  ahora:   obj(1402).instance: desde el paso 810 (129 pasos): paso 810 obj[0032000E].instance: nativo 2 port 3
+  ahora:   obj(1402).pos.x: desde el paso 17 (1871 pasos): paso 17 obj[00090008].pos.x: nativo -56229888 port -56295424
+  ahora:   obj(1402).pos.y: desde el paso 18 (1746 pasos): paso 18 obj[000A0009].pos.y: nativo -10027008 port -10092544
+  ahora:   obj(1402).pos.z: desde el paso 15 (1893 pasos): paso 15 obj[00090008].pos.z: nativo -789970944 port -790102016
+  ahora:   obj(1402).prevPos.x: desde el paso 18 (1869 pasos): paso 18 obj[00090008].prevPos.x: nativo -56229888 port -56295424
+  ahora:   obj(1402).prevPos.y: desde el paso 19 (1744 pasos): paso 19 obj[000A0009].prevPos.y: nativo -10027008 port -10092544
+  ahora:   obj(1402).prevPos.z: desde el paso 16 (1891 pasos): paso 16 obj[00090008].prevPos.z: nativo -789970944 port -790102016
+  ahora:   obj(1402).rot.y: desde el paso 14 (1899 pasos): paso 14 obj[00090008].rot.y: nativo 65798144 port 81133568
+  ahora:   objetos de tipo 0065: desde el paso 262 (700 pasos): paso 262 objetos de tipo 0065: nativo 0 port 1
+  ahora:   objetos de tipo 13F4: desde el paso 200 (309 pasos): paso 200 objetos de tipo 13F4: nativo 0 port 1
+  ahora:   objetos de tipo 13F6: desde el paso 179 (227 pasos): paso 179 objetos de tipo 13F6: nativo 0 port 1
+  ahora:   objetos de tipo 1402: desde el paso 359 (607 pasos): paso 359 objetos de tipo 1402: nativo 2 port 1
+  ahora:   sin pareja nativo obj[0033000F]: desde el paso 517 (52 pasos)
+  ahora:   sin pareja nativo obj[00460016]: desde el paso 660 (2 pasos)
+  ahora:   sin pareja nativo obj[004E001B]: desde el paso 676 (2 pasos)
+  ahora:   sin pareja nativo obj[0070001B]: desde el paso 839 (1 pasos)
+  ahora:   sin pareja nativo obj[00950003]: desde el paso 1054 (15 pasos)
+  ahora:   sin pareja nativo obj[00BB0009]: desde el paso 1370 (6 pasos)
+  ahora:   sin pareja nativo obj[00BF000C]: desde el paso 1392 (5 pasos)
+  ahora:   sin pareja nativo obj[00C3000F]: desde el paso 1414 (5 pasos)
+  ahora:   sin pareja nativo obj[00C70012]: desde el paso 1436 (4 pasos)
+  ahora:   sin pareja nativo obj[00CA0014]: desde el paso 1458 (4 pasos)
+  ahora:   sin pareja nativo obj[00CD0016]: desde el paso 1480 (5 pasos)
+  ahora:   sin pareja nativo obj[00D10003]: desde el paso 1746 (14 pasos)
+  ahora:   sin pareja nativo obj[00D20004]: desde el paso 1746 (14 pasos)
+  ahora:   sin pareja port obj[port:0065:0]: desde el paso 262 (700 pasos)
+  ahora:   sin pareja port obj[port:13F4:0]: desde el paso 200 (243 pasos)
+  ahora:   sin pareja port obj[port:13F4:1]: desde el paso 987 (3 pasos)
+  ahora:   sin pareja port obj[port:13F6:0]: desde el paso 179 (90 pasos)
+  ahora:   sin pareja port obj[port:1402:0]: desde el paso 859 (475 pasos)
+  ahora:   sin pareja port obj[port:1402:1]: desde el paso 859 (475 pasos)
+  ahora: 1799 pasos; sonidos: 1367 iguales; 289 pedidos en el nativo, 343 en el port
+grabaciones/oraculo\nivel_7_2.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+grabaciones/oraculo\nivel_7_3.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 58176131 port 104486194
+grabaciones/oraculo\nivel_9_2.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+grabaciones/oraculo\nivel_9_4.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 rand.semilla: nativo 1963836353 port 281540652
+  ahora:   jugador.ctl.yaw: desde el paso 25 (1775 pasos): paso 25 jugador.ctl.yaw: nativo 68026368 port 65077248
+grabaciones/oraculo\shell_1_1.nativo: como estaba; primera diferencia: fotograma 4 campo cursor: nativo #E3976723, port #B547831D
+25 grabaciones frente al nativo: 0 iguales, 8 cambian respecto a su .estado
+
+error: process didn't exit successfully: `C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_antes\release\replay.exe oraculo 'C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue'` (exit code: 1)

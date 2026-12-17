@@ -1,0 +1,2 @@
+nativo: pasos hechos; vsync=810 paso=00000190 semilla=3AC1B7C0 pos=0F1E0000,FF650000,BEC90000 salud=00800000; DrawOTag=398 primitivas=163763; spu órdenes=940 voces=24; CD lecturas=39 sectores=1316; lecturas bajas=8853
+C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t7\vd_cohete_7_1\cohete_7_1.traza.txt: 0 pasos con mando aproximado

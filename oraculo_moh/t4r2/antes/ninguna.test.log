@@ -1,0 +1,18 @@
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R2\tools\oraculo)
+    Finished `release` profile [optimized] target(s) in 30.58s
+     Running tests\t4_m04.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision\release\build\oraculo/bd77cffa570f5807\out\t4_m04-bd77cffa570f5807.exe)
+
+running 5 tests
+Ai_FindScenePoint: 872 llamadas comparadas; saltadas {"mira los puntos ocupados": 108}
+test ai_find_scene_point ... ok
+AnimCmd_GetQuadrant: 26 llamadas comparadas; saltadas {"el otro objeto sale de una variable": 4}
+test anim_cmd_get_quadrant ... ok
+AnimCmd_FindScenePoint: 872 llamadas comparadas; saltadas {"mira los puntos ocupados": 108}
+test anim_cmd_find_scene_point ... ok
+AnimCmd_SendMsgSelf: 15 llamadas comparadas; saltadas {"sin su Msg_Send en los vectores": 239}
+test anim_cmd_send_msg_self ... ok
+personaje_al_nacer: 47 llamadas comparadas; saltadas {"no es desde Entity_SpawnPosed": 1183, "no es un soldado ni un perro": 38}
+test personaje_al_nacer ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 68 filtered out; finished in 11.67s
+

@@ -1,0 +1,11 @@
+# inl_ObjFromHandle src/level/inlines.h:167 static firma: p.Obj id:s32
+llamada 1 paso=0
+  desde Script_Run
+  arg id:s32=196610
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=obj[00030002]
+llamada 2 paso=0
+  desde Camera_SetTarget
+  arg id:s32=0
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0

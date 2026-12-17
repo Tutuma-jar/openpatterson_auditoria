@@ -1,0 +1,5 @@
+test proyectil::tests::la_mira_se_acerca_al_objeto_que_tapa_el_blanco ... ok
+test proyectil::tests::t2r2_la_mira_no_ve_el_v2 ... FAILED
+thread 'proyectil::tests::t2r2_la_mira_no_ve_el_v2' (33856) panicked at crates\sim\src\proyectil.rs:3620:9:
+OBJ2_NO_AIM (v2.c:570): la mira no debe acercarse al V2; en z = 1500 la bala va por x = 4
+test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 122 filtered out; finished in 0.00s

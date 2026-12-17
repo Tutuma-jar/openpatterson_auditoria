@@ -1,0 +1,31 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R\tools\oraculo)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R\crates\net)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R\crates\app)
+    Finished `release` profile [optimized] target(s) in 2m 54s
+     Running tests\t4_m04.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision\release\build\oraculo/bd77cffa570f5807\out\t4_m04-bd77cffa570f5807.exe)
+
+running 4 tests
+nivel_3_2: obj(1402).pos.z Some((3, "paso 3 obj[000C000B].pos.z: nativo -369557504 port -369360896"))
+test soldado_avanza_con_la_matriz_del_paso_anterior ... ok
+nivel_1_1: obj(1402).rot.y Some((168, "paso 168 obj[00080007].rot.y: nativo 203292672 port -59506688"))
+test soldado_con_la_matriz_de_antes_de_colocarlo ... ok
+nivel_3_2: obj(1402).rot.y Some((1, "paso 1 obj[00040003].rot.y: nativo -122617856 port 121634816"))
+
+thread 'soldado_da_su_primer_paso_en_el_origen' (27684) panicked at tools\oraculo\tests\t4_m04.rs:1956:5:
+nivel_3_2: Some((1, "paso 1 obj[00040003].rot.y: nativo -122617856 port 121634816"))
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test soldado_da_su_primer_paso_en_el_origen ... FAILED
+Obj_AngleTo: 254 llamadas comparadas; saltadas {}
+test obj_angle_to ... ok
+
+failures:
+
+failures:
+    soldado_da_su_primer_paso_en_el_origen
+
+test result: FAILED. 3 passed; 1 failed; 0 ignored; 0 measured; 66 filtered out; finished in 3.81s
+
+error: test failed, to rerun pass `-p oraculo --test t4_m04`

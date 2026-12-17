@@ -1,0 +1,19 @@
+# inl_DotSV src/level/inlines.h:119 static firma: s32 a:p b:p
+llamada 1 paso=39
+  desde Coll_RayTris
+  arg a:p=ram:8013C69C
+  arg b:p=scratch:1F800030
+  *a[0..32]=2B DF 8A 85 88 11 00 00 9A 9A C3 DA A9 44 00 00 D0 E0 AD 85 1E 15 00 00 47 BD 8B FF C6 92 00 00
+  *b[0..32]=F3 FF D2 FF 06 00 96 00 24 DA 13 80 2A A9 13 80 16 00 00 00 88 ED 54 01 90 ED 54 01 FF 7F 00 00
+  gte rot=608,0,16691,0,-123,-1,-9979,416,293 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=385
+  despues gte rot=-8405,-31350,4488,0,-123,-1,-9979,416,293 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+llamada 2 paso=39
+  desde Coll_RayTris
+  arg a:p=ram:8013C69C
+  arg b:p=scratch:1F800030
+  *a[0..32]=2B DF 8A 85 88 11 00 00 9A 9A C3 DA A9 44 00 00 D0 E0 AD 85 1E 15 00 00 47 BD 8B FF C6 92 00 00
+  *b[0..32]=0D 00 30 00 F9 FF 96 00 24 DA 13 80 2A A9 13 80 16 00 00 00 88 ED 54 01 90 ED 54 01 FF 7F 00 00
+  gte rot=388,0,4488,0,-123,-1,-9979,416,-119 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=-402
+  despues gte rot=-8405,-31350,4488,0,-123,-1,-9979,416,-119 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400

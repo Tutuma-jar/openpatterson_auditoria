@@ -1,0 +1,20 @@
+    Finished `release` profile [optimized] target(s) in 0.83s
+     Running tests\t2_m02.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_antes\release\build\oraculo/71e0a35edd88d530\out\t2_m02-71e0a35edd88d530.exe)
+
+running 1 test
+
+thread 'mira_del_jugador' (34800) panicked at tools\oraculo\tests\t2_m02.rs:2701:13:
+assertion `left == right` failed: 1_3 Player_UpdateAim llamada 572 paso 572: ctl->aim (ojo Vec3Fx { x: Fx(86349262), y: Fx(74514432), z: Fx(393910326) }, blanco [1484, 1154, 6284], 3 candidatos)
+  left: [96403456, 75497472, 410451968]
+ right: [96468992, 75497472, 410517504]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test mira_del_jugador ... FAILED
+
+failures:
+
+failures:
+    mira_del_jugador
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 70 filtered out; finished in 1.98s
+
+error: test failed, to rerun pass `-p oraculo --test t2_m02`

@@ -1,0 +1,30 @@
+   Compiling assets v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\assets)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\game)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\app)
+    Finished `release` profile [optimized] target(s) in 43.94s
+     Running tests\t6_carga.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision_wt\release\build\oraculo/f02b3946fd943f93\out\t6_carga-f02b3946fd943f93.exe)
+
+running 1 test
+test obj_set_bounds_from_box ... Obj_SetBoundsFromBox: 0 llamadas comparadas en 2 grabaciones; saltadas {"BoxProp_Create (la caja de la entidad)": 1}
+  1_3 llamada 1 (paso 10): boundRadius: port 63.0, nativo 62.0
+  1_3 llamada 2 (paso 10): boundRadius: port 189.0, nativo 188.0
+  5_1 llamada 1 (paso 0): boundRadius: port 85.0, nativo 84.0
+  5_1 llamada 2 (paso 0): boundRadius: port 85.0, nativo 84.0
+  5_1 llamada 3 (paso 1062): boundRadius: port 85.0, nativo 84.0
+  5_1 llamada 4 (paso 1062): boundRadius: port 85.0, nativo 84.0
+
+thread 'obj_set_bounds_from_box' (18656) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+Obj_SetBoundsFromBox: 6 llamadas distintas del nativo; la primera: 1_3 llamada 1 (paso 10): boundRadius: port 63.0, nativo 62.0
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    obj_set_bounds_from_box
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 16 filtered out; finished in 0.04s
+
+error: test failed, to rerun pass `-p oraculo --test t6_carga`

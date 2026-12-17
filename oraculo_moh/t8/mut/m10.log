@@ -1,0 +1,25 @@
+
+running 1 test
+test la_camara_de_la_muerte_agachado ... FAILED
+
+failures:
+
+---- la_camara_de_la_muerte_agachado stdout ----
+
+thread 'la_camara_de_la_muerte_agachado' (8856) panicked at crates\game\tests\disco.rs:1985:5:
+assertion `left == right` failed
+  left: [[0, -5242880, 0], [0, -15597568, 13107200], [13107200, -15728640, 0]]
+ right: [[0, -15728640, 0], [0, -15597568, 13107200], [13107200, -15728640, 0]]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    la_camara_de_la_muerte_agachado
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 26 filtered out; finished in 0.24s
+
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\crates\game)
+    Finished `release` profile [optimized] target(s) in 18.22s
+     Running tests\disco.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t8w\release\build\game/5853e8b66720ffe8\out\disco-5853e8b66720ffe8.exe)
+error: test failed, to rerun pass `-p game --test disco`

@@ -1,0 +1,14 @@
+# SaveLayers src/level/main_loop.c:628 static firma: v
+llamada 1 paso=16
+  desde ShowMain
+  gte rot=24630,-6,-134,4,15390,-152,44,82,8193 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g.g_TextCount: 3 -> 2
+  mem g_PauseTextsSaved (ram:8009A61C): 0 -> 1
+  mem g_PauseSavedTexts (ram:8009CD10): 0 -> 2147733400
+  mem g_PauseSavedTexts+0x4 (ram:8009CD14): 0 -> 4587530
+  mem g_PauseSavedTexts+0x8 (ram:8009CD18): 0 -> 19683438
+  mem g_PauseSavedTexts+0xC (ram:8009CD1C): 0 -> 24
+  mem g_PauseSavedTexts+0x10 (ram:8009CD20): 0 -> 24
+  mem g_PauseSavedTexts+0x18 (ram:8009CD28): 0 -> 1
+  mem g_PauseSavedTexts+0x1C (ram:8009CD2C): 0 -> 33818634
+  mem g_PauseSavedCount (ram:8009D310): 0 -> 3

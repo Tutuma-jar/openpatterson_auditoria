@@ -1,0 +1,19 @@
+# Handle_MarkForDelete src/level/objects.c:2148 firma: v h:p
+llamada 1 paso=1
+  desde Obj_Delete
+  arg h:p=ram:800EC9B0
+  *h[0..32]=04 00 05 00 A0 CE 0E 80 65 00 00 00 00 82 0A 47 11 02 04 00 01 00 00 00 00 00 00 00 6C CC 16 80
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,421,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g_ObjectDeleteFlags+0x10 (ram:8009DE88): 0 -> 1
+llamada 2 paso=1
+  desde Obj_Delete
+  arg h:p=ram:800ECEA0
+  *h[0..32]=03 00 04 00 E0 93 16 80 65 00 00 00 00 82 0A 47 11 02 04 00 01 00 00 00 00 00 00 00 64 CC 16 80
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,421,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g_ObjectDeleteFlags+0xC (ram:8009DE84): 0 -> 1
+llamada 3 paso=16
+  desde Obj_Delete
+  arg h:p=ram:800EC530
+  *h[0..32]=05 00 06 00 E0 93 16 80 32 00 00 00 00 00 0A 00 03 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  gte rot=3548,0,2046,0,4096,0,-2046,0,3548 tras=-11863,-715,13404 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g_ObjectDeleteFlags+0x14 (ram:8009DE8C): 0 -> 1

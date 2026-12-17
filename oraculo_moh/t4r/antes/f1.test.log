@@ -1,0 +1,41 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R\tools\oraculo)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R\crates\net)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R\crates\app)
+    Finished `release` profile [optimized] target(s) in 3m 05s
+     Running tests\t4_m04.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision\release\build\oraculo/bd77cffa570f5807\out\t4_m04-bd77cffa570f5807.exe)
+
+running 4 tests
+nivel_3_2: obj(1402).pos.z Some((3, "paso 3 obj[000C000B].pos.z: nativo -369557504 port -369164288"))
+test soldado_avanza_con_la_matriz_del_paso_anterior ... ok
+nivel_1_1: obj(1402).rot.y Some((168, "paso 168 obj[00080007].rot.y: nativo 203292672 port -59506688"))
+test soldado_con_la_matriz_de_antes_de_colocarlo ... ok
+nivel_3_2: obj(1402).rot.y Some((3, "paso 3 obj[000C000B].rot.y: nativo 63373312 port 38207488"))
+test soldado_da_su_primer_paso_en_el_origen ... ok
+Obj_AngleTo: 192 llamadas comparadas; saltadas {}
+  1_3 llamada 2 (paso 376): vuelve: port 1717, nativo Some(1718)
+  1_3 llamada 4 (paso 497): vuelve: port 1881, nativo Some(1883)
+  1_3 llamada 10 (paso 841): vuelve: port 1984, nativo Some(1983)
+  1_3 llamada 13 (paso 1026): vuelve: port -61, nativo Some(-62)
+  1_3 llamada 17 (paso 1291): vuelve: port -53, nativo Some(-55)
+  3_4 llamada 1 (paso 2): vuelve: port -859, nativo Some(-860)
+  3_4 llamada 3 (paso 4): vuelve: port -918, nativo Some(-919)
+  3_4 llamada 4 (paso 5): vuelve: port -937, nativo Some(-939)
+  3_4 llamada 5 (paso 6): vuelve: port -948, nativo Some(-949)
+  3_4 llamada 8 (paso 9): vuelve: port -913, nativo Some(-914)
+
+thread 'obj_angle_to' (21472) panicked at tools\oraculo\tests\t4_m04.rs:468:9:
+Obj_AngleTo: 62 llamadas distintas del nativo; la primera: 1_3 llamada 2 (paso 376): vuelve: port 1717, nativo Some(1718)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test obj_angle_to ... FAILED
+
+failures:
+
+failures:
+    obj_angle_to
+
+test result: FAILED. 3 passed; 1 failed; 0 ignored; 0 measured; 66 filtered out; finished in 4.63s
+
+error: test failed, to rerun pass `-p oraculo --test t4_m04`

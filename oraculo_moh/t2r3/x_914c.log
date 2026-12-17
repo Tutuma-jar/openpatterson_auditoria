@@ -1,0 +1,144 @@
+    Finished `release` profile [optimized] target(s) in 0.39s
+     Running tests\t2_m02.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_antes\release\build\oraculo/71e0a35edd88d530\out\t2_m02-71e0a35edd88d530.exe)
+
+running 1 test
+T2R3 DISTINTA 1_3 Player_UpdateAim llamada 572 paso 572: aim [1471, 1152, 6263] nativo [1472, 1152, 6264] marca 0 esperada 0
+T2R3 DISTINTA 1_3 Player_UpdateAim llamada 612 paso 612: aim [2338, 1275, 6726] nativo [2337, 1275, 6726] marca 0 esperada 0
+T2R3 DISTINTA 1_3 Player_UpdateAim llamada 613 paso 613: aim [2345, 1282, 6733] nativo [2344, 1282, 6733] marca 0 esperada 0
+T2R3 DISTINTA 1_3 Player_UpdateAim llamada 614 paso 614: aim [2354, 1289, 6760] nativo [2353, 1289, 6759] marca 0 esperada 0
+T2R3 DISTINTA 1_3 Player_UpdateAim llamada 617 paso 617: aim [2407, 1320, 6848] nativo [2406, 1320, 6847] marca 0 esperada 0
+T2R3 DISTINTA 1_3 Player_UpdateAim llamada 688 paso 688: aim [2081, 1344, 6762] nativo [2080, 1344, 6761] marca 0 esperada 0
+T2R3 DISTINTA 1_3 Player_UpdateAim llamada 689 paso 689: aim [2063, 1342, 6771] nativo [2063, 1342, 6770] marca 0 esperada 0
+T2R3 DISTINTA 1_3 Player_UpdateAim llamada 690 paso 690: aim [2066, 1343, 6773] nativo [2065, 1343, 6772] marca 0 esperada 0
+T2R3 DISTINTA 1_3 Player_UpdateAim llamada 753 paso 753: aim [2465, 1367, 6956] nativo [2464, 1366, 6955] marca 0 esperada 0
+T2R3 DISTINTA 1_3 Player_UpdateAim llamada 754 paso 754: aim [2434, 1365, 6939] nativo [2432, 1365, 6938] marca 0 esperada 0
+T2R3 DISTINTA 1_3 Player_UpdateAim llamada 755 paso 755: aim [2399, 1363, 6930] nativo [2398, 1363, 6929] marca 0 esperada 0
+T2R3 DISTINTA 1_3 Player_UpdateAim llamada 756 paso 756: aim [2360, 1362, 6932] nativo [2359, 1362, 6931] marca 0 esperada 0
+T2R3 DISTINTA 1_3 Player_UpdateAim llamada 757 paso 757: aim [2313, 1360, 6932] nativo [2312, 1360, 6931] marca 0 esperada 0
+T2R3 DISTINTA 1_3 Player_UpdateAim llamada 758 paso 758: aim [2285, 1358, 6902] nativo [2284, 1358, 6901] marca 0 esperada 0
+T2R3 DISTINTA 1_3 Player_UpdateAim llamada 887 paso 887: aim [2477, 1393, 6979] nativo [2476, 1393, 6978] marca 0 esperada 0
+T2R3 DISTINTA 1_3 Player_UpdateAim llamada 888 paso 888: aim [2446, 1391, 6955] nativo [2445, 1391, 6954] marca 0 esperada 0
+T2R3 DISTINTA 1_3 Player_UpdateAim llamada 889 paso 889: aim [2414, 1390, 6942] nativo [2412, 1390, 6941] marca 0 esperada 0
+T2R3 DISTINTA 1_3 Player_UpdateAim llamada 891 paso 891: aim [2374, 1388, 6954] nativo [2373, 1388, 6953] marca 0 esperada 0
+T2R3 DISTINTA 1_3 Player_UpdateAim llamada 892 paso 892: aim [2333, 1387, 6956] nativo [2332, 1387, 6955] marca 0 esperada 0
+T2R3 DISTINTA 1_3 Player_UpdateAim llamada 1211 paso 1211: aim [2424, 1499, 6972] nativo [2423, 1499, 6972] marca 0 esperada 0
+T2R3 DISTINTA 1_3 Player_UpdateAim llamada 1212 paso 1212: aim [2424, 1499, 6972] nativo [2423, 1499, 6972] marca 0 esperada 0
+T2R3 DISTINTA 1_3 Player_UpdateAim llamada 1339 paso 1339: aim [2492, 1521, 7038] nativo [2491, 1521, 7038] marca 0 esperada 0
+T2R3 DISTINTA 1_3 Player_UpdateAim llamada 1340 paso 1340: aim [2492, 1521, 7038] nativo [2491, 1521, 7038] marca 0 esperada 0
+T2R3 DISTINTA 4_3 Player_UpdateAim llamada 262 paso 262: aim [-2712, -128, 2339] nativo [-2711, -128, 2339] marca 1 esperada 1
+T2R3 DISTINTA 4_3 Player_UpdateAim llamada 263 paso 263: aim [-2717, -130, 2322] nativo [-2716, -130, 2322] marca 1 esperada 1
+T2R3 DISTINTA 4_3 Player_UpdateAim llamada 264 paso 264: aim [-2719, -131, 2314] nativo [-2718, -131, 2314] marca 1 esperada 1
+T2R3 DISTINTA 4_3 Player_UpdateAim llamada 265 paso 265: aim [-2727, -132, 2285] nativo [-2726, -132, 2285] marca 1 esperada 1
+T2R3 DISTINTA 4_3 Player_UpdateAim llamada 272 paso 272: aim [-2727, -145, 2283] nativo [-2726, -145, 2283] marca 1 esperada 1
+T2R3 DISTINTA 4_3 Player_UpdateAim llamada 273 paso 273: aim [-2700, -146, 2393] nativo [-2699, -146, 2393] marca 1 esperada 1
+T2R3 DISTINTA 4_3 Player_UpdateAim llamada 278 paso 278: aim [-2718, -146, 2313] nativo [-2717, -146, 2313] marca 1 esperada 1
+T2R3 DISTINTA 4_3 Player_UpdateAim llamada 315 paso 315: aim [-2625, -152, 2274] nativo [-2624, -152, 2274] marca 1 esperada 1
+T2R3 DISTINTA 4_3 Player_UpdateAim llamada 316 paso 316: aim [-2625, -152, 2274] nativo [-2624, -152, 2274] marca 1 esperada 1
+T2R3 DISTINTA 4_3 Player_UpdateAim llamada 319 paso 319: aim [-2625, -152, 2274] nativo [-2624, -152, 2274] marca 1 esperada 1
+T2R3 DISTINTA 4_3 Player_UpdateAim llamada 320 paso 320: aim [-2625, -152, 2274] nativo [-2624, -152, 2274] marca 1 esperada 1
+T2R3 DISTINTA 4_3 Player_UpdateAim llamada 351 paso 351: aim [-2741, -144, 2168] nativo [-2740, -144, 2168] marca 1 esperada 1
+T2R3 DISTINTA 4_3 Player_UpdateAim llamada 352 paso 352: aim [-2742, -143, 2226] nativo [-2741, -143, 2226] marca 1 esperada 1
+T2R3 DISTINTA 4_3 Player_UpdateAim llamada 383 paso 383: aim [-2742, -150, 2221] nativo [-2741, -150, 2221] marca 1 esperada 1
+T2R3 DISTINTA 4_3 Player_UpdateAim llamada 384 paso 384: aim [-2737, -135, 2161] nativo [-2736, -135, 2161] marca 1 esperada 1
+T2R3 DISTINTA 4_3 Player_UpdateAim llamada 575 paso 575: aim [-1799, -183, 2212] nativo [-1797, -183, 2212] marca 1 esperada 1
+T2R3 DISTINTA 4_3 Player_UpdateAim llamada 576 paso 576: aim [-1799, -183, 2212] nativo [-1798, -183, 2212] marca 1 esperada 1
+T2R3 DISTINTA 4_3 Player_UpdateAim llamada 607 paso 607: aim [-2000, -170, 2213] nativo [-1999, -170, 2213] marca 1 esperada 1
+T2R3 DISTINTA 4_3 Player_UpdateAim llamada 608 paso 608: aim [-2031, -168, 2213] nativo [-2030, -168, 2213] marca 1 esperada 1
+T2R3 DISTINTA 4_3 Player_UpdateAim llamada 1184 paso 1295: aim [-2762, -151, 2212] nativo [-2761, -151, 2212] marca 0 esperada 0
+T2R3 DISTINTA 4_3 Player_UpdateAim llamada 1187 paso 1298: aim [-2746, -157, 2158] nativo [-2745, -157, 2158] marca 0 esperada 0
+T2R3 DISTINTA 4_3 Player_UpdateAim llamada 1188 paso 1299: aim [-2747, -159, 2158] nativo [-2746, -159, 2158] marca 0 esperada 0
+T2R3 DISTINTA 4_3 Player_UpdateAim llamada 1189 paso 1300: aim [-2755, -160, 2158] nativo [-2754, -160, 2158] marca 0 esperada 0
+T2R3 DISTINTA 4_3 Player_UpdateAim llamada 1190 paso 1301: aim [-2768, -162, 2159] nativo [-2767, -162, 2159] marca 0 esperada 0
+T2R3 DISTINTA 4_3 Player_UpdateAim llamada 1191 paso 1302: aim [-2782, -164, 2159] nativo [-2781, -164, 2159] marca 0 esperada 0
+T2R3 DISTINTA 4_3 Player_UpdateAim llamada 1192 paso 1303: aim [-2797, -165, 2161] nativo [-2796, -165, 2161] marca 0 esperada 0
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 146 paso 146: aim [1541, -161, -200] nativo [1542, -160, -200] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 147 paso 147: aim [1540, -161, -75] nativo [1541, -161, -75] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 148 paso 148: aim [1525, -161, -17] nativo [1526, -161, -17] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 427 paso 427: aim [1596, -156, -124] nativo [1597, -156, -124] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 428 paso 428: aim [1589, -157, -152] nativo [1590, -157, -152] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 455 paso 455: aim [1581, -157, -151] nativo [1582, -157, -151] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 456 paso 456: aim [1602, -156, -61] nativo [1603, -156, -61] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 483 paso 483: aim [1583, -157, -143] nativo [1584, -157, -144] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 484 paso 484: aim [1584, -157, -144] nativo [1585, -157, -144] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 511 paso 511: aim [1595, -157, -103] nativo [1596, -156, -103] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 512 paso 512: aim [1595, -157, -103] nativo [1596, -156, -103] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 572 paso 572: aim [1595, -152, -98] nativo [1596, -152, -98] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 573 paso 573: aim [1596, -152, -97] nativo [1597, -152, -97] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 574 paso 574: aim [1595, -152, -97] nativo [1596, -152, -97] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 575 paso 575: aim [1595, -151, -96] nativo [1596, -151, -96] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 576 paso 576: aim [1595, -151, -96] nativo [1596, -151, -96] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 577 paso 577: aim [1595, -151, -96] nativo [1596, -151, -96] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 578 paso 578: aim [1595, -151, -96] nativo [1596, -151, -96] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 579 paso 579: aim [1595, -151, -96] nativo [1596, -151, -96] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 580 paso 580: aim [1595, -151, -96] nativo [1596, -151, -96] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 581 paso 581: aim [1595, -151, -96] nativo [1596, -151, -96] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 582 paso 582: aim [1595, -151, -96] nativo [1596, -151, -96] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 583 paso 583: aim [1595, -151, -96] nativo [1596, -151, -96] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 584 paso 584: aim [1595, -151, -96] nativo [1596, -151, -96] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 585 paso 585: aim [1595, -151, -96] nativo [1596, -151, -96] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 586 paso 586: aim [1595, -151, -96] nativo [1596, -151, -96] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 587 paso 587: aim [1595, -151, -96] nativo [1596, -151, -96] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 588 paso 588: aim [1595, -151, -96] nativo [1596, -151, -96] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 589 paso 589: aim [1595, -151, -96] nativo [1596, -151, -96] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 590 paso 590: aim [1595, -151, -96] nativo [1596, -151, -96] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 591 paso 591: aim [1595, -151, -96] nativo [1596, -151, -96] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 592 paso 592: aim [1595, -151, -96] nativo [1596, -151, -96] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 593 paso 593: aim [1595, -151, -96] nativo [1596, -151, -96] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 594 paso 594: aim [1595, -151, -96] nativo [1596, -151, -96] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 595 paso 595: aim [1595, -151, -96] nativo [1596, -151, -96] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 596 paso 596: aim [1590, -132, -96] nativo [1591, -132, -96] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 597 paso 597: aim [1598, -161, -96] nativo [1599, -161, -96] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 601 paso 601: aim [1595, -150, -94] nativo [1596, -150, -94] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 602 paso 602: aim [1596, -149, -93] nativo [1597, -149, -93] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 603 paso 603: aim [1596, -149, -93] nativo [1597, -149, -93] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 604 paso 604: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 605 paso 605: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 606 paso 606: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 607 paso 607: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 608 paso 608: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 609 paso 609: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 610 paso 610: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 611 paso 611: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 612 paso 612: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 613 paso 613: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 614 paso 614: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 615 paso 615: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 616 paso 616: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 617 paso 617: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 618 paso 618: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 619 paso 619: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 620 paso 620: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 621 paso 621: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 622 paso 622: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 623 paso 623: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 624 paso 624: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 625 paso 625: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 626 paso 626: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 627 paso 627: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 628 paso 628: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 629 paso 629: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 630 paso 630: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 631 paso 631: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 632 paso 632: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 633 paso 633: aim [1596, -149, -92] nativo [1597, -148, -92] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 634 paso 634: aim [1595, -151, -100] nativo [1596, -151, -100] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 635 paso 635: aim [1593, -153, -108] nativo [1594, -153, -108] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 636 paso 636: aim [1590, -155, -121] nativo [1591, -155, -121] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 766 paso 766: aim [1476, -152, 41] nativo [1477, -152, 41] marca 1 esperada 1
+T2R3 DISTINTA 5_3 Player_UpdateAim llamada 873 paso 873: aim [1460, -156, -36] nativo [1461, -156, -36] marca 1 esperada 1
+T2R3 DISTINTA 9_2 Player_UpdateAim llamada 296 paso 296: aim [12649, -443, -17650] nativo [12649, -443, -17649] marca 1 esperada 1
+Player_UpdateAim: 12984 llamadas iguales (0 acercan el blanco, 0 marcan; 41918 objetos mirados: 22569 con caja, 2298 jugadores)
+
+thread 'mira_del_jugador' (15712) panicked at tools\oraculo\tests\t2_m02.rs:2737:5:
+assertion failed: acercan > 0
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test mira_del_jugador ... FAILED
+
+failures:
+
+failures:
+    mira_del_jugador
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 70 filtered out; finished in 4.92s
+
+error: test failed, to rerun pass `-p oraculo --test t2_m02`

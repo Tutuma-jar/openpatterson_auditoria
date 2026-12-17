@@ -1,0 +1,11 @@
+[package]
+name = "fija"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+sim = { path = "../../../openpatterson_rust/crates/sim" }
+game = { path = "../../../openpatterson_rust/crates/game" }
+disc = { path = "../../../openpatterson_rust/crates/disc" }
+
+[workspace]

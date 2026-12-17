@@ -1,0 +1,6 @@
+Sound_ToListener
+Sound_DistVolume
+Sound_CalcVolume
+Sound_FindFreeVoice
+Sound_StartVoice
+Sound_Play

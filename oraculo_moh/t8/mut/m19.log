@@ -1,0 +1,38 @@
+
+running 2 tests
+test sky_fill_gradient ... FAILED
+test sky_fill_gradient_alt ... FAILED
+
+failures:
+
+---- sky_fill_gradient stdout ----
+
+thread 'sky_fill_gradient' (22048) panicked at tools\oraculo\tests\t8_m07.rs:671:17:
+assertion `left == right` failed: apuntar_1_1 paso 1 búfer 1: banda 5 0xb8
+  left: 1445388
+ right: 1642510
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- sky_fill_gradient_alt stdout ----
+
+thread 'sky_fill_gradient_alt' (35068) panicked at tools\oraculo\tests\t8_m07.rs:747:17:
+assertion `left == right` failed: nivel_2_3 paso 1 búfer 1: banda 5 0xb8
+  left: 920073
+ right: 1051402
+
+
+failures:
+    sky_fill_gradient
+    sky_fill_gradient_alt
+
+test result: FAILED. 0 passed; 2 failed; 0 ignored; 0 measured; 11 filtered out; finished in 0.03s
+
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\crates\game)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\crates\net)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\crates\app)
+    Finished `release` profile [optimized] target(s) in 20.86s
+     Running tests\t8_m07.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t8w\release\build\oraculo/0663fef4808a7a37\out\t8_m07-0663fef4808a7a37.exe)
+error: test failed, to rerun pass `-p oraculo --test t8_m07`

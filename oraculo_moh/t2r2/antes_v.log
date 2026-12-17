@@ -1,0 +1,20 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T2R_antes\crates\sim)
+   Compiling platform v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T2R_antes\crates\platform)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T2R_antes\crates\game)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T2R_antes\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T2R_antes\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T2R_antes\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T2R_antes\crates\app)
+    Finished `release` profile [optimized] target(s) in 57.80s
+     Running tests\t2_m02.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_antes\release\build\oraculo/71e0a35edd88d530\out\t2_m02-71e0a35edd88d530.exe)
+
+running 3 tests
+Obj_TraceLine: 123 llamadas iguales (3 cortan)
+test obj_trace_line ... ok
+Obj_Hurt: 328 llamadas iguales (268 al jugador, 20 mueren, 0 invulnerables)
+test obj_hurt ... ok
+Obj_TraceSphere: 1140 llamadas iguales (107 cortan)
+test obj_trace_sphere ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 67 filtered out; finished in 1.73s
+

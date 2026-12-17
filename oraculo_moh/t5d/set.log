@@ -1,0 +1,9 @@
+    Finished `release` profile [optimized] target(s) in 3.94s
+     Running tests\t5_m03.rs (target\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 1 test
+test enemy_set_attachments ... Enemy_SetAttachments: 25554 llamadas comparadas (0 sin el azar del tono); saltadas {}
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 26 filtered out; finished in 76.88s
+

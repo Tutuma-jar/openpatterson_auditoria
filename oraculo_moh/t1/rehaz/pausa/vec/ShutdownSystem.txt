@@ -1,0 +1,5 @@
+# ShutdownSystem src/level/main_loop.c:75 firma: v
+llamada 1 paso=270
+  desde Level_Exit
+  gte rot=24610,5,-1005,-2,15390,-81,333,42,8186 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g.g_VSyncTicks: 34 -> 36

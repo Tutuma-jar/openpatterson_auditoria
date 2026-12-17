@@ -1,0 +1,10 @@
+   Compiling nativo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\tools\nativo)
+    Finished `release` profile [optimized + debuginfo] target(s) in 32.50s
+    Finished `release` profile [optimized] target(s) in 0.15s
+nativo: pasos hechos; vsync=3610 paso=00000708 semilla=ABB4927E pos=F6BC1268,00B00000,00861C00 salud=00800000; DrawOTag=1798 primitivas=1306944; spu órdenes=2174 voces=3; CD lecturas=49 sectores=1532; lecturas bajas=39639
+C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t2\v_2_1\nivel_2_1.traza.txt: 0 pasos con mando aproximado
+nativo: pasos hechos; vsync=3610 paso=00000708 semilla=93CDE2C5 pos=D4DBE025,01A90000,3F34BC4C salud=006E0000; DrawOTag=1798 primitivas=983100; spu órdenes=4053 voces=183; CD lecturas=52 sectores=1550; lecturas bajas=39789
+C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t2\v_1_1\nivel_1_1.traza.txt: 0 pasos con mando aproximado
+nativo: pasos hechos; vsync=3611 paso=00000708 semilla=119D6D59 pos=FCFAA870,00910000,F129A84C salud=006C0000; DrawOTag=1798 primitivas=745747; spu órdenes=4732 voces=245; CD lecturas=63 sectores=1754; lecturas bajas=41503
+C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t2\v_5_1\nivel_5_1.traza.txt: 0 pasos con mando aproximado
+HECHO

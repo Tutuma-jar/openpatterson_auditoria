@@ -1,0 +1,7 @@
+ crates/sim/src/enemigo.rs | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+rumbo+1 101
+ crates/sim/src/enemigo.rs | 1 +
+ 1 file changed, 1 insertion(+)
+rafaga 101
+FIN

@@ -1,0 +1,430 @@
+[0] \SLUS_009.74;1: 0x2A000 bytes en 0x80010000
+[0] 3 punteros a función corregidos en [(8002D4F8, 800361E0), (80037D90, 80039D90)]
+[0] printf: Custom heap initialization called (addr=0x800D17E8, size=1226768d.
+[0] printf: Returning from InitHeap()...
+[6] cargando LEVEL.BIN
+[6] printf: 
+File \LEVEL.BIN;1
+[6] printf: Pos 109 Size 591120
+[6] 116 punteros a función corregidos en [(80090DE4, 800CA2A0)]
+[7] printf: Custom heap initialization called (addr=0x800D17E8, size=1226768d.
+[7] printf: Returning from InitHeap()...
+[11] printf: Entering main()...20
+[11] printf: 
+PARAMETER DATA READ
+-------------------
+[11] printf: MODE:   0
+[11] printf: MISSION:4
+[11] printf: LEVEL:  3
+[11] printf: MUSIC:  4
+[11] printf: SOUND:  168
+[11] printf: STEREO: 1
+[11] printf: DIFF:   1
+[11] printf: LIFE:   5
+[11] printf: GAME:   1
+[11] printf: PERFECT: 0
+[11] printf: Using ANALOG2 for Player 1
+[11] printf:  Y Axis normal
+[11] printf: Using ANALOG2 for Player 2
+[11] printf:  Y Axis normal
+[11] printf: 
+
+==================
+[11] printf: Initialize Display
+[11] printf:  InitGeom
+[12] printf: InitLevel()...
+[12] printf: 
+File \DATA\MSN4\LVL3\4_30.TAF;1
+[12] printf: Pos 70626 Size 842968
+[12] printf: 
+File \DATA\MSN4\LVL3\4_3.BSD;1
+[12] printf: Pos 70325 Size 614976
+[12] lectura baja en 0x000000FC (eip 0x00487839)
+[12] printf: 
+File \DATA\MSN4\LVL3\TSP0\4_3_C1.TSP;1
+[12] printf: Pos 74465 Size 55496
+[12] printf: 
+File \DATA\MSN4\LVL3\TSP0\4_3_C2.TSP;1
+[12] printf: Pos 74493 Size 76318
+[12] printf: 
+File \DATA\MSN4\LVL3\TSP0\4_3_C3.TSP;1
+[12] printf: Pos 74531 Size 56388
+[12] printf: 
+File \DATA\MSN4\LVL3\TSP0\4_3_C4.TSP;1
+[12] printf: Pos 74559 Size 91132
+[12] printf: 
+File \DATA\MSN4\LVL3\TSP0\4_3_C5.TSP;1
+[12] printf: Pos 74604 Size 71990
+[12] printf: 
+File \DATA\MSN4\LVL3\TSP0\4_3_C6.TSP;1
+[12] printf: Pos 74640 Size 78160
+[12] printf: 
+File \DATA\MSN4\LVL3\TSP0\4_3_C7.TSP;1
+[12] printf: Pos 74679 Size 83738
+[12] printf: 
+File \DATA\MSN4\LVL3\TSP0\4_3_C8.TSP;1
+[12] printf: Pos 74720 Size 53012
+[12] printf: 
+File \DATA\MSN4\LVL3\TSP0\4_3_C9.TSP;1
+[12] printf: Pos 74746 Size 58152
+[12] escritura baja en 0x00000004 (eip 0x00487231)
+[12] escritura baja en 0x00000008 (eip 0x00487245)
+[12] escritura baja en 0x0000000C (eip 0x00487259)
+[12] escritura baja en 0x0000001C (eip 0x0048726E)
+[12] escritura baja en 0x0000001E (eip 0x00487284)
+[12] escritura baja en 0x00000034 (eip 0x00487299)
+[12] escritura baja en 0x00000030 (eip 0x004872AD)
+[12] escritura baja en 0x00000038 (eip 0x004872C1)
+[12] escritura baja en 0x00000010 (eip 0x004872D5)
+[12] escritura baja en 0x00000014 (eip 0x004872E9)
+[12] escritura baja en 0x00000040 (eip 0x004872FE)
+[12] escritura baja en 0x00000042 (eip 0x00487314)
+[12] escritura baja en 0x00000044 (eip 0x0048732A)
+[12] escritura baja en 0x00000018 (eip 0x00487338)
+[12] escritura baja en 0x0000003C (eip 0x00487206)
+[12] lectura baja en 0x00000004 (eip 0x00460DAC)
+[12] lectura baja en 0x0000000C (eip 0x00460E08)
+[12] escritura baja en 0x00000008 (eip 0x00460DB8)
+[12] lectura baja en 0x00000014 (eip 0x00460E14)
+[12] escritura baja en 0x00000010 (eip 0x00460DCF)
+[12] lectura baja en 0x00000030 (eip 0x00460DF1)
+[12] escritura baja en 0x00000034 (eip 0x00460DF5)
+[12] lectura baja en 0x00000034 (eip 0x00460DFF)
+[12] escritura baja en 0x00000038 (eip 0x00460D93)
+[12] lectura baja en 0x00000004 (eip 0x00460DAC)
+[12] lectura baja en 0x0000000C (eip 0x00460E08)
+[12] escritura baja en 0x00000008 (eip 0x00460DB8)
+[12] lectura baja en 0x00000014 (eip 0x00460E14)
+[12] escritura baja en 0x00000010 (eip 0x00460DCF)
+[12] lectura baja en 0x00000030 (eip 0x00460DF1)
+[12] escritura baja en 0x00000034 (eip 0x00460DF5)
+[12] lectura baja en 0x00000034 (eip 0x00460DFF)
+[12] escritura baja en 0x00000038 (eip 0x00460D93)
+[12] printf: Switched to DIGITAL mode!
+[12] printf: InitNewLife()...
+[12] printf: Turning off all sounds including looping ones...
+[14] printf: WARNING: Scene File Has No Moon - Moon disabled!
+[14] printf: Found \DATA\MSN4\LVL3\TSP0\4_3_C1.TSP;1 in the FileList
+[14] printf: Found \DATA\MSN4\LVL3\TSP0\4_3_C2.TSP;1 in the FileList
+[14] printf: Found \DATA\MSN4\LVL3\TSP0\4_3_C3.TSP;1 in the FileList
+[14] printf: Found \DATA\MSN4\LVL3\TSP0\4_3_C4.TSP;1 in the FileList
+[14] printf: 
+File \DATA\MSN4\LVL3\M4_3.VB;1
+[14] printf: Pos 71450 Size 3085312
+[14] spu: voz 0 on 0x01010 tono 0x0800
+[14] lectura baja en 0x000000FC (eip 0x00487839)
+[14] printf: Failed Issuing Analog Switch on controller 1
+[14] printf: Failed Issuing Analog Switch on controller 2
+[14] escritura baja en 0x00000000 (eip 0x0045EDE6)
+[14] lectura baja en 0x00000018 (eip 0x00461A7F)
+[14] lectura baja en 0x0000001C (eip 0x00461A87)
+[14] lectura baja en 0x0000001E (eip 0x00461AD0)
+[14] lectura baja en 0x00000040 (eip 0x00461B01)
+[14] lectura baja en 0x00000042 (eip 0x00461B09)
+[14] lectura baja en 0x00000044 (eip 0x00461B11)
+[14] escritura baja en 0x00000020 (eip 0x0046197F)
+[14] escritura baja en 0x00000024 (eip 0x0046198D)
+[14] escritura baja en 0x00000028 (eip 0x0046199B)
+[14] lectura baja en 0x00000020 (eip 0x0046199F)
+[14] lectura baja en 0x00000034 (eip 0x004619A3)
+[14] lectura baja en 0x00000024 (eip 0x004619C5)
+[14] lectura baja en 0x00000034 (eip 0x004619C9)
+[14] lectura baja en 0x00000028 (eip 0x004619E8)
+[14] lectura baja en 0x00000034 (eip 0x004619EC)
+[14] lectura baja en 0x00000034 (eip 0x00461A0B)
+[14] lectura baja en 0x00000020 (eip 0x00461A10)
+[14] lectura baja en 0x00000034 (eip 0x00461A2C)
+[14] lectura baja en 0x00000024 (eip 0x00461A31)
+[14] lectura baja en 0x00000034 (eip 0x00461A4D)
+[14] lectura baja en 0x00000028 (eip 0x00461A52)
+[14] printf: Switched to ANALOG mode!
+[15] spu: voz 1 on 0x2F480 tono 0x04AC
+[15] escritura baja en 0x00000000 (eip 0x0045EDE6)
+[15] lectura baja en 0x00000018 (eip 0x00461A7F)
+[15] lectura baja en 0x0000001C (eip 0x00461A87)
+[15] lectura baja en 0x0000001E (eip 0x00461AD0)
+[15] lectura baja en 0x00000040 (eip 0x00461B01)
+[15] lectura baja en 0x00000042 (eip 0x00461B09)
+[15] lectura baja en 0x00000044 (eip 0x00461B11)
+[139] spu: voz 1 on 0x39750 tono 0x0800
+[203] spu: voz 1 on 0x27A90 tono 0x03B3
+[203] spu: voz 2 on 0x39750 tono 0x0800
+[221] spu: voz 2 on 0x27A90 tono 0x0478
+[239] spu: voz 3 on 0x27A90 tono 0x043E
+[257] spu: voz 1 on 0x27A90 tono 0x0402
+[267] spu: voz 2 on 0x39750 tono 0x0800
+[275] spu: voz 3 on 0x27A90 tono 0x03F5
+[331] spu: voz 1 on 0x39750 tono 0x0800
+[395] spu: voz 1 on 0x39750 tono 0x0800
+[423] spu: voz 1 on 0x47EE0 tono 0x0743
+[429] spu: voz 2 on 0x13B10 tono 0x0712
+[459] spu: voz 2 on 0x39750 tono 0x0800
+[557] spu: voz 1 on 0x6F2D0 tono 0x03DF
+[575] spu: voz 2 on 0x47EE0 tono 0x06FA
+[575] spu: voz 3 on 0x39750 tono 0x0800
+[579] spu: voz 4 on 0x26AE0 tono 0x0A5E
+[597] spu: voz 3 on 0x27A90 tono 0x0358
+[603] spu: voz 4 on 0x27A90 tono 0x0430
+[605] spu: voz 5 on 0x27A90 tono 0x081B
+[605] spu: voz 6 on 0x4C730 tono 0x0400
+[615] spu: voz 1 on 0x27A90 tono 0x0473
+[625] spu: voz 5 on 0x27A90 tono 0x05C0
+[629] spu: voz 7 on 0x27A90 tono 0x086B
+[633] spu: voz 8 on 0x27A90 tono 0x0403
+[651] spu: voz 1 on 0x39750 tono 0x0800
+[663] spu: voz 1 on 0x47EE0 tono 0x09E8
+[667] spu: voz 3 on 0x26AE0 tono 0x0534
+[691] spu: voz 2 on 0x27A90 tono 0x055F
+[693] spu: voz 4 on 0x47EE0 tono 0x07CA
+[695] spu: voz 5 on 0x12A20 tono 0x0B28
+[697] spu: voz 6 on 0x27A90 tono 0x0683
+[715] spu: voz 3 on 0x39750 tono 0x0800
+[719] spu: voz 2 on 0x4C730 tono 0x0800
+[727] spu: voz 3 on 0x689E0 tono 0x045A
+[751] spu: voz 1 on 0x47EE0 tono 0x06A4
+[755] spu: voz 2 on 0x33EC0 tono 0x0406
+[755] spu: voz 5 on 0x25A90 tono 0x062E
+[769] spu: voz 6 on 0x47EE0 tono 0x07F6
+[773] spu: voz 7 on 0x25A90 tono 0x06A0
+[779] spu: voz 2 on 0x39750 tono 0x0800
+[815] spu: voz 2 on 0x27A90 tono 0x074D
+[835] spu: voz 2 on 0x27A90 tono 0x0501
+[843] spu: voz 3 on 0x39750 tono 0x0800
+[849] spu: voz 4 on 0x47EE0 tono 0x07E7
+[849] spu: voz 5 on 0x118A0 tono 0x074F
+[855] spu: voz 3 on 0x27A90 tono 0x0681
+[865] spu: voz 1 on 0x4EFE0 tono 0x0609
+[867] spu: voz 2 on 0x27A90 tono 0x08A0
+[867] spu: voz 6 on 0x4E970 tono 0x0771
+[869] spu: voz 7 on 0x4E970 tono 0x06DB
+[877] spu: voz 3 on 0x7DF30 tono 0x044E
+[885] spu: voz 1 on 0x27A90 tono 0x03BA
+[889] spu: voz 2 on 0x27A90 tono 0x0486
+[903] spu: voz 5 on 0x27A90 tono 0x0387
+[907] spu: voz 6 on 0x39750 tono 0x0800
+[909] spu: voz 7 on 0x27A90 tono 0x0353
+[921] spu: voz 2 on 0x27A90 tono 0x0475
+[935] spu: voz 1 on 0x27A90 tono 0x0346
+[939] spu: voz 3 on 0x27A90 tono 0x0421
+[943] spu: voz 4 on 0x27A90 tono 0x0373
+[953] spu: voz 2 on 0x27A90 tono 0x0380
+[971] spu: voz 5 on 0x27A90 tono 0x03D4
+[971] spu: voz 6 on 0x39750 tono 0x0800
+[985] spu: voz 1 on 0x47EE0 tono 0x07E9
+[985] spu: voz 3 on 0x0CDB0 tono 0x0AF9
+[989] spu: voz 4 on 0x27A90 tono 0x03AE
+[1005] spu: voz 2 on 0x47EE0 tono 0x0646
+[1007] spu: voz 5 on 0x27A90 tono 0x0495
+[1009] spu: voz 6 on 0x26AE0 tono 0x07D6
+[1025] spu: voz 3 on 0x27A90 tono 0x0426
+[1035] spu: voz 4 on 0x39750 tono 0x0800
+[1037] spu: voz 6 on 0x4C730 tono 0x0400
+[1043] spu: voz 5 on 0x27A90 tono 0x039A
+[1099] spu: voz 1 on 0x39750 tono 0x0800
+[1117] spu: voz 1 on 0x47EE0 tono 0x064D
+[1121] spu: voz 2 on 0x47EE0 tono 0x0870
+[1121] spu: voz 3 on 0x26AE0 tono 0x06D3
+[1121] spu: voz 4 on 0x0B010 tono 0x0446
+[1141] spu: voz 5 on 0x27A90 tono 0x05C9
+[1149] spu: voz 3 on 0x4C730 tono 0x0400
+[1157] spu: voz 6 on 0x47EE0 tono 0x0926
+[1157] spu: voz 7 on 0x4EFE0 tono 0x09CD
+[1159] spu: voz 8 on 0x4E970 tono 0x0802
+[1161] spu: voz 9 on 0x4E970 tono 0x072E
+[1163] spu: voz 10 on 0x39750 tono 0x0800
+[1163] spu: voz 11 on 0x331B0 tono 0x03F2
+[1163] spu: voz 12 on 0x25A90 tono 0x07A9
+[1219] spu: voz 2 on 0x27A90 tono 0x0453
+[1227] spu: voz 3 on 0x39750 tono 0x0800
+[1233] spu: voz 1 on 0x47EE0 tono 0x084C
+[1237] spu: voz 3 on 0x47EE0 tono 0x07B4
+[1237] spu: voz 4 on 0x27A90 tono 0x0367
+[1239] spu: voz 5 on 0x26AE0 tono 0x06C5
+[1247] spu: voz 6 on 0x0B010 tono 0x06BC
+[1255] spu: voz 2 on 0x27A90 tono 0x033F
+[1257] spu: voz 7 on 0x47EE0 tono 0x07C1
+[1257] spu: voz 8 on 0x0E850 tono 0x0685
+[1265] spu: voz 5 on 0x4C730 tono 0x0400
+[1273] spu: voz 9 on 0x27A90 tono 0x038A
+[1273] spu: voz 10 on 0x157B0 tono 0x06C7
+[1273] spu: voz 11 on 0x157B0 tono 0x077C
+[1273] spu: voz 12 on 0x157B0 tono 0x07AA
+[1275] spu: voz 13 on 0x26AE0 tono 0x0417
+[1277] spu: voz 4 on 0x25A90 tono 0x0ADD
+[1279] spu: voz 14 on 0x25A90 tono 0x09BB
+[1281] spu: voz 15 on 0x26AE0 tono 0x0B8B
+[1283] spu: voz 16 on 0x25A90 tono 0x0902
+[1285] spu: voz 17 on 0x33EC0 tono 0x043E
+[1285] spu: voz 18 on 0x26AE0 tono 0x07C1
+[1287] spu: voz 19 on 0x25A90 tono 0x070D
+[1289] spu: voz 20 on 0x27A90 tono 0x043E
+[1289] spu: voz 21 on 0x25A90 tono 0x0894
+[1291] spu: voz 22 on 0x39750 tono 0x0800
+[1347] spu: voz 1 on 0x47EE0 tono 0x060C
+[1353] spu: voz 2 on 0x33EC0 tono 0x0430
+[1353] spu: voz 3 on 0x26AE0 tono 0x0755
+[1355] spu: voz 4 on 0x39750 tono 0x0800
+[1361] spu: voz 5 on 0x47EE0 tono 0x078F
+[1367] spu: voz 4 on 0x33EC0 tono 0x03D0
+[1367] spu: voz 6 on 0x26AE0 tono 0x042A
+[1371] spu: voz 7 on 0x47EE0 tono 0x06FC
+[1371] spu: voz 8 on 0x27A90 tono 0x056E
+[1381] spu: voz 2 on 0x34770 tono 0x034F
+[1381] spu: voz 3 on 0x0E850 tono 0x04CF
+[1391] spu: voz 9 on 0x27A90 tono 0x0751
+[1391] spu: voz 11 on 0x27A90 tono 0x068B
+[1393] spu: voz 4 on 0x47EE0 tono 0x077A
+[1393] spu: voz 12 on 0x0E850 tono 0x0463
+[1441] spu: voz 2 on 0x47EE0 tono 0x068A
+[1451] spu: voz 3 on 0x12A20 tono 0x04EC
+[1455] spu: voz 6 on 0x47EE0 tono 0x079E
+[1457] spu: voz 5 on 0x30210 tono 0x0400
+[1465] spu: voz 8 on 0x12A20 tono 0x0592
+[1481] spu: voz 1 on 0x47EE0 tono 0x0786
+[1489] spu: voz 3 on 0x0E850 tono 0x0AC8
+[1493] spu: voz 4 on 0x27A90 tono 0x0566
+[1507] spu: voz 7 on 0x4C730 tono 0x0800
+[1521] spu: voz 3 on 0x47EE0 tono 0x07BA
+[1529] spu: voz 4 on 0x13B10 tono 0x0670
+[1551] spu: voz 2 on 0x47EE0 tono 0x0613
+[1559] spu: voz 4 on 0x118A0 tono 0x04EB
+[1583] spu: voz 1 on 0x4C730 tono 0x0400
+[1589] printf: InitNewLife()...
+[1589] printf: Turning off all sounds including looping ones...
+[1591] printf: WARNING: Scene File Has No Moon - Moon disabled!
+[1591] printf: Found \DATA\MSN4\LVL3\TSP0\4_3_C1.TSP;1 in the FileList
+[1591] printf: Found \DATA\MSN4\LVL3\TSP0\4_3_C2.TSP;1 in the FileList
+[1591] printf: Found \DATA\MSN4\LVL3\TSP0\4_3_C3.TSP;1 in the FileList
+[1591] printf: Found \DATA\MSN4\LVL3\TSP0\4_3_C4.TSP;1 in the FileList
+[1591] spu: voz 0 on 0x01010 tono 0x0800
+[1592] spu: voz 1 on 0x2F480 tono 0x042C
+[1692] spu: voz 1 on 0x27A90 tono 0x0391
+[1712] spu: voz 2 on 0x27A90 tono 0x04AA
+[1740] spu: voz 1 on 0x27A90 tono 0x04B9
+[1774] spu: voz 1 on 0x39750 tono 0x0800
+[1792] spu: voz 1 on 0x47EE0 tono 0x07F5
+[1794] spu: voz 2 on 0x0E850 tono 0x04BE
+[1824] spu: voz 3 on 0x4C730 tono 0x0800
+[1838] spu: voz 4 on 0x39750 tono 0x0800
+[1902] spu: voz 1 on 0x39750 tono 0x0800
+[1938] spu: voz 1 on 0x47EE0 tono 0x083C
+[1940] spu: voz 2 on 0x0E850 tono 0x0996
+[1966] spu: voz 3 on 0x39750 tono 0x0800
+[1970] spu: voz 4 on 0x4C730 tono 0x0800
+[2084] spu: voz 1 on 0x47EE0 tono 0x09F1
+[2086] spu: voz 2 on 0x13B10 tono 0x076B
+[2116] spu: voz 2 on 0x4C730 tono 0x0800
+[2134] spu: voz 3 on 0x39750 tono 0x0800
+[2234] spu: voz 1 on 0x39750 tono 0x0800
+[2298] spu: voz 1 on 0x39750 tono 0x0800
+[2316] spu: voz 1 on 0x27A90 tono 0x052C
+[2334] spu: voz 2 on 0x27A90 tono 0x055A
+[2392] spu: voz 1 on 0x27A90 tono 0x043B
+[2410] spu: voz 2 on 0x27A90 tono 0x03C8
+[2428] spu: voz 1 on 0x27A90 tono 0x0461
+[2446] spu: voz 2 on 0x27A90 tono 0x0341
+[2464] spu: voz 1 on 0x27A90 tono 0x0339
+[2592] spu: voz 1 on 0x6DE50 tono 0x044E
+[2600] spu: voz 2 on 0x27A90 tono 0x047A
+[2606] spu: voz 3 on 0x27A90 tono 0x0406
+[2618] spu: voz 4 on 0x27A90 tono 0x0481
+[2624] spu: voz 5 on 0x67590 tono 0x03F4
+[2626] spu: voz 6 on 0x4C730 tono 0x0400
+[2626] spu: voz 7 on 0x27A90 tono 0x04EC
+[2640] spu: voz 2 on 0x27A90 tono 0x039A
+[2644] spu: voz 1 on 0x27A90 tono 0x0552
+[2646] spu: voz 3 on 0x27A90 tono 0x050B
+[2650] spu: voz 4 on 0x27A90 tono 0x065D
+[2658] spu: voz 7 on 0x27A90 tono 0x03A7
+[2660] spu: voz 8 on 0x27A90 tono 0x05DB
+[2662] spu: voz 9 on 0x27A90 tono 0x04CC
+[2676] spu: voz 1 on 0x27A90 tono 0x03E1
+[2678] spu: voz 2 on 0x27A90 tono 0x04C2
+[2680] spu: voz 3 on 0x27A90 tono 0x0659
+[2694] spu: voz 4 on 0x27A90 tono 0x0473
+[2696] spu: voz 5 on 0x27A90 tono 0x05AE
+[2698] spu: voz 6 on 0x27A90 tono 0x053B
+[2712] spu: voz 1 on 0x27A90 tono 0x042C
+[2716] spu: voz 2 on 0x27A90 tono 0x061B
+[2734] spu: voz 3 on 0x27A90 tono 0x04D6
+[2752] spu: voz 1 on 0x27A90 tono 0x05D4
+[2754] spu: voz 2 on 0x47EE0 tono 0x093B
+[2758] spu: voz 4 on 0x25A90 tono 0x06C9
+[2768] spu: voz 3 on 0x6DE50 tono 0x0445
+[2770] spu: voz 5 on 0x27A90 tono 0x04E3
+[2784] spu: voz 1 on 0x39CB0 tono 0x0946
+[2786] spu: voz 4 on 0x4C730 tono 0x0800
+[2820] spu: voz 1 on 0x47EE0 tono 0x0754
+[2824] spu: voz 3 on 0x26AE0 tono 0x062A
+[2848] spu: voz 2 on 0x47EE0 tono 0x08D3
+[2850] spu: voz 4 on 0x0E850 tono 0x0BD2
+[2852] spu: voz 3 on 0x4C730 tono 0x0800
+[2862] spu: voz 5 on 0x39CB0 tono 0x0696
+[2918] spu: voz 3 on 0x27A90 tono 0x048D
+[2936] spu: voz 1 on 0x27A90 tono 0x04AD
+[2940] spu: voz 2 on 0x39CB0 tono 0x078C
+[2954] spu: voz 3 on 0x27A90 tono 0x036A
+[2970] spu: voz 1 on 0x47EE0 tono 0x0935
+[2972] spu: voz 2 on 0x27A90 tono 0x0396
+[2974] spu: voz 4 on 0x331B0 tono 0x03F3
+[2974] spu: voz 5 on 0x26AE0 tono 0x06C9
+[2990] spu: voz 6 on 0x27A90 tono 0x046B
+[2994] spu: voz 3 on 0x39750 tono 0x0800
+[3002] spu: voz 5 on 0x4C730 tono 0x0800
+[3008] spu: voz 3 on 0x27A90 tono 0x03E5
+[3010] spu: voz 2 on 0x3E570 tono 0x0856
+[3010] spu: voz 4 on 0x39CB0 tono 0x093A
+[3026] spu: voz 2 on 0x27A90 tono 0x0425
+[3038] spu: voz 4 on 0x7BFF0 tono 0x07DD
+[3044] spu: voz 3 on 0x27A90 tono 0x0420
+[3048] spu: voz 5 on 0x39170 tono 0x082D
+[3048] spu: voz 6 on 0x52AA0 tono 0x03FF
+[3050] spu: voz 1 on 0x52AA0 tono 0x03FF
+[3054] spu: voz 7 on 0x27A90 tono 0x0890
+[3058] spu: voz 5 on 0x47EE0 tono 0x09D6
+[3060] spu: voz 2 on 0x30210 tono 0x0472
+[3060] spu: voz 8 on 0x12A20 tono 0x081F
+[3062] spu: voz 4 on 0x27A90 tono 0x03B1
+[3080] spu: voz 3 on 0x27A90 tono 0x035C
+[3126] spu: voz 1 on 0x4F8C0 tono 0x0785
+[3128] spu: voz 2 on 0x118A0 tono 0x054D
+[3170] spu: voz 2 on 0x4F8C0 tono 0x074F
+[3172] spu: voz 3 on 0x0E850 tono 0x0AE1
+[3214] spu: voz 1 on 0x47EE0 tono 0x0967
+[3214] spu: voz 3 on 0x39750 tono 0x0800
+[3216] spu: voz 4 on 0x2A340 tono 0x09F3
+[3216] spu: voz 5 on 0x12A20 tono 0x055E
+[3220] spu: voz 6 on 0x47EE0 tono 0x0964
+[3224] spu: voz 3 on 0x25A90 tono 0x0602
+[3234] spu: voz 7 on 0x47EE0 tono 0x0913
+[3240] spu: voz 2 on 0x0CDB0 tono 0x053F
+[3252] spu: voz 4 on 0x4C730 tono 0x0800
+[3278] spu: voz 3 on 0x39750 tono 0x0800
+[3346] spu: voz 1 on 0x72330 tono 0x045E
+[3366] spu: voz 2 on 0x39750 tono 0x0800
+[3370] spu: voz 3 on 0x47EE0 tono 0x08D9
+[3374] spu: voz 4 on 0x25A90 tono 0x0B09
+[3402] spu: voz 1 on 0x4C730 tono 0x0800
+[3420] spu: voz 2 on 0x47EE0 tono 0x0762
+[3422] spu: voz 1 on 0x10510 tono 0x0BA7
+[3436] spu: voz 4 on 0x27A90 tono 0x0469
+[3442] spu: voz 1 on 0x4EFE0 tono 0x08D4
+[3446] spu: voz 5 on 0x4E970 tono 0x098A
+[3454] spu: voz 1 on 0x4EFE0 tono 0x07A1
+[3458] spu: voz 3 on 0x4E970 tono 0x0608
+[3460] spu: voz 5 on 0x4EFE0 tono 0x0658
+[3466] spu: voz 1 on 0x39750 tono 0x0800
+[3468] spu: voz 4 on 0x27A90 tono 0x04B0
+[3484] spu: voz 1 on 0x27A90 tono 0x03F7
+[3486] spu: voz 3 on 0x27A90 tono 0x0398
+[3502] spu: voz 4 on 0x27A90 tono 0x0446
+[3504] spu: voz 5 on 0x27A90 tono 0x03D7
+[3520] spu: voz 1 on 0x27A90 tono 0x037F
+[3538] spu: voz 2 on 0x27A90 tono 0x0400
+[3556] spu: voz 3 on 0x27A90 tono 0x037C
+[3560] spu: voz 1 on 0x47EE0 tono 0x08A4
+[3566] spu: voz 4 on 0x0E850 tono 0x0A5D
+[3574] spu: voz 2 on 0x27A90 tono 0x04A6
+[3592] spu: voz 5 on 0x27A90 tono 0x04BA
+[3604] spu: voz 2 on 0x6DE50 tono 0x03FF
+[3609] nativo: pasos hechos; vsync=3609 paso=00000708 semilla=2DBA519E pos=F231208A,001D0000,0BB91B91 salud=00300000; DrawOTag=1797 primitivas=1371310; spu órdenes=5065 voces=276; CD lecturas=62 sectores=1738; lecturas bajas=42016

@@ -1,0 +1,18 @@
+    Finished `release` profile [optimized] target(s) in 0.65s
+     Running tests\t3_m01.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_antes\release\build\oraculo/a5a48f2fa1468781\out\t3_m01-a5a48f2fa1468781.exe)
+
+running 5 tests
+inl_DistXZ: 1051 llamadas comparadas
+test inl_dist_xz ... ok
+inl_DistVec: 1071 llamadas comparadas
+test inl_dist_vec ... ok
+inl_ToSV: 24 llamadas comparadas
+test inl_to_sv ... ok
+player_on_damage: 28 con la esfera a 400
+Player_OnDamage: 400 llamadas comparadas
+test player_on_damage ... ok
+PlayerScale: 1320 llamadas comparadas
+test player_scale ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.56s
+

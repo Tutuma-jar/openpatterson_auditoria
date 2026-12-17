@@ -1,0 +1,15 @@
+m0_base_t5 0
+a1_primero 101
+a2_oye_al_reves 0
+a3_sin_foto 0
+a4_alcance_de_b 0
+a5_alcance_cuarto 0
+j1_temblor_mas1 101
+j1b_temblor_mas1_fire 0
+h1_grande_como_botiquin 101
+d1_causante_mas1 101
+d2_pieza_no_golpe_con_dano 0
+g1_perro_solo_si_herido 0
+g2_sin_herido_por 101
+g3_culatazo_volumen 0
+FIN

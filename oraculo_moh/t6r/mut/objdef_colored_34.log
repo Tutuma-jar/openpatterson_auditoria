@@ -1,0 +1,34 @@
+   Compiling assets v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\assets)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\game)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\app)
+    Finished `release` profile [optimized] target(s) in 28.32s
+     Running tests\t6_carga.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision_wt\release\build\oraculo/f02b3946fd943f93\out\t6_carga-f02b3946fd943f93.exe)
+
+running 1 test
+test obj_def_relocate ... ObjDef_Relocate: 1002 llamadas comparadas en 28 grabaciones; saltadas {}
+  1_2 llamada 9 (paso 0): trisColored: nativo 0x801E9424
+  2_2 llamada 9 (paso 0): trisColored: nativo 0x801DC2EC
+  2_3 llamada 11 (paso 0): trisColored: nativo 0x801E7468
+  2_4 llamada 11 (paso 0): trisColored: nativo 0x801EAC90
+  3_1 llamada 9 (paso 0): trisColored: nativo 0x801E045C
+  3_2 llamada 11 (paso 0): trisColored: nativo 0x801E9A98
+  3_3 llamada 11 (paso 0): trisColored: nativo 0x801E5004
+  3_4 llamada 11 (paso 0): trisColored: nativo 0x801E9528
+  5_1 llamada 9 (paso 0): trisColored: nativo 0x801E7FC8
+  5_3 llamada 9 (paso 0): trisColored: nativo 0x801E9270
+
+thread 'obj_def_relocate' (4208) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+ObjDef_Relocate: 16 llamadas distintas del nativo; la primera: 1_2 llamada 9 (paso 0): trisColored: nativo 0x801E9424
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    obj_def_relocate
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 16 filtered out; finished in 1.58s
+
+error: test failed, to rerun pass `-p oraculo --test t6_carga`

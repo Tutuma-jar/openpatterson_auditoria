@@ -1,0 +1,167 @@
+archivo,linea,directiva,funcion,id_funcion,modulo_dueno
+src/level/ai_sight.c,116,#ifndef LEVEL2P,(fuera de función),,
+src/level/ai_sight.c,126,#if !defined(LEVEL2P) && !defined(PORTABLE),(fuera de función),,
+src/level/ai_sight.c,201,#ifndef LEVEL2P,(fuera de función),,
+src/level/ai_sight.c,206,#if !defined(LEVEL2P) && !defined(PORTABLE),(fuera de función),,
+src/level/ai_sight.c,237,#ifndef LEVEL2P,Ai_InSightsOf,src/level/ai_sight.c:212,M03
+src/level/anim.c,766,#ifndef LEVEL2P,Ai_FindScenePoint,src/level/anim.c:742,M04
+src/level/anim.c,802,#ifndef LEVEL2P,(fuera de función),,
+src/level/anim_cmd.c,1397,#ifdef LEVEL2P,AnimCmd_GetScenePoint,src/level/anim_cmd.c:1320,M04
+src/level/anim_cmd.c,1425,#ifndef LEVEL2P,AnimCmd_GetScenePoint,src/level/anim_cmd.c:1320,M04
+src/level/anim_cmd.c,1772,#ifndef LEVEL2P,(fuera de función),,
+src/level/anim_cmd.c,1827,#ifdef LEVEL2P,(fuera de función),,
+src/level/anim_cmd.c,1951,#ifndef LEVEL2P,Obj_GetVar,src/level/anim_cmd.c:1904,M04
+src/level/anim_cmd.c,1983,#ifndef LEVEL2P,Obj_GetVar,src/level/anim_cmd.c:1904,M04
+src/level/anim_cmd.c,2109,#ifdef LEVEL2P,(fuera de función),,
+src/level/builtin.c,11,#ifdef LEVEL2P,Level_InitHud,src/level/builtin.c:9,M01
+src/level/builtin.c,45,#ifdef LEVEL2P,(fuera de función),,
+src/level/builtin.c,60,#ifndef LEVEL2P,(fuera de función),,
+src/level/builtin.c,103,#ifdef LEVEL2P,Ladder_Create,src/level/builtin.c:78,M01
+src/level/builtin.c,115,#ifndef LEVEL2P,(fuera de función),,
+src/level/builtin.c,196,#ifndef LEVEL2P,(fuera de función),,
+src/level/camera.c,81,#ifdef LEVEL2P,(fuera de función),,
+src/level/camera.c,180,#ifndef LEVEL2P,Camera_Update,src/level/camera.c:163,M07
+src/level/camera.c,186,#ifdef LEVEL2P,Camera_Update,src/level/camera.c:163,M07
+src/level/camera.c,231,#ifndef LEVEL2P,(fuera de función),,
+src/level/camera.c,270,#ifndef LEVEL2P,Camera_Init,src/level/camera.c:251,M07
+src/level/camera.c,295,#ifndef LEVEL2P,Camera_Init,src/level/camera.c:251,M07
+src/level/camera.c,346,#ifdef LEVEL2P,Camera_Create,src/level/camera.c:308,M07
+src/level/camera.c,383,#ifdef LEVEL2P,Camera_UpdateLookAt,src/level/camera.c:368,M07
+src/level/camera.c,524,#ifdef LEVEL2P,Camera_Follow,src/level/camera.c:494,M07
+src/level/camera.c,799,#ifdef LEVEL2P,(fuera de función),,
+src/level/cd.c,585,#ifndef LEVEL2P,(fuera de función),,
+src/level/cd.c,622,#ifndef LEVEL2P,CdLoadFileBestFit,src/level/cd.c:602,NA
+src/level/cd.c,648,#ifndef LEVEL2P,CdLoadFileBestFit,src/level/cd.c:602,NA
+src/level/cd.c,672,#ifndef LEVEL2P,CdLoadFileBestFit,src/level/cd.c:602,NA
+src/level/cd.c,717,#ifndef LEVEL2P,(fuera de función),,
+src/level/cd.c,798,#ifndef LEVEL2P,(fuera de función),,
+src/level/collide.c,4,#ifndef LEVEL2P,(fuera de función),,
+src/level/control.c,54,#ifdef LEVEL2P,(fuera de función),,
+src/level/control.c,181,#ifdef LEVEL2P,(fuera de función),,
+src/level/control.c,512,#ifdef LEVEL2P,(fuera de función),,
+src/level/debris.c,223,#ifdef LEVEL2P,(fuera de función),,
+src/level/debris.c,236,#ifndef LEVEL2P,Debris_Create,src/level/debris.c:233,M06
+src/level/debris.c,268,#ifndef LEVEL2P,Debris_Create,src/level/debris.c:233,M06
+src/level/debris.c,361,#ifdef LEVEL2P,Debris_Create,src/level/debris.c:233,M06
+src/level/enemy_attach.c,4,#ifndef LEVEL2P,(fuera de función),,
+src/level/enemy_attach.c,8,#ifdef LEVEL2P,(fuera de función),,
+src/level/enemy_attach.c,42,#ifndef LEVEL2P,(fuera de función),,
+src/level/enemy_attach.c,172,#ifndef LEVEL2P,(fuera de función),,
+src/level/enemy_attach.c,535,#ifndef LEVEL2P,(fuera de función),,
+src/level/event.c,24,#ifdef LEVEL2P,(fuera de función),,
+src/level/event.c,51,#ifndef LEVEL2P,(fuera de función),,
+src/level/event.c,61,#ifndef LEVEL2P,(fuera de función),,
+src/level/event.c,396,#ifndef LEVEL2P,(fuera de función),,
+src/level/explosion.c,221,#ifndef LEVEL2P,Explosion_Update,src/level/explosion.c:199,M06
+src/level/explosion.c,238,#ifndef LEVEL2P,Explosion_Update,src/level/explosion.c:199,M06
+src/level/explosion.c,269,#ifdef LEVEL2P,Explosion_Update,src/level/explosion.c:199,M06
+src/level/explosion.c,487,#ifndef LEVEL2P,Explosion_Create,src/level/explosion.c:351,M06
+src/level/explosion.c,518,#ifdef LEVEL2P,Explosion_Create,src/level/explosion.c:351,M06
+src/level/fade.c,61,#ifndef LEVEL2P,ScreenFade_Draw,src/level/fade.c:57,M06
+src/level/fade.c,113,#ifdef LEVEL2P,ScreenFade_Create,src/level/fade.c:88,M06
+src/level/fade.c,126,#ifndef LEVEL2P,ScreenFade_Create,src/level/fade.c:88,M06
+src/level/fade.c,276,#ifndef LEVEL2P,(fuera de función),,
+src/level/level.h,983,#ifdef LEVEL2P,(fuera de función),,
+src/level/level.h,2029,#ifndef LEVEL2P,(fuera de función),,
+src/level/level.h,2090,#ifndef LEVEL2P,(fuera de función),,
+src/level/level.h,2567,#ifndef LEVEL2P,(fuera de función),,
+src/level/level.h,2868,#ifndef LEVEL2P,(fuera de función),,
+src/level/load_scene.c,50,#ifdef LEVEL2P,(fuera de función),,
+src/level/load_scene.c,219,#ifdef LEVEL2P,FreeLevelData,src/level/load_scene.c:194,M05
+src/level/load_scene.c,224,#ifndef LEVEL2P,FreeLevelData,src/level/load_scene.c:194,M05
+src/level/load_scene.c,430,#ifndef LEVEL2P,(fuera de función),,
+src/level/load_scene.c,447,#ifdef LEVEL2P,(fuera de función),,
+src/level/load_scene.c,509,#ifdef LEVEL2P,(fuera de función),,
+src/level/load_scene.c,520,#ifdef LEVEL2P,(fuera de función),,
+src/level/load_scene.c,561,#ifndef LEVEL2P,(fuera de función),,
+src/level/load_scene.c,583,#ifdef LEVEL2P,LoadScene,src/level/load_scene.c:568,M05
+src/level/load_scene.c,602,#ifdef LEVEL2P,LoadScene,src/level/load_scene.c:568,M05
+src/level/load_scene.c,626,#ifndef LEVEL2P,LoadScene,src/level/load_scene.c:568,M05
+src/level/load_scene.c,639,#ifndef LEVEL2P,LoadScene,src/level/load_scene.c:568,M05
+src/level/load_scene.c,841,#ifndef LEVEL2P,LoadScene,src/level/load_scene.c:568,M05
+src/level/load_scene.c,854,#ifndef LEVEL2P,(fuera de función),,
+src/level/load_scene.c,858,#ifdef LEVEL2P,(fuera de función),,
+src/level/matrix.c,15,#ifndef LEVEL2P,Gte_SetPlayerMatrix,src/level/matrix.c:7,M04
+src/level/matrix.c,114,#ifdef LEVEL2P,(fuera de función),,
+src/level/matrix.c,176,#ifndef LEVEL2P,RenderObj_JointToWorld,src/level/matrix.c:136,M04
+src/level/matrix.c,189,#ifndef LEVEL2P,RenderObj_JointToWorld,src/level/matrix.c:136,M04
+src/level/matrix.c,276,#ifndef LEVEL2P,Box_InView,src/level/matrix.c:244,M04
+src/level/obj_collide.c,15,#ifndef LEVEL2P,(fuera de función),,
+src/level/obj_collide.c,116,#ifndef LEVEL2P,(fuera de función),,
+src/level/obj_collide.c,646,#ifndef LEVEL2P,Obj_DefaultOnDamage,src/level/obj_collide.c:633,M02
+src/level/obj_collide.c,669,#ifndef LEVEL2P,Obj_DefaultOnDamage,src/level/obj_collide.c:633,M02
+src/level/obj_collide.c,813,#ifdef LEVEL2P,Obj_RayParts,src/level/obj_collide.c:808,M02
+src/level/obj_collide.c,821,#ifndef LEVEL2P,Obj_RayParts,src/level/obj_collide.c:808,M02
+src/level/obj_collide.c,1165,#ifndef LEVEL2P,Obj_CalcHitPoints,src/level/obj_collide.c:1143,M02
+src/level/obj_collide.c,1200,#ifndef LEVEL2P,Obj_CalcHitPoints,src/level/obj_collide.c:1143,M02
+src/level/obj_collide.c,1229,#ifndef LEVEL2P,(fuera de función),,
+src/level/obj_collide.c,1322,#ifdef LEVEL2P,(fuera de función),,
+src/level/objects.c,20,#ifndef LEVEL2P,(fuera de función),,
+src/level/objects.c,111,#ifndef LEVEL2P,(fuera de función),,
+src/level/objects.c,136,#ifndef LEVEL2P,(fuera de función),,
+src/level/objects.c,274,#ifdef LEVEL2P,(fuera de función),,
+src/level/objects.c,309,#ifndef LEVEL2P,ObjDef_Get,src/level/objects.c:308,M13
+src/level/objects.c,330,#ifdef LEVEL2P,ObjDef_Find,src/level/objects.c:321,M13
+src/level/objects.c,423,#ifndef LEVEL2P,InitRenderObject,src/level/objects.c:355,M13
+src/level/objects.c,562,#ifdef LEVEL2P,InitRenderObject,src/level/objects.c:355,M13
+src/level/objects.c,594,#ifndef LEVEL2P,(fuera de función),,
+src/level/objects.c,656,#ifndef LEVEL2P,(fuera de función),,
+src/level/objects.c,668,#ifdef LEVEL2P,Obj_InitDefaults,src/level/objects.c:657,M13
+src/level/objects.c,786,#ifndef LEVEL2P,Obj_Create,src/level/objects.c:754,M13
+src/level/objects.c,843,#ifndef LEVEL2P,Obj_Create,src/level/objects.c:754,M13
+src/level/objects.c,865,#ifndef LEVEL2P,(fuera de función),,
+src/level/objects.c,967,#ifndef LEVEL2P,Obj_UpdateAll,src/level/objects.c:958,M13
+src/level/objects.c,1072,#ifdef LEVEL2P,Obj_UpdateAll,src/level/objects.c:958,M13
+src/level/objects.c,1077,#ifndef LEVEL2P,Obj_UpdateAll,src/level/objects.c:958,M13
+src/level/objects.c,1096,#ifndef LEVEL2P,(fuera de función),,
+src/level/objects.c,1547,#ifndef LEVEL2P,Obj_Move,src/level/objects.c:1486,M13
+src/level/objects.c,1817,#ifndef LEVEL2P,Obj_DrawModel,src/level/objects.c:1813,M13
+src/level/objects.c,1826,#ifndef LEVEL2P,Obj_DrawModel,src/level/objects.c:1813,M13
+src/level/objects.c,1885,#ifndef LEVEL2P,(fuera de función),,
+src/level/objects.c,1938,#ifndef LEVEL2P,(fuera de función),,
+src/level/objects.c,1975,#ifdef LEVEL2P,(fuera de función),,
+src/level/objects.c,2025,#ifndef LEVEL2P,(fuera de función),,
+src/level/objects.c,2040,#ifdef LEVEL2P,(fuera de función),,
+src/level/objects.c,2050,#ifdef LEVEL2P,(fuera de función),,
+src/level/objects.c,2177,#ifndef LEVEL2P,Handle_DeleteMarked,src/level/objects.c:2152,M13
+src/level/objects.c,2206,#ifndef LEVEL2P,Handle_DeleteMarked,src/level/objects.c:2152,M13
+src/level/pad.c,177,#ifdef LEVEL2P,PadRead,src/level/pad.c:140,M01
+src/level/pad.c,222,#ifndef LEVEL2P,PadRead,src/level/pad.c:140,M01
+src/level/pad.c,286,#ifndef LEVEL2P,(fuera de función),,
+src/level/particles.c,57,#ifndef LEVEL2P,Flash_Draw,src/level/particles.c:32,M07
+src/level/pose.c,4,#ifdef LEVEL2P,(fuera de función),,
+src/level/pose.c,43,#ifdef LEVEL2P,(fuera de función),,
+src/level/pose.c,473,#ifdef LEVEL2P,(fuera de función),,
+src/level/pose.c,490,#ifdef LEVEL2P,(fuera de función),,
+src/level/projectile.c,734,#ifndef LEVEL2P,Projectile_Draw,src/level/projectile.c:725,M02
+src/level/projectile.c,872,#ifndef LEVEL2P,Projectile_AimFromCamera,src/level/projectile.c:864,M02
+src/level/projectile.c,906,#ifndef LEVEL2P,Projectile_Aim,src/level/projectile.c:894,M02
+src/level/projectile.c,927,#ifndef LEVEL2P,(fuera de función),,
+src/level/projectile.c,1164,#ifndef LEVEL2P,Grenade_Create,src/level/projectile.c:1162,M02
+src/level/projectile.c,1229,#ifndef LEVEL2P,Bullet_Create,src/level/projectile.c:1218,M02
+src/level/projectile.c,1255,#ifndef LEVEL2P,Rocket_Create,src/level/projectile.c:1253,M02
+src/level/projectile.c,1279,#ifndef LEVEL2P,Rocket_Create,src/level/projectile.c:1253,M02
+src/level/projectile.c,1317,#ifndef LEVEL2P,Pellet_Create,src/level/projectile.c:1301,M02
+src/level/projectile.c,1364,#ifndef LEVEL2P,Player_Reload,src/level/projectile.c:1339,M01
+src/level/render.c,6,#ifdef LEVEL2P,(fuera de función),,
+src/level/render.c,1076,#ifndef LEVEL2P,RenderObj_DrawSkinned,src/level/render.c:1023,M07
+src/level/scene.c,65,#ifndef LEVEL2P,(fuera de función),,
+src/level/script.c,333,#ifndef LEVEL2P,MsgSys_Init,src/level/script.c:308,M05
+src/level/script.c,452,#ifdef LEVEL2P,(fuera de función),,
+src/level/script.c,521,#ifndef LEVEL2P,(fuera de función),,
+src/level/script.c,1707,#ifndef LEVEL2P,(fuera de función),,
+src/level/script.c,1770,#ifndef LEVEL2P,(fuera de función),,
+src/level/sky.c,46,#ifndef LEVEL2P,(fuera de función),,
+src/level/sky.c,297,#ifndef LEVEL2P,Sky_FillGradient,src/level/sky.c:284,M07
+src/level/sky.c,417,#ifndef LEVEL2P,(fuera de función),,
+src/level/sky.c,575,#ifndef LEVEL2P,(fuera de función),,
+src/level/sky.c,661,#ifndef LEVEL2P,(fuera de función),,
+src/level/sound.c,19,#ifdef LEVEL2P,(fuera de función),,
+src/level/sound.c,155,#ifdef LEVEL2P,Sound_Update,src/level/sound.c:82,M06
+src/level/sound.c,340,#ifndef LEVEL2P,(fuera de función),,
+src/level/sound.c,500,#ifdef LEVEL2P,(fuera de función),,
+src/level/sound.c,654,#ifndef LEVEL2P,(fuera de función),,
+src/level/spawn.c,83,#ifndef LEVEL2P,(fuera de función),,
+src/level/spawn.c,431,#ifdef LEVEL2P,(fuera de función),,
+src/level/spawn.c,530,#ifdef LEVEL2P,(fuera de función),,
+src/level/text.c,71,#ifndef LEVEL2P,(fuera de función),,

@@ -1,0 +1,14 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\game)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\net)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\app)
+    Finished `release` profile [optimized] target(s) in 24.71s
+     Running tests\t4_m04.rs (target\release\build\oraculo/bd77cffa570f5807\out\t4_m04-bd77cffa570f5807.exe)
+thread 'anim_cmd_set_anim1' (27860) panicked at tools\oraculo\tests\t4_m04.rs:164:32:
+thread 'obj_def_reloc_anims' (9100) panicked at tools\oraculo\tests\t4_m04.rs:45:60:
+    anim_cmd_set_anim1
+    obj_def_reloc_anims
+test result: FAILED. 52 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 389.87s
+error: test failed, to rerun pass `-p oraculo --test t4_m04`

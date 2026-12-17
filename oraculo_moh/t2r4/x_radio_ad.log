@@ -1,0 +1,27 @@
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T2R4_extra\tools\oraculo)
+    Finished `release` profile [optimized] target(s) in 15.49s
+     Running tests\t2_m02.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_antes\release\build\oraculo/71e0a35edd88d530\out\t2_m02-71e0a35edd88d530.exe)
+
+running 1 test
+T2R4 paso 1553: el port cambia el radio del jugador 0: 200 -> 400
+T2R4 paso 1553: jugador 0 (mira el 1) nativo 200 port después 400
+T2R4 paso 1558: el port cambia el radio del jugador 0: 400 -> 200
+T2R4 paso 1558: jugador 0 (mira el 1) nativo 400 port después 200
+T2R4 paso 1607: el port cambia el radio del jugador 0: 200 -> 400
+T2R4 paso 1607: jugador 0 (mira el 1) nativo 200 port después 400
+T2R4 paso 1612: el port cambia el radio del jugador 0: 400 -> 200
+T2R4 paso 1612: jugador 0 (mira el 1) nativo 400 port después 200
+T2R4 paso 1634: el port cambia el radio del jugador 0: 200 -> 400
+T2R4 paso 1634: jugador 0 (mira el 1) nativo 200 port después 400
+T2R4 paso 1639: el port cambia el radio del jugador 0: 400 -> 200
+T2R4 paso 1639: jugador 0 (mira el 1) nativo 400 port después 200
+T2R4 paso 1722: el port cambia el radio del jugador 0: 200 -> 400
+T2R4 paso 1722: jugador 0 (mira el 1) nativo 200 port después 400
+T2R4 paso 1727: el port cambia el radio del jugador 0: 400 -> 200
+T2R4 paso 1727: jugador 0 (mira el 1) nativo 400 port después 200
+T2R4 pos igual a la de antes 37, a la de después 37
+T2R4 radio: 2298 esferas; distintas con el estado de antes 0, con el de después 8; cambios de radio en el port 8
+test t2r4_radio_antes_y_despues ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 73 filtered out; finished in 0.66s
+

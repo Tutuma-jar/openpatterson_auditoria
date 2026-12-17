@@ -1,0 +1,17 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\game)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\app)
+    Finished `release` profile [optimized] target(s) in 26.16s
+     Running tests\t6_m05.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision_wt\release\build\oraculo/e2e8770449dec669\out\t6_m05-e2e8770449dec669.exe)
+
+running 2 tests
+test scene_update ... Scene_Update: 28 llamadas comparadas; saltadas {}
+ok
+test scene_update_anim_colors ... Scene_UpdateAnimColors: 47480 llamadas comparadas; saltadas {}
+ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 8.13s
+

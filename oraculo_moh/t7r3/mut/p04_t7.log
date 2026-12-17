@@ -1,0 +1,51 @@
+
+running 29 tests
+test aviso_de_lo_cogido ... ok
+test burst_create ... ok
+test burst_spawn ... ok
+test chispas_de_los_impactos ... ok
+test debris_crear ... ok
+test debris_se_borran ... ok
+test debris_empiezan_el_paso_siguiente ... ok
+test delayed_sound_create ... ok
+test explosion_actualizar_imagenes ... ok
+test debris_actualizar ... ok
+test explosion_dano_y_temblor ... ok
+test fundidos_de_pantalla ... ok
+test explosion_crear ... ok
+test inl_dist_abs ... ok
+test inl_set_hit_normal ... ok
+test explosion_luz_y_estelas ... ok
+test play_sfx0 ... ok
+test hit_indicator_show ... ok
+test smoke_init ... ok
+test smoke_set_pos ... ok
+test smoke_update ... ok
+test sound_bank_tone_pitch ... ok
+test recarga_del_principio ... ok
+test sound_dist_volume ... ok
+test delayed_sound_update ... ok
+test text_update_textos_de_guion ... ok
+test sound_calc_volume ... ok
+test matriz_de_la_vista ... ok
+test sound_to_listener ... ok
+
+test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 36.74s
+
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\sim)
+warning: unused variable: `empieza`
+   --> crates\sim\src\jugador.rs:624:17
+    |
+624 |             let empieza = if let (Some(c), Some(m)) = (&mut self.camara, &esc.camara) {
+    |                 ^^^^^^^ help: if this is intentional, prefix it with an underscore: `_empieza`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\game)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\app)
+warning: `sim` (lib) generated 1 warning (run `cargo fix --lib -p sim` to apply 1 suggestion)
+    Finished `release` profile [optimized] target(s) in 41.67s
+     Running tests\t7_m06.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision_tmp\release\build\oraculo/030c67ae62df3524\out\t7_m06-030c67ae62df3524.exe)

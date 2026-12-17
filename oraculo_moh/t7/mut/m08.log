@@ -1,0 +1,29 @@
+
+running 1 test
+test explosion_actualizar_imagenes ... FAILED
+
+failures:
+
+---- explosion_actualizar_imagenes stdout ----
+
+thread 'explosion_actualizar_imagenes' (7156) panicked at tools\oraculo\tests\t7_m06.rs:648:25:
+assertion `left == right` failed: cohete_7_1 paso 178: imagen 0
+  left: Imagen { pos: [254738432, -30147072, -899874816], vel_y: -512, angulo: 2089, giro: 4, brillo: 1638401, crece: 1310720, maximo: 4194304, queda: 5, apaga: 262144, ancho: 132, alto: 164, espera: 0, estado: 3 }
+ right: Imagen { pos: [254738432, -30147072, -899874816], vel_y: -512, angulo: 2089, giro: 4, brillo: 1638400, crece: 1310720, maximo: 4194304, queda: 5, apaga: 262144, ancho: 132, alto: 164, espera: 0, estado: 3 }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    explosion_actualizar_imagenes
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 28 filtered out; finished in 0.02s
+
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7b\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7b\crates\game)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7b\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7b\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7b\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7b\crates\app)
+    Finished `release` profile [optimized] target(s) in 29.82s
+     Running tests\t7_m06.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t7w\release\build\oraculo/030c67ae62df3524\out\t7_m06-030c67ae62df3524.exe)
+error: test failed, to rerun pass `-p oraculo --test t7_m06`

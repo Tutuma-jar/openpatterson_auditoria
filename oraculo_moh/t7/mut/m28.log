@@ -1,0 +1,29 @@
+
+running 1 test
+test play_sfx0 ... FAILED
+
+failures:
+
+---- play_sfx0 stdout ----
+
+thread 'play_sfx0' (10860) panicked at tools\oraculo\tests\t7_m06.rs:135:5:
+assertion `left == right` failed: los sonidos del mundo recién hecho
+  left: [(0, 81, true, 65537, 0, 65536, 0, 0, 0, 0)]
+ right: [(0, 81, true, 65536, 0, 65536, 0, 0, 0, 0)]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    play_sfx0
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 28 filtered out; finished in 0.11s
+
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7b\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7b\crates\game)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7b\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7b\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7b\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7b\crates\app)
+    Finished `release` profile [optimized] target(s) in 21.32s
+     Running tests\t7_m06.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t7w\release\build\oraculo/030c67ae62df3524\out\t7_m06-030c67ae62df3524.exe)
+error: test failed, to rerun pass `-p oraculo --test t7_m06`

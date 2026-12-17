@@ -1,0 +1,38 @@
+# crates/game/src/escenario.rs
+# - '            rafaga: i32::from(w.burst),'
+# + '            rafaga: i32::from(w.burst) + 1,'
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\tools\oraculo)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\net)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\app)
+    Finished `release` profile [optimized] target(s) in 1m 02s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 1 test
+test inl_enemy_weapon ... inl_EnemyWeapon: 0 llamadas comparadas (0 sin el azar del tono); saltadas {}
+  1_1 llamada 1 (paso 251): burst: port Some(2), nativo Some(1)
+  1_2 llamada 1 (paso 308): burst: port Some(2), nativo Some(1)
+  1_3 llamada 1 (paso 683): burst: port Some(2), nativo Some(1)
+  2_4 llamada 1 (paso 289): burst: port Some(2), nativo Some(1)
+  3_2 llamada 1 (paso 1194): burst: port Some(12), nativo Some(11)
+  4_1 llamada 1 (paso 288): burst: port Some(2), nativo Some(1)
+  4_2 llamada 1 (paso 223): burst: port Some(2), nativo Some(1)
+  4_3 llamada 1 (paso 207): burst: port Some(2), nativo Some(1)
+  5_1 llamada 1 (paso 325): burst: port Some(2), nativo Some(1)
+  5_3 llamada 1 (paso 79): burst: port Some(12), nativo Some(11)
+
+thread 'inl_enemy_weapon' (9872) panicked at tools\oraculo\tests\t5_m03.rs:147:9:
+inl_EnemyWeapon: 19 llamadas distintas del nativo; la primera: 1_1 llamada 1 (paso 251): burst: port Some(2), nativo Some(1)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    inl_enemy_weapon
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 28 filtered out; finished in 2.30s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

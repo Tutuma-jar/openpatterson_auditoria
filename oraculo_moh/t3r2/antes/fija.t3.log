@@ -1,0 +1,39 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T3R2_antes\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T3R2_antes\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T3R2_antes\tools\oraculo)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T3R2_antes\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T3R2_antes\crates\net)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T3R2_antes\crates\app)
+    Finished `release` profile [optimized] target(s) in 1m 04s
+     Running tests\t3_m01.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_antes\release\build\oraculo/a5a48f2fa1468781\out\t3_m01-a5a48f2fa1468781.exe)
+
+running 8 tests
+inl_DistVec: 1071 llamadas comparadas
+test inl_dist_vec ... ok
+inl_DistXZ: 1051 llamadas comparadas
+test inl_dist_xz ... ok
+inl_ToSV: 24 llamadas comparadas
+test inl_to_sv ... ok
+mira_level2p: 1798 pasos con la mira igual
+test mira_level2p ... ok
+test estadisticas_level2p ... ok
+
+thread 'player_on_damage' (18108) panicked at tools\oraculo\tests\t3_m01.rs:150:17:
+assertion `left == right` failed: fija_9_4 llamada 1 (paso 172): lastHitBy
+  left: -12345
+ right: 6002
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test player_on_damage ... FAILED
+Player_Stand: 99 llamadas comparadas
+test player_stand ... ok
+PlayerScale: 1320 llamadas comparadas
+test player_scale ... ok
+
+failures:
+
+failures:
+    player_on_damage
+
+test result: FAILED. 7 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.77s
+
+error: test failed, to rerun pass `-p oraculo --test t3_m01`

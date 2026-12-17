@@ -1,0 +1,55 @@
+    Finished `release` profile [optimized] target(s) in 0.30s
+     Running tests\t7_m06.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t7\release\build\oraculo/030c67ae62df3524\out\t7_m06-030c67ae62df3524.exe)
+
+running 26 tests
+test aviso_de_lo_cogido ... aviso_de_lo_cogido: 18 avisos hasta que se quitan, 0 tapados por otro
+ok
+test burst_create ... burst_create: 14 llamadas, 980 palabras
+ok
+test burst_spawn ... burst_spawn: 14 llamadas
+ok
+test debris_actualizar ... debris_actualizar: 21487 llamadas, 806318 palabras
+ok
+test debris_crear ... debris_crear: 418 llamadas, 34 sin crear, 40089 palabras
+ok
+test debris_empiezan_el_paso_siguiente ... debris_empiezan_el_paso_siguiente: 754 grupos
+ok
+test debris_se_borran ... debris_se_borran: 185 restos
+ok
+test delayed_sound_create ... delayed_sound_create: 205 llamadas, 0 con 5
+ok
+test delayed_sound_update ... delayed_sound_update: 2956 descuentan, 204 suenan
+ok
+test explosion_actualizar_imagenes ... ok
+test explosion_crear ... ok
+test explosion_dano_y_temblor ... ok
+test explosion_luz_y_estelas ... explosion_luz_y_estelas: 368 pasos de luz, 77 de estelas
+ok
+test hit_indicator_show ... hit_indicator_show: 224 llamadas, 23 con la flecha ya encendida o ninguna, 83 con la guiñada cambiando
+ok
+test inl_dist_abs ... ok
+test inl_set_hit_normal ... ok
+test matriz_de_la_vista ... matriz_de_la_vista: 1801 matrices distintas; dirección a 0.0009, largo y proporción a 0.75 %; la derecha del nativo encoge hasta 39 %
+ok
+test play_sfx0 ... ok
+test recarga_del_principio ... nivel_1_1: 9 pasos con los mismos sonidos
+nivel_4_1: 9 pasos con los mismos sonidos
+nivel_5_1: 9 pasos con los mismos sonidos
+nivel_7_1: 9 pasos con los mismos sonidos
+ok
+test smoke_init ... smoke_init: 2 llamadas
+ok
+test smoke_update ... smoke_update: 45 llamadas, 23 sueltan bocanadas
+ok
+test sound_bank_tone_pitch ... ok
+test sound_calc_volume ... sound_calc_volume: 5004 llamadas, 249 con el volumen de la voz cambiando, 1052 sin su Sound_ToListener
+ok
+test sound_dist_volume ... sound_dist_volume: 11560 llamadas
+ok
+test sound_to_listener ... sound_to_listener: 23186 llamadas, 1500 de la cámara del jugador 2
+ok
+test text_update_textos_de_guion ... text_update_textos_de_guion: 1799 pasos, 100 con textos de guion
+ok
+
+test result: ok. 26 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 75.41s
+

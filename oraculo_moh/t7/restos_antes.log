@@ -1,0 +1,75 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\crates\game)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\crates\net)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\crates\app)
+warning: unused variable: `dos_jugadores`
+   --> crates\app\src\estallidos.rs:477:9
+    |
+477 |         dos_jugadores: bool,
+    |         ^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_dos_jugadores`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: `app` (lib) generated 1 warning (run `cargo fix --lib -p app` to apply 1 suggestion)
+    Finished `release` profile [optimized] target(s) in 25.91s
+     Running tests\t7_m06.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t7w\release\build\oraculo/030c67ae62df3524\out\t7_m06-030c67ae62df3524.exe)
+
+running 3 tests
+
+thread 'debris_crear' (23328) panicked at tools\oraculo\tests\t7_m06.rs:1005:13:
+assertion `left == right` failed: apuntar_level2p_12_1 paso 821: crea con 5 vivos
+  left: true
+ right: false
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test debris_crear ... FAILED
+
+thread 'debris_actualizar' (20420) panicked at tools\oraculo\tests\t7_m06.rs:1005:13:
+assertion `left == right` failed: apuntar_level2p_12_1 paso 821: crea con 5 vivos
+  left: true
+ right: false
+test debris_actualizar ... FAILED
+
+thread 'debris_empiezan_el_paso_siguiente' (5932) panicked at tools\oraculo\tests\t7_m06.rs:1005:13:
+assertion `left == right` failed: apuntar_level2p_12_1 paso 821: crea con 5 vivos
+  left: true
+ right: false
+test debris_empiezan_el_paso_siguiente ... FAILED
+
+failures:
+
+failures:
+    debris_actualizar
+    debris_crear
+    debris_empiezan_el_paso_siguiente
+
+test result: FAILED. 0 passed; 3 failed; 0 ignored; 0 measured; 9 filtered out; finished in 0.77s
+
+error: test failed, to rerun pass `-p oraculo --test t7_m06`
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\crates\app)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\tools\oraculo)
+    Finished `release` profile [optimized] target(s) in 11.84s
+     Running tests\t7_m06.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t7w\release\build\oraculo/030c67ae62df3524\out\t7_m06-030c67ae62df3524.exe)
+
+running 3 tests
+debris_crear: 417 llamadas, 34 sin crear, 39857 palabras
+test debris_crear ... ok
+
+thread 'debris_empiezan_el_paso_siguiente' (9108) panicked at tools\oraculo\tests\t7_m06.rs:1207:9:
+assertion `left == right` failed: Esquirlas
+  left: GrupoRestos { trozos: [Trozo { pos: [393216, -983040, -262144], vel: [196608, -1114112, -262144], ang: [660, 443, 1795], vida: 27, espera: 0, muerto: false, gris: 42, tri: false, ancho: 11, alto: 8 }, Trozo { pos: [786432, -1245184, 262144], vel: [589824, -1376256, 0], ang: [1438, 1520, 3956], vida: 31, espera: 0, muerto: false, gris: 66, tri: false, ancho: 9, alto: 10 }, Trozo { pos: [524288, 196608, -524288], vel: [327680, 65536, -589824], ang: [1606, 920, 3587], vida: 33, espera: 0, muerto: false, gris: 56, tri: false, ancho: 11, alto: 5 }], escala: 65536, roce: 131072, gravedad: 131072, caida_max: 4915200, giro: [150, 100, 200], textura: Textura { uv: [208, 224], lado: 15, clut: 16318 }, vivo: true }
+ right: GrupoRestos { trozos: [Trozo { pos: [65536, 131072, 131072], vel: [327680, -1245184, -393216], ang: [510, 343, 1595], vida: 28, espera: 0, muerto: false, gris: 42, tri: false, ancho: 11, alto: 8 }, Trozo { pos: [65536, 131072, 196608], vel: [720896, -1507328, 65536], ang: [1288, 1420, 3756], vida: 32, espera: 0, muerto: false, gris: 66, tri: false, ancho: 9, alto: 10 }, Trozo { pos: [65536, 131072, 196608], vel: [458752, -65536, -720896], ang: [1456, 820, 3387], vida: 34, espera: 0, muerto: false, gris: 56, tri: false, ancho: 11, alto: 5 }], escala: 65536, roce: 131072, gravedad: 131072, caida_max: 4915200, giro: [150, 100, 200], textura: Textura { uv: [208, 224], lado: 15, clut: 16318 }, vivo: true }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test debris_empiezan_el_paso_siguiente ... FAILED
+debris_actualizar: 21451 llamadas, 799482 palabras
+test debris_actualizar ... ok
+
+failures:
+
+failures:
+    debris_empiezan_el_paso_siguiente
+
+test result: FAILED. 2 passed; 1 failed; 0 ignored; 0 measured; 9 filtered out; finished in 2.53s
+
+error: test failed, to rerun pass `-p oraculo --test t7_m06`

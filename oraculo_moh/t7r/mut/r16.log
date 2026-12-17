@@ -1,0 +1,54 @@
+
+running 26 tests
+test burst_create ... ok
+test aviso_de_lo_cogido ... ok
+test burst_spawn ... ok
+test debris_se_borran ... ok
+test delayed_sound_create ... ok
+test delayed_sound_update ... FAILED
+test debris_crear ... ok
+test explosion_actualizar_imagenes ... ok
+test explosion_dano_y_temblor ... ok
+test explosion_crear ... ok
+test explosion_luz_y_estelas ... ok
+test inl_dist_abs ... ok
+test inl_set_hit_normal ... ok
+test debris_empiezan_el_paso_siguiente ... ok
+test debris_actualizar ... ok
+test play_sfx0 ... ok
+test smoke_init ... ok
+test smoke_update ... ok
+test hit_indicator_show ... ok
+test sound_bank_tone_pitch ... ok
+test recarga_del_principio ... ok
+test sound_dist_volume ... ok
+test text_update_textos_de_guion ... ok
+test sound_calc_volume ... ok
+test matriz_de_la_vista ... ok
+test sound_to_listener ... ok
+
+failures:
+
+---- delayed_sound_update stdout ----
+
+thread 'delayed_sound_update' (27504) panicked at tools\oraculo\tests\t7_m06.rs:1881:13:
+assertion `left == right` failed: apuntar_1_1 paso 631
+  left: (0, 17, 52428, 81921, 6555)
+ right: (0, 17, 52428, 81920, 6555)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    delayed_sound_update
+
+test result: FAILED. 25 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 23.24s
+
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R\crates\game)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R\crates\net)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R\crates\app)
+    Finished `release` profile [optimized] target(s) in 21.15s
+     Running tests\t7_m06.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision\release\build\oraculo/030c67ae62df3524\out\t7_m06-030c67ae62df3524.exe)
+error: test failed, to rerun pass `-p oraculo --test t7_m06`

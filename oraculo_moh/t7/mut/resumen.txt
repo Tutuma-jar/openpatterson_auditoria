@@ -1,0 +1,7 @@
+n09 ScreenFade_Update (7adf8a5) detectada: thread 'fundidos_de_pantalla' (36644) panicked at tools\oraculo\tests\t7_m06.rs:1809:29: / assertion `left == right` failed: apuntar_1_1: fundido 00060005, paso 15
+n10 ScreenFade_Create (7adf8a5) detectada: thread 'fundidos_de_pantalla' (9244) panicked at tools\oraculo\tests\t7_m06.rs:1778:13:
+n11 ScreenFade_Update (7adf8a5) detectada: thread 'fundidos_de_pantalla' (16808) panicked at tools\oraculo\tests\t7_m06.rs:1839:21: / assertion `left == right` failed: nivel_1_3: fundido 00180009: se borra en el paso 1580
+p01 ScreenFade_Update (7adf8a5) detectada: thread 'fundidos_de_pantalla' (10396) panicked at tools\oraculo\tests\t7_m06.rs:1825:29: / assertion `left == right` failed: nivel_1_3: fundido 00180009, paso 1539 (fundido 53)
+p02 ScreenFade_Update (7adf8a5) detectada: thread 'fundidos_de_pantalla' (10380) panicked at tools\oraculo\tests\t7_m06.rs:1825:29: / assertion `left == right` failed: nivel_1_3: fundido 00180009, paso 1564 (fundido 52)
+p03 ScreenFade_Create (7adf8a5) detectada: thread 'fundidos_de_pantalla' (29968) panicked at tools\oraculo\tests\t7_m06.rs:1825:29: / assertion `left == right` failed: nivel_1_3: fundido 00180009, paso 1563 (fundido 52)
+p04 ScreenFade_Create (7adf8a5) NO DETECTADA: 

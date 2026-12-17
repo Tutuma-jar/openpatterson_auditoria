@@ -1,0 +1,37 @@
+    Finished `release` profile [optimized] target(s) in 0.35s
+     Running tests\t8_m07.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t8\release\build\oraculo/0663fef4808a7a37\out\t8_m07-0663fef4808a7a37.exe)
+
+running 15 tests
+decal_init_prim: 584 primitivas
+test decal_init_prim ... ok
+objdef_init_from_tsp: 160 llamadas, 116 zonas
+test objdef_init_from_tsp ... ok
+sky_fill_gradient: 22544 llamadas, 2424 palabras
+test sky_fill_gradient ... ok
+sky_fill_gradient_alt: 1799 llamadas, 6788 palabras, 133 relámpagos, 19 truenos
+test sky_fill_gradient_alt ... ok
+camera_init: 73 llamadas
+test camera_init ... ok
+moon_draw: 922 llamadas, el peor al 89 % del margen; 2 sin la cámara en la traza
+test moon_draw ... ok
+camera_shake: 343 sacudidas, 2629 pasos
+test camera_shake ... ok
+stars_init: 40 llamadas, 20399 palabras
+test stars_init ... ok
+camara_de_la_muerte: 1591 pasos de la cámara de la muerte, 7955 puntos, el peor al 66 % del margen
+test camara_de_la_muerte ... ok
+camera_vista_animada: 1579 pasos
+test camera_vista_animada ... ok
+camera_step_offsets: 1579 pasos
+test camera_step_offsets ... ok
+camera_reset_offsets: 73 llamadas, 12 muertes
+test camera_reset_offsets ... ok
+camera_build_matrix: 51294 matrices (1591 de la cámara de la muerte); la derecha encoge hasta 39 %
+test camera_build_matrix ... ok
+flash_init: 39 llamadas comparadas, 6 de dos jugadores saltadas
+test flash_init ... ok
+camera_from_anim: 1580 llamadas, 9 primeras sin pose
+test camera_from_anim ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.46s
+

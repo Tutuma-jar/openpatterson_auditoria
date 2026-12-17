@@ -1,0 +1,4 @@
+    Finished `release` profile [optimized] target(s) in 0.11s
+     Running `C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt\release\replay.exe 'C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue' grabaciones/piloto_4_1.opgrab --traza 'C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t5r2/piloto_4_1_head.traza' --comparar grabaciones/piloto_4_1.traza`
+grabaciones/piloto_4_1.opgrab: nivel 4_1, 5400 pasos; último:   5400 0A41B922357D6D76 | 04496371 01CE0000 0264E173 31A0000 00000000 620000 0 8 999
+grabaciones/piloto_4_1.opgrab: igual (5400 pasos)

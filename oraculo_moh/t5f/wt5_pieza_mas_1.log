@@ -1,0 +1,51 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\tools\oraculo)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\net)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\app)
+    Finished `release` profile [optimized] target(s) in 57.26s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 2 tests
+test dog_on_damage ... Dog_OnDamage: 0 llamadas comparadas (0 sin el azar del tono); saltadas {}
+  1_3 llamada 1 (paso 305): vars[12]: port Some(1), nativo Some(0)
+  1_3 llamada 2 (paso 306): vars[12]: port Some(1), nativo Some(0)
+  1_3 llamada 3 (paso 307): vars[12]: port Some(1), nativo Some(0)
+  1_3 llamada 4 (paso 308): vars[12]: port Some(1), nativo Some(0)
+  1_3 llamada 5 (paso 309): vars[12]: port Some(1), nativo Some(0)
+  1_3 llamada 6 (paso 310): vars[12]: port Some(1), nativo Some(0)
+  1_3 llamada 7 (paso 311): vars[12]: port Some(1), nativo Some(0)
+  1_3 llamada 8 (paso 312): vars[12]: port Some(1), nativo Some(0)
+  1_3 llamada 9 (paso 313): vars[12]: port Some(1), nativo Some(0)
+  1_3 llamada 10 (paso 314): vars[12]: port Some(1), nativo Some(0)
+
+thread 'dog_on_damage' (4092) panicked at tools\oraculo\tests\t5_m03.rs:147:9:
+Dog_OnDamage: 103 llamadas distintas del nativo; la primera: 1_3 llamada 1 (paso 305): vars[12]: port Some(1), nativo Some(0)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+test enemy_on_damage ... Enemy_OnDamage: 46 llamadas comparadas (1 sin el azar del tono); saltadas {}
+  1_3 llamada 1 (paso 406): vars[12]: port Some(3), nativo Some(2)
+  1_3 llamada 2 (paso 407): vars[12]: port Some(3), nativo Some(2)
+  1_3 llamada 3 (paso 415): vars[12]: port Some(3), nativo Some(2)
+  1_3 llamada 4 (paso 416): vars[12]: port Some(3), nativo Some(2)
+  1_3 llamada 5 (paso 417): vars[12]: port Some(3), nativo Some(2)
+  1_3 llamada 6 (paso 418): vars[12]: port Some(2), nativo Some(1)
+  1_3 llamada 7 (paso 419): vars[12]: port Some(2), nativo Some(1)
+  1_3 llamada 8 (paso 420): vars[12]: port Some(2), nativo Some(1)
+  1_3 llamada 9 (paso 421): vars[12]: port Some(2), nativo Some(1)
+  1_3 llamada 10 (paso 422): vars[12]: port Some(2), nativo Some(1)
+
+thread 'enemy_on_damage' (30960) panicked at tools\oraculo\tests\t5_m03.rs:147:9:
+Enemy_OnDamage: 515 llamadas distintas del nativo; la primera: 1_3 llamada 1 (paso 406): vars[12]: port Some(3), nativo Some(2)
+FAILED
+
+failures:
+
+failures:
+    dog_on_damage
+    enemy_on_damage
+
+test result: FAILED. 0 passed; 2 failed; 0 ignored; 0 measured; 27 filtered out; finished in 3.94s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

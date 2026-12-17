@@ -1,0 +1,9 @@
+    Checking sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\sim)
+    Checking game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\game)
+    Checking net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\net)
+    Checking render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\render)
+    Checking servidor v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\tools\servidor)
+    Checking oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\tools\oraculo)
+    Checking app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\app)
+    Checking replay v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\tools\replay)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.31s

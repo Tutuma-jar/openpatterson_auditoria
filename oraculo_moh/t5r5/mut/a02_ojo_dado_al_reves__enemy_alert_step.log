@@ -1,0 +1,37 @@
+# crates/sim/src/mundo.rs
+# - 'Some(ojo) => enemigo::oye_la_voz_desde('
+# + 'Some(ojo) => !enemigo::oye_la_voz_desde('
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\tools\oraculo)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\net)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\app)
+    Finished `release` profile [optimized] target(s) in 49.44s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 1 test
+test enemy_alert_step ... Enemy_AlertStep: 420 llamadas comparadas (0 sin el azar del tono); saltadas {"sin la cola (vectores sin --vectores-pasos)": 19}
+  5_3 llamada 5 (paso 255): petición de b (con el ojo del nativo): port Some(0), nativo Some(65536)
+  5_3 llamada 6 (paso 256): petición de b (con el ojo del nativo): port Some(0), nativo Some(65536)
+  5_3 llamada 7 (paso 257): petición de b (con el ojo del nativo): port Some(0), nativo Some(65536)
+  5_3 llamada 8 (paso 258): petición de b (con el ojo del nativo): port Some(0), nativo Some(65536)
+  5_3 llamada 9 (paso 259): petición de b (con el ojo del nativo): port Some(0), nativo Some(65536)
+  5_3 llamada 10 (paso 260): petición de b (con el ojo del nativo): port Some(0), nativo Some(65536)
+  5_3 llamada 11 (paso 261): petición de b (con el ojo del nativo): port Some(0), nativo Some(65536)
+  5_3 llamada 12 (paso 262): petición de b (con el ojo del nativo): port Some(0), nativo Some(65536)
+  9_2 llamada 47 (paso 1149): petición de b (con el ojo del nativo): port Some(0), nativo Some(65536)
+
+thread 'enemy_alert_step' (33796) panicked at tools\oraculo\tests\t5_m03.rs:147:9:
+Enemy_AlertStep: 9 llamadas distintas del nativo; la primera: 5_3 llamada 5 (paso 255): petición de b (con el ojo del nativo): port Some(0), nativo Some(65536)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    enemy_alert_step
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 28 filtered out; finished in 1.08s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

@@ -1,0 +1,12 @@
+Diff in \\?\C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\tools\nativo\src\llamadas.rs:717:
+     if let Some(w) = e.rand.as_mut() {
+         let cat = tablas::cat();
+         if cat.funciones[id].nombre == "psx_rand" {
+[31m-            let quien = cat.funciones.get(e.ultima).map_or("?", |f| f.nombre.as_str());
+[0m[32m+            let quien = cat
+[0m[32m+                .funciones
+[0m[32m+                .get(e.ultima)
+[0m[32m+                .map_or("?", |f| f.nombre.as_str());
+[0m             let _ = writeln!(w, "{} {quien}", unsafe { nat_tick() });
+         }
+     }

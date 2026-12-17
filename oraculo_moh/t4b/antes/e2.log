@@ -1,0 +1,69 @@
+ crates/sim/src/enemigo.rs | 1 -
+ 1 file changed, 1 deletion(-)
+   Compiling libgte v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t4b_e2\crates\libgte)
+   Compiling disc v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t4b_e2\crates\disc)
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t4b_e2\crates\sim)
+   Compiling assets v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t4b_e2\crates\assets)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t4b_e2\crates\game)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t4b_e2\crates\render)
+   Compiling platform v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t4b_e2\crates\platform)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t4b_e2\tools\oraculo)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t4b_e2\crates\net)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t4b_e2\crates\app)
+    Finished `release` profile [optimized] target(s) in 1m 07s
+     Running tests\t4_m04.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_t4b\release\build\oraculo/bd77cffa570f5807\out\t4_m04-bd77cffa570f5807.exe)
+
+running 2 tests
+AnimCmd_GetQuadrant: 25 llamadas comparadas; saltadas {"el otro objeto sale de una variable": 4}
+  1_3 llamada 12 (paso 1520): vars: port [0, 2034, 3, 108855296, 25, 3000, 1500, 600, 0, 50, 50, 0, 0, 100, -4390912, 0, 0, 0, 0, 0, 0, 0, -2146553968, -2146720996, 1, 0, 0, 0, 3, 2, 1, 501, 0, 0, 0, 0, 0, 0, 0, 0], nativo [0, 2034, 0, 0, 25, 3000, 1500, 600, 0, 50, 50, 0, 0, 100, -4390912, 0, 0, 0, 0, 0, 0, 0, -2146553968, -2146720996, 1, 0, 0, 0, 3, 2, 1, 501, 0, 0, 0, 0, 0, 0, 0, 0]
+
+thread 'anim_cmd_get_quadrant' (2612) panicked at tools\oraculo\tests\t4_m04.rs:468:9:
+AnimCmd_GetQuadrant: 1 llamadas distintas del nativo; la primera: 1_3 llamada 12 (paso 1520): vars: port [0, 2034, 3, 108855296, 25, 3000, 1500, 600, 0, 50, 50, 0, 0, 100, -4390912, 0, 0, 0, 0, 0, 0, 0, -2146553968, -2146720996, 1, 0, 0, 0, 3, 2, 1, 501, 0, 0, 0, 0, 0, 0, 0, 0], nativo [0, 2034, 0, 0, 25, 3000, 1500, 600, 0, 50, 50, 0, 0, 100, -4390912, 0, 0, 0, 0, 0, 0, 0, -2146553968, -2146720996, 1, 0, 0, 0, 3, 2, 1, 501, 0, 0, 0, 0, 0, 0, 0, 0]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test anim_cmd_get_quadrant ... FAILED
+personaje_al_nacer: 47 llamadas comparadas; saltadas {"no es desde Entity_SpawnPosed": 1183, "no es un soldado ni un perro": 38}
+test personaje_al_nacer ... ok
+
+failures:
+
+failures:
+    anim_cmd_get_quadrant
+
+test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 71 filtered out; finished in 3.64s
+
+error: test failed, to rerun pass `-p oraculo --test t4_m04`
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t4b_e2\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t4b_e2\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t4b_e2\tools\oraculo)
+   Compiling replay v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t4b_e2\tools\replay)
+    Finished `release` profile [optimized] target(s) in 32.48s
+     Running `C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_t4b\release\replay.exe todas 'C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue' grabaciones`
+grabaciones\combate_1_1.opgrab: igual (1800 pasos)
+grabaciones\combate_1_3.opgrab: igual (1800 pasos)
+grabaciones\combate_dos_jugadores_1_1.opgrab: igual (1800 pasos)
+grabaciones\dos_jugadores_1_1.opgrab: igual (900 pasos)
+grabaciones\escalera_1_2_0.opgrab: igual (231 pasos)
+grabaciones\escalera_1_2_1.opgrab: igual (231 pasos)
+grabaciones\escalera_1_3_0.opgrab: igual (231 pasos)
+grabaciones\paseo_1_1.opgrab: igual (900 pasos)
+grabaciones\paseo_1_2.opgrab: igual (900 pasos)
+grabaciones\paseo_1_3.opgrab: igual (900 pasos)
+grabaciones\piloto_1_1.opgrab: distinta desde el paso 3172
+  esperada:   3172 223C79B5F0F3F886 | ED77F60D 00920000 31136772 4410000 00000000 000000 0 5 983
+  obtenida:   3172 949C9E3375C1D7BE | ED77F60D 00920000 31136772 4410000 00000000 000000 0 5 983
+grabaciones\piloto_1_2.opgrab: igual (5400 pasos)
+grabaciones\piloto_1_3.opgrab: distinta desde el paso 4356
+  esperada:   4356 C20D5DF03968F6DD | 11399D4C 08B30000 240F774F EF90000 00000000 000000 0 3 983
+  obtenida:   4356 95EA9633A2624C9D | 11399D4C 08B30000 240F774F EF90000 00000000 000000 0 3 983
+grabaciones\piloto_2_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_3_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_4_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_5_1.opgrab: distinta desde el paso 2489
+  esperada:   2489 9EE9FC8BFBC08ABF | F5894D27 01CB0000 F779EA29 1770000 00000000 000000 0 7 999
+  obtenida:   2489 F040F06DAF27579E | F5894D27 01CB0000 F779EA29 1770000 00000000 000000 0 7 999
+grabaciones\piloto_7_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_9_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_dos_jugadores_1_1.opgrab: igual (3600 pasos)
+20 grabaciones, 3 distintas
+
+error: process didn't exit successfully: `C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_t4b\release\replay.exe todas 'C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue' grabaciones` (exit code: 1)

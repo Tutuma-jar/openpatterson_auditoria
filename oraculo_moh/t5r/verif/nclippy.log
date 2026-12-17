@@ -1,0 +1,11 @@
+   Compiling serde_core v1.0.230
+   Compiling zmij v1.0.23
+   Compiling hashbrown v0.17.2
+   Compiling serde_json v1.0.157
+   Compiling equivalent v1.0.3
+   Compiling indexmap v2.14.2
+   Compiling itoa v1.0.19
+   Compiling foldhash v0.2.0
+   Compiling memchr v2.8.4
+   Compiling nativo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R\tools\nativo)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 40.80s

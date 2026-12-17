@@ -1,0 +1,1 @@
+nativo: pasos hechos; vsync=4011 paso=000007D0 semilla=BB50F3AF pos=5328BC80,FEDC0000,F2F85D4A salud=00120000; DrawOTag=1998 primitivas=1404768; spu órdenes=4534 voces=174; CD lecturas=61 sectores=1810; lecturas bajas=46365

@@ -1,0 +1,141 @@
+# SquareRoot0 SDK 0x80016188 firma: (SDK: a0-a3 -> v0)
+llamada 1 paso=0
+  arg a0:u32=x86:0C663F08
+  arg a1:u32=ram:8009EC6E
+  arg a2:u32=&Moon_InitPrims
+  arg a3:u32=x86:000003FC
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=14408 (0x00003848)
+llamada 2 paso=0
+  arg a0:u32=x86:16FEDC1D
+  arg a1:u32=ram:8009EC71
+  arg a2:u32=x86:000001B5
+  arg a3:u32=x86:000003FC
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=19536 (0x00004C50)
+llamada 3 paso=0
+  arg a0:u32=x86:117954C8
+  arg a1:u32=ram:8009EC75
+  arg a2:u32=x86:000007D5
+  arg a3:u32=x86:000003FC
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=17008 (0x00004270)
+llamada 4 paso=0
+  arg a0:u32=x86:24776838
+  arg a1:u32=ram:8009EC7A
+  arg a2:u32=x86:000005EB
+  arg a3:u32=x86:000003FC
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=24660 (0x00006054)
+llamada 5 paso=0
+  arg a0:u32=x86:00A69001
+  arg a1:u32=ram:8009EC80
+  arg a2:u32=x86:000005FC
+  arg a3:u32=x86:000003FC
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3298 (0x00000CE2)
+llamada 6 paso=0
+  arg a0:u32=x86:22A8781D
+  arg a1:u32=ram:8009EC87
+  arg a2:u32=x86:000002C3
+  arg a3:u32=x86:000003FC
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=24056 (0x00005DF8)
+llamada 7 paso=0
+  arg a0:u32=x86:039A1DD8
+  arg a1:u32=ram:8009EC87
+  arg a2:u32=x86:00000A4B
+  arg a3:u32=x86:000003FC
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=7764 (0x00001E54)
+llamada 8 paso=0
+  arg a0:u32=x86:02B75010
+  arg a1:u32=ram:8009EC88
+  arg a2:u32=x86:00000FCE
+  arg a3:u32=x86:000003FC
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=6734 (0x00001A4E)
+llamada 9 paso=0
+  arg a0:u32=x86:159B0678
+  arg a1:u32=ram:8009EC8A
+  arg a2:u32=x86:0000076D
+  arg a3:u32=x86:000003FC
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=18992 (0x00004A30)
+llamada 10 paso=0
+  arg a0:u32=x86:24BF9000
+  arg a1:u32=ram:8009EC8D
+  arg a2:u32=x86:00000A02
+  arg a3:u32=x86:000003FC
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=24744 (0x000060A8)
+llamada 11 paso=0
+  arg a0:u32=x86:0956FCFD
+  arg a1:u32=ram:8009EC91
+  arg a2:u32=x86:00000B43
+  arg a3:u32=x86:000003FC
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=12498 (0x000030D2)
+llamada 12 paso=0
+  arg a0:u32=x86:21347348
+  arg a1:u32=ram:8009EC96
+  arg a2:u32=x86:00000FAC
+  arg a3:u32=x86:000003FC
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=23528 (0x00005BE8)
+llamada 13 paso=0
+  arg a0:u32=x86:09EF2001
+  arg a1:u32=ram:8009EC9C
+  arg a2:u32=x86:00000720
+  arg a3:u32=x86:000003FC
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=12870 (0x00003246)
+llamada 14 paso=0
+  arg a0:u32=x86:27C6E948
+  arg a1:u32=ram:8009ECA3
+  arg a2:u32=x86:00000BD6
+  arg a3:u32=x86:000003FC
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=25824 (0x000064E0)
+llamada 15 paso=0
+  arg a0:u32=x86:042C3240
+  arg a1:u32=ram:8009ECA3
+  arg a2:u32=x86:00000040
+  arg a3:u32=x86:000003FC
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=8318 (0x0000207E)
+llamada 16 paso=0
+  arg a0:u32=x86:11D01F10
+  arg a1:u32=ram:8009ECA4
+  arg a2:u32=x86:000000A8
+  arg a3:u32=x86:000003FC
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=17256 (0x00004368)
+llamada 17 paso=0
+  arg a0:u32=x86:147F901D
+  arg a1:u32=ram:8009ECA6
+  arg a2:u32=x86:000003EE
+  arg a3:u32=x86:000003FC
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=18432 (0x00004800)
+llamada 18 paso=0
+  arg a0:u32=x86:1DC6525D
+  arg a1:u32=ram:8009ECA9
+  arg a2:u32=x86:0000083E
+  arg a3:u32=x86:000003FC
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=22340 (0x00005744)
+llamada 19 paso=0
+  arg a0:u32=x86:0E7A6400
+  arg a1:u32=ram:8009ECAD
+  arg a2:u32=x86:000002EB
+  arg a3:u32=x86:000003FC
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=15562 (0x00003CCA)
+llamada 20 paso=0
+  arg a0:u32=x86:22552B68
+  arg a1:u32=ram:8009ECB2
+  arg a2:u32=x86:00000B76
+  arg a3:u32=x86:000003FC
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=23968 (0x00005DA0)

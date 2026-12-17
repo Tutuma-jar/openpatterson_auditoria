@@ -1,0 +1,12 @@
+e363ab3 app: La cámara de la muerte se monta en camara_de_p 0
+0d78df7 sim: La matriz de la vista no normaliza la derecha n 0
+28d0de1 sim: La cámara de la muerte empieza el paso despué 0
+1b5545e oraculo: Camera_FromAnim y Camera_Shake del port se  0
+ab63586 sim: La cámara de la muerte empieza con los desplaz 0
+e818d0c oraculo: Las estrellas, el degradado del cielo y sus 0
+ff92751 render: La luna se deja de dibujar donde la GTE satu 0
+3b9b80c oraculo: Lo que ObjDef_InitFromTSP lee de los compar 0
+061e745 oraculo: La distancia de visión de Camera_Init se c 0
+af9d699 game: La cámara de la muerte sigue de una vida a ot 0
+d8d72b1 oraculo: La articulación y la posición del fogonaz 0
+d7266c5 oraculo: La primitiva de las marcas de Decal_InitPri 0

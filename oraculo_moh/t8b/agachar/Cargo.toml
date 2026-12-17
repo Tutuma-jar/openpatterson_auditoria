@@ -1,0 +1,9 @@
+[package]
+name = "agachar"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+sim = { path = "../../../openpatterson_rust/crates/sim" }
+
+[workspace]

@@ -1,0 +1,24 @@
+
+running 1 test
+test moon_draw ... FAILED
+
+failures:
+
+---- moon_draw stdout ----
+
+thread 'moon_draw' (1608) panicked at tools\oraculo\tests\t8_m07.rs:831:36:
+apuntar_1_1 paso 379: el port no ve la luna
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    moon_draw
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 12 filtered out; finished in 0.05s
+
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\crates\render)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\crates\app)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\tools\oraculo)
+    Finished `release` profile [optimized] target(s) in 11.80s
+     Running tests\t8_m07.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t8w\release\build\oraculo/0663fef4808a7a37\out\t8_m07-0663fef4808a7a37.exe)
+error: test failed, to rerun pass `-p oraculo --test t8_m07`

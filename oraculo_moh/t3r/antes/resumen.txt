@@ -1,0 +1,12 @@
+build 0
+t3_ninguna 0
+oraculo_ninguna 0
+t3_zoom 0
+oraculo_zoom 1
+t3_dano 101
+oraculo_dano 0
+t3_vista 0
+oraculo_vista 1
+t3_detras 0
+oraculo_detras 1
+FIN

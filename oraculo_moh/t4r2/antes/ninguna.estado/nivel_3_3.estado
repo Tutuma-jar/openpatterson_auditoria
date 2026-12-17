@@ -1,0 +1,7 @@
+1798 pasos comparados (nativo hasta el 1799, port hasta el 1800)
+primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+  rand.semilla: desde el paso 1 (1798 pasos): paso 1 rand.semilla: nativo 3583612070 port 4252610049
+comparador P
+1799 pasos; sonidos: 1799 iguales; 1 pedidos en el nativo, 1 en el port
+primera diferencia de sonidos: ninguna
+nativo (sin pareja en el port): ot F4:28768 FT4:3610 GT3:833570 MODO:1798 TILE:3596; 2D 0; encendidos de la SPU 2

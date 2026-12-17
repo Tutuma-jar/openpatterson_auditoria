@@ -1,0 +1,223 @@
+Ai_InPlayerSights NINGUNA
+AnimCmd_Nop73 NINGUNA
+inl_LadderCheck apuntar_level2p_12_1=2434@584 azar_12_1=3216@1993 azar_12_3=7082@60 azar_12_7=5882@660 level2p_12_1=2434@584
+Ladder_Update apuntar_level2p_12_1=1217@584 azar_12_1=1608@1993 azar_12_3=3541@60 azar_12_7=2941@660 level2p_12_1=1217@584
+SpawnByType NINGUNA
+Camera_FromTargetAnim azar_12_1=17@2508 azar_12_2=11@3293 azar_12_4=56@1652 azar_12_5=54@2580
+CtlDigitalSetButtons NINGUNA
+CtlAxisSetStick NINGUNA
+CtlLoadSchemeAltered NINGUNA
+Debris_OnDelete apuntar_level2p_12_1=91@103 azar_12_1=123@133 azar_12_2=90@127 azar_12_3=48@84 azar_12_4=136@131 azar_12_5=121@163 azar_12_6=64@90 azar_12_7=100@107 level2p_12_1=94@101
+Level_SetState NINGUNA
+CreateCamerasAndPlayers apuntar_level2p_12_1=1@1 azar_12_1=1@1 azar_12_2=1@1 azar_12_3=1@1 azar_12_4=1@1 azar_12_5=1@1 azar_12_6=1@1 azar_12_7=1@1 level2p_12_1=1@1
+LoadExtraObjDefs apuntar_level2p_12_1=3@1 azar_12_1=3@1 azar_12_2=3@1 azar_12_3=3@1 azar_12_4=3@1 azar_12_5=3@1 azar_12_6=3@1 azar_12_7=3@1 level2p_12_1=3@1
+Match_CharacterName azar_12_1=4@2507 azar_12_2=6@3292 azar_12_3=2@3600 azar_12_4=10@1651 azar_12_5=8@2579 azar_12_6=2@3600 azar_12_7=2@3600
+Match_WeaponSet apuntar_level2p_12_1=83@1 azar_12_1=83@1 azar_12_2=65@1 azar_12_3=114@1 azar_12_4=62@1 azar_12_5=65@1 azar_12_6=100@1 azar_12_7=77@1 level2p_12_1=83@1
+PlayerBodyPose_Stub NINGUNA
+Obj_ClearPartsTouched apuntar_level2p_12_1=40132@1 azar_12_1=77834@1 azar_12_2=62935@1 azar_12_3=105803@1 azar_12_4=67121@1 azar_12_5=69013@1 azar_12_6=86544@1 azar_12_7=80714@1 level2p_12_1=40282@1
+Obj_Hurt azar_12_1=4@2503 azar_12_2=4@3288 azar_12_4=25@1014 azar_12_5=2@1329
+Obj_UpdateBounds apuntar_level2p_12_1=1456@1 azar_12_1=2315@1 azar_12_2=1832@1 azar_12_3=5276@1 azar_12_4=3868@1 azar_12_5=2307@1 azar_12_6=2080@1 azar_12_7=2132@1 level2p_12_1=2030@1
+Obj_TrackBounds apuntar_level2p_12_1=40132@1 azar_12_1=77834@1 azar_12_2=62935@1 azar_12_3=105803@1 azar_12_4=67121@1 azar_12_5=69013@1 azar_12_6=86544@1 azar_12_7=80714@1 level2p_12_1=40282@1
+Obj_TickOffscreen apuntar_level2p_12_1=48786@1 azar_12_1=87765@1 azar_12_2=72370@1 azar_12_3=155053@1 azar_12_4=69879@1 azar_12_5=84980@1 azar_12_6=131097@1 azar_12_7=85929@1 level2p_12_1=49449@1
+Obj_DefaultDraw apuntar_level2p_12_1=54942@1 azar_12_1=100704@1 azar_12_2=82794@1 azar_12_3=164575@1 azar_12_4=81772@1 azar_12_5=98785@1 azar_12_6=143083@1 azar_12_7=106004@1 level2p_12_1=54942@1
+Player_UpdateBodyMatrix apuntar_level2p_12_1=3602@1 azar_12_1=7203@1 azar_12_2=7203@1 azar_12_3=7202@1 azar_12_4=7204@1 azar_12_5=7203@1 azar_12_6=7202@1 azar_12_7=7202@1 level2p_12_1=3602@1
+FreeRenderObject apuntar_level2p_12_1=28@1 azar_12_1=80@1 azar_12_2=73@1 azar_12_3=108@1 azar_12_4=140@1 azar_12_5=101@1 azar_12_6=94@1 azar_12_7=88@1 level2p_12_1=28@1
+Obj_InitDefaults apuntar_level2p_12_1=393@1 azar_12_1=589@1 azar_12_2=407@1 azar_12_3=371@1 azar_12_4=644@1 azar_12_5=564@1 azar_12_6=324@1 azar_12_7=466@1 level2p_12_1=398@1
+ObjList_InsertAfterCamera apuntar_level2p_12_1=270@1 azar_12_1=400@1 azar_12_2=277@1 azar_12_3=204@1 azar_12_4=436@1 azar_12_5=388@1 azar_12_6=211@1 azar_12_7=318@1 level2p_12_1=275@1
+Obj_CollideAll apuntar_level2p_12_1=1800@1 azar_12_1=3600@1 azar_12_2=3600@1 azar_12_3=3600@1 azar_12_4=3600@1 azar_12_5=3600@1 azar_12_6=3600@1 azar_12_7=3600@1 level2p_12_1=1800@1
+Obj_ApproxDistXZ apuntar_level2p_12_1=3597@1 azar_12_1=7197@1 azar_12_2=7197@1 azar_12_3=7197@1 azar_12_4=7197@1 azar_12_5=7197@1 azar_12_6=7197@1 azar_12_7=7197@1 level2p_12_1=3597@1
+SetPushDir apuntar_level2p_12_1=1@1 azar_12_1=1@1 azar_12_2=1@1 azar_12_3=1@1 azar_12_4=1@1 azar_12_5=1@1 azar_12_6=1@1 azar_12_7=1@1 level2p_12_1=1@1
+Pose_Blend apuntar_level2p_12_1=3597@1 azar_12_1=7179@1 azar_12_2=7185@1 azar_12_3=7197@1 azar_12_4=7139@1 azar_12_5=7142@1 azar_12_6=7197@1 azar_12_7=7197@1 level2p_12_1=3597@1
+Obj_PoseSkeletonThunk apuntar_level2p_12_1=3597@1 azar_12_1=7197@1 azar_12_2=7197@1 azar_12_3=7197@1 azar_12_4=7197@1 azar_12_5=7197@1 azar_12_6=7197@1 azar_12_7=7197@1 level2p_12_1=3597@1
+Pose_SlerpQuarter apuntar_level2p_12_1=3597@1 azar_12_1=7179@1 azar_12_2=7185@1 azar_12_3=7197@1 azar_12_4=7139@1 azar_12_5=7142@1 azar_12_6=7197@1 azar_12_7=7197@1 level2p_12_1=3597@1
+Projectile_Create apuntar_level2p_12_1=111@66 azar_12_1=177@83 azar_12_2=118@92 azar_12_3=155@43 azar_12_4=196@93 azar_12_5=164@128 azar_12_6=101@57 azar_12_7=136@68 level2p_12_1=111@64
+Scene_Draw apuntar_level2p_12_1=3597@1 azar_12_1=7197@1 azar_12_2=7197@1 azar_12_3=7197@1 azar_12_4=7197@1 azar_12_5=7197@1 azar_12_6=7197@1 azar_12_7=7197@1 level2p_12_1=3597@1
+SoundQueue_Push apuntar_level2p_12_1=3@1 azar_12_1=3@1 azar_12_2=3@1 azar_12_3=3@1 azar_12_4=3@1 azar_12_5=3@1 azar_12_6=3@1 azar_12_7=3@1 level2p_12_1=3@1
+SoundQueue_Update apuntar_level2p_12_1=1800@1 azar_12_1=3600@1 azar_12_2=3600@1 azar_12_3=3600@1 azar_12_4=3600@1 azar_12_5=3600@1 azar_12_6=3600@1 azar_12_7=3600@1 level2p_12_1=1800@1
+Sound_CalcVolume apuntar_level2p_12_1=1446@1 azar_12_1=2515@1 azar_12_2=1731@1 azar_12_3=1886@1 azar_12_4=3104@1 azar_12_5=2451@1 azar_12_6=1404@1 azar_12_7=2047@1 level2p_12_1=1472@1
+SpawnEntityPickup apuntar_level2p_12_1=83@1 azar_12_1=83@1 azar_12_2=65@1 azar_12_3=114@1 azar_12_4=62@1 azar_12_5=65@1 azar_12_6=100@1 azar_12_7=77@1 level2p_12_1=83@1
+Player_PickSpawnPoint azar_12_1=1@2525 azar_12_2=1@3304 azar_12_4=2@1688 azar_12_5=1@2634
+DrawCtx_SetViewSize apuntar_level2p_12_1=1@1 azar_12_1=1@1 azar_12_2=1@1 azar_12_3=1@1 azar_12_4=1@1 azar_12_5=1@1 azar_12_6=1@1 azar_12_7=1@1 level2p_12_1=1@1
+DrawCtx_SetEnvs apuntar_level2p_12_1=1@1 azar_12_1=1@1 azar_12_2=1@1 azar_12_3=1@1 azar_12_4=1@1 azar_12_5=1@1 azar_12_6=1@1 azar_12_7=1@1 level2p_12_1=1@1
+InitDisplay apuntar_level2p_12_1=1@1 azar_12_1=1@1 azar_12_2=1@1 azar_12_3=1@1 azar_12_4=1@1 azar_12_5=1@1 azar_12_6=1@1 azar_12_7=1@1 level2p_12_1=1@1
+DrawSplitLine apuntar_level2p_12_1=3597@1 azar_12_1=7197@1 azar_12_2=7197@1 azar_12_3=7197@1 azar_12_4=7197@1 azar_12_5=7197@1 azar_12_6=7197@1 azar_12_7=7197@1 level2p_12_1=3597@1
+DrawFrame apuntar_level2p_12_1=1799@1 azar_12_1=3599@1 azar_12_2=3599@1 azar_12_3=3599@1 azar_12_4=3599@1 azar_12_5=3599@1 azar_12_6=3599@1 azar_12_7=3599@1 level2p_12_1=1799@1
+Frame_Wait apuntar_level2p_12_1=1799@1 azar_12_1=3599@1 azar_12_2=3599@1 azar_12_3=3599@1 azar_12_4=3599@1 azar_12_5=3599@1 azar_12_6=3599@1 azar_12_7=3599@1 level2p_12_1=1799@1
+Frame_Flush apuntar_level2p_12_1=1799@1 azar_12_1=3599@1 azar_12_2=3599@1 azar_12_3=3599@1 azar_12_4=3599@1 azar_12_5=3599@1 azar_12_6=3599@1 azar_12_7=3599@1 level2p_12_1=1799@1
+Frame_Begin apuntar_level2p_12_1=3597@1 azar_12_1=7197@1 azar_12_2=7197@1 azar_12_3=7197@1 azar_12_4=7197@1 azar_12_5=7197@1 azar_12_6=7197@1 azar_12_7=7197@1 level2p_12_1=3597@1
+Frame_DrawView2 apuntar_level2p_12_1=1798@3 azar_12_1=3598@3 azar_12_2=3598@3 azar_12_3=3598@3 azar_12_4=3598@3 azar_12_5=3598@3 azar_12_6=3598@3 azar_12_7=3598@3 level2p_12_1=1798@3
+Level_ResetGraph apuntar_level2p_12_1=1@1 azar_12_1=1@1 azar_12_2=1@1 azar_12_3=1@1 azar_12_4=1@1 azar_12_5=1@1 azar_12_6=1@1 azar_12_7=1@1 level2p_12_1=1@1
+Display_SetHeight apuntar_level2p_12_1=1@1 azar_12_1=1@1 azar_12_2=1@1 azar_12_3=1@1 azar_12_4=1@1 azar_12_5=1@1 azar_12_6=1@1 azar_12_7=1@1 level2p_12_1=1@1
+Level_InitSystems apuntar_level2p_12_1=1@1 azar_12_1=1@1 azar_12_2=1@1 azar_12_3=1@1 azar_12_4=1@1 azar_12_5=1@1 azar_12_6=1@1 azar_12_7=1@1 level2p_12_1=1@1
+ShutdownSystem NINGUNA
+MainLoop apuntar_level2p_12_1=1799@1 azar_12_1=3599@1 azar_12_2=3599@1 azar_12_3=3599@1 azar_12_4=3599@1 azar_12_5=3599@1 azar_12_6=3599@1 azar_12_7=3599@1 level2p_12_1=1799@1
+ResetLevelStats apuntar_level2p_12_1=2@1 azar_12_1=3@1 azar_12_2=3@1 azar_12_3=2@1 azar_12_4=4@1 azar_12_5=3@1 azar_12_6=2@1 azar_12_7=2@1 level2p_12_1=2@1
+Player_Restart apuntar_level2p_12_1=2@1 azar_12_1=3@1 azar_12_2=3@1 azar_12_3=2@1 azar_12_4=4@1 azar_12_5=3@1 azar_12_6=2@1 azar_12_7=2@1 level2p_12_1=2@1
+Player_NewLife apuntar_level2p_12_1=2@1 azar_12_1=3@1 azar_12_2=3@1 azar_12_3=2@1 azar_12_4=4@1 azar_12_5=3@1 azar_12_6=2@1 azar_12_7=2@1 level2p_12_1=2@1
+Decals_Reset apuntar_level2p_12_1=1@1 azar_12_1=1@1 azar_12_2=1@1 azar_12_3=1@1 azar_12_4=1@1 azar_12_5=1@1 azar_12_6=1@1 azar_12_7=1@1 level2p_12_1=1@1
+InitNewLife apuntar_level2p_12_1=1@1 azar_12_1=1@1 azar_12_2=1@1 azar_12_3=1@1 azar_12_4=1@1 azar_12_5=1@1 azar_12_6=1@1 azar_12_7=1@1 level2p_12_1=1@1
+Player_Respawn azar_12_1=1@2525 azar_12_2=1@3304 azar_12_4=2@1688 azar_12_5=1@2634
+UpdateLevelStats NINGUNA
+Level_Exit NINGUNA
+SetBackColor apuntar_level2p_12_1=1@1 azar_12_1=1@1 azar_12_2=1@1 azar_12_3=1@1 azar_12_4=1@1 azar_12_5=1@1 azar_12_6=1@1 azar_12_7=1@1 level2p_12_1=1@1
+Match_ReadLimits apuntar_level2p_12_1=1@1 azar_12_1=1@1 azar_12_2=1@1 azar_12_3=1@1 azar_12_4=1@1 azar_12_5=1@1 azar_12_6=1@1 azar_12_7=1@1 level2p_12_1=1@1
+InitLevel apuntar_level2p_12_1=1@1 azar_12_1=1@1 azar_12_2=1@1 azar_12_3=1@1 azar_12_4=1@1 azar_12_5=1@1 azar_12_6=1@1 azar_12_7=1@1 level2p_12_1=1@1
+Level_Respawn azar_12_1=1@2525 azar_12_2=1@3304 azar_12_4=2@1688 azar_12_5=1@2634
+Pause_StrafeEdge NINGUNA
+Pause_YawEdge NINGUNA
+MuteVoices NINGUNA
+OpenWindows NINGUNA
+DrawMain NINGUNA
+DrawConfirm NINGUNA
+Pause_Update apuntar_level2p_12_1=1799@1 azar_12_1=3599@1 azar_12_2=3599@1 azar_12_3=3599@1 azar_12_4=3599@1 azar_12_5=3599@1 azar_12_6=3599@1 azar_12_7=3599@1 level2p_12_1=1799@1
+Level_Run apuntar_level2p_12_1=1@1 azar_12_1=1@1 azar_12_2=1@1 azar_12_3=1@1 azar_12_4=1@1 azar_12_5=1@1 azar_12_6=1@1 azar_12_7=1@1 level2p_12_1=1@1
+inl_Cheat apuntar_level2p_12_1=2@1 azar_12_1=2@1 azar_12_2=2@1 azar_12_3=2@1 azar_12_4=2@1 azar_12_5=2@1 azar_12_6=2@1 azar_12_7=2@1 level2p_12_1=2@1
+level2p_entry apuntar_level2p_12_1=1@1 azar_12_1=1@1 azar_12_2=1@1 azar_12_3=1@1 azar_12_4=1@1 azar_12_5=1@1 azar_12_6=1@1 azar_12_7=1@1 level2p_12_1=1@1
+PauseSprites_Reset NINGUNA
+PauseSprites_Link apuntar_level2p_12_1=3597@1 azar_12_1=7197@1 azar_12_2=7197@1 azar_12_3=7197@1 azar_12_4=7197@1 azar_12_5=7197@1 azar_12_6=7197@1 azar_12_7=7197@1 level2p_12_1=3597@1
+Level_ShowEndScreen NINGUNA
+Match_ShowResults azar_12_1=1@3600 azar_12_2=1@3600 azar_12_3=1@3600 azar_12_4=1@3600 azar_12_5=1@3600 azar_12_6=1@3600 azar_12_7=1@3600
+Match_End NINGUNA
+Pickup_FindKind apuntar_level2p_12_1=24@1 azar_12_1=25@1 azar_12_2=22@1 azar_12_3=32@1 azar_12_4=23@1 azar_12_5=23@1 azar_12_6=28@1 azar_12_7=25@1 level2p_12_1=24@1
+Pickup_Create apuntar_level2p_12_1=24@1 azar_12_1=25@1 azar_12_2=22@1 azar_12_3=32@1 azar_12_4=23@1 azar_12_5=23@1 azar_12_6=28@1 azar_12_7=25@1 level2p_12_1=24@1
+Pickup_CreateForEntity apuntar_level2p_12_1=83@1 azar_12_1=83@1 azar_12_2=65@1 azar_12_3=114@1 azar_12_4=62@1 azar_12_5=65@1 azar_12_6=100@1 azar_12_7=77@1 level2p_12_1=83@1
+inl_CopyMatrix apuntar_level2p_12_1=10791@1 azar_12_1=21591@1 azar_12_2=21591@1 azar_12_3=21591@1 azar_12_4=21591@1 azar_12_5=21591@1 azar_12_6=21591@1 azar_12_7=21591@1 level2p_12_1=10791@1
+inl_DistV apuntar_level2p_12_1=7123@31 azar_12_1=10777@31 azar_12_2=12010@31 azar_12_3=10252@31 azar_12_4=9546@31 azar_12_5=10640@31 azar_12_6=9685@31 azar_12_7=10805@31 level2p_12_1=6900@31
+inl_ApproxLen2 apuntar_level2p_12_1=4746@31 azar_12_1=7158@31 azar_12_2=7992@31 azar_12_3=6832@31 azar_12_4=6346@31 azar_12_5=7058@31 azar_12_6=6424@31 azar_12_7=7111@31 level2p_12_1=4596@31
+inl_MinOf azar_12_5=8@1213 azar_12_7=16@2870
+inl_ToSV apuntar_level2p_12_1=9@798 azar_12_1=16@168 azar_12_2=27@637 azar_12_3=1584@81 azar_12_4=11@1150 azar_12_5=16@39 azar_12_6=955@80 azar_12_7=28@106 level2p_12_1=8@1272
+Player_SetStanding apuntar_level2p_12_1=10@1 azar_12_1=20@1 azar_12_2=18@1 azar_12_3=17@1 azar_12_4=16@1 azar_12_5=13@1 azar_12_6=18@1 azar_12_7=15@1 level2p_12_1=10@1
+Player_SetCrouching apuntar_level2p_12_1=3@759 azar_12_1=12@117 azar_12_2=11@227 azar_12_3=10@198 azar_12_4=8@505 azar_12_5=7@6 azar_12_6=10@286 azar_12_7=7@148 level2p_12_1=3@759
+Player_UpdateDead azar_12_1=17@2508 azar_12_2=11@3293 azar_12_4=56@1652 azar_12_5=54@2580
+Player_StartDeath azar_12_1=1@2507 azar_12_2=1@3292 azar_12_4=2@1651 azar_12_5=1@2579
+PlayerBody_LocalMotion apuntar_level2p_12_1=3303@1 azar_12_1=6899@1 azar_12_2=6947@1 azar_12_3=6705@1 azar_12_4=6530@1 azar_12_5=6781@1 azar_12_6=6794@1 azar_12_7=6691@1 level2p_12_1=3188@1
+PlayerBody_AnimSpeed apuntar_level2p_12_1=3303@1 azar_12_1=6915@1 azar_12_2=6957@1 azar_12_3=6705@1 azar_12_4=6581@1 azar_12_5=6834@1 azar_12_6=6794@1 azar_12_7=6691@1 level2p_12_1=3188@1
+PlayerBody_SetAnim apuntar_level2p_12_1=3303@1 azar_12_1=6916@1 azar_12_2=6958@1 azar_12_3=6705@1 azar_12_4=6586@1 azar_12_5=6835@1 azar_12_6=6794@1 azar_12_7=6691@1 level2p_12_1=3188@1
+PlayerBody_PickHurtAnim azar_12_1=3@2504 azar_12_4=23@1015 azar_12_5=9@1330
+PlayerBody_Advance apuntar_level2p_12_1=3600@1 azar_12_1=7200@1 azar_12_2=7200@1 azar_12_3=7200@1 azar_12_4=7200@1 azar_12_5=7200@1 azar_12_6=7200@1 azar_12_7=7200@1 level2p_12_1=3600@1
+PlayerBody_StartDeath azar_12_1=1@2507 azar_12_2=1@3292 azar_12_4=2@1651 azar_12_5=1@2579
+PlayerBody_UpdateDead azar_12_1=17@2508 azar_12_2=11@3293 azar_12_4=56@1652 azar_12_5=54@2580
+PlayerBody_Update apuntar_level2p_12_1=3600@1 azar_12_1=7182@1 azar_12_2=7188@1 azar_12_3=7200@1 azar_12_4=7142@1 azar_12_5=7145@1 azar_12_6=7200@1 azar_12_7=7200@1 level2p_12_1=3600@1
+PlayerApplyOptions apuntar_level2p_12_1=4@1 azar_12_1=4@1 azar_12_2=4@1 azar_12_3=4@1 azar_12_4=4@1 azar_12_5=4@1 azar_12_6=4@1 azar_12_7=4@1 level2p_12_1=4@1
+Player_NextSlot apuntar_level2p_12_1=2@744 azar_12_1=15@446 azar_12_2=14@1270 azar_12_3=25@17 azar_12_4=27@141 azar_12_5=22@273 azar_12_6=24@122 azar_12_7=18@20 level2p_12_1=2@744
+Player_UpdateMounted NINGUNA
+inl_PadPressed apuntar_level2p_12_1=3600@1 azar_12_1=7182@1 azar_12_2=7188@1 azar_12_3=7200@1 azar_12_4=7142@1 azar_12_5=7145@1 azar_12_6=7200@1 azar_12_7=7200@1 level2p_12_1=3600@1
+Player_Update apuntar_level2p_12_1=3600@1 azar_12_1=7183@1 azar_12_2=7189@1 azar_12_3=7200@1 azar_12_4=7144@1 azar_12_5=7146@1 azar_12_6=7200@1 azar_12_7=7200@1 level2p_12_1=3600@1
+Player_UseWeapon apuntar_level2p_12_1=3600@1 azar_12_1=7200@1 azar_12_2=7200@1 azar_12_3=7200@1 azar_12_4=7200@1 azar_12_5=7200@1 azar_12_6=7200@1 azar_12_7=7200@1 level2p_12_1=3600@1
+Player_OnCollide apuntar_level2p_12_1=803@20 azar_12_1=914@22 azar_12_2=1144@1 azar_12_3=2180@5 azar_12_4=1718@13 azar_12_5=994@8 azar_12_6=721@21 azar_12_7=1620@13 level2p_12_1=1141@20
+Player_DrawScope NINGUNA
+PrintControlConfig apuntar_level2p_12_1=1@1 azar_12_1=1@1 azar_12_2=1@1 azar_12_3=1@1 azar_12_4=1@1 azar_12_5=1@1 azar_12_6=1@1 azar_12_7=1@1 level2p_12_1=1@1
+Player_Draw apuntar_level2p_12_1=7194@1 azar_12_1=14394@1 azar_12_2=14394@1 azar_12_3=14394@1 azar_12_4=14394@1 azar_12_5=14394@1 azar_12_6=14394@1 azar_12_7=14394@1 level2p_12_1=7194@1
+Player_OnDelete NINGUNA
+Player_GetCtlMode apuntar_level2p_12_1=3602@1 azar_12_1=7184@1 azar_12_2=7190@1 azar_12_3=7202@1 azar_12_4=7144@1 azar_12_5=7147@1 azar_12_6=7202@1 azar_12_7=7202@1 level2p_12_1=3602@1
+Player_AimCamera apuntar_level2p_12_1=2845@1 azar_12_1=6846@1 azar_12_2=6864@1 azar_12_3=6934@1 azar_12_4=6590@1 azar_12_5=6768@1 azar_12_6=6985@1 azar_12_7=6868@1 level2p_12_1=3313@1
+inl_ResetPlayer apuntar_level2p_12_1=2@1 azar_12_1=3@1 azar_12_2=3@1 azar_12_3=2@1 azar_12_4=4@1 azar_12_5=3@1 azar_12_6=2@1 azar_12_7=2@1 level2p_12_1=2@1
+Player_Reset apuntar_level2p_12_1=4@1 azar_12_1=5@1 azar_12_2=5@1 azar_12_3=4@1 azar_12_4=6@1 azar_12_5=5@1 azar_12_6=4@1 azar_12_7=4@1 level2p_12_1=4@1
+Player_SetHandlers apuntar_level2p_12_1=4@1 azar_12_1=5@1 azar_12_2=5@1 azar_12_3=4@1 azar_12_4=6@1 azar_12_5=5@1 azar_12_6=4@1 azar_12_7=4@1 level2p_12_1=4@1
+Player_InitBodyWeapon apuntar_level2p_12_1=5@1 azar_12_1=13@1 azar_12_2=12@1 azar_12_3=17@1 azar_12_4=21@1 azar_12_5=16@1 azar_12_6=16@1 azar_12_7=14@1 level2p_12_1=5@1
+PlayerBody_InitHead apuntar_level2p_12_1=2@1 azar_12_1=2@1 azar_12_2=2@1 azar_12_3=2@1 azar_12_4=2@1 azar_12_5=2@1 azar_12_6=2@1 azar_12_7=2@1 level2p_12_1=2@1
+PlayerBody_InitCam apuntar_level2p_12_1=2@1 azar_12_1=2@1 azar_12_2=2@1 azar_12_3=2@1 azar_12_4=2@1 azar_12_5=2@1 azar_12_6=2@1 azar_12_7=2@1 level2p_12_1=2@1
+Player_InitBody apuntar_level2p_12_1=2@1 azar_12_1=2@1 azar_12_2=2@1 azar_12_3=2@1 azar_12_4=2@1 azar_12_5=2@1 azar_12_6=2@1 azar_12_7=2@1 level2p_12_1=2@1
+Player_Create apuntar_level2p_12_1=2@1 azar_12_1=2@1 azar_12_2=2@1 azar_12_3=2@1 azar_12_4=2@1 azar_12_5=2@1 azar_12_6=2@1 azar_12_7=2@1 level2p_12_1=2@1
+inl_SetupPlayer apuntar_level2p_12_1=2@1 azar_12_1=2@1 azar_12_2=2@1 azar_12_3=2@1 azar_12_4=2@1 azar_12_5=2@1 azar_12_6=2@1 azar_12_7=2@1 level2p_12_1=2@1
+Player_Init apuntar_level2p_12_1=2@1 azar_12_1=2@1 azar_12_2=2@1 azar_12_3=2@1 azar_12_4=2@1 azar_12_5=2@1 azar_12_6=2@1 azar_12_7=2@1 level2p_12_1=2@1
+Player_OnTouch apuntar_level2p_12_1=22@811 azar_12_1=18@995 azar_12_2=28@221 azar_12_3=3@880 azar_12_4=530@4 azar_12_5=97@249 azar_12_6=1@3172 azar_12_7=154@52 level2p_12_1=332@786
+Player_OnDamage apuntar_level2p_12_1=87@118 azar_12_1=174@147 azar_12_2=76@111 azar_12_3=34@101 azar_12_4=216@245 azar_12_5=116@141 azar_12_6=52@282 azar_12_7=91@153 level2p_12_1=85@64
+Player_DrawAimCross apuntar_level2p_12_1=674@61 azar_12_1=247@375 azar_12_2=162@49 azar_12_3=33@912 azar_12_4=113@202 azar_12_5=132@273 azar_12_6=56@602 azar_12_7=172@881 level2p_12_1=92@284
+Player_DrawCrosshair apuntar_level2p_12_1=3597@1 azar_12_1=7197@1 azar_12_2=7197@1 azar_12_3=7197@1 azar_12_4=7197@1 azar_12_5=7197@1 azar_12_6=7197@1 azar_12_7=7197@1 level2p_12_1=3597@1
+Player_ThrowGrenade azar_12_1=294@2212 azar_12_2=287@3061 azar_12_3=112@1466 azar_12_4=219@865 azar_12_5=30@507 azar_12_7=266@1019
+Player_Fire apuntar_level2p_12_1=3600@1 azar_12_1=6906@1 azar_12_2=6913@1 azar_12_3=7088@1 azar_12_4=6981@1 azar_12_5=7170@1 azar_12_6=7200@1 azar_12_7=6934@1 level2p_12_1=3600@1
+Player_SelectWeapon apuntar_level2p_12_1=3@1 azar_12_1=11@1 azar_12_2=10@1 azar_12_3=15@1 azar_12_4=19@1 azar_12_5=14@1 azar_12_6=14@1 azar_12_7=12@1 level2p_12_1=3@1
+inl_LenXZ apuntar_level2p_12_1=1804@31 azar_12_1=2858@31 azar_12_2=3986@31 azar_12_3=4562@31 azar_12_4=3038@31 azar_12_5=2196@31 azar_12_6=4332@31 azar_12_7=2540@31 level2p_12_1=1250@31
+Player_UpdateAim apuntar_level2p_12_1=3600@1 azar_12_1=5370@1 azar_12_2=6200@1 azar_12_3=5445@1 azar_12_4=5254@1 azar_12_5=6053@1 azar_12_6=4803@1 azar_12_7=5521@1 level2p_12_1=3600@1
+Player_CenterCrosshair apuntar_level2p_12_1=30@301
+Player_ClimbLadder apuntar_level2p_12_1=9@597 azar_12_1=101@1993 azar_12_3=165@61 azar_12_7=51@764 level2p_12_1=9@597
+PlayerAxis apuntar_level2p_12_1=9825@1 azar_12_1=21076@1 azar_12_2=21143@1 azar_12_3=21112@1 azar_12_4=20581@1 azar_12_5=20975@1 azar_12_6=21163@1 azar_12_7=21147@1 level2p_12_1=10473@1
+PlayerAxisWith apuntar_level2p_12_1=906@61 azar_12_1=339@375 azar_12_2=327@49 azar_12_3=298@6 azar_12_4=556@201 azar_12_5=380@273 azar_12_6=217@321 azar_12_7=334@61 level2p_12_1=318@283
+PlayerAxisWithFlag apuntar_level2p_12_1=2664@1 azar_12_1=6843@1 azar_12_2=6861@1 azar_12_3=6902@1 azar_12_4=6586@1 azar_12_5=6765@1 azar_12_6=6983@1 azar_12_7=6866@1 level2p_12_1=3282@1
+PlayerScaleAim apuntar_level2p_12_1=1812@61 azar_12_1=678@375 azar_12_2=654@49 azar_12_3=596@6 azar_12_4=1112@201 azar_12_5=760@273 azar_12_6=434@321 azar_12_7=668@61 level2p_12_1=636@283
+PlayerScale apuntar_level2p_12_1=5328@1 azar_12_1=13686@1 azar_12_2=13722@1 azar_12_3=13804@1 azar_12_4=13172@1 azar_12_5=13530@1 azar_12_6=13966@1 azar_12_7=13732@1 level2p_12_1=6564@1
+PlayerPitch apuntar_level2p_12_1=2664@1 azar_12_1=6843@1 azar_12_2=6861@1 azar_12_3=6902@1 azar_12_4=6586@1 azar_12_5=6765@1 azar_12_6=6983@1 azar_12_7=6866@1 level2p_12_1=3282@1
+PlayerPitchCenter NINGUNA
+Player_Control apuntar_level2p_12_1=3600@1 azar_12_1=7182@1 azar_12_2=7188@1 azar_12_3=7200@1 azar_12_4=7142@1 azar_12_5=7145@1 azar_12_6=7200@1 azar_12_7=7200@1 level2p_12_1=3600@1
+Player_DrawHud apuntar_level2p_12_1=3597@1 azar_12_1=7197@1 azar_12_2=7197@1 azar_12_3=7197@1 azar_12_4=7197@1 azar_12_5=7197@1 azar_12_6=7197@1 azar_12_7=7197@1 level2p_12_1=3597@1
+Player_PoseBody apuntar_level2p_12_1=3597@1 azar_12_1=7197@1 azar_12_2=7197@1 azar_12_3=7197@1 azar_12_4=7197@1 azar_12_5=7197@1 azar_12_6=7197@1 azar_12_7=7197@1 level2p_12_1=3597@1
+NearestPlayer NINGUNA
+Player_HideScore apuntar_level2p_12_1=4@1 azar_12_1=8@1 azar_12_2=9@1 azar_12_3=6@1 azar_12_4=12@1 azar_12_5=10@1 azar_12_6=6@1 azar_12_7=6@1 level2p_12_1=4@1
+Player_ShowScore azar_12_1=1@2507 azar_12_2=2@3292 azar_12_4=4@1651 azar_12_5=3@2579
+Player_AddKills apuntar_level2p_12_1=2@1 azar_12_1=4@1 azar_12_2=4@1 azar_12_3=2@1 azar_12_4=6@1 azar_12_5=4@1 azar_12_6=2@1 azar_12_7=2@1 level2p_12_1=2@1
+Player_CountHit NINGUNA
+Player_CountMelee azar_12_1=25@1047 azar_12_2=37@797 azar_12_3=38@656 azar_12_4=23@808 azar_12_5=34@1086 azar_12_6=36@466 azar_12_7=32@805 level2p_12_1=4@1553
+Player_HolsterWeapon apuntar_level2p_12_1=1@744 azar_12_1=7@446 azar_12_2=7@1270 azar_12_3=11@17 azar_12_4=12@141 azar_12_5=10@273 azar_12_6=12@122 azar_12_7=8@20 level2p_12_1=1@744
+AnnounceMatchStart apuntar_level2p_12_1=1@1 azar_12_1=1@1 azar_12_2=1@1 azar_12_3=1@1 azar_12_4=1@1 azar_12_5=1@1 azar_12_6=1@1 azar_12_7=1@1 level2p_12_1=1@1
+AnnounceLeader azar_12_1=1@3600 azar_12_2=1@3600 azar_12_3=1@3600 azar_12_4=1@3600 azar_12_5=1@3600 azar_12_6=1@3600 azar_12_7=1@3600
+Player_Taunt NINGUNA
+Powerup_Update apuntar_level2p_12_1=23896@1 azar_12_1=43096@1 azar_12_2=34134@1 azar_12_3=74916@1 azar_12_4=33446@1 azar_12_5=42152@1 azar_12_6=64372@1 azar_12_7=45650@1 level2p_12_1=23896@1
+Powerup_UpdateFalling apuntar_level2p_12_1=2216@1 azar_12_1=4016@1 azar_12_2=3648@1 azar_12_3=2593@1 azar_12_4=324@1 azar_12_5=384@1 azar_12_6=4144@1 azar_12_7=480@1 level2p_12_1=2216@1
+Powerup_UpdateHidden apuntar_level2p_12_1=1304@812 azar_12_1=8204@996 azar_12_2=5774@222 azar_12_3=4284@881 azar_12_4=7500@5 azar_12_5=1948@2297 azar_12_6=428@3173 azar_12_7=8350@53 level2p_12_1=1304@812
+Powerup_ShowRefused NINGUNA
+Powerup_Announce apuntar_level2p_12_1=2@811 azar_12_1=6@995 azar_12_2=5@221 azar_12_3=3@880 azar_12_4=5@4 azar_12_5=2@2296 azar_12_6=1@3172 azar_12_7=7@52 level2p_12_1=2@811
+Powerup_Taken apuntar_level2p_12_1=2@811 azar_12_1=7@995 azar_12_2=5@221 azar_12_3=3@880 azar_12_4=6@4 azar_12_5=3@2296 azar_12_6=1@3172 azar_12_7=7@52 level2p_12_1=2@811
+Powerup_CanTake apuntar_level2p_12_1=22@811 azar_12_1=24@995 azar_12_2=17@221 azar_12_3=3@880 azar_12_4=472@4 azar_12_5=37@249 azar_12_6=1@3172 azar_12_7=29@52 level2p_12_1=332@786
+Powerup_OnTouchHealth apuntar_level2p_12_1=20@1702 azar_12_4=409@354 azar_12_5=18@249 azar_12_7=22@509 level2p_12_1=330@786
+Powerup_OnTouchAmmo apuntar_level2p_12_1=2@811 azar_12_1=6@995 azar_12_2=5@221 azar_12_3=3@880 azar_12_4=5@4 azar_12_5=2@2296 azar_12_6=1@3172 azar_12_7=7@52 level2p_12_1=2@811
+Powerup_OnTouchDrop azar_12_1=18@2507 azar_12_2=12@3292 azar_12_4=58@1651 azar_12_5=17@2579
+Powerup_OnTouchFireRate NINGUNA
+Powerup_OnTouchAchilles NINGUNA
+Powerup_OnTouchRicochet NINGUNA
+Powerup_OnTouchDamageUp NINGUNA
+Powerup_OnTouchDamageDown NINGUNA
+Powerup_OnTouchAir NINGUNA
+Powerup_OnTouchSwapAmmo NINGUNA
+Powerup_OnTouchFreeze NINGUNA
+Powerup_OnTouchSlow NINGUNA
+Powerup_OnTouchReverse NINGUNA
+Powerup_OnTouchRandom NINGUNA
+Powerup_OnTouchForce NINGUNA
+Powerup_OnTouchBlink NINGUNA
+Powerup_InitHealth apuntar_level2p_12_1=5@1 azar_12_1=5@1 azar_12_2=4@1 azar_12_3=8@1 azar_12_4=2@1 azar_12_5=4@1 azar_12_6=6@1 azar_12_7=3@1 level2p_12_1=5@1
+Powerup_InitAmmo apuntar_level2p_12_1=9@1 azar_12_1=9@1 azar_12_2=7@1 azar_12_3=14@1 azar_12_4=9@1 azar_12_5=8@1 azar_12_6=12@1 azar_12_7=12@1 level2p_12_1=9@1
+Powerup_InitDrop azar_12_1=1@2507 azar_12_2=1@3292 azar_12_4=2@1651 azar_12_5=1@2579
+Powerup_InitFireRate NINGUNA
+Powerup_InitAchilles NINGUNA
+Powerup_InitRicochet NINGUNA
+Powerup_InitDamageUp NINGUNA
+Powerup_InitDamageDown NINGUNA
+Powerup_InitAir NINGUNA
+Powerup_InitSwapAmmo NINGUNA
+Powerup_InitFreeze NINGUNA
+Powerup_InitSlow NINGUNA
+Powerup_InitReverse NINGUNA
+Powerup_InitRandom NINGUNA
+Powerup_InitForce NINGUNA
+Powerup_InitBlink NINGUNA
+Powerup_InitWeaponAmmo apuntar_level2p_12_1=10@1 azar_12_1=10@1 azar_12_2=10@1 azar_12_3=10@1 azar_12_4=10@1 azar_12_5=10@1 azar_12_6=10@1 azar_12_7=10@1 level2p_12_1=10@1
+Player_DropPowerup azar_12_1=1@2507 azar_12_2=1@3292 azar_12_4=2@1651 azar_12_5=1@2579
+Powerups_ShowList NINGUNA
+Powerup_Grant NINGUNA
+Powerup_Expire NINGUNA
+Powerups_Pause azar_12_1=1@2507 azar_12_2=1@3292 azar_12_4=2@1651 azar_12_5=1@2579
+Powerups_Resume apuntar_level2p_12_1=7@1 azar_12_1=9@1 azar_12_2=9@1 azar_12_3=7@1 azar_12_4=11@1 azar_12_5=9@1 azar_12_6=7@1 azar_12_7=7@1 level2p_12_1=7@1
+Powerups_Update apuntar_level2p_12_1=3604@1 azar_12_1=7188@1 azar_12_2=7194@1 azar_12_3=7204@1 azar_12_4=7150@1 azar_12_5=7151@1 azar_12_6=7204@1 azar_12_7=7204@1 level2p_12_1=3604@1
+SolidProp_Update NINGUNA
+SolidProp_Create NINGUNA
+Radar_InitFrame apuntar_level2p_12_1=2@1 azar_12_1=2@1 azar_12_2=2@1 azar_12_3=2@1 azar_12_4=2@1 azar_12_5=2@1 azar_12_6=2@1 azar_12_7=2@1 level2p_12_1=2@1
+Radar_InitRing apuntar_level2p_12_1=2@1 azar_12_1=2@1 azar_12_2=2@1 azar_12_3=2@1 azar_12_4=2@1 azar_12_5=2@1 azar_12_6=2@1 azar_12_7=2@1 level2p_12_1=2@1
+inl_Rival apuntar_level2p_12_1=3597@1 azar_12_1=7197@1 azar_12_2=7197@1 azar_12_3=7197@1 azar_12_4=7197@1 azar_12_5=7197@1 azar_12_6=7197@1 azar_12_7=7197@1 level2p_12_1=3597@1
+Radar_DrawBlip apuntar_level2p_12_1=3597@1 azar_12_1=7197@1 azar_12_2=7197@1 azar_12_3=7197@1 azar_12_4=7197@1 azar_12_5=7197@1 azar_12_6=7197@1 azar_12_7=7197@1 level2p_12_1=3597@1
+Radar_Draw apuntar_level2p_12_1=3597@1 azar_12_1=7197@1 azar_12_2=7197@1 azar_12_3=7197@1 azar_12_4=7197@1 azar_12_5=7197@1 azar_12_6=7197@1 azar_12_7=7197@1 level2p_12_1=3597@1
+inl_NodeInView NINGUNA
+inl_AddNode NINGUNA
+inl_CullNode NINGUNA
+inl_InitCullView NINGUNA
+Compartment_CullTree NINGUNA
+Compartment_Draw apuntar_level2p_12_1=14388@1 azar_12_1=28788@1 azar_12_2=28788@1 azar_12_3=28788@1 azar_12_4=28788@1 azar_12_5=28788@1 azar_12_6=28788@1 azar_12_7=28788@1 level2p_12_1=14388@1
+Decal_InitPrim apuntar_level2p_12_1=216@66 azar_12_1=346@96 azar_12_2=216@94 azar_12_3=106@47 azar_12_4=352@94 azar_12_5=292@129 azar_12_6=162@57 azar_12_7=254@70 level2p_12_1=218@65
+inl_TriDepth apuntar_level2p_12_1=43104@67 azar_12_1=130998@97 azar_12_2=89933@95 azar_12_3=55785@47 azar_12_4=122243@94 azar_12_5=131903@130 azar_12_6=72281@58 azar_12_7=153294@70 level2p_12_1=45329@65
+inl_TriVisible apuntar_level2p_12_1=163798@66 azar_12_1=546286@96 azar_12_2=462442@94 azar_12_3=292999@47 azar_12_4=566868@94 azar_12_5=504268@129 azar_12_6=341367@57 azar_12_7=534336@70 level2p_12_1=185316@65
+Decals_Draw apuntar_level2p_12_1=3597@1 azar_12_1=7197@1 azar_12_2=7197@1 azar_12_3=7197@1 azar_12_4=7197@1 azar_12_5=7197@1 azar_12_6=7197@1 azar_12_7=7197@1 level2p_12_1=3597@1
+ObjDef_InitFromTSP apuntar_level2p_12_1=4@1 azar_12_1=4@1 azar_12_2=4@1 azar_12_3=4@1 azar_12_4=4@1 azar_12_5=4@1 azar_12_6=4@1 azar_12_7=4@1 level2p_12_1=4@1
+StartCompartmentStream NINGUNA
+FinishCompartmentLoad NINGUNA
+Compartment_LoadNow apuntar_level2p_12_1=4@1 azar_12_1=4@1 azar_12_2=4@1 azar_12_3=4@1 azar_12_4=4@1 azar_12_5=4@1 azar_12_6=4@1 azar_12_7=4@1 level2p_12_1=4@1
+DeleteTSPFile NINGUNA

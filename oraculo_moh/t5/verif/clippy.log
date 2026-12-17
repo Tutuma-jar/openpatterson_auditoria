@@ -1,0 +1,7 @@
+    Checking app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\app)
+    Checking replay v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\tools\replay)
+    Checking render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\render)
+    Checking servidor v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\tools\servidor)
+    Checking net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\net)
+    Checking game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\game)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 7.34s

@@ -1,0 +1,7 @@
+10 (3, None, Some(256), None, Some(243), Some(Jugador(0)))
+11 (120, None, Some(256), None, Some(256), None)
+187 (3, None, Some(217), None, Some(76), Some(Jugador(0)))
+187 (3, None, Some(49), None, Some(76), Some(Jugador(0)))
+187 (3, None, Some(48), None, Some(76), Some(Jugador(0)))
+187 (3, None, Some(3), None, Some(76), Some(Jugador(0)))
+187 (3, None, Some(2), None, Some(76), Some(Jugador(0)))

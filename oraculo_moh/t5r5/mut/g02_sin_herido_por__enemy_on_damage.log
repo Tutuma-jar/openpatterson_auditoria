@@ -1,0 +1,37 @@
+# crates/sim/src/proyectil.rs
+# - '    en.anim.poner_var(evar::HERIDO_POR, obj_tipo::JUGADOR);\n    en.anim.poner_var(evar::PIEZA, ib as i32);'
+# + '    en.anim.poner_var(evar::PIEZA, ib as i32);'
+warning: unused import: `tipo as obj_tipo`
+    --> crates\sim\src\proyectil.rs:3111:32
+     |
+3111 |     use crate::enemigo::{evar, tipo as obj_tipo};
+     |                                ^^^^^^^^^^^^^^^^
+     |
+     = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `sim` (lib) generated 1 warning (run `cargo fix --lib -p sim` to apply 1 suggestion)
+    Finished `release` profile [optimized] target(s) in 0.49s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 1 test
+test enemy_on_damage ... Enemy_OnDamage: 555 llamadas comparadas (4 sin el azar del tono); saltadas {}
+  1_3 llamada 1 (paso 406): vars[24]: port Some(0), nativo Some(1)
+  3_1 llamada 1 (paso 659): vars[24]: port Some(0), nativo Some(1)
+  4_3 llamada 1 (paso 1383): vars[24]: port Some(0), nativo Some(1)
+  5_3 llamada 10 (paso 1228): vars[24]: port Some(0), nativo Some(1)
+  9_2 llamada 1 (paso 1105): vars[24]: port Some(0), nativo Some(1)
+  9_2 llamada 3 (paso 1107): vars[24]: port Some(0), nativo Some(1)
+
+thread 'enemy_on_damage' (1892) panicked at tools\oraculo\tests\t5_m03.rs:147:9:
+Enemy_OnDamage: 6 llamadas distintas del nativo; la primera: 1_3 llamada 1 (paso 406): vars[24]: port Some(0), nativo Some(1)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    enemy_on_damage
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 28 filtered out; finished in 3.76s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

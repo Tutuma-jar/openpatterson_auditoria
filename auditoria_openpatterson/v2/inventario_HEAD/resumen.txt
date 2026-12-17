@@ -1,0 +1,49 @@
+== Inventario del decomp (funciones por carpeta) ==
+carpeta | funciones C | líneas | asm sin C | no aplica (n/líneas)
+src/level | 932 | 30963 | 0 | 23/801
+src/level2p | 184 | 6016 | 0 | 0/0
+src/main | 173 | 6131 | 0 | 158/3578
+src/main/sdk | 0 | 0 | 348 | 318/0
+src/shell | 541 | 15272 | 0 | 78/1600
+src/shell/sdk | 0 | 0 | 31 | 31/0
+TOTAL | 1830 | 58382 | 379 | 608/5979
+tipos: {'func': 1664, 'inline': 116, 'static': 50, 'asm': 379} config: {'L+2P': 844, 'L': 48, '2P': 224, '-': 1093}
+estados: {'con equivalente': 527, 'divergencia declarada': 112, 'por confirmar (tema)': 759, 'no aplica': 608, 'sin equivalente': 203}
+== Documentos == 23 documentos, 227 secciones, 5484 líneas
+== Port == 1862 fn, 40775 líneas; pruebas 391 ; sin cita y no prueba 948
+por crate (fn / sin cita no prueba / líneas sin cita):
+  app 244 / 110 / 1762
+  assets 299 / 188 / 2874
+  disc 37 / 25 / 306
+  extract 26 / 26 / 685
+  game 203 / 103 / 1413
+  libgte 15 / 3 / 31
+  net 45 / 29 / 334
+  platform 118 / 104 / 1245
+  render 120 / 72 / 1448
+  replay 17 / 17 / 355
+  servidor 11 / 11 / 243
+  sim 727 / 260 / 2724
+== Módulos ==
+módulo | nombre | funciones | líneas decomp | asm | secciones de docs | fn del port (inverso) | líneas port
+M01 | Jugador, armas y mando | 95 | 3449 | 0 | 14 (hud.md,jugador.md,proyectiles.md) | 0 | 0
+M02 | Proyectiles y colisión | 105 | 4156 | 0 | 20 (colision.md,plataforma.md,proyectiles.md) | 0 | 0
+M03 | Enemigos, IA y recogibles | 90 | 3638 | 0 | 11 (enemigos.md,ia.md) | 0 | 0
+M04 | Animación y poses | 128 | 3555 | 0 | 16 (animacion.md,enemigos.md,ia.md) | 0 | 0
+M05 | Guiones, escena y objetos del escenario | 172 | 4281 | 0 | 29 (README.md,dibujo.md,efectos.md,enemigos.md,escena.md,guiones.md,ia.md,objetos.md,plataforma.md) | 0 | 0
+M06 | Efectos, sonido y HUD | 96 | 3674 | 0 | 24 (efectos.md,hud.md,sonido.md) | 0 | 0
+M07 | Cámara, dibujo y arma en primera persona | 96 | 5405 | 0 | 22 (animacion.md,camara.md,dibujo.md,memoria.md,plataforma.md) | 0 | 0
+M08 | LEVEL2P: jugador | 76 | 3455 | 0 | 0 () | 0 | 0
+M09 | LEVEL2P: partida, potenciadores y radar | 147 | 3806 | 0 | 19 (animacion.md,arranque.md,camara.md,colision.md,dos_jugadores.md,efectos.md,escena.md,hud.md,sonido.md) | 0 | 0
+M10 | Shell: base, recursos, progreso y vídeo | 136 | 4433 | 0 | 23 (arranque.md,memory_card.md,menus.md,shell.md,video.md) | 0 | 0
+M11 | Shell: sistema de menús y pantallas A-G | 162 | 4576 | 0 | 7 (menus.md) | 0 | 0
+M12 | Shell: pantallas L-W | 165 | 4663 | 0 | 7 (memory_card.md,video.md) | 0 | 0
+M13 | Arranque, bucle, objetos y transversales | 133 | 3312 | 30 | 35 (README.md,arranque.md,dibujo.md,dos_jugadores.md,efectos.md,memoria.md,objetos.md,plataforma.md) | 0 | 0
+M14 | Inverso: simulación y juego | 0 | 0 | 0 | 0 () | 363 | 4137
+M15 | Inverso: app y render | 0 | 0 | 0 | 0 () | 182 | 3210
+M16 | Inverso: recursos, disco, plataforma, red y herramientas | 0 | 0 | 0 | 0 () | 403 | 6073
+NA | no aplica | 608 | 5979
+== Cobertura ==
+funciones del inventario 2209 ; con dueño 2209 ; sin dueño 0
+secciones de docs 227 ; sin dueño 0
+ramas LEVEL2P dentro de LEVEL 166

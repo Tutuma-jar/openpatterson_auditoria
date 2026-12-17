@@ -1,0 +1,29 @@
+
+running 1 test
+test camera_shake ... FAILED
+
+failures:
+
+---- camera_shake stdout ----
+
+thread 'camera_shake' (30060) panicked at tools\oraculo\tests\t8_m07.rs:474:17:
+assertion `left == right` failed
+  left: (20, 10)
+ right: (21, 10)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    camera_shake
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 12 filtered out; finished in 0.04s
+
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\crates\game)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\crates\app)
+    Finished `release` profile [optimized] target(s) in 23.96s
+     Running tests\t8_m07.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t8w\release\build\oraculo/0663fef4808a7a37\out\t8_m07-0663fef4808a7a37.exe)
+error: test failed, to rerun pass `-p oraculo --test t8_m07`

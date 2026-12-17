@@ -1,0 +1,79 @@
+a01_no_oye__enemy_alert_step | Enemy_AlertStep: 39 llamadas distintas del nativo; la primera: 4_1 llamada 7 (paso 124): petición de b: port Some(65536), nativo Some(0)
+a02_ojo_dado_al_reves__enemy_alert_step | Enemy_AlertStep: 9 llamadas distintas del nativo; la primera: 5_3 llamada 5 (paso 255): petición de b (con el ojo del nativo): port Some(0), nativo S
+a03_ojo_dado_ignorado__enemy_alert_step | Enemy_AlertStep: 9 llamadas distintas del nativo; la primera: 5_3 llamada 5 (paso 255): petición de b (con el ojo del nativo): port Some(0), nativo S
+a04_desde_el_ojo_al_reves__enemy_alert_step | Enemy_AlertStep: 39 llamadas distintas del nativo; la primera: 4_1 llamada 7 (paso 124): petición de b: port Some(65536), nativo Some(0)
+a05_el_primero__enemy_alert_step | Enemy_AlertStep: 18 llamadas distintas del nativo; la primera: 4_2 llamada 7 (paso 358): apuntados: port [786442], nativo [851979]
+a06_sin_peticion__enemy_alert_step | Enemy_AlertStep: 15 llamadas distintas del nativo; la primera: 5_1 llamada 7 (paso 449): petición de b: port Some(0), nativo Some(65536)
+a07_sin_foto__enemy_alert_step | PASA: Enemy_AlertStep: 420 llamadas comparadas (0 sin el azar del tono); saltadas {"el ojo de la pose dibujada (divergencia declarada «La simulac
+a08_alcance_de_b__enemy_alert_step | PASA: Enemy_AlertStep: 420 llamadas comparadas (0 sin el azar del tono); saltadas {"el ojo de la pose dibujada (divergencia declarada «La simulac
+a09_alcance_cuarto__enemy_alert_step | Enemy_AlertStep: 8 llamadas distintas del nativo; la primera: 5_3 llamada 5 (paso 255): petición de b (con el ojo del nativo): port Some(0), nativo S
+a10_alcance_mitad__enemy_alert_step | PASA: Enemy_AlertStep: 420 llamadas comparadas (0 sin el azar del tono); saltadas {"el ojo de la pose dibujada (divergencia declarada «La simulac
+a11_alcance_doble__enemy_alert_step | PASA: Enemy_AlertStep: 420 llamadas comparadas (0 sin el azar del tono); saltadas {"el ojo de la pose dibujada (divergencia declarada «La simulac
+a12_alcance_7fff__enemy_alert_step | PASA: Enemy_AlertStep: 420 llamadas comparadas (0 sin el azar del tono); saltadas {"el ojo de la pose dibujada (divergencia declarada «La simulac
+a13_sin_agachado__enemy_alert_step | PASA: Enemy_AlertStep: 420 llamadas comparadas (0 sin el azar del tono); saltadas {"el ojo de la pose dibujada (divergencia declarada «La simulac
+a14_fov_de_a__enemy_alert_step | PASA: Enemy_AlertStep: 420 llamadas comparadas (0 sin el azar del tono); saltadas {"el ojo de la pose dibujada (divergencia declarada «La simulac
+a15_fov_lleno__enemy_alert_step | Enemy_AlertStep: 5 llamadas distintas del nativo; la primera: 4_1 llamada 7 (paso 124): petición de b: port Some(65536), nativo Some(0)
+b01_cola_sin_rev__enemy_alert_others | Enemy_AlertOthers: 22 llamadas distintas del nativo; la primera: 4_2 llamada 16 (paso 357): apuntados: port [786442, 851979], nativo [851979, 786442]
+b02_cola_de_4__enemy_alert_others | PASA: Enemy_AlertOthers: 974 llamadas comparadas (0 sin el azar del tono); saltadas {"sin la lista ni la cola (vectores sin --vectores-pasos)": 10
+d01_causante_mas1__enemy_on_damage | PASA: Enemy_OnDamage: 561 llamadas comparadas (4 sin el azar del tono); saltadas {}
+d02_pieza_no_golpe_con_dano__dog_on_damage | PASA: Dog_OnDamage: 103 llamadas comparadas (0 sin el azar del tono); saltadas {}
+d02_pieza_no_golpe_con_dano__enemy_on_damage | PASA: Enemy_OnDamage: 561 llamadas comparadas (4 sin el azar del tono); saltadas {}
+e1_caja_con_rot__sim_el_lado_de_la_caja_va_con_la_matriz | PASA: 
+e2_rumbo_menos1__enemy_set_attachments | Enemy_SetAttachments: 5 llamadas distintas del nativo; la primera: 4_2 llamada 396 (paso 266): granada 0: velocidad (del rumbo 1834 y la rapidez 149):
+e3_suelta_de_los_pies__enemy_set_attachments | PASA: Enemy_SetAttachments: 25554 llamadas comparadas (0 sin el azar del tono); saltadas {}
+e5_frente_sin_cabeceo__attachment_launch | Attachment_Launch: 15 llamadas distintas del nativo; la primera: 4_1 llamada 1 (paso 288): frente x: port Some(3615), nativo Some(3614)
+e7_umbral_vel_y__enemy_set_attachments | Enemy_SetAttachments: 4 llamadas distintas del nativo; la primera: 5_1 llamada 160 (paso 335): granada 0: velocidad (del rumbo 2731 y la rapidez 105):
+g01_perro_solo_si_herido__dog_on_damage | PASA: Dog_OnDamage: 103 llamadas comparadas (0 sin el azar del tono); saltadas {}
+g02_sin_herido_por__dog_on_damage | Dog_OnDamage: 1 llamadas distintas del nativo; la primera: 1_3 llamada 1 (paso 305): vars[24]: port Some(0), nativo Some(1)
+g02_sin_herido_por__enemy_on_damage | Enemy_OnDamage: 6 llamadas distintas del nativo; la primera: 1_3 llamada 1 (paso 406): vars[24]: port Some(0), nativo Some(1)
+h01_grande_como_botiquin__health_pickup_init | HealthPickup_Init: 11 llamadas distintas del nativo; la primera: 3_2 llamada 1 (paso 3): amount: port Some(2097152), nativo Some(4194304)
+h02_ninguna_salud__health_pickup_init | HealthPickup_Init: 23 llamadas distintas del nativo; la primera: 2_2 llamada 1 (paso 14): amount: port Some(0), nativo Some(851968)
+j01_temblor_mas1__enemy_fire | Enemy_Fire: 309 llamadas distintas del nativo; la primera: 1_1 llamada 218 (paso 251): tiro 0: velocidad (del rumbo y la rapidez del nativo): port Vec
+j01_temblor_mas1__inl_jitter | inl_Jitter: 503 llamadas distintas del nativo; la primera: 1_1 llamada 1 (paso 251): vuelve: port Some(-1179648), nativo Some(-1245184)
+j02_cabeceo_al_reves__enemy_fire | Enemy_Fire: 304 llamadas distintas del nativo; la primera: 1_1 llamada 218 (paso 251): tiro 0: velocidad (del rumbo y la rapidez del nativo): port Vec
+j03_guinada_sin_temblor__enemy_fire | Enemy_Fire: 305 llamadas distintas del nativo; la primera: 1_1 llamada 218 (paso 251): tiro 0: velocidad (del rumbo y la rapidez del nativo): port Vec
+s01_envolver__angle_wrap | Angle_Wrap: 248 llamadas distintas del nativo; la primera: 1_1 llamada 2 (paso 36): vuelve: port Some(1136), nativo Some(1135)
+s02_aprox__abs | PASA: Abs: 1436 llamadas comparadas (0 sin el azar del tono); saltadas {}
+s02_aprox__vec_approx_len | Vec_ApproxLen: 1404 llamadas distintas del nativo; la primera: 1_1 llamada 1 (paso 34): vuelve: port Some(22595), nativo Some(19553)
+s03_distancia_xz_enemigo__obj_dist_xz | Obj_DistXZ: 73 llamadas distintas del nativo; la primera: 4_2 llamada 1 (paso 266): vuelve: port Some(1652), nativo Some(2298)
+s04_distancia_xz_jugador__obj_dist_xz | Obj_DistXZ: 180 llamadas distintas del nativo; la primera: 2_3 llamada 1 (paso 1355): vuelve: port Some(137), nativo Some(196)
+s05_distancia_explosion__obj_dist_xz | Obj_DistXZ: 17 llamadas distintas del nativo; la primera: 4_3 llamada 7 (paso 632): vuelve: port Some(496), nativo Some(495)
+s06_cuadrante__obj_quadrant_of | Obj_QuadrantOf: 59 llamadas distintas del nativo; la primera: 1_3 llamada 1 (paso 247): outYaw: port 112066560, nativo 112001024
+s07_con_signo__inl_rand_signed | inl_RandSigned: 3 llamadas distintas del nativo; la primera: 4_2 llamada 1 (paso 560): vuelve: port Some(-68903), nativo Some(-68904)
+s08_rafaga__inl_enemy_weapon | inl_EnemyWeapon: 19 llamadas distintas del nativo; la primera: 1_1 llamada 1 (paso 251): burst: port Some(2), nativo Some(1)
+s09_clase_recogible__pickup_find_kind | PASA: 
+s10_angulos__matrix_to_angles | Matrix_ToAngles: 13 llamadas distintas del nativo; la primera: 4_1 llamada 1 (paso 288): ang: port [-1703936, -128450560, -127205376], nativo [-170393
+s11_lanzar_botes__attachment_launch | Attachment_Launch: 15 llamadas distintas del nativo; la primera: 4_1 llamada 1 (paso 288): maxBounces: port 2, nativo 1
+s12_caer_gravedad__attachment_fall | Attachment_Fall: 182 llamadas distintas del nativo; la primera: 4_1 llamada 1 (paso 289): vel: port [0, -262144, 0], nativo [0, 262144, 0]
+s12_caer_gravedad__enemy_update_attachments | Enemy_UpdateAttachments: 67 llamadas distintas del nativo; la primera: 4_1 llamada 540 (paso 289): acople 0: vel: port [0, -262144, 0], nativo [0, 262
+s13_retroceso__bullet_pull_back | Bullet_PullBack: 468 llamadas distintas del nativo; la primera: 1_1 llamada 1 (paso 251): pos: port Vec3Fx { x: Fx(-552534016), y: Fx(6422528), z: Fx(
+s14_colocar_pos__attachment_place | Attachment_Place: 1436 llamadas distintas del nativo; la primera: 1_1 llamada 1 (paso 34): pos: port [-500563968, 17235968, 1036845056], nativo [-5006
+s14_colocar_pos__enemy_place_attachment | Enemy_PlaceAttachment: 1436 llamadas distintas del nativo; la primera: 1_1 llamada 1 (paso 34): pos: port [-500563968, 17235968, 1036845056], nativo [
+s15_nube_vida__dust_puff_add | DustPuff_Add: 6 llamadas distintas del nativo; la primera: 4_1 llamada 1 (paso 210): life: port 59, nativo 60
+s16_polvo_gris__dust_puffs_update | DustPuffs_Update: 343 llamadas distintas del nativo; la primera: 4_1 llamada 3 (paso 210): r: port 45, nativo 53
+s17_probar_alto__obj_probe_move | PASA: Obj_ProbeMove: 152 llamadas comparadas (0 sin el azar del tono); saltadas {}
+s18_punto_az__ai_set_scene_point | Ai_SetScenePoint: 24 llamadas distintas del nativo; la primera: 4_3 llamada 13 (paso 1425): approachZ: port Some(2135), nativo Some(2134)
+s19_alcance_cerca__enemy_set_range_vars | Enemy_SetRangeVars: 1440 llamadas distintas del nativo; la primera: 1_1 llamada 1 (paso 34): g_EnemyNearRange: port Some(750), nativo Some(1000); vars
+s20_alcance_medio__enemy_set_range_vars | Enemy_SetRangeVars: 1440 llamadas distintas del nativo; la primera: 1_1 llamada 1 (paso 34): vars[5..8]: port [Some(3000), Some(750), Some(1000)], nat
+s21_lanzar_rapidez__enemy_set_attachments | Enemy_SetAttachments: 4 llamadas distintas del nativo; la primera: 5_1 llamada 160 (paso 335): granada 0: velocidad (del rumbo 2731 y la rapidez 105):
+s22_junta__enemy_set_attachments | PASA: Enemy_SetAttachments: 25554 llamadas comparadas (0 sin el azar del tono); saltadas {}
+s23_muerto__enemy_update_attachments | Enemy_UpdateAttachments: 4 llamadas distintas del nativo; la primera: 4_1 llamada 538 (paso 288): acople 0: flags: port 65, nativo 73; acople 1: flags
+v01_disparo_medio_volumen__enemy_fire | Enemy_Fire: 109 llamadas distintas del nativo; la primera: 4_3 llamada 1107 (paso 419, sin el azar del tono): voz 4 (volumen): port 32768, nativo 6553
+v02_disparo_otro_tono__enemy_fire | Enemy_Fire: 110 llamadas distintas del nativo; la primera: 4_3 llamada 1107 (paso 419, sin el azar del tono): voz 4 (azar del tono): port 4096, nativo
+v03_culatazo_medio_volumen__dog_on_damage | PASA: Dog_OnDamage: 103 llamadas comparadas (0 sin el azar del tono); saltadas {}
+v03_culatazo_medio_volumen__enemy_on_damage | Enemy_OnDamage: 2 llamadas distintas del nativo; la primera: 9_2 llamada 8 (paso 1112, sin el azar del tono): voz 7 (volumen): port 65536, nativo 1310
+v04_casco_medio_volumen__enemy_on_damage | Enemy_OnDamage: 1 llamadas distintas del nativo; la primera: 4_3 llamada 114 (paso 1500, sin el azar del tono): voz 2 (volumen): port 65536, nativo 13
+v05_culatazo_otra_muestra__dog_on_damage | PASA: Dog_OnDamage: 103 llamadas comparadas (0 sin el azar del tono); saltadas {}
+v05_culatazo_otra_muestra__enemy_on_damage | Enemy_OnDamage: 3 llamadas distintas del nativo; la primera: 4_3 llamada 114 (paso 1500, sin el azar del tono): sonido 35 sin voz en el nativo; voz 4 
+x01_explosion_medio_dano__enemy_on_damage | PASA: Enemy_OnDamage: 561 llamadas comparadas (4 sin el azar del tono); saltadas {}
+x02_explosion_sin_pieza__enemy_on_damage | PASA: Enemy_OnDamage: 561 llamadas comparadas (4 sin el azar del tono); saltadas {}
+x03_explosion_dano_0__enemy_on_damage | Enemy_OnDamage: 4 llamadas distintas del nativo; la primera: 4_2 llamada 1 (paso 356): azar: port 3350146752, nativo 1314232313; state: port Some(64),
+x04_explosion_otro_sitio__enemy_on_damage | Enemy_OnDamage: 3 llamadas distintas del nativo; la primera: 4_2 llamada 6 (paso 361): state: port Some(64), nativo Some(32)
+x05_piezas_sin_gastar__dog_on_damage | PASA: Dog_OnDamage: 103 llamadas comparadas (0 sin el azar del tono); saltadas {}
+x05_piezas_sin_gastar__enemy_on_damage | PASA: Enemy_OnDamage: 561 llamadas comparadas (4 sin el azar del tono); saltadas {}
+x06_pieza_sin_normal__enemy_on_damage | Enemy_OnDamage: 3 llamadas distintas del nativo; la primera: 4_3 llamada 114 (paso 1500, sin el azar del tono): pieza 0 del jugador: port Some(8), nat
+x07_bala_de_actor__enemy_on_damage | Enemy_OnDamage: 9 llamadas distintas del nativo; la primera: 4_1 llamada 1 (paso 122): vars[13]: port Some(100), nativo Some(68)
+x08_bala_desde_pos__enemy_on_damage | Enemy_OnDamage: 10 llamadas distintas del nativo; la primera: 4_1 llamada 1 (paso 122): state: port Some(32), nativo Some(64)
+x09_bala_tipo_enemigo__enemy_on_damage | PASA: Enemy_OnDamage: 561 llamadas comparadas (4 sin el azar del tono); saltadas {}
+x10_bala_dano_mitad__enemy_on_damage | Enemy_OnDamage: 8 llamadas distintas del nativo; la primera: 4_1 llamada 1 (paso 122): health: port Some(442368), nativo Some(360448); vars[13]: port 
+x11_bala_dano_mas1__enemy_on_damage | Enemy_OnDamage: 8 llamadas distintas del nativo; la primera: 4_1 llamada 1 (paso 122): health: port Some(294912), nativo Some(360448); vars[13]: port 

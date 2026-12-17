@@ -1,0 +1,14 @@
+{
+  "fallos": [],
+  "formatos": [
+    {
+      "archivos": 1,
+      "bytes": 174080,
+      "fallos": 0,
+      "formato": "EXE",
+      "salidas": 2
+    }
+  ],
+  "imagen": "C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue",
+  "segundos": 0.0029893
+}

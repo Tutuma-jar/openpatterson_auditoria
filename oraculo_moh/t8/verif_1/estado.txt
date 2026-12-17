@@ -1,0 +1,9 @@
+fmt 0
+clippy 0
+clippy_wasm 0
+test 101
+test_t8 0
+todas 1
+oraculo 1
+fin
+fin_commits

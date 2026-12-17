@@ -1,0 +1,31 @@
+grabaciones\combate_1_1.opgrab: igual (1800 pasos)
+grabaciones\combate_1_3.opgrab: igual (1800 pasos)
+grabaciones\combate_dos_jugadores_1_1.opgrab: igual (1800 pasos)
+grabaciones\dos_jugadores_1_1.opgrab: igual (900 pasos)
+grabaciones\escalera_1_2_0.opgrab: igual (231 pasos)
+grabaciones\escalera_1_2_1.opgrab: igual (231 pasos)
+grabaciones\escalera_1_3_0.opgrab: igual (231 pasos)
+grabaciones\paseo_1_1.opgrab: igual (900 pasos)
+grabaciones\paseo_1_2.opgrab: igual (900 pasos)
+grabaciones\paseo_1_3.opgrab: igual (900 pasos)
+grabaciones\piloto_1_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_1_2.opgrab: igual (5400 pasos)
+grabaciones\piloto_1_3.opgrab: igual (5400 pasos)
+grabaciones\piloto_2_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_3_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_4_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_5_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_7_1.opgrab: distinta desde el paso 773
+  esperada:    773 678C046867C7EC7B | F5B1B7CC FF640000 C79BE66E ADC0000 FFF40000 000000 0 0 991
+  obtenida:    773 AC077042576B78D8 | F5B1B7CC FF640000 C79BE66E ADC0000 FFF40000 000000 0 0 991
+grabaciones\piloto_9_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_dos_jugadores_1_1.opgrab: igual (3600 pasos)
+20 grabaciones, 1 distintas
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R\tools\oraculo)
+   Compiling replay v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R\tools\replay)
+    Finished `release` profile [optimized] target(s) in 13.35s
+     Running `C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision\release\replay.exe todas 'C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)\Medal of Honor (USA).cue' grabaciones`
+
+error: process didn't exit successfully: `C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision\release\replay.exe todas 'C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)\Medal of Honor (USA).cue' grabaciones` (exit code: 1)

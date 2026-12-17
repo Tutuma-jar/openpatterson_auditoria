@@ -1,0 +1,26 @@
+   Compiling libgte v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R2\crates\libgte)
+   Compiling disc v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R2\crates\disc)
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R2\crates\sim)
+   Compiling assets v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R2\crates\assets)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R2\crates\game)
+   Compiling platform v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R2\crates\platform)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R2\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R2\tools\oraculo)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R2\crates\net)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R2\crates\app)
+    Finished `release` profile [optimized] target(s) in 1m 10s
+     Running tests\t4_m04.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision\release\build\oraculo/bd77cffa570f5807\out\t4_m04-bd77cffa570f5807.exe)
+
+running 1 test
+T4R2 op 0x1f tipo -1 var false : 348
+T4R2 op 0x2e tipo -1 var false : 7668
+T4R2 op 0x2e tipo 1 var false : 621
+T4R2 op 0x2e tipo 49 var false : 104
+T4R2 op 0x2e tipo 5107 var false : 724
+T4R2 op 0x2e tipo 6002 var false : 143
+T4R2 op 0x37 tipo -1 var false : 207
+T4R2 op 0x37 tipo 1 var false : 341
+test t4r2_tipos_buscados ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 73 filtered out; finished in 3.13s
+

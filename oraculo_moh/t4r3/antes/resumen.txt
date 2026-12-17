@@ -1,0 +1,9 @@
+head 0
+ crates/sim/src/enemigo.rs | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+e3 101
+e3_sin883 101
+head_sin883 0
+e3_todas 1
+e3_oraculo 1
+FIN

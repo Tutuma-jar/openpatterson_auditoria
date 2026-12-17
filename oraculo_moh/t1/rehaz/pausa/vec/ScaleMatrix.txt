@@ -1,0 +1,144 @@
+# ScaleMatrix SDK 0x800165D8 firma: (SDK: a0-a3 -> v0)
+llamada 1 paso=0
+  arg a0:u32=ram:800F00E0
+  arg a1:u32=x86:0154EEC4
+  arg a2:u32=0
+  arg a3:u32=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2148466912 (0x800F00E0)
+llamada 2 paso=0
+  arg a0:u32=ram:800EEBA0
+  arg a1:u32=x86:0154EEA0
+  arg a2:u32=0
+  arg a3:u32=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2148461472 (0x800EEBA0)
+llamada 3 paso=0
+  arg a0:u32=obj[00030002]+0x340
+  arg a1:u32=x86:0154EEC0
+  arg a2:u32=x86:FFFFCD4A
+  arg a3:u32=x86:000001A3
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2148461472 (0x800EEBA0)
+  mem jugador+0x350: 64138 -> 4294965898
+llamada 4 paso=0
+  arg a0:u32=obj[00030002]+0x340
+  arg a1:u32=x86:0154EF54
+  arg a2:u32=x86:FFFFCD4A
+  arg a3:u32=x86:000001A3
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2148461472 (0x800EEBA0)
+llamada 5 paso=0
+  arg a0:u32=ram:800ED1E0
+  arg a1:u32=x86:0154EE68
+  arg a2:u32=x86:FFFFCD4A
+  arg a3:u32=x86:000001C0
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2148454880 (0x800ED1E0)
+  mem ram:800ED1F0: 61440 -> 4294963200
+llamada 6 paso=0
+  arg a0:u32=ram:800ECCF0
+  arg a1:u32=x86:0154EE68
+  arg a2:u32=x86:FFFFCD4A
+  arg a3:u32=x86:000001C0
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2148453616 (0x800ECCF0)
+  mem ram:800ECD00: 61440 -> 4294963200
+llamada 7 paso=1
+  arg a0:u32=obj[00020001]+0x340
+  arg a1:u32=x86:0154EEF8
+  arg a2:u32=x86:FFFFCD4A
+  arg a3:u32=x86:000000B3
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2148466912 (0x800F00E0)
+llamada 8 paso=1
+  arg a0:u32=obj[00060005]+0x340
+  arg a1:u32=x86:0154EEF8
+  arg a2:u32=0
+  arg a3:u32=0
+  gte rot=-2844,-2,-7702,-48,5130,16,7686,82,-2838 tras=-12982,179,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2148452464 (0x800EC870)
+llamada 9 paso=1
+  arg a0:u32=obj[00050004]+0x340
+  arg a1:u32=x86:0154EEF8
+  arg a2:u32=x86:FFFFCD4A
+  arg a3:u32=x86:000001C0
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2148453616 (0x800ECCF0)
+llamada 10 paso=1
+  arg a0:u32=obj[00040003]+0x340
+  arg a1:u32=x86:0154EEF8
+  arg a2:u32=x86:FFFFCD4A
+  arg a3:u32=x86:000001C0
+  gte rot=-4096,0,0,0,4096,0,0,0,-4096 tras=-12982,448,16961 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2148454880 (0x800ED1E0)
+llamada 11 paso=1
+  arg a0:u32=obj[00010000]+0x340
+  arg a1:u32=x86:0154EEF8
+  arg a2:u32=0
+  arg a3:u32=0
+  gte rot=-4096,0,0,0,4096,0,0,0,-4096 tras=-12982,448,16961 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2148964128 (0x80169720)
+llamada 12 paso=1
+  arg a0:u32=x86:0154EEB4
+  arg a1:u32=x86:0154EE68
+  arg a2:u32=x86:00001000
+  arg a3:u32=x86:00001000
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=22343348 (0x0154EEB4)
+llamada 13 paso=1
+  arg a0:u32=obj[00030002]+0x340
+  arg a1:u32=x86:0154EEF8
+  arg a2:u32=x86:FFFFCD4A
+  arg a3:u32=x86:000001A5
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,419,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2148461472 (0x800EEBA0)
+llamada 14 paso=1
+  arg a0:u32=x86:0154EEE0
+  arg a1:u32=x86:0154EEA4
+  arg a2:u32=x86:00001000
+  arg a3:u32=x86:00001000
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,419,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=22343392 (0x0154EEE0)
+llamada 15 paso=1
+  arg a0:u32=x86:0154EEDC
+  arg a1:u32=x86:0154EEA0
+  arg a2:u32=x86:00001000
+  arg a3:u32=x86:00001000
+  gte rot=-2844,-2,-7702,-48,5130,16,7686,82,-2838 tras=22886,-443,36111 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=133
+  vuelve=22343388 (0x0154EEDC)
+llamada 16 paso=1
+  arg a0:u32=ram:800EC3E0
+  arg a1:u32=x86:0154EEA4
+  arg a2:u32=0
+  arg a3:u32=0
+  gte rot=24630,-6,-134,4,15390,-152,44,82,8193 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2148451296 (0x800EC3E0)
+llamada 17 paso=2
+  arg a0:u32=obj[00020001]+0x340
+  arg a1:u32=x86:0154EEF8
+  arg a2:u32=x86:FFFFCD4A
+  arg a3:u32=x86:000000B5
+  gte rot=24630,-6,-134,4,15390,-152,44,82,8193 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2148466912 (0x800F00E0)
+llamada 18 paso=2
+  arg a0:u32=obj[00070006]+0x340
+  arg a1:u32=x86:0154EEF8
+  arg a2:u32=x86:FFFFD11E
+  arg a3:u32=x86:FFFFFD35
+  gte rot=3548,0,2046,0,4096,0,-2046,0,3548 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2148451296 (0x800EC3E0)
+llamada 19 paso=2
+  arg a0:u32=obj[00030002]+0x340
+  arg a1:u32=x86:0154EEF8
+  arg a2:u32=x86:FFFFCD4A
+  arg a3:u32=x86:000001A9
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,421,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2148461472 (0x800EEBA0)
+llamada 20 paso=3
+  arg a0:u32=obj[00020001]+0x340
+  arg a1:u32=x86:0154EEF8
+  arg a2:u32=x86:FFFFCD4A
+  arg a3:u32=x86:000000B9
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,425,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2148466912 (0x800F00E0)

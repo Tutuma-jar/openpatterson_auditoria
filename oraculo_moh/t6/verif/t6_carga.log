@@ -1,0 +1,43 @@
+    Finished `release` profile [optimized] target(s) in 0.32s
+     Running tests\t6_carga.rs (target\release\build\oraculo/f02b3946fd943f93\out\t6_carga-f02b3946fd943f93.exe)
+
+running 17 tests
+test align_up ... AlignUp: 35 llamadas comparadas en 13 grabaciones; saltadas {}
+ok
+test entity_reloc_base_ ... Entity_RelocBase: 3621 llamadas comparadas en 28 grabaciones; saltadas {}
+ok
+test entity_reloc_class2 ... Entity_RelocClass2: 576 llamadas comparadas en 28 grabaciones; saltadas {}
+ok
+test entity_reloc_class3 ... Entity_RelocClass3: 957 llamadas comparadas en 26 grabaciones; saltadas {}
+ok
+test entity_reloc_class6 ... Entity_RelocClass6: 289 llamadas comparadas en 19 grabaciones; saltadas {}
+ok
+test find_player_start ... FindPlayerStart: 30 llamadas comparadas en 28 grabaciones; saltadas {}
+ok
+test load_paths ... LoadPaths: 26 llamadas comparadas en 26 grabaciones; saltadas {}
+ok
+test load_property_sets ... LoadPropertySets: 28 llamadas comparadas en 28 grabaciones; saltadas {}
+ok
+test obj_def_relocate ... ObjDef_Relocate: 1018 llamadas comparadas en 28 grabaciones; saltadas {}
+ObjDef_Relocate: 0 disparadores con flags que el C borra y el port guarda (no los lee)
+ok
+test obj_set_bounds_from_box ... Obj_SetBoundsFromBox: 6 llamadas comparadas en 2 grabaciones; saltadas {"BoxProp_Create (la caja de la entidad)": 1}
+ok
+test scene_def_reloc_anim_keys ... SceneDef_RelocAnimKeys: 34 llamadas comparadas en 28 grabaciones; saltadas {}
+ok
+test scene_def_reloc_anims ... SceneDef_RelocAnims: 34 llamadas comparadas en 28 grabaciones; saltadas {}
+ok
+test scene_def_reloc_bones ... SceneDef_RelocBones: 34 llamadas comparadas en 28 grabaciones; saltadas {}
+ok
+test scene_def_reloc_skin_meshes ... SceneDef_RelocSkinMeshes: 34 llamadas comparadas en 28 grabaciones; saltadas {}
+ok
+test scene_def_reloc_skin_vert_groups ... SceneDef_RelocSkinVertGroups: 34 llamadas comparadas en 28 grabaciones; saltadas {}
+SceneDef_RelocSkinVertGroups: 0 grupos sin conjunto (no los guarda el port)
+ok
+test scene_def_reloc_skin_vert_sets ... SceneDef_RelocSkinVertSets: 34 llamadas comparadas en 28 grabaciones; saltadas {}
+ok
+test scene_init_entities_ ... Scene_InitEntities: 28 llamadas comparadas en 28 grabaciones; saltadas {}
+ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.27s
+

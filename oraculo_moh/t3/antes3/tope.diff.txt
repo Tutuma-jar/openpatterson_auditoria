@@ -1,0 +1,14 @@
+diff --git a/crates/sim/src/jugador.rs b/crates/sim/src/jugador.rs
+index dbcaae1..b0b7c64 100644
+--- a/crates/sim/src/jugador.rs
++++ b/crates/sim/src/jugador.rs
+@@ -190,7 +190,8 @@ impl EjeDigital {
+     /// (`CtlAxisRead`: `curva[126] · (scale >> 8)`, con la calibración de serie).
+     pub(crate) fn stick(&self, e: i8) -> i32 {
+         let tope = i64::from(crate::mando::STICK_MAX) * 256;
+-        (i64::from(e) * i64::from(self.max) * 255 / tope) as i32
++        let _ = tope;
++        (i64::from(e) * i64::from(self.max) / 127) as i32
+     }
+ }
+ 

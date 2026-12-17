@@ -1,0 +1,56 @@
+cargo test --release -p oraculo --test t8_m07
+
+running 18 tests
+test decal_init_prim ... ok
+test camera_init ... ok
+test camera_shake ... ok
+test camera_vista_animada ... ok
+test camara_de_la_muerte ... ok
+test sky_fill_gradient ... FAILED
+test sky_fill_gradient_alt ... FAILED
+test camera_reset_offsets ... ok
+test camera_step_offsets ... ok
+test moon_draw ... ok
+test camera_build_matrix ... ok
+test objdef_init_from_tsp ... ok
+test stars_init ... ok
+test flash_init ... ok
+test camera_update_primer_paso ... ok
+test camera_from_anim ... ok
+test camera_pose_model ... ok
+test camera_update_muerte ... ok
+
+failures:
+
+---- sky_fill_gradient stdout ----
+
+thread 'sky_fill_gradient' (20044) panicked at tools\oraculo\tests\t8_m07.rs:671:17:
+assertion `left == right` failed: apuntar_1_1 paso 1 búfer 1: banda 5 0xb8
+  left: 1445388
+ right: 1642510
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- sky_fill_gradient_alt stdout ----
+
+thread 'sky_fill_gradient_alt' (21064) panicked at tools\oraculo\tests\t8_m07.rs:745:17:
+assertion `left == right` failed: nivel_2_3 paso 1 búfer 1: banda 5 0xb8
+  left: 920073
+ right: 1051402
+
+
+failures:
+    sky_fill_gradient
+    sky_fill_gradient_alt
+
+test result: FAILED. 16 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 28.83s
+
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8_mut\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8_mut\crates\game)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8_mut\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8_mut\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8_mut\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8_mut\crates\app)
+    Finished `release` profile [optimized] target(s) in 21.41s
+     Running tests\t8_m07.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t8w\release\build\oraculo/0663fef4808a7a37\out\t8_m07-0663fef4808a7a37.exe)
+error: test failed, to rerun pass `-p oraculo --test t8_m07`
+

@@ -1,0 +1,29 @@
+
+running 1 test
+test delayed_sound_create ... FAILED
+
+failures:
+
+---- delayed_sound_create stdout ----
+
+thread 'delayed_sound_create' (23120) panicked at tools\oraculo\tests\t7_m06.rs:1722:13:
+assertion `left == right` failed: apuntar_1_1 paso 611
+  left: [(12, Vec3Fx { x: Fx(-720654336), y: Fx(29229056), z: Fx(1071439872) }, 81920)]
+ right: [(20, Vec3Fx { x: Fx(-720654336), y: Fx(29229056), z: Fx(1071439872) }, 81920)]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    delayed_sound_create
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 23 filtered out; finished in 0.03s
+
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\crates\game)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\crates\app)
+    Finished `release` profile [optimized] target(s) in 21.63s
+     Running tests\t7_m06.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t7w\release\build\oraculo/030c67ae62df3524\out\t7_m06-030c67ae62df3524.exe)
+error: test failed, to rerun pass `-p oraculo --test t7_m06`

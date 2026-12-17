@@ -1,0 +1,17 @@
+# MuteVoices src/level/main_loop.c:644 static firma: v
+llamada 1 paso=16
+  desde ShowMain
+  gte rot=24630,-6,-134,4,15390,-152,44,82,8193 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g_PauseVoicesMuted (ram:8009CC68): 0 -> 1
+  mem g_PauseStreams (ram:8009CC6C): 0 -> 1
+  mem g_PauseVoiceVol (ram:8009CC80): 0 -> 805318656
+  mem g_PauseVoiceVol+0x4 (ram:8009CC84): 0 -> 352326912
+  mem g_PauseVoiceVol+0x8 (ram:8009CC88): 0 -> 352326912
+  mem g_PauseVoiceVol+0xC (ram:8009CC8C): 0 -> 352326912
+  mem g_PauseVoiceVol+0x10 (ram:8009CC90): 0 -> 352326912
+  mem g_PauseVoiceVol+0x14 (ram:8009CC94): 0 -> 352326912
+  mem g_PauseVoiceVol+0x18 (ram:8009CC98): 0 -> 700459456
+  mem g_PauseVoicePitch (ram:8009CCE0): 0 -> 67373056
+  mem g_PauseVoicePitch+0x4 (ram:8009CCE4): 0 -> 67045489
+  mem g_PauseVoicePitch+0x8 (ram:8009CCE8): 0 -> 67045760
+  mem g_PauseVoicePitch+0xC (ram:8009CCEC): 0 -> 1023

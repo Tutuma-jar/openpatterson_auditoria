@@ -1,0 +1,123 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\game)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\app)
+    Finished `release` profile [optimized] target(s) in 23.53s
+     Running tests\t6_m05.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision_wt\release\build\oraculo/e2e8770449dec669\out\t6_m05-e2e8770449dec669.exe)
+
+running 2 tests
+test guiones_estado ... 1_1: 123 campos, 125 valores
+1_2: 163 campos, 168 valores
+1_3: 135 campos, 141 valores
+  2_1: ent[16].flags: nativo [(0, 0), (5, 1)], port [(0, 0), (7, 1)]
+2_1: 118 campos, 125 valores
+2_2: 95 campos, 109 valores
+  2_3: ent[147].flags: nativo [(0, 0), (1305, 1)], port [(0, 0), (1307, 1)]
+2_3: 171 campos, 181 valores
+2_4: 78 campos, 82 valores
+3_1: 172 campos, 177 valores
+3_2: 163 campos, 183 valores
+3_3: 212 campos, 216 valores
+3_4: 89 campos, 94 valores
+4_1: 225 campos, 226 valores
+4_2: 260 campos, 268 valores
+  4_3: ent[16].flags: nativo [(0, 0), (258, 1)], port [(0, 0), (262, 1)]
+  4_3: ent[17].flags: nativo [(0, 0), (258, 1)], port [(0, 0), (262, 1)]
+4_3: 142 campos, 150 valores
+5_1: 314 campos, 323 valores
+5_3: 195 campos, 197 valores
+5_4: 187 campos, 195 valores
+  7_1: ent[20].flags: nativo [(0, 0), (13, 1)], port [(0, 0), (13, 1), (358, 2)]
+  7_1: ent[21].flags: nativo [(0, 0), (517, 1)], port [(0, 0), (528, 1)]
+  7_1: ent[22].flags: nativo [(0, 0), (517, 1)], port [(0, 0), (528, 1)]
+7_1: 179 campos, 183 valores
+  7_2: ent[7].flags: nativo [(0, 0), (12, 1)], port [(0, 0), (12, 1), (1339, 0)]
+  7_2: ent[8].flags: nativo [(0, 0), (12, 1)], port [(0, 0), (12, 1), (1339, 0)]
+7_2: 138 campos, 141 valores
+7_3: 162 campos, 165 valores
+  9_2: ent[64].flags: nativo [(0, 0), (25, 1)], port [(0, 0), (25, 1), (497, 0)]
+  9_2: ent[65].flags: nativo [(0, 0), (25, 1)], port [(0, 0), (25, 1), (497, 0)]
+  9_2: ent[66].flags: nativo [(0, 0), (29, 1)], port [(0, 0), (28, 1), (497, 0)]
+  9_2: ent[82].flags: nativo [(0, 0), (28, 1)], port [(0, 0), (28, 1), (497, 0)]
+  9_2: ent[83].flags: nativo [(0, 0), (28, 1)], port [(0, 0), (28, 1), (497, 0)]
+9_2: 173 campos, 179 valores
+9_4: 93 campos, 111 valores
+apuntar_1_1: 123 campos, 125 valores
+apuntar_level2p_12_1: 104 campos, 187 valores
+apuntar_stick_1_1: 123 campos, 125 valores
+arma_fija_9_4: 93 campos, 111 valores
+lanzar_stick_1_1: 124 campos, 126 valores
+level2p_12_1: 104 campos, 187 valores
+
+thread 'guiones_estado' (10700) panicked at tools\oraculo\tests\t6_m05.rs:794:5:
+14 campos distintos
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+test guiones_eventos ... 1_1: directos 64 de 64 (port 64); cola 2 de 2 (port 2)
+1_2: directos 100 de 100 (port 100); cola 0 de 4 (port 4)
+  evento 0: nativo paso 14 (3, None, Some(148), None, Some(22), Some(Jugador(0))), port paso 14 (3, None, Some(59), None, Some(22), Some(Jugador(0)))
+1_3: directos 82 de 163 (port 82); cola 0 de 8 (port 13)
+  evento 0: nativo paso 10 (3, None, Some(95), None, Some(91), Some(Jugador(0))), port paso 10 (3, None, Some(91), None, Some(91), Some(Jugador(0)))
+2_1: directos 75 de 81 (port 81); cola 0 de 13 (port 13)
+  evento 75: nativo paso 5 (0, Some(Entidad(16)), None, None, None, None), port paso 5 (0, Some(Entidad(5)), None, None, None, None)
+  evento 0: nativo paso 5 (3, None, Some(16), None, Some(19), Some(Jugador(0))), port paso 5 (3, None, Some(5), None, Some(19), Some(Jugador(0)))
+2_2: directos 46 de 53 (port 53); cola 0 de 15 (port 15)
+  evento 46: nativo paso 14 (0, Some(Entidad(69)), None, None, None, None), port paso 14 (0, Some(Entidad(5)), None, None, None, None)
+  evento 0: nativo paso 1 (3, None, Some(43), None, Some(41), Some(Jugador(0))), port paso 1 (3, None, Some(39), None, Some(41), Some(Jugador(0)))
+2_3: directos 96 de 100 (port 100); cola 0 de 18 (port 18)
+  evento 96: nativo paso 22 (0, Some(Entidad(22)), None, None, None, None), port paso 21 (0, Some(Entidad(21)), None, None, None, None)
+  evento 0: nativo paso 21 (3, None, Some(112), None, Some(20), Some(Jugador(0))), port paso 21 (3, None, Some(21), None, Some(20), Some(Jugador(0)))
+2_4: directos 51 de 51 (port 51); cola 0 de 0 (port 0)
+3_1: directos 86 de 89 (port 89); cola 0 de 4 (port 4)
+  evento 86: nativo paso 21 (0, Some(Entidad(86)), None, None, None, None), port paso 21 (0, Some(Entidad(9)), None, None, None, None)
+  evento 0: nativo paso 21 (3, None, Some(86), None, Some(37), Some(Jugador(0))), port paso 21 (3, None, Some(9), None, Some(37), Some(Jugador(0)))
+3_2: directos 115 de 115 (port 115); cola 0 de 15 (port 15)
+  evento 0: nativo paso 1 (3, None, Some(156), None, Some(9), Some(Jugador(0))), port paso 1 (3, None, Some(8), None, Some(9), Some(Jugador(0)))
+3_3: directos 152 de 152 (port 152); cola 0 de 3 (port 3)
+  evento 0: nativo paso 21 (3, None, Some(154), None, Some(11), Some(Jugador(0))), port paso 21 (3, None, Some(59), None, Some(11), Some(Jugador(0)))
+3_4: directos 52 de 52 (port 52); cola 0 de 0 (port 0)
+4_1: directos 123 de 245 (port 123); cola 0 de 2 (port 2)
+  evento 0: nativo paso 19 (3, None, Some(146), None, Some(80), Some(Jugador(0))), port paso 19 (3, None, Some(145), None, Some(80), Some(Jugador(0)))
+4_2: directos 167 de 167 (port 167); cola 0 de 10 (port 10)
+  evento 0: nativo paso 18 (3, None, Some(155), None, Some(19), Some(Jugador(0))), port paso 18 (3, None, Some(18), None, Some(19), Some(Jugador(0)))
+4_3: directos 80 de 174 (port 165); cola 0 de 17 (port 12)
+  evento 80: nativo paso 26 (0, Some(Entidad(15)), None, None, None, None), port paso 25 (0, Some(Entidad(14)), None, None, None, None)
+  evento 0: nativo paso 25 (3, None, Some(115), None, Some(113), Some(Jugador(0))), port paso 25 (3, None, Some(14), None, Some(113), Some(Jugador(0)))
+5_1: directos 207 de 415 (port 414); cola 2 de 14 (port 14)
+  evento 2: nativo paso 187 (3, None, Some(217), None, Some(76), Some(Jugador(0))), port paso 187 (3, None, Some(2), None, Some(76), Some(Jugador(0)))
+5_3: directos 259 de 388 (port 259); cola 0 de 6 (port 6)
+  evento 0: nativo paso 11 (3, None, Some(14), None, Some(118), Some(Jugador(0))), port paso 11 (3, None, Some(12), None, Some(118), Some(Jugador(0)))
+5_4: directos 251 de 251 (port 501); cola 0 de 0 (port 0)
+7_1: directos 105 de 209 (port 209); cola 0 de 6 (port 6)
+  evento 105: solo en el nativo, paso 858 (0, Some(Jugador(0)), None, None, None, None)
+  evento 0: nativo paso 13 (3, None, Some(20), None, Some(89), Some(Jugador(0))), port paso 13 (3, None, Some(19), None, Some(89), Some(Jugador(0)))
+7_2: directos 86 de 171 (port 171); cola 0 de 4 (port 4)
+  evento 86: solo en el port, paso 1339 (0, Some(Jugador(0)), None, None, None, None)
+  evento 0: nativo paso 12 (3, None, Some(8), None, Some(9), Some(Jugador(0))), port paso 12 (3, None, Some(7), None, Some(9), Some(Jugador(0)))
+7_3: directos 101 de 101 (port 101); cola 0 de 0 (port 0)
+9_2: directos 102 de 308 (port 310); cola 0 de 10 (port 15)
+  evento 102: nativo paso 25 (0, Some(Entidad(65)), None, None, None, None), port paso 25 (0, Some(Entidad(64)), None, None, None, None)
+  evento 0: nativo paso 25 (3, None, Some(65), None, Some(159), Some(Jugador(0))), port paso 25 (3, None, Some(64), None, Some(159), Some(Jugador(0)))
+9_4: directos 70 de 70 (port 70); cola 1 de 1 (port 1)
+apuntar_1_1: directos 64 de 64 (port 64); cola 2 de 2 (port 2)
+apuntar_level2p_12_1: directos 88 de 88 (port 88); cola 0 de 0 (port 0)
+apuntar_stick_1_1: directos 64 de 64 (port 64); cola 2 de 2 (port 2)
+arma_fija_9_4: directos 70 de 73 (port 74); cola 2 de 19 (port 91)
+lanzar_stick_1_1: directos 64 de 64 (port 64); cola 1 de 1 (port 1)
+level2p_12_1: directos 88 de 88 (port 88); cola 0 de 0 (port 0)
+
+thread 'guiones_eventos' (4540) panicked at tools\oraculo\tests\t6_m05.rs:595:5:
+24 diferencias
+FAILED
+
+failures:
+
+failures:
+    guiones_estado
+    guiones_eventos
+
+test result: FAILED. 0 passed; 2 failed; 0 ignored; 0 measured; 8 filtered out; finished in 16.58s
+
+error: test failed, to rerun pass `-p oraculo --test t6_m05`

@@ -1,0 +1,28 @@
+    Finished `release` profile [optimized] target(s) in 0.50s
+     Running tests\t3_m01.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_antes\release\build\oraculo/a5a48f2fa1468781\out\t3_m01-a5a48f2fa1468781.exe)
+
+running 5 tests
+inl_DistXZ: 1051 llamadas comparadas
+inl_DistVec: 1071 llamadas comparadas
+test inl_dist_xz ... ok
+test inl_dist_vec ... ok
+inl_ToSV: 24 llamadas comparadas
+test inl_to_sv ... ok
+
+thread 'player_on_damage' (27000) panicked at tools\oraculo\tests\t3_m01.rs:143:13:
+assertion `left == right` failed: 1_1 llamada 3 (paso 1645): boundRadius
+  left: 400
+ right: 200
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test player_on_damage ... FAILED
+PlayerScale: 1320 llamadas comparadas
+test player_scale ... ok
+
+failures:
+
+failures:
+    player_on_damage
+
+test result: FAILED. 4 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.58s
+
+error: test failed, to rerun pass `-p oraculo --test t3_m01`

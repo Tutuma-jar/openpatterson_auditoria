@@ -1,0 +1,23 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T3R3_antes\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T3R3_antes\crates\game)
+    Finished `release` profile [optimized] target(s) in 33.05s
+     Running tests\disco.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_antes\release\build\game/5853e8b66720ffe8\out\disco-5853e8b66720ffe8.exe)
+
+running 2 tests
+
+thread 'el_muerto_no_toca_la_ametralladora_fija' (17880) panicked at crates\game\tests\disco.rs:1640:9:
+assertion `left == right` failed: muerto, la toca en el paso 0
+  left: 6002
+ right: 49
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test el_muerto_no_toca_la_ametralladora_fija ... FAILED
+test la_ametralladora_fija_de_1_1 ... ok
+
+failures:
+
+failures:
+    el_muerto_no_toca_la_ametralladora_fija
+
+test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 24 filtered out; finished in 0.39s
+
+error: test failed, to rerun pass `-p game --test disco`

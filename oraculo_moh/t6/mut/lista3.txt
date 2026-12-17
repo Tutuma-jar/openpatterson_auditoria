@@ -1,0 +1,8 @@
+caja_sin_giro t6:trigger_in_box
+vida_prop replay
+vida_caja replay
+vida_anim replay
+vida_solido replay
+vida_gira replay
+vida_arma replay
+crear_solido replay

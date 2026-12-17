@@ -1,0 +1,148 @@
+id,carpeta,archivo,linea,fin,lineas,funcion,tipo,config,modulo,estado,motivo,provisional,equivalente_port,candidatos_port
+src/level/ai_sight.c:121,src/level,src/level/ai_sight.c,121,123,3,Ai_InPlayerSights,func,2P,M09,por confirmar (tema),,,,crates/sim/src/enemigo.rs; crates/assets/src/bsd/level.rs
+src/level/anim_cmd.c:1829,src/level,src/level/anim_cmd.c,1829,1831,3,AnimCmd_Nop73,func,2P,M09,por confirmar (tema),,,,crates/sim/src/enemigo.rs; crates/sim/src/anim.rs; crates/sim/src/objetos.rs
+src/level/builtin.c:48,src/level,src/level/builtin.c,48,55,8,inl_LadderCheck,inline,2P,M09,por confirmar (tema),,,,crates/sim/src/escenario.rs; crates/sim/src/jugador.rs
+src/level/builtin.c:71,src/level,src/level/builtin.c,71,74,4,Ladder_Update,func,2P,M09,con equivalente,,,crates/sim/src/jugador.rs:866 (alcanza),crates/sim/src/escenario.rs; crates/sim/src/jugador.rs
+src/level/builtin.c:154,src/level,src/level/builtin.c,154,161,8,SpawnByType,func,2P,M09,con equivalente,,,crates/sim/src/escenario.rs:118 (-),crates/sim/src/escenario.rs; crates/sim/src/jugador.rs
+src/level/camera.c:83,src/level,src/level/camera.c,83,124,42,Camera_FromTargetAnim,func,2P,M09,por confirmar (tema),,,,crates/sim/src/camara.rs; crates/sim/src/arma_fija.rs; crates/sim/src/jugador.rs
+src/level/control.c:56,src/level,src/level/control.c,56,62,7,CtlDigitalSetButtons,func,2P,M09,por confirmar (tema),,,,crates/sim/src/jugador.rs; crates/sim/src/comando.rs
+src/level/control.c:183,src/level,src/level/control.c,183,188,6,CtlAxisSetStick,func,2P,M09,por confirmar (tema),,,,crates/sim/src/jugador.rs; crates/sim/src/comando.rs
+src/level/control.c:514,src/level,src/level/control.c,514,695,182,CtlLoadSchemeAltered,func,2P,M09,por confirmar (tema),,,,crates/sim/src/jugador.rs; crates/sim/src/comando.rs
+src/level/debris.c:225,src/level,src/level/debris.c,225,228,4,Debris_OnDelete,func,2P,M09,por confirmar (tema),,,,crates/app/src/estallidos.rs; crates/sim/src/mundo.rs; crates/sim/src/proyectil.rs
+src/level/event.c:27,src/level,src/level/event.c,27,46,20,Level_SetState,func,2P,M09,con equivalente,,,crates/app/src/lib.rs:710 (avanzar); crates/sim/src/guion.rs:853 (estado_nivel) (+1),crates/sim/src/guion.rs; crates/app/src/lib.rs; crates/sim/src/alarma.rs
+src/level/load_scene.c:449,src/level,src/level/load_scene.c,449,462,14,CreateCamerasAndPlayers,func,2P,M09,por confirmar (tema),,,,crates/assets/src/bsd/objdef.rs; crates/assets/src/bsd/mod.rs; crates/assets/src/taf.rs
+src/level/load_scene.c:465,src/level,src/level/load_scene.c,465,503,39,LoadExtraObjDefs,func,2P,M09,con equivalente,,,crates/assets/src/bsd/mod.rs:15 (-),crates/assets/src/bsd/objdef.rs; crates/assets/src/bsd/mod.rs; crates/assets/src/taf.rs
+src/level/load_scene.c:860,src/level,src/level/load_scene.c,860,865,6,Match_CharacterName,func,2P,M09,por confirmar (tema),,,,crates/assets/src/bsd/objdef.rs; crates/assets/src/bsd/mod.rs; crates/assets/src/taf.rs
+src/level/load_scene.c:868,src/level,src/level/load_scene.c,868,870,3,Match_WeaponSet,func,2P,M09,por confirmar (tema),,,,crates/assets/src/bsd/objdef.rs; crates/assets/src/bsd/mod.rs; crates/assets/src/taf.rs
+src/level/matrix.c:116,src/level,src/level/matrix.c,116,117,2,PlayerBodyPose_Stub,func,2P,M09,por confirmar (tema),,,,crates/app/src/personajes.rs; crates/render/src/escena.rs; crates/sim/src/arma_fija.rs
+src/level/obj_collide.c:24,src/level,src/level/obj_collide.c,24,37,14,Obj_ClearPartsTouched,func,2P,M09,por confirmar (tema),,,,crates/sim/src/proyectil.rs; crates/sim/src/objetos.rs; crates/sim/src/rayo.rs
+src/level/obj_collide.c:159,src/level,src/level/obj_collide.c,159,214,56,Obj_Hurt,func,2P,M09,con equivalente,,,crates/sim/src/enemigo.rs:1390 (danar); crates/sim/src/enemigo.rs:1496 (herir); crates/sim/src/jugador.rs:309 (herir) (+5),crates/sim/src/proyectil.rs; crates/sim/src/objetos.rs; crates/sim/src/rayo.rs
+src/level/obj_collide.c:1266,src/level,src/level/obj_collide.c,1266,1319,54,Obj_UpdateBounds,func,2P,M09,con equivalente,,,crates/sim/src/objetos.rs:208 (new); crates/sim/src/objetos.rs:321 (limites),crates/sim/src/proyectil.rs; crates/sim/src/objetos.rs; crates/sim/src/rayo.rs
+src/level/obj_collide.c:1324,src/level,src/level/obj_collide.c,1324,1343,20,Obj_TrackBounds,func,2P,M09,por confirmar (tema),,,,crates/sim/src/proyectil.rs; crates/sim/src/objetos.rs; crates/sim/src/rayo.rs
+src/level/objects.c:122,src/level,src/level/objects.c,122,132,11,Obj_TickOffscreen,func,2P,M09,por confirmar (tema),,,,crates/sim/src/proyectil.rs; crates/sim/src/enemigo.rs; crates/sim/src/mundo.rs
+src/level/objects.c:188,src/level,src/level/objects.c,188,252,65,Obj_DefaultDraw,func,2P,M09,con equivalente,,,crates/app/src/personajes.rs:412 (-),crates/sim/src/proyectil.rs; crates/sim/src/enemigo.rs; crates/sim/src/mundo.rs
+src/level/objects.c:276,src/level,src/level/objects.c,276,293,18,Player_UpdateBodyMatrix,func,2P,M09,por confirmar (tema),,,,crates/sim/src/proyectil.rs; crates/sim/src/enemigo.rs; crates/sim/src/mundo.rs
+src/level/objects.c:626,src/level,src/level/objects.c,626,651,26,FreeRenderObject,func,2P,M09,por confirmar (tema),,,,crates/sim/src/proyectil.rs; crates/sim/src/enemigo.rs; crates/sim/src/mundo.rs
+src/level/objects.c:659,src/level,src/level/objects.c,659,749,91,Obj_InitDefaults,func,2P,M09,por confirmar (tema),,,,crates/sim/src/proyectil.rs; crates/sim/src/enemigo.rs; crates/sim/src/mundo.rs
+src/level/objects.c:871,src/level,src/level/objects.c,871,874,4,ObjList_InsertAfterCamera,func,2P,M09,por confirmar (tema),,,,crates/sim/src/proyectil.rs; crates/sim/src/enemigo.rs; crates/sim/src/mundo.rs
+src/level/objects.c:1315,src/level,src/level/objects.c,1315,1440,126,Obj_CollideAll,func,2P,M09,con equivalente,,,crates/sim/src/arma_fija.rs:178 (montar); crates/sim/src/mundo.rs:299 (choques); crates/sim/src/objetos.rs:248 (corte) (+5),crates/sim/src/proyectil.rs; crates/sim/src/enemigo.rs; crates/sim/src/mundo.rs
+src/level/objects.c:1977,src/level,src/level/objects.c,1977,1998,22,Obj_ApproxDistXZ,func,2P,M09,por confirmar (tema),,,,crates/sim/src/proyectil.rs; crates/sim/src/enemigo.rs; crates/sim/src/mundo.rs
+src/level/objects.c:2042,src/level,src/level/objects.c,2042,2047,6,SetPushDir,func,2P,M09,por confirmar (tema),,,,crates/sim/src/proyectil.rs; crates/sim/src/enemigo.rs; crates/sim/src/mundo.rs
+src/level/pose.c:45,src/level,src/level/pose.c,45,47,3,Pose_Blend,func,2P,M09,por confirmar (tema),,,,crates/assets/src/bsd/pose.rs; crates/assets/src/bsd/skel.rs; crates/assets/src/bsd/tests.rs
+src/level/pose.c:475,src/level,src/level/pose.c,475,477,3,Obj_PoseSkeletonThunk,func,2P,M09,por confirmar (tema),,,,crates/assets/src/bsd/pose.rs; crates/assets/src/bsd/skel.rs; crates/assets/src/bsd/tests.rs
+src/level/pose.c:492,src/level,src/level/pose.c,492,562,71,Pose_SlerpQuarter,func,2P,M09,por confirmar (tema),,,,crates/assets/src/bsd/pose.rs; crates/assets/src/bsd/skel.rs; crates/assets/src/bsd/tests.rs
+src/level/projectile.c:1033,src/level,src/level/projectile.c,1033,1141,109,Projectile_Create,func,2P,M09,con equivalente,,,crates/assets/src/armas.rs:111 (-),crates/sim/src/proyectil.rs; crates/sim/src/armas.rs; crates/app/src/hud.rs
+src/level/scene.c:83,src/level,src/level/scene.c,83,94,12,Scene_Draw,func,2P,M09,por confirmar (tema),,,,crates/sim/src/colores.rs; crates/assets/src/bsd/scene.rs
+src/level/sound.c:502,src/level,src/level/sound.c,502,529,28,SoundQueue_Push,func,2P,M09,por confirmar (tema),,,,crates/app/src/sonido.rs; crates/sim/src/sonido.rs; crates/assets/src/vab.rs
+src/level/sound.c:532,src/level,src/level/sound.c,532,564,33,SoundQueue_Update,func,2P,M09,por confirmar (tema),,,,crates/app/src/sonido.rs; crates/sim/src/sonido.rs; crates/assets/src/vab.rs
+src/level/sound.c:701,src/level,src/level/sound.c,701,730,30,Sound_CalcVolume,func,2P,M09,con equivalente,,,crates/app/src/sonido.rs:523 (volumen_3d),crates/app/src/sonido.rs; crates/sim/src/sonido.rs; crates/assets/src/vab.rs
+src/level/spawn.c:111,src/level,src/level/spawn.c,111,123,13,SpawnEntityPickup,func,2P,M09,por confirmar (tema),,,,crates/sim/src/guion.rs; crates/assets/src/bsd/entity.rs; crates/assets/src/bsd/level.rs
+src/level/spawn.c:433,src/level,src/level/spawn.c,433,511,79,Player_PickSpawnPoint,func,2P,M09,por confirmar (tema),,,,crates/sim/src/guion.rs; crates/assets/src/bsd/entity.rs; crates/assets/src/bsd/level.rs
+src/level2p/display.c:21,src/level2p,src/level2p/display.c,21,25,5,DrawCtx_SetViewSize,func,2P,M09,por confirmar (tema),,,,crates/render/src/camara.rs
+src/level2p/display.c:30,src/level2p,src/level2p/display.c,30,57,28,DrawCtx_SetEnvs,func,2P,M09,por confirmar (tema),,,,crates/render/src/camara.rs
+src/level2p/display.c:72,src/level2p,src/level2p/display.c,72,103,32,InitDisplay,func,2P,M09,con equivalente,,,crates/render/src/camara.rs:8 (-),crates/render/src/camara.rs
+src/level2p/display.c:106,src/level2p,src/level2p/display.c,106,129,24,DrawSplitLine,func,2P,M09,por confirmar (tema),,,,crates/render/src/camara.rs
+src/level2p/display.c:135,src/level2p,src/level2p/display.c,135,184,50,DrawFrame,func,2P,M09,por confirmar (tema),,,,crates/render/src/camara.rs
+src/level2p/display.c:187,src/level2p,src/level2p/display.c,187,194,8,Frame_Wait,func,2P,M09,por confirmar (tema),,,,crates/render/src/camara.rs
+src/level2p/display.c:198,src/level2p,src/level2p/display.c,198,208,11,Frame_Flush,func,2P,M09,por confirmar (tema),,,,crates/render/src/camara.rs
+src/level2p/display.c:213,src/level2p,src/level2p/display.c,213,237,25,Frame_Begin,func,2P,M09,por confirmar (tema),,,,crates/render/src/camara.rs
+src/level2p/display.c:241,src/level2p,src/level2p/display.c,241,260,20,Frame_DrawView2,func,2P,M09,por confirmar (tema),,,,crates/render/src/camara.rs
+src/level2p/main_loop.c:81,src/level2p,src/level2p/main_loop.c,81,84,4,Level_ResetGraph,func,2P,M09,por confirmar (tema),,,,crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:87,src/level2p,src/level2p/main_loop.c,87,89,3,Display_SetHeight,func,2P,M09,por confirmar (tema),,,,crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:93,src/level2p,src/level2p/main_loop.c,93,104,12,Level_InitSystems,func,2P,M09,por confirmar (tema),,,,crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:116,src/level2p,src/level2p/main_loop.c,116,136,21,ShutdownSystem,func,2P,M09,por confirmar (tema),,,,crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:139,src/level2p,src/level2p/main_loop.c,139,240,102,MainLoop,func,2P,M09,con equivalente,,,crates/platform/src/time.rs:3 (-); crates/platform/src/time.rs:25 (-),crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:243,src/level2p,src/level2p/main_loop.c,243,279,37,ResetLevelStats,func,2P,M09,con equivalente,,,crates/sim/src/estadisticas.rs:13 (-),crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:282,src/level2p,src/level2p/main_loop.c,282,345,64,Player_Restart,func,2P,M09,con equivalente,,,crates/sim/src/armas.rs:287 (reiniciar),crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:349,src/level2p,src/level2p/main_loop.c,349,365,17,Player_NewLife,func,2P,M09,con equivalente,,,crates/sim/src/armas.rs:43 (-),crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:368,src/level2p,src/level2p/main_loop.c,368,375,8,Decals_Reset,func,2P,M09,por confirmar (tema),,,,crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:396,src/level2p,src/level2p/main_loop.c,396,475,80,InitNewLife,func,2P,M09,divergencia declarada,,,crates/app/src/lib.rs:811 (vida_nueva_si_muerto); crates/app/src/sonido.rs:200 (callar); crates/game/src/partida.rs:218 (vida_nueva) (+1),crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:478,src/level2p,src/level2p/main_loop.c,478,487,10,Player_Respawn,func,2P,M09,por confirmar (tema),,,,crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:491,src/level2p,src/level2p/main_loop.c,491,492,2,UpdateLevelStats,func,2P,M09,con equivalente,,,crates/sim/src/armas.rs:274 (dotacion),crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:496,src/level2p,src/level2p/main_loop.c,496,517,22,Level_Exit,func,2P,M09,por confirmar (tema),,,,crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:529,src/level2p,src/level2p/main_loop.c,529,539,11,SetBackColor,func,2P,M09,por confirmar (tema),,,,crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:542,src/level2p,src/level2p/main_loop.c,542,545,4,Match_ReadLimits,func,2P,M09,por confirmar (tema),,,,crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:553,src/level2p,src/level2p/main_loop.c,553,574,22,InitLevel,func,2P,M09,por confirmar (tema),,,,crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:577,src/level2p,src/level2p/main_loop.c,577,585,9,Level_Respawn,func,2P,M09,por confirmar (tema),,,,crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:589,src/level2p,src/level2p/main_loop.c,589,600,12,Pause_StrafeEdge,func,2P,M09,por confirmar (tema),,,,crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:603,src/level2p,src/level2p/main_loop.c,603,614,12,Pause_YawEdge,func,2P,M09,por confirmar (tema),,,,crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:637,src/level2p,src/level2p/main_loop.c,637,652,16,MuteVoices,inline,2P,M09,por confirmar (tema),,,,crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:655,src/level2p,src/level2p/main_loop.c,655,658,4,OpenWindows,inline,2P,M09,por confirmar (tema),,,,crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:661,src/level2p,src/level2p/main_loop.c,661,679,19,DrawMain,inline,2P,M09,por confirmar (tema),,,,crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:682,src/level2p,src/level2p/main_loop.c,682,693,12,DrawConfirm,inline,2P,M09,por confirmar (tema),,,,crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:703,src/level2p,src/level2p/main_loop.c,703,878,176,Pause_Update,func,2P,M09,con equivalente,,,crates/app/src/pausa.rs:1 (-); crates/assets/src/armas.rs:50 (-),crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:881,src/level2p,src/level2p/main_loop.c,881,933,53,Level_Run,func,2P,M09,por confirmar (tema),,,,crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:938,src/level2p,src/level2p/main_loop.c,938,940,3,inl_Cheat,static,2P,M09,por confirmar (tema),,,,crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:943,src/level2p,src/level2p/main_loop.c,943,976,34,level2p_entry,func,2P,M09,con equivalente,,,crates/assets/src/exe.rs:136 (entry),crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:980,src/level2p,src/level2p/main_loop.c,980,986,7,PauseSprites_Reset,func,2P,M09,por confirmar (tema),,,,crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:989,src/level2p,src/level2p/main_loop.c,989,997,9,PauseSprites_Link,func,2P,M09,por confirmar (tema),,,,crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:1006,src/level2p,src/level2p/main_loop.c,1006,1054,49,Level_ShowEndScreen,func,2P,M09,divergencia declarada,,,crates/app/src/lib.rs:739 (pasar_si_ganado); crates/game/src/nivel.rs:85 (imagen_de_fin),crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:1067,src/level2p,src/level2p/main_loop.c,1067,1088,22,Match_ShowResults,func,2P,M09,por confirmar (tema),,,,crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/main_loop.c:1091,src/level2p,src/level2p/main_loop.c,1091,1093,3,Match_End,func,2P,M09,por confirmar (tema),,,,crates/sim/src/armas.rs; crates/assets/src/armas.rs; crates/platform/src/time.rs
+src/level2p/powerup.c:9,src/level2p,src/level2p/powerup.c,9,23,15,Powerup_Update,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:27,src/level2p,src/level2p/powerup.c,27,40,14,Powerup_UpdateFalling,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:43,src/level2p,src/level2p/powerup.c,43,56,14,Powerup_UpdateHidden,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:59,src/level2p,src/level2p/powerup.c,59,65,7,Powerup_ShowRefused,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:69,src/level2p,src/level2p/powerup.c,69,98,30,Powerup_Announce,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:101,src/level2p,src/level2p/powerup.c,101,110,10,Powerup_Taken,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:113,src/level2p,src/level2p/powerup.c,113,115,3,Powerup_CanTake,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:118,src/level2p,src/level2p/powerup.c,118,140,23,Powerup_OnTouchHealth,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:145,src/level2p,src/level2p/powerup.c,145,165,21,Powerup_OnTouchAmmo,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:168,src/level2p,src/level2p/powerup.c,168,195,28,Powerup_OnTouchDrop,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:199,src/level2p,src/level2p/powerup.c,199,215,17,Powerup_OnTouchFireRate,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:219,src/level2p,src/level2p/powerup.c,219,235,17,Powerup_OnTouchAchilles,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:239,src/level2p,src/level2p/powerup.c,239,255,17,Powerup_OnTouchRicochet,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:259,src/level2p,src/level2p/powerup.c,259,275,17,Powerup_OnTouchDamageUp,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:279,src/level2p,src/level2p/powerup.c,279,295,17,Powerup_OnTouchDamageDown,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:299,src/level2p,src/level2p/powerup.c,299,315,17,Powerup_OnTouchAir,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:321,src/level2p,src/level2p/powerup.c,321,377,57,Powerup_OnTouchSwapAmmo,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:381,src/level2p,src/level2p/powerup.c,381,397,17,Powerup_OnTouchFreeze,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:401,src/level2p,src/level2p/powerup.c,401,417,17,Powerup_OnTouchSlow,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:421,src/level2p,src/level2p/powerup.c,421,437,17,Powerup_OnTouchReverse,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:441,src/level2p,src/level2p/powerup.c,441,457,17,Powerup_OnTouchRandom,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:461,src/level2p,src/level2p/powerup.c,461,477,17,Powerup_OnTouchForce,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:481,src/level2p,src/level2p/powerup.c,481,497,17,Powerup_OnTouchBlink,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:500,src/level2p,src/level2p/powerup.c,500,506,7,Powerup_InitHealth,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:510,src/level2p,src/level2p/powerup.c,510,527,18,Powerup_InitAmmo,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:530,src/level2p,src/level2p/powerup.c,530,531,2,Powerup_InitDrop,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:534,src/level2p,src/level2p/powerup.c,534,541,8,Powerup_InitFireRate,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:544,src/level2p,src/level2p/powerup.c,544,546,3,Powerup_InitAchilles,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:549,src/level2p,src/level2p/powerup.c,549,551,3,Powerup_InitRicochet,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:554,src/level2p,src/level2p/powerup.c,554,561,8,Powerup_InitDamageUp,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:564,src/level2p,src/level2p/powerup.c,564,571,8,Powerup_InitDamageDown,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:574,src/level2p,src/level2p/powerup.c,574,581,8,Powerup_InitAir,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:584,src/level2p,src/level2p/powerup.c,584,585,2,Powerup_InitSwapAmmo,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:588,src/level2p,src/level2p/powerup.c,588,590,3,Powerup_InitFreeze,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:593,src/level2p,src/level2p/powerup.c,593,600,8,Powerup_InitSlow,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:603,src/level2p,src/level2p/powerup.c,603,605,3,Powerup_InitReverse,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:608,src/level2p,src/level2p/powerup.c,608,610,3,Powerup_InitRandom,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:613,src/level2p,src/level2p/powerup.c,613,620,8,Powerup_InitForce,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:623,src/level2p,src/level2p/powerup.c,623,625,3,Powerup_InitBlink,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:628,src/level2p,src/level2p/powerup.c,628,645,18,Powerup_InitWeaponAmmo,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:650,src/level2p,src/level2p/powerup.c,650,772,123,Player_DropPowerup,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:775,src/level2p,src/level2p/powerup.c,775,801,27,Powerups_ShowList,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:833,src/level2p,src/level2p/powerup.c,833,954,122,Powerup_Grant,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:957,src/level2p,src/level2p/powerup.c,957,1002,46,Powerup_Expire,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:1008,src/level2p,src/level2p/powerup.c,1008,1025,18,Powerups_Pause,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:1030,src/level2p,src/level2p/powerup.c,1030,1046,17,Powerups_Resume,func,2P,M09,sin equivalente,,,,
+src/level2p/powerup.c:1052,src/level2p,src/level2p/powerup.c,1052,1080,29,Powerups_Update,func,2P,M09,sin equivalente,,,,
+src/level2p/radar.c:9,src/level2p,src/level2p/radar.c,9,39,31,Radar_InitFrame,func,2P,M09,sin equivalente,,,,
+src/level2p/radar.c:42,src/level2p,src/level2p/radar.c,42,75,34,Radar_InitRing,func,2P,M09,sin equivalente,,,,
+src/level2p/radar.c:78,src/level2p,src/level2p/radar.c,78,83,6,inl_Rival,static,2P,M09,sin equivalente,,,,
+src/level2p/radar.c:87,src/level2p,src/level2p/radar.c,87,156,70,Radar_DrawBlip,func,2P,M09,sin equivalente,,,,
+src/level2p/radar.c:160,src/level2p,src/level2p/radar.c,160,207,48,Radar_Draw,func,2P,M09,sin equivalente,,,,
+src/level2p/tsp.c:35,src/level2p,src/level2p/tsp.c,35,85,51,inl_NodeInView,static,2P,M09,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level2p/tsp.c:88,src/level2p,src/level2p/tsp.c,88,90,3,inl_AddNode,static,2P,M09,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level2p/tsp.c:93,src/level2p,src/level2p/tsp.c,93,108,16,inl_CullNode,static,2P,M09,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level2p/tsp.c:111,src/level2p,src/level2p/tsp.c,111,121,11,inl_InitCullView,static,2P,M09,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level2p/tsp.c:136,src/level2p,src/level2p/tsp.c,136,159,24,Compartment_CullTree,func,2P,M09,con equivalente,,,crates/assets/src/tsp.rs:201 (-),crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level2p/tsp.c:163,src/level2p,src/level2p/tsp.c,163,192,30,Compartment_Draw,func,2P,M09,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level2p/tsp.c:196,src/level2p,src/level2p/tsp.c,196,214,19,Decal_InitPrim,func,2P,M09,con equivalente,,,crates/app/src/efectos.rs:277 (actualizar),crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level2p/tsp.c:217,src/level2p,src/level2p/tsp.c,217,231,15,inl_TriDepth,static,2P,M09,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level2p/tsp.c:234,src/level2p,src/level2p/tsp.c,234,255,22,inl_TriVisible,static,2P,M09,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level2p/tsp.c:258,src/level2p,src/level2p/tsp.c,258,319,62,Decals_Draw,func,2P,M09,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level2p/tsp.c:327,src/level2p,src/level2p/tsp.c,327,422,96,ObjDef_InitFromTSP,func,2P,M09,con equivalente,,,crates/assets/src/tsp.rs:362 (nodes),crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level2p/tsp.c:430,src/level2p,src/level2p/tsp.c,430,434,5,StartCompartmentStream,func,2P,M09,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level2p/tsp.c:442,src/level2p,src/level2p/tsp.c,442,452,11,FinishCompartmentLoad,func,2P,M09,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level2p/tsp.c:455,src/level2p,src/level2p/tsp.c,455,469,15,Compartment_LoadNow,func,2P,M09,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level2p/tsp.c:480,src/level2p,src/level2p/tsp.c,480,488,9,DeleteTSPFile,func,2P,M09,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs

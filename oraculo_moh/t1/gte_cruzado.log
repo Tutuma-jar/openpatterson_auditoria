@@ -1,0 +1,25 @@
+   Compiling nativo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\tools\nativo)
+    Finished `release` profile [optimized + debuginfo] target(s) in 1.68s
+     Running tests\gte_cruzado.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target\i686-pc-windows-msvc\release\build\nativo/dd61435b9223d4d7\out\gte_cruzado-dd61435b9223d4d7.exe)
+
+running 1 test
+función	diferencias	llamadas
+RotMatrix	0	50000
+RotMatrix extremo	0	50000
+RotMatrixYXZ	0	50000
+RotMatrixYXZ extremo	0	50000
+SquareRoot0	0	50000
+SquareRoot0 extremo	0	50000
+SquareRoot12	0	50000
+SquareRoot12 extremo	0	50000
+ratan2	0	50000
+ratan2 extremo	0	50000
+rcos	0	50000
+rcos extremo	0	50000
+rsin	0	50000
+rsin extremo	0	50000
+
+test libgte_del_port_frente_al_slus_del_disco ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 14 filtered out; finished in 2.63s
+

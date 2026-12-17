@@ -1,0 +1,39 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\sim)
+warning: unused variable: `antes`
+    --> crates\sim\src\proyectil.rs:3098:5
+     |
+3098 |     antes: i32,
+     |     ^^^^^ help: if this is intentional, prefix it with an underscore: `_antes`
+     |
+     = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\tools\oraculo)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\net)
+warning: `sim` (lib) generated 1 warning (run `cargo fix --lib -p sim` to apply 1 suggestion)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\app)
+    Finished `release` profile [optimized] target(s) in 55.79s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 2 tests
+test dog_on_damage ... Dog_OnDamage: 103 llamadas comparadas (0 sin el azar del tono); saltadas {}
+ok
+test enemy_on_damage ... Enemy_OnDamage: 558 llamadas comparadas (1 sin el azar del tono); saltadas {}
+  4_3 llamada 114 (paso 1500): pieza del jugador: port Some(8), nativo Some(1); azar: port 2321043210, nativo 1240761752
+  9_2 llamada 8 (paso 1112): pieza del jugador: port Some(8), nativo Some(1); azar: port 3283691118, nativo 1721700623
+  9_2 llamada 31 (paso 1147): pieza del jugador: port Some(8), nativo Some(1); azar: port 1509920562, nativo 2719835267
+
+thread 'enemy_on_damage' (6908) panicked at tools\oraculo\tests\t5_m03.rs:147:9:
+Enemy_OnDamage: 3 llamadas distintas del nativo; la primera: 4_3 llamada 114 (paso 1500): pieza del jugador: port Some(8), nativo Some(1); azar: port 2321043210, nativo 1240761752
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    enemy_on_damage
+
+test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 27 filtered out; finished in 4.30s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

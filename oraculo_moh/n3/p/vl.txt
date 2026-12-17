@@ -1,0 +1,8 @@
+Coll_WorldFloorAt
+memcpy
+psx_memcpy
+RotTransPers
+SetRotMatrix
+Compartment_Draw
+Obj_SetAnim
+Sound_Play

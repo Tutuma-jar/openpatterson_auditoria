@@ -1,0 +1,12 @@
+m0_base_t5 0
+m1_e5_sin_cabeceo 101
+m2_e6_sin_rev 101
+m3_paso_alerta_primero_t5 0
+m3_paso_alerta_primero_sim 0
+m4_sin_agachado_sim 101
+m4_sin_agachado_t5 0
+m5_e7_sin_mas5 101
+m5b_e7_umbral_vel_y 101
+m6_empate_sim 101
+m7_e2_rumbo_menos1 101
+FIN

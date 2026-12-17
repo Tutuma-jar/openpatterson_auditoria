@@ -1,0 +1,66 @@
+== b44f8b0 nativo: La opción --trucos de nativo_level2p enciende los trucos de la partida, y el oráculo la pasa con los de la grabación 33 cambios
+     14 test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+      1 test result: ok. 0 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+      1 test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+      1 test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+      1 test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+      1 test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.95s
+      1 test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+      1 test result: ok. 132 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+      1 test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.02s
+      1 test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+      1 test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+      1 test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+      2 test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+      1 test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.30s
+      1 test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 41.18s
+      1 test result: ok. 23 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.24s
+      1 test result: ok. 27 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 10.58s
+      1 test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.96s
+      1 test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 21.15s
+      1 test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+      1 test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.70s
+      1 test result: ok. 33 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.81s
+      1 test result: ok. 55 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+      2 test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+      1 test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+      1 test result: ok. 74 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.30s
+      1 test result: ok. 74 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.18s
+      1 test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+      1 test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.61s
+-- t1_m13 (vectores_t1)
+test result: ok. 23 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.23s
+-- t2_m02 (vectores_t2)
+test result: ok. 74 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 16.71s
+-- t3_m01 (vectores_t3)
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.66s
+-- t4_m04 (vectores_t4)
+-- t5_m03 (vectores_t5)
+test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 304.43s
+-- t6_m05 (vectores_t6)
+test guiones_eventos ... FAILED
+thread 'guiones_eventos' (27320) panicked at tools\oraculo\tests\t6_m05.rs:595:5:
+test result: FAILED. 9 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.77s
+-- t6_carga (vectores_t6)
+test scene_init_entities_ ... FAILED
+test scene_def_reloc_anim_keys ... FAILED
+test scene_def_reloc_bones ... FAILED
+test obj_def_relocate ... FAILED
+thread 'scene_init_entities_' (17064) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+thread 'scene_def_reloc_anim_keys' (21968) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+thread 'scene_def_reloc_bones' (13088) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+thread 'obj_def_relocate' (30224) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+test result: FAILED. 13 passed; 4 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.09s
+-- t8_m07 (vectores_t8)
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 27.27s
+-- t9_level2p (vectores_t9)
+test powerup_init_potenciadores ... FAILED
+thread 'powerup_init_potenciadores' (15296) panicked at tools\oraculo\tests\t9_level2p.rs:70:29:
+test result: FAILED. 2 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.51s
+-- todas
+grabaciones\piloto_9_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_dos_jugadores_1_1.opgrab: igual (3600 pasos)
+20 grabaciones, 0 distintas
+-- oraculo
+30 grabaciones frente al nativo: 0 iguales, 0 cambian respecto a su .estado
+== fin

@@ -1,0 +1,8 @@
+x04 ScreenFade_Update (contador de 2 en 2): t7: fundidos_de_pantalla
+p04 Player_UpdateDead (empieza siempre): t7: nada | todas rc=1
+y1 ScreenFade_Update (espera): t7: fundidos_de_pantalla
+y2 ScreenFade_Update (color inicial): t7: fundidos_de_pantalla
+y3 ScreenFade_Update (se borra): t7: fundidos_de_pantalla
+y4 ScreenFade_Create (valor al crearse): t7: fundidos_de_pantalla
+y5 ScreenFade_Update (color final, sin cámara): t7: nada
+FIN

@@ -1,0 +1,38 @@
+# crates/sim/src/enemigo.rs
+# - '    (dx >> 16) + (dz >> 16) - (dx.min(dz) >> 17)'
+# + '    (dx >> 16) + (dz >> 16) - (dx.max(dz) >> 17)'
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\tools\oraculo)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\render)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\app)
+    Finished `release` profile [optimized] target(s) in 1m 00s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 1 test
+test obj_dist_xz ... Obj_DistXZ: 180 llamadas comparadas (0 sin el azar del tono); saltadas {}
+  4_2 llamada 1 (paso 266): vuelve: port Some(1652), nativo Some(2298)
+  4_2 llamada 2 (paso 272): vuelve: port Some(349), nativo Some(469)
+  4_2 llamada 3 (paso 272): vuelve: port Some(847), nativo Some(1118)
+  4_2 llamada 4 (paso 272): vuelve: port Some(524), nativo Some(954)
+  4_2 llamada 5 (paso 460): vuelve: port Some(1802), nativo Some(2565)
+  4_2 llamada 6 (paso 468): vuelve: port Some(802), nativo Some(1078)
+  4_2 llamada 7 (paso 468): vuelve: port Some(56), nativo Some(73)
+  4_2 llamada 8 (paso 1382): vuelve: port Some(1675), nativo Some(2310)
+  4_2 llamada 9 (paso 1390): vuelve: port Some(834), nativo Some(1085)
+  4_3 llamada 1 (paso 423): vuelve: port Some(831), nativo Some(1409)
+
+thread 'obj_dist_xz' (15404) panicked at tools\oraculo\tests\t5_m03.rs:147:9:
+Obj_DistXZ: 73 llamadas distintas del nativo; la primera: 4_2 llamada 1 (paso 266): vuelve: port Some(1652), nativo Some(2298)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    obj_dist_xz
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 28 filtered out; finished in 0.49s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

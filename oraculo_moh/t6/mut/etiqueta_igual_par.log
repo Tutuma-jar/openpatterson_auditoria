@@ -1,0 +1,91 @@
+   Compiling libgte v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\libgte)
+   Compiling disc v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\disc)
+   Compiling platform v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\platform)
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\sim)
+   Compiling assets v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\assets)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\game)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\net)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\app)
+    Finished `release` profile [optimized] target(s) in 28.11s
+     Running tests\t6_m05.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t6w\release\build\oraculo/e2e8770449dec669\out\t6_m05-e2e8770449dec669.exe)
+
+running 2 tests
+1_1: directos 64 de 64 (port 64); cola 0 de 2 (port 1)
+  evento 0: nativo paso 1 (3, None, Some(104), None, Some(105), Some(Jugador(0))), port paso 33 (3, None, Some(14), None, Some(13), Some(Jugador(0)))
+1_2: directos 100 de 100 (port 100); cola 4 de 4 (port 4)
+1_3: directos 81 de 163 (port 81); cola 2 de 8 (port 5)
+  evento 81: solo en el nativo, paso 224 (0, Some(Entidad(89)), None, None, None, None)
+  evento 2: solo en el nativo, paso 224 (3, None, Some(89), None, Some(80), Some(Jugador(0)))
+2_1: directos 76 de 81 (port 78); cola 1 de 13 (port 5)
+  evento 76: nativo paso 5 (0, Some(Entidad(7)), None, None, None, None), port paso 8 (0, Some(Entidad(9)), None, None, None, None)
+  evento 1: nativo paso 5 (3, None, Some(7), None, Some(19), Some(Jugador(0))), port paso 8 (3, None, Some(9), None, Some(0), Some(Jugador(0)))
+2_2: directos 51 de 53 (port 52); cola 0 de 15 (port 7)
+  evento 51: nativo paso 16 (0, Some(Entidad(6)), None, None, None, None), port paso 14 (0, Some(Entidad(5)), None, None, None, None)
+  evento 0: nativo paso 1 (3, None, Some(43), None, Some(41), Some(Jugador(0))), port paso 14 (3, None, Some(76), None, Some(3), Some(Jugador(0)))
+2_3: directos 98 de 100 (port 98); cola 6 de 18 (port 6)
+  evento 98: solo en el nativo, paso 1305 (0, Some(Entidad(147)), None, None, None, None)
+  evento 6: solo en el nativo, paso 1305 (3, None, Some(147), None, Some(96), Some(Jugador(0)))
+2_4: directos 51 de 51 (port 51); cola 0 de 0 (port 0)
+3_1: directos 89 de 89 (port 89); cola 4 de 4 (port 4)
+3_2: directos 115 de 115 (port 115); cola 4 de 15 (port 5)
+  evento 4: nativo paso 7 (3, None, Some(39), None, Some(79), Some(Jugador(0))), port paso 11 (153, Some(Entidad(149)), None, None, Some(131), Some(Jugador(0)))
+3_3: directos 152 de 152 (port 152); cola 3 de 3 (port 3)
+3_4: directos 52 de 52 (port 52); cola 0 de 0 (port 0)
+4_1: directos 123 de 245 (port 123); cola 2 de 2 (port 2)
+4_2: directos 167 de 167 (port 168); cola 10 de 10 (port 10)
+4_3: directos 82 de 174 (port 164); cola 5 de 17 (port 11)
+  evento 82: nativo paso 258 (0, Some(Entidad(17)), None, None, None, None), port paso 513 (0, Some(Jugador(0)), None, None, None, None)
+  evento 5: solo en el nativo, paso 258 (3, None, Some(17), None, Some(79), Some(Jugador(0)))
+5_1: directos 206 de 415 (port 411); cola 0 de 14 (port 10)
+  evento 206: solo en el nativo, paso 10 (0, Some(Entidad(256)), None, None, None, None)
+  evento 0: nativo paso 10 (3, None, Some(256), None, Some(243), Some(Jugador(0))), port paso 187 (3, None, Some(217), None, Some(76), Some(Jugador(0)))
+5_3: directos 259 de 388 (port 259); cola 3 de 6 (port 6)
+5_4: directos 251 de 251 (port 501); cola 0 de 0 (port 0)
+Entity_ShareTag: 11328 llamadas comparadas; saltadas {}
+  1_1 llamada 1: nativo 1 port false
+  1_3 llamada 85: nativo 1 port false
+  1_3 llamada 86: nativo 1 port false
+  1_3 llamada 87: nativo 1 port false
+  1_3 llamada 145: nativo 1 port false
+  1_3 llamada 146: nativo 1 port false
+  1_3 llamada 217: nativo 1 port false
+  2_1 llamada 62: nativo 1 port false
+  2_1 llamada 63: nativo 1 port false
+  2_1 llamada 67: nativo 1 port false
+
+thread 'entity_share_tag' (35872) panicked at tools\oraculo\tests\t6_m05.rs:121:9:
+Entity_ShareTag: 73 de 11328 llamadas distintas
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test entity_share_tag ... FAILED
+7_1: directos 105 de 209 (port 209); cola 2 de 6 (port 4)
+  evento 105: solo en el nativo, paso 858 (0, Some(Jugador(0)), None, None, None, None)
+  evento 2: solo en el nativo, paso 517 (3, None, Some(22), None, Some(90), Some(Jugador(0)))
+7_2: directos 86 de 171 (port 86); cola 2 de 4 (port 2)
+7_3: directos 101 de 101 (port 101); cola 0 de 0 (port 0)
+9_2: directos 205 de 308 (port 308); cola 5 de 10 (port 10)
+9_4: directos 70 de 70 (port 70); cola 1 de 1 (port 1)
+apuntar_1_1: directos 64 de 64 (port 64); cola 0 de 2 (port 1)
+  evento 0: nativo paso 1 (3, None, Some(104), None, Some(105), Some(Jugador(0))), port paso 33 (3, None, Some(14), None, Some(13), Some(Jugador(0)))
+apuntar_level2p_12_1: directos 88 de 88 (port 88); cola 0 de 0 (port 0)
+apuntar_stick_1_1: directos 64 de 64 (port 64); cola 0 de 2 (port 1)
+  evento 0: nativo paso 1 (3, None, Some(104), None, Some(105), Some(Jugador(0))), port paso 33 (3, None, Some(14), None, Some(13), Some(Jugador(0)))
+arma_fija_9_4: directos 70 de 73 (port 73); cola 2 de 19 (port 6)
+lanzar_stick_1_1: directos 64 de 64 (port 64); cola 0 de 1 (port 0)
+  evento 0: solo en el nativo, paso 1 (3, None, Some(104), None, Some(105), Some(Jugador(0)))
+level2p_12_1: directos 88 de 88 (port 88); cola 0 de 0 (port 0)
+
+thread 'guiones_eventos' (13408) panicked at tools\oraculo\tests\t6_m05.rs:595:5:
+19 diferencias
+test guiones_eventos ... FAILED
+
+failures:
+
+failures:
+    entity_share_tag
+    guiones_eventos
+
+test result: FAILED. 0 passed; 2 failed; 0 ignored; 0 measured; 8 filtered out; finished in 9.50s
+
+error: test failed, to rerun pass `-p oraculo --test t6_m05`

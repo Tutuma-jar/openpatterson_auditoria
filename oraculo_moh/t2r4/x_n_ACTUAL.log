@@ -1,0 +1,13 @@
+    Finished `release` profile [optimized] target(s) in 0.75s
+     Running tests\t2_m02.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_antes\release\build\oraculo/71e0a35edd88d530\out\t2_m02-71e0a35edd88d530.exe)
+
+running 3 tests
+objetos que ve la mira: {1770: true, 1771: false, 1772: false, 1774: false, 1775: false, 1776: true, 1777: true, 1778: false, 1779: false}
+test objetos_que_ve_la_mira ... ok
+radio del otro jugador en la mira: 2298 iguales (18 distintos de 200)
+test radio_del_otro_jugador_en_la_mira ... ok
+Player_UpdateAim: 12984 llamadas iguales (1853 acercan el blanco, 779 marcan; 41918 objetos mirados: 22569 con caja, 2298 jugadores)
+test mira_del_jugador ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 70 filtered out; finished in 5.54s
+

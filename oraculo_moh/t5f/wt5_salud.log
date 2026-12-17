@@ -1,0 +1,35 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\tools\oraculo)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\render)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\app)
+    Finished `release` profile [optimized] target(s) in 49.93s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 1 test
+test health_pickup_init ... HealthPickup_Init: 12 llamadas comparadas (0 sin el azar del tono); saltadas {}
+  3_2 llamada 1 (paso 3): amount: port Some(2097152), nativo Some(4194304)
+  9_4 llamada 1 (paso 0): amount: port Some(2097152), nativo Some(4194304)
+  9_4 llamada 2 (paso 0): amount: port Some(2097152), nativo Some(4194304)
+  9_4 llamada 3 (paso 0): amount: port Some(2097152), nativo Some(4194304)
+  9_4 llamada 4 (paso 0): amount: port Some(2097152), nativo Some(4194304)
+  9_4 llamada 7 (paso 0): amount: port Some(2097152), nativo Some(4194304)
+  arma_fija_9_4 llamada 1 (paso 0): amount: port Some(2097152), nativo Some(4194304)
+  arma_fija_9_4 llamada 2 (paso 0): amount: port Some(2097152), nativo Some(4194304)
+  arma_fija_9_4 llamada 3 (paso 0): amount: port Some(2097152), nativo Some(4194304)
+  arma_fija_9_4 llamada 4 (paso 0): amount: port Some(2097152), nativo Some(4194304)
+
+thread 'health_pickup_init' (21192) panicked at tools\oraculo\tests\t5_m03.rs:147:9:
+HealthPickup_Init: 11 llamadas distintas del nativo; la primera: 3_2 llamada 1 (paso 3): amount: port Some(2097152), nativo Some(4194304)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    health_pickup_init
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 28 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

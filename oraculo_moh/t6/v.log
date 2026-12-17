@@ -1,0 +1,34 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\game)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\net)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\app)
+    Finished `release` profile [optimized] target(s) in 23.08s
+     Running tests\t6_m05.rs (target\release\build\oraculo/e2e8770449dec669\out\t6_m05-e2e8770449dec669.exe)
+
+running 1 test
+FixedGun_Update (cabeceo): 39 llamadas comparadas; saltadas {}
+  arma_cabeceo_9_4 paso 272: nativo (rot.x, lookGoal.y) (6422528, -15448832) port Some((6422528, -15417344))
+  arma_cabeceo_9_4 paso 273: nativo (rot.x, lookGoal.y) (5963776, -15283712) port Some((5767168, -15220736))
+  arma_cabeceo_9_4 paso 274: nativo (rot.x, lookGoal.y) (5308416, -15118592) port Some((5111808, -15024128))
+  arma_cabeceo_9_4 paso 275: nativo (rot.x, lookGoal.y) (4915200, -14953472) port Some((4521984, -14827520))
+  arma_cabeceo_9_4 paso 276: nativo (rot.x, lookGoal.y) (4259840, -14788352) port Some((3866624, -14630912))
+  arma_cabeceo_9_4 paso 277: nativo (rot.x, lookGoal.y) (3866624, -14623232) port Some((3211264, -14434304))
+  arma_cabeceo_9_4 paso 278: nativo (rot.x, lookGoal.y) (3211264, -14458112) port Some((2555904, -14237696))
+  arma_cabeceo_9_4 paso 279: nativo (rot.x, lookGoal.y) (2752512, -14292992) port Some((1966080, -14041088))
+  arma_cabeceo_9_4 paso 280: nativo (rot.x, lookGoal.y) (2162688, -14127872) port Some((1245184, -13844480))
+
+thread 'fixed_gun_update_cabeceo' (14284) panicked at tools\oraculo\tests\t6_m05.rs:121:9:
+FixedGun_Update (cabeceo): 9 de 39 llamadas distintas
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test fixed_gun_update_cabeceo ... FAILED
+
+failures:
+
+failures:
+    fixed_gun_update_cabeceo
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 9 filtered out; finished in 0.38s
+
+error: test failed, to rerun pass `-p oraculo --test t6_m05`

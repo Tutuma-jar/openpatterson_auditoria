@@ -1,0 +1,32 @@
+# crates/sim/src/acople.rs
+# - '        self.vel[1] = (self.vel[1] + self.gravedad).min(CAIDA_MAX);'
+# + '        self.vel[1] = (self.vel[1] - self.gravedad).min(CAIDA_MAX);'
+    Finished `release` profile [optimized] target(s) in 0.79s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 1 test
+test enemy_update_attachments ... Enemy_UpdateAttachments: 35279 llamadas comparadas (0 sin el azar del tono); saltadas {"acaba de enderezar una suelta (dropKind de su entidad)": 4}
+  4_1 llamada 540 (paso 289): acople 0: vel: port [0, -262144, 0], nativo [0, 262144, 0]
+  4_1 llamada 542 (paso 290): acople 0: vel: port [0, 0, 0], nativo [0, 524288, 0]; acople 1: vel: port [0, -262144, 0], nativo [0, 262144, 0]
+  4_1 llamada 544 (paso 291, sin el azar del tono): acople 0: vel: port [0, -65536, 0], nativo [0, -196608, 0]; acople 1: vel: port [0, 0, 0], nativo [0, 524288, 0]
+  4_1 llamada 546 (paso 292): acople 1: vel: port [0, 262144, 0], nativo [0, 786432, 0]
+  4_1 llamada 548 (paso 293): acople 1: vel: port [0, 524288, 0], nativo [0, 1048576, 0]
+  4_1 llamada 550 (paso 294, sin el azar del tono): acople 1: vel: port [0, -196608, 0], nativo [0, -327680, 0]
+  4_2 llamada 1175 (paso 413): acople 0: vel: port [0, -262144, 0], nativo [0, 262144, 0]
+  4_2 llamada 1178 (paso 414): acople 0: vel: port [0, 0, 0], nativo [0, 524288, 0]; acople 1: vel: port [0, -262144, 0], nativo [0, 262144, 0]
+  4_2 llamada 1181 (paso 415): acople 0: vel: port [0, 262144, 0], nativo [0, 786432, 0]; acople 1: vel: port [0, 0, 0], nativo [0, 524288, 0]
+  4_2 llamada 1184 (paso 416): acople 0: vel: port [0, 524288, 0], nativo [0, 1048576, 0]; acople 1: vel: port [0, 262144, 0], nativo [0, 786432, 0]
+
+thread 'enemy_update_attachments' (4040) panicked at tools\oraculo\tests\t5_m03.rs:147:9:
+Enemy_UpdateAttachments: 67 llamadas distintas del nativo; la primera: 4_1 llamada 540 (paso 289): acople 0: vel: port [0, -262144, 0], nativo [0, 262144, 0]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    enemy_update_attachments
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 28 filtered out; finished in 195.32s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

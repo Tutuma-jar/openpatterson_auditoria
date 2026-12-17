@@ -1,0 +1,2 @@
+nativo: pasos hechos; vsync=3610 paso=00000708 semilla=B825754C pos=D5421B06,019C0000,3F89A684 salud=004A0000; DrawOTag=1798 primitivas=1278634; spu órdenes=4043 voces=186; CD lecturas=52 sectores=1550; lecturas bajas=39779
+C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t6\w_agachado_1_1\agachado_1_1.traza.txt: 0 pasos con mando aproximado

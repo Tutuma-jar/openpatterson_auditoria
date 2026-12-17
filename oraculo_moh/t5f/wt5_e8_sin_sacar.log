@@ -1,0 +1,35 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\tools\oraculo)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\render)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\app)
+    Finished `release` profile [optimized] target(s) in 48.11s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 1 test
+test enemy_alert_step ... Enemy_AlertStep: 390 llamadas comparadas (0 sin el azar del tono); saltadas {"sin la cola (vectores sin --vectores-pasos)": 19}
+  4_1 llamada 7 (paso 124): apuntados: port [589827], nativo []
+  4_1 llamada 94 (paso 211): apuntados: port [655364], nativo []
+  4_2 llamada 7 (paso 358): apuntados: port [851979, 786442], nativo [851979]
+  4_2 llamada 8 (paso 359): apuntados: port [851979, 786442], nativo [851979]
+  4_2 llamada 9 (paso 360): apuntados: port [851979, 786442], nativo [851979]
+  4_2 llamada 10 (paso 361): apuntados: port [851979, 786442], nativo [851979]
+  4_2 llamada 11 (paso 362): apuntados: port [851979, 786442], nativo [851979]
+  4_2 llamada 12 (paso 363): apuntados: port [851979, 786442], nativo [851979]
+  4_2 llamada 13 (paso 364): apuntados: port [851979, 786442], nativo [851979]
+  4_2 llamada 14 (paso 365): apuntados: port [851979, 786442], nativo [851979]
+
+thread 'enemy_alert_step' (22732) panicked at tools\oraculo\tests\t5_m03.rs:147:9:
+Enemy_AlertStep: 39 llamadas distintas del nativo; la primera: 4_1 llamada 7 (paso 124): apuntados: port [589827], nativo []
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    enemy_alert_step
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 28 filtered out; finished in 1.05s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

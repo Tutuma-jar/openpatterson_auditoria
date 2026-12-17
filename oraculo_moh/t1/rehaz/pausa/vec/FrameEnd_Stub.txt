@@ -1,0 +1,4 @@
+# FrameEnd_Stub src/level/objects.c:889 firma: v
+llamada 1 paso=0
+  desde Level_Run
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400

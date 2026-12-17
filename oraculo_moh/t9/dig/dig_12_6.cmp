@@ -1,0 +1,564 @@
+3598 pasos comparados (nativo hasta el 3599, port hasta el 3600)
+primera diferencia: paso 1 rand.semilla: nativo 2152793353 port 1419320019
+  jugador.ctl.crossX: desde el paso 1933 (2 pasos): paso 1933 jugador.ctl.crossX: nativo 270 port 256
+  jugador.ctl.crossY: desde el paso 1933 (1 pasos): paso 1933 jugador.ctl.crossY: nativo 55 port 71
+  jugador.obj.floorY: desde el paso 3338 (171 pasos): paso 3338 jugador.obj.floorY: nativo 25165824 port 25100288
+  jugador.obj.pos.x: desde el paso 3318 (282 pasos): paso 3318 jugador.obj.pos.x: nativo -38651737 port -38614873
+  jugador.obj.pos.y: desde el paso 3338 (171 pasos): paso 3338 jugador.obj.pos.y: nativo 25165824 port 25100288
+  jugador.obj.pos.z: desde el paso 3318 (282 pasos): paso 3318 jugador.obj.pos.z: nativo -310616190 port -310440062
+  obj(0065).pos.y: desde el paso 1 (4108 pasos): paso 1 obj[000D000C].pos.y: nativo 25559040 port 25034752
+  obj(13F6).pos.x: desde el paso 83 (303 pasos): paso 83 obj[00280022].pos.x: nativo 92938240 port 86130096
+  obj(13F6).pos.y: desde el paso 83 (292 pasos): paso 83 obj[00280022].pos.y: nativo 15781888 port 17835552
+  obj(13F6).pos.z: desde el paso 83 (303 pasos): paso 83 obj[00280022].pos.z: nativo -543870976 port -541123120
+  obj(13F7).pos.x: desde el paso 223 (59 pasos): paso 223 obj[0037001E].pos.x: nativo -96141312 port -97452032
+  obj(13F7).pos.y: desde el paso 223 (51 pasos): paso 223 obj[0037001E].pos.y: nativo 13565952 port 16187392
+  obj(13F7).pos.z: desde el paso 223 (59 pasos): paso 223 obj[0037001E].pos.z: nativo -437977088 port -441581568
+  objetos de tipo 0031: desde el paso 57 (992 pasos): paso 57 objetos de tipo 0031: nativo 1 port 0
+  objetos de tipo 13F6: desde el paso 1146 (9 pasos): paso 1146 objetos de tipo 13F6: nativo 2 port 1
+  objetos de tipo 13F7: desde el paso 239 (44 pasos): paso 239 objetos de tipo 13F7: nativo 2 port 1
+  rand.semilla: desde el paso 1 (3598 pasos): paso 1 rand.semilla: nativo 2152793353 port 1419320019
+  sin pareja nativo obj[0023001F]: desde el paso 57 (33 pasos)
+  sin pareja nativo obj[00260021]: desde el paso 70 (32 pasos)
+  sin pareja nativo obj[002A0024]: desde el paso 88 (36 pasos)
+  sin pareja nativo obj[002E0020]: desde el paso 153 (32 pasos)
+  sin pareja nativo obj[00320023]: desde el paso 168 (32 pasos)
+  sin pareja nativo obj[00350025]: desde el paso 180 (36 pasos)
+  sin pareja nativo obj[00390020]: desde el paso 224 (33 pasos)
+  sin pareja nativo obj[003C0023]: desde el paso 227 (37 pasos)
+  sin pareja nativo obj[003F0026]: desde el paso 230 (36 pasos)
+  sin pareja nativo obj[00420029]: desde el paso 233 (30 pasos)
+  sin pareja nativo obj[0044002B]: desde el paso 239 (1 pasos)
+  sin pareja nativo obj[0047002E]: desde el paso 240 (37 pasos)
+  sin pareja nativo obj[00520039]: desde el paso 255 (1 pasos)
+  sin pareja nativo obj[00590040]: desde el paso 260 (33 pasos)
+  sin pareja nativo obj[005C0043]: desde el paso 263 (37 pasos)
+  sin pareja nativo obj[005F0045]: desde el paso 282 (34 pasos)
+  sin pareja nativo obj[00630049]: desde el paso 285 (32 pasos)
+  sin pareja nativo obj[0066004C]: desde el paso 288 (34 pasos)
+  sin pareja nativo obj[006D0053]: desde el paso 294 (37 pasos)
+  sin pareja nativo obj[00760022]: desde el paso 843 (31 pasos)
+  sin pareja nativo obj[00830020]: desde el paso 1117 (37 pasos)
+  sin pareja nativo obj[00870023]: desde el paso 1130 (36 pasos)
+  sin pareja nativo obj[008B0026]: desde el paso 1146 (2 pasos)
+  sin pareja nativo obj[008C0027]: desde el paso 1148 (35 pasos)
+  sin pareja nativo obj[00910020]: desde el paso 1362 (35 pasos)
+  sin pareja nativo obj[00950024]: desde el paso 1365 (31 pasos)
+  sin pareja nativo obj[00990020]: desde el paso 1528 (34 pasos)
+  sin pareja nativo obj[009D0024]: desde el paso 1531 (34 pasos)
+  sin pareja nativo obj[00A10028]: desde el paso 1533 (28 pasos)
+  sin pareja nativo obj[00A3002A]: desde el paso 1536 (1 pasos)
+  sin pareja nativo obj[00A4002B]: desde el paso 1537 (34 pasos)
+  sin pareja nativo obj[00A7002E]: desde el paso 1540 (37 pasos)
+  sin pareja nativo obj[00B6003D]: desde el paso 1556 (2 pasos)
+  sin pareja nativo obj[00BD0044]: desde el paso 1563 (34 pasos)
+  sin pareja nativo obj[00C00047]: desde el paso 1566 (35 pasos)
+  sin pareja nativo obj[00C4004B]: desde el paso 1569 (35 pasos)
+  sin pareja nativo obj[00C80020]: desde el paso 1696 (36 pasos)
+  sin pareja nativo obj[00CC0024]: desde el paso 1699 (37 pasos)
+  sin pareja nativo obj[00D00028]: desde el paso 1702 (36 pasos)
+  sin pareja nativo obj[00D40020]: desde el paso 1983 (33 pasos)
+  sin pareja nativo obj[00D80023]: desde el paso 1997 (33 pasos)
+  sin pareja nativo obj[00DA0024]: desde el paso 2011 (1 pasos)
+  sin pareja nativo obj[00DC0026]: desde el paso 2012 (35 pasos)
+  sin pareja nativo obj[00E00020]: desde el paso 2101 (36 pasos)
+  sin pareja nativo obj[00ED0022]: desde el paso 2318 (36 pasos)
+  sin pareja nativo obj[00F00024]: desde el paso 2330 (1 pasos)
+  sin pareja nativo obj[00F10025]: desde el paso 2331 (35 pasos)
+  sin pareja nativo obj[00F40027]: desde el paso 2344 (35 pasos)
+  sin pareja nativo obj[00FA002C]: desde el paso 2356 (36 pasos)
+  sin pareja nativo obj[00FF0030]: desde el paso 2369 (37 pasos)
+  sin pareja nativo obj[01020032]: desde el paso 2382 (36 pasos)
+  sin pareja nativo obj[01060020]: desde el paso 2675 (36 pasos)
+  sin pareja nativo obj[0108001E]: desde el paso 2733 (14 pasos)
+  sin pareja nativo obj[0109001F]: desde el paso 2736 (14 pasos)
+  sin pareja nativo obj[010B0021]: desde el paso 2745 (2 pasos)
+  sin pareja nativo obj[010D0023]: desde el paso 2747 (35 pasos)
+  sin pareja nativo obj[010F0024]: desde el paso 2756 (3 pasos)
+  sin pareja nativo obj[01110026]: desde el paso 2759 (36 pasos)
+  sin pareja nativo obj[01150029]: desde el paso 2769 (36 pasos)
+  sin pareja nativo obj[0119002C]: desde el paso 2782 (36 pasos)
+  sin pareja nativo obj[011D002F]: desde el paso 2803 (36 pasos)
+  sin pareja nativo obj[01210033]: desde el paso 2806 (37 pasos)
+  sin pareja nativo obj[01250037]: desde el paso 2809 (36 pasos)
+  sin pareja nativo obj[0128003A]: desde el paso 2812 (36 pasos)
+  sin pareja nativo obj[012F003D]: desde el paso 2833 (35 pasos)
+  sin pareja nativo obj[01330040]: desde el paso 2846 (37 pasos)
+  sin pareja nativo obj[01370043]: desde el paso 2859 (35 pasos)
+  sin pareja nativo obj[013B0020]: desde el paso 2928 (34 pasos)
+  sin pareja nativo obj[013E0022]: desde el paso 2941 (35 pasos)
+  sin pareja nativo obj[01410024]: desde el paso 2954 (35 pasos)
+  sin pareja nativo obj[01450020]: desde el paso 3275 (36 pasos)
+  sin pareja nativo obj[01480022]: desde el paso 3288 (29 pasos)
+  sin pareja nativo obj[014C0025]: desde el paso 3301 (35 pasos)
+  sin pareja port obj[port:13F7:0]: desde el paso 242 (22 pasos)
+en el nativo, hasta el paso 1:
+  InitHeap ×2
+  LoadOverlayFile ×1
+  CdLoadFile ×8
+  CdMakePath ×13
+  psx_strcpy ×24
+  psx_strcat ×36
+  psx_strlen ×259
+  CdSearchFile ×14
+  CdGetRootDir ×1
+  CdReadSectors ×26
+  CdFindInDir ×25
+  psx_strcmp ×154
+  DirCacheAdd ×25
+  CDCallback1 ×12
+  CDCallback2 ×12
+  psx_memcpy ×78
+  ResetHeap ×1
+  level2p_entry ×1
+  inl_Cheat ×2
+  Level_ReadOptions ×1
+  Level_InitSystems ×1
+  FreeLater_Reset ×1
+  PadInit ×1
+  Display_SetHeight ×1
+  Level_ResetGraph ×1
+  CdStream_Init ×1
+  Sound_Init ×1
+  Sound_ResetBanks ×1
+  Music_AllocSpu ×1
+  Text_Clear ×1
+  Radar_InitRing ×2
+  rcos ×387
+  rsin ×389
+  Radar_InitFrame ×2
+  SetLineF2 ×16
+  PrintControlConfig ×1
+  LevelEntry_Stub ×1
+  InitDisplay ×1
+  DrawCtx_SetViewSize ×1
+  SetGeomOffset ×1
+  SetGeomScreen ×4
+  DrawCtx_SetEnvs ×1
+  SetDefDrawEnv ×4
+  SetDefDispEnv ×2
+  Frame_VSyncCallback ×3
+  Level_Run ×1
+  LevelRun_Check ×1
+  InitLevel ×1
+  LoadScene ×1
+  FreeLevelData ×1
+  psx_sprintf ×17
+  StrEqual ×79
+  CdStream_OnRead ×27
+  psx_malloc ×61
+  HeapAlloc ×94
+  Tim_UploadList ×4
+  OpenTIM ×176
+  ReadTIM ×176
+  SceneDef_LoadSoundBanks ×4
+  Sound_LoadBank ×5
+  SoundBank_TonePitch ×1280
+  psx_free ×7
+  CdLoadFileBestFit ×1
+  Mem_AllocFromSizes ×1
+  LoadExtraObjDefs ×3
+  SceneDef_RelocAnims ×4
+  SceneDef_RelocAnimKeys ×4
+  SceneDef_RelocBones ×4
+  SceneDef_RelocSkinMeshes ×4
+  SceneDef_RelocSkinVertSets ×4
+  SceneDef_RelocSkinVertGroups ×4
+  ObjDef_Relocate ×36
+  ObjDef_RelocAnims ×4
+  ObjDef_Get ×97
+  Scene_Create ×1
+  Obj_Create ×33
+  psx_calloc ×33
+  HeapCalloc ×33
+  Handle_Register ×33
+  Handle_Make ×33
+  Obj_InitDefaults ×33
+  Handle_Set ×1092
+  Handle_Clear ×1043
+  Obj_ClearVars ×33
+  FileList_Add ×5
+  CdBuildFileName ×6
+  Scene_InitEntities ×1
+  Entity_RelocBase ×102
+  Entity_RelocClass2 ×2
+  LoadPropertySets ×1
+  SetFogNear ×1
+  MsgSys_Init ×2
+  CreateHandlerRegData ×2
+  FreeHandlerRegData ×3
+  psx_memset ×80
+  CreateCamerasAndPlayers ×1
+  Camera_Create ×2
+  ObjDef_Find ×84
+  psx_builtin_new ×2
+  View_Init ×2
+  Plane_Init ×12
+  Camera_Init ×4
+  Camera_SetEyeExtra ×4
+  Camera_ResetOffsets ×4
+  Obj_UpdateBounds ×24
+  FindPlayerStart ×6
+  SpawnEntity ×2
+  SpawnEntityByType ×2
+  SpawnBuiltin ×2
+  Player_Create ×2
+  InitRenderObject ×42
+  Player_SetHandlers ×4
+  Player_InitBody ×2
+  Player_InitBodyWeapon ×4
+  RenderObj_InitByType ×6
+  PlayerBody_InitHead ×2
+  PlayerBody_InitCam ×2
+  Obj_UpdateMatrix ×47
+  RotMatrixYXZ ×58
+  TransMatrix ×63
+  ScaleMatrix ×58
+  Obj_SetAnim ×10
+  Obj_SetPartKinds ×10
+  Obj_UpdateAnim ×8
+  Anim_Exec ×58
+  AnimCmd_SetTrigger ×8
+  Anim_SetTrigger ×24
+  AnimCmd_SetTriggerAlt ×16
+  AnimCmd_SetVar ×16
+  Anim_EvalArg ×44
+  Obj_SetVar ×28
+  AnimCmd_SetFlags ×4
+  AnimCmd_SetSemiTrans ×4
+  RenderObj_SetSemiTrans ×4
+  AnimCmd_SetAnim ×4
+  AnimCmd_Frame ×6
+  Obj_ApplyAnimMotion ×8
+  ApplyRotMatrix ×6
+  ObjList_InsertAfterCamera ×21
+  Msg_Initialize ×126
+  Msg_SendMessageDirectly ×126
+  Script_FindIndex ×231
+  Handle_IsStale ×1383
+  Handle_Index ×48
+  Obj_PlaceAtEntity ×20
+  Player_Init ×2
+  Player_Reset ×4
+  Player_SetStanding ×8
+  inl_ObjFromHandle ×6
+  Powerups_Update ×6
+  Powerups_Resume ×7
+  Player_HideScore ×4
+  Text_RemoveById ×4
+  inl_SetupPlayer ×2
+  PlayerApplyOptions ×4
+  CtlLoadScheme ×4
+  CtlSetAction ×36
+  CtlAxisSetup ×16
+  CtlAxisSetScale ×44
+  CtlDigitalSetup ×16
+  CtlDigitalSetValue ×28
+  CtlDigitalSetAccel ×16
+  CtlSetAimMode ×4
+  CtlAxisDefaultCalibrationAll ×4
+  CtlAxisDefaultCalibration ×16
+  CtlAxisApplyCalibration ×16
+  CtlDigitalGetMax ×18
+  Weapons_SetAmmoText ×2
+  Player_PlaceAtStart ×4
+  inl_SetPrevPos ×4
+  inl_SetPrevRot ×4
+  Matrix_FromPosRotScale ×7
+  Obj_CalcHitPoints ×8
+  inl_ObjFromHandle ×35
+  inl_Min ×252
+  inl_Max ×252
+  Player_GetCtlMode ×4
+  GetHandlerRec ×255
+  Script_Run ×105
+  inl_ObjFromHandle ×665
+  inl_ScriptPeek ×1630
+  Script_FlagAddr ×10
+  Func_RegisterMsg ×150
+  RegisterMessage ×150
+  UnregisterMessage ×50
+  AllocateHandlerRegistration ×150
+  Camera_SetTarget ×2
+  inl_ObjFromHandle ×12
+  Level_InitHud ×1
+  Player_InitHud ×2
+  Player_UpdateAmmoText ×8
+  FormatNumber ×16
+  Text_Add ×4
+  Player_SetHudIcon ×4
+  Sound_StopAll ×1
+  Sound_StopVoice ×46
+  SetBackColor ×1
+  SetPushDir ×1
+  Match_ReadLimits ×1
+  FrameEnd_Stub ×1
+  AnnounceMatchStart ×1
+  SoundQueue_Push ×3
+  InitNewLife ×1
+  Music_Stop ×1
+  Cd_WaitRead ×2
+  MsgSys_Shutdown ×1
+  FreeLater_Flush ×1
+  TexAnim_ResetAll ×1
+  TexAnim_ResetSlot ×8
+  Scene_ClearSpawned ×1
+  Scene_InitEntityScripts ×1
+  inl_ScopeObj ×400
+  inl_ScopeEntity ×400
+  Func_Spawn ×100
+  Entity_SpawnOnce ×100
+  Entity_Spawn ×100
+  SpawnEntityPickup ×100
+  Pickup_CreateForEntity ×100
+  Match_WeaponSet ×100
+  Pickup_Create ×28
+  Pickup_FindKind ×28
+  libc_abs ×1147
+  inl_Max3 ×28
+  inl_Max ×56
+  Obj_FloorHeight ×30
+  Obj_FindFloor ×30
+  World_FloorAt ×30
+  Floor_ListZones ×30
+  Floor_ZoneAt ×120
+  Powerup_InitWeaponAmmo ×10
+  Obj_Delete ×10
+  Sound_DetachObj ×10
+  Handle_IsObject ×1356
+  ObjList_Remove ×10
+  Handle_MarkForDelete ×10
+  ObjectDeleteHandler ×10
+  FreeRenderObject ×22
+  Mem_FreeLater ×24
+  SimpleObjectDeleteHandler ×10
+  UnregisterObjectMessages ×10
+  inl_HandlerRefersTo ×515
+  Powerup_InitAmmo ×12
+  Powerup_InitHealth ×6
+  Player_NewLife ×2
+  Player_Restart ×2
+  ResetLevelStats ×2
+  inl_ResetPlayer ×2
+  Player_AimCamera ×4
+  Obj_CheckAnimTriggers ×4
+  Player_SelectWeapon ×2
+  Sound_FadeOutObj ×2
+  Sound_Play ×4
+  Sound_FindFreeVoice ×4
+  Sound_CalcVolume ×4
+  inl_PushMatrix ×4
+  Sound_ToListener ×8
+  inl_ObjFromHandle ×16
+  inl_PopMatrix ×4
+  inl_Dist ×8
+  inl_Abs ×8
+  Sound_DistVolume ×8
+  inl_Max ×16
+  Sound_StartVoice ×4
+  psx_rand ×513
+  Flash_Init ×2
+  SpriteDesc_Init ×2
+  Player_AddKills ×2
+  Player_UpdateBodyMatrix ×4
+  SpawnQueue_Reset ×1
+  CompStream_Reset ×1
+  FreeHandlerRegistration ×10
+  NewLife_Stub ×1
+  InitMoon ×1
+  Stars_Init ×1
+  SquareRoot0 ×255
+  Sky_InitGradient ×1
+  Decals_Reset ×1
+  Compartments_LoadInitial ×1
+  Compartment_LoadNow ×4
+  Cd_LoadFileRetry ×4
+  FileList_Find ×4
+  inl_NameDiffers ×10
+  ObjDef_InitFromTSP ×4
+  TexAnim_Register ×4
+  Zone_Register ×4
+  Zone_Init ×4
+  Music_Start ×1
+  CdStream_Open ×1
+  CdStream_Read ×2
+  CdStream_Refill ×1
+  Music_KeyOn ×1
+  Pause_Update ×1
+  ScreenFade_Find ×1
+  PadHistoryPressed ×2
+  PadMaskTest ×2
+  MainLoop ×1
+  FreeLater_Update ×1
+  PadUpdate ×1
+  PadRead ×1
+  PadHistoryPush ×2
+  SoundQueue_Update ×1
+  Obj_UpdateAll ×1
+  inl_ObjFromHandle ×116
+  Obj_ClearPartsTouched ×23
+  Camera_Update ×2
+  Camera_StepOffsets ×2
+  Camera_UpdateLookAt ×2
+  RotMatrixY ×5
+  inl_PushMatrix ×2
+  RotTransSV ×4
+  inl_PopMatrix ×2
+  Camera_Follow ×2
+  Obj_TrackBounds ×23
+  Camera_UpdateView ×2
+  Camera_BuildMatrix ×2
+  VectorNormal ×36
+  asm_VectorNormal ×36
+  asm_VectorNormal_Core ×36
+  OuterProduct12 ×4
+  ApplyMatrixLV ×5
+  View_BuildFrustum ×2
+  Vec_Normalize ×32
+  Plane_FromPoints ×8
+  Plane_CalcD ×4
+  Powerup_UpdateFalling ×18
+  Powerup_Update ×18
+  Scene_Update ×1
+  Scene_UpdateAnimColors ×1
+  Player_Update ×2
+  inl_PadPressed ×2
+  CtlActionPressed ×8
+  Obj_GetVar ×4
+  Player_Control ×2
+  PlayerAxis ×6
+  CtlDigitalUpdate ×8
+  PadButtonsPressed ×4
+  inl_Min ×5
+  inl_Max ×5
+  CtlAxisValue ×3
+  CtlAxisRead ×3
+  PlayerScale ×4
+  CtlGetAimMode ×2
+  CtlActionHeld ×2
+  PlayerAxisWithFlag ×2
+  PlayerPitch ×2
+  Player_UpdateAim ×2
+  Player_Reload ×2
+  PlayerBody_Update ×2
+  PlayerBody_LocalMotion ×2
+  inl_PushMatrix ×2
+  inl_PopMatrix ×2
+  PlayerBody_SetAnim ×2
+  PlayerBody_AnimSpeed ×2
+  PlayerBody_Advance ×2
+  Obj_Move ×2
+  Obj_SavePrevPos ×2
+  Obj_SlideOnWalls ×2
+  Walls_ListZones ×2
+  Walls_Collect ×2
+  Walls_ZoneNear ×8
+  Walls_ZoneAt ×8
+  Walls_CollectInZone ×4
+  Walls_CollectTris ×5
+  Wall_TestTri ×118
+  inl_OutsideXZ ×118
+  inl_Max ×151
+  inl_Min3 ×42
+  inl_Min ×84
+  inl_Max3 ×35
+  Zone_FloorAt ×4
+  Zone_FindFloor ×4
+  Floor_FindPoly ×4
+  Floor_PointInTri ×96
+  inl_Max ×74
+  inl_Min3 ×16
+  inl_Min ×32
+  inl_Max3 ×12
+  Floor_HeightAt ×3
+  Obj_CheckTriggers ×2
+  Obj_FindTriggers ×2
+  Obj_UpdateTriggers ×2
+  Player_UseWeapon ×2
+  Player_Fire ×2
+  Obj_CollideAll ×1
+  Obj_BoundsTouch ×37
+  Text_Update ×1
+  DrawFrame ×1
+  Frame_Begin ×1
+  inl_ObjFromHandle ×1
+  Prim_SelectBuffer ×1
+  DrawSplitLine ×1
+  Radar_Draw ×1
+  Radar_DrawBlip ×1
+  inl_PushMatrix ×1
+  inl_Rival ×1
+  Obj_ApproxDistXZ ×1
+  inl_PopMatrix ×1
+  PauseSprites_Link ×1
+  Text_Draw ×1
+  GetClut ×1
+  Prim_Begin ×10
+  SetSprt ×3
+  GetTPage ×1
+  SetDrawMode ×1
+  Prim_End ×9
+  Obj_DrawAll ×1
+  Obj_DefaultDraw ×20
+  Obj_BoundsInView ×19
+  Box_InView ×19
+  DrawNoModel_Stub ×18
+  Obj_TickOffscreen ×19
+  Obj_InViewDist ×20
+  Scene_Draw ×1
+  Gte_SetObjMatrix ×1
+  MulMatrix2 ×4
+  Compartment_Draw ×4
+  Compartment_CullTreeAsm ×4
+  asm_Compartment_CullTreeAsm ×4
+  Compartment_DrawPolys2P ×4
+  asm_Compartment_DrawPolys2P ×4
+  asm_CompTri_Project2P ×531
+  Decals_Draw ×1
+  Player_Draw ×2
+  inl_CopyMatrix ×3
+  Obj_UpdatePose ×2
+  Obj_PoseSkeleton ×3
+  RenderObj_UnpackPose ×4
+  Pose_Unpack ×4
+  Obj_PoseSkeletonThunk ×1
+  inl_PoseFrame ×1
+  Player_PoseBody ×1
+  Pose_Blend ×1
+  Pose_SlerpQuarter ×1
+  SquareRoot12 ×1
+  ratan2 ×1
+  Attachment_Place ×1
+  inl_QuatToMatrix ×1
+  Attachment_Draw ×1
+  Attachment_SetGteMatrix ×1
+  RenderObj_Draw ×2
+  inl_ObjFromHandle ×6
+  inl_RootModel ×2
+  RenderObj_DrawPartTris ×1
+  inl_InitScratchPart ×1
+  inl_LoadTri ×22
+  inl_Copy3 ×7
+  inl_Or ×2
+  inl_Min ×1
+  RenderObj_DrawSkinnedTwoPass ×1
+  RenderObj_DrawSkinMesh ×2
+  inl_PushMatrix ×2
+  RenderObj_SkinVerts ×2
+  Skin_TransformBones2P ×2
+  asm_Skin_TransformBones2P ×36
+  asm_Quat_ToMatrix2P ×36
+  nat_mult ×72
+  inl_PopMatrix ×2
+  Obj_DrawModel ×1
+  Gte_SetPlayerMatrix ×1
+  inl_ObjFromHandle ×1
+  RenderObj_DrawSkinned ×1
+  Ot_Splice2P ×1
+  asm_Ot_Splice2P ×1
+  Flash_Draw ×1
+  Player_DrawCrosshair ×1
+  Player_DrawHud ×1
+  Panel_DrawAll ×1
+  Frame_Flush ×1
+  Frame_Wait ×1
+  Frame_Sync ×1

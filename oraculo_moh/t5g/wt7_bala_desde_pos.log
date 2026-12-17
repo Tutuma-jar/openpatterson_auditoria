@@ -1,0 +1,38 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz5\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz5\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz5\tools\oraculo)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz5\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz5\crates\net)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz5\crates\app)
+    Finished `release` profile [optimized] target(s) in 46.11s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 2 tests
+test dog_on_damage ... Dog_OnDamage: 103 llamadas comparadas (0 sin el azar del tono); saltadas {}
+Dog_OnDamage: 0 campos de voz sin dato en mem; 0 sonidos sin voz libre en el nativo; 0 cascos con la velocidad en planta del nativo
+ok
+test enemy_on_damage ... Enemy_OnDamage: 551 llamadas comparadas (3 sin el azar del tono); saltadas {}
+  4_1 llamada 1 (paso 122): state: port Some(32), nativo Some(64)
+  4_1 llamada 2 (paso 209): state: port Some(16416), nativo Some(16448)
+  5_1 llamada 1 (paso 447): state: port Some(32), nativo Some(64)
+  5_1 llamada 2 (paso 461): state: port Some(32), nativo Some(64)
+  5_3 llamada 9 (paso 430): state: port Some(32), nativo Some(64)
+  7_1 llamada 1 (paso 220): state: port Some(32), nativo Some(64)
+  7_1 llamada 2 (paso 264, sin el azar del tono): state: port Some(32), nativo Some(64)
+  7_1 llamada 3 (paso 285): state: port Some(32), nativo Some(64)
+  7_1 llamada 4 (paso 308): state: port Some(16416), nativo Some(16448)
+  7_1 llamada 5 (paso 329): state: port Some(32), nativo Some(64)
+
+thread 'enemy_on_damage' (516) panicked at tools\oraculo\tests\t5_m03.rs:147:9:
+Enemy_OnDamage: 10 llamadas distintas del nativo; la primera: 4_1 llamada 1 (paso 122): state: port Some(32), nativo Some(64)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    enemy_on_damage
+
+test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 27 filtered out; finished in 3.61s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

@@ -1,0 +1,9 @@
+    Checking sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\sim)
+    Checking game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\game)
+    Checking net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\net)
+    Checking render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\render)
+    Checking oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\tools\oraculo)
+    Checking replay v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\tools\replay)
+    Checking app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\app)
+    Checking servidor v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\tools\servidor)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 8.16s

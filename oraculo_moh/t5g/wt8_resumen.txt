@@ -1,0 +1,7 @@
+e9_ojo_dado_al_reves 101 fallos=9 llamadas distintas del nativo; la primera: 5_3 llamada 5 (paso 255): petición de b (con el ojo del nativo): port Some(0), nativo Some(65536) 
+crates/sim/src/mundo.rs
+e9_ojo_dado_ignorado 101 fallos=9 llamadas distintas del nativo; la primera: 5_3 llamada 5 (paso 255): petición de b (con el ojo del nativo): port Some(0), nativo Some(65536) 
+crates/sim/src/mundo.rs
+e9_alcance_cuarto 101 fallos=8 llamadas distintas del nativo; la primera: 5_3 llamada 5 (paso 255): petición de b (con el ojo del nativo): port Some(0), nativo Some(65536) 
+crates/sim/src/enemigo.rs
+FIN

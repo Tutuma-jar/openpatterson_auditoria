@@ -1,0 +1,65 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\tools\oraculo)
+   Compiling replay v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\tools\replay)
+    Finished `release` profile [optimized] target(s) in 1m 32s
+     Running `target\release\replay.exe todas 'C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue' grabaciones`
+grabaciones\combate_1_1.opgrab: distinta desde el paso 152
+  esperada:    152 A03D9BE91F4E8489 | D1563013 01E40000 3DBB7498 F374200 00867C00 800000 1 1 98
+  obtenida:    152 9ABAA6161D3DDB26 | D1563013 01E40000 3DBB7498 F374200 00867C00 800000 1 1 98
+grabaciones\combate_1_3.opgrab: igual (1800 pasos)
+grabaciones\combate_dos_jugadores_1_1.opgrab: distinta desde el paso 209
+  esperada:    209 654779DFB00095CE | CD04D9F8 01BC0000 4331C259 C77A000 01515500 800000 0 6 999 | D17EB415 014E0000 407DA241 73CD600 014A4200 800000 0 7 991
+  obtenida:    209 5F7A4F80486FD995 | CD04D9F8 01BC0000 4331C259 C77A000 01515500 800000 0 6 999 | D17EB415 014E0000 407DA241 73CD600 014A4200 800000 0 7 991
+grabaciones\dos_jugadores_1_1.opgrab: distinta desde el paso 206
+  esperada:    206 DEF3E566831C3E08 | D12BA39A 01E40000 3E4FF093 4F1CE00 02AA0000 800000 0 8 24 | CC4BACD4 01880000 42D99296 9107A00 02AA0000 800000 0 0 0
+  obtenida:    206 BB12A42C4B1D2B1D | D12BA39A 01E40000 3E4FF093 4F1CE00 02AA0000 800000 0 8 24 | CC4BACD4 01880000 42D99296 9107A00 02AA0000 800000 0 0 0
+grabaciones\escalera_1_2_0.opgrab: distinta desde el paso 56
+  esperada:     56 39CC675C355D953B | 10FC0000 01EE0000 1BA40000 0000000 00000000 800000 0 0 0
+  obtenida:     56 1E475D94439BD69A | 10FC0000 01EE0000 1BA40000 0000000 00000000 800000 0 0 0
+grabaciones\escalera_1_2_1.opgrab: distinta desde el paso 1
+  esperada:      1 C0AFB4869B3E6F1E | F21C0000 02DF0000 1984DDE4 D000000 00000000 800000 0 0 0
+  obtenida:      1 171C61D821468F3C | F21C0000 02DF0000 1984DDE4 D000000 00000000 800000 0 0 0
+grabaciones\escalera_1_3_0.opgrab: distinta desde el paso 47
+  esperada:     47 38EFF81A46B83A98 | 55EB6000 09978000 1E926000 A000000 00000000 800000 0 0 0
+  obtenida:     47 F214F4441E9EE9F4 | 55EB6000 09978000 1E926000 A000000 00000000 800000 0 0 0
+grabaciones\paseo_1_1.opgrab: distinta desde el paso 376
+  esperada:    376 527EFD1938D9CB3A | D159A97B 014E0000 3DE568E9 1353C00 FD560000 800000 0 8 24
+  obtenida:    376 00E0B212A5358815 | D159A97B 014E0000 3DE568E9 1353C00 FD560000 800000 0 8 24
+grabaciones\paseo_1_2.opgrab: distinta desde el paso 150
+  esperada:    150 97B1F21A9B922B97 | CA129B13 00850000 E20D8971 0E20000 FD560000 800000 0 0 0
+  obtenida:    150 5632F3773A209D19 | CA129B13 00850000 E20D8971 0E20000 FD560000 800000 0 0 0
+grabaciones\paseo_1_3.opgrab: igual (900 pasos)
+grabaciones\piloto_1_1.opgrab: distinta desde el paso 33
+  esperada:     33 0F8EC556A3FF7B64 | D1753000 01E40000 40991000 4610000 00000000 800000 0 8 999
+  obtenida:     33 2C57A91CF04E3D29 | D1753000 01E40000 40991000 4610000 00000000 800000 0 8 999
+grabaciones\piloto_1_2.opgrab: distinta desde el paso 14
+  esperada:     14 D6BE2501016E9CE1 | C9D67000 00850000 E1E60000 FFE0000 00000000 800000 0 8 991
+  obtenida:     14 B25F2304C2F30A17 | C9D67000 00850000 E1E60000 FFE0000 00000000 800000 0 8 991
+grabaciones\piloto_1_3.opgrab: distinta desde el paso 753
+  esperada:    753 6E0CC8B73FC16A9A | FCB3C01A 02560000 0F715479 15F0000 00000000 800000 0 8 991
+  obtenida:    753 396847E0DD592EEE | FCB3C01A 02560000 0F715479 15F0000 00000000 800000 0 8 991
+grabaciones\piloto_2_1.opgrab: distinta desde el paso 5
+  esperada:      5 A96CB7D408695EC8 | F49B0000 FF7C0000 FFBB0000 4000000 00000000 800000 1 0 0
+  obtenida:      5 26622C0ECB80181B | F49B0000 FF7C0000 FFBB0000 4000000 00000000 800000 1 0 0
+grabaciones\piloto_3_1.opgrab: distinta desde el paso 21
+  esperada:     21 B93A141949741C25 | 0100F502 01100000 033E7600 0F70000 00000000 800000 2 0 0
+  obtenida:     21 AE5AAFF82B84606C | 0100F502 01100000 033E7600 0F70000 00000000 800000 2 0 0
+grabaciones\piloto_4_1.opgrab: distinta desde el paso 23
+  esperada:     23 00A46337D98B1175 | 00A421AE 01C10000 01DA8B92 40A0000 00000000 800000 0 8 999
+  obtenida:     23 37CD2C5705721FA2 | 00A421AE 01C10000 01DA8B92 40A0000 00000000 800000 0 8 999
+grabaciones\piloto_5_1.opgrab: distinta desde el paso 187
+  esperada:    187 8FBB972B8112C762 | EBEB4998 009D0000 EA261388 2D20000 00000000 800000 0 7 999
+  obtenida:    187 0A0CF9F71DC1E274 | EBEB4998 009D0000 EA261388 2D20000 00000000 800000 0 7 999
+grabaciones\piloto_7_1.opgrab: distinta desde el paso 13
+  esperada:     13 5D1D58CC956F129E | 0EE73000 FF660000 C088D000 F590000 00000000 800000 0 8 999
+  obtenida:     13 753A88EC3AAC9368 | 0EE73000 FF660000 C088D000 F590000 00000000 800000 0 8 999
+grabaciones\piloto_9_1.opgrab: distinta desde el paso 0
+  esperada:      0 298137F3A0628E36 | 000E0000 00750000 FF5F0000 C000000 00000000 800000 0 0 0
+  obtenida:      0 5BE804334BB26D99 | 000E0000 00750000 FF5F0000 C000000 00000000 800000 0 0 0
+grabaciones\piloto_dos_jugadores_1_1.opgrab: distinta desde el paso 34
+  esperada:     34 E876B4AA7393B1EC | D164BB55 01E40000 4053E290 45B0000 00000000 800000 0 8 999 | CFC358E9 01E40000 44F51F3A 0EBC800 FEBFCA00 800000 0 8 991
+  obtenida:     34 D90EA3177FFACA55 | D164BB55 01E40000 4053E290 45B0000 00000000 800000 0 8 999 | CFC358E9 01E40000 44F51F3A 0EBC800 FEBFCA00 800000 0 8 991
+20 grabaciones, 18 distintas
+
+error: process didn't exit successfully: `target\release\replay.exe todas 'C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue' grabaciones` (exit code: 1)

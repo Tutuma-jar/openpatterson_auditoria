@@ -1,0 +1,1 @@
+retardo de carga: 63 funciones del SLUS alcanzables desde las interpretadas, 2341 instrucciones, 1 tablas de saltos seguidas, 0 casos

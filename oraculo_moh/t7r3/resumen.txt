@@ -1,0 +1,9 @@
+HEAD 7adf8a5
+fmt 0
+clippy 0
+wasm 0
+test 0
+todas 0
+oraculo 0
+comprobar 0
+FIN

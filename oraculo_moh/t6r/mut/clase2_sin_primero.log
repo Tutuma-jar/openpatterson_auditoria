@@ -1,0 +1,52 @@
+   Compiling assets v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\assets)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\game)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\app)
+    Finished `release` profile [optimized] target(s) in 29.44s
+     Running tests\t6_carga.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision_wt\release\build\oraculo/f02b3946fd943f93\out\t6_carga-f02b3946fd943f93.exe)
+
+running 3 tests
+test entity_reloc_class2 ... Entity_RelocClass2: 38 llamadas comparadas en 28 grabaciones; saltadas {}
+  1_1 llamada 2 (paso 0): objDefs: port [], nativo [3408570503]
+  1_1 llamada 3 (paso 0): objDefs: port [], nativo [3408570503]
+  1_1 llamada 4 (paso 0): objDefs: port [], nativo [3538417047]
+  1_1 llamada 5 (paso 0): objDefs: port [], nativo [3538417047]
+  1_1 llamada 6 (paso 0): objDefs: port [], nativo [3538417047]
+  1_1 llamada 7 (paso 0): objDefs: port [], nativo [3408570503]
+  1_1 llamada 8 (paso 0): objDefs: port [], nativo [1277489042]
+  1_1 llamada 9 (paso 0): objDefs: port [], nativo [1277489042]
+  1_1 llamada 10 (paso 0): objDefs: port [], nativo [2776992638]
+  1_1 llamada 11 (paso 0): objDefs: port [], nativo [3538417047]
+
+thread 'entity_reloc_class2' (27252) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+Entity_RelocClass2: 538 llamadas distintas del nativo; la primera: 1_1 llamada 2 (paso 0): objDefs: port [], nativo [3408570503]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+test entity_reloc_class3 ... Entity_RelocClass3: 957 llamadas comparadas en 26 grabaciones; saltadas {}
+ok
+test entity_reloc_class6 ... Entity_RelocClass6: 0 llamadas comparadas en 19 grabaciones; saltadas {}
+  1_1 llamada 1 (paso 0): objDefs: port [], nativo [1364305626]
+  1_1 llamada 2 (paso 0): objDefs: port [], nativo [1364305626]
+  1_2 llamada 1 (paso 0): objDefs: port [], nativo [1364305626]
+  1_2 llamada 2 (paso 0): objDefs: port [], nativo [1364305626]
+  1_2 llamada 3 (paso 0): objDefs: port [], nativo [1364305626]
+  1_2 llamada 4 (paso 0): objDefs: port [], nativo [1364305626]
+  1_2 llamada 5 (paso 0): objDefs: port [], nativo [1364305626]
+  1_2 llamada 6 (paso 0): objDefs: port [], nativo [1364305626]
+  1_2 llamada 7 (paso 0): objDefs: port [], nativo [1364305626]
+  1_2 llamada 8 (paso 0): objDefs: port [], nativo [1364305626]
+
+thread 'entity_reloc_class6' (34644) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+Entity_RelocClass6: 289 llamadas distintas del nativo; la primera: 1_1 llamada 1 (paso 0): objDefs: port [], nativo [1364305626]
+FAILED
+
+failures:
+
+failures:
+    entity_reloc_class2
+    entity_reloc_class6
+
+test result: FAILED. 1 passed; 2 failed; 0 ignored; 0 measured; 14 filtered out; finished in 0.98s
+
+error: test failed, to rerun pass `-p oraculo --test t6_carga`

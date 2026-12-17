@@ -1,0 +1,18 @@
+r01 Text_AddFading: NO DETECTADA
+r02 Burst_Spawn (escala): NO DETECTADA
+r03 Explosion_Create (luz): detectada: explosion_luz_y_estelas
+r04 Sound_CalcVolume: detectada: sound_calc_volume
+r05 Sound_ToListener: detectada: sound_calc_volume, sound_to_listener
+r06 Explosion_Update (temblor): detectada: explosion_dano_y_temblor
+r07 Explosion_Update (luz): detectada: explosion_luz_y_estelas
+r08 Text_Update: detectada: text_update_textos_de_guion
+r09 Smoke_Update: detectada: smoke_update
+r10 Explosion_UpdateParts: detectada: explosion_actualizar_imagenes
+r11 Burst_Update: detectada: explosion_luz_y_estelas
+r12 Text_RemoveAt (aviso): detectada: aviso_de_lo_cogido
+r13 HitIndicator_Show (resta del C): NO DETECTADA
+r14 Explosion_Create (clase): detectada: explosion_crear
+r15 Debris_Create (2P): detectada: debris_crear, debris_actualizar, debris_empiezan_el_paso_siguiente
+r16 DelayedSound_Update (tono): detectada: delayed_sound_update
+r17 Smoke_SetPos (llamada del juego): NO DETECTADA
+FIN

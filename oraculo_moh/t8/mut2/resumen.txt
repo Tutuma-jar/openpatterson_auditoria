@@ -1,0 +1,48 @@
+== base 6661073
+r01 | Camera_ResetOffsets | A3 otra vez (E1 al revés): la cámara de la muerte con los desplazamientos de Camera_ResetOffsets | t8_m07: fallan camera_update_muerte ; disco: fallan la_camara_de_la_muerte_agachado
+r02 | Camera_Update | primer paso con la matriz propia (sin matriz_previa) | t8_m07: fallan camera_update_muerte
+r03 | Camera_Update | matriz_previa sin la altura del ojo ni el temblor | t8_m07: fallan camera_update_muerte
+r05 | Camera_PoseModel | la articulación del fotograma siguiente | t8_m07: fallan camera_pose_model, camera_update_muerte
+r06 | Camera_FromAnim | las metas después de avanzar la animación | t8_m07: fallan camera_update_muerte
+r08 | Camera_UpdateLookAt | el punto de al lado con lookOff | t8_m07: fallan camera_vista_animada, camera_update_muerte
+r09 | Stars_Init | el ángulo con >> 4 | t8_m07: fallan stars_init
+r10 | Camera_StepOffsets | en CamaraMuerte::paso la mirada va a la meta del lado | t8_m07: fallan camera_update_muerte
+r11 | Moon_Draw | la luna se dibuja aunque la GTE se salga (|| en vez de &&) | t8_m07: fallan moon_draw
+r12 | Moon_Draw | el corte de la pantalla a 4096 en x | t8_m07: fallan moon_draw
+n01 | Camera_Update | A6 al revés: la sacudida después de moverse | t8_m07: fallan camera_update_muerte
+n02 | Camera_FromAnim | A7 al revés: las metas de la pose del animador (sin la posada que sigue) | t8_m07: fallan camera_update_muerte
+n03 | Camera_Create | A7: la pose posada no pasa de una muerte a la siguiente | t8_m07: fallan camera_update_muerte
+n04 | Camera_Create | A7: la vida nueva no guarda la pose posada | t8_m07: pasa ; disco: fallan la_camara_de_la_muerte
+n05 | Camera_Update | A8 al revés: la cámara de la muerte choca con la altura de pie | t8_m07: fallan camera_update_muerte
+n06 | Obj_StopOnHit | al posarse no se para | t8_m07: pasa
+n07 | Moon_Draw | sin el límite de IR1 | t8_m07: fallan moon_draw
+n08 | Moon_Draw | sin el límite de IR2 | t8_m07: pasa
+n09 | Moon_Draw | sin el límite de la división (SZ > H/2) | t8_m07: pasa
+n10 | Camera_Update | el primer paso animado en el mismo paso de Player_Die | t8_m07: fallan camera_update_primer_paso ; disco: fallan la_camara_de_la_muerte
+m01 | Camera_BuildMatrix |  | t8_m07: fallan camera_build_matrix
+m02 | Camera_BuildMatrix |  | t8_m07: fallan camara_de_la_muerte, camera_build_matrix, moon_draw
+m03 | Camera_BuildMatrix |  | t8_m07: fallan camara_de_la_muerte, moon_draw
+m04 | Camera_StepOffsets |  | t8_m07: fallan camera_step_offsets, camera_update_muerte
+m05 | Camera_Follow |  | t8_m07: fallan camera_vista_animada, camera_update_muerte
+m06 | Camera_UpdateLookAt |  | t8_m07: fallan camera_vista_animada, camera_update_muerte
+m08 | Camera_Update |  | t8_m07: fallan camera_update_muerte ; disco: fallan la_camara_de_la_muerte
+m09 | Camera_ResetOffsets |  | t8_m07: fallan camera_reset_offsets, camera_update_muerte
+m11 | Camera_FromAnim |  | t8_m07: fallan camera_from_anim, camera_update_muerte
+m12 | Camera_PoseModel |  | t8_m07: fallan camera_pose_model, camera_update_muerte
+m13 | Camera_Shake |  | t8_m07: fallan camera_shake
+m14 | Camera_Update |  | t8_m07: fallan camera_shake
+m15 | Camera_Init |  | t8_m07: fallan camera_init
+m16 | Camera_Create |  | disco: fallan la_camara_de_la_muerte
+m17 | Camera_Create |  | disco: fallan la_camara_de_la_muerte
+m18 | Stars_Init |  | t8_m07: fallan stars_init
+m19 | Sky_FillGradient |  | t8_m07: fallan sky_fill_gradient, sky_fill_gradient_alt
+m20 | Sky_FillGradient |  | t8_m07: fallan sky_fill_gradient
+m21 | Sky_FillGradientAlt |  | t8_m07: fallan sky_fill_gradient_alt
+m22 | Moon_Draw |  | t8_m07: fallan moon_draw
+m23 | Moon_InitPrims |  | t8_m07: fallan moon_draw
+m24 | ObjDef_InitFromTSP |  | t8_m07: fallan objdef_init_from_tsp, camera_update_muerte
+m25 | Compartment_LoadNow |  | t8_m07: fallan objdef_init_from_tsp
+m26 | Flash_Init |  | t8_m07: fallan flash_init
+m27 | Flash_Init |  | t8_m07: fallan flash_init
+m28 | Decal_InitPrim |  | t8_m07: fallan decal_init_prim
+m29 | Decal_InitPrim |  | t8_m07: fallan decal_init_prim

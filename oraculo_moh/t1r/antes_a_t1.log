@@ -1,0 +1,79 @@
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling thiserror v2.0.21
+   Compiling serde_core v1.0.230
+   Compiling serde v1.0.230
+   Compiling libgte v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T1R_antes\crates\libgte)
+   Compiling disc v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T1R_antes\crates\disc)
+   Compiling assets v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T1R_antes\crates\assets)
+   Compiling syn v3.0.10
+   Compiling thiserror-impl v2.0.21
+   Compiling serde_derive v1.0.230
+   Compiling cobs v0.3.0
+   Compiling postcard v1.1.3
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T1R_antes\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T1R_antes\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T1R_antes\tools\oraculo)
+    Finished `release` profile [optimized] target(s) in 57.96s
+     Running tests\t1_m13.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_antes\release\build\oraculo/528e1ad7079db093\out\t1_m13-528e1ad7079db093.exe)
+
+running 16 tests
+test inl_abs ... inl_Abs: 21 llamadas iguales
+ok
+test inl_max ... inl_Max: 40 llamadas iguales
+ok
+test inl_max3 ... inl_Max3: 40 llamadas iguales
+ok
+test inl_min ... inl_Min: 40 llamadas iguales
+ok
+test inl_min3 ... inl_Min3: 40 llamadas iguales
+ok
+test inl_rand ... inl_Rand: 2 llamadas iguales
+ok
+test libc_abs ... libc_abs: 40 llamadas iguales
+ok
+test libc_labs ... libc_labs: 20 llamadas iguales
+ok
+test obj_update_matrix ... Obj_UpdateMatrix: 40 llamadas con escala 1 iguales
+ok
+test rand ... rand: 40 llamadas iguales
+ok
+test ratan2 ... 
+thread 'ratan2' (16180) panicked at tools\oraculo\tests\t1_m13.rs:119:13:
+assertion `left == right` failed: 1_1 ratan2(1200, 3915) llamada 2
+  left: 193
+ right: 194
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+test rcos ... rcos: 40 llamadas iguales
+ok
+test rsin ... rsin: 40 llamadas iguales
+ok
+test square_root0 ... 
+thread 'square_root0' (6092) panicked at tools\oraculo\tests\t1_m13.rs:78:13:
+assertion `left == right` failed: 1_1 SquareRoot0(-122368120) llamada 12
+  left: 0
+ right: 8112
+FAILED
+test square_root12 ... 
+thread 'square_root12' (13608) panicked at tools\oraculo\tests\t1_m13.rs:78:13:
+assertion `left == right` failed: 1_1 SquareRoot12(650) llamada 1
+  left: 1631
+ right: 1629
+FAILED
+test vec_approx_dist_xz ... Vec_ApproxDistXZ: 15 llamadas iguales
+ok
+
+failures:
+
+failures:
+    ratan2
+    square_root0
+    square_root12
+
+test result: FAILED. 13 passed; 3 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.14s
+
+error: test failed, to rerun pass `-p oraculo --test t1_m13`
+error: 1 target failed:
+    `-p oraculo --test t1_m13`

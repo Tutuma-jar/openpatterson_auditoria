@@ -1,0 +1,13 @@
+# crates/sim/src/enemigo.rs
+# - '        Some(_) => 0,'
+# + '        Some((_, d)) => d,'
+    Finished `release` profile [optimized] target(s) in 0.76s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 1 test
+test dog_on_damage ... Dog_OnDamage: 103 llamadas comparadas (0 sin el azar del tono); saltadas {}
+Dog_OnDamage: 0 campos de voz sin dato en mem; 0 sonidos sin voz libre en el nativo; 0 cascos con la velocidad en planta del nativo
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 28 filtered out; finished in 0.71s
+

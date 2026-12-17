@@ -1,0 +1,20 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R2_wt\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R2_wt\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R2_wt\tools\oraculo)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R2_wt\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R2_wt\crates\render)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R2_wt\crates\app)
+    Finished `release` profile [optimized] target(s) in 47.76s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 1 test
+test enemy_set_attachments ... T5R2 GRANADA 4_2 llamada 396 paso 266 cmd 0x1000004 nat [[120193024, 9764864, 0]]
+T5R2 GRANADA 4_2 llamada 931 paso 460 cmd 0x1000004 nat [[121241600, 9830400, 0]]
+T5R2 GRANADA 4_3 llamada 403 paso 423 cmd 0x1000004 nat [[72548352, 6160384, 0]]
+T5R2 GRANADA 5_3 llamada 234 paso 163 cmd 0x1000004 nat [[-63176704, 5832704, 0]]
+T5R2 GRANADA 9_2 llamada 1186 paso 1072 cmd 0x1000004 nat [[118423552, 3604480, 0]]
+Enemy_SetAttachments: 25554 llamadas comparadas (0 sin el azar del tono); saltadas {}
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 26 filtered out; finished in 76.85s
+

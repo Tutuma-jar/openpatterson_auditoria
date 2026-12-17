@@ -1,0 +1,32 @@
+   Compiling thiserror v2.0.21
+   Compiling serde_core v1.0.230
+   Compiling cobs v0.3.0
+   Compiling libgte v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz3\crates\libgte)
+   Compiling assets v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz3\crates\assets)
+   Compiling serde v1.0.230
+   Compiling postcard v1.1.3
+   Compiling disc v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz3\crates\disc)
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz3\crates\sim)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 15.89s
+     Running unittests src\lib.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_wt\debug\build\sim/dd2833befd722ecc\out\sim-dd2833befd722ecc.exe)
+
+running 3 tests
+test enemigo::pruebas::el_lado_de_la_caja_va_con_la_matriz ... ok
+test enemigo::pruebas::la_velocidad_contra_una_caja_va_con_la_matriz ... ok
+test enemigo::pruebas::la_voz_de_uno_agachado_se_oye_a_su_altura ... FAILED
+
+failures:
+
+---- enemigo::pruebas::la_voz_de_uno_agachado_se_oye_a_su_altura stdout ----
+
+thread 'enemigo::pruebas::la_voz_de_uno_agachado_se_oye_a_su_altura' (26204) panicked at crates\sim\src\enemigo.rs:3793:9:
+assertion failed: oye_la_voz(&esc, &b, None, &a, obj2::AGACHADO)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    enemigo::pruebas::la_voz_de_uno_agachado_se_oye_a_su_altura
+
+test result: FAILED. 2 passed; 1 failed; 0 ignored; 0 measured; 128 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p sim --lib`

@@ -1,0 +1,3 @@
+AnimCmd_GetQuadrant: 26 llamadas comparadas; saltadas {"el otro objeto sale de una variable": 4}
+personaje_al_nacer: 47 llamadas comparadas; saltadas {"no es desde Entity_SpawnPosed": 1183, "no es un soldado ni un perro": 38}
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 71 filtered out; finished in 3.68s

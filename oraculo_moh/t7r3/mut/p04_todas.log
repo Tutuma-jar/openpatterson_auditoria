@@ -1,0 +1,54 @@
+grabaciones\combate_1_1.opgrab: igual (1800 pasos)
+grabaciones\combate_1_3.opgrab: igual (1800 pasos)
+grabaciones\combate_dos_jugadores_1_1.opgrab: distinta desde el paso 499
+  esperada:    499 8D1BD8C9E88B7550 | D043AEBB 01E40000 3FCF8170 DFB7000 00066A00 780000 1 0 97 | CF6F4875 01CD0000 41235403 5723200 00141D00 000000 0 5 991
+  obtenida:    499 8D1572963F9DB5A6 | D043AEBB 01E40000 3FCF8170 DFB7000 00066A00 780000 1 0 97 | CF6F4875 01CD0000 41235403 5723200 00141D00 000000 0 5 991
+grabaciones\dos_jugadores_1_1.opgrab: igual (900 pasos)
+grabaciones\escalera_1_2_0.opgrab: igual (231 pasos)
+grabaciones\escalera_1_2_1.opgrab: igual (231 pasos)
+grabaciones\escalera_1_3_0.opgrab: igual (231 pasos)
+grabaciones\paseo_1_1.opgrab: igual (900 pasos)
+grabaciones\paseo_1_2.opgrab: igual (900 pasos)
+grabaciones\paseo_1_3.opgrab: igual (900 pasos)
+grabaciones\piloto_1_1.opgrab: distinta desde el paso 3172
+  esperada:   3172 1F803F26733F61DC | ED77F60D 00920000 31136772 4410000 00000000 000000 0 5 983
+  obtenida:   3172 DC7E978D2E382F1A | ED77F60D 00920000 31136772 4410000 00000000 000000 0 5 983
+grabaciones\piloto_1_2.opgrab: igual (5400 pasos)
+grabaciones\piloto_1_3.opgrab: distinta desde el paso 1945
+  esperada:   1945 77EF94FA1CAE762C | 1294AE27 08C00000 1E63590E 48C0000 00000000 000000 0 6 975
+  obtenida:   1945 94808EF21A70AB66 | 1294AE27 08C00000 1E63590E 48C0000 00000000 000000 0 6 975
+grabaciones\piloto_2_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_3_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_4_1.opgrab: distinta desde el paso 1031
+  esperada:   1031 64CD4F2A560A42D1 | 12F92FCC 02AB0000 0E431385 1400000 00000000 000000 0 8 983
+  obtenida:   1031 81941A94326E9337 | 12F92FCC 02AB0000 0E431385 1400000 00000000 000000 0 8 983
+grabaciones\piloto_5_1.opgrab: distinta desde el paso 908
+  esperada:    908 60383E889BDB69FB | EFE6FE6F 00910000 ED0431F6 E880000 00000000 000000 0 4 992
+  obtenida:    908 2BC45BC8B6D5E319 | EFE6FE6F 00910000 ED0431F6 E880000 00000000 000000 0 4 992
+grabaciones\piloto_7_1.opgrab: distinta desde el paso 664
+  esperada:    664 0E84F88155BBE106 | F38DB7CC FF620000 C69EE66E ADC0000 FFF40000 000000 0 0 991
+  obtenida:    664 478C2D335F4B32E4 | F38DB7CC FF620000 C69EE66E ADC0000 FFF40000 000000 0 0 991
+grabaciones\piloto_9_1.opgrab: distinta desde el paso 761
+  esperada:    761 A98CDDF9A0C2E334 | E050A8EC 01760000 FA880C60 B0D0000 00000000 000000 0 3 91
+  obtenida:    761 DF0695320FFDBB3E | E050A8EC 01760000 FA880C60 B0D0000 00000000 000000 0 3 91
+grabaciones\piloto_dos_jugadores_1_1.opgrab: distinta desde el paso 2665
+  esperada:   2665 9F4924E233B489A6 | ED790B84 00920000 3107F06E 4A70000 FFFF0000 000000 0 6 983 | D5B391D5 00E50000 3DDA463A 9AF0400 FD560000 800000 0 3 950
+  obtenida:   2665 A151198B8CF97C64 | ED790B84 00920000 3107F06E 4A70000 FFFF0000 000000 0 6 983 | D5B391D5 00E50000 3DDA463A 9AF0400 FD560000 800000 0 3 950
+20 grabaciones, 8 distintas
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\sim)
+warning: unused variable: `empieza`
+   --> crates\sim\src\jugador.rs:624:17
+    |
+624 |             let empieza = if let (Some(c), Some(m)) = (&mut self.camara, &esc.camara) {
+    |                 ^^^^^^^ help: if this is intentional, prefix it with an underscore: `_empieza`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\tools\oraculo)
+warning: `sim` (lib) generated 1 warning (run `cargo fix --lib -p sim` to apply 1 suggestion)
+   Compiling replay v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\tools\replay)
+    Finished `release` profile [optimized] target(s) in 13.65s
+     Running `C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision_tmp\release\replay.exe todas 'C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)\Medal of Honor (USA).cue' grabaciones`
+
+error: process didn't exit successfully: `C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision_tmp\release\replay.exe todas 'C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)\Medal of Honor (USA).cue' grabaciones` (exit code: 1)

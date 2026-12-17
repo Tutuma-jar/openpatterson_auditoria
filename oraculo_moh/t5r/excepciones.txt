@@ -1,0 +1,138 @@
+## Ai_HasLineOfSight | T | ninguno | EJ: ninguna llamada en los 22 niveles ni en las 6 grabaciones de más
+  EXC: sin ejecutar: ninguna llamada en las 28 corridas del nativo (22 niveles y 6 grabaciones de más); divergencia declarada «La consulta 46 no corre en los programas de los objetos»: en el disco solo la usa la ametralladora fija, con las consultas 8 y 13
+
+## Ai_InPlayerSights | T | crates/sim/src/enemigo.rs:1992 (en_la_mira); crates/sim/src/enemigo.rs:1864 (jugador) | EJ: nivel_5_4: 731 llamadas, primera en el paso 81 (2793 en 13 niveles); apuntar_1_1: 42, apuntar_stick_1_1: 42, arma_fija_9_4: 51
+  EXC: solo corre en las grabaciones después de la primera diferencia del soldado o del jugador (nivel_5_4: 731 desde el paso 81, soldado distinto desde el 3; nivel_7_2: 626 desde el paso 118, soldado distinto desde el 36; nivel_5_3: 484 desde el paso 68, soldado distinto desde el 15; nivel_3_2: 234 desde el paso 736, soldado distinto desde el 1): sin comparación válida en replay oraculo
+
+## Ai_InSightsOf | T | crates/sim/src/enemigo.rs:1992 (en_la_mira) | EJ: nivel_5_4: 731 llamadas, primera en el paso 81 (2793 en 13 niveles); apuntar_1_1: 42, apuntar_stick_1_1: 42, arma_fija_9_4: 51
+  EXC: solo corre en las grabaciones después de la primera diferencia del soldado o del jugador (nivel_5_4: 731 desde el paso 81, soldado distinto desde el 3; nivel_7_2: 626 desde el paso 118, soldado distinto desde el 36; nivel_5_3: 484 desde el paso 68, soldado distinto desde el 15; nivel_3_2: 234 desde el paso 736, soldado distinto desde el 1): sin comparación válida en replay oraculo
+
+## Obj_FindNearestOfType | T | crates/sim/src/enemigo.rs:1932 (mas_cercano) | EJ: ninguna llamada en los 22 niveles ni en las 6 grabaciones de más
+  EXC: sin ejecutar: ninguna llamada en las 28 corridas del nativo (22 niveles y 6 grabaciones de más)
+
+## Obj_FindNearest | T | crates/sim/src/proyectil.rs:1228 (personaje_cercano) | EJ: nivel_4_3: 2 llamadas, primera en el paso 493 (3 en 2 niveles)
+  EXC: solo corre en las grabaciones después de la primera diferencia del soldado o del jugador (nivel_4_3: 2 desde el paso 493, soldado distinto desde el 25; nivel_4_2: 1 desde el paso 519, soldado distinto desde el 9): sin comparación válida en replay oraculo
+
+## DustPuffs_Draw | P | crates/app/src/efectos.rs:292 (actualizar) | EJ: nivel_9_2: 95 llamadas, primera en el paso 1113 (346 en 5 niveles)
+  EXC: P: dibujo de las nubes de polvo en la OT (fase de imagen); su estado lo comparan tools/oraculo/tests/t5_m03.rs::dust_puffs_update y dust_puff_add
+
+## Blood_Add | T | ninguno | EJ: ninguna llamada en los 22 niveles ni en las 6 grabaciones de más
+  EXC: sin ejecutar: ninguna llamada en las 28 corridas del nativo (22 niveles y 6 grabaciones de más); las grabaciones tienen violencia 0 (g_LevelParams.goreLevel): Enemy_SpawnHitFx (enemy_attach.c:549-553) pasa todo a polvo y no hay gotas
+
+## Blood_Draw | P | ninguno | EJ: ninguna llamada en los 22 niveles ni en las 6 grabaciones de más
+  EXC: sin ejecutar: ninguna llamada en las 28 corridas del nativo (22 niveles y 6 grabaciones de más); P: dibujo de las gotas, que no hay con violencia 0
+
+## Blood_Land | T | ninguno | EJ: ninguna llamada en los 22 niveles ni en las 6 grabaciones de más
+  EXC: sin ejecutar: ninguna llamada en las 28 corridas del nativo (22 niveles y 6 grabaciones de más); las grabaciones tienen violencia 0 (g_LevelParams.goreLevel): Enemy_SpawnHitFx (enemy_attach.c:549-553) pasa todo a polvo y no hay gotas
+
+## Blood_Update | T | ninguno | EJ: nivel_4_3: 5590 llamadas, primera en el paso 27 (71463 en 21 niveles); apuntar_1_1: 1767, apuntar_stick_1_1: 1767, arma_fija_9_4: 850
+  EXC: corre en vacío: sin gotas (Blood_Add, 0 llamadas; violencia 0) no cambia nada ni devuelve otra cosa que 0 en las 75847 llamadas; el port no tiene gotas
+
+## Dog_Draw | P | crates/app/src/personajes.rs:583 (draws); crates/app/src/efectos.rs:292 (actualizar) | EJ: nivel_1_3: 1356 llamadas, primera en el paso 225 (1356 en 1 niveles)
+  EXC: P: dibujo del perro y su polvo (fase de imagen); no pide sonidos
+
+## Dog_OnDelete | T | crates/sim/src/guion.rs:888 (borrar_objeto) | EJ: nivel_1_3: 1 llamadas, primera en el paso 1580 (1 en 1 niveles)
+  EXC: solo corre en las grabaciones después de la primera diferencia del soldado o del jugador (nivel_1_3: 1 desde el paso 1580, soldado distinto desde el 247): sin comparación válida en replay oraculo
+
+## Dog_OnCollide | T | crates/sim/src/enemigo.rs:1274 (mover) | EJ: nivel_1_3: 290 llamadas, primera en el paso 298 (290 en 1 niveles)
+  EXC: solo corre en las grabaciones después de la primera diferencia del soldado o del jugador (nivel_1_3: 290 desde el paso 298, soldado distinto desde el 247): sin comparación válida en replay oraculo
+
+## inl_ClearOwner | T | ninguno | EJ: nivel_4_3: 1 llamadas, primera en el paso 1500 (2 en 2 niveles)
+  EXC: solo quita el dueño del RenderObj del casco que salta (estado de dibujo); además solo corre en las grabaciones después de la primera diferencia del soldado o del jugador (nivel_4_3: 1 desde el paso 1500, soldado distinto desde el 25; nivel_7_1: 1 desde el paso 264, soldado distinto desde el 36): sin comparación válida en replay oraculo
+
+## Enemy_Draw | P | crates/app/src/personajes.rs:403 (sync); crates/app/src/personajes.rs:583 (draws); crates/app/src/ef | EJ: nivel_4_3: 5589 llamadas, primera en el paso 27 (70083 en 21 niveles); apuntar_1_1: 1767, apuntar_stick_1_1: 1767, arma_fija_9_4: 848
+  EXC: P: dibujo del soldado, sus acoples, el polvo y el fogonazo (fase de imagen); la colocación de los acoples la comparan tools/oraculo/tests/t5_m03.rs::attachment_place y enemy_place_attachment
+
+## Enemy_OnDelete | T | crates/sim/src/guion.rs:888 (borrar_objeto); crates/sim/src/alarma.rs:80 (marcar_muerta) | EJ: nivel_4_3: 7 llamadas, primera en el paso 789 (35 en 10 niveles)
+  EXC: solo corre en las grabaciones después de la primera diferencia del soldado o del jugador (nivel_4_3: 7 desde el paso 789, soldado distinto desde el 25; nivel_5_3: 6 desde el paso 370, soldado distinto desde el 15; nivel_9_2: 6 desde el paso 426, soldado distinto desde el 28; nivel_7_1: 4 desde el paso 425, soldado distinto desde el 36): sin comparación válida en replay oraculo
+
+## EnemyUpdate_Stub | T | ninguno | EJ: ninguna llamada en los 22 niveles ni en las 6 grabaciones de más
+  EXC: sin ejecutar: ninguna llamada en las 28 corridas del nativo (22 niveles y 6 grabaciones de más); además es una función vacía en el original
+
+## Enemy_OnGoalSet | T | crates/sim/src/guion.rs:988 (destino) | EJ: ninguna llamada en los 22 niveles ni en las 6 grabaciones de más
+  EXC: sin ejecutar: ninguna llamada en las 28 corridas del nativo (22 niveles y 6 grabaciones de más)
+
+## Enemy_FreeAttachments | T | ninguno | EJ: nivel_4_3: 7 llamadas, primera en el paso 789 (36 en 10 niveles)
+  EXC: libera los RenderObj de los acoples al borrar el soldado: memoria del original sin efecto en el estado; además solo corre en las grabaciones después de la primera diferencia del soldado o del jugador (nivel_4_3: 7 desde el paso 789, soldado distinto desde el 25; nivel_5_3: 6 desde el paso 370, soldado distinto desde el 15; nivel_9_2: 6 desde el paso 426, soldado distinto desde el 28; nivel_7_1: 4 desde el paso 425, soldado distinto desde el 36): sin comparación válida en replay oraculo
+
+## inl_JitterHalf | V | crates/sim/src/enemigo.rs:2500 (media) | EJ: ninguna llamada en los 22 niveles ni en las 6 grabaciones de más
+  EXC: sin ejecutar: ninguna llamada en las 28 corridas del nativo (22 niveles y 6 grabaciones de más); solo la llama Enemy_Fire con el jugador agachado y un tiro único, que no se da en las grabaciones
+
+## Enemy_SpawnHitFx | T | crates/sim/src/enemigo.rs:1024 (actualizar) | EJ: nivel_5_1: 2 llamadas, primera en el paso 448 (8 en 6 niveles)
+  EXC: solo corre en las grabaciones después de la primera diferencia del soldado o del jugador (nivel_5_1: 2 desde el paso 448, soldado distinto desde el 3; nivel_9_2: 2 desde el paso 1113, soldado distinto desde el 28; nivel_4_1: 1 desde el paso 210, soldado distinto desde el 42; nivel_4_2: 1 desde el paso 559, soldado distinto desde el 9): sin comparación válida en replay oraculo. El polvo que añade lo compara tools/oraculo/tests/t5_m03.rs::dust_puff_add
+
+## inl_ObjPart | T | crates/sim/src/enemigo.rs:2621 (ordenar_acoples) | EJ: ninguna llamada en los 22 niveles ni en las 6 grabaciones de más
+  EXC: sin ejecutar: ninguna llamada en las 28 corridas del nativo (22 niveles y 6 grabaciones de más); solo la usa Enemy_SetAttachments al soltar un acople sin articulación (att->joint 0), y en las 73 llamadas que sueltan de los vectores (órdenes 0x1 y 0x80000001) todo acople que se suelta tiene articulación
+
+## EnemyPools_Reset | T | ninguno | EJ: nivel_5_3: 4 llamadas, primera en el paso 0 (55 en 22 niveles); apuntar_1_1: 2, apuntar_stick_1_1: 2, arma_fija_9_4: 2, lanzar_stick_1_1: 2
+  EXC: el port no tiene las reservas de soldados: divergencia declarada «Sin límite de soldados vivos» (docs/divergencias.md). Lo que hacen solo se ve en cuántos soldados hay vivos, que el port no limita; en las 24 llamadas a EnemyMeshPool_Alloc de los vectores ninguna se queda sin hueco
+
+## EnemyPools_Update | T | ninguno | EJ: nivel_1_1: 1799 llamadas, primera en el paso 0 (39574 en 22 niveles); apuntar_1_1: 1799, apuntar_stick_1_1: 1799, arma_fija_9_4: 279, lanzar_stick_1_1
+  EXC: el port no tiene las reservas de soldados: divergencia declarada «Sin límite de soldados vivos» (docs/divergencias.md). Lo que hacen solo se ve en cuántos soldados hay vivos, que el port no limita; en las 24 llamadas a EnemyMeshPool_Alloc de los vectores ninguna se queda sin hueco
+
+## EnemyMeshPool_FreeSlot | T | ninguno | EJ: nivel_9_2: 22 llamadas, primera en el paso 0 (285 en 22 niveles); apuntar_1_1: 10, apuntar_stick_1_1: 10, arma_fija_9_4: 10, lanzar_stick_1_1: 10
+  EXC: el port no tiene las reservas de soldados: divergencia declarada «Sin límite de soldados vivos» (docs/divergencias.md). Lo que hacen solo se ve en cuántos soldados hay vivos, que el port no limita; en las 24 llamadas a EnemyMeshPool_Alloc de los vectores ninguna se queda sin hueco
+
+## EnemyMeshPool_FreePtr | T | ninguno | EJ: ninguna llamada en los 22 niveles ni en las 6 grabaciones de más
+  EXC: sin ejecutar: ninguna llamada en las 28 corridas del nativo (22 niveles y 6 grabaciones de más)
+
+## EnemyMeshPool_Release | T | ninguno | EJ: nivel_4_3: 7 llamadas, primera en el paso 789 (36 en 10 niveles)
+  EXC: el port no tiene las reservas de soldados: divergencia declarada «Sin límite de soldados vivos» (docs/divergencias.md). Lo que hacen solo se ve en cuántos soldados hay vivos, que el port no limita; en las 24 llamadas a EnemyMeshPool_Alloc de los vectores ninguna se queda sin hueco
+
+## EnemyMeshPool_Alloc | T | ninguno | EJ: nivel_4_3: 11 llamadas, primera en el paso 26 (70 en 21 niveles); apuntar_1_1: 1, apuntar_stick_1_1: 1, arma_fija_9_4: 4
+  EXC: el port no tiene las reservas de soldados: divergencia declarada «Sin límite de soldados vivos» (docs/divergencias.md). Lo que hacen solo se ve en cuántos soldados hay vivos, que el port no limita; en las 24 llamadas a EnemyMeshPool_Alloc de los vectores ninguna se queda sin hueco
+
+## EnemyObjPool_FreeSlot | T | ninguno | EJ: nivel_9_2: 22 llamadas, primera en el paso 0 (285 en 22 niveles); apuntar_1_1: 10, apuntar_stick_1_1: 10, arma_fija_9_4: 10, lanzar_stick_1_1: 10
+  EXC: el port no tiene las reservas de soldados: divergencia declarada «Sin límite de soldados vivos» (docs/divergencias.md). Lo que hacen solo se ve en cuántos soldados hay vivos, que el port no limita; en las 24 llamadas a EnemyMeshPool_Alloc de los vectores ninguna se queda sin hueco
+
+## EnemyObjPool_FreePtr | T | ninguno | EJ: ninguna llamada en los 22 niveles ni en las 6 grabaciones de más
+  EXC: sin ejecutar: ninguna llamada en las 28 corridas del nativo (22 niveles y 6 grabaciones de más)
+
+## EnemyObjPool_Release | T | ninguno | EJ: nivel_4_3: 7 llamadas, primera en el paso 789 (36 en 10 niveles)
+  EXC: el port no tiene las reservas de soldados: divergencia declarada «Sin límite de soldados vivos» (docs/divergencias.md). Lo que hacen solo se ve en cuántos soldados hay vivos, que el port no limita; en las 24 llamadas a EnemyMeshPool_Alloc de los vectores ninguna se queda sin hueco
+
+## EnemyObjPool_Alloc | T | ninguno | EJ: nivel_4_3: 11 llamadas, primera en el paso 26 (70 en 21 niveles); apuntar_1_1: 1, apuntar_stick_1_1: 1, arma_fija_9_4: 4
+  EXC: el port no tiene las reservas de soldados: divergencia declarada «Sin límite de soldados vivos» (docs/divergencias.md). Lo que hacen solo se ve en cuántos soldados hay vivos, que el port no limita; en las 24 llamadas a EnemyMeshPool_Alloc de los vectores ninguna se queda sin hueco
+
+## Pickup_Update | T | ninguno | EJ: nivel_9_4: 23400 llamadas, primera en el paso 1 (49651 en 15 niveles); apuntar_1_1: 2, apuntar_stick_1_1: 2, arma_fija_9_4: 3509, lanzar_stick_1_1: 2
+  EXC: función vacía en el original: no hay nada que comparar
+
+## HealthPickup_OnTouch | T | crates/sim/src/recogible.rs:282 (recoger); crates/sim/src/recogible.rs:544 (coger) | EJ: arma_fija_9_4: 16
+  EXC: solo corre en las grabaciones después de la primera diferencia del soldado o del jugador (arma_fija_9_4: 16 desde el paso 97, soldado distinto desde el 91): sin comparación válida en replay oraculo
+
+## MsgPickup_Init | T | ninguno | EJ: ninguna llamada en los 22 niveles ni en las 6 grabaciones de más
+  EXC: sin ejecutar: ninguna llamada en las 28 corridas del nativo (22 niveles y 6 grabaciones de más); además es una función vacía en el original
+
+## MsgPickup_OnTouch | T | crates/sim/src/recogible.rs:282 (recoger) | EJ: ninguna llamada en los 22 niveles ni en las 6 grabaciones de más
+  EXC: sin ejecutar: ninguna llamada en las 28 corridas del nativo (22 niveles y 6 grabaciones de más)
+
+## Pickup_Drop | T | crates/sim/src/recogible.rs:262 (soltar); crates/sim/src/enemigo.rs:2522 (paso_acoples); crates/sim/ | EJ: nivel_4_2: 2 llamadas, primera en el paso 421 (8 en 6 niveles)
+  EXC: solo corre en las grabaciones después de la primera diferencia del soldado o del jugador (nivel_4_2: 2 desde el paso 421, soldado distinto desde el 9; nivel_9_2: 2 desde el paso 1236, soldado distinto desde el 28; nivel_4_1: 1 desde el paso 296, soldado distinto desde el 42; nivel_4_3: 1 desde el paso 1518, soldado distinto desde el 25): sin comparación válida en replay oraculo
+
+## Pickup_DropFromProp | T | crates/sim/src/proyectil.rs:2077 (tocar_objeto); crates/sim/src/recogible.rs:125 (poner_recogible) | EJ: ninguna llamada en los 22 niveles ni en las 6 grabaciones de más
+  EXC: sin ejecutar: ninguna llamada en las 28 corridas del nativo (22 niveles y 6 grabaciones de más)
+
+## Grenade_HandleRequests | T | crates/sim/src/proyectil.rs:1252 (peticiones_granada); crates/sim/src/mundo.rs:1155 (aplicar) | EJ: nivel_4_3: 294 llamadas, primera en el paso 423 (1223 en 6 niveles); arma_fija_9_4: 105
+  EXC: solo corre en las grabaciones después de la primera diferencia del soldado o del jugador (nivel_4_3: 294 desde el paso 423, soldado distinto desde el 25; nivel_7_2: 291 desde el paso 570, soldado distinto desde el 36; nivel_4_2: 278 desde el paso 266, soldado distinto desde el 9; nivel_5_1: 180 desde el paso 335, soldado distinto desde el 3): sin comparación válida en replay oraculo. En los vectores, 1325 de las 1328 llegan sin petición; las 3 con petición (despedirla, soltarla, cogerla) dependen del soldado más cercano, que los vectores no traen
+
+## V2_DrawParticles | P | crates/app/src/efectos.rs:158 (dibujos_v2); crates/app/src/efectos.rs:292 (actualizar) | EJ: nivel_9_4: 1799 llamadas, primera en el paso 1 (1799 en 1 niveles); arma_fija_9_4: 279
+  EXC: P: dibujo de las partículas y la luz del V2 (fase de imagen); no pide sonidos
+
+## V2_EmitSmoke | V | crates/sim/src/v2.rs:321 (emitir_humo) | EJ: ninguna llamada en los 22 niveles ni en las 6 grabaciones de más
+  EXC: sin ejecutar: ninguna llamada en las 28 corridas del nativo (22 niveles y 6 grabaciones de más); solo corren en el picado del V2 (V2_StartDive, también sin llamadas)
+
+## V2_EmitBlast | V | crates/sim/src/v2.rs:347 (emitir_estallido) | EJ: ninguna llamada en los 22 niveles ni en las 6 grabaciones de más
+  EXC: sin ejecutar: ninguna llamada en las 28 corridas del nativo (22 niveles y 6 grabaciones de más); solo corren en el picado del V2 (V2_StartDive, también sin llamadas)
+
+## V2_UpdateEmitter | V | crates/sim/src/v2.rs:374 (mover_emisor) | EJ: ninguna llamada en los 22 niveles ni en las 6 grabaciones de más
+  EXC: sin ejecutar: ninguna llamada en las 28 corridas del nativo (22 niveles y 6 grabaciones de más); solo corren en el picado del V2 (V2_StartDive, también sin llamadas)
+
+## V2_Draw | P | crates/app/src/efectos.rs:158 (dibujos_v2); crates/app/src/personajes.rs:583 (draws) | EJ: nivel_9_4: 1799 llamadas, primera en el paso 1 (1799 en 1 niveles); arma_fija_9_4: 279
+  EXC: P: dibujo del modelo y las partículas del V2 (fase de imagen)
+
+## V2_OnDelete | P | crates/app/src/estallidos.rs:363 (seguir_luz) | EJ: ninguna llamada en los 22 niveles ni en las 6 grabaciones de más
+  EXC: sin ejecutar: ninguna llamada en las 28 corridas del nativo (22 niveles y 6 grabaciones de más); P: apaga la luz dinámica al borrarse, de dibujo
+
+## V2_StartDive | T | crates/sim/src/mundo.rs:720 (picado_v2) | EJ: ninguna llamada en los 22 niveles ni en las 6 grabaciones de más
+  EXC: sin ejecutar: ninguna llamada en las 28 corridas del nativo (22 niveles y 6 grabaciones de más); además divergencia declarada «El V2 cae en línea recta»
+

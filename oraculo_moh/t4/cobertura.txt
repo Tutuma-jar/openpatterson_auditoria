@@ -1,0 +1,128 @@
+Obj_ApplyAnimMotion 103677 22 apuntar_1_1:3270 apuntar_level2p_12_1:3606 apuntar_stick_1_1:3236 arma_fija_9_4:1112 lanzar_stick_1_1:403 level2p_12_1:3606
+Obj_SetAnim 4952 22 apuntar_1_1:127 apuntar_level2p_12_1:226 apuntar_stick_1_1:127 arma_fija_9_4:97 lanzar_stick_1_1:18 level2p_12_1:238
+ObjDef_RelocAnims 153 22 apuntar_1_1:9 apuntar_level2p_12_1:4 apuntar_stick_1_1:9 arma_fija_9_4:8 lanzar_stick_1_1:9 level2p_12_1:4
+Obj_AngleTo 4450 7 arma_fija_9_4:28
+Obj_UpdateAnim 135372 22 apuntar_1_1:4060 apuntar_level2p_12_1:3607 apuntar_stick_1_1:4060 arma_fija_9_4:1702 lanzar_stick_1_1:807 level2p_12_1:3607
+Obj_CheckAnimTriggers 134633 22 apuntar_1_1:3568 apuntar_level2p_12_1:3602 apuntar_stick_1_1:3568 arma_fija_9_4:1680 lanzar_stick_1_1:401 level2p_12_1:3602
+Ai_AvoidWalls 16669 18 apuntar_1_1:297 apuntar_stick_1_1:297 arma_fija_9_4:284
+Ai_TurnToward 40632 18 apuntar_1_1:1740 apuntar_stick_1_1:1740 arma_fija_9_4:560
+Ai_Chase 27973 16 apuntar_1_1:1432 apuntar_stick_1_1:1432 arma_fija_9_4:452
+Ai_GoToScenePoint 833 4 
+Ai_GoToPoint 0 0 
+Ai_FollowPath 11826 16 apuntar_1_1:308 apuntar_stick_1_1:308 arma_fija_9_4:108
+Ai_Step 75027 21 apuntar_1_1:1767 apuntar_stick_1_1:1767 arma_fija_9_4:1119
+Ai_FindScenePoint 4841 14 apuntar_1_1:93 apuntar_stick_1_1:96 arma_fija_9_4:142
+AnimCmd_Frame 10172 22 apuntar_1_1:305 apuntar_level2p_12_1:420 apuntar_stick_1_1:307 arma_fija_9_4:125 lanzar_stick_1_1:37 level2p_12_1:358
+AnimCmd_SetMasks 0 0 
+AnimCmd_PlaySound 2481 20 apuntar_1_1:66 apuntar_stick_1_1:64 arma_fija_9_4:34 level2p_12_1:4
+AnimCmd_SetAccel 0 0 
+AnimCmd_SetSpeed 532 21 apuntar_1_1:7 apuntar_stick_1_1:7 arma_fija_9_4:8 lanzar_stick_1_1:3
+AnimCmd_AddSpeed 0 0 
+AnimCmd_Move 0 0 
+AnimCmd_Goto 2909 21 apuntar_1_1:98 apuntar_level2p_12_1:199 apuntar_stick_1_1:98 arma_fija_9_4:5 lanzar_stick_1_1:30 level2p_12_1:121
+AnimCmd_SetAnim 1418 22 apuntar_1_1:13 apuntar_level2p_12_1:59 apuntar_stick_1_1:13 arma_fija_9_4:27 lanzar_stick_1_1:3 level2p_12_1:64
+AnimCmd_Nop9 0 0 
+AnimCmd_TurnBack 0 0 
+AnimCmd_Nop11 0 0 
+AnimCmd_SetPartKinds 1958 18 apuntar_1_1:32 apuntar_stick_1_1:32 arma_fija_9_4:4 level2p_12_1:12
+AnimCmd_SetTrigger 7072 22 apuntar_1_1:159 apuntar_level2p_12_1:302 apuntar_stick_1_1:159 arma_fija_9_4:156 lanzar_stick_1_1:11 level2p_12_1:312
+AnimCmd_SetTriggerAlt 961 22 apuntar_1_1:18 apuntar_level2p_12_1:20 apuntar_stick_1_1:18 arma_fija_9_4:48 lanzar_stick_1_1:12 level2p_12_1:20
+Anim_SetTrigger 8233 22 apuntar_1_1:177 apuntar_level2p_12_1:322 apuntar_stick_1_1:177 arma_fija_9_4:208 lanzar_stick_1_1:23 level2p_12_1:332
+AnimCmd_Nop15 0 0 
+AnimCmd_SetFlags 66 22 apuntar_1_1:2 apuntar_level2p_12_1:5 apuntar_stick_1_1:2 arma_fija_9_4:2 lanzar_stick_1_1:3 level2p_12_1:5
+AnimCmd_ClearFlags 0 0 
+AnimCmd_LeaveGround 0 0 
+AnimCmd_SetVar 80875 22 apuntar_1_1:938 apuntar_level2p_12_1:208 apuntar_stick_1_1:941 arma_fija_9_4:968 lanzar_stick_1_1:19 level2p_12_1:212
+AnimCmd_SetAnimChance 0 0 
+AnimCmd_Spawn 0 0 
+AnimCmd_Wait 62293 22 apuntar_1_1:704 apuntar_level2p_12_1:1 apuntar_stick_1_1:703 arma_fija_9_4:1129 lanzar_stick_1_1:398 level2p_12_1:1
+AnimCmd_Delete 8 6 
+AnimCmd_SetLightColor 0 0 
+AnimCmd_SetLightDir 0 0 
+AnimCmd_SetAmbient 0 0 
+AnimCmd_ApplyLights 0 0 
+AnimCmd_SetSemiTrans 207 22 apuntar_1_1:2 apuntar_level2p_12_1:5 apuntar_stick_1_1:2 arma_fija_9_4:2 lanzar_stick_1_1:3 level2p_12_1:5
+AnimCmd_ForceAnim 1637 22 apuntar_1_1:55 apuntar_level2p_12_1:132 apuntar_stick_1_1:55 arma_fija_9_4:16 level2p_12_1:140
+AnimCmd_RandomVar 6158 21 apuntar_1_1:87 apuntar_stick_1_1:89 arma_fija_9_4:65 lanzar_stick_1_1:1
+AnimCmd_SetOnObj 1271 17 apuntar_1_1:21 apuntar_stick_1_1:21 level2p_12_1:8
+PadClearPrevious 0 0 
+AnimCmd_RandomVarRare 0 0 
+AnimCmd_SetSpin 266 21 apuntar_1_1:1 apuntar_stick_1_1:1 arma_fija_9_4:6
+AnimCmd_AddSpin 0 0 
+AnimCmd_SetRot 0 0 
+AnimCmd_AddRot 0 0 
+AnimCmd_GotoB 92408 21 apuntar_1_1:2166 apuntar_stick_1_1:2181 arma_fija_9_4:1523 lanzar_stick_1_1:1186
+AnimCmd_If 273768 22 apuntar_1_1:3457 apuntar_level2p_12_1:180 apuntar_stick_1_1:3481 arma_fija_9_4:3573 lanzar_stick_1_1:800 level2p_12_1:188
+AnimCmd_XorVar 0 0 
+AnimCmd_OrVar 323 15 apuntar_1_1:2 apuntar_stick_1_1:2 arma_fija_9_4:8
+AnimCmd_AndVar 78 4 
+AnimCmd_Nop43 0 0 
+AnimCmd_AddVar 796 10 apuntar_1_1:481 apuntar_stick_1_1:481 arma_fija_9_4:45 lanzar_stick_1_1:395
+AnimCmd_SubVar 1988 19 apuntar_1_1:1 apuntar_stick_1_1:1 arma_fija_9_4:25
+AnimCmd_MulVar 0 0 
+Ai_CanSee 22893 21 apuntar_1_1:247 apuntar_stick_1_1:250 arma_fija_9_4:356
+AnimCmd_Query 73363 21 apuntar_1_1:695 apuntar_stick_1_1:701 arma_fija_9_4:937
+Ai_ReleaseScenePoint 1347 21 apuntar_1_1:7 apuntar_stick_1_1:7 arma_fija_9_4:31
+Ai_ResetSize 1442 21 apuntar_1_1:7 apuntar_stick_1_1:7 arma_fija_9_4:34
+Ai_ClearMoveFlags 674 18 apuntar_1_1:4 apuntar_stick_1_1:4 arma_fija_9_4:11
+AnimCmd_SetBehaviour 2289 21 apuntar_1_1:12 apuntar_stick_1_1:12 arma_fija_9_4:47
+AnimCmd_FindNearest 0 0 
+AnimCmd_FindScenePoint 4841 14 apuntar_1_1:93 apuntar_stick_1_1:96 arma_fija_9_4:142
+AnimCmd_GetScenePoint 12094 4 
+AnimCmd_SetScenePoint 58 4 
+AnimCmd_SnapToScenePoint 51 4 
+AnimCmd_GetQuadrant 28 7 arma_fija_9_4:2
+AnimCmd_Call 36317 21 apuntar_1_1:467 apuntar_stick_1_1:476 arma_fija_9_4:568
+AnimCmd_Return 36244 21 apuntar_1_1:467 apuntar_stick_1_1:476 arma_fija_9_4:567
+AnimCmd_AimScenePoint 30 4 
+AnimCmd_SetAnim1 640 21 apuntar_1_1:2 apuntar_stick_1_1:2 arma_fija_9_4:13
+AnimCmd_StopAnim1 511 21 apuntar_1_1:4 apuntar_stick_1_1:4 arma_fija_9_4:11
+AnimCmd_GetAnim1 2247 11 arma_fija_9_4:89
+AnimCmd_ProbeMove 151 11 arma_fija_9_4:1
+AnimCmd_RequestTo 3 2 
+AnimCmd_StateTo 0 0 
+AnimCmd_SetAlpha 160 6 
+AnimCmd_SendMsgSelf 279 14 apuntar_1_1:2 apuntar_stick_1_1:2 arma_fija_9_4:10
+AnimCmd_SnapToGoal 0 0 
+AnimCmd_HasAnim 0 0 
+AnimCmd_FaceObj 15 4 
+AnimCmd_ClearTriggers 21 6 
+AnimCmd_SendMsg 0 0 
+AnimCmd_Alarm 0 0 
+AnimCmd_Null49 0 0 
+Obj_SetVar 617441 22 apuntar_1_1:14272 apuntar_level2p_12_1:7427 apuntar_stick_1_1:14286 arma_fija_9_4:7314 lanzar_stick_1_1:829 level2p_12_1:7431
+Obj_XorVar 0 0 
+Obj_OrVar 323 15 apuntar_1_1:2 apuntar_stick_1_1:2 arma_fija_9_4:8
+Obj_AndVar 78 4 
+Obj_GetVar 1205967 22 apuntar_1_1:31540 apuntar_level2p_12_1:10694 apuntar_stick_1_1:31584 arma_fija_9_4:15042 lanzar_stick_1_1:3991 level2p_12_1:10586
+Obj_ClearVars 1848 22 apuntar_1_1:144 apuntar_level2p_12_1:393 apuntar_stick_1_1:146 arma_fija_9_4:40 lanzar_stick_1_1:7 level2p_12_1:398
+Obj_VarPtr 2784 19 apuntar_1_1:482 apuntar_stick_1_1:482 arma_fija_9_4:70 lanzar_stick_1_1:395
+Anim_EvalArg 1228693 22 apuntar_1_1:15329 apuntar_level2p_12_1:978 apuntar_stick_1_1:15427 arma_fija_9_4:16224 lanzar_stick_1_1:2843 level2p_12_1:1119
+Anim_Exec 719187 22 apuntar_1_1:10357 apuntar_level2p_12_1:1531 apuntar_stick_1_1:10427 arma_fija_9_4:10160 lanzar_stick_1_1:2901 level2p_12_1:1450
+Gte_SetPlayerMatrix 38160 22 apuntar_1_1:1799 apuntar_level2p_12_1:3597 apuntar_stick_1_1:1799 arma_fija_9_4:238 lanzar_stick_1_1:399 level2p_12_1:3597
+Gte_SetObjMatrix 96857 22 apuntar_1_1:1990 apuntar_level2p_12_1:6156 apuntar_stick_1_1:1990 arma_fija_9_4:1916 lanzar_stick_1_1:508 level2p_12_1:5493
+Matrix_FromPosRotScale 141023 22 apuntar_1_1:7943 apuntar_level2p_12_1:24597 apuntar_stick_1_1:8365 arma_fija_9_4:1132 lanzar_stick_1_1:1199 level2p_12_1:24758
+Gte_SetPosRotScale 18935 9 apuntar_1_1:2512 apuntar_level2p_12_1:16976 apuntar_stick_1_1:2934 level2p_12_1:16848
+DrawNoModel_Stub 83076 19 apuntar_1_1:257 apuntar_level2p_12_1:47748 apuntar_stick_1_1:257 arma_fija_9_4:2788 lanzar_stick_1_1:186 level2p_12_1:47748
+ObjLights_Stub 0 0 
+RenderObj_SetSemiTrans 207 22 apuntar_1_1:2 apuntar_level2p_12_1:5 apuntar_stick_1_1:2 arma_fija_9_4:2 lanzar_stick_1_1:3 level2p_12_1:5
+RenderObj_JointToWorld 160342 22 apuntar_1_1:5293 apuntar_level2p_12_1:4857 apuntar_stick_1_1:5299 arma_fija_9_4:2372 lanzar_stick_1_1:46 level2p_12_1:4707
+Obj_JointPos 114507 22 apuntar_1_1:4799 apuntar_level2p_12_1:4857 apuntar_stick_1_1:4799 arma_fija_9_4:1660 lanzar_stick_1_1:46 level2p_12_1:4707
+Attachment_VertWorldPos 1593 14 apuntar_1_1:41 apuntar_stick_1_1:39 arma_fija_9_4:28
+Box_InView 219080 22 apuntar_1_1:2251 apuntar_level2p_12_1:51345 apuntar_stick_1_1:2251 arma_fija_9_4:4613 lanzar_stick_1_1:398 level2p_12_1:51345
+Obj_BoundsInView 219080 22 apuntar_1_1:2251 apuntar_level2p_12_1:51345 apuntar_stick_1_1:2251 arma_fija_9_4:4613 lanzar_stick_1_1:398 level2p_12_1:51345
+RenderObj_SkinVerts 77794 22 apuntar_1_1:1957 apuntar_level2p_12_1:7194 apuntar_stick_1_1:1957 arma_fija_9_4:456 lanzar_stick_1_1:399 level2p_12_1:7194
+Pose_Unpack 119776 22 apuntar_1_1:2576 apuntar_level2p_12_1:14339 apuntar_stick_1_1:2576 arma_fija_9_4:1093 lanzar_stick_1_1:593 level2p_12_1:13690
+inl_SlerpQuarter 14571 22 apuntar_1_1:137 apuntar_level2p_12_1:1372 apuntar_stick_1_1:137 arma_fija_9_4:141 lanzar_stick_1_1:43 level2p_12_1:1291
+inl_SlerpHalf 18803 22 apuntar_1_1:377 apuntar_level2p_12_1:1971 apuntar_stick_1_1:377 arma_fija_9_4:185 lanzar_stick_1_1:110 level2p_12_1:1630
+inl_Slerp3Quarters 14199 22 apuntar_1_1:135 apuntar_level2p_12_1:1094 apuntar_stick_1_1:135 arma_fija_9_4:145 lanzar_stick_1_1:42 level2p_12_1:956
+RenderObj_UnpackPose 82514 22 apuntar_1_1:1955 apuntar_level2p_12_1:10664 apuntar_stick_1_1:1955 arma_fija_9_4:701 lanzar_stick_1_1:398 level2p_12_1:10622
+inl_PoseFrame 13835 21 apuntar_1_1:37 apuntar_level2p_12_1:1337 apuntar_stick_1_1:37 arma_fija_9_4:101 level2p_12_1:1487
+Obj_PoseSkeleton 86728 22 apuntar_1_1:1974 apuntar_level2p_12_1:7195 apuntar_stick_1_1:1974 arma_fija_9_4:714 lanzar_stick_1_1:399 level2p_12_1:7195
+Obj_UpdatePose 86728 22 apuntar_1_1:1974 apuntar_level2p_12_1:7194 apuntar_stick_1_1:1974 arma_fija_9_4:714 lanzar_stick_1_1:399 level2p_12_1:7194
+TexAnim_ApplyFrame 0 0 
+TexAnim_ResetSlot 229 22 apuntar_1_1:7 apuntar_level2p_12_1:8 apuntar_stick_1_1:7 arma_fija_9_4:7 lanzar_stick_1_1:7 level2p_12_1:8
+TexAnim_ResetAll 33 22 apuntar_1_1:1 apuntar_level2p_12_1:1 apuntar_stick_1_1:1 arma_fija_9_4:1 lanzar_stick_1_1:1 level2p_12_1:1
+TexAnim_Register 132 22 apuntar_1_1:4 apuntar_level2p_12_1:4 apuntar_stick_1_1:4 arma_fija_9_4:4 lanzar_stick_1_1:4 level2p_12_1:4
+TexAnim_Step 0 0 
+TexAnim_SetFrame 0 0 

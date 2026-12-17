@@ -1,0 +1,34 @@
+   Compiling assets v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\assets)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\game)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\app)
+    Finished `release` profile [optimized] target(s) in 49.64s
+     Running tests\t6_carga.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision_wt\release\build\oraculo/f02b3946fd943f93\out\t6_carga-f02b3946fd943f93.exe)
+
+running 1 test
+test entity_reloc_base_ ... Entity_RelocBase: 2562 llamadas comparadas en 28 grabaciones; saltadas {}
+  1_1 llamada 1 (paso 0): onLeavePlayer: port [3], nativo []
+  1_1 llamada 4 (paso 0): onLeavePlayer: port [3], nativo []
+  1_1 llamada 6 (paso 0): onLeavePlayer: port [3], nativo []
+  1_1 llamada 12 (paso 0): onLeavePlayer: port [3], nativo []
+  1_1 llamada 14 (paso 0): onLeavePlayer: port [3], nativo []
+  1_1 llamada 15 (paso 0): onLeavePlayer: port [3], nativo []
+  1_1 llamada 16 (paso 0): onLeavePlayer: port [3], nativo []
+  1_1 llamada 21 (paso 0): onLeavePlayer: port [3], nativo []
+  1_1 llamada 23 (paso 0): onLeavePlayer: port [3], nativo []
+  1_1 llamada 30 (paso 0): onLeavePlayer: port [3], nativo []
+
+thread 'entity_reloc_base_' (17916) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+Entity_RelocBase: 1059 llamadas distintas del nativo; la primera: 1_1 llamada 1 (paso 0): onLeavePlayer: port [3], nativo []
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    entity_reloc_base_
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 16 filtered out; finished in 1.63s
+
+error: test failed, to rerun pass `-p oraculo --test t6_carga`

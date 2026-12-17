@@ -1,0 +1,33 @@
+id,crate,archivo,linea,fin,lineas,lineas_cambiadas,fn,citas,modulo_asignado
+crates/app/src/cielo.rs:40,app,crates/app/src/cielo.rs,40,45,6,6,mirar,Moon_Draw,M07
+crates/app/src/lib.rs:401,app,crates/app/src/lib.rs,401,452,52,19,camara,Camera_BuildMatrix Camera_ResetOffsets Camera_Update FixedGun_Update Player_AimCamera SetGeomScreen,M07
+crates/app/src/pausa.rs:164,app,crates/app/src/pausa.rs,164,220,57,2,textos,ShowConfirm ShowMain,M13
+crates/app/src/sonido.rs:340,app,crates/app/src/sonido.rs,340,347,8,6,volumen_voz,SsUtSetVVol,NA
+crates/game/src/escenario.rs:545,game,crates/game/src/escenario.rs,545,562,18,9,camara,Camera_Create ObjDef_Find,M07
+crates/game/src/escenario.rs:567,game,crates/game/src/escenario.rs,567,610,44,44,juntas_fotos,Skin_TransformBones,M07
+crates/libgte/src/lib.rs:48,libgte,crates/libgte/src/lib.rs,48,56,9,9,rsin,rsin sin_1,M13
+crates/libgte/src/lib.rs:59,libgte,crates/libgte/src/lib.rs,59,61,3,3,rcos,rcos,M13
+crates/libgte/src/lib.rs:66,libgte,crates/libgte/src/lib.rs,66,88,23,23,ratan2,ratan2,M13
+crates/libgte/src/lib.rs:108,libgte,crates/libgte/src/lib.rs,108,113,6,6,raiz12,SquareRoot12,M13
+crates/libgte/src/lib.rs:119,libgte,crates/libgte/src/lib.rs,119,137,19,19,raiz0,SquareRoot0,M13
+crates/render/src/cielo.rs:22,render,crates/render/src/cielo.rs,22,88,67,18,sky_bands,Sky_FillGradient Sky_FillGradientAlt,M07
+crates/render/src/cielo.rs:141,render,crates/render/src/cielo.rs,141,154,14,1,stars,Stars_Init,M07
+crates/render/src/cielo.rs:158,render,crates/render/src/cielo.rs,158,193,36,4,stars_mesh,Sky_DrawStars,M07
+crates/render/src/cielo.rs:200,render,crates/render/src/cielo.rs,200,249,50,27,moon_mesh,Moon_Draw Moon_InitPrims,M07
+crates/render/src/escena.rs:108,render,crates/render/src/escena.rs,108,110,3,2,skin_mesh,RenderObj_DrawSkinMesh,M07
+crates/render/src/escena.rs:117,render,crates/render/src/escena.rs,117,164,48,20,skin_mesh_alpha,RenderObj_DrawSkinMeshAlpha,M07
+crates/render/src/mundo.rs:103,render,crates/render/src/mundo.rs,103,105,3,2,push_flags,RenderObj_DrawTris,M07
+crates/render/src/mundo.rs:695,render,crates/render/src/mundo.rs,695,833,139,48,draw,SetGeomScreen,NA
+crates/sim/src/anim.rs:233,sim,crates/sim/src/anim.rs,233,267,35,9,sonido,SpuSetVoiceVolume,NA
+crates/sim/src/camara.rs:152,sim,crates/sim/src/camara.rs,152,172,21,6,preparar,Camera_Create,M07
+crates/sim/src/camara.rs:235,sim,crates/sim/src/camara.rs,235,289,55,10,paso,Camera_Follow Camera_FromAnim Camera_PoseModel Camera_StepOffsets Camera_Update Camera_UpdateLookAt Obj_Move,M07
+crates/sim/src/camara.rs:293,sim,crates/sim/src/camara.rs,293,298,6,6,temblar,Camera_Update,M07
+crates/sim/src/camara.rs:342,sim,crates/sim/src/camara.rs,342,431,90,9,mover,Obj_Move Obj_StopOnHit Obj_UpdateAll,M13
+crates/sim/src/enemigo.rs:366,sim,crates/sim/src/enemigo.rs,366,368,3,3,punto_sv,inl_DotSV,M13
+crates/sim/src/enemigo.rs:1153,sim,crates/sim/src/enemigo.rs,1153,1176,24,14,mover_y_pensar,Ai_Step Obj_Move Obj_SavePrevPos Obj_UpdateAll Obj_UpdateBounds Obj_UpdateMatrix,M13
+crates/sim/src/gte.rs:49,sim,crates/sim/src/gte.rs,49,69,21,21,rot_xyz,RotMatrix,M13
+crates/sim/src/guion.rs:888,sim,crates/sim/src/guion.rs,888,911,24,10,borrar_objeto,Obj_Delete,M13
+crates/sim/src/mundo.rs:580,sim,crates/sim/src/mundo.rs,580,591,12,12,borrar_bits,Obj_UpdateAll,M13
+crates/sim/src/mundo.rs:595,sim,crates/sim/src/mundo.rs,595,621,27,6,mover_objeto,Obj_Move,M13
+crates/sim/src/mundo.rs:627,sim,crates/sim/src/mundo.rs,627,666,40,39,arrastrar,Obj_UpdateAll RotMatrix,M13
+crates/sim/src/partida.rs:378,sim,crates/sim/src/partida.rs,378,382,5,5,distancia_xz,Vec_ApproxDistXZ,M13

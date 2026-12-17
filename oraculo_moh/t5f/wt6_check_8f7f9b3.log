@@ -1,0 +1,47 @@
+    Checking sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\sim)
+    Checking game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\game)
+    Checking net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\net)
+    Checking render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\render)
+    Checking oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\tools\oraculo)
+    Checking replay v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\tools\replay)
+    Checking app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\app)
+error[E0422]: cannot find struct, variant or union type `Oyente` in module `sim::mundo`
+    --> tools\oraculo\tests\t5_m03.rs:1816:56
+     |
+1816 |                 return ca.as_ref().map(|c| sim::mundo::Oyente {
+     |                                                        ^^^^^^ not found in `sim::mundo`
+
+error[E0422]: cannot find struct, variant or union type `Oyente` in module `sim::mundo`
+    --> tools\oraculo\tests\t5_m03.rs:1823:75
+     |
+1823 |                 return pb.as_ref().map(|(c, anim, actor, f2)| sim::mundo::Oyente {
+     |                                                                           ^^^^^^ not found in `sim::mundo`
+
+    Checking servidor v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\tools\servidor)
+error[E0308]: mismatched types
+    --> tools\oraculo\tests\t5_m03.rs:1814:74
+     |
+1814 |           let atendido = sim::mundo::atender_alerta(&niv.esc, &mut alerta, |h| {
+     |  ________________________--------------------------________________________^
+     | |                        |
+     | |                        arguments to this function are incorrect
+1815 | |             if Some(h) == a_h {
+1816 | |                 return ca.as_ref().map(|c| sim::mundo::Oyente {
+1817 | |                     c,
+...    |
+1829 | |             None
+1830 | |         });
+     | |_________^ expected `&mut [Enemigo]`, found closure
+     |
+     = note: expected mutable reference `&mut [sim::enemigo::Enemigo]`
+                          found closure `{closure@tools\oraculo\tests\t5_m03.rs:1814:74: 1814:77}`
+note: function defined here
+    --> crates\sim\src\mundo.rs:112:8
+     |
+ 112 | pub fn atender_alerta(
+     |        ^^^^^^^^^^^^^^
+
+Some errors have detailed explanations: E0308, E0422.
+For more information about an error, try `rustc --explain E0308`.
+error: could not compile `oraculo` (test "t5_m03") due to 3 previous errors
+warning: build failed, waiting for other jobs to finish...

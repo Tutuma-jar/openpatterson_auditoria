@@ -1,0 +1,62 @@
+    Finished `release` profile [optimized] target(s) in 0.71s
+     Running tests\t2_m02.rs (target\release\build\oraculo/71e0a35edd88d530\out\t2_m02-71e0a35edd88d530.exe)
+
+running 74 tests
+Coll_FindPoly: 196 llamadas iguales
+Coll_FloorAt: 197 llamadas iguales
+test coll_find_poly ... ok
+test coll_floor_at ... ok
+Coll_FindFloor: 197 llamadas iguales (0 con varias zonas candidatas)
+test coll_find_floor_ ... ok
+Coll_FindFloorCopy: 197 llamadas iguales (0 con varias zonas candidatas)
+test coll_find_floor_copy ... ok
+Coll_PointInTri: 360 llamadas iguales
+test coll_point_in_tri ... ok
+Coll_HeightAt: 195 llamadas iguales
+test coll_height_at ... ok
+Coll_WorldFloorAt: 197 llamadas iguales
+test coll_world_floor_at ... ok
+Decal_Add: 119 llamadas iguales (59 la ponen, 60 no)
+test decal_add ... ok
+Coll_TraceTree: 1209 llamadas iguales (648 con choque; 366 con varias zonas candidatas)
+test coll_trace_tree ... ok
+Coll_RayTris: 1259 llamadas iguales (386 con choque)
+test coll_ray_tris ... ok
+Decal_FitOnY: 17 llamadas iguales (3 mueven el centro)
+test decal_fit_on_y ... ok
+Decal_FitOnX: 19 llamadas iguales (2 mueven el centro)
+test decal_fit_on_x ... ok
+Coll_TraceZone: 1200 llamadas iguales (647 con choque; 359 con varias zonas candidatas)
+test coll_trace_zone ... ok
+Decal_FitOnZ: 23 llamadas iguales (2 mueven el centro)
+test decal_fit_on_z ... ok
+Decal_SetQuad: 59 llamadas iguales (0 sin todas las esquinas en el vector)
+test decal_set_quad ... ok
+Floor_HeightAt: 1243 llamadas iguales
+test floor_height_at ... ok
+Floor_FindPoly: 1298 llamadas iguales
+test floor_find_poly ... ok
+FormatNumber: 266 llamadas iguales
+test format_number ... ok
+Floor_ListZones: 22 listas iguales
+test floor_list_zones ... ok
+inl_DotRow0: 1159 llamadas iguales
+test inl_dot_row0 ... ok
+inl_Lerp: 1197 llamadas iguales
+test inl_lerp ... ok
+inl_MinMaxY: 1260 llamadas iguales
+test inl_min_max_y ... ok
+inl_OutsideXZ: 1320 llamadas iguales
+test inl_outside_xz ... ok
+inl_RayDots: 1260 llamadas iguales
+test inl_ray_dots ... ok
+inl_ScaleDamage: 45 llamadas iguales (clases {1, 5, 8})
+test inl_scale_damage ... ok
+inl_SubSV: 1260 llamadas iguales
+test inl_sub_sv ... ok
+memory allocation of 2064384 bytes failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+error: test failed, to rerun pass `-p oraculo --test t2_m02`
+
+Caused by:
+  process didn't exit successfully: `C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\target\release\build\oraculo/71e0a35edd88d530\out\t2_m02-71e0a35edd88d530.exe --nocapture --test-threads=4` (exit code: 0xc0000409, STATUS_STACK_BUFFER_OVERRUN)

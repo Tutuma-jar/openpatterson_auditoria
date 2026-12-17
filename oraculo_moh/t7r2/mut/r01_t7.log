@@ -1,0 +1,61 @@
+
+running 29 tests
+test aviso_de_lo_cogido ... FAILED
+test burst_create ... ok
+test burst_spawn ... ok
+test chispas_de_los_impactos ... ok
+test debris_se_borran ... ok
+test debris_crear ... ok
+test delayed_sound_create ... ok
+test debris_empiezan_el_paso_siguiente ... ok
+test debris_actualizar ... ok
+test explosion_dano_y_temblor ... ok
+test explosion_actualizar_imagenes ... ok
+test fundidos_de_pantalla ... ok
+test explosion_crear ... ok
+test inl_dist_abs ... ok
+test inl_set_hit_normal ... ok
+test explosion_luz_y_estelas ... ok
+test play_sfx0 ... ok
+test hit_indicator_show ... ok
+test smoke_init ... ok
+test smoke_set_pos ... ok
+test smoke_update ... ok
+test recarga_del_principio ... ok
+test sound_bank_tone_pitch ... ok
+test sound_dist_volume ... ok
+test delayed_sound_update ... ok
+test text_update_textos_de_guion ... ok
+test matriz_de_la_vista ... ok
+test sound_calc_volume ... ok
+test sound_to_listener ... ok
+
+failures:
+
+---- aviso_de_lo_cogido stdout ----
+
+thread 'aviso_de_lo_cogido' (31784) panicked at tools\oraculo\tests\t7_m06.rs:2454:17:
+assertion `left == right` failed: apuntar_1_1: cogido en el paso 1, paso 39
+  left: false
+ right: true
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    aviso_de_lo_cogido
+
+test result: FAILED. 28 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 26.04s
+
+   Compiling libgte v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\libgte)
+   Compiling disc v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\disc)
+   Compiling platform v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\platform)
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\sim)
+   Compiling assets v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\assets)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\game)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\net)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\app)
+    Finished `release` profile [optimized] target(s) in 25.09s
+     Running tests\t7_m06.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision_tmp\release\build\oraculo/030c67ae62df3524\out\t7_m06-030c67ae62df3524.exe)
+error: test failed, to rerun pass `-p oraculo --test t7_m06`

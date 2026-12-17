@@ -1,0 +1,22 @@
+test recarga_del_principio ... ok
+test explosion_dano_y_temblor ... ok
+test explosion_crear ... FAILED
+test explosion_luz_y_estelas ... FAILED
+test explosion_actualizar_imagenes ... ok
+
+failures:
+
+--
+thread 'explosion_crear' (20124) panicked at tools\oraculo\tests\t7_m06.rs:519:21:
+assertion `left == right` failed: nivel_4_2 paso 355: grupo 0, imagen 1
+  left: Imagen { pos: [-13848576, -262144, 102182912], vel_y: 0, angulo: 364, giro: 15, brillo: 327680, crece: 1310720, maximo: 4194304, queda: 5, apaga: 262144, ancho: 174, alto: 232, espera: 0, estado: 3 }
+ right: Imagen { pos: [-14241792, 0, 102576128], vel_y: 0, angulo: 3594, giro: -21, brillo: 327680, crece: 1310720, maximo: 4194304, queda: 5, apaga: 262144, ancho: 232, alto: 86, espera: 0, estado: 3 }
+--
+thread 'explosion_luz_y_estelas' (2408) panicked at tools\oraculo\tests\t7_m06.rs:698:21:
+assertion `left == right` failed: nivel_4_2 paso 355: luz de la explosión del paso 355
+  left: ([88, 43, 11], 105625.0)
+ right: ([80, 40, 10], 22500.0)
+--
+test result: FAILED. 3 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.28s
+
+error: test failed, to rerun pass `-p oraculo --test t7_m06`

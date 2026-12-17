@@ -1,0 +1,22 @@
+ crates/sim/src/proyectil.rs   | 2 +-
+ tools/oraculo/tests/t5_m03.rs | 2 +-
+ 2 files changed, 2 insertions(+), 2 deletions(-)
+2
+x1 101
+ crates/sim/src/enemigo.rs     | 2 +-
+ tools/oraculo/tests/t5_m03.rs | 1 +
+ 2 files changed, 2 insertions(+), 1 deletion(-)
+x2a 0
+ crates/sim/src/enemigo.rs | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+x2b 101
+ crates/sim/src/enemigo.rs | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+x3 101
+ crates/sim/src/enemigo.rs | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+x4a 0
+x4b 1
+x4c 1
+x4d 0
+FIN

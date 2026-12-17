@@ -1,0 +1,44 @@
+cargo test --release -p oraculo --test t9_level2p --no-fail-fast
+
+running 12 tests
+test match_read_limits ... ok
+test powerup_init_potenciadores ... ok
+test pickup_find_kind ... ok
+test powerup_init_health ... ok
+test player_next_slot ... ok
+test partida_dos_jugadores ... ok
+test player_init ... ok
+test obj_approx_dist_xz ... FAILED
+test player_set_crouching ... ok
+test player_select_weapon ... ok
+test player_set_standing ... ok
+test inl_rival ... ok
+
+failures:
+
+---- obj_approx_dist_xz stdout ----
+
+thread 'obj_approx_dist_xz' (13660) panicked at tools\oraculo\tests\t9_level2p.rs:589:13:
+assertion `left == right` failed: apuntar_level2p_12_1 llamada 1 (paso 1)
+  left: 225761280
+ right: 225116160
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    obj_approx_dist_xz
+
+test result: FAILED. 11 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 14.21s
+
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T9R_mut\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T9R_mut\crates\game)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T9R_mut\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T9R_mut\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T9R_mut\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T9R_mut\crates\app)
+    Finished `release` profile [optimized] target(s) in 38.70s
+     Running tests\t9_level2p.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision_wt\release\build\oraculo/eae88a0f2b205b50\out\t9_level2p-eae88a0f2b205b50.exe)
+error: test failed, to rerun pass `-p oraculo --test t9_level2p`
+error: 1 target failed:
+    `-p oraculo --test t9_level2p`
+

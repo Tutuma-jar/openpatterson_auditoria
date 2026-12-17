@@ -1,0 +1,23 @@
+   Compiling nativo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\tools\nativo)
+warning: function `suma_vram` is never used
+   --> src\gpu.rs:195:8
+    |
+195 | pub fn suma_vram() -> u64 {
+    |        ^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: direct cast of function item into an integer
+   --> src\mem.rs:138:47
+    |
+138 |                 set_ctx32(c, C_EIP, trampolin as usize as u32);
+    |                                               ^^^^^^^^
+    |
+    = note: `#[warn(function_casts_as_integer)]` on by default
+help: first cast to a pointer `as *const ()`
+    |
+138 |                 set_ctx32(c, C_EIP, trampolin as *const () as usize as u32);
+    |                                               ++++++++++++
+
+warning: `nativo` (bin "nativo_level") generated 2 warnings (run `cargo fix --bin "nativo_level" -p nativo` to apply 1 suggestion)
+    Finished `release` profile [optimized + debuginfo] target(s) in 4.08s

@@ -1,0 +1,29 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R2_wt\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R2_wt\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R2_wt\tools\oraculo)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R2_wt\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R2_wt\crates\net)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R2_wt\crates\app)
+    Finished `release` profile [optimized] target(s) in 48.64s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 1 test
+test enemy_fire ... Enemy_Fire: 35346 llamadas comparadas (163 sin el azar del tono); saltadas {}
+  4_3 llamada 1107 (paso 419, sin el azar del tono): fogonazo: port false, nativo true; tiros: port 1, nativo 0
+  4_3 llamada 1379 (paso 487, sin el azar del tono): tiros: port 1, nativo 0
+  5_3 llamada 1351 (paso 507, sin el azar del tono): fogonazo: port false, nativo true; tiros: port 1, nativo 0
+  9_2 llamada 840 (paso 307, sin el azar del tono): fogonazo: port false, nativo true; tiros: port 1, nativo 0
+
+thread 'enemy_fire' (26872) panicked at tools\oraculo\tests\t5_m03.rs:147:9:
+Enemy_Fire: 4 llamadas distintas del nativo; la primera: 4_3 llamada 1107 (paso 419, sin el azar del tono): fogonazo: port false, nativo true; tiros: port 1, nativo 0
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    enemy_fire
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 26 filtered out; finished in 176.31s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

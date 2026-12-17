@@ -1,0 +1,38 @@
+# crates/sim/src/enemigo.rs
+# - '    otros\n        .iter()\n        .rev()\n        .filter(|o| {'
+# + '    otros\n        .iter()\n        .filter(|o| {'
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\tools\oraculo)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\render)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\app)
+    Finished `release` profile [optimized] target(s) in 48.33s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 1 test
+test enemy_alert_others ... Enemy_AlertOthers: 952 llamadas comparadas (0 sin el azar del tono); saltadas {"sin la lista ni la cola (vectores sin --vectores-pasos)": 1020}
+  4_2 llamada 16 (paso 357): apuntados: port [786442, 851979], nativo [851979, 786442]
+  4_2 llamada 19 (paso 358): apuntados: port [786442, 851979], nativo [851979, 786442]
+  4_2 llamada 22 (paso 359): apuntados: port [786442, 851979], nativo [851979, 786442]
+  4_2 llamada 25 (paso 360): apuntados: port [786442, 851979], nativo [851979, 786442]
+  4_2 llamada 28 (paso 361): apuntados: port [786442, 851979], nativo [851979, 786442]
+  4_2 llamada 31 (paso 362): apuntados: port [786442, 851979], nativo [851979, 786442]
+  4_2 llamada 34 (paso 363): apuntados: port [786442, 851979], nativo [851979, 786442]
+  4_2 llamada 37 (paso 364): apuntados: port [786442, 851979], nativo [851979, 786442]
+  5_3 llamada 11 (paso 254): apuntados: port [327684, 458758], nativo [458758, 327684]
+  5_3 llamada 14 (paso 255): apuntados: port [327684, 458758], nativo [458758, 327684]
+
+thread 'enemy_alert_others' (26872) panicked at tools\oraculo\tests\t5_m03.rs:147:9:
+Enemy_AlertOthers: 22 llamadas distintas del nativo; la primera: 4_2 llamada 16 (paso 357): apuntados: port [786442, 851979], nativo [851979, 786442]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    enemy_alert_others
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 28 filtered out; finished in 4.74s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

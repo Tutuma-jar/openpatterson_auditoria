@@ -1,0 +1,1 @@
+627 el jugador 1 sube a una escalera (Player_ClimbLadder): en el nativo el eje de andar digital vale 0x22E000 y sube 0x117000; el port lee 0x230000, la velocidad llena de andar, y sube 0x118000 (el eje digital, CtlDigitalUpdate, no se vuelca; hallazgo)

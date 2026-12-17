@@ -1,0 +1,17 @@
+fmt 0
+clippy 0
+clippy_wasm 0
+test 0
+todas 0
+oraculo 0
+t1_m13 0
+t2_m02 0
+t3_m01 0
+t4_m04 0
+t5_m03 0
+t6_m05 0
+t6_carga 0
+nativo_fmt 0
+nativo_clippy 0
+nativo_test 0
+FIN

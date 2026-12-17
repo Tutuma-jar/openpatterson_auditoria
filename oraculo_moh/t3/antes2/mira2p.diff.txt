@@ -1,0 +1,5 @@
+ crates/app/src/hud.rs       |  4 +---
+ crates/sim/src/jugador.rs   | 56 ++++++++++-----------------------------------
+ crates/sim/src/mundo.rs     |  8 ++-----
+ crates/sim/src/proyectil.rs |  3 +--
+ 4 files changed, 16 insertions(+), 55 deletions(-)

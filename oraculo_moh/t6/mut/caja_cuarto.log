@@ -1,0 +1,35 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\game)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\app)
+    Finished `release` profile [optimized] target(s) in 32.16s
+     Running tests\t6_m05.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t6w\release\build\oraculo/e2e8770449dec669\out\t6_m05-e2e8770449dec669.exe)
+
+running 1 test
+Trigger_InBox: 13696 llamadas comparadas; saltadas {}
+  2_1 llamada 9: nativo 1 port false
+  2_1 llamada 11: nativo 1 port false
+  2_1 llamada 13: nativo 1 port false
+  2_1 llamada 15: nativo 1 port false
+  2_1 llamada 17: nativo 1 port false
+  2_1 llamada 19: nativo 1 port false
+  2_1 llamada 21: nativo 1 port false
+  2_1 llamada 23: nativo 1 port false
+  2_1 llamada 25: nativo 1 port false
+  2_1 llamada 27: nativo 1 port false
+
+thread 'trigger_in_box' (13620) panicked at tools\oraculo\tests\t6_m05.rs:121:9:
+Trigger_InBox: 3605 de 13696 llamadas distintas
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test trigger_in_box ... FAILED
+
+failures:
+
+failures:
+    trigger_in_box
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 9 filtered out; finished in 1.18s
+
+error: test failed, to rerun pass `-p oraculo --test t6_m05`

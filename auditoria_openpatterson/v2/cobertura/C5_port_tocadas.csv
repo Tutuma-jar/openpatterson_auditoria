@@ -1,0 +1,39 @@
+id,crate,archivo,linea,fin,lineas,lineas_cambiadas,fn,citas,modulo_asignado
+crates/app/src/efectos.rs:272,app,crates/app/src/efectos.rs,272,275,4,4,reiniciar,InitNewLife,M09
+crates/app/src/estallidos.rs:280,app,crates/app/src/estallidos.rs,280,284,5,5,reiniciar,InitNewLife,M09
+crates/app/src/hud.rs:309,app,crates/app/src/hud.rs,309,359,51,51,radar,Obj_ApproxDistXZ Radar_Draw Radar_DrawBlip RotMatrixY,M09
+crates/app/src/lib.rs:1001,app,crates/app/src/lib.rs,1001,1024,24,3,pasar_si_ganado,Level_ShowEndScreen,M09
+crates/app/src/lib.rs:1028,app,crates/app/src/lib.rs,1028,1032,5,5,apagar,Level_ShowEndScreen,M09
+crates/app/src/lib.rs:1095,app,crates/app/src/lib.rs,1095,1121,27,5,vida_nueva_si_muerto,InitNewLife,M09
+crates/app/src/lib.rs:1324,app,crates/app/src/lib.rs,1324,1338,15,15,select,MainLoop Match_End Player_HideScore Player_ShowScore,M08
+crates/app/src/lib.rs:1343,app,crates/app/src/lib.rs,1343,1350,8,8,fundiendo,InitNewLife Pause_Update ScreenFade_Find,M09
+crates/app/src/lib.rs:1355,app,crates/app/src/lib.rs,1355,1377,23,4,abandonar,Level_ShowEndScreen,M09
+crates/app/src/lib.rs:2279,app,crates/app/src/lib.rs,2279,2296,18,18,marcador,Player_ShowScore,M08
+crates/app/src/pausa.rs:81,app,crates/app/src/pausa.rs,81,90,10,3,new,Pause_Update,M09
+crates/app/src/pausa.rs:100,app,crates/app/src/pausa.rs,100,136,37,26,paso,Pause_Update,M09
+crates/app/src/pausa.rs:139,app,crates/app/src/pausa.rs,139,148,10,10,start_cierra,Pause_Update,M09
+crates/assets/src/bsd/mod.rs:120,assets,crates/assets/src/bsd/mod.rs,120,151,32,32,anadir_extra,LoadExtraObjDefs ObjDef_Find,M09
+crates/game/src/escenario.rs:341,game,crates/game/src/escenario.rs,341,373,33,29,recogibles_partida,Powerup_InitHealth,M09
+crates/game/src/escenario.rs:398,game,crates/game/src/escenario.rs,398,425,28,28,municion_inicial,Powerup_InitWeaponAmmo,M09
+crates/game/src/nivel.rs:112,game,crates/game/src/nivel.rs,112,117,6,6,imagen_de_salida,Level_ShowEndScreen,M09
+crates/game/src/partida.rs:259,game,crates/game/src/partida.rs,259,293,35,22,vida_nueva,AnimCmd_SetScenePoint Decals_Reset InitNewLife,M09
+crates/sim/src/objetos.rs:581,sim,crates/sim/src/objetos.rs,581,584,4,4,distancia_planta,inl_ApproxLen2,M08
+crates/sim/src/partida.rs:127,sim,crates/sim/src/partida.rs,127,137,11,11,malo,Powerup_Grant,M09
+crates/sim/src/partida.rs:336,sim,crates/sim/src/partida.rs,336,339,4,4,meter,SoundQueue_Push,M09
+crates/sim/src/partida.rs:406,sim,crates/sim/src/partida.rs,406,448,43,43,partida_antes,AnnounceMatchStart SoundQueue_Update,M08
+crates/sim/src/partida.rs:481,sim,crates/sim/src/partida.rs,481,502,22,22,resultados,AnnounceLeader Match_ShowResults,M08
+crates/sim/src/partida.rs:522,sim,crates/sim/src/partida.rs,522,574,53,53,partida_jugadores,MainLoop Player_PickSpawnPoint Player_Reset Player_StartDeath Powerups_Update,M09
+crates/sim/src/partida.rs:578,sim,crates/sim/src/partida.rs,578,597,20,20,empezar_muerte,Player_StartDeath,M08
+crates/sim/src/partida.rs:619,sim,crates/sim/src/partida.rs,619,634,16,16,contar_potenciadores,Powerups_Update,M09
+crates/sim/src/partida.rs:637,sim,crates/sim/src/partida.rs,637,653,17,17,acabar_potenciador,Powerup_Expire,M09
+crates/sim/src/partida.rs:659,sim,crates/sim/src/partida.rs,659,695,37,37,conceder,Powerup_Grant,M09
+crates/sim/src/partida.rs:700,sim,crates/sim/src/partida.rs,700,743,44,44,elegir_salida,Player_PickSpawnPoint,M09
+crates/sim/src/partida.rs:747,sim,crates/sim/src/partida.rs,747,797,51,51,burla,Player_Taunt,M08
+crates/sim/src/partida.rs:813,sim,crates/sim/src/partida.rs,813,878,66,66,soltar_al_morir,Player_DropPowerup,M09
+crates/sim/src/partida.rs:893,sim,crates/sim/src/partida.rs,893,909,17,17,voz_locutor,SoundQueue_Push,M09
+crates/sim/src/proyectil.rs:2394,sim,crates/sim/src/proyectil.rs,2394,2491,98,55,cuerpo_a_cuerpo,ObjList_InsertAfterCamera Obj_CollideAll Obj_PartsTouch Player_OnDamage,M09
+crates/sim/src/recogible.rs:205,sim,crates/sim/src/recogible.rs,205,236,32,32,paso_recogibles,Powerup_Update Powerup_UpdateFalling Powerup_UpdateHidden,M09
+crates/sim/src/recogible.rs:240,sim,crates/sim/src/recogible.rs,240,258,19,19,tomar,Powerup_Taken,M09
+crates/sim/src/recogible.rs:410,sim,crates/sim/src/recogible.rs,410,438,29,29,anunciar,Powerup_Announce,M09
+crates/sim/src/recogible.rs:441,sim,crates/sim/src/recogible.rs,441,449,9,9,rechazar,Powerup_ShowRefused,M09
+crates/sim/src/recogible.rs:516,sim,crates/sim/src/recogible.rs,516,539,24,24,cambiar_municion,Powerup_OnTouchSwapAmmo,M09

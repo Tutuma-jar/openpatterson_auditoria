@@ -1,0 +1,36 @@
+# crates/sim/src/proyectil.rs
+# - '        clase,\n        dano: p.dano,\n        tipo: tipo_de(p),'
+# + '        clase,\n        dano: p.dano + 0x1_0000,\n        tipo: tipo_de(p),'
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\tools\oraculo)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\render)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\app)
+    Finished `release` profile [optimized] target(s) in 47.82s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 1 test
+test enemy_on_damage ... Enemy_OnDamage: 553 llamadas comparadas (3 sin el azar del tono); saltadas {}
+  4_1 llamada 1 (paso 122): health: port Some(294912), nativo Some(360448); vars[13]: port Some(56), nativo Some(68)
+  5_1 llamada 1 (paso 447): health: port Some(360448), nativo Some(425984); vars[13]: port Some(68), nativo Some(81)
+  5_1 llamada 2 (paso 461): health: port Some(262144), nativo Some(327680); vars[13]: port Some(50), nativo Some(62)
+  5_3 llamada 9 (paso 430): health: port Some(229376), nativo Some(294912); vars[13]: port Some(58), nativo Some(75)
+  7_1 llamada 1 (paso 220): health: port Some(294912), nativo Some(360448); vars[13]: port Some(56), nativo Some(68)
+  7_1 llamada 2 (paso 264, sin el azar del tono): health: port Some(294912), nativo Some(360448); vars[13]: port Some(56), nativo Some(68)
+  7_1 llamada 3 (paso 285): health: port Some(131072), nativo Some(196608); vars[13]: port Some(25), nativo Some(37)
+  7_1 llamada 4 (paso 308): vars[13]: port Some(0), nativo Some(6)
+
+thread 'enemy_on_damage' (3252) panicked at tools\oraculo\tests\t5_m03.rs:147:9:
+Enemy_OnDamage: 8 llamadas distintas del nativo; la primera: 4_1 llamada 1 (paso 122): health: port Some(294912), nativo Some(360448); vars[13]: port Some(56), nativo Some(68)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    enemy_on_damage
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 28 filtered out; finished in 3.35s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

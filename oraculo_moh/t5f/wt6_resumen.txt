@@ -1,0 +1,20 @@
+check 8f7f9b3 101
+check 53bcc6c 0
+e8_el_primero 101 11
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+crates/sim/src/mundo.rs
+e8_sin_sacar 101 11
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+crates/sim/src/mundo.rs
+e8_sin_peticion 101 7
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+crates/sim/src/mundo.rs
+e8_siempre_alerta 101 11
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+crates/sim/src/mundo.rs
+e8_sin_agachado 0 0
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+crates/sim/src/mundo.rs
+FIN
+check 8f7f9b3 (sin --all-targets) 0
+check 8f7f9b3 (--all-targets sin oraculo) 0

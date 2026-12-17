@@ -1,0 +1,15 @@
+ninguna aplicada
+ninguna t3=0 disco=0 oraculo=0 
+triangulo aplicada
+triangulo t3=101 disco=0 oraculo=1 test mira_level2p ... FAILED test mira_stick ... FAILED test result: FAILED. 7 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.97s 
+sinrama aplicada
+sinrama t3=101 disco=0 oraculo=1 test mira_level2p ... FAILED test mira_stick ... FAILED test result: FAILED. 7 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.93s 
+flag aplicada
+flag t3=101 disco=0 oraculo=1 test mira_stick ... FAILED test result: FAILED. 8 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.05s 
+tope aplicada
+tope t3=101 disco=0 oraculo=1 test mira_level2p ... FAILED test mira_stick ... FAILED test result: FAILED. 7 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.94s 
+cruceta aplicada
+cruceta t3=101 disco=0 oraculo=1 test mira_level2p ... FAILED test result: FAILED. 8 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.06s 
+muerto aplicada
+muerto t3=0 disco=101 oraculo=1 test el_muerto_no_toca_la_ametralladora_fija ... FAILED test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 24 filtered out; finished in 0.39s 
+FIN

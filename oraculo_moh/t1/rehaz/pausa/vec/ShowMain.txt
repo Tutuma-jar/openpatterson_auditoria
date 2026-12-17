@@ -1,0 +1,250 @@
+# ShowMain src/level/main_loop.c:662 static firma: v
+llamada 1 paso=16
+  desde Pause_Update
+  gte rot=24630,-6,-134,4,15390,-152,44,82,8193 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g_Panels (ram:80096E60): 0 -> 83886080
+  mem g_Panels+0x4 (ram:80096E64): 0 -> 710047597
+  mem g_Panels+0xC (ram:80096E6C): 0 -> 512
+  mem g_Panels+0x10 (ram:80096E70): 0 -> 15728640
+  mem g_Panels+0x14 (ram:80096E74): 0 -> 15729152
+  mem g_Panels+0x18 (ram:80096E78): 0 -> 83886080
+  mem g_Panels+0x1C (ram:80096E7C): 0 -> 710047597
+  mem g_Panels+0x24 (ram:80096E84): 0 -> 512
+  mem g_Panels+0x28 (ram:80096E88): 0 -> 15728640
+  mem g_Panels+0x2C (ram:80096E8C): 0 -> 15729152
+  mem g_Panels+0x30 (ram:80096E90): 0 -> 83886080
+  mem g_Panels+0x34 (ram:80096E94): 0 -> 710047597
+  mem g_Panels+0x3C (ram:80096E9C): 0 -> 512
+  mem g_Panels+0x40 (ram:80096EA0): 0 -> 15728640
+  mem g_Panels+0x44 (ram:80096EA4): 0 -> 15729152
+  mem g_Panels+0x48 (ram:80096EA8): 0 -> 83886080
+  mem g_Panels+0x4C (ram:80096EAC): 0 -> 710047597
+  mem g_Panels+0x54 (ram:80096EB4): 0 -> 512
+  mem g_Panels+0x58 (ram:80096EB8): 0 -> 15728640
+  mem g_Panels+0x5C (ram:80096EBC): 0 -> 15729152
+  mem g_Panels+0x60 (ram:80096EC0): 0 -> 83886080
+  mem g_Panels+0x64 (ram:80096EC4): 0 -> 712749731
+  mem g_Panels+0x68 (ram:80096EC8): 0 -> 4294967294
+  mem g_Panels+0x6C (ram:80096ECC): 0 -> 4294902274
+  mem g_Panels+0x74 (ram:80096ED4): 0 -> 512
+  mem g_Panels+0x78 (ram:80096ED8): 0 -> 83886080
+  mem g_Panels+0x7C (ram:80096EDC): 0 -> 712749731
+  mem g_Panels+0x80 (ram:80096EE0): 0 -> 4294967294
+  mem g_Panels+0x84 (ram:80096EE4): 0 -> 4294902274
+  mem g_Panels+0x8C (ram:80096EEC): 0 -> 512
+  mem g_Panels+0x90 (ram:80096EF0): 0 -> 83886080
+  mem g_Panels+0x94 (ram:80096EF4): 0 -> 712749731
+  mem g_Panels+0x98 (ram:80096EF8): 0 -> 4294967294
+  mem g_Panels+0x9C (ram:80096EFC): 0 -> 4294902274
+  mem g_Panels+0xA4 (ram:80096F04): 0 -> 512
+  mem g_Panels+0xA8 (ram:80096F08): 0 -> 83886080
+  mem g_Panels+0xAC (ram:80096F0C): 0 -> 712749731
+  mem g_Panels+0xB0 (ram:80096F10): 0 -> 4294967294
+  mem g_Panels+0xB4 (ram:80096F14): 0 -> 4294902274
+  mem g_Panels+0xBC (ram:80096F1C): 0 -> 512
+  mem g_Panels+0xC0 (ram:80096F20): 0 -> 83886080
+  mem g_Panels+0xC4 (ram:80096F24): 0 -> 712749731
+  mem g_Panels+0xC8 (ram:80096F28): 0 -> 4294967294
+  mem g_Panels+0xD0 (ram:80096F30): 0 -> 15859710
+  mem g_Panels+0xD4 (ram:80096F34): 0 -> 15728640
+  mem g_Panels+0xD8 (ram:80096F38): 0 -> 83886080
+  mem g_Panels+0xDC (ram:80096F3C): 0 -> 712749731
+  mem g_Panels+0xE0 (ram:80096F40): 0 -> 4294967294
+  mem g_Panels+0xE8 (ram:80096F48): 0 -> 15859710
+  mem g_Panels+0xEC (ram:80096F4C): 0 -> 15728640
+  mem g_Panels+0xF0 (ram:80096F50): 0 -> 83886080
+  mem g_Panels+0xF4 (ram:80096F54): 0 -> 712749731
+  mem g_Panels+0xF8 (ram:80096F58): 0 -> 4294967294
+  mem g_Panels+0x100 (ram:80096F60): 0 -> 15859710
+  mem g_Panels+0x104 (ram:80096F64): 0 -> 15728640
+  mem g_Panels+0x108 (ram:80096F68): 0 -> 83886080
+  mem g_Panels+0x10C (ram:80096F6C): 0 -> 712749731
+  mem g_Panels+0x110 (ram:80096F70): 0 -> 4294967294
+  mem g_Panels+0x118 (ram:80096F78): 0 -> 15859710
+  mem g_Panels+0x11C (ram:80096F7C): 0 -> 15728640
+  mem g_Panels+0x120 (ram:80096F80): 0 -> 83886080
+  mem g_Panels+0x124 (ram:80096F84): 0 -> 707345206
+  mem g_Panels+0x128 (ram:80096F88): 0 -> 512
+  mem g_Panels+0x12C (ram:80096F8C): 0 -> 4294902274
+  mem g_Panels+0x130 (ram:80096F90): 0 -> 15729152
+  mem g_Panels+0x134 (ram:80096F94): 0 -> 15794690
+  mem g_Panels+0x138 (ram:80096F98): 0 -> 83886080
+  mem g_Panels+0x13C (ram:80096F9C): 0 -> 707345206
+  mem g_Panels+0x140 (ram:80096FA0): 0 -> 512
+  mem g_Panels+0x144 (ram:80096FA4): 0 -> 4294902274
+  mem g_Panels+0x148 (ram:80096FA8): 0 -> 15729152
+  mem g_Panels+0x14C (ram:80096FAC): 0 -> 15794690
+  mem g_Panels+0x150 (ram:80096FB0): 0 -> 83886080
+  mem g_Panels+0x154 (ram:80096FB4): 0 -> 707345206
+  mem g_Panels+0x158 (ram:80096FB8): 0 -> 512
+  mem g_Panels+0x15C (ram:80096FBC): 0 -> 4294902274
+  mem g_Panels+0x160 (ram:80096FC0): 0 -> 15729152
+  mem g_Panels+0x164 (ram:80096FC4): 0 -> 15794690
+  mem g_Panels+0x168 (ram:80096FC8): 0 -> 83886080
+  mem g_Panels+0x16C (ram:80096FCC): 0 -> 707345206
+  mem g_Panels+0x170 (ram:80096FD0): 0 -> 512
+  mem g_Panels+0x174 (ram:80096FD4): 0 -> 4294902274
+  mem g_Panels+0x178 (ram:80096FD8): 0 -> 15729152
+  mem g_Panels+0x17C (ram:80096FDC): 0 -> 15794690
+  mem g_Panels+0x180 (ram:80096FE0): 0 -> 83886080
+  mem g_Panels+0x184 (ram:80096FE4): 0 -> 707345206
+  mem g_Panels+0x188 (ram:80096FE8): 0 -> 15728640
+  mem g_Panels+0x18C (ram:80096FEC): 0 -> 15729152
+  mem g_Panels+0x190 (ram:80096FF0): 0 -> 15859710
+  mem g_Panels+0x194 (ram:80096FF4): 0 -> 15794690
+  mem g_Panels+0x198 (ram:80096FF8): 0 -> 83886080
+  mem g_Panels+0x19C (ram:80096FFC): 0 -> 707345206
+  mem g_Panels+0x1A0 (ram:80097000): 0 -> 15728640
+  mem g_Panels+0x1A4 (ram:80097004): 0 -> 15729152
+  mem g_Panels+0x1A8 (ram:80097008): 0 -> 15859710
+  mem g_Panels+0x1AC (ram:8009700C): 0 -> 15794690
+  mem g_Panels+0x1B0 (ram:80097010): 0 -> 83886080
+  mem g_Panels+0x1B4 (ram:80097014): 0 -> 707345206
+  mem g_Panels+0x1B8 (ram:80097018): 0 -> 15728640
+  mem g_Panels+0x1BC (ram:8009701C): 0 -> 15729152
+  mem g_Panels+0x1C0 (ram:80097020): 0 -> 15859710
+  mem g_Panels+0x1C4 (ram:80097024): 0 -> 15794690
+  mem g_Panels+0x1C8 (ram:80097028): 0 -> 83886080
+  mem g_Panels+0x1CC (ram:8009702C): 0 -> 707345206
+  mem g_Panels+0x1D0 (ram:80097030): 0 -> 15728640
+  mem g_Panels+0x1D4 (ram:80097034): 0 -> 15729152
+  mem g_Panels+0x1D8 (ram:80097038): 0 -> 15859710
+  mem g_Panels+0x1DC (ram:8009703C): 0 -> 15794690
+  mem g_Panels+0x1E0 (ram:80097040): 0 -> 16842754
+  mem g_Panels+0x1E4 (ram:80097044): 0 -> 1383558400
+  mem g_Panels+0x1E8 (ram:80097048): 0 -> 1
+  mem g.g_TextCount: 3 -> 13
+  mem g.g_Texts[2].src: ram:8003CF98 -> ram:8003C524
+  mem g.g_Texts[2].x: 10 -> 220
+  mem g.g_Texts[2].y: 70 -> 28
+  mem g.g_Texts[2].r: 110 -> 128
+  mem g.g_Texts[2].g: 88 -> 128
+  mem g.g_Texts[2].b: 44 -> 0
+  mem g.g_Texts[2].f: 1 -> 0
+  mem g.g_Texts[2].c: 24 -> -1
+  mem g.g_Texts[2].fadeTime: 24 -> -2
+  mem g.g_Texts[2].id: 2 -> 1
+  mem g.g_Texts[3].src: 0 -> ram:8003C52C
+  mem g.g_Texts[3].x: 0 -> 148
+  mem g.g_Texts[3].y: 0 -> 48
+  mem g.g_Texts[3].r: 0 -> 128
+  mem g.g_Texts[3].g: 0 -> 128
+  mem g.g_Texts[3].b: 0 -> 128
+  mem g.g_Texts[3].c: 0 -> -1
+  mem g.g_Texts[3].fadeTime: 0 -> -2
+  mem g.g_Texts[3].mask: 0 -> 1
+  mem g.g_Texts[3].id: 0 -> 1
+  mem g.g_Texts[4].src: 0 -> ram:8003C540
+  mem g.g_Texts[4].x: 0 -> 100
+  mem g.g_Texts[4].y: 0 -> 68
+  mem g.g_Texts[4].r: 0 -> 100
+  mem g.g_Texts[4].g: 0 -> 100
+  mem g.g_Texts[4].b: 0 -> 100
+  mem g.g_Texts[4].c: 0 -> -1
+  mem g.g_Texts[4].fadeTime: 0 -> -2
+  mem g.g_Texts[4].mask: 0 -> 1
+  mem g.g_Texts[4].id: 0 -> 1
+  mem g.g_Texts[5].src: 0 -> ram:8009D314
+  mem g.g_Texts[5].x: 0 -> 416
+  mem g.g_Texts[5].y: 0 -> 68
+  mem g.g_Texts[5].r: 0 -> 128
+  mem g.g_Texts[5].g: 0 -> 96
+  mem g.g_Texts[5].b: 0 -> 20
+  mem g.g_Texts[5].c: 0 -> -1
+  mem g.g_Texts[5].fadeTime: 0 -> -2
+  mem g.g_Texts[5].mask: 0 -> 1
+  mem g.g_Texts[5].id: 0 -> 1
+  mem g.g_Texts[6].src: 0 -> ram:8003C560
+  mem g.g_Texts[6].x: 0 -> 48
+  mem g.g_Texts[6].y: 0 -> 188
+  mem g.g_Texts[6].r: 0 -> 94
+  mem g.g_Texts[6].g: 0 -> 94
+  mem g.g_Texts[6].b: 0 -> 94
+  mem g.g_Texts[6].c: 0 -> -1
+  mem g.g_Texts[6].fadeTime: 0 -> -2
+  mem g.g_Texts[6].mask: 0 -> 1
+  mem g.g_Texts[6].id: 0 -> 1
+  mem g.g_Texts[7].src: 0 -> ram:8003C5AC
+  mem g.g_Texts[7].x: 0 -> 48
+  mem g.g_Texts[7].y: 0 -> 88
+  mem g.g_Texts[7].r: 0 -> 128
+  mem g.g_Texts[7].g: 0 -> 96
+  mem g.g_Texts[7].b: 0 -> 20
+  mem g.g_Texts[7].c: 0 -> -1
+  mem g.g_Texts[7].fadeTime: 0 -> -2
+  mem g.g_Texts[7].mask: 0 -> 1
+  mem g.g_Texts[7].id: 0 -> 1
+  mem g.g_Texts[8].src: 0 -> ram:8003A594
+  mem g.g_Texts[8].x: 0 -> 72
+  mem g.g_Texts[8].y: 0 -> 88
+  mem g.g_Texts[8].r: 0 -> 128
+  mem g.g_Texts[8].g: 0 -> 96
+  mem g.g_Texts[8].b: 0 -> 20
+  mem g.g_Texts[8].c: 0 -> -1
+  mem g.g_Texts[8].fadeTime: 0 -> -2
+  mem g.g_Texts[8].mask: 0 -> 1
+  mem g.g_Texts[8].id: 0 -> 1
+  mem g.g_Texts[9].src: 0 -> ram:8003C5AC
+  mem g.g_Texts[9].x: 0 -> 48
+  mem g.g_Texts[9].y: 0 -> 104
+  mem g.g_Texts[9].r: 0 -> 128
+  mem g.g_Texts[9].g: 0 -> 96
+  mem g.g_Texts[9].b: 0 -> 20
+  mem g.g_Texts[9].c: 0 -> -1
+  mem g.g_Texts[9].fadeTime: 0 -> -2
+  mem g.g_Texts[9].mask: 0 -> 1
+  mem g.g_Texts[9].id: 0 -> 1
+  mem g.g_Texts[10].src: 0 -> ram:8003A588
+  mem g.g_Texts[10].x: 0 -> 72
+  mem g.g_Texts[10].y: 0 -> 104
+  mem g.g_Texts[10].r: 0 -> 128
+  mem g.g_Texts[10].g: 0 -> 96
+  mem g.g_Texts[10].b: 0 -> 20
+  mem g.g_Texts[10].c: 0 -> -1
+  mem g.g_Texts[10].fadeTime: 0 -> -2
+  mem g.g_Texts[10].mask: 0 -> 1
+  mem g.g_Texts[10].id: 0 -> 1
+  mem g.g_Texts[11].src: 0 -> ram:8003C5B4
+  mem g.g_Texts[11].x: 0 -> 100
+  mem g.g_Texts[11].y: 0 -> 208
+  mem g.g_Texts[11].r: 0 -> 128
+  mem g.g_Texts[11].g: 0 -> 64
+  mem g.g_Texts[11].b: 0 -> 64
+  mem g.g_Texts[11].c: 0 -> -1
+  mem g.g_Texts[11].fadeTime: 0 -> -2
+  mem g.g_Texts[11].mask: 0 -> 1
+  mem g.g_Texts[11].id: 0 -> 1
+  mem g.g_Texts[12].src: 0 -> ram:8003C5C0
+  mem g.g_Texts[12].x: 0 -> 388
+  mem g.g_Texts[12].y: 0 -> 208
+  mem g.g_Texts[12].r: 0 -> 63
+  mem g.g_Texts[12].g: 0 -> 63
+  mem g.g_Texts[12].b: 0 -> 63
+  mem g.g_Texts[12].c: 0 -> -1
+  mem g.g_Texts[12].fadeTime: 0 -> -2
+  mem g.g_Texts[12].mask: 0 -> 1
+  mem g.g_Texts[12].id: 0 -> 1
+  mem g_pPausePanel (ram:8009A5C4): 4294967295 -> 0
+  mem g_PauseTextsSaved (ram:8009A61C): 0 -> 1
+  mem g_PauseVoicesMuted (ram:8009CC68): 0 -> 1
+  mem g_PauseStreams (ram:8009CC6C): 0 -> 1
+  mem g_PauseVoiceVol (ram:8009CC80): 0 -> 805318656
+  mem g_PauseVoiceVol+0x4 (ram:8009CC84): 0 -> 352326912
+  mem g_PauseVoiceVol+0x8 (ram:8009CC88): 0 -> 352326912
+  mem g_PauseVoiceVol+0xC (ram:8009CC8C): 0 -> 352326912
+  mem g_PauseVoiceVol+0x10 (ram:8009CC90): 0 -> 352326912
+  mem g_PauseVoiceVol+0x14 (ram:8009CC94): 0 -> 352326912
+  mem g_PauseVoiceVol+0x18 (ram:8009CC98): 0 -> 700459456
+  mem g_PauseVoicePitch (ram:8009CCE0): 0 -> 67373056
+  mem g_PauseVoicePitch+0x4 (ram:8009CCE4): 0 -> 67045489
+  mem g_PauseVoicePitch+0x8 (ram:8009CCE8): 0 -> 67045760
+  mem g_PauseVoicePitch+0xC (ram:8009CCEC): 0 -> 1023
+  mem g_PauseSavedTexts (ram:8009CD10): 0 -> 2147733400
+  mem g_PauseSavedTexts+0x4 (ram:8009CD14): 0 -> 4587530
+  mem g_PauseSavedTexts+0x8 (ram:8009CD18): 0 -> 19683438
+  mem g_PauseSavedTexts+0xC (ram:8009CD1C): 0 -> 24
+  mem g_PauseSavedTexts+0x10 (ram:8009CD20): 0 -> 24
+  mem g_PauseSavedTexts+0x18 (ram:8009CD28): 0 -> 1
+  mem g_PauseSavedTexts+0x1C (ram:8009CD2C): 0 -> 33818634
+  mem g_PauseSavedCount (ram:8009D310): 0 -> 3
+  mem g_PauseKillsText (ram:8009D314): 0 -> 48

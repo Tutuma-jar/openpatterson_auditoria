@@ -1,0 +1,38 @@
+
+running 1 test
+test partida_dos_jugadores ... FAILED
+
+failures:
+
+---- partida_dos_jugadores stdout ----
+
+thread 'partida_dos_jugadores' (22256) panicked at tools\oraculo\tests\t9_level2p.rs:535:21:
+assertion `left == right` failed: dig_12_5 paso 283 jugador 0: ctl.yaw
+  left: Some(209584128)
+ right: Some(207126528)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    partida_dos_jugadores
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 11 filtered out; finished in 0.49s
+
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\sim)
+warning: unused variable: `modo`
+   --> crates\sim\src\jugador.rs:751:13
+    |
+751 |         let modo = self.modo_con(esc, self.en_suelo && mandos.apuntar);
+    |             ^^^^ help: if this is intentional, prefix it with an underscore: `_modo`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\game)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\app)
+warning: `sim` (lib) generated 1 warning (run `cargo fix --lib -p sim` to apply 1 suggestion)
+    Finished `release` profile [optimized] target(s) in 32.98s
+     Running tests\t9_level2p.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t9\target_w\release\build\oraculo/eae88a0f2b205b50\out\t9_level2p-eae88a0f2b205b50.exe)
+error: test failed, to rerun pass `-p oraculo --test t9_level2p`

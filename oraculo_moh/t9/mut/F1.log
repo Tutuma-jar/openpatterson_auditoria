@@ -1,0 +1,51 @@
+
+running 2 tests
+test powerup_init_health ... FAILED
+test player_init ... FAILED
+
+failures:
+
+---- powerup_init_health stdout ----
+
+thread 'powerup_init_health' (31700) panicked at tools\oraculo\tests\t9_level2p.rs:189:13:
+assertion `left == right` failed: apuntar_level2p_12_1 llamada 1 (clase 1)
+  left: Salud(2097152)
+ right: Salud(524288)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- player_init stdout ----
+
+thread 'player_init' (17980) panicked at tools\oraculo\tests\t9_level2p.rs:153:13:
+assertion `left == right` failed: apuntar_level2p_12_1 llamada 1
+  left: (8388608, 8388608)
+ right: (2097152, 2097152)
+
+
+failures:
+    player_init
+    powerup_init_health
+
+test result: FAILED. 0 passed; 2 failed; 0 ignored; 0 measured; 1 filtered out; finished in 0.17s
+
+   Compiling libgte v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\libgte)
+   Compiling disc v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\disc)
+   Compiling platform v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\platform)
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\sim)
+   Compiling assets v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\assets)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\game)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\net)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\app)
+warning: function `num` is never used
+  --> tools\oraculo\tests\t9_level2p.rs:74:4
+   |
+74 | fn num(l: &Llamada, arg: &str) -> i64 {
+   |    ^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `oraculo` (test "t9_level2p") generated 1 warning
+    Finished `release` profile [optimized] target(s) in 38.48s
+     Running tests\t9_level2p.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t9\target_w\release\build\oraculo/eae88a0f2b205b50\out\t9_level2p-eae88a0f2b205b50.exe)
+error: test failed, to rerun pass `-p oraculo --test t9_level2p`

@@ -1,0 +1,13 @@
+0977014 test 0
+0977014 test_t8 0
+0977014 todas 0
+0977014 oraculo 0
+3efafdd test 0
+3efafdd test_t8 0
+3efafdd todas 0
+3efafdd oraculo 0
+2378322 test 0
+2378322 test_t8 101
+2378322 todas 0
+2378322 oraculo 0
+fin

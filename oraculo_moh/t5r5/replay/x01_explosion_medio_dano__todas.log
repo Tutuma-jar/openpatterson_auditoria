@@ -1,0 +1,33 @@
+    Finished `release` profile [optimized] target(s) in 0.11s
+     Running `C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt\release\replay.exe todas 'C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue' grabaciones`
+grabaciones\combate_1_1.opgrab: distinta desde el paso 786
+  esperada:    786 909114DB2F43451F | CBACB59D 015B0000 41C7FC81 A006C00 027F7000 760000 1 1 96
+  obtenida:    786 65CFB02C13F2822F | CBACB59D 015B0000 41C7FC81 A006C00 027F7000 780000 1 1 96
+grabaciones\combate_1_3.opgrab: igual (1800 pasos)
+grabaciones\combate_dos_jugadores_1_1.opgrab: distinta desde el paso 498
+  esperada:    498 D6A59CC917CB4EFB | D043EEBB 01E40000 3FCFC170 E64C400 FFD40500 7C0000 1 0 97 | CF802875 01E40000 41189403 5723200 00141D00 000000 0 5 991
+  obtenida:    498 C36E1F3E781FFBCB | D043EEBB 01E40000 3FCFC170 E64C400 FFD40500 7E0000 1 0 97 | CF802875 01E40000 41189403 5723200 00141D00 000000 0 5 991
+grabaciones\dos_jugadores_1_1.opgrab: igual (900 pasos)
+grabaciones\escalera_1_2_0.opgrab: igual (231 pasos)
+grabaciones\escalera_1_2_1.opgrab: igual (231 pasos)
+grabaciones\escalera_1_3_0.opgrab: igual (231 pasos)
+grabaciones\paseo_1_1.opgrab: igual (900 pasos)
+grabaciones\paseo_1_2.opgrab: igual (900 pasos)
+grabaciones\paseo_1_3.opgrab: igual (900 pasos)
+grabaciones\piloto_1_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_1_2.opgrab: igual (5400 pasos)
+grabaciones\piloto_1_3.opgrab: igual (5400 pasos)
+grabaciones\piloto_2_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_3_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_4_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_5_1.opgrab: distinta desde el paso 5378
+  esperada:   5378 440778B9D78E7B48 | FCE9F363 00AE0000 F2FA8D1F 2BB0000 00000000 540000 0 7 999
+  obtenida:   5378 F85C69D3E4672BD8 | FCE9F363 00AE0000 F2FA8D1F 2BB0000 00000000 560000 0 7 999
+grabaciones\piloto_7_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_9_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_dos_jugadores_1_1.opgrab: distinta desde el paso 406
+  esperada:    406 371F5FF95597A8BA | E68E9C5D 01650000 3D11BA8D 4020000 00000000 800000 0 4 999 | CD4A0000 01A30000 42450000 4E30000 00000000 7C0000 0 0 0
+  obtenida:    406 57D2E461F390D5EA | E68E9C5D 01650000 3D11BA8D 4020000 00000000 800000 0 4 999 | CD4A0000 01A30000 42450000 4E30000 00000000 7E0000 0 0 0
+20 grabaciones, 4 distintas
+
+error: process didn't exit successfully: `C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt\release\replay.exe todas 'C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue' grabaciones` (exit code: 1)

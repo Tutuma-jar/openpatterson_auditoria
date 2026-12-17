@@ -1,0 +1,33 @@
+m01 Debris_UpdateParts (0f7abf4) detectada: thread 'debris_actualizar' (27032) panicked at tools\oraculo\tests\t7_m06.rs:941:17: / assertion `left == right` failed: apuntar_1_1 paso 403: grupo 800EB190, después, trozo 0, palabra 2: Trozo { pos: [-707461120, 23134208, 1070071808], vel: [-720896, 1376256, 0], ang: [3217, 2447, 2420], vida: 29, 
+m02 Debris_Update (0f7abf4) NO DETECTADA: 
+m03 Debris_Update (0f7abf4) detectada: thread 'debris_se_borran' (5612) panicked at tools\oraculo\tests\t7_m06.rs:1673:13: / assertion `left == right` failed: apuntar_1_1 paso 402: restos obj[000C000B]
+m04 Debris_Create (0f7abf4) NO DETECTADA: 
+m05 DelayedSound_Create (0f7abf4) detectada: thread 'delayed_sound_create' (23120) panicked at tools\oraculo\tests\t7_m06.rs:1722:13: / assertion `left == right` failed: apuntar_1_1 paso 611
+m06 DelayedSound_Update (0f7abf4) detectada: thread 'delayed_sound_update' (9288) panicked at tools\oraculo\tests\t7_m06.rs:1801:13: / assertion `left == right` failed: apuntar_1_1 paso 631
+m07 inl_DistAbs (0f7abf4) detectada: thread 'inl_dist_abs' (9260) panicked at tools\oraculo\tests\t7_m06.rs:741:13: / assertion `left == right` failed: cohete_7_1 paso 178: [-100, 0, -2901]
+m08 Explosion_UpdateParts (0f7abf4) detectada: thread 'explosion_actualizar_imagenes' (8600) panicked at tools\oraculo\tests\t7_m06.rs:587:25: / assertion `left == right` failed: cohete_7_1 paso 178: imagen 0
+m09 Explosion_Update (0f7abf4) detectada: thread 'explosion_dano_y_temblor' (30440) panicked at tools\oraculo\tests\t7_m06.rs:211:13: / assertion `left == right` failed: cohete_7_1: pasos con pieza de daño de la explosión del paso 177
+m10 Explosion_Update (0f7abf4) detectada: thread 'explosion_dano_y_temblor' (22340) panicked at tools\oraculo\tests\t7_m06.rs:203:21: / assertion `left == right` failed: nivel_4_2 paso 356: temblor de la explosión del paso 355
+m11 inl_SetHitNormal (0f7abf4) detectada: thread 'inl_set_hit_normal' (15256) panicked at tools\oraculo\tests\t7_m06.rs:766:13: / assertion `left == right` failed: nivel_4_2 paso 355: ángulo 2262
+m12 Explosion_Create (0f7abf4) detectada: thread 'explosion_crear' (4144) panicked at tools\oraculo\tests\t7_m06.rs:519:21: / assertion `left == right` failed: cohete_7_1 paso 177: grupo 0, imagen 1
+m13 HitIndicator_Show (0f7abf4) detectada: thread 'hit_indicator_show' (21656) panicked at tools\oraculo\tests\t7_m06.rs:1885:21: / assertion `left == right` failed: apuntar_1_1 paso 494: [70, 2313, 0]
+m14 Smoke_Init (0f7abf4) detectada: thread 'smoke_init' (4512) panicked at tools\oraculo\tests\t7_m06.rs:1286:13: / assertion `left == right` failed: cohete_7_1 paso 161
+m15 Smoke_Update (0f7abf4) detectada: thread 'smoke_update' (18632) panicked at tools\oraculo\tests\t7_m06.rs:1380:13: / assertion `left == right` failed: cohete_7_1 paso 162
+m16 Smoke_SetPos (0f7abf4) detectada: thread 'smoke_update' (31764) panicked at tools\oraculo\tests\t7_m06.rs:1380:13: / assertion `left == right` failed: cohete_7_1 paso 162
+m17 Burst_Update (0f7abf4) detectada: thread 'explosion_luz_y_estelas' (19076) panicked at tools\oraculo\tests\t7_m06.rs:711:21: / assertion `left == right` failed: cohete_7_1 paso 181: estelas de la explosión del paso 177
+m18 Burst_Create (0f7abf4) detectada: thread 'burst_create' (6416) panicked at tools\oraculo\tests\t7_m06.rs:1480:25: / assertion `left == right` failed: cohete_7_1 paso 178: estela 0, palabra 4
+m19 Burst_Spawn (0f7abf4) detectada: thread 'burst_spawn' (14716) panicked at tools\oraculo\tests\t7_m06.rs:1419:13: / assertion `left == right` failed: cohete_7_1 paso 178: normal [-12093, -19582, -23322]
+m20 SoundBank_TonePitch (0f7abf4) NO DETECTADA: 
+m21 Sound_DistVolume (0f7abf4) NO DETECTADA: 
+m22 Sound_ToListener (0f7abf4) NO DETECTADA: 
+m23 Sound_CalcVolume (0f7abf4) detectada: thread 'sound_calc_volume' (14140) panicked at tools\oraculo\tests\t7_m06.rs:1621:13: / assertion `left == right` failed: nivel_1_3 paso 1469: voz 2, volumen 0xFF0000, [165, 112, 411]
+m24 Text_AddFading (0f7abf4) detectada: thread 'aviso_de_lo_cogido' (14984) panicked at tools\oraculo\tests\t7_m06.rs:1967:17: / assertion `left == right` failed: apuntar_1_1: cogido en el paso 1, paso 40
+m25 Text_RemoveAt (0f7abf4) detectada: thread 'text_update_textos_de_guion' (26032) panicked at tools\oraculo\tests\t7_m06.rs:2043:9: / assertion `left == right` failed: nivel_3_2 paso 111
+m26 Text_Update (0f7abf4) detectada: thread 'text_update_textos_de_guion' (6360) panicked at tools\oraculo\tests\t7_m06.rs:2043:9: / assertion `left == right` failed: nivel_3_2 paso 11
+m27 Sound_Play (0f7abf4) detectada: thread 'recarga_del_principio' (3668) panicked at tools\oraculo\tests\t7_m06.rs:77:9: / thread 'delayed_sound_update' (7784) panicked at tools\oraculo\tests\t7_m06.rs:1801:13:
+m02 Debris_Update (4420653) detectada: thread 'debris_se_borran' (12932) panicked at tools\oraculo\tests\t7_m06.rs:1753:13: / assertion `left == right` failed: apuntar_1_1 paso 402: restos obj[000C000B]
+m04 Debris_Create (4420653) detectada: thread 'debris_crear' (4276) panicked at tools\oraculo\tests\t7_m06.rs:1085:13: / assertion `left == right` failed: apuntar_level2p_12_1 paso 821: crea con 5 vivos
+m20 SoundBank_TonePitch (4420653) detectada: thread 'sound_bank_tone_pitch' (20616) panicked at tools\oraculo\tests\t7_m06.rs:885:13: / assertion `left == right` failed: apuntar_1_1: banco 0, onda 0
+m21 Sound_DistVolume (4420653) detectada: thread 'sound_dist_volume' (1548) panicked at tools\oraculo\tests\t7_m06.rs:907:13: / assertion `left == right` failed: apuntar_1_1 paso 56: distancia 7050, curva 0
+m22 Sound_ToListener (4420653) detectada: thread 'matriz_de_la_vista' (9644) panicked at tools\oraculo\tests\t7_m06.rs:2178:13:
+m28 PlaySfx0 (4420653) detectada: thread 'play_sfx0' (32312) panicked at tools\oraculo\tests\t7_m06.rs:135:5: / assertion `left == right` failed: los sonidos del mundo recién hecho

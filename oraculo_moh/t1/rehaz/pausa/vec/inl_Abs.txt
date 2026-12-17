@@ -1,0 +1,6 @@
+# inl_Abs src/level/inlines.h:93 static firma: s32 x:s32
+llamada 1 paso=0
+  desde inl_Dist
+  arg x:s32=0
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0

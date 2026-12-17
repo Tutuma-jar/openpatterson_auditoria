@@ -1,0 +1,13 @@
+../../t1r/or\nivel_1_1.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.obj.pos.y: nativo 27590656 port 27459584
+  antes: primera diferencia: paso 1 rand.semilla: nativo 4097506444 port 3692236519
+  antes:   jugador.obj.pos.y: desde el paso 255 (1055 pasos): paso 255 jugador.obj.pos.y: nativo 24707072 port 24576000
+  ahora: primera diferencia: paso 1 jugador.obj.pos.y: nativo 27590656 port 27459584
+  ahora:   jugador.obj.onGround: desde el paso 6 (1 pasos): paso 6 jugador.obj.onGround: nativo 1 port 0
+  ahora:   jugador.obj.pos.y: desde el paso 1 (1060 pasos): paso 1 jugador.obj.pos.y: nativo 27590656 port 27459584
+  ahora:   jugador.obj.vel.y: desde el paso 1 (5 pasos): paso 1 jugador.obj.vel.y: nativo 131072 port 0
+  ahora:   jugador.obj.vel.z: desde el paso 6 (2 pasos): paso 6 jugador.obj.vel.z: nativo 0 port 2293760
+../../t1r/or\nivel_2_1.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.obj.vel.z: nativo 0 port 2097152
+  antes: primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+  ahora: primera diferencia: paso 1 jugador.obj.vel.z: nativo 0 port 2097152
+  ahora:   jugador.obj.vel.z: desde el paso 1 (1 pasos): paso 1 jugador.obj.vel.z: nativo 0 port 2097152
+2 grabaciones frente al nativo: 0 iguales, 2 cambian respecto a su .estado

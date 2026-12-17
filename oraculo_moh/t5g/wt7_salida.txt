@@ -1,0 +1,21 @@
+warning: in the working copy of 'crates/sim/src/mundo.rs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'crates/sim/src/enemigo.rs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'crates/sim/src/enemigo.rs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'crates/sim/src/mundo.rs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'crates/sim/src/mundo.rs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'crates/sim/src/mundo.rs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'crates/sim/src/enemigo.rs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'crates/sim/src/enemigo.rs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'crates/sim/src/enemigo.rs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'crates/sim/src/proyectil.rs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'crates/sim/src/proyectil.rs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'crates/sim/src/enemigo.rs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'crates/sim/src/proyectil.rs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'crates/sim/src/proyectil.rs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'crates/sim/src/proyectil.rs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'crates/sim/src/proyectil.rs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'crates/sim/src/proyectil.rs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'crates/sim/src/proyectil.rs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'crates/sim/src/recogible.rs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'crates/sim/src/enemigo.rs', LF will be replaced by CRLF the next time Git touches it
+FINSH 0

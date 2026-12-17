@@ -1,0 +1,4 @@
+# Enemy_AlertStep src/level/enemy_attach.c:818 firma: v
+llamada 1 paso=1
+  desde Obj_UpdateAll
+  gte rot=6,0,4096,0,4096,0,-4096,0,6 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400

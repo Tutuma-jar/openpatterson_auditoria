@@ -1,0 +1,6 @@
+# inl_PopMatrix src/level/inlines.h:66 static firma: v
+llamada 1 paso=0
+  desde Sound_CalcVolume
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  despues gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g.g_GteSaveTop: 32 -> 0

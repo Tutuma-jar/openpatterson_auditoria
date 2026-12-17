@@ -1,0 +1,32 @@
+# crates/sim/src/proyectil.rs
+# - '        dano: ex.dano,\n        tipo: crate::enemigo::tipo::EXPLOSION,'
+# + '        dano: 0,\n        tipo: crate::enemigo::tipo::EXPLOSION,'
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\tools\oraculo)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\net)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\app)
+    Finished `release` profile [optimized] target(s) in 2m 06s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 1 test
+test enemy_on_damage ... Enemy_OnDamage: 557 llamadas comparadas (4 sin el azar del tono); saltadas {}
+  4_2 llamada 1 (paso 356): azar: port 3350146752, nativo 1314232313; state: port Some(64), nativo Some(16448); health: port Some(524288), nativo Some(0); OBJ_DEAD: port false, nativo true; vars[13]: port Some(100), nativo Some(0)
+  4_2 llamada 9 (paso 558): azar: port 3079059457, nativo 3258111654; state: port Some(32), nativo Some(16416); health: port Some(524288), nativo Some(0); OBJ_DEAD: port false, nativo true; vars[13]: port Some(100), nativo Some(0)
+  5_3 llamada 1 (paso 253): state: port Some(32), nativo Some(16416); health: port Some(393216), nativo Some(0); OBJ_DEAD: port false, nativo true; vars[13]: port Some(100), nativo Some(0)
+  9_2 llamada 35 (paso 1162): azar: port 2050180910, nativo 1662616271; state: port Some(64), nativo Some(16448); health: port Some(786432), nativo Some(0); OBJ_DEAD: port false, nativo true; vars[13]: port Some(100), nativo Some(0)
+
+thread 'enemy_on_damage' (23292) panicked at tools\oraculo\tests\t5_m03.rs:147:9:
+Enemy_OnDamage: 4 llamadas distintas del nativo; la primera: 4_2 llamada 1 (paso 356): azar: port 3350146752, nativo 1314232313; state: port Some(64), nativo Some(16448); health: port Some(524288), nativo Some(0); OBJ_DEAD: port false, nativo true; vars[13]: port Some(100), nativo Some(0)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    enemy_on_damage
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 28 filtered out; finished in 7.62s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

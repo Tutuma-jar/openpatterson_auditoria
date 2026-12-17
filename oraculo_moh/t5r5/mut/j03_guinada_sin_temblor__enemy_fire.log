@@ -1,0 +1,38 @@
+# crates/sim/src/enemigo.rs
+# - '        let g = con_temblor(self.guinada << 16, s, rand);\n        self.desviar((c >> 16) - self.cabeceo, (g >> 16) - self.guinada);'
+# + '        let g = con_temblor(self.guinada << 16, s, rand);\n        self.desviar((c >> 16) - self.cabeceo, ((g >> 16) - self.guinada) * 0);'
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\tools\oraculo)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\net)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\app)
+    Finished `release` profile [optimized] target(s) in 1m 48s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 1 test
+test enemy_fire ... Enemy_Fire: 35042 llamadas comparadas (9 sin el azar del tono); saltadas {"tiro del nativo con algún campo sin cambiar en mem (hueco reciclado con el mismo valor)": 3}
+  1_1 llamada 218 (paso 251): tiro 0: velocidad (del rumbo y la rapidez del nativo): port Vec3Fx { x: Fx(-41514816), y: Fx(1226176), z: Fx(7521920) }, nativo Vec3Fx { x: Fx(-41504512), y: Fx(1226176), z: Fx(7583744) }
+  1_1 llamada 301 (paso 334): tiro 0: velocidad (del rumbo y la rapidez del nativo): port Vec3Fx { x: Fx(-41568800), y: Fx(5543200), z: Fx(7467200) }, nativo Vec3Fx { x: Fx(-41672800), y: Fx(5543200), z: Fx(6895200) }
+  1_1 llamada 383 (paso 416): tiro 0: velocidad (del rumbo y la rapidez del nativo): port Vec3Fx { x: Fx(-40576000), y: Fx(5153152), z: Fx(7293536) }, nativo Vec3Fx { x: Fx(-40129664), y: Fx(5153152), z: Fx(9454208) }
+  1_1 llamada 452 (paso 485): tiro 0: velocidad (del rumbo y la rapidez del nativo): port Vec3Fx { x: Fx(-42161040), y: Fx(2504720), z: Fx(7702800) }, nativo Vec3Fx { x: Fx(-41794240), y: Fx(2504720), z: Fx(9515840) }
+  1_1 llamada 533 (paso 566): tiro 0: velocidad (del rumbo y la rapidez del nativo): port Vec3Fx { x: Fx(-42030528), y: Fx(980608), z: Fx(7677952) }, nativo Vec3Fx { x: Fx(-42187008), y: Fx(980608), z: Fx(6780800) }
+  1_1 llamada 611 (paso 644): tiro 0: velocidad (del rumbo y la rapidez del nativo): port Vec3Fx { x: Fx(-42214912), y: Fx(3033344), z: Fx(7588608) }, nativo Vec3Fx { x: Fx(-41795072), y: Fx(3033344), z: Fx(9645824) }
+  1_1 llamada 692 (paso 725): tiro 0: velocidad (del rumbo y la rapidez del nativo): port Vec3Fx { x: Fx(-38971680), y: Fx(1645600), z: Fx(7124480) }, nativo Vec3Fx { x: Fx(-38632880), y: Fx(1645600), z: Fx(8799120) }
+  1_1 llamada 758 (paso 791): tiro 0: velocidad (del rumbo y la rapidez del nativo): port Vec3Fx { x: Fx(-41063568), y: Fx(509600), z: Fx(7511504) }, nativo Vec3Fx { x: Fx(-41236832), y: Fx(509600), z: Fx(6502496) }
+  1_1 llamada 853 (paso 886): tiro 0: velocidad (del rumbo y la rapidez del nativo): port Vec3Fx { x: Fx(-39149072), y: Fx(912928), z: Fx(7031488) }, nativo Vec3Fx { x: Fx(-39498704), y: Fx(912928), z: Fx(4681184) }
+  1_1 llamada 951 (paso 984): tiro 0: velocidad (del rumbo y la rapidez del nativo): port Vec3Fx { x: Fx(-40512000), y: Fx(5145024), z: Fx(7282032) }, nativo Vec3Fx { x: Fx(-40400592), y: Fx(5145024), z: Fx(7899840) }
+
+thread 'enemy_fire' (20680) panicked at tools\oraculo\tests\t5_m03.rs:147:9:
+Enemy_Fire: 305 llamadas distintas del nativo; la primera: 1_1 llamada 218 (paso 251): tiro 0: velocidad (del rumbo y la rapidez del nativo): port Vec3Fx { x: Fx(-41514816), y: Fx(1226176), z: Fx(7521920) }, nativo Vec3Fx { x: Fx(-41504512), y: Fx(1226176), z: Fx(7583744) }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    enemy_fire
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 28 filtered out; finished in 253.59s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

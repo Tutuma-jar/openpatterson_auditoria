@@ -1,0 +1,27 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz3\crates\sim)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.96s
+     Running unittests src\lib.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_wt\debug\build\sim/dd2833befd722ecc\out\sim-dd2833befd722ecc.exe)
+
+running 4 tests
+test enemigo::pruebas::el_lado_de_la_caja_va_con_la_matriz ... ok
+test enemigo::pruebas::la_velocidad_contra_una_caja_va_con_la_matriz ... ok
+test enemigo::pruebas::la_voz_de_uno_agachado_se_oye_a_su_altura ... ok
+test enemigo::pruebas::en_un_empate_gana_el_mas_nuevo ... FAILED
+
+failures:
+
+---- enemigo::pruebas::en_un_empate_gana_el_mas_nuevo stdout ----
+
+thread 'enemigo::pruebas::en_un_empate_gana_el_mas_nuevo' (33912) panicked at crates\sim\src\enemigo.rs:3792:9:
+assertion `left == right` failed
+  left: Some(0)
+ right: Some(1)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    enemigo::pruebas::en_un_empate_gana_el_mas_nuevo
+
+test result: FAILED. 3 passed; 1 failed; 0 ignored; 0 measured; 128 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p sim --lib`

@@ -1,0 +1,33 @@
+check 63f360a 0
+check 0ecb288 0
+check 1e297a6 0
+check 6810a03 0
+check 40de8c2 0
+e8_el_primero 101 11
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+crates/sim/src/mundo.rs
+e8_sin_sacar 101 11
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+crates/sim/src/mundo.rs
+jitter 101 11
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+crates/sim/src/enemigo.rs
+salud 101 11
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+crates/sim/src/recogible.rs
+dano_sin_is_hit 0 0
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+crates/sim/src/enemigo.rs
+dano_del_causante_0 101 10
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+crates/sim/src/enemigo.rs
+truco_siempre 101 2
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+crates/sim/src/proyectil.rs
+pieza_mas_1 101 22
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+crates/sim/src/proyectil.rs
+culatazo_solo_perro 101 4
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+crates/sim/src/proyectil.rs
+FIN

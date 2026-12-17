@@ -1,0 +1,24 @@
+caja_cuarto FALLA
+caja_giro_al_reves PASA
+muertos_y_olvidar PASA
+crear_prop PASA
+crear_caja PASA
+crear_anim PASA
+crear_solido FALLA
+crear_gira PASA
+crear_arma PASA
+gira_mitad PASA
+gira_var5_mas_1 PASA
+arma_guinada_0 PASA
+anima_sin_disparadores PASA
+anima_sin_mover PASA
+toque_objeto_sin_dano FALLA
+atiende_sin_registro PASA
+atiende_muertos PASA
+tic_mas_lento PASA
+bandera_objeto_otra FALLA
+crear_sin_init NO_APLICA
+menor_o_igual_entero PASA
+colocar_mas_1 FALLA
+arma_fija_sin_disparo PASA
+HECHO

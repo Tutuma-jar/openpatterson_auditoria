@@ -1,0 +1,49 @@
+warning: function `tabla_rsqrt` is never used
+   --> crates\libgte\src\lib.rs:231:10
+    |
+231 | const fn tabla_rsqrt() -> [i32; 192] {
+    |          ^^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: constant `RSQRT` is never used
+   --> crates\libgte\src\lib.rs:252:7
+    |
+252 | const RSQRT: [i32; 192] = tabla_rsqrt();
+    |       ^^^^^
+
+warning: `libgte` (lib) generated 2 warnings
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T1R_2_antes\crates\sim)
+warning: function `ir16` is never used
+  --> crates\sim\src\gte.rs:89:4
+   |
+89 | fn ir16(x: i64) -> i32 {
+   |    ^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `sim` (lib test) generated 1 warning
+    Finished `release` profile [optimized] target(s) in 13.00s
+     Running unittests src\lib.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_antes\release\build\sim/5d8629f83260d802\out\sim-5d8629f83260d802.exe)
+
+running 5 tests
+
+thread 'rand::tests::el_producto_se_desborda_en_32_bits' (33940) panicked at crates\sim\src\rand.rs:70:9:
+assertion `left == right` failed
+  left: 538816
+ right: 14528
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test rand::tests::con_signo_sin_alcance_no_gasta ... ok
+test rand::tests::rangos ... ok
+test rand::tests::como_la_ps1 ... ok
+test armas::pruebas::partida_nueva_con_el_garand_vacio ... ok
+test rand::tests::el_producto_se_desborda_en_32_bits ... FAILED
+
+failures:
+
+failures:
+    rand::tests::el_producto_se_desborda_en_32_bits
+
+test result: FAILED. 4 passed; 1 failed; 0 ignored; 0 measured; 115 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p sim --lib`

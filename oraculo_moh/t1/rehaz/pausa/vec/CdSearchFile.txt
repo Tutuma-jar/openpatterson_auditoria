@@ -1,0 +1,1984 @@
+# CdSearchFile src/main/main_text2.c:763 firma: p out:p path:p
+llamada 1 paso=0
+  desde CdLoadFile
+  arg out:p=x86:0154EFB0
+  arg path:p=x86:0154EF30
+  *out[0..32]=00 00 00 00 00 00 00 00 CC EF 54 01 BC 61 03 80 72 FE 43 00 90 9D 03 80 EC EF 54 01 00 42 4B 00
+  *path[0..32]=5C 4C 45 56 45 4C 2E 42 49 4E 3B 31 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=0,0 h=0
+  vuelve=x86:0154EFB0
+  despues *out[0..32]=6D 00 00 00 10 05 09 00 CC EF 54 01 BC 61 03 80 72 FE 43 00 90 9D 03 80 EC EF 54 01 00 42 4B 00
+  mem g.g_SectorBuf[0]: 0 -> 48
+  mem g.g_SectorBuf[2]: 0 -> 22
+  mem g.g_SectorBuf[9]: 0 -> 22
+  mem g.g_SectorBuf[11]: 0 -> 8
+  mem g.g_SectorBuf[16]: 0 -> 8
+  mem g.g_SectorBuf[18]: 0 -> 99
+  mem g.g_SectorBuf[19]: 0 -> 8
+  mem g.g_SectorBuf[20]: 0 -> 5
+  mem g.g_SectorBuf[21]: 0 -> 1
+  mem g.g_SectorBuf[22]: 0 -> 21
+  mem g.g_SectorBuf[23]: 0 -> 40
+  mem g.g_SectorBuf[24]: 0 -> 36
+  mem g.g_SectorBuf[25]: 0 -> 2
+  mem g.g_SectorBuf[28]: 0 -> 1
+  mem g.g_SectorBuf[31]: 0 -> 1
+  mem g.g_SectorBuf[32]: 0 -> 1
+  mem g.g_SectorBuf[38]: 0 -> 141
+  mem g.g_SectorBuf[39]: 0 -> 85
+  mem g.g_SectorBuf[40]: 0 -> 88
+  mem g.g_SectorBuf[41]: 0 -> 65
+  mem g.g_SectorBuf[48]: 0 -> 48
+  mem g.g_SectorBuf[50]: 0 -> 22
+  mem g.g_SectorBuf[57]: 0 -> 22
+  mem g.g_SectorBuf[59]: 0 -> 8
+  mem g.g_SectorBuf[64]: 0 -> 8
+  mem g.g_SectorBuf[66]: 0 -> 99
+  mem g.g_SectorBuf[67]: 0 -> 8
+  mem g.g_SectorBuf[68]: 0 -> 5
+  mem g.g_SectorBuf[69]: 0 -> 1
+  mem g.g_SectorBuf[70]: 0 -> 21
+  mem g.g_SectorBuf[71]: 0 -> 40
+  mem g.g_SectorBuf[72]: 0 -> 36
+  mem g.g_SectorBuf[73]: 0 -> 2
+  mem g.g_SectorBuf[76]: 0 -> 1
+  mem g.g_SectorBuf[79]: 0 -> 1
+  mem g.g_SectorBuf[80]: 0 -> 1
+  mem g.g_SectorBuf[81]: 0 -> 1
+  mem g.g_SectorBuf[86]: 0 -> 141
+  mem g.g_SectorBuf[87]: 0 -> 85
+  mem g.g_SectorBuf[88]: 0 -> 88
+  mem g.g_SectorBuf[89]: 0 -> 65
+  mem g.g_SectorBuf[96]: 0 -> 52
+  mem g.g_SectorBuf[98]: 0 -> 23
+  mem g.g_SectorBuf[99]: 0 -> 5
+  mem g.g_SectorBuf[104]: 0 -> 5
+  mem g.g_SectorBuf[105]: 0 -> 23
+  mem g.g_SectorBuf[107]: 0 -> 8
+  mem g.g_SectorBuf[112]: 0 -> 8
+  mem g.g_SectorBuf[114]: 0 -> 99
+  mem g.g_SectorBuf[115]: 0 -> 10
+  mem g.g_SectorBuf[116]: 0 -> 4
+  mem g.g_SectorBuf[117]: 0 -> 17
+  mem g.g_SectorBuf[118]: 0 -> 53
+  mem g.g_SectorBuf[119]: 0 -> 12
+  mem g.g_SectorBuf[120]: 0 -> 36
+  mem g.g_SectorBuf[121]: 0 -> 2
+  mem g.g_SectorBuf[124]: 0 -> 1
+  mem g.g_SectorBuf[127]: 0 -> 1
+  mem g.g_SectorBuf[128]: 0 -> 4
+  mem g.g_SectorBuf[129]: 0 -> 68
+  mem g.g_SectorBuf[130]: 0 -> 65
+  mem g.g_SectorBuf[131]: 0 -> 84
+  mem g.g_SectorBuf[132]: 0 -> 65
+  mem g.g_SectorBuf[138]: 0 -> 141
+  mem g.g_SectorBuf[139]: 0 -> 85
+  mem g.g_SectorBuf[140]: 0 -> 88
+  mem g.g_SectorBuf[141]: 0 -> 65
+  mem g.g_SectorBuf[148]: 0 -> 60
+  mem g.g_SectorBuf[150]: 0 -> 51
+  mem g.g_SectorBuf[151]: 0 -> 3
+  mem g.g_SectorBuf[156]: 0 -> 3
+  mem g.g_SectorBuf[157]: 0 -> 51
+  mem g.g_SectorBuf[158]: 0 -> 20
+  mem g.g_SectorBuf[159]: 0 -> 192
+  mem g.g_SectorBuf[160]: 0 -> 3
+  mem g.g_SectorBuf[163]: 0 -> 3
+  mem g.g_SectorBuf[164]: 0 -> 192
+  mem g.g_SectorBuf[165]: 0 -> 20
+  mem g.g_SectorBuf[166]: 0 -> 99
+  mem g.g_SectorBuf[167]: 0 -> 8
+  mem g.g_SectorBuf[168]: 0 -> 4
+  mem g.g_SectorBuf[169]: 0 -> 20
+  mem g.g_SectorBuf[170]: 0 -> 4
+  mem g.g_SectorBuf[171]: 0 -> 48
+  mem g.g_SectorBuf[172]: 0 -> 36
+  mem g.g_SectorBuf[176]: 0 -> 1
+  mem g.g_SectorBuf[179]: 0 -> 1
+  mem g.g_SectorBuf[180]: 0 -> 13
+  mem g.g_SectorBuf[181]: 0 -> 70
+  mem g.g_SectorBuf[182]: 0 -> 65
+  mem g.g_SectorBuf[183]: 0 -> 73
+  mem g.g_SectorBuf[184]: 0 -> 76
+  mem g.g_SectorBuf[185]: 0 -> 85
+  mem g.g_SectorBuf[186]: 0 -> 82
+  mem g.g_SectorBuf[187]: 0 -> 69
+  mem g.g_SectorBuf[188]: 0 -> 46
+  mem g.g_SectorBuf[189]: 0 -> 84
+  mem g.g_SectorBuf[190]: 0 -> 73
+  mem g.g_SectorBuf[191]: 0 -> 77
+  mem g.g_SectorBuf[192]: 0 -> 59
+  mem g.g_SectorBuf[193]: 0 -> 49
+  mem g.g_SectorBuf[198]: 0 -> 13
+  mem g.g_SectorBuf[199]: 0 -> 85
+  mem g.g_SectorBuf[200]: 0 -> 88
+  mem g.g_SectorBuf[201]: 0 -> 65
+  mem g.g_SectorBuf[208]: 0 -> 58
+  mem g.g_SectorBuf[210]: 0 -> 109
+  mem g.g_SectorBuf[217]: 0 -> 109
+  mem g.g_SectorBuf[218]: 0 -> 16
+  mem g.g_SectorBuf[219]: 0 -> 5
+  mem g.g_SectorBuf[220]: 0 -> 9
+  mem g.g_SectorBuf[223]: 0 -> 9
+  mem g.g_SectorBuf[224]: 0 -> 5
+  mem g.g_SectorBuf[225]: 0 -> 16
+  mem g.g_SectorBuf[226]: 0 -> 99
+  mem g.g_SectorBuf[227]: 0 -> 10
+  mem g.g_SectorBuf[228]: 0 -> 3
+  mem g.g_SectorBuf[229]: 0 -> 19
+  mem g.g_SectorBuf[230]: 0 -> 44
+  mem g.g_SectorBuf[231]: 0 -> 6
+  mem g.g_SectorBuf[232]: 0 -> 36
+  mem g.g_SectorBuf[236]: 0 -> 1
+  mem g.g_SectorBuf[239]: 0 -> 1
+  mem g.g_SectorBuf[240]: 0 -> 11
+  mem g.g_SectorBuf[241]: 0 -> 76
+  mem g.g_SectorBuf[242]: 0 -> 69
+  mem g.g_SectorBuf[243]: 0 -> 86
+  mem g.g_SectorBuf[244]: 0 -> 69
+  mem g.g_SectorBuf[245]: 0 -> 76
+  mem g.g_SectorBuf[246]: 0 -> 46
+  mem g.g_SectorBuf[247]: 0 -> 66
+  mem g.g_SectorBuf[248]: 0 -> 73
+  mem g.g_SectorBuf[249]: 0 -> 78
+  mem g.g_SectorBuf[250]: 0 -> 59
+  mem g.g_SectorBuf[251]: 0 -> 49
+  mem g.g_SectorBuf[256]: 0 -> 13
+  mem g.g_SectorBuf[257]: 0 -> 85
+  mem g.g_SectorBuf[258]: 0 -> 88
+  mem g.g_SectorBuf[259]: 0 -> 65
+  mem g.g_SectorBuf[266]: 0 -> 60
+  mem g.g_SectorBuf[268]: 0 -> 142
+  mem g.g_SectorBuf[269]: 0 -> 1
+  mem g.g_SectorBuf[274]: 0 -> 1
+  mem g.g_SectorBuf[275]: 0 -> 142
+  mem g.g_SectorBuf[276]: 0 -> 32
+  mem g.g_SectorBuf[277]: 0 -> 198
+  mem g.g_SectorBuf[278]: 0 -> 7
+  mem g.g_SectorBuf[281]: 0 -> 7
+  mem g.g_SectorBuf[282]: 0 -> 198
+  mem g.g_SectorBuf[283]: 0 -> 32
+  mem g.g_SectorBuf[284]: 0 -> 99
+  mem g.g_SectorBuf[285]: 0 -> 10
+  mem g.g_SectorBuf[286]: 0 -> 3
+  mem g.g_SectorBuf[287]: 0 -> 19
+  mem g.g_SectorBuf[288]: 0 -> 44
+  mem g.g_SectorBuf[289]: 0 -> 6
+  mem g.g_SectorBuf[290]: 0 -> 36
+  mem g.g_SectorBuf[294]: 0 -> 1
+  mem g.g_SectorBuf[297]: 0 -> 1
+  mem g.g_SectorBuf[298]: 0 -> 13
+  mem g.g_SectorBuf[299]: 0 -> 76
+  mem g.g_SectorBuf[300]: 0 -> 69
+  mem g.g_SectorBuf[301]: 0 -> 86
+  mem g.g_SectorBuf[302]: 0 -> 69
+  mem g.g_SectorBuf[303]: 0 -> 76
+  mem g.g_SectorBuf[304]: 0 -> 50
+  mem g.g_SectorBuf[305]: 0 -> 80
+  mem g.g_SectorBuf[306]: 0 -> 46
+  mem g.g_SectorBuf[307]: 0 -> 66
+  mem g.g_SectorBuf[308]: 0 -> 73
+  mem g.g_SectorBuf[309]: 0 -> 78
+  mem g.g_SectorBuf[310]: 0 -> 59
+  mem g.g_SectorBuf[311]: 0 -> 49
+  mem g.g_SectorBuf[316]: 0 -> 13
+  mem g.g_SectorBuf[317]: 0 -> 85
+  mem g.g_SectorBuf[318]: 0 -> 88
+  mem g.g_SectorBuf[319]: 0 -> 65
+  mem g.g_SectorBuf[326]: 0 -> 52
+  mem g.g_SectorBuf[328]: 0 -> 20
+  mem g.g_SectorBuf[329]: 0 -> 34
+  mem g.g_SectorBuf[330]: 0 -> 2
+  mem g.g_SectorBuf[333]: 0 -> 2
+  mem g.g_SectorBuf[334]: 0 -> 34
+  mem g.g_SectorBuf[335]: 0 -> 20
+  mem g.g_SectorBuf[337]: 0 -> 8
+  mem g.g_SectorBuf[342]: 0 -> 8
+  mem g.g_SectorBuf[344]: 0 -> 99
+  mem g.g_SectorBuf[345]: 0 -> 10
+  mem g.g_SectorBuf[346]: 0 -> 4
+  mem g.g_SectorBuf[347]: 0 -> 17
+  mem g.g_SectorBuf[348]: 0 -> 54
+  mem g.g_SectorBuf[349]: 0 -> 40
+  mem g.g_SectorBuf[350]: 0 -> 36
+  mem g.g_SectorBuf[351]: 0 -> 2
+  mem g.g_SectorBuf[354]: 0 -> 1
+  mem g.g_SectorBuf[357]: 0 -> 1
+  mem g.g_SectorBuf[358]: 0 -> 5
+  mem g.g_SectorBuf[359]: 0 -> 77
+  mem g.g_SectorBuf[360]: 0 -> 79
+  mem g.g_SectorBuf[361]: 0 -> 86
+  mem g.g_SectorBuf[362]: 0 -> 73
+  mem g.g_SectorBuf[363]: 0 -> 69
+  mem g.g_SectorBuf[368]: 0 -> 141
+  mem g.g_SectorBuf[369]: 0 -> 85
+  mem g.g_SectorBuf[370]: 0 -> 88
+  mem g.g_SectorBuf[371]: 0 -> 65
+  mem g.g_SectorBuf[378]: 0 -> 60
+  mem g.g_SectorBuf[380]: 0 -> 172
+  mem g.g_SectorBuf[381]: 0 -> 3
+  mem g.g_SectorBuf[386]: 0 -> 3
+  mem g.g_SectorBuf[387]: 0 -> 172
+  mem g.g_SectorBuf[388]: 0 -> 20
+  mem g.g_SectorBuf[389]: 0 -> 192
+  mem g.g_SectorBuf[390]: 0 -> 3
+  mem g.g_SectorBuf[393]: 0 -> 3
+  mem g.g_SectorBuf[394]: 0 -> 192
+  mem g.g_SectorBuf[395]: 0 -> 20
+  mem g.g_SectorBuf[396]: 0 -> 99
+  mem g.g_SectorBuf[397]: 0 -> 8
+  mem g.g_SectorBuf[398]: 0 -> 16
+  mem g.g_SectorBuf[399]: 0 -> 16
+  mem g.g_SectorBuf[400]: 0 -> 9
+  mem g.g_SectorBuf[401]: 0 -> 14
+  mem g.g_SectorBuf[402]: 0 -> 36
+  mem g.g_SectorBuf[406]: 0 -> 1
+  mem g.g_SectorBuf[409]: 0 -> 1
+  mem g.g_SectorBuf[410]: 0 -> 12
+  mem g.g_SectorBuf[411]: 0 -> 82
+  mem g.g_SectorBuf[412]: 0 -> 69
+  mem g.g_SectorBuf[413]: 0 -> 84
+  mem g.g_SectorBuf[414]: 0 -> 85
+  mem g.g_SectorBuf[415]: 0 -> 82
+  mem g.g_SectorBuf[416]: 0 -> 78
+  mem g.g_SectorBuf[417]: 0 -> 46
+  mem g.g_SectorBuf[418]: 0 -> 84
+  mem g.g_SectorBuf[419]: 0 -> 73
+  mem g.g_SectorBuf[420]: 0 -> 77
+  mem g.g_SectorBuf[421]: 0 -> 59
+  mem g.g_SectorBuf[422]: 0 -> 49
+  mem g.g_SectorBuf[428]: 0 -> 13
+  mem g.g_SectorBuf[429]: 0 -> 85
+  mem g.g_SectorBuf[430]: 0 -> 88
+  mem g.g_SectorBuf[431]: 0 -> 65
+  mem g.g_SectorBuf[438]: 0 -> 58
+  mem g.g_SectorBuf[440]: 0 -> 135
+  mem g.g_SectorBuf[441]: 0 -> 2
+  mem g.g_SectorBuf[446]: 0 -> 2
+  mem g.g_SectorBuf[447]: 0 -> 135
+  mem g.g_SectorBuf[448]: 0 -> 168
+  mem g.g_SectorBuf[449]: 0 -> 94
+  mem g.g_SectorBuf[450]: 0 -> 5
+  mem g.g_SectorBuf[453]: 0 -> 5
+  mem g.g_SectorBuf[454]: 0 -> 94
+  mem g.g_SectorBuf[455]: 0 -> 168
+  mem g.g_SectorBuf[456]: 0 -> 99
+  mem g.g_SectorBuf[457]: 0 -> 10
+  mem g.g_SectorBuf[458]: 0 -> 3
+  mem g.g_SectorBuf[459]: 0 -> 19
+  mem g.g_SectorBuf[460]: 0 -> 44
+  mem g.g_SectorBuf[461]: 0 -> 6
+  mem g.g_SectorBuf[462]: 0 -> 36
+  mem g.g_SectorBuf[466]: 0 -> 1
+  mem g.g_SectorBuf[469]: 0 -> 1
+  mem g.g_SectorBuf[470]: 0 -> 11
+  mem g.g_SectorBuf[471]: 0 -> 83
+  mem g.g_SectorBuf[472]: 0 -> 72
+  mem g.g_SectorBuf[473]: 0 -> 69
+  mem g.g_SectorBuf[474]: 0 -> 76
+  mem g.g_SectorBuf[475]: 0 -> 76
+  mem g.g_SectorBuf[476]: 0 -> 46
+  mem g.g_SectorBuf[477]: 0 -> 66
+  mem g.g_SectorBuf[478]: 0 -> 73
+  mem g.g_SectorBuf[479]: 0 -> 78
+  mem g.g_SectorBuf[480]: 0 -> 59
+  mem g.g_SectorBuf[481]: 0 -> 49
+  mem g.g_SectorBuf[486]: 0 -> 13
+  mem g.g_SectorBuf[487]: 0 -> 85
+  mem g.g_SectorBuf[488]: 0 -> 88
+  mem g.g_SectorBuf[489]: 0 -> 65
+  mem g.g_SectorBuf[496]: 0 -> 60
+  mem g.g_SectorBuf[498]: 0 -> 24
+  mem g.g_SectorBuf[505]: 0 -> 24
+  mem g.g_SectorBuf[507]: 0 -> 168
+  mem g.g_SectorBuf[508]: 0 -> 2
+  mem g.g_SectorBuf[511]: 0 -> 2
+  mem g.g_SectorBuf[512]: 0 -> 168
+  mem g.g_SectorBuf[514]: 0 -> 99
+  mem g.g_SectorBuf[515]: 0 -> 10
+  mem g.g_SectorBuf[516]: 0 -> 3
+  mem g.g_SectorBuf[517]: 0 -> 19
+  mem g.g_SectorBuf[518]: 0 -> 59
+  mem g.g_SectorBuf[519]: 0 -> 16
+  mem g.g_SectorBuf[520]: 0 -> 36
+  mem g.g_SectorBuf[524]: 0 -> 1
+  mem g.g_SectorBuf[527]: 0 -> 1
+  mem g.g_SectorBuf[528]: 0 -> 13
+  mem g.g_SectorBuf[529]: 0 -> 83
+  mem g.g_SectorBuf[530]: 0 -> 76
+  mem g.g_SectorBuf[531]: 0 -> 85
+  mem g.g_SectorBuf[532]: 0 -> 83
+  mem ... (160 cambios más)
+llamada 2 paso=0
+  desde CdLoadFile
+  arg out:p=x86:0154EEE4
+  arg path:p=x86:0154EE64
+  *out[0..32]=00 00 00 00 00 00 00 00 B0 EF 54 01 01 00 00 00 01 00 00 00 10 EF 54 01 B0 EF 54 01 EE 3B 4A 00
+  *path[0..32]=5C 44 41 54 41 5C 4D 53 4E 31 5C 4C 56 4C 31 5C 31 5F 31 30 2E 54 41 46 3B 31 00 00 00 00 00 00
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=x86:0154EEE4
+  despues *out[0..32]=B6 07 00 00 30 CD 0C 00 B0 EF 54 01 01 00 00 00 01 00 00 00 10 EF 54 01 B0 EF 54 01 EE 3B 4A 00
+  mem g.g_SectorBuf[0]: 0 -> 48
+  mem g.g_SectorBuf[2]: 0 -> 141
+  mem g.g_SectorBuf[3]: 0 -> 6
+  mem g.g_SectorBuf[8]: 0 -> 6
+  mem g.g_SectorBuf[9]: 0 -> 141
+  mem g.g_SectorBuf[11]: 0 -> 8
+  mem g.g_SectorBuf[16]: 0 -> 8
+  mem g.g_SectorBuf[18]: 0 -> 99
+  mem g.g_SectorBuf[19]: 0 -> 10
+  mem g.g_SectorBuf[20]: 0 -> 4
+  mem g.g_SectorBuf[21]: 0 -> 17
+  mem g.g_SectorBuf[22]: 0 -> 53
+  mem g.g_SectorBuf[23]: 0 -> 12
+  mem g.g_SectorBuf[24]: 0 -> 36
+  mem g.g_SectorBuf[25]: 0 -> 2
+  mem g.g_SectorBuf[28]: 0 -> 1
+  mem g.g_SectorBuf[31]: 0 -> 1
+  mem g.g_SectorBuf[32]: 0 -> 1
+  mem g.g_SectorBuf[38]: 0 -> 141
+  mem g.g_SectorBuf[39]: 0 -> 85
+  mem g.g_SectorBuf[40]: 0 -> 88
+  mem g.g_SectorBuf[41]: 0 -> 65
+  mem g.g_SectorBuf[48]: 0 -> 48
+  mem g.g_SectorBuf[50]: 0 -> 140
+  mem g.g_SectorBuf[51]: 0 -> 6
+  mem g.g_SectorBuf[56]: 0 -> 6
+  mem g.g_SectorBuf[57]: 0 -> 140
+  mem g.g_SectorBuf[59]: 0 -> 8
+  mem g.g_SectorBuf[64]: 0 -> 8
+  mem g.g_SectorBuf[66]: 0 -> 99
+  mem g.g_SectorBuf[67]: 0 -> 10
+  mem g.g_SectorBuf[68]: 0 -> 4
+  mem g.g_SectorBuf[69]: 0 -> 17
+  mem g.g_SectorBuf[70]: 0 -> 53
+  mem g.g_SectorBuf[71]: 0 -> 12
+  mem g.g_SectorBuf[72]: 0 -> 36
+  mem g.g_SectorBuf[73]: 0 -> 2
+  mem g.g_SectorBuf[76]: 0 -> 1
+  mem g.g_SectorBuf[79]: 0 -> 1
+  mem g.g_SectorBuf[80]: 0 -> 1
+  mem g.g_SectorBuf[81]: 0 -> 1
+  mem g.g_SectorBuf[86]: 0 -> 141
+  mem g.g_SectorBuf[87]: 0 -> 85
+  mem g.g_SectorBuf[88]: 0 -> 88
+  mem g.g_SectorBuf[89]: 0 -> 65
+  mem g.g_SectorBuf[96]: 0 -> 56
+  mem g.g_SectorBuf[98]: 0 -> 142
+  mem g.g_SectorBuf[99]: 0 -> 6
+  mem g.g_SectorBuf[104]: 0 -> 6
+  mem g.g_SectorBuf[105]: 0 -> 142
+  mem g.g_SectorBuf[106]: 0 -> 92
+  mem g.g_SectorBuf[107]: 0 -> 62
+  mem g.g_SectorBuf[108]: 0 -> 9
+  mem g.g_SectorBuf[111]: 0 -> 9
+  mem g.g_SectorBuf[112]: 0 -> 62
+  mem g.g_SectorBuf[113]: 0 -> 92
+  mem g.g_SectorBuf[114]: 0 -> 99
+  mem g.g_SectorBuf[115]: 0 -> 10
+  mem g.g_SectorBuf[116]: 0 -> 3
+  mem g.g_SectorBuf[117]: 0 -> 20
+  mem g.g_SectorBuf[118]: 0 -> 14
+  mem g.g_SectorBuf[119]: 0 -> 28
+  mem g.g_SectorBuf[120]: 0 -> 36
+  mem g.g_SectorBuf[124]: 0 -> 1
+  mem g.g_SectorBuf[127]: 0 -> 1
+  mem g.g_SectorBuf[128]: 0 -> 9
+  mem g.g_SectorBuf[129]: 0 -> 49
+  mem g.g_SectorBuf[130]: 0 -> 95
+  mem g.g_SectorBuf[131]: 0 -> 49
+  mem g.g_SectorBuf[132]: 0 -> 46
+  mem g.g_SectorBuf[133]: 0 -> 66
+  mem g.g_SectorBuf[134]: 0 -> 83
+  mem g.g_SectorBuf[135]: 0 -> 68
+  mem g.g_SectorBuf[136]: 0 -> 59
+  mem g.g_SectorBuf[137]: 0 -> 49
+  mem g.g_SectorBuf[142]: 0 -> 13
+  mem g.g_SectorBuf[143]: 0 -> 85
+  mem g.g_SectorBuf[144]: 0 -> 88
+  mem g.g_SectorBuf[145]: 0 -> 65
+  mem g.g_SectorBuf[152]: 0 -> 58
+  mem g.g_SectorBuf[154]: 0 -> 182
+  mem g.g_SectorBuf[155]: 0 -> 7
+  mem g.g_SectorBuf[160]: 0 -> 7
+  mem g.g_SectorBuf[161]: 0 -> 182
+  mem g.g_SectorBuf[162]: 0 -> 48
+  mem g.g_SectorBuf[163]: 0 -> 205
+  mem g.g_SectorBuf[164]: 0 -> 12
+  mem g.g_SectorBuf[167]: 0 -> 12
+  mem g.g_SectorBuf[168]: 0 -> 205
+  mem g.g_SectorBuf[169]: 0 -> 48
+  mem g.g_SectorBuf[170]: 0 -> 99
+  mem g.g_SectorBuf[171]: 0 -> 10
+  mem g.g_SectorBuf[172]: 0 -> 3
+  mem g.g_SectorBuf[173]: 0 -> 20
+  mem g.g_SectorBuf[174]: 0 -> 14
+  mem g.g_SectorBuf[175]: 0 -> 24
+  mem g.g_SectorBuf[176]: 0 -> 36
+  mem g.g_SectorBuf[180]: 0 -> 1
+  mem g.g_SectorBuf[183]: 0 -> 1
+  mem g.g_SectorBuf[184]: 0 -> 10
+  mem g.g_SectorBuf[185]: 0 -> 49
+  mem g.g_SectorBuf[186]: 0 -> 95
+  mem g.g_SectorBuf[187]: 0 -> 49
+  mem g.g_SectorBuf[188]: 0 -> 48
+  mem g.g_SectorBuf[189]: 0 -> 46
+  mem g.g_SectorBuf[190]: 0 -> 84
+  mem g.g_SectorBuf[191]: 0 -> 65
+  mem g.g_SectorBuf[192]: 0 -> 70
+  mem g.g_SectorBuf[193]: 0 -> 59
+  mem g.g_SectorBuf[194]: 0 -> 49
+  mem g.g_SectorBuf[200]: 0 -> 13
+  mem g.g_SectorBuf[201]: 0 -> 85
+  mem g.g_SectorBuf[202]: 0 -> 88
+  mem g.g_SectorBuf[203]: 0 -> 65
+  mem g.g_SectorBuf[210]: 0 -> 58
+  mem g.g_SectorBuf[212]: 0 -> 80
+  mem g.g_SectorBuf[213]: 0 -> 9
+  mem g.g_SectorBuf[218]: 0 -> 9
+  mem g.g_SectorBuf[219]: 0 -> 80
+  mem g.g_SectorBuf[220]: 0 -> 240
+  mem g.g_SectorBuf[221]: 0 -> 199
+  mem g.g_SectorBuf[222]: 0 -> 12
+  mem g.g_SectorBuf[225]: 0 -> 12
+  mem g.g_SectorBuf[226]: 0 -> 199
+  mem g.g_SectorBuf[227]: 0 -> 240
+  mem g.g_SectorBuf[228]: 0 -> 99
+  mem g.g_SectorBuf[229]: 0 -> 10
+  mem g.g_SectorBuf[230]: 0 -> 3
+  mem g.g_SectorBuf[231]: 0 -> 20
+  mem g.g_SectorBuf[232]: 0 -> 14
+  mem g.g_SectorBuf[233]: 0 -> 30
+  mem g.g_SectorBuf[234]: 0 -> 36
+  mem g.g_SectorBuf[238]: 0 -> 1
+  mem g.g_SectorBuf[241]: 0 -> 1
+  mem g.g_SectorBuf[242]: 0 -> 10
+  mem g.g_SectorBuf[243]: 0 -> 49
+  mem g.g_SectorBuf[244]: 0 -> 95
+  mem g.g_SectorBuf[245]: 0 -> 49
+  mem g.g_SectorBuf[246]: 0 -> 49
+  mem g.g_SectorBuf[247]: 0 -> 46
+  mem g.g_SectorBuf[248]: 0 -> 84
+  mem g.g_SectorBuf[249]: 0 -> 65
+  mem g.g_SectorBuf[250]: 0 -> 70
+  mem g.g_SectorBuf[251]: 0 -> 59
+  mem g.g_SectorBuf[252]: 0 -> 49
+  mem g.g_SectorBuf[258]: 0 -> 13
+  mem g.g_SectorBuf[259]: 0 -> 85
+  mem g.g_SectorBuf[260]: 0 -> 88
+  mem g.g_SectorBuf[261]: 0 -> 65
+  mem g.g_SectorBuf[268]: 0 -> 56
+  mem g.g_SectorBuf[270]: 0 -> 233
+  mem g.g_SectorBuf[271]: 0 -> 10
+  mem g.g_SectorBuf[276]: 0 -> 10
+  mem g.g_SectorBuf[277]: 0 -> 233
+  mem g.g_SectorBuf[278]: 0 -> 192
+  mem g.g_SectorBuf[279]: 0 -> 36
+  mem g.g_SectorBuf[280]: 0 -> 49
+  mem g.g_SectorBuf[283]: 0 -> 49
+  mem g.g_SectorBuf[284]: 0 -> 36
+  mem g.g_SectorBuf[285]: 0 -> 192
+  mem g.g_SectorBuf[286]: 0 -> 99
+  mem g.g_SectorBuf[287]: 0 -> 9
+  mem g.g_SectorBuf[288]: 0 -> 12
+  mem g.g_SectorBuf[289]: 0 -> 19
+  mem g.g_SectorBuf[290]: 0 -> 12
+  mem g.g_SectorBuf[291]: 0 -> 42
+  mem g.g_SectorBuf[292]: 0 -> 36
+  mem g.g_SectorBuf[296]: 0 -> 1
+  mem g.g_SectorBuf[299]: 0 -> 1
+  mem g.g_SectorBuf[300]: 0 -> 9
+  mem g.g_SectorBuf[301]: 0 -> 77
+  mem g.g_SectorBuf[302]: 0 -> 49
+  mem g.g_SectorBuf[303]: 0 -> 95
+  mem g.g_SectorBuf[304]: 0 -> 49
+  mem g.g_SectorBuf[305]: 0 -> 46
+  mem g.g_SectorBuf[306]: 0 -> 86
+  mem g.g_SectorBuf[307]: 0 -> 66
+  mem g.g_SectorBuf[308]: 0 -> 59
+  mem g.g_SectorBuf[309]: 0 -> 49
+  mem g.g_SectorBuf[314]: 0 -> 13
+  mem g.g_SectorBuf[315]: 0 -> 85
+  mem g.g_SectorBuf[316]: 0 -> 88
+  mem g.g_SectorBuf[317]: 0 -> 65
+  mem g.g_SectorBuf[324]: 0 -> 58
+  mem g.g_SectorBuf[326]: 0 -> 14
+  mem g.g_SectorBuf[327]: 0 -> 17
+  mem g.g_SectorBuf[332]: 0 -> 17
+  mem g.g_SectorBuf[333]: 0 -> 14
+  mem g.g_SectorBuf[334]: 0 -> 192
+  mem g.g_SectorBuf[335]: 0 -> 36
+  mem g.g_SectorBuf[336]: 0 -> 49
+  mem g.g_SectorBuf[339]: 0 -> 49
+  mem g.g_SectorBuf[340]: 0 -> 36
+  mem g.g_SectorBuf[341]: 0 -> 192
+  mem g.g_SectorBuf[342]: 0 -> 99
+  mem g.g_SectorBuf[343]: 0 -> 9
+  mem g.g_SectorBuf[344]: 0 -> 12
+  mem g.g_SectorBuf[345]: 0 -> 19
+  mem g.g_SectorBuf[346]: 0 -> 13
+  mem g.g_SectorBuf[347]: 0 -> 36
+  mem g.g_SectorBuf[348]: 0 -> 36
+  mem g.g_SectorBuf[352]: 0 -> 1
+  mem g.g_SectorBuf[355]: 0 -> 1
+  mem g.g_SectorBuf[356]: 0 -> 10
+  mem g.g_SectorBuf[357]: 0 -> 77
+  mem g.g_SectorBuf[358]: 0 -> 49
+  mem g.g_SectorBuf[359]: 0 -> 95
+  mem g.g_SectorBuf[360]: 0 -> 49
+  mem g.g_SectorBuf[361]: 0 -> 65
+  mem g.g_SectorBuf[362]: 0 -> 46
+  mem g.g_SectorBuf[363]: 0 -> 86
+  mem g.g_SectorBuf[364]: 0 -> 66
+  mem g.g_SectorBuf[365]: 0 -> 59
+  mem g.g_SectorBuf[366]: 0 -> 49
+  mem g.g_SectorBuf[372]: 0 -> 13
+  mem g.g_SectorBuf[373]: 0 -> 85
+  mem g.g_SectorBuf[374]: 0 -> 88
+  mem g.g_SectorBuf[375]: 0 -> 65
+  mem g.g_SectorBuf[382]: 0 -> 52
+  mem g.g_SectorBuf[384]: 0 -> 51
+  mem g.g_SectorBuf[385]: 0 -> 23
+  mem g.g_SectorBuf[390]: 0 -> 23
+  mem g.g_SectorBuf[391]: 0 -> 51
+  mem g.g_SectorBuf[393]: 0 -> 8
+  mem g.g_SectorBuf[398]: 0 -> 8
+  mem g.g_SectorBuf[400]: 0 -> 99
+  mem g.g_SectorBuf[401]: 0 -> 10
+  mem g.g_SectorBuf[402]: 0 -> 4
+  mem g.g_SectorBuf[403]: 0 -> 17
+  mem g.g_SectorBuf[404]: 0 -> 53
+  mem g.g_SectorBuf[405]: 0 -> 16
+  mem g.g_SectorBuf[406]: 0 -> 36
+  mem g.g_SectorBuf[407]: 0 -> 2
+  mem g.g_SectorBuf[410]: 0 -> 1
+  mem g.g_SectorBuf[413]: 0 -> 1
+  mem g.g_SectorBuf[414]: 0 -> 4
+  mem g.g_SectorBuf[415]: 0 -> 84
+  mem g.g_SectorBuf[416]: 0 -> 83
+  mem g.g_SectorBuf[417]: 0 -> 80
+  mem g.g_SectorBuf[418]: 0 -> 48
+  mem g.g_SectorBuf[424]: 0 -> 141
+  mem g.g_SectorBuf[425]: 0 -> 85
+  mem g.g_SectorBuf[426]: 0 -> 88
+  mem g.g_SectorBuf[427]: 0 -> 65
+  mem g_DirNames+0x10 (ram:80038E48): 0 -> 1096040772
+  mem g_DirNames+0x20 (ram:80038E58): 0 -> 827216717
+  mem g_DirNames+0x30 (ram:80038E68): 0 -> 827086412
+  mem g_DirNames+0x40 (ram:80038E78): 0 -> 808542001
+  mem g_DirNames+0x44 (ram:80038E7C): 0 -> 1178686510
+  mem g_DirNames+0x48 (ram:80038E80): 0 -> 12603
+  mem g_DirLocs+0x8 (ram:80039640): 0 -> 1303
+  mem g_DirLocs+0xC (ram:80039644): 0 -> 1
+  mem g_DirLocs+0x10 (ram:80039648): 0 -> 1676
+  mem g_DirLocs+0x14 (ram:8003964C): 0 -> 1
+  mem g_DirLocs+0x18 (ram:80039650): 0 -> 1677
+  mem g_DirLocs+0x1C (ram:80039654): 0 -> 1
+  mem g_DirLocs+0x20 (ram:80039658): 0 -> 1974
+  mem g_DirLocs+0x24 (ram:8003965C): 0 -> 838960
+  mem g_DirVals+0x8 (ram:80039A40): 0 -> 1096040772
+  mem g_DirVals+0xC (ram:80039A44): 0 -> 1923257489
+  mem g_DirVals+0x10 (ram:80039A48): 0 -> 2750343901
+  mem g_DirNameNext (ram:80039D34): 2147716680 -> 2147716744
+  mem g_DirLocNext (ram:80039D3C): 2147718720 -> 2147718752
+  mem g_DirValNext (ram:80039D40): 2147719740 -> 2147719756
+llamada 3 paso=0
+  desde CdLoadFileBestFit
+  arg out:p=x86:0154EEE0
+  arg path:p=x86:0154EE58
+  *out[0..32]=00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 B0 EF 54 01 9C EF 54 01 01 00 00 00 10 EF 54 01
+  *path[0..32]=5C 44 41 54 41 5C 4D 53 4E 31 5C 4C 56 4C 31 5C 31 5F 31 2E 42 53 44 3B 31 00 00 00 00 00 00 00
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=x86:0154EEE0
+  despues *out[0..32]=8E 06 00 00 5C 3E 09 00 00 00 00 00 00 00 00 00 B0 EF 54 01 9C EF 54 01 01 00 00 00 10 EF 54 01
+  mem g.g_SectorBuf[0]: 53 -> 48
+  mem g.g_SectorBuf[2]: 15 -> 141
+  mem g.g_SectorBuf[3]: 246 -> 6
+  mem g.g_SectorBuf[4]: 218 -> 0
+  mem g.g_SectorBuf[5]: 225 -> 0
+  mem g.g_SectorBuf[6]: 224 -> 0
+  mem g.g_SectorBuf[7]: 85 -> 0
+  mem g.g_SectorBuf[8]: 94 -> 6
+  mem g.g_SectorBuf[9]: 31 -> 141
+  mem g.g_SectorBuf[10]: 22 -> 0
+  mem g.g_SectorBuf[11]: 175 -> 8
+  mem g.g_SectorBuf[12]: 29 -> 0
+  mem g.g_SectorBuf[13]: 174 -> 0
+  mem g.g_SectorBuf[14]: 64 -> 0
+  mem g.g_SectorBuf[15]: 30 -> 0
+  mem g.g_SectorBuf[16]: 53 -> 8
+  mem g.g_SectorBuf[18]: 252 -> 99
+  mem g.g_SectorBuf[19]: 246 -> 10
+  mem g.g_SectorBuf[20]: 78 -> 4
+  mem g.g_SectorBuf[21]: 161 -> 17
+  mem g.g_SectorBuf[22]: 222 -> 53
+  mem g.g_SectorBuf[23]: 3 -> 12
+  mem g.g_SectorBuf[24]: 65 -> 36
+  mem g.g_SectorBuf[25]: 31 -> 2
+  mem g.g_SectorBuf[26]: 64 -> 0
+  mem g.g_SectorBuf[27]: 33 -> 0
+  mem g.g_SectorBuf[28]: 226 -> 1
+  mem g.g_SectorBuf[29]: 177 -> 0
+  mem g.g_SectorBuf[30]: 192 -> 0
+  mem g.g_SectorBuf[31]: 20 -> 1
+  mem g.g_SectorBuf[32]: 21 -> 1
+  mem g.g_SectorBuf[34]: 35 -> 0
+  mem g.g_SectorBuf[35]: 221 -> 0
+  mem g.g_SectorBuf[36]: 237 -> 0
+  mem g.g_SectorBuf[37]: 48 -> 0
+  mem g.g_SectorBuf[38]: 49 -> 141
+  mem g.g_SectorBuf[39]: 164 -> 85
+  mem g.g_SectorBuf[40]: 10 -> 88
+  mem g.g_SectorBuf[41]: 83 -> 65
+  mem g.g_SectorBuf[42]: 19 -> 0
+  mem g.g_SectorBuf[43]: 224 -> 0
+  mem g.g_SectorBuf[44]: 33 -> 0
+  mem g.g_SectorBuf[45]: 16 -> 0
+  mem g.g_SectorBuf[46]: 158 -> 0
+  mem g.g_SectorBuf[47]: 29 -> 0
+  mem g.g_SectorBuf[48]: 53 -> 48
+  mem g.g_SectorBuf[50]: 241 -> 140
+  mem g.g_SectorBuf[51]: 30 -> 6
+  mem g.g_SectorBuf[52]: 160 -> 0
+  mem g.g_SectorBuf[53]: 17 -> 0
+  mem g.g_SectorBuf[54]: 208 -> 0
+  mem g.g_SectorBuf[55]: 14 -> 0
+  mem g.g_SectorBuf[56]: 51 -> 6
+  mem g.g_SectorBuf[57]: 11 -> 140
+  mem g.g_SectorBuf[58]: 18 -> 0
+  mem g.g_SectorBuf[59]: 209 -> 8
+  mem g.g_SectorBuf[60]: 18 -> 0
+  mem g.g_SectorBuf[62]: 18 -> 0
+  mem g.g_SectorBuf[63]: 2 -> 0
+  mem g.g_SectorBuf[64]: 53 -> 8
+  mem g.g_SectorBuf[66]: 47 -> 99
+  mem g.g_SectorBuf[67]: 49 -> 10
+  mem g.g_SectorBuf[68]: 16 -> 4
+  mem g.g_SectorBuf[69]: 30 -> 17
+  mem g.g_SectorBuf[70]: 12 -> 53
+  mem g.g_SectorBuf[71]: 228 -> 12
+  mem g.g_SectorBuf[72]: 189 -> 36
+  mem g.g_SectorBuf[73]: 35 -> 2
+  mem g.g_SectorBuf[74]: 208 -> 0
+  mem g.g_SectorBuf[75]: 48 -> 0
+  mem g.g_SectorBuf[76]: 224 -> 1
+  mem g.g_SectorBuf[77]: 78 -> 0
+  mem g.g_SectorBuf[78]: 3 -> 0
+  mem g.g_SectorBuf[79]: 28 -> 1
+  mem g.g_SectorBuf[80]: 21 -> 1
+  mem g.g_SectorBuf[81]: 0 -> 1
+  mem g.g_SectorBuf[82]: 17 -> 0
+  mem g.g_SectorBuf[83]: 223 -> 0
+  mem g.g_SectorBuf[84]: 66 -> 0
+  mem g.g_SectorBuf[85]: 226 -> 0
+  mem g.g_SectorBuf[86]: 30 -> 141
+  mem g.g_SectorBuf[87]: 16 -> 85
+  mem g.g_SectorBuf[88]: 239 -> 88
+  mem g.g_SectorBuf[89]: 237 -> 65
+  mem g.g_SectorBuf[90]: 31 -> 0
+  mem g.g_SectorBuf[91]: 3 -> 0
+  mem g.g_SectorBuf[92]: 226 -> 0
+  mem g.g_SectorBuf[93]: 255 -> 0
+  mem g.g_SectorBuf[94]: 48 -> 0
+  mem g.g_SectorBuf[95]: 36 -> 0
+  mem g.g_SectorBuf[96]: 54 -> 56
+  mem g.g_SectorBuf[98]: 44 -> 142
+  mem g.g_SectorBuf[99]: 81 -> 6
+  mem g.g_SectorBuf[100]: 15 -> 0
+  mem g.g_SectorBuf[101]: 255 -> 0
+  mem g.g_SectorBuf[102]: 243 -> 0
+  mem g.g_SectorBuf[103]: 7 -> 0
+  mem g.g_SectorBuf[104]: 82 -> 6
+  mem g.g_SectorBuf[105]: 32 -> 142
+  mem g.g_SectorBuf[106]: 111 -> 92
+  mem g.g_SectorBuf[107]: 224 -> 62
+  mem g.g_SectorBuf[108]: 254 -> 9
+  mem g.g_SectorBuf[109]: 211 -> 0
+  mem g.g_SectorBuf[110]: 222 -> 0
+  mem g.g_SectorBuf[111]: 2 -> 9
+  mem g.g_SectorBuf[112]: 54 -> 62
+  mem g.g_SectorBuf[113]: 0 -> 92
+  mem g.g_SectorBuf[114]: 241 -> 99
+  mem g.g_SectorBuf[115]: 254 -> 10
+  mem g.g_SectorBuf[116]: 32 -> 3
+  mem g.g_SectorBuf[117]: 64 -> 20
+  mem g.g_SectorBuf[118]: 254 -> 14
+  mem g.g_SectorBuf[119]: 235 -> 28
+  mem g.g_SectorBuf[120]: 55 -> 36
+  mem g.g_SectorBuf[121]: 228 -> 0
+  mem g.g_SectorBuf[122]: 36 -> 0
+  mem g.g_SectorBuf[123]: 49 -> 0
+  mem g.g_SectorBuf[124]: 67 -> 1
+  mem g.g_SectorBuf[125]: 31 -> 0
+  mem g.g_SectorBuf[126]: 243 -> 0
+  mem g.g_SectorBuf[127]: 223 -> 1
+  mem g.g_SectorBuf[128]: 53 -> 9
+  mem g.g_SectorBuf[129]: 0 -> 49
+  mem g.g_SectorBuf[130]: 33 -> 95
+  mem g.g_SectorBuf[131]: 238 -> 49
+  mem g.g_SectorBuf[132]: 1 -> 46
+  mem g.g_SectorBuf[133]: 239 -> 66
+  mem g.g_SectorBuf[134]: 63 -> 83
+  mem g.g_SectorBuf[135]: 226 -> 68
+  mem g.g_SectorBuf[136]: 253 -> 59
+  mem g.g_SectorBuf[137]: 17 -> 49
+  mem g.g_SectorBuf[138]: 225 -> 0
+  mem g.g_SectorBuf[139]: 3 -> 0
+  mem g.g_SectorBuf[140]: 31 -> 0
+  mem g.g_SectorBuf[141]: 49 -> 0
+  mem g.g_SectorBuf[142]: 2 -> 13
+  mem g.g_SectorBuf[143]: 3 -> 85
+  mem g.g_SectorBuf[144]: 54 -> 88
+  mem g.g_SectorBuf[145]: 0 -> 65
+  mem g.g_SectorBuf[146]: 226 -> 0
+  mem g.g_SectorBuf[147]: 36 -> 0
+  mem g.g_SectorBuf[148]: 192 -> 0
+  mem g.g_SectorBuf[149]: 95 -> 0
+  mem g.g_SectorBuf[150]: 254 -> 0
+  mem g.g_SectorBuf[151]: 27 -> 0
+  mem g.g_SectorBuf[152]: 4 -> 58
+  mem g.g_SectorBuf[153]: 222 -> 0
+  mem g.g_SectorBuf[154]: 13 -> 182
+  mem g.g_SectorBuf[155]: 192 -> 7
+  mem g.g_SectorBuf[156]: 17 -> 0
+  mem g.g_SectorBuf[157]: 242 -> 0
+  mem g.g_SectorBuf[158]: 91 -> 0
+  mem g.g_SectorBuf[159]: 100 -> 0
+  mem g.g_SectorBuf[160]: 54 -> 7
+  mem g.g_SectorBuf[161]: 0 -> 182
+  mem g.g_SectorBuf[162]: 78 -> 48
+  mem g.g_SectorBuf[163]: 64 -> 205
+  mem g.g_SectorBuf[164]: 18 -> 12
+  mem g.g_SectorBuf[165]: 34 -> 0
+  mem g.g_SectorBuf[166]: 17 -> 0
+  mem g.g_SectorBuf[167]: 228 -> 12
+  mem g.g_SectorBuf[168]: 210 -> 205
+  mem g.g_SectorBuf[169]: 18 -> 48
+  mem g.g_SectorBuf[170]: 15 -> 99
+  mem g.g_SectorBuf[171]: 26 -> 10
+  mem g.g_SectorBuf[172]: 11 -> 3
+  mem g.g_SectorBuf[173]: 236 -> 20
+  mem g.g_SectorBuf[174]: 33 -> 14
+  mem g.g_SectorBuf[175]: 191 -> 24
+  mem g.g_SectorBuf[176]: 38 -> 36
+  mem g.g_SectorBuf[178]: 50 -> 0
+  mem g.g_SectorBuf[179]: 207 -> 0
+  mem g.g_SectorBuf[180]: 16 -> 1
+  mem g.g_SectorBuf[181]: 229 -> 0
+  mem g.g_SectorBuf[182]: 77 -> 0
+  mem g.g_SectorBuf[183]: 6 -> 1
+  mem g.g_SectorBuf[184]: 204 -> 10
+  mem g.g_SectorBuf[185]: 14 -> 49
+  mem g.g_SectorBuf[186]: 92 -> 95
+  mem g.g_SectorBuf[187]: 20 -> 49
+  mem g.g_SectorBuf[188]: 187 -> 48
+  mem g.g_SectorBuf[189]: 244 -> 46
+  mem g.g_SectorBuf[190]: 211 -> 84
+  mem g.g_SectorBuf[191]: 21 -> 65
+  mem g.g_SectorBuf[192]: 22 -> 70
+  mem g.g_SectorBuf[193]: 0 -> 59
+  mem g.g_SectorBuf[194]: 243 -> 49
+  mem g.g_SectorBuf[195]: 27 -> 0
+  mem g.g_SectorBuf[196]: 67 -> 0
+  mem g.g_SectorBuf[197]: 252 -> 0
+  mem g.g_SectorBuf[198]: 32 -> 0
+  mem g.g_SectorBuf[200]: 49 -> 13
+  mem g.g_SectorBuf[201]: 244 -> 85
+  mem g.g_SectorBuf[202]: 192 -> 88
+  mem g.g_SectorBuf[203]: 32 -> 65
+  mem g.g_SectorBuf[204]: 68 -> 0
+  mem g.g_SectorBuf[205]: 224 -> 0
+  mem g.g_SectorBuf[206]: 11 -> 0
+  mem g.g_SectorBuf[207]: 238 -> 0
+  mem g.g_SectorBuf[208]: 54 -> 0
+  mem g.g_SectorBuf[210]: 236 -> 58
+  mem g.g_SectorBuf[211]: 177 -> 0
+  mem g.g_SectorBuf[212]: 208 -> 80
+  mem g.g_SectorBuf[213]: 225 -> 9
+  mem g.g_SectorBuf[214]: 209 -> 0
+  mem g.g_SectorBuf[215]: 48 -> 0
+  mem g.g_SectorBuf[216]: 2 -> 0
+  mem g.g_SectorBuf[217]: 28 -> 0
+  mem g.g_SectorBuf[218]: 31 -> 9
+  mem g.g_SectorBuf[219]: 254 -> 80
+  mem g.g_SectorBuf[220]: 238 -> 240
+  mem g.g_SectorBuf[221]: 19 -> 199
+  mem g.g_SectorBuf[222]: 243 -> 12
+  mem g.g_SectorBuf[223]: 68 -> 0
+  mem g.g_SectorBuf[224]: 54 -> 0
+  mem g.g_SectorBuf[225]: 0 -> 12
+  mem g.g_SectorBuf[226]: 3 -> 199
+  mem g.g_SectorBuf[227]: 62 -> 240
+  mem g.g_SectorBuf[228]: 31 -> 99
+  mem g.g_SectorBuf[229]: 14 -> 10
+  mem g.g_SectorBuf[230]: 208 -> 3
+  mem g.g_SectorBuf[231]: 45 -> 20
+  mem g.g_SectorBuf[232]: 242 -> 14
+  mem g.g_SectorBuf[233]: 15 -> 30
+  mem g.g_SectorBuf[234]: 210 -> 36
+  mem g.g_SectorBuf[235]: 252 -> 0
+  mem g.g_SectorBuf[236]: 244 -> 0
+  mem g.g_SectorBuf[237]: 219 -> 0
+  mem g.g_SectorBuf[238]: 31 -> 1
+  mem g.g_SectorBuf[239]: 254 -> 0
+  mem g.g_SectorBuf[240]: 55 -> 0
+  mem g.g_SectorBuf[241]: 0 -> 1
+  mem g.g_SectorBuf[242]: 243 -> 10
+  mem g.g_SectorBuf[243]: 225 -> 49
+  mem g.g_SectorBuf[244]: 224 -> 95
+  mem g.g_SectorBuf[245]: 23 -> 49
+  mem g.g_SectorBuf[246]: 66 -> 49
+  mem g.g_SectorBuf[247]: 17 -> 46
+  mem g.g_SectorBuf[248]: 17 -> 84
+  mem g.g_SectorBuf[249]: 21 -> 65
+  mem g.g_SectorBuf[250]: 243 -> 70
+  mem g.g_SectorBuf[251]: 188 -> 59
+  mem g.g_SectorBuf[252]: 77 -> 49
+  mem g.g_SectorBuf[253]: 241 -> 0
+  mem g.g_SectorBuf[254]: 251 -> 0
+  mem g.g_SectorBuf[255]: 220 -> 0
+  mem g.g_SectorBuf[256]: 54 -> 0
+  mem g.g_SectorBuf[258]: 239 -> 13
+  mem g.g_SectorBuf[259]: 225 -> 85
+  mem g.g_SectorBuf[260]: 207 -> 88
+  mem g.g_SectorBuf[261]: 253 -> 65
+  mem g.g_SectorBuf[262]: 242 -> 0
+  mem g.g_SectorBuf[263]: 30 -> 0
+  mem g.g_SectorBuf[264]: 15 -> 0
+  mem g.g_SectorBuf[265]: 30 -> 0
+  mem g.g_SectorBuf[266]: 83 -> 0
+  mem g.g_SectorBuf[267]: 31 -> 0
+  mem g.g_SectorBuf[268]: 62 -> 56
+  mem g.g_SectorBuf[269]: 2 -> 0
+  mem g.g_SectorBuf[270]: 64 -> 233
+  mem g.g_SectorBuf[271]: 226 -> 10
+  mem g.g_SectorBuf[272]: 54 -> 0
+  mem g.g_SectorBuf[274]: 204 -> 0
+  mem g.g_SectorBuf[275]: 245 -> 0
+  mem g.g_SectorBuf[276]: 238 -> 10
+  mem g.g_SectorBuf[277]: 31 -> 233
+  mem g.g_SectorBuf[278]: 251 -> 192
+  mem g.g_SectorBuf[279]: 47 -> 36
+  mem g.g_SectorBuf[280]: 237 -> 49
+  mem g.g_SectorBuf[281]: 221 -> 0
+  mem g.g_SectorBuf[282]: 254 -> 0
+  mem g.g_SectorBuf[283]: 241 -> 49
+  mem g.g_SectorBuf[284]: 208 -> 36
+  mem g.g_SectorBuf[285]: 241 -> 192
+  mem g.g_SectorBuf[286]: 2 -> 99
+  mem g.g_SectorBuf[287]: 36 -> 9
+  mem g.g_SectorBuf[288]: 54 -> 12
+  mem g.g_SectorBuf[289]: 0 -> 19
+  mem g.g_SectorBuf[290]: 16 -> 12
+  mem g.g_SectorBuf[291]: 63 -> 42
+  mem g.g_SectorBuf[292]: 32 -> 36
+  mem g.g_SectorBuf[293]: 30 -> 0
+  mem g.g_SectorBuf[294]: 2 -> 0
+  mem g.g_SectorBuf[295]: 207 -> 0
+  mem g.g_SectorBuf[296]: 19 -> 1
+  mem g.g_SectorBuf[297]: 207 -> 0
+  mem g.g_SectorBuf[298]: 254 -> 0
+  mem g.g_SectorBuf[299]: 223 -> 1
+  mem g.g_SectorBuf[300]: 12 -> 9
+  mem g.g_SectorBuf[301]: 224 -> 77
+  mem g.g_SectorBuf[302]: 252 -> 49
+  mem g.g_SectorBuf[303]: 240 -> 95
+  mem g.g_SectorBuf[304]: 55 -> 49
+  mem g.g_SectorBuf[305]: 0 -> 46
+  mem g.g_SectorBuf[306]: 178 -> 86
+  mem g.g_SectorBuf[307]: 223 -> 66
+  mem g.g_SectorBuf[308]: 254 -> 59
+  mem g.g_SectorBuf[309]: 47 -> 49
+  mem g.g_SectorBuf[310]: 47 -> 0
+  mem g.g_SectorBuf[311]: 81 -> 0
+  mem ... (729 cambios más)
+llamada 4 paso=0
+  desde FileList_Add
+  arg out:p=ram:801422A4
+  arg path:p=x86:0154EE28
+  *out[0..32]=AA 15 10 00 00 11 00 30 33 32 23 00 51 55 B1 55 55 55 15 11 11 10 5B 51 55 55 11 00 11 27 00 00
+  *path[0..32]=5C 44 41 54 41 5C 4D 53 4E 31 5C 4C 56 4C 31 5C 54 53 50 30 5C 31 5F 31 5F 43 31 2E 54 53 50 3B
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:801422A4
+  despues *out[0..32]=34 17 00 00 E0 1F 01 00 33 32 23 00 51 55 B1 55 55 55 15 11 11 10 5B 51 55 55 11 00 11 27 00 00
+  mem g.g_SectorBuf[2]: 141 -> 51
+  mem g.g_SectorBuf[3]: 6 -> 23
+  mem g.g_SectorBuf[8]: 6 -> 23
+  mem g.g_SectorBuf[9]: 141 -> 51
+  mem g.g_SectorBuf[23]: 12 -> 16
+  mem g.g_SectorBuf[50]: 140 -> 141
+  mem g.g_SectorBuf[57]: 140 -> 141
+  mem g.g_SectorBuf[96]: 56 -> 60
+  mem g.g_SectorBuf[98]: 142 -> 52
+  mem g.g_SectorBuf[99]: 6 -> 23
+  mem g.g_SectorBuf[104]: 6 -> 23
+  mem g.g_SectorBuf[105]: 142 -> 52
+  mem g.g_SectorBuf[106]: 92 -> 224
+  mem g.g_SectorBuf[107]: 62 -> 31
+  mem g.g_SectorBuf[108]: 9 -> 1
+  mem g.g_SectorBuf[111]: 9 -> 1
+  mem g.g_SectorBuf[112]: 62 -> 31
+  mem g.g_SectorBuf[113]: 92 -> 224
+  mem g.g_SectorBuf[119]: 28 -> 16
+  mem g.g_SectorBuf[128]: 9 -> 12
+  mem g.g_SectorBuf[132]: 46 -> 95
+  mem g.g_SectorBuf[133]: 66 -> 67
+  mem g.g_SectorBuf[134]: 83 -> 49
+  mem g.g_SectorBuf[135]: 68 -> 46
+  mem g.g_SectorBuf[136]: 59 -> 84
+  mem g.g_SectorBuf[137]: 49 -> 83
+  mem g.g_SectorBuf[138]: 0 -> 80
+  mem g.g_SectorBuf[139]: 0 -> 59
+  mem g.g_SectorBuf[140]: 0 -> 49
+  mem g.g_SectorBuf[142]: 13 -> 0
+  mem g.g_SectorBuf[143]: 85 -> 0
+  mem g.g_SectorBuf[144]: 88 -> 0
+  mem g.g_SectorBuf[145]: 65 -> 0
+  mem g.g_SectorBuf[146]: 0 -> 13
+  mem g.g_SectorBuf[147]: 0 -> 85
+  mem g.g_SectorBuf[148]: 0 -> 88
+  mem g.g_SectorBuf[149]: 0 -> 65
+  mem g.g_SectorBuf[152]: 58 -> 0
+  mem g.g_SectorBuf[154]: 182 -> 0
+  mem g.g_SectorBuf[155]: 7 -> 0
+  mem g.g_SectorBuf[156]: 0 -> 60
+  mem g.g_SectorBuf[158]: 0 -> 88
+  mem g.g_SectorBuf[159]: 0 -> 23
+  mem g.g_SectorBuf[160]: 7 -> 0
+  mem g.g_SectorBuf[161]: 182 -> 0
+  mem g.g_SectorBuf[162]: 48 -> 0
+  mem g.g_SectorBuf[163]: 205 -> 0
+  mem g.g_SectorBuf[164]: 12 -> 23
+  mem g.g_SectorBuf[165]: 0 -> 88
+  mem g.g_SectorBuf[166]: 0 -> 98
+  mem g.g_SectorBuf[167]: 12 -> 248
+  mem g.g_SectorBuf[168]: 205 -> 0
+  mem g.g_SectorBuf[169]: 48 -> 0
+  mem g.g_SectorBuf[170]: 99 -> 0
+  mem g.g_SectorBuf[171]: 10 -> 0
+  mem g.g_SectorBuf[172]: 3 -> 248
+  mem g.g_SectorBuf[173]: 20 -> 98
+  mem g.g_SectorBuf[174]: 14 -> 99
+  mem g.g_SectorBuf[175]: 24 -> 10
+  mem g.g_SectorBuf[176]: 36 -> 3
+  mem g.g_SectorBuf[177]: 0 -> 20
+  mem g.g_SectorBuf[178]: 0 -> 14
+  mem g.g_SectorBuf[179]: 0 -> 16
+  mem g.g_SectorBuf[180]: 1 -> 36
+  mem g.g_SectorBuf[183]: 1 -> 0
+  mem g.g_SectorBuf[184]: 10 -> 1
+  mem g.g_SectorBuf[185]: 49 -> 0
+  mem g.g_SectorBuf[186]: 95 -> 0
+  mem g.g_SectorBuf[187]: 49 -> 1
+  mem g.g_SectorBuf[188]: 48 -> 12
+  mem g.g_SectorBuf[189]: 46 -> 49
+  mem g.g_SectorBuf[190]: 84 -> 95
+  mem g.g_SectorBuf[191]: 65 -> 49
+  mem g.g_SectorBuf[192]: 70 -> 95
+  mem g.g_SectorBuf[193]: 59 -> 67
+  mem g.g_SectorBuf[194]: 49 -> 50
+  mem g.g_SectorBuf[195]: 0 -> 46
+  mem g.g_SectorBuf[196]: 0 -> 84
+  mem g.g_SectorBuf[197]: 0 -> 83
+  mem g.g_SectorBuf[198]: 0 -> 80
+  mem g.g_SectorBuf[199]: 0 -> 59
+  mem g.g_SectorBuf[200]: 13 -> 49
+  mem g.g_SectorBuf[201]: 85 -> 0
+  mem g.g_SectorBuf[202]: 88 -> 0
+  mem g.g_SectorBuf[203]: 65 -> 0
+  mem g.g_SectorBuf[206]: 0 -> 13
+  mem g.g_SectorBuf[207]: 0 -> 85
+  mem g.g_SectorBuf[208]: 0 -> 88
+  mem g.g_SectorBuf[209]: 0 -> 65
+  mem g.g_SectorBuf[210]: 58 -> 0
+  mem g.g_SectorBuf[212]: 80 -> 0
+  mem g.g_SectorBuf[213]: 9 -> 0
+  mem g.g_SectorBuf[216]: 0 -> 60
+  mem g.g_SectorBuf[218]: 9 -> 120
+  mem g.g_SectorBuf[219]: 80 -> 23
+  mem g.g_SectorBuf[220]: 240 -> 0
+  mem g.g_SectorBuf[221]: 199 -> 0
+  mem g.g_SectorBuf[222]: 12 -> 0
+  mem g.g_SectorBuf[224]: 0 -> 23
+  mem g.g_SectorBuf[225]: 12 -> 120
+  mem g.g_SectorBuf[226]: 199 -> 98
+  mem g.g_SectorBuf[227]: 240 -> 9
+  mem g.g_SectorBuf[228]: 99 -> 1
+  mem g.g_SectorBuf[229]: 10 -> 0
+  mem g.g_SectorBuf[230]: 3 -> 0
+  mem g.g_SectorBuf[231]: 20 -> 1
+  mem g.g_SectorBuf[232]: 14 -> 9
+  mem g.g_SectorBuf[233]: 30 -> 98
+  mem g.g_SectorBuf[234]: 36 -> 99
+  mem g.g_SectorBuf[235]: 0 -> 10
+  mem g.g_SectorBuf[236]: 0 -> 3
+  mem g.g_SectorBuf[237]: 0 -> 20
+  mem g.g_SectorBuf[238]: 1 -> 14
+  mem g.g_SectorBuf[239]: 0 -> 16
+  mem g.g_SectorBuf[240]: 0 -> 36
+  mem g.g_SectorBuf[241]: 1 -> 0
+  mem g.g_SectorBuf[242]: 10 -> 0
+  mem g.g_SectorBuf[243]: 49 -> 0
+  mem g.g_SectorBuf[244]: 95 -> 1
+  mem g.g_SectorBuf[245]: 49 -> 0
+  mem g.g_SectorBuf[246]: 49 -> 0
+  mem g.g_SectorBuf[247]: 46 -> 1
+  mem g.g_SectorBuf[248]: 84 -> 12
+  mem g.g_SectorBuf[249]: 65 -> 49
+  mem g.g_SectorBuf[250]: 70 -> 95
+  mem g.g_SectorBuf[251]: 59 -> 49
+  mem g.g_SectorBuf[252]: 49 -> 95
+  mem g.g_SectorBuf[253]: 0 -> 67
+  mem g.g_SectorBuf[254]: 0 -> 51
+  mem g.g_SectorBuf[255]: 0 -> 46
+  mem g.g_SectorBuf[256]: 0 -> 84
+  mem g.g_SectorBuf[257]: 0 -> 83
+  mem g.g_SectorBuf[258]: 13 -> 80
+  mem g.g_SectorBuf[259]: 85 -> 59
+  mem g.g_SectorBuf[260]: 88 -> 49
+  mem g.g_SectorBuf[261]: 65 -> 0
+  mem g.g_SectorBuf[266]: 0 -> 13
+  mem g.g_SectorBuf[267]: 0 -> 85
+  mem g.g_SectorBuf[268]: 56 -> 88
+  mem g.g_SectorBuf[269]: 0 -> 65
+  mem g.g_SectorBuf[270]: 233 -> 0
+  mem g.g_SectorBuf[271]: 10 -> 0
+  mem g.g_SectorBuf[276]: 10 -> 60
+  mem g.g_SectorBuf[277]: 233 -> 0
+  mem g.g_SectorBuf[278]: 192 -> 154
+  mem g.g_SectorBuf[279]: 36 -> 23
+  mem g.g_SectorBuf[280]: 49 -> 0
+  mem g.g_SectorBuf[283]: 49 -> 0
+  mem g.g_SectorBuf[284]: 36 -> 23
+  mem g.g_SectorBuf[285]: 192 -> 154
+  mem g.g_SectorBuf[286]: 99 -> 108
+  mem g.g_SectorBuf[287]: 9 -> 17
+  mem g.g_SectorBuf[288]: 12 -> 1
+  mem g.g_SectorBuf[289]: 19 -> 0
+  mem g.g_SectorBuf[290]: 12 -> 0
+  mem g.g_SectorBuf[291]: 42 -> 1
+  mem g.g_SectorBuf[292]: 36 -> 17
+  mem g.g_SectorBuf[293]: 0 -> 108
+  mem g.g_SectorBuf[294]: 0 -> 99
+  mem g.g_SectorBuf[295]: 0 -> 10
+  mem g.g_SectorBuf[296]: 1 -> 3
+  mem g.g_SectorBuf[297]: 0 -> 20
+  mem g.g_SectorBuf[298]: 0 -> 14
+  mem g.g_SectorBuf[299]: 1 -> 16
+  mem g.g_SectorBuf[300]: 9 -> 36
+  mem g.g_SectorBuf[301]: 77 -> 0
+  mem g.g_SectorBuf[302]: 49 -> 0
+  mem g.g_SectorBuf[303]: 95 -> 0
+  mem g.g_SectorBuf[304]: 49 -> 1
+  mem g.g_SectorBuf[305]: 46 -> 0
+  mem g.g_SectorBuf[306]: 86 -> 0
+  mem g.g_SectorBuf[307]: 66 -> 1
+  mem g.g_SectorBuf[308]: 59 -> 12
+  mem g.g_SectorBuf[310]: 0 -> 95
+  mem g.g_SectorBuf[311]: 0 -> 49
+  mem g.g_SectorBuf[312]: 0 -> 95
+  mem g.g_SectorBuf[313]: 0 -> 67
+  mem g.g_SectorBuf[314]: 13 -> 52
+  mem g.g_SectorBuf[315]: 85 -> 46
+  mem g.g_SectorBuf[316]: 88 -> 84
+  mem g.g_SectorBuf[317]: 65 -> 83
+  mem g.g_SectorBuf[318]: 0 -> 80
+  mem g.g_SectorBuf[319]: 0 -> 59
+  mem g.g_SectorBuf[320]: 0 -> 49
+  mem g.g_SectorBuf[324]: 58 -> 0
+  mem g.g_SectorBuf[326]: 14 -> 13
+  mem g.g_SectorBuf[327]: 17 -> 85
+  mem g.g_SectorBuf[328]: 0 -> 88
+  mem g.g_SectorBuf[329]: 0 -> 65
+  mem g.g_SectorBuf[332]: 17 -> 0
+  mem g.g_SectorBuf[333]: 14 -> 0
+  mem g.g_SectorBuf[334]: 192 -> 0
+  mem g.g_SectorBuf[335]: 36 -> 0
+  mem g.g_SectorBuf[336]: 49 -> 60
+  mem g.g_SectorBuf[338]: 0 -> 189
+  mem g.g_SectorBuf[339]: 49 -> 23
+  mem g.g_SectorBuf[340]: 36 -> 0
+  mem g.g_SectorBuf[341]: 192 -> 0
+  mem g.g_SectorBuf[342]: 99 -> 0
+  mem g.g_SectorBuf[343]: 9 -> 0
+  mem g.g_SectorBuf[344]: 12 -> 23
+  mem g.g_SectorBuf[345]: 19 -> 189
+  mem g.g_SectorBuf[346]: 13 -> 92
+  mem g.g_SectorBuf[347]: 36 -> 4
+  mem g.g_SectorBuf[348]: 36 -> 1
+  mem g.g_SectorBuf[351]: 0 -> 1
+  mem g.g_SectorBuf[352]: 1 -> 4
+  mem g.g_SectorBuf[353]: 0 -> 92
+  mem g.g_SectorBuf[354]: 0 -> 99
+  mem g.g_SectorBuf[355]: 1 -> 10
+  mem g.g_SectorBuf[356]: 10 -> 3
+  mem g.g_SectorBuf[357]: 77 -> 20
+  mem g.g_SectorBuf[358]: 49 -> 14
+  mem g.g_SectorBuf[359]: 95 -> 16
+  mem g.g_SectorBuf[360]: 49 -> 36
+  mem g.g_SectorBuf[361]: 65 -> 0
+  mem g.g_SectorBuf[362]: 46 -> 0
+  mem g.g_SectorBuf[363]: 86 -> 0
+  mem g.g_SectorBuf[364]: 66 -> 1
+  mem g.g_SectorBuf[365]: 59 -> 0
+  mem g.g_SectorBuf[366]: 49 -> 0
+  mem g.g_SectorBuf[367]: 0 -> 1
+  mem g.g_SectorBuf[368]: 0 -> 12
+  mem g.g_SectorBuf[369]: 0 -> 49
+  mem g.g_SectorBuf[370]: 0 -> 95
+  mem g.g_SectorBuf[371]: 0 -> 49
+  mem g.g_SectorBuf[372]: 13 -> 95
+  mem g.g_SectorBuf[373]: 85 -> 67
+  mem g.g_SectorBuf[374]: 88 -> 53
+  mem g.g_SectorBuf[375]: 65 -> 46
+  mem g.g_SectorBuf[376]: 0 -> 84
+  mem g.g_SectorBuf[377]: 0 -> 83
+  mem g.g_SectorBuf[378]: 0 -> 80
+  mem g.g_SectorBuf[379]: 0 -> 59
+  mem g.g_SectorBuf[380]: 0 -> 49
+  mem g.g_SectorBuf[382]: 52 -> 0
+  mem g.g_SectorBuf[384]: 51 -> 0
+  mem g.g_SectorBuf[385]: 23 -> 0
+  mem g.g_SectorBuf[386]: 0 -> 13
+  mem g.g_SectorBuf[387]: 0 -> 85
+  mem g.g_SectorBuf[388]: 0 -> 88
+  mem g.g_SectorBuf[389]: 0 -> 65
+  mem g.g_SectorBuf[390]: 23 -> 0
+  mem g.g_SectorBuf[391]: 51 -> 0
+  mem g.g_SectorBuf[393]: 8 -> 0
+  mem g.g_SectorBuf[396]: 0 -> 60
+  mem g.g_SectorBuf[398]: 8 -> 222
+  mem g.g_SectorBuf[399]: 0 -> 23
+  mem g.g_SectorBuf[400]: 99 -> 0
+  mem g.g_SectorBuf[401]: 10 -> 0
+  mem g.g_SectorBuf[402]: 4 -> 0
+  mem g.g_SectorBuf[403]: 17 -> 0
+  mem g.g_SectorBuf[404]: 53 -> 23
+  mem g.g_SectorBuf[405]: 16 -> 222
+  mem g.g_SectorBuf[406]: 36 -> 140
+  mem g.g_SectorBuf[407]: 2 -> 27
+  mem g.g_SectorBuf[408]: 0 -> 1
+  mem g.g_SectorBuf[410]: 1 -> 0
+  mem g.g_SectorBuf[411]: 0 -> 1
+  mem g.g_SectorBuf[412]: 0 -> 27
+  mem g.g_SectorBuf[413]: 1 -> 140
+  mem g.g_SectorBuf[414]: 4 -> 99
+  mem g.g_SectorBuf[415]: 84 -> 10
+  mem g.g_SectorBuf[416]: 83 -> 3
+  mem g.g_SectorBuf[417]: 80 -> 20
+  mem g.g_SectorBuf[418]: 48 -> 14
+  mem g.g_SectorBuf[419]: 0 -> 16
+  mem g.g_SectorBuf[420]: 0 -> 36
+  mem g.g_SectorBuf[424]: 141 -> 1
+  mem g.g_SectorBuf[425]: 85 -> 0
+  mem g.g_SectorBuf[426]: 88 -> 0
+  mem g.g_SectorBuf[427]: 65 -> 1
+  mem g.g_SectorBuf[428]: 0 -> 12
+  mem g.g_SectorBuf[429]: 0 -> 49
+  mem g.g_SectorBuf[430]: 0 -> 95
+  mem g.g_SectorBuf[431]: 0 -> 49
+  mem g.g_SectorBuf[432]: 0 -> 95
+  mem g.g_SectorBuf[433]: 0 -> 67
+  mem g.g_SectorBuf[434]: 0 -> 54
+  mem g.g_SectorBuf[435]: 0 -> 46
+  mem g.g_SectorBuf[436]: 0 -> 84
+  mem g.g_SectorBuf[437]: 0 -> 83
+  mem g.g_SectorBuf[438]: 0 -> 80
+  mem g.g_SectorBuf[439]: 0 -> 59
+  mem g.g_SectorBuf[440]: 0 -> 49
+  mem g.g_SectorBuf[446]: 0 -> 13
+  mem g.g_SectorBuf[447]: 0 -> 85
+  mem g.g_SectorBuf[448]: 0 -> 88
+  mem g.g_SectorBuf[449]: 0 -> 65
+  mem g.g_SectorBuf[456]: 0 -> 60
+  mem g.g_SectorBuf[458]: 0 -> 2
+  mem g.g_SectorBuf[459]: 0 -> 24
+  mem g.g_SectorBuf[464]: 0 -> 24
+  mem g.g_SectorBuf[465]: 0 -> 2
+  mem g.g_SectorBuf[466]: 0 -> 218
+  mem g.g_SectorBuf[467]: 0 -> 59
+  mem g.g_SectorBuf[468]: 0 -> 1
+  mem g.g_SectorBuf[471]: 0 -> 1
+  mem g.g_SectorBuf[472]: 0 -> 59
+  mem g.g_SectorBuf[473]: 0 -> 218
+  mem ... (113 cambios más)
+llamada 5 paso=0
+  desde FileList_Add
+  arg out:p=ram:80142274
+  arg path:p=x86:0154EE28
+  *out[0..32]=A5 55 4B 33 B4 11 01 22 24 51 15 11 50 11 55 41 A1 5A 11 01 51 51 15 B4 A5 15 11 20 03 00 00 00
+  *path[0..32]=5C 44 41 54 41 5C 4D 53 4E 31 5C 4C 56 4C 31 5C 54 53 50 30 5C 31 5F 31 5F 43 32 2E 54 53 50 3B
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:80142274
+  despues *out[0..32]=58 17 00 00 62 F8 00 00 24 51 15 11 50 11 55 41 A1 5A 11 01 51 51 15 B4 A5 15 11 20 03 00 00 00
+  mem g_DirNames+0x80 (ram:80038EB8): 0 -> 1597071153
+  mem g_DirNames+0x84 (ram:80038EBC): 0 -> 1412313667
+  mem g_DirNames+0x88 (ram:80038EC0): 0 -> 825970771
+  mem g_DirLocs+0x40 (ram:80039678): 0 -> 5976
+  mem g_DirLocs+0x44 (ram:8003967C): 0 -> 63586
+  mem g_DirVals+0x20 (ram:80039A58): 0 -> 3560914481
+  mem g_DirNameNext (ram:80039D34): 2147716792 -> 2147716808
+  mem g_DirLocNext (ram:80039D3C): 2147718776 -> 2147718784
+  mem g_DirValNext (ram:80039D40): 2147719768 -> 2147719772
+  mem ram:80142274: 860575141 -> 5976
+  mem ram:80142278: 570495412 -> 63586
+llamada 6 paso=0
+  desde FileList_Add
+  arg out:p=ram:80142244
+  arg path:p=x86:0154EE28
+  *out[0..32]=AE 4B B4 44 AB 11 11 11 44 1B 11 11 11 11 65 01 A5 5A 45 02 11 51 5A 10 AA 55 24 22 03 00 00 00
+  *path[0..32]=5C 44 41 54 41 5C 4D 53 4E 31 5C 4C 56 4C 31 5C 54 53 50 30 5C 31 5F 31 5F 43 33 2E 54 53 50 3B
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:80142244
+  despues *out[0..32]=78 17 00 00 62 09 01 00 44 1B 11 11 11 11 65 01 A5 5A 45 02 11 51 5A 10 AA 55 24 22 03 00 00 00
+  mem g_DirNames+0x90 (ram:80038EC8): 0 -> 1597071153
+  mem g_DirNames+0x94 (ram:80038ECC): 0 -> 1412313923
+  mem g_DirNames+0x98 (ram:80038ED0): 0 -> 825970771
+  mem g_DirLocs+0x48 (ram:80039680): 0 -> 6008
+  mem g_DirLocs+0x4C (ram:80039684): 0 -> 67938
+  mem g_DirVals+0x24 (ram:80039A5C): 0 -> 3560914481
+  mem g_DirNameNext (ram:80039D34): 2147716808 -> 2147716824
+  mem g_DirLocNext (ram:80039D3C): 2147718784 -> 2147718792
+  mem g_DirValNext (ram:80039D40): 2147719772 -> 2147719776
+  mem ram:80142244: 1152666542 -> 6008
+  mem ram:80142248: 286331307 -> 67938
+llamada 7 paso=0
+  desde FileList_Add
+  arg out:p=ram:80142214
+  arg path:p=x86:0154EE28
+  *out[0..32]=AA BB BB BB 5B BB 51 11 45 BB 44 5B 51 55 55 51 E6 4B B2 BB 51 55 1A 54 BA 4B AB 4B 03 00 00 00
+  *path[0..32]=5C 44 41 54 41 5C 4D 53 4E 31 5C 4C 56 4C 31 5C 54 53 50 30 5C 31 5F 31 5F 43 34 2E 54 53 50 3B
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:80142214
+  despues *out[0..32]=9A 17 00 00 6C 11 01 00 45 BB 44 5B 51 55 55 51 E6 4B B2 BB 51 55 1A 54 BA 4B AB 4B 03 00 00 00
+  mem g_DirNames+0xA0 (ram:80038ED8): 0 -> 1597071153
+  mem g_DirNames+0xA4 (ram:80038EDC): 0 -> 1412314179
+  mem g_DirNames+0xA8 (ram:80038EE0): 0 -> 825970771
+  mem g_DirLocs+0x50 (ram:80039688): 0 -> 6042
+  mem g_DirLocs+0x54 (ram:8003968C): 0 -> 69996
+  mem g_DirVals+0x28 (ram:80039A60): 0 -> 3560914481
+  mem g_DirNameNext (ram:80039D34): 2147716824 -> 2147716840
+  mem g_DirLocNext (ram:80039D3C): 2147718792 -> 2147718800
+  mem g_DirValNext (ram:80039D40): 2147719776 -> 2147719780
+  mem ram:80142214: 3149642666 -> 6042
+  mem ram:80142218: 290569051 -> 69996
+llamada 8 paso=0
+  desde FileList_Add
+  arg out:p=ram:801421E4
+  arg path:p=x86:0154EE28
+  *out[0..32]=EE AA BB BA BB B2 45 54 AA AA 4B BB B2 4B B4 22 AB BA 4B 44 BB 4B BB 22 EA BA 42 BA 03 00 00 00
+  *path[0..32]=5C 44 41 54 41 5C 4D 53 4E 31 5C 4C 56 4C 31 5C 54 53 50 30 5C 31 5F 31 5F 43 35 2E 54 53 50 3B
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:801421E4
+  despues *out[0..32]=BD 17 00 00 5C 04 01 00 AA AA 4B BB B2 4B B4 22 AB BA 4B 44 BB 4B BB 22 EA BA 42 BA 03 00 00 00
+  mem g_DirNames+0xB0 (ram:80038EE8): 0 -> 1597071153
+  mem g_DirNames+0xB4 (ram:80038EEC): 0 -> 1412314435
+  mem g_DirNames+0xB8 (ram:80038EF0): 0 -> 825970771
+  mem g_DirLocs+0x58 (ram:80039690): 0 -> 6077
+  mem g_DirLocs+0x5C (ram:80039694): 0 -> 66652
+  mem g_DirVals+0x2C (ram:80039A64): 0 -> 3560914481
+  mem g_DirNameNext (ram:80039D34): 2147716840 -> 2147716856
+  mem g_DirLocNext (ram:80039D3C): 2147718800 -> 2147718808
+  mem g_DirValNext (ram:80039D40): 2147719780 -> 2147719784
+  mem ram:801421E4: 3132861166 -> 6077
+  mem ram:801421E8: 1413853883 -> 66652
+llamada 9 paso=0
+  desde FileList_Add
+  arg out:p=ram:801421B4
+  arg path:p=x86:0154EE28
+  *out[0..32]=BE EA BB EA 5B 44 44 B2 AA AE BA A4 A6 AA EA 4B 8E AE 5A EA EE 5B A8 A2 ED EA AA EA 03 00 00 00
+  *path[0..32]=5C 44 41 54 41 5C 4D 53 4E 31 5C 4C 56 4C 31 5C 54 53 50 30 5C 31 5F 31 5F 43 36 2E 54 53 50 3B
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:801421B4
+  despues *out[0..32]=DE 17 00 00 8C 1B 01 00 AA AE BA A4 A6 AA EA 4B 8E AE 5A EA EE 5B A8 A2 ED EA AA EA 03 00 00 00
+  mem g_DirNames+0xC0 (ram:80038EF8): 0 -> 1597071153
+  mem g_DirNames+0xC4 (ram:80038EFC): 0 -> 1412314691
+  mem g_DirNames+0xC8 (ram:80038F00): 0 -> 825970771
+  mem g_DirLocs+0x60 (ram:80039698): 0 -> 6110
+  mem g_DirLocs+0x64 (ram:8003969C): 0 -> 72588
+  mem g_DirVals+0x30 (ram:80039A68): 0 -> 3560914481
+  mem g_DirNameNext (ram:80039D34): 2147716856 -> 2147716872
+  mem g_DirLocNext (ram:80039D3C): 2147718808 -> 2147718816
+  mem g_DirValNext (ram:80039D40): 2147719784 -> 2147719788
+  mem ram:801421B4: 3938183870 -> 6110
+  mem ram:801421B8: 2990818395 -> 72588
+llamada 10 paso=0
+  desde FileList_Add
+  arg out:p=ram:80142184
+  arg path:p=x86:0154EE28
+  *out[0..32]=EE 8E A8 EE 41 A5 6E 86 8D 68 5A EA D8 E8 EE BA EE A6 44 BB 44 AB A6 BA BB EE AE EE 03 00 00 00
+  *path[0..32]=5C 44 41 54 41 5C 4D 53 4E 31 5C 4C 56 4C 31 5C 54 53 50 30 5C 31 5F 31 5F 43 37 2E 54 53 50 3B
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:80142184
+  despues *out[0..32]=02 18 00 00 DA 3B 01 00 8D 68 5A EA D8 E8 EE BA EE A6 44 BB 44 AB A6 BA BB EE AE EE 03 00 00 00
+  mem g_DirNames+0xD0 (ram:80038F08): 0 -> 1597071153
+  mem g_DirNames+0xD4 (ram:80038F0C): 0 -> 1412314947
+  mem g_DirNames+0xD8 (ram:80038F10): 0 -> 825970771
+  mem g_DirLocs+0x68 (ram:800396A0): 0 -> 6146
+  mem g_DirLocs+0x6C (ram:800396A4): 0 -> 80858
+  mem g_DirVals+0x34 (ram:80039A6C): 0 -> 3560914481
+  mem g_DirNameNext (ram:80039D34): 2147716872 -> 2147716888
+  mem g_DirLocNext (ram:80039D3C): 2147718816 -> 2147718824
+  mem g_DirValNext (ram:80039D40): 2147719788 -> 2147719792
+  mem ram:80142184: 4004024046 -> 6146
+  mem ram:80142188: 2255398209 -> 80858
+llamada 11 paso=0
+  desde FileList_Add
+  arg out:p=ram:80142154
+  arg path:p=x86:0154EE28
+  *out[0..32]=E8 88 EE 88 45 A4 6E 6A AA AE AA EA D8 DD E8 AE AA BA A4 BA BB BB AA EA 8E 88 E8 8E 03 00 00 00
+  *path[0..32]=5C 44 41 54 41 5C 4D 53 4E 31 5C 4C 56 4C 31 5C 54 53 50 30 5C 31 5F 31 5F 43 38 2E 54 53 50 3B
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:80142154
+  despues *out[0..32]=2A 18 00 00 70 3D 01 00 AA AE AA EA D8 DD E8 AE AA BA A4 BA BB BB AA EA 8E 88 E8 8E 03 00 00 00
+  mem g_DirNames+0xE0 (ram:80038F18): 0 -> 1597071153
+  mem g_DirNames+0xE4 (ram:80038F1C): 0 -> 1412315203
+  mem g_DirNames+0xE8 (ram:80038F20): 0 -> 825970771
+  mem g_DirLocs+0x70 (ram:800396A8): 0 -> 6186
+  mem g_DirLocs+0x74 (ram:800396AC): 0 -> 81264
+  mem g_DirVals+0x38 (ram:80039A70): 0 -> 3560914481
+  mem g_DirNameNext (ram:80039D34): 2147716888 -> 2147716904
+  mem g_DirLocNext (ram:80039D3C): 2147718824 -> 2147718832
+  mem g_DirValNext (ram:80039D40): 2147719792 -> 2147719796
+  mem ram:80142154: 2297333992 -> 6186
+  mem ram:80142158: 1785635909 -> 81264
+llamada 12 paso=0
+  desde FileList_Add
+  arg out:p=ram:80142124
+  arg path:p=x86:0154EE28
+  *out[0..32]=8E 88 E8 D8 5B E5 AE 55 AA AA AA 6A FD 8D 88 E8 AA 55 A5 AA AA BA AB AA 8E 88 EE 88 03 00 00 00
+  *path[0..32]=5C 44 41 54 41 5C 4D 53 4E 31 5C 4C 56 4C 31 5C 54 53 50 30 5C 31 5F 31 5F 43 39 2E 54 53 50 3B
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:80142124
+  despues *out[0..32]=52 18 00 00 34 EF 00 00 AA AA AA 6A FD 8D 88 E8 AA 55 A5 AA AA BA AB AA 8E 88 EE 88 03 00 00 00
+  mem g_DirNames+0xF0 (ram:80038F28): 0 -> 1597071153
+  mem g_DirNames+0xF4 (ram:80038F2C): 0 -> 1412315459
+  mem g_DirNames+0xF8 (ram:80038F30): 0 -> 825970771
+  mem g_DirLocs+0x78 (ram:800396B0): 0 -> 6226
+  mem g_DirLocs+0x7C (ram:800396B4): 0 -> 61236
+  mem g_DirVals+0x3C (ram:80039A74): 0 -> 3560914481
+  mem g_DirNameNext (ram:80039D34): 2147716904 -> 2147716920
+  mem g_DirLocNext (ram:80039D3C): 2147718832 -> 2147718840
+  mem g_DirValNext (ram:80039D40): 2147719796 -> 2147719800
+  mem ram:80142124: 3639117966 -> 6226
+  mem ram:80142128: 1437525339 -> 61236
+llamada 13 paso=0
+  desde FileList_Add
+  arg out:p=ram:800EC984
+  arg path:p=x86:0154EE3C
+  *out[0..32]=00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 4F 00 00 00
+  *path[0..32]=5C 44 41 54 41 5C 4D 53 4E 31 5C 4C 56 4C 31 5C 4D 31 5F 31 2E 56 42 3B 31 00 00 00 00 00 00 00
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:800EC984
+  despues *out[0..32]=E9 0A 00 00 C0 24 31 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 4F 00 00 00
+  mem g.g_SectorBuf[0]: 93 -> 48
+  mem g.g_SectorBuf[1]: 3 -> 0
+  mem g.g_SectorBuf[2]: 83 -> 141
+  mem g.g_SectorBuf[3]: 0 -> 6
+  mem g.g_SectorBuf[4]: 37 -> 0
+  mem g.g_SectorBuf[5]: 2 -> 0
+  mem g.g_SectorBuf[6]: 46 -> 0
+  mem g.g_SectorBuf[7]: 2 -> 0
+  mem g.g_SectorBuf[8]: 49 -> 6
+  mem g.g_SectorBuf[9]: 2 -> 141
+  mem g.g_SectorBuf[10]: 94 -> 0
+  mem g.g_SectorBuf[11]: 3 -> 8
+  mem g.g_SectorBuf[12]: 168 -> 0
+  mem g.g_SectorBuf[14]: 44 -> 0
+  mem g.g_SectorBuf[15]: 2 -> 0
+  mem g.g_SectorBuf[16]: 45 -> 8
+  mem g.g_SectorBuf[17]: 2 -> 0
+  mem g.g_SectorBuf[18]: 50 -> 99
+  mem g.g_SectorBuf[19]: 2 -> 10
+  mem g.g_SectorBuf[20]: 95 -> 4
+  mem g.g_SectorBuf[21]: 3 -> 17
+  mem g.g_SectorBuf[22]: 224 -> 53
+  mem g.g_SectorBuf[23]: 8 -> 12
+  mem g.g_SectorBuf[24]: 44 -> 36
+  mem g.g_SectorBuf[26]: 50 -> 0
+  mem g.g_SectorBuf[27]: 2 -> 0
+  mem g.g_SectorBuf[28]: 47 -> 1
+  mem g.g_SectorBuf[29]: 2 -> 0
+  mem g.g_SectorBuf[30]: 96 -> 0
+  mem g.g_SectorBuf[31]: 3 -> 1
+  mem g.g_SectorBuf[32]: 29 -> 1
+  mem g.g_SectorBuf[33]: 11 -> 0
+  mem g.g_SectorBuf[34]: 42 -> 0
+  mem g.g_SectorBuf[35]: 2 -> 0
+  mem g.g_SectorBuf[36]: 51 -> 0
+  mem g.g_SectorBuf[37]: 2 -> 0
+  mem g.g_SectorBuf[38]: 43 -> 141
+  mem g.g_SectorBuf[39]: 2 -> 85
+  mem g.g_SectorBuf[40]: 97 -> 88
+  mem g.g_SectorBuf[41]: 3 -> 65
+  mem g.g_SectorBuf[42]: 165 -> 0
+  mem g.g_SectorBuf[44]: 42 -> 0
+  mem g.g_SectorBuf[45]: 2 -> 0
+  mem g.g_SectorBuf[46]: 47 -> 0
+  mem g.g_SectorBuf[47]: 2 -> 0
+  mem g.g_SectorBuf[48]: 51 -> 48
+  mem g.g_SectorBuf[49]: 2 -> 0
+  mem g.g_SectorBuf[50]: 98 -> 140
+  mem g.g_SectorBuf[51]: 3 -> 6
+  mem g.g_SectorBuf[52]: 38 -> 0
+  mem g.g_SectorBuf[53]: 2 -> 0
+  mem g.g_SectorBuf[54]: 45 -> 0
+  mem g.g_SectorBuf[55]: 2 -> 0
+  mem g.g_SectorBuf[56]: 52 -> 6
+  mem g.g_SectorBuf[57]: 2 -> 140
+  mem g.g_SectorBuf[58]: 50 -> 0
+  mem g.g_SectorBuf[59]: 2 -> 8
+  mem g.g_SectorBuf[60]: 99 -> 0
+  mem g.g_SectorBuf[61]: 3 -> 0
+  mem g.g_SectorBuf[62]: 217 -> 0
+  mem g.g_SectorBuf[63]: 5 -> 0
+  mem g.g_SectorBuf[64]: 48 -> 8
+  mem g.g_SectorBuf[65]: 2 -> 0
+  mem g.g_SectorBuf[66]: 49 -> 99
+  mem g.g_SectorBuf[67]: 2 -> 10
+  mem g.g_SectorBuf[68]: 53 -> 4
+  mem g.g_SectorBuf[69]: 2 -> 17
+  mem g.g_SectorBuf[70]: 100 -> 53
+  mem g.g_SectorBuf[71]: 3 -> 12
+  mem g.g_SectorBuf[72]: 245 -> 36
+  mem g.g_SectorBuf[73]: 13 -> 2
+  mem g.g_SectorBuf[74]: 47 -> 0
+  mem g.g_SectorBuf[75]: 2 -> 0
+  mem g.g_SectorBuf[76]: 50 -> 1
+  mem g.g_SectorBuf[77]: 2 -> 0
+  mem g.g_SectorBuf[78]: 54 -> 0
+  mem g.g_SectorBuf[79]: 2 -> 1
+  mem g.g_SectorBuf[80]: 101 -> 1
+  mem g.g_SectorBuf[81]: 3 -> 1
+  mem g.g_SectorBuf[82]: 23 -> 0
+  mem g.g_SectorBuf[83]: 15 -> 0
+  mem g.g_SectorBuf[84]: 47 -> 0
+  mem g.g_SectorBuf[85]: 2 -> 0
+  mem g.g_SectorBuf[86]: 54 -> 141
+  mem g.g_SectorBuf[87]: 2 -> 85
+  mem g.g_SectorBuf[88]: 51 -> 88
+  mem g.g_SectorBuf[89]: 2 -> 65
+  mem g.g_SectorBuf[90]: 102 -> 0
+  mem g.g_SectorBuf[91]: 3 -> 0
+  mem g.g_SectorBuf[92]: 31 -> 0
+  mem g.g_SectorBuf[93]: 10 -> 0
+  mem g.g_SectorBuf[94]: 11 -> 0
+  mem g.g_SectorBuf[95]: 2 -> 0
+  mem g.g_SectorBuf[96]: 55 -> 56
+  mem g.g_SectorBuf[97]: 2 -> 0
+  mem g.g_SectorBuf[98]: 56 -> 142
+  mem g.g_SectorBuf[99]: 2 -> 6
+  mem g.g_SectorBuf[100]: 103 -> 0
+  mem g.g_SectorBuf[101]: 3 -> 0
+  mem g.g_SectorBuf[102]: 128 -> 0
+  mem g.g_SectorBuf[103]: 2 -> 0
+  mem g.g_SectorBuf[104]: 11 -> 6
+  mem g.g_SectorBuf[105]: 2 -> 142
+  mem g.g_SectorBuf[106]: 12 -> 92
+  mem g.g_SectorBuf[107]: 2 -> 62
+  mem g.g_SectorBuf[108]: 55 -> 9
+  mem g.g_SectorBuf[109]: 2 -> 0
+  mem g.g_SectorBuf[110]: 104 -> 0
+  mem g.g_SectorBuf[111]: 3 -> 9
+  mem g.g_SectorBuf[112]: 168 -> 62
+  mem g.g_SectorBuf[113]: 2 -> 92
+  mem g.g_SectorBuf[114]: 45 -> 99
+  mem g.g_SectorBuf[115]: 2 -> 10
+  mem g.g_SectorBuf[116]: 48 -> 3
+  mem g.g_SectorBuf[117]: 2 -> 20
+  mem g.g_SectorBuf[118]: 57 -> 14
+  mem g.g_SectorBuf[119]: 2 -> 28
+  mem g.g_SectorBuf[120]: 105 -> 36
+  mem g.g_SectorBuf[121]: 3 -> 0
+  mem g.g_SectorBuf[122]: 238 -> 0
+  mem g.g_SectorBuf[123]: 9 -> 0
+  mem g.g_SectorBuf[124]: 48 -> 1
+  mem g.g_SectorBuf[125]: 2 -> 0
+  mem g.g_SectorBuf[126]: 53 -> 0
+  mem g.g_SectorBuf[127]: 2 -> 1
+  mem g.g_SectorBuf[128]: 57 -> 9
+  mem g.g_SectorBuf[129]: 2 -> 49
+  mem g.g_SectorBuf[130]: 106 -> 95
+  mem g.g_SectorBuf[131]: 3 -> 49
+  mem g.g_SectorBuf[132]: 247 -> 46
+  mem g.g_SectorBuf[133]: 12 -> 66
+  mem g.g_SectorBuf[134]: 52 -> 83
+  mem g.g_SectorBuf[135]: 2 -> 68
+  mem g.g_SectorBuf[136]: 57 -> 59
+  mem g.g_SectorBuf[137]: 2 -> 49
+  mem g.g_SectorBuf[138]: 58 -> 0
+  mem g.g_SectorBuf[139]: 2 -> 0
+  mem g.g_SectorBuf[140]: 107 -> 0
+  mem g.g_SectorBuf[141]: 3 -> 0
+  mem g.g_SectorBuf[142]: 49 -> 13
+  mem g.g_SectorBuf[143]: 14 -> 85
+  mem g.g_SectorBuf[144]: 45 -> 88
+  mem g.g_SectorBuf[145]: 2 -> 65
+  mem g.g_SectorBuf[146]: 57 -> 0
+  mem g.g_SectorBuf[147]: 2 -> 0
+  mem g.g_SectorBuf[148]: 52 -> 0
+  mem g.g_SectorBuf[149]: 2 -> 0
+  mem g.g_SectorBuf[150]: 108 -> 0
+  mem g.g_SectorBuf[151]: 3 -> 0
+  mem g.g_SectorBuf[152]: 226 -> 58
+  mem g.g_SectorBuf[153]: 9 -> 0
+  mem g.g_SectorBuf[154]: 58 -> 182
+  mem g.g_SectorBuf[155]: 2 -> 7
+  mem g.g_SectorBuf[156]: 57 -> 0
+  mem g.g_SectorBuf[157]: 2 -> 0
+  mem g.g_SectorBuf[158]: 59 -> 0
+  mem g.g_SectorBuf[159]: 2 -> 0
+  mem g.g_SectorBuf[160]: 109 -> 7
+  mem g.g_SectorBuf[161]: 3 -> 182
+  mem g.g_SectorBuf[162]: 69 -> 48
+  mem g.g_SectorBuf[163]: 18 -> 205
+  mem g.g_SectorBuf[164]: 53 -> 12
+  mem g.g_SectorBuf[165]: 2 -> 0
+  mem g.g_SectorBuf[166]: 59 -> 0
+  mem g.g_SectorBuf[167]: 2 -> 12
+  mem g.g_SectorBuf[168]: 57 -> 205
+  mem g.g_SectorBuf[169]: 2 -> 48
+  mem g.g_SectorBuf[170]: 110 -> 99
+  mem g.g_SectorBuf[171]: 3 -> 10
+  mem g.g_SectorBuf[172]: 12 -> 3
+  mem g.g_SectorBuf[174]: 53 -> 14
+  mem g.g_SectorBuf[175]: 2 -> 24
+  mem g.g_SectorBuf[176]: 60 -> 36
+  mem g.g_SectorBuf[177]: 2 -> 0
+  mem g.g_SectorBuf[178]: 59 -> 0
+  mem g.g_SectorBuf[179]: 2 -> 0
+  mem g.g_SectorBuf[180]: 111 -> 1
+  mem g.g_SectorBuf[181]: 3 -> 0
+  mem g.g_SectorBuf[182]: 157 -> 0
+  mem g.g_SectorBuf[183]: 16 -> 1
+  mem g.g_SectorBuf[184]: 12 -> 10
+  mem g.g_SectorBuf[185]: 2 -> 49
+  mem g.g_SectorBuf[186]: 61 -> 95
+  mem g.g_SectorBuf[187]: 2 -> 49
+  mem g.g_SectorBuf[188]: 55 -> 48
+  mem g.g_SectorBuf[189]: 2 -> 46
+  mem g.g_SectorBuf[190]: 112 -> 84
+  mem g.g_SectorBuf[191]: 3 -> 65
+  mem g.g_SectorBuf[193]: 2 -> 59
+  mem g.g_SectorBuf[194]: 12 -> 49
+  mem g.g_SectorBuf[195]: 2 -> 0
+  mem g.g_SectorBuf[196]: 16 -> 0
+  mem g.g_SectorBuf[197]: 2 -> 0
+  mem g.g_SectorBuf[198]: 61 -> 0
+  mem g.g_SectorBuf[199]: 2 -> 0
+  mem g.g_SectorBuf[200]: 113 -> 13
+  mem g.g_SectorBuf[201]: 3 -> 85
+  mem g.g_SectorBuf[202]: 247 -> 88
+  mem g.g_SectorBuf[203]: 1 -> 65
+  mem g.g_SectorBuf[204]: 16 -> 0
+  mem g.g_SectorBuf[205]: 2 -> 0
+  mem g.g_SectorBuf[206]: 62 -> 0
+  mem g.g_SectorBuf[207]: 2 -> 0
+  mem g.g_SectorBuf[208]: 61 -> 0
+  mem g.g_SectorBuf[209]: 2 -> 0
+  mem g.g_SectorBuf[210]: 114 -> 58
+  mem g.g_SectorBuf[211]: 3 -> 0
+  mem g.g_SectorBuf[212]: 165 -> 80
+  mem g.g_SectorBuf[213]: 2 -> 9
+  mem g.g_SectorBuf[214]: 16 -> 0
+  mem g.g_SectorBuf[215]: 2 -> 0
+  mem g.g_SectorBuf[216]: 17 -> 0
+  mem g.g_SectorBuf[217]: 2 -> 0
+  mem g.g_SectorBuf[218]: 62 -> 9
+  mem g.g_SectorBuf[219]: 2 -> 80
+  mem g.g_SectorBuf[220]: 115 -> 240
+  mem g.g_SectorBuf[221]: 3 -> 199
+  mem g.g_SectorBuf[222]: 103 -> 12
+  mem g.g_SectorBuf[223]: 4 -> 0
+  mem g.g_SectorBuf[224]: 17 -> 0
+  mem g.g_SectorBuf[225]: 2 -> 12
+  mem g.g_SectorBuf[226]: 22 -> 199
+  mem g.g_SectorBuf[227]: 2 -> 240
+  mem g.g_SectorBuf[228]: 63 -> 99
+  mem g.g_SectorBuf[229]: 2 -> 10
+  mem g.g_SectorBuf[230]: 116 -> 3
+  mem g.g_SectorBuf[231]: 3 -> 20
+  mem g.g_SectorBuf[232]: 218 -> 14
+  mem g.g_SectorBuf[233]: 5 -> 30
+  mem g.g_SectorBuf[234]: 17 -> 36
+  mem g.g_SectorBuf[235]: 2 -> 0
+  mem g.g_SectorBuf[236]: 63 -> 0
+  mem g.g_SectorBuf[237]: 2 -> 0
+  mem g.g_SectorBuf[238]: 62 -> 1
+  mem g.g_SectorBuf[239]: 2 -> 0
+  mem g.g_SectorBuf[240]: 117 -> 0
+  mem g.g_SectorBuf[241]: 3 -> 1
+  mem g.g_SectorBuf[242]: 249 -> 10
+  mem g.g_SectorBuf[243]: 4 -> 49
+  mem g.g_SectorBuf[244]: 54 -> 95
+  mem g.g_SectorBuf[245]: 2 -> 49
+  mem g.g_SectorBuf[246]: 64 -> 49
+  mem g.g_SectorBuf[247]: 2 -> 46
+  mem g.g_SectorBuf[248]: 65 -> 84
+  mem g.g_SectorBuf[249]: 2 -> 65
+  mem g.g_SectorBuf[250]: 118 -> 70
+  mem g.g_SectorBuf[251]: 3 -> 59
+  mem g.g_SectorBuf[252]: 104 -> 49
+  mem g.g_SectorBuf[253]: 12 -> 0
+  mem g.g_SectorBuf[254]: 50 -> 0
+  mem g.g_SectorBuf[255]: 2 -> 0
+  mem g.g_SectorBuf[256]: 52 -> 0
+  mem g.g_SectorBuf[257]: 2 -> 0
+  mem g.g_SectorBuf[258]: 64 -> 13
+  mem g.g_SectorBuf[259]: 2 -> 85
+  mem g.g_SectorBuf[260]: 119 -> 88
+  mem g.g_SectorBuf[261]: 3 -> 65
+  mem g.g_SectorBuf[262]: 153 -> 0
+  mem g.g_SectorBuf[263]: 6 -> 0
+  mem g.g_SectorBuf[264]: 52 -> 0
+  mem g.g_SectorBuf[265]: 2 -> 0
+  mem g.g_SectorBuf[266]: 58 -> 0
+  mem g.g_SectorBuf[267]: 2 -> 0
+  mem g.g_SectorBuf[268]: 64 -> 56
+  mem g.g_SectorBuf[269]: 2 -> 0
+  mem g.g_SectorBuf[270]: 120 -> 233
+  mem g.g_SectorBuf[271]: 3 -> 10
+  mem g.g_SectorBuf[272]: 237 -> 0
+  mem g.g_SectorBuf[273]: 19 -> 0
+  mem g.g_SectorBuf[274]: 50 -> 0
+  mem g.g_SectorBuf[275]: 2 -> 0
+  mem g.g_SectorBuf[276]: 64 -> 10
+  mem g.g_SectorBuf[277]: 2 -> 233
+  mem g.g_SectorBuf[278]: 54 -> 192
+  mem g.g_SectorBuf[279]: 2 -> 36
+  mem g.g_SectorBuf[280]: 121 -> 49
+  mem g.g_SectorBuf[281]: 3 -> 0
+  mem g.g_SectorBuf[282]: 210 -> 0
+  mem g.g_SectorBuf[283]: 4 -> 49
+  mem g.g_SectorBuf[284]: 59 -> 36
+  mem g.g_SectorBuf[285]: 2 -> 192
+  mem g.g_SectorBuf[286]: 60 -> 99
+  mem g.g_SectorBuf[287]: 2 -> 9
+  mem g.g_SectorBuf[288]: 66 -> 12
+  mem g.g_SectorBuf[289]: 2 -> 19
+  mem g.g_SectorBuf[290]: 122 -> 12
+  mem g.g_SectorBuf[291]: 3 -> 42
+  mem g.g_SectorBuf[292]: 50 -> 36
+  mem g.g_SectorBuf[293]: 17 -> 0
+  mem g.g_SectorBuf[294]: 58 -> 0
+  mem g.g_SectorBuf[295]: 2 -> 0
+  mem g.g_SectorBuf[296]: 59 -> 1
+  mem g.g_SectorBuf[297]: 2 -> 0
+  mem g.g_SectorBuf[298]: 67 -> 0
+  mem g.g_SectorBuf[299]: 2 -> 1
+  mem g.g_SectorBuf[300]: 123 -> 9
+  mem g.g_SectorBuf[301]: 3 -> 77
+  mem g.g_SectorBuf[302]: 50 -> 49
+  mem g.g_SectorBuf[303]: 17 -> 95
+  mem g.g_SectorBuf[304]: 59 -> 49
+  mem ... (102 cambios más)
+llamada 14 paso=270
+  desde CdLoadFile
+  arg out:p=x86:0154EF30
+  arg path:p=x86:0154EEB0
+  *out[0..32]=00 00 00 00 00 00 00 00 4C EF 54 01 50 C6 03 80 00 00 00 00 4C 00 00 00 64 EF 54 01 52 2F 4A 00
+  *path[0..32]=5C 52 45 54 55 52 4E 2E 54 49 4D 3B 31 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  gte rot=24610,5,-1005,-2,15390,-81,333,42,8186 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=x86:0154EF30
+  despues *out[0..32]=AC 03 00 00 14 C0 03 00 4C EF 54 01 50 C6 03 80 00 00 00 00 4C 00 00 00 64 EF 54 01 52 2F 4A 00
+  mem g.g_SectorBuf[2]: 141 -> 22
+  mem g.g_SectorBuf[3]: 6 -> 0
+  mem g.g_SectorBuf[8]: 6 -> 0
+  mem g.g_SectorBuf[9]: 141 -> 22
+  mem g.g_SectorBuf[19]: 10 -> 8
+  mem g.g_SectorBuf[20]: 4 -> 5
+  mem g.g_SectorBuf[21]: 17 -> 1
+  mem g.g_SectorBuf[22]: 53 -> 21
+  mem g.g_SectorBuf[23]: 12 -> 40
+  mem g.g_SectorBuf[50]: 140 -> 22
+  mem g.g_SectorBuf[51]: 6 -> 0
+  mem g.g_SectorBuf[56]: 6 -> 0
+  mem g.g_SectorBuf[57]: 140 -> 22
+  mem g.g_SectorBuf[67]: 10 -> 8
+  mem g.g_SectorBuf[68]: 4 -> 5
+  mem g.g_SectorBuf[69]: 17 -> 1
+  mem g.g_SectorBuf[70]: 53 -> 21
+  mem g.g_SectorBuf[71]: 12 -> 40
+  mem g.g_SectorBuf[96]: 56 -> 52
+  mem g.g_SectorBuf[98]: 142 -> 23
+  mem g.g_SectorBuf[99]: 6 -> 5
+  mem g.g_SectorBuf[104]: 6 -> 5
+  mem g.g_SectorBuf[105]: 142 -> 23
+  mem g.g_SectorBuf[106]: 92 -> 0
+  mem g.g_SectorBuf[107]: 62 -> 8
+  mem g.g_SectorBuf[108]: 9 -> 0
+  mem g.g_SectorBuf[111]: 9 -> 0
+  mem g.g_SectorBuf[112]: 62 -> 8
+  mem g.g_SectorBuf[113]: 92 -> 0
+  mem g.g_SectorBuf[116]: 3 -> 4
+  mem g.g_SectorBuf[117]: 20 -> 17
+  mem g.g_SectorBuf[118]: 14 -> 53
+  mem g.g_SectorBuf[119]: 28 -> 12
+  mem g.g_SectorBuf[121]: 0 -> 2
+  mem g.g_SectorBuf[128]: 9 -> 4
+  mem g.g_SectorBuf[129]: 49 -> 68
+  mem g.g_SectorBuf[130]: 95 -> 65
+  mem g.g_SectorBuf[131]: 49 -> 84
+  mem g.g_SectorBuf[132]: 46 -> 65
+  mem g.g_SectorBuf[133]: 66 -> 0
+  mem g.g_SectorBuf[134]: 83 -> 0
+  mem g.g_SectorBuf[135]: 68 -> 0
+  mem g.g_SectorBuf[136]: 59 -> 0
+  mem g.g_SectorBuf[137]: 49 -> 0
+  mem g.g_SectorBuf[138]: 0 -> 141
+  mem g.g_SectorBuf[139]: 0 -> 85
+  mem g.g_SectorBuf[140]: 0 -> 88
+  mem g.g_SectorBuf[141]: 0 -> 65
+  mem g.g_SectorBuf[142]: 13 -> 0
+  mem g.g_SectorBuf[143]: 85 -> 0
+  mem g.g_SectorBuf[144]: 88 -> 0
+  mem g.g_SectorBuf[145]: 65 -> 0
+  mem g.g_SectorBuf[148]: 0 -> 60
+  mem g.g_SectorBuf[150]: 0 -> 51
+  mem g.g_SectorBuf[151]: 0 -> 3
+  mem g.g_SectorBuf[152]: 58 -> 0
+  mem g.g_SectorBuf[154]: 182 -> 0
+  mem g.g_SectorBuf[155]: 7 -> 0
+  mem g.g_SectorBuf[156]: 0 -> 3
+  mem g.g_SectorBuf[157]: 0 -> 51
+  mem g.g_SectorBuf[158]: 0 -> 20
+  mem g.g_SectorBuf[159]: 0 -> 192
+  mem g.g_SectorBuf[160]: 7 -> 3
+  mem g.g_SectorBuf[161]: 182 -> 0
+  mem g.g_SectorBuf[162]: 48 -> 0
+  mem g.g_SectorBuf[163]: 205 -> 3
+  mem g.g_SectorBuf[164]: 12 -> 192
+  mem g.g_SectorBuf[165]: 0 -> 20
+  mem g.g_SectorBuf[166]: 0 -> 99
+  mem g.g_SectorBuf[167]: 12 -> 8
+  mem g.g_SectorBuf[168]: 205 -> 4
+  mem g.g_SectorBuf[169]: 48 -> 20
+  mem g.g_SectorBuf[170]: 99 -> 4
+  mem g.g_SectorBuf[171]: 10 -> 48
+  mem g.g_SectorBuf[172]: 3 -> 36
+  mem g.g_SectorBuf[173]: 20 -> 0
+  mem g.g_SectorBuf[174]: 14 -> 0
+  mem g.g_SectorBuf[175]: 24 -> 0
+  mem g.g_SectorBuf[176]: 36 -> 1
+  mem g.g_SectorBuf[179]: 0 -> 1
+  mem g.g_SectorBuf[180]: 1 -> 13
+  mem g.g_SectorBuf[181]: 0 -> 70
+  mem g.g_SectorBuf[182]: 0 -> 65
+  mem g.g_SectorBuf[183]: 1 -> 73
+  mem g.g_SectorBuf[184]: 10 -> 76
+  mem g.g_SectorBuf[185]: 49 -> 85
+  mem g.g_SectorBuf[186]: 95 -> 82
+  mem g.g_SectorBuf[187]: 49 -> 69
+  mem g.g_SectorBuf[188]: 48 -> 46
+  mem g.g_SectorBuf[189]: 46 -> 84
+  mem g.g_SectorBuf[190]: 84 -> 73
+  mem g.g_SectorBuf[191]: 65 -> 77
+  mem g.g_SectorBuf[192]: 70 -> 59
+  mem g.g_SectorBuf[193]: 59 -> 49
+  mem g.g_SectorBuf[194]: 49 -> 0
+  mem g.g_SectorBuf[198]: 0 -> 13
+  mem g.g_SectorBuf[199]: 0 -> 85
+  mem g.g_SectorBuf[200]: 13 -> 88
+  mem g.g_SectorBuf[201]: 85 -> 65
+  mem g.g_SectorBuf[202]: 88 -> 0
+  mem g.g_SectorBuf[203]: 65 -> 0
+  mem g.g_SectorBuf[208]: 0 -> 58
+  mem g.g_SectorBuf[210]: 58 -> 109
+  mem g.g_SectorBuf[212]: 80 -> 0
+  mem g.g_SectorBuf[213]: 9 -> 0
+  mem g.g_SectorBuf[217]: 0 -> 109
+  mem g.g_SectorBuf[218]: 9 -> 16
+  mem g.g_SectorBuf[219]: 80 -> 5
+  mem g.g_SectorBuf[220]: 240 -> 9
+  mem g.g_SectorBuf[221]: 199 -> 0
+  mem g.g_SectorBuf[222]: 12 -> 0
+  mem g.g_SectorBuf[223]: 0 -> 9
+  mem g.g_SectorBuf[224]: 0 -> 5
+  mem g.g_SectorBuf[225]: 12 -> 16
+  mem g.g_SectorBuf[226]: 199 -> 99
+  mem g.g_SectorBuf[227]: 240 -> 10
+  mem g.g_SectorBuf[228]: 99 -> 3
+  mem g.g_SectorBuf[229]: 10 -> 19
+  mem g.g_SectorBuf[230]: 3 -> 44
+  mem g.g_SectorBuf[231]: 20 -> 6
+  mem g.g_SectorBuf[232]: 14 -> 36
+  mem g.g_SectorBuf[233]: 30 -> 0
+  mem g.g_SectorBuf[234]: 36 -> 0
+  mem g.g_SectorBuf[236]: 0 -> 1
+  mem g.g_SectorBuf[238]: 1 -> 0
+  mem g.g_SectorBuf[239]: 0 -> 1
+  mem g.g_SectorBuf[240]: 0 -> 11
+  mem g.g_SectorBuf[241]: 1 -> 76
+  mem g.g_SectorBuf[242]: 10 -> 69
+  mem g.g_SectorBuf[243]: 49 -> 86
+  mem g.g_SectorBuf[244]: 95 -> 69
+  mem g.g_SectorBuf[245]: 49 -> 76
+  mem g.g_SectorBuf[246]: 49 -> 46
+  mem g.g_SectorBuf[247]: 46 -> 66
+  mem g.g_SectorBuf[248]: 84 -> 73
+  mem g.g_SectorBuf[249]: 65 -> 78
+  mem g.g_SectorBuf[250]: 70 -> 59
+  mem g.g_SectorBuf[251]: 59 -> 49
+  mem g.g_SectorBuf[252]: 49 -> 0
+  mem g.g_SectorBuf[256]: 0 -> 13
+  mem g.g_SectorBuf[257]: 0 -> 85
+  mem g.g_SectorBuf[258]: 13 -> 88
+  mem g.g_SectorBuf[259]: 85 -> 65
+  mem g.g_SectorBuf[260]: 88 -> 0
+  mem g.g_SectorBuf[261]: 65 -> 0
+  mem g.g_SectorBuf[266]: 0 -> 60
+  mem g.g_SectorBuf[268]: 56 -> 142
+  mem g.g_SectorBuf[269]: 0 -> 1
+  mem g.g_SectorBuf[270]: 233 -> 0
+  mem g.g_SectorBuf[271]: 10 -> 0
+  mem g.g_SectorBuf[274]: 0 -> 1
+  mem g.g_SectorBuf[275]: 0 -> 142
+  mem g.g_SectorBuf[276]: 10 -> 32
+  mem g.g_SectorBuf[277]: 233 -> 198
+  mem g.g_SectorBuf[278]: 192 -> 7
+  mem g.g_SectorBuf[279]: 36 -> 0
+  mem g.g_SectorBuf[280]: 49 -> 0
+  mem g.g_SectorBuf[281]: 0 -> 7
+  mem g.g_SectorBuf[282]: 0 -> 198
+  mem g.g_SectorBuf[283]: 49 -> 32
+  mem g.g_SectorBuf[284]: 36 -> 99
+  mem g.g_SectorBuf[285]: 192 -> 10
+  mem g.g_SectorBuf[286]: 99 -> 3
+  mem g.g_SectorBuf[287]: 9 -> 19
+  mem g.g_SectorBuf[288]: 12 -> 44
+  mem g.g_SectorBuf[289]: 19 -> 6
+  mem g.g_SectorBuf[290]: 12 -> 36
+  mem g.g_SectorBuf[291]: 42 -> 0
+  mem g.g_SectorBuf[292]: 36 -> 0
+  mem g.g_SectorBuf[294]: 0 -> 1
+  mem g.g_SectorBuf[296]: 1 -> 0
+  mem g.g_SectorBuf[297]: 0 -> 1
+  mem g.g_SectorBuf[298]: 0 -> 13
+  mem g.g_SectorBuf[299]: 1 -> 76
+  mem g.g_SectorBuf[300]: 9 -> 69
+  mem g.g_SectorBuf[301]: 77 -> 86
+  mem g.g_SectorBuf[302]: 49 -> 69
+  mem g.g_SectorBuf[303]: 95 -> 76
+  mem g.g_SectorBuf[304]: 49 -> 50
+  mem g.g_SectorBuf[305]: 46 -> 80
+  mem g.g_SectorBuf[306]: 86 -> 46
+  mem g.g_SectorBuf[308]: 59 -> 73
+  mem g.g_SectorBuf[309]: 49 -> 78
+  mem g.g_SectorBuf[310]: 0 -> 59
+  mem g.g_SectorBuf[311]: 0 -> 49
+  mem g.g_SectorBuf[314]: 13 -> 0
+  mem g.g_SectorBuf[315]: 85 -> 0
+  mem g.g_SectorBuf[316]: 88 -> 13
+  mem g.g_SectorBuf[317]: 65 -> 85
+  mem g.g_SectorBuf[318]: 0 -> 88
+  mem g.g_SectorBuf[319]: 0 -> 65
+  mem g.g_SectorBuf[324]: 58 -> 0
+  mem g.g_SectorBuf[326]: 14 -> 52
+  mem g.g_SectorBuf[327]: 17 -> 0
+  mem g.g_SectorBuf[328]: 0 -> 20
+  mem g.g_SectorBuf[329]: 0 -> 34
+  mem g.g_SectorBuf[330]: 0 -> 2
+  mem g.g_SectorBuf[332]: 17 -> 0
+  mem g.g_SectorBuf[333]: 14 -> 2
+  mem g.g_SectorBuf[334]: 192 -> 34
+  mem g.g_SectorBuf[335]: 36 -> 20
+  mem g.g_SectorBuf[336]: 49 -> 0
+  mem g.g_SectorBuf[337]: 0 -> 8
+  mem g.g_SectorBuf[339]: 49 -> 0
+  mem g.g_SectorBuf[340]: 36 -> 0
+  mem g.g_SectorBuf[341]: 192 -> 0
+  mem g.g_SectorBuf[342]: 99 -> 8
+  mem g.g_SectorBuf[343]: 9 -> 0
+  mem g.g_SectorBuf[344]: 12 -> 99
+  mem g.g_SectorBuf[345]: 19 -> 10
+  mem g.g_SectorBuf[346]: 13 -> 4
+  mem g.g_SectorBuf[347]: 36 -> 17
+  mem g.g_SectorBuf[348]: 36 -> 54
+  mem g.g_SectorBuf[349]: 0 -> 40
+  mem g.g_SectorBuf[350]: 0 -> 36
+  mem g.g_SectorBuf[351]: 0 -> 2
+  mem g.g_SectorBuf[352]: 1 -> 0
+  mem g.g_SectorBuf[354]: 0 -> 1
+  mem g.g_SectorBuf[355]: 1 -> 0
+  mem g.g_SectorBuf[356]: 10 -> 0
+  mem g.g_SectorBuf[357]: 77 -> 1
+  mem g.g_SectorBuf[358]: 49 -> 5
+  mem g.g_SectorBuf[359]: 95 -> 77
+  mem g.g_SectorBuf[360]: 49 -> 79
+  mem g.g_SectorBuf[361]: 65 -> 86
+  mem g.g_SectorBuf[362]: 46 -> 73
+  mem g.g_SectorBuf[363]: 86 -> 69
+  mem g.g_SectorBuf[364]: 66 -> 0
+  mem g.g_SectorBuf[365]: 59 -> 0
+  mem g.g_SectorBuf[366]: 49 -> 0
+  mem g.g_SectorBuf[368]: 0 -> 141
+  mem g.g_SectorBuf[369]: 0 -> 85
+  mem g.g_SectorBuf[370]: 0 -> 88
+  mem g.g_SectorBuf[371]: 0 -> 65
+  mem g.g_SectorBuf[372]: 13 -> 0
+  mem g.g_SectorBuf[373]: 85 -> 0
+  mem g.g_SectorBuf[374]: 88 -> 0
+  mem g.g_SectorBuf[375]: 65 -> 0
+  mem g.g_SectorBuf[378]: 0 -> 60
+  mem g.g_SectorBuf[380]: 0 -> 172
+  mem g.g_SectorBuf[381]: 0 -> 3
+  mem g.g_SectorBuf[382]: 52 -> 0
+  mem g.g_SectorBuf[384]: 51 -> 0
+  mem g.g_SectorBuf[385]: 23 -> 0
+  mem g.g_SectorBuf[386]: 0 -> 3
+  mem g.g_SectorBuf[387]: 0 -> 172
+  mem g.g_SectorBuf[388]: 0 -> 20
+  mem g.g_SectorBuf[389]: 0 -> 192
+  mem g.g_SectorBuf[390]: 23 -> 3
+  mem g.g_SectorBuf[391]: 51 -> 0
+  mem g.g_SectorBuf[393]: 8 -> 3
+  mem g.g_SectorBuf[394]: 0 -> 192
+  mem g.g_SectorBuf[395]: 0 -> 20
+  mem g.g_SectorBuf[396]: 0 -> 99
+  mem g.g_SectorBuf[397]: 0 -> 8
+  mem g.g_SectorBuf[398]: 8 -> 16
+  mem g.g_SectorBuf[399]: 0 -> 16
+  mem g.g_SectorBuf[400]: 99 -> 9
+  mem g.g_SectorBuf[401]: 10 -> 14
+  mem g.g_SectorBuf[402]: 4 -> 36
+  mem g.g_SectorBuf[403]: 17 -> 0
+  mem g.g_SectorBuf[404]: 53 -> 0
+  mem g.g_SectorBuf[405]: 16 -> 0
+  mem g.g_SectorBuf[406]: 36 -> 1
+  mem g.g_SectorBuf[407]: 2 -> 0
+  mem g.g_SectorBuf[409]: 0 -> 1
+  mem g.g_SectorBuf[410]: 1 -> 12
+  mem g.g_SectorBuf[411]: 0 -> 82
+  mem g.g_SectorBuf[412]: 0 -> 69
+  mem g.g_SectorBuf[413]: 1 -> 84
+  mem g.g_SectorBuf[414]: 4 -> 85
+  mem g.g_SectorBuf[415]: 84 -> 82
+  mem g.g_SectorBuf[416]: 83 -> 78
+  mem g.g_SectorBuf[417]: 80 -> 46
+  mem g.g_SectorBuf[418]: 48 -> 84
+  mem g.g_SectorBuf[419]: 0 -> 73
+  mem g.g_SectorBuf[420]: 0 -> 77
+  mem g.g_SectorBuf[421]: 0 -> 59
+  mem g.g_SectorBuf[422]: 0 -> 49
+  mem g.g_SectorBuf[424]: 141 -> 0
+  mem g.g_SectorBuf[425]: 85 -> 0
+  mem g.g_SectorBuf[426]: 88 -> 0
+  mem g.g_SectorBuf[427]: 65 -> 0
+  mem g.g_SectorBuf[428]: 0 -> 13
+  mem g.g_SectorBuf[429]: 0 -> 85
+  mem g.g_SectorBuf[430]: 0 -> 88
+  mem g.g_SectorBuf[431]: 0 -> 65
+  mem g.g_SectorBuf[438]: 0 -> 58
+  mem g.g_SectorBuf[440]: 0 -> 135
+  mem g.g_SectorBuf[441]: 0 -> 2
+  mem g.g_SectorBuf[446]: 0 -> 2
+  mem g.g_SectorBuf[447]: 0 -> 135
+  mem g.g_SectorBuf[448]: 0 -> 168
+  mem g.g_SectorBuf[449]: 0 -> 94
+  mem g.g_SectorBuf[450]: 0 -> 5
+  mem g.g_SectorBuf[453]: 0 -> 5
+  mem g.g_SectorBuf[454]: 0 -> 94
+  mem g.g_SectorBuf[455]: 0 -> 168
+  mem g.g_SectorBuf[456]: 0 -> 99
+  mem g.g_SectorBuf[457]: 0 -> 10
+  mem ... (200 cambios más)

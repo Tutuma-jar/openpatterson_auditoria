@@ -1,0 +1,2 @@
+nativo: pasos hechos; vsync=3610 paso=00000708 semilla=6EAC19FF pos=D3B74800,01E40000,40867200 salud=003E0000; DrawOTag=1798 primitivas=691777; spu órdenes=4018 voces=178; CD lecturas=52 sectores=1550; lecturas bajas=39780
+C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t6\w_apuntar_stick_1_1\apuntar_stick_1_1.traza.txt: 0 pasos con mando aproximado

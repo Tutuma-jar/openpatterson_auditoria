@@ -1,0 +1,4 @@
+1799 pasos comparados (nativo hasta el 1800, port hasta el 1800)
+primera diferencia: paso 1 rand.semilla: nativo 1963836353 port 281540652
+  jugador.obj.rot.y: desde el paso 24 (1777 pasos): paso 24 jugador.obj.rot.y: nativo 60030976 port 64094208
+  rand.semilla: desde el paso 1 (1799 pasos): paso 1 rand.semilla: nativo 1963836353 port 281540652

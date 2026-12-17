@@ -1,0 +1,35 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\tools\oraculo)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\net)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz4\crates\app)
+    Finished `release` profile [optimized] target(s) in 48.28s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 1 test
+test inl_jitter ... inl_Jitter: 6 llamadas comparadas (0 sin el azar del tono); saltadas {}
+  1_1 llamada 1 (paso 251): vuelve: port Some(-1966080), nativo Some(-1245184)
+  1_1 llamada 2 (paso 251): vuelve: port Some(-59408384), nativo Some(-59375616)
+  1_1 llamada 3 (paso 334): vuelve: port Some(-4423680), nativo Some(-5570560)
+  1_1 llamada 4 (paso 334): vuelve: port Some(-59801600), nativo Some(-60096512)
+  1_1 llamada 5 (paso 485): vuelve: port Some(-2752512), nativo Some(-2490368)
+  1_1 llamada 6 (paso 485): vuelve: port Some(-58458112), nativo Some(-57540608)
+  1_1 llamada 7 (paso 1455): vuelve: port Some(-58392576), nativo Some(-57475072)
+  1_1 llamada 9 (paso 1724): vuelve: port Some(-2719744), nativo Some(-2031616)
+  1_2 llamada 1 (paso 308): vuelve: port Some(-3407872), nativo Some(-2883584)
+  1_2 llamada 2 (paso 308): vuelve: port Some(-68419584), nativo Some(-69730304)
+
+thread 'inl_jitter' (9872) panicked at tools\oraculo\tests\t5_m03.rs:147:9:
+inl_Jitter: 497 llamadas distintas del nativo; la primera: 1_1 llamada 1 (paso 251): vuelve: port Some(-1966080), nativo Some(-1245184)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    inl_jitter
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 28 filtered out; finished in 0.01s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

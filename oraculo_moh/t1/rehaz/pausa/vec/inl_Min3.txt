@@ -1,0 +1,71 @@
+# inl_Min3 src/level/inlines.h:105 static firma: s32 a:s32 b:s32 c:s32
+llamada 1 paso=1
+  desde inl_OutsideXZ
+  arg a:s32=16910
+  arg b:s32=17316
+  arg c:s32=17018
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,419,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=16910
+llamada 2 paso=1
+  desde inl_OutsideXZ
+  arg a:s32=16910
+  arg b:s32=17018
+  arg c:s32=16814
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,419,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=16814
+llamada 3 paso=1
+  desde inl_OutsideXZ
+  arg a:s32=16814
+  arg b:s32=17018
+  arg c:s32=16360
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,419,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=16360
+llamada 4 paso=1
+  desde inl_OutsideXZ
+  arg a:s32=17316
+  arg b:s32=17220
+  arg c:s32=17018
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,419,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=17018
+llamada 5 paso=1
+  desde inl_OutsideXZ
+  arg a:s32=17018
+  arg b:s32=17220
+  arg c:s32=17506
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,419,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=17018
+llamada 6 paso=1
+  desde inl_OutsideXZ
+  arg a:s32=17316
+  arg b:s32=17506
+  arg c:s32=17220
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,419,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=17220
+llamada 7 paso=1
+  desde inl_OutsideXZ
+  arg a:s32=17018
+  arg b:s32=17506
+  arg c:s32=17584
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,419,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=17018
+llamada 8 paso=1
+  desde inl_OutsideXZ
+  arg a:s32=16360
+  arg b:s32=17018
+  arg c:s32=17584
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,419,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=16360
+llamada 9 paso=1
+  desde inl_OutsideXZ
+  arg a:s32=16360
+  arg b:s32=17584
+  arg c:s32=17449
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,419,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=16360
+llamada 10 paso=1
+  desde inl_OutsideXZ
+  arg a:s32=16360
+  arg b:s32=17449
+  arg c:s32=16327
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,419,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=16327

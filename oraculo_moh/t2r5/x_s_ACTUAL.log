@@ -1,0 +1,15 @@
+    Finished `release` profile [optimized] target(s) in 0.23s
+     Running unittests src\lib.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_antes\release\build\sim/5d8629f83260d802\out\sim-5d8629f83260d802.exe)
+
+running 8 tests
+test arma_fija::pruebas::la_diferencia_da_la_vuelta_en_16_bits ... ok
+test proyectil::tests::la_mira_usa_el_radio_del_otro_jugador ... ok
+test proyectil::tests::la_mira_ve_al_otro_jugador ... ok
+test proyectil::tests::la_mira_no_ve_el_v2 ... ok
+test jugador::tests::un_enemigo_bajo_la_mira_frena_el_giro ... ok
+test proyectil::tests::la_mira_se_acerca_al_objeto_que_tapa_el_blanco ... ok
+test jugador::tests::apuntando_la_mira_se_mueve_y_la_vista_gira_en_el_borde ... ok
+test proyectil::tests::la_mira_ve_la_caja2 ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 120 filtered out; finished in 0.00s
+

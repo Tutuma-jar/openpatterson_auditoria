@@ -1,0 +1,1 @@
+2508 la granada del jugador 0 (creada en el paso 2413 igual que en el nativo) rebota en el suelo en el 2414 de otra manera (Projectile_Update/Obj_Move de la granada, no de esta tanda): su explosión del 2503 cae en otro sitio y en el 2508 hiere al jugador 0 solo en el nativo

@@ -1,0 +1,44 @@
+# InitHeap src/main/main_text2.c:380 firma: v addr:p size:u32
+llamada 1 paso=0
+  desde rsin
+  arg addr:p=ram:800D17E8
+  arg size:u32=x86:0012B810
+  *addr[0..32]=00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=0,0 h=0
+  despues *addr[0..32]=00 00 00 00 00 00 00 00 7F 2B 01 00 F0 17 0D 80 00 00 00 00 30 00 54 35 00 00 00 00 00 00 00 00
+  mem g_HeapRover (ram:80039C40): 0 -> 2148341744
+  mem g_HeapFirst (ram:80039C44): 0 -> 2148341744
+  mem g_HeapEnd (ram:80039C48): 0 -> 2149568480
+  mem g_HeapInitAddr (ram:80039D50): 0 -> 2148341736
+  mem g_HeapInitSize (ram:80039D54): 0 -> 1226768
+  mem g_HeapSize (ram:80039D60): 0 -> 1226768
+  mem g_HeapAddr (ram:80039D68): 0 -> 2148341736
+  mem g_HeapSerial (ram:80039D70): 0 -> 65536
+  mem g_HeapMinFree (ram:80039D80): 0 -> 76671
+  mem g.g_HeapFree: 0 -> 76671
+  mem ram:800D17F0: 0 -> 76671
+  mem ram:800D17F4: 0 -> 2148341744
+  mem ram:800D17FC: 0 -> 894697520
+  mem ram:801FCFE4: 0 -> 2148341744
+  mem ram:801FCFEC: 0 -> 894774191
+llamada 2 paso=0
+  desde ResetHeap
+  arg addr:p=ram:800D17E8
+  arg size:u32=x86:0012B810
+  *addr[0..32]=00 00 00 00 00 00 00 00 7F 2B 01 00 F0 17 0D 80 00 00 00 00 30 00 54 35 00 00 00 00 00 00 00 00
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=0,0 h=0
+llamada 3 paso=270
+  desde ResetHeap
+  arg addr:p=ram:800D17E8
+  arg size:u32=x86:0012B810
+  *addr[0..32]=00 00 00 00 00 00 00 00 04 1F 00 00 10 21 14 80 00 00 00 00 8B 03 4E 35 00 00 00 00 00 00 00 00
+  gte rot=24610,5,-1005,-2,15390,-81,333,42,8186 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  despues *addr[0..32]=00 00 00 00 00 00 00 00 7F 2B 01 00 F0 17 0D 80 00 00 00 00 30 00 54 35 00 00 00 00 00 00 00 00
+  mem g_HeapPeak (ram:80039D58): 69882 -> 0
+  mem g_HeapSerial (ram:80039D70): 2228224 -> 65536
+  mem g_HeapUsed (ram:80039D78): 68640 -> 0
+  mem g_HeapMinFree (ram:80039D80): 6789 -> 76671
+  mem g.g_HeapFree: 8031 -> 76671
+  mem ram:800D17F0: 7940 -> 76671
+  mem ram:800D17F4: 2148802832 -> 2148341744
+  mem ram:800D17FC: 894305163 -> 894697520

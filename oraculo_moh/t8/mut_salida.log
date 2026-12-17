@@ -1,0 +1,26 @@
+m01 Camera_BuildMatrix (af9d699) detectada: thread 'camera_build_matrix' (24136) panicked at tools\oraculo\tests\t8_m07.rs:112:13: / assertion `left == right` failed: apuntar_1_1 paso 1: ojo [-12982, 179, 16965], mirada [-12795, 181, 16896], lado [-13051, 179, 16777]
+m02 Camera_BuildMatrix (af9d699) detectada: thread 'camera_build_matrix' (7364) panicked at tools\oraculo\tests\t8_m07.rs:112:13: / assertion `left == right` failed: apuntar_1_1 paso 97: ojo [-10997, 206, 16348], mirada [-10903, 208, 16171], lado [-11174, 206, 16253]
+m03 Camera_BuildMatrix (af9d699) detectada: thread 'moon_draw' (28728) panicked at tools\oraculo\tests\t8_m07.rs:863:17: / thread 'camara_de_la_muerte' (30488) panicked at tools\oraculo\tests\t8_m07.rs:166:17:
+m04 Camera_StepOffsets (af9d699) detectada: thread 'camera_step_offsets' (35096) panicked at tools\oraculo\tests\t8_m07.rs:261:17: / assertion `left == right` failed: nivel_1_3 paso 1451: eyeOff
+m05 Camera_Follow (af9d699) detectada: thread 'camera_vista_animada' (35764) panicked at tools\oraculo\tests\t8_m07.rs:297:13: / assertion `left == right` failed: nivel_1_3 paso 1476
+m06 Camera_UpdateLookAt (af9d699) detectada: thread 'camera_vista_animada' (19396) panicked at tools\oraculo\tests\t8_m07.rs:297:13: / assertion `left == right` failed: nivel_1_3 paso 1451
+m07 Camera_Update (af9d699) detectada: thread 'la_camara_de_la_muerte' (20576) panicked at crates\game\tests\disco.rs:1157:9:
+m08 Camera_Update (af9d699) detectada: thread 'la_camara_de_la_muerte' (33736) panicked at crates\game\tests\disco.rs:1202:9: / assertion `left == right` failed: 0
+m09 Camera_ResetOffsets (af9d699) detectada: thread 'camera_reset_offsets' (10616) panicked at tools\oraculo\tests\t8_m07.rs:537:13: / assertion `left == right` failed: apuntar_1_1 paso 0
+m10 Camera_ResetOffsets (af9d699) detectada: thread 'la_camara_de_la_muerte_agachado' (8856) panicked at crates\game\tests\disco.rs:1985:5: / assertion `left == right` failed
+m11 Camera_FromAnim (af9d699) detectada: thread 'camera_from_anim' (22748) panicked at tools\oraculo\tests\t8_m07.rs:405:13: / assertion `left == right` failed: nivel_1_3 llamada 1 paso 1451
+m12 Camera_PoseModel (af9d699) detectada: thread 'camera_from_anim' (19752) panicked at tools\oraculo\tests\t8_m07.rs:419:17:
+m13 Camera_Shake (af9d699) detectada: thread 'camera_shake' (30060) panicked at tools\oraculo\tests\t8_m07.rs:474:17: / assertion `left == right` failed
+m14 Camera_Update (af9d699) detectada: thread 'camera_shake' (26872) panicked at tools\oraculo\tests\t8_m07.rs:511:17: / assertion `left == right` failed: nivel_4_2 sacudida del paso 356, en el paso 358
+m15 Camera_Init (af9d699) detectada: thread 'camera_init' (36212) panicked at tools\oraculo\tests\t8_m07.rs:972:13: / assertion `left == right` failed: apuntar_1_1 paso 0
+m16 Camera_Create (af9d699) detectada: thread 'la_camara_de_la_muerte' (35120) panicked at crates\game\tests\disco.rs:1197:9: / assertion `left == right` failed: 0
+m17 Camera_Create (af9d699) detectada: thread 'la_camara_de_la_muerte' (32888) panicked at crates\game\tests\disco.rs:1198:9: / assertion `left == right` failed: 0
+m18 Stars_Init (af9d699) detectada: thread 'stars_init' (15752) panicked at tools\oraculo\tests\t8_m07.rs:601:17: / assertion `left == right` failed: apuntar_1_1 paso 0: g_StarPos+0x8
+m19 Sky_FillGradient (af9d699) detectada: thread 'sky_fill_gradient' (22048) panicked at tools\oraculo\tests\t8_m07.rs:671:17: / assertion `left == right` failed: apuntar_1_1 paso 1 búfer 1: banda 5 0xb8
+m20 Sky_FillGradient (af9d699) detectada: thread 'sky_fill_gradient' (10860) panicked at tools\oraculo\tests\t8_m07.rs:671:17: / assertion `left == right` failed: apuntar_1_1 paso 251 búfer 0: banda 0 0x4
+m21 Sky_FillGradientAlt (af9d699) detectada: thread 'sky_fill_gradient_alt' (36140) panicked at tools\oraculo\tests\t8_m07.rs:738:17: / assertion `left == right` failed: nivel_2_3 paso 60: gris
+m22 Moon_Draw (af9d699) detectada: thread 'moon_draw' (1608) panicked at tools\oraculo\tests\t8_m07.rs:831:36:
+m23 Moon_InitPrims (af9d699) detectada: thread 'moon_draw' (7064) panicked at tools\oraculo\tests\t8_m07.rs:863:17:
+m24 ObjDef_InitFromTSP (af9d699) detectada: thread 'objdef_init_from_tsp' (8420) panicked at tools\oraculo\tests\t8_m07.rs:943:17: / assertion `left == right` failed: apuntar_1_1 slot 0
+m25 Compartment_LoadNow (af9d699) detectada: thread 'objdef_init_from_tsp' (7072) panicked at tools\oraculo\tests\t8_m07.rs:907:13: / assertion `left == right` failed: apuntar_1_1 slot 0
+fin

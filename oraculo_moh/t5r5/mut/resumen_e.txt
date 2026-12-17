@@ -1,0 +1,9 @@
+e1_caja_con_rot sim:el_lado_de_la_caja_va_con_la_matriz 101
+e2_rumbo_menos1 enemy_set_attachments 101
+e3_suelta_de_los_pies enemy_set_attachments 0
+e5_frente_sin_cabeceo attachment_launch 101
+x10_bala_dano_mitad enemy_on_damage 101
+x11_bala_dano_mas1 enemy_on_damage 101
+e7_umbral_vel_y enemy_set_attachments 101
+status: ''
+FIN

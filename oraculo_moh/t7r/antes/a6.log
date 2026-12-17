@@ -1,0 +1,34 @@
+
+running 2 tests
+test sound_calc_volume ... FAILED
+test sound_to_listener ... FAILED
+
+failures:
+
+---- sound_calc_volume stdout ----
+
+thread 'sound_calc_volume' (36416) panicked at tools\oraculo\tests\t7_m06.rs:1701:13:
+assertion `left == right` failed: apuntar_1_1 paso 397: voz 2, volumen 0xFF0000, [200, -276, 197]
+  left: [8512, 12608]
+ right: [6272, 14400]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- sound_to_listener stdout ----
+
+thread 'sound_to_listener' (36372) panicked at tools\oraculo\tests\t7_m06.rs:1614:13:
+assertion `left == right` failed: apuntar_1_1 paso 56: [[-1238, -2, -8116], [-50, 5130, 6], [8098, 82, -1234]] [-7745, 296, 15778] [-11170, 476, 16374]
+  left: [72, -214, 3473]
+ right: [145, -269, 6947]
+
+
+failures:
+    sound_calc_volume
+    sound_to_listener
+
+test result: FAILED. 0 passed; 2 failed; 0 ignored; 0 measured; 24 filtered out; finished in 0.76s
+
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\app)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\tools\oraculo)
+    Finished `release` profile [optimized] target(s) in 14.68s
+     Running tests\t7_m06.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision_tmp\release\build\oraculo/030c67ae62df3524\out\t7_m06-030c67ae62df3524.exe)
+error: test failed, to rerun pass `-p oraculo --test t7_m06`

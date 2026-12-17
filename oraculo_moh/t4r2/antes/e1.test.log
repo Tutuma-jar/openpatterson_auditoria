@@ -1,0 +1,49 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R2\crates\sim)
+warning: unused variable: `pos`
+   --> crates\sim\src\enemigo.rs:950:36
+    |
+950 | pub fn al_nacer(clase: ClaseActor, pos: Vec3Fx, rot: [i32; 3]) -> AlNacer {
+    |                                    ^^^ help: if this is intentional, prefix it with an underscore: `_pos`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `rot`
+   --> crates\sim\src\enemigo.rs:950:49
+    |
+950 | pub fn al_nacer(clase: ClaseActor, pos: Vec3Fx, rot: [i32; 3]) -> AlNacer {
+    |                                                 ^^^ help: if this is intentional, prefix it with an underscore: `_rot`
+
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R2\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R2\tools\oraculo)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R2\crates\net)
+warning: `sim` (lib) generated 2 warnings (run `cargo fix --lib -p sim` to apply 2 suggestions)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R2\crates\render)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R2\crates\app)
+    Finished `release` profile [optimized] target(s) in 1m 05s
+     Running tests\t4_m04.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision\release\build\oraculo/bd77cffa570f5807\out\t4_m04-bd77cffa570f5807.exe)
+
+running 5 tests
+Ai_FindScenePoint: 872 llamadas comparadas; saltadas {"mira los puntos ocupados": 108}
+test ai_find_scene_point ... ok
+AnimCmd_GetQuadrant: 26 llamadas comparadas; saltadas {"el otro objeto sale de una variable": 4}
+test anim_cmd_get_quadrant ... ok
+AnimCmd_FindScenePoint: 872 llamadas comparadas; saltadas {"mira los puntos ocupados": 108}
+test anim_cmd_find_scene_point ... ok
+AnimCmd_SendMsgSelf: 15 llamadas comparadas; saltadas {"sin su Msg_Send en los vectores": 239}
+test anim_cmd_send_msg_self ... ok
+personaje_al_nacer: 46 llamadas comparadas; saltadas {"no es desde Entity_SpawnPosed": 1183, "no es un soldado ni un perro": 38}
+  1_3 llamada 16 (paso 224): Perro: nativo pos [47579136, 81199104, 397017088] rot [0, 40960000, 0] m [[2353, 0, 3352], [0, 4096, 0], [-3352, 0, 2353]]; port pos [0, 0, 0] rot [0, 0, 0] m [[4096, 0, 0], [0, 4096, 0], [0, 0, 4096]]
+
+thread 'personaje_al_nacer' (9864) panicked at tools\oraculo\tests\t4_m04.rs:468:9:
+personaje_al_nacer: 1 llamadas distintas del nativo; la primera: 1_3 llamada 16 (paso 224): Perro: nativo pos [47579136, 81199104, 397017088] rot [0, 40960000, 0] m [[2353, 0, 3352], [0, 4096, 0], [-3352, 0, 2353]]; port pos [0, 0, 0] rot [0, 0, 0] m [[4096, 0, 0], [0, 4096, 0], [0, 0, 4096]]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test personaje_al_nacer ... FAILED
+
+failures:
+
+failures:
+    personaje_al_nacer
+
+test result: FAILED. 4 passed; 1 failed; 0 ignored; 0 measured; 68 filtered out; finished in 11.08s
+
+error: test failed, to rerun pass `-p oraculo --test t4_m04`

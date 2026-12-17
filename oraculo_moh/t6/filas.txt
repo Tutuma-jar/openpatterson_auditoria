@@ -1,0 +1,173 @@
+172
+Entity_SpawnOnce|T|func|L+2P|crates/sim/src/guion.rs:806 (crear_entidad)|||
+Script_DeleteObj|T|func|L+2P|crates/sim/src/guion.rs:888 (borrar_objeto)|||
+Level_SetState|T|func|L|crates/sim/src/guion.rs:914 (estado_nivel); crates/app/src/lib.rs:875 |||
+SpawnEffect|T|func|L+2P|crates/sim/src/guion.rs:928 (efecto)|||
+ScriptSound_Play|P|func|L+2P|crates/sim/src/guion.rs:1660 (sonido_guion)|||
+ScriptSound_Stop|P|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion)|||
+ShowScriptText|P|func|L+2P|crates/sim/src/guion.rs:425 (mostrar_texto); crates/app/src/hud.rs:122|||
+Entity_HasTag|V|func|L+2P|crates/sim/src/guion.rs:349 (tiene_etiqueta)|||
+Entity_ShareTag|V|func|L+2P|crates/sim/src/guion.rs:354 (comparten_etiqueta)|||
+RunQuery|T|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion)|||
+Objective_Add|V|func|L+2P|crates/sim/src/guion.rs:571 (objetivo)|||
+Objective_Remove|V|func|L+2P|crates/sim/src/guion.rs:585 (quitar_objetivo)|||
+Objective_Complete|T|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion)|||
+ScriptTexAnim_Step|T|func|L+2P|crates/sim/src/guion.rs:1612 (paso_textura)|||
+ScriptTexAnim_SetFrame|T|func|L+2P|crates/sim/src/guion.rs:1612 (paso_textura)|||
+Objective_IsDone|T|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion)|||
+Query_IsPlayer|T|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion)|||
+Query_IsDead|T|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion)|||
+Obj_SetGoal|T|func|L|crates/sim/src/guion.rs:988 (destino)|||
+Tim_UploadCount|P|func|L+2P|crates/assets/src/tim.rs:73 (parse); crates/game/src/nivel.rs:80 (imag|||
+LoadTexture|P|func|L+2P|crates/game/src/nivel.rs:80 (imagen); crates/app/src/lib.rs:1036 (most|||
+ObjDef_RelocVerts|V|func|L+2P|crates/assets/src/bsd/objdef.rs:333 (vert_file)|||
+Tim_UploadList|P|func|L+2P|crates/assets/src/tim.rs:177 (parse_list); crates/assets/src/tim.rs:25|||
+SceneDef_LoadSoundBanks|P|func|L+2P|crates/assets/src/taf.rs:22 (parse); crates/game/src/nivel.rs:137 (car|||
+SceneFree_Stub|T|func|L+2P|ninguno|||
+FreeLevelData|P|func|L+2P|crates/app/src/lib.rs:1380 (volver_a_shell); crates/app/src/lib.rs:102|||
+SceneDef_RelocAnims|V|func|L+2P|crates/assets/src/bsd/skel.rs:225 (parse_anims)|||
+SceneDef_RelocAnimKeys|V|func|L+2P|crates/assets/src/bsd/skel.rs:186 (parse_keys)|||
+SceneDef_RelocBones|V|func|L+2P|crates/assets/src/bsd/skel.rs:253 (parse_bones)|||
+SceneDef_RelocSkinMeshes|V|func|L+2P|crates/assets/src/bsd/skel.rs:310 (parse_skin_meshes)|||
+SceneDef_RelocSkinVertSets|V|func|L+2P|crates/assets/src/bsd/skel.rs:328 (parse_skin_vert_sets); crates/asset|||
+SceneDef_RelocSkinVertGroups|V|func|L+2P|crates/assets/src/bsd/skel.rs:328 (parse_skin_vert_sets)|||
+LoadPropertySets|V|func|L+2P|crates/assets/src/bsd/level.rs:79 (parse_property_sets)|||
+CreatePlayer_Stub|T|func|L+2P|ninguno|||
+ObjDef_Relocate|V|func|L+2P|crates/assets/src/bsd/objdef.rs:388 (parse)|||
+CreateCameraAndPlayer|T|func|L|crates/game/src/partida.rs:34 (crear_seguido); crates/sim/src/mundo.rs|||
+LoadScene|T|func|L+2P|crates/game/src/nivel.rs:137 (cargar_con); crates/assets/src/bsd/mod.r|||
+Obj_SetBoundsFromBox|V|func|L+2P|crates/app/src/personajes.rs:298 (limites_caja); crates/game/src/escen|||
+Prop_OnTouch|T|func|L+2P|crates/sim/src/proyectil.rs:2077 (tocar_objeto); crates/sim/src/proyec|||
+Prop_Create|T|func|L+2P|crates/sim/src/mundo.rs:462 (add_objeto); crates/game/src/escenario.rs|||
+FixedGun_Draw|P|func|L+2P|crates/app/src/lib.rs:1526 (draws)|||
+FixedGun_Update|T|func|L+2P|crates/sim/src/arma_fija.rs:279 (paso_arma_fija); crates/app/src/lib.r|||
+FixedGun_OnTouch|T|func|L+2P|ninguno|||
+FixedGun_Create|T|func|L+2P|crates/sim/src/mundo.rs:462 (add_objeto); crates/game/src/escenario.rs|||
+AnimProp_Update|T|func|L+2P|crates/sim/src/mundo.rs:524 (paso_objetos)|||
+AnimProp_Create|T|func|L+2P|crates/sim/src/mundo.rs:462 (add_objeto); crates/game/src/escenario.rs|||
+SolidProp_Update|T|func|L+2P|crates/sim/src/mundo.rs:524 (paso_objetos)|||
+SolidProp_Create|T|func|L+2P|crates/sim/src/mundo.rs:462 (add_objeto); crates/game/src/escenario.rs|||
+BoxProp_Draw|T|func|L+2P|ninguno|||
+BoxProp_Create|T|func|L+2P|crates/sim/src/mundo.rs:462 (add_objeto); crates/game/src/escenario.rs|||
+Alarm_Create|T|func|L+2P|crates/sim/src/alarma.rs:132 (encender_alarma)|||
+Alarm_Update|P|func|L+2P|crates/sim/src/alarma.rs:206 (paso_alarma)|||
+Alarm_OnDelete|T|func|L+2P|crates/sim/src/alarma.rs:236 (apagar_alarma)|||
+Alarm_Start|T|func|L+2P|crates/sim/src/alarma.rs:100 (alarma_de_guion)|||
+Scene_UpdateAnimColors|V|func|L+2P|crates/sim/src/colores.rs:27 (paso)|||
+Prim_SelectBuffer|P|func|L+2P|ninguno|||
+Prim_Begin|P|func|L+2P|ninguno|||
+Prim_End|P|func|L+2P|ninguno|||
+Scene_Update|V|func|L+2P|crates/sim/src/colores.rs:27 (paso)|||
+Scene_Draw|P|func|L|crates/app/src/lib.rs:1526 (draws)|||
+Compartment_Free|T|func|L+2P|ninguno|||
+Scene_OnDelete|T|func|L+2P|ninguno|||
+Compartments_LoadInitial|T|func|L+2P|crates/game/src/nivel.rs:137 (cargar_con)|||
+Scene_Create|T|func|L+2P|crates/game/src/nivel.rs:137 (cargar_con)|||
+CompStream_Reset|T|func|L+2P|ninguno|||
+CompStream_IsLoaded|T|func|L+2P|ninguno|||
+CompStream_ListMissing|T|func|L+2P|ninguno|||
+CompStream_NotWanted|T|func|L+2P|ninguno|||
+CompStream_ListSpare|T|func|L+2P|ninguno|||
+CompStream_SetZone|T|func|L+2P|ninguno|||
+CompStream_Step|T|func|L+2P|ninguno|||
+DebugPrintf|T|func|L+2P|ninguno|||
+Obj_IsDying|T|func|L+2P|crates/sim/src/guion.rs:718 (vive)|||
+Script_PushVarClass1|V|func|L+2P|crates/sim/src/guion.rs:1376 (variable)|||
+Script_PushVarClass2|V|func|L+2P|crates/sim/src/guion.rs:1376 (variable); crates/game/src/escenario.rs:|||
+Script_PushVarClass3|V|func|L+2P|crates/sim/src/guion.rs:1376 (variable); crates/game/src/escenario.rs:|||
+Script_PushVarClass4|V|func|L+2P|crates/sim/src/guion.rs:1376 (variable); crates/game/src/escenario.rs:|||
+Script_PushVarClass5|V|func|L+2P|crates/sim/src/guion.rs:1376 (variable); crates/game/src/escenario.rs:|||
+Script_PushVarClass6|V|func|L+2P|crates/sim/src/guion.rs:1376 (variable); crates/game/src/escenario.rs:|||
+Script_PushVar|V|func|L+2P|crates/sim/src/guion.rs:1376 (variable)|||
+Script_FlagAddr|T|func|L+2P|crates/sim/src/guion.rs:1344 (bandera); crates/sim/src/guion.rs:1357 (|||
+Script_FindIndex|T|func|L+2P|crates/sim/src/guion.rs:629 (guion_de)|||
+Obj_SetScriptFlags|T|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion)|||
+MsgSys_Init|T|func|L+2P|crates/sim/src/guion.rs:447 (new); crates/sim/src/guion.rs:755 (arranc|||
+MsgSys_Shutdown|T|func|L+2P|ninguno|||
+Msg_Send|T|func|L+2P|crates/sim/src/guion.rs:656 (mandar)|||
+MsgSys_PendingCount|T|func|L+2P|crates/sim/src/guion.rs:785 (paso_guiones)|||
+MsgSys_ProcessNextMessage|T|func|L+2P|crates/sim/src/guion.rs:785 (paso_guiones)|||
+MsgSys_ProcessPendingMessages|T|func|L+2P|crates/sim/src/guion.rs:785 (paso_guiones)|||
+Msg_SendMessageDirectly|T|func|L+2P|crates/sim/src/guion.rs:723 (mensaje_directo)|||
+Msg_Initialize|T|func|L+2P|crates/sim/src/guion.rs:723 (mensaje_directo)|||
+inl_HandlerRefersTo|T|inline|L+2P|crates/sim/src/guion.rs:546 (olvidar)|||
+UnregisterObjectMessages|T|func|L+2P|crates/sim/src/guion.rs:546 (olvidar); crates/sim/src/guion.rs:888 (bo|||
+CreateHandlerRegData|T|func|L+2P|crates/sim/src/guion.rs:447 (new)|||
+FreeHandlerRegData|T|func|L+2P|ninguno|||
+AllocateHandlerRegistration|T|func|L+2P|crates/sim/src/guion.rs:480 (registrar)|||
+FreeHandlerRegistration|T|func|L+2P|ninguno|||
+RegisterMessage|T|func|L+2P|crates/sim/src/guion.rs:480 (registrar); crates/sim/src/guion.rs:596 (|||
+UnregisterMessage|T|func|L+2P|crates/sim/src/guion.rs:513 (quitar); crates/sim/src/guion.rs:596 (cas|||
+SendMessage|T|func|L+2P|crates/sim/src/guion.rs:656 (mandar)|||
+QueueMessage|T|func|L+2P|crates/sim/src/guion.rs:656 (mandar)|||
+inl_ScriptPeek|T|static|L+2P|crates/sim/src/guion.rs:320 (mira)|||
+inl_ScopeObj|T|static|L+2P|crates/sim/src/guion.rs:1029 (correr)|||
+inl_ScopeEntity|T|static|L+2P|crates/sim/src/guion.rs:1029 (correr)|||
+Script_Run|T|func|L+2P|crates/sim/src/guion.rs:1029 (correr)|||
+AlignUp|V|func|L+2P|crates/assets/src/bsd/guion.rs:162 (alinea)|||
+GetHandlerRec|T|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion); crates/sim/src/guion.rs:72|||
+Func_RegisterMsg|T|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion)|||
+Func_UnregisterMsg|T|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion)|||
+Func_SendMsg|T|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion)|||
+Func_SendMsgTo|T|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion)|||
+Func_SetScriptFlags|T|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion)|||
+Func_Spawn|T|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion); crates/sim/src/guion.rs:80|||
+Func_DeleteObj|T|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion)|||
+Func_Effect|T|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion)|||
+Func_PlaySound|P|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion); crates/sim/src/guion.rs:16|||
+Func_StopSound|P|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion)|||
+Func_SetLevelState|T|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion)|||
+Func_Query|T|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion)|||
+Func_AddObjective|T|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion)|||
+Func_RemoveObjective|T|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion)|||
+Func_CompleteObjective|T|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion)|||
+Func_IsObjectiveDone|T|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion)|||
+Func_StepTexAnim|T|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion)|||
+Func_SetTexAnimFrame|T|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion)|||
+Func_ShowText|P|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion); crates/sim/src/guion.rs:42|||
+Func_HasTag|T|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion)|||
+Func_ShareTag|T|func|L+2P|crates/sim/src/guion.rs:1409 (instruccion)|||
+Func_SetGoal|T|func|L|crates/sim/src/guion.rs:1409 (instruccion)|||
+inl_HandleValid|T|inline|L+2P|crates/sim/src/guion.rs:718 (vive)|||
+MsgEvent_HasReceiver|T|func|L+2P|crates/sim/src/guion.rs:765 (atiende)|||
+inl_SetPrevPos|T|static|L+2P|crates/sim/src/mundo.rs:128 (add_jugador)|||
+inl_SetPrevRot|T|static|L+2P|crates/sim/src/mundo.rs:128 (add_jugador)|||
+Obj_PlaceAtEntity|T|func|L+2P|crates/sim/src/guion.rs:858 (colocar_en_entidad)|||
+SpawnEntity|T|func|L+2P|crates/sim/src/jugador.rs:480 (paso); crates/sim/src/mundo.rs:128 (add|||
+SpawnEntityDef|T|func|L+2P|crates/sim/src/guion.rs:806 (crear_entidad)|||
+SpawnEntityPickup|T|func|L|crates/sim/src/guion.rs:806 (crear_entidad)|||
+Entity_OnLeave|T|func|L+2P|crates/sim/src/jugador.rs:480 (paso)|||
+Entity_OnPlayerEnter|T|func|L+2P|crates/sim/src/guion.rs:1797 (volumen); crates/sim/src/jugador.rs:480 |||
+SpawnQueue_Reset|T|func|L+2P|ninguno|||
+SpawnQueue_Push|T|func|L+2P|ninguno|||
+SpawnQueue_Step|T|func|L+2P|ninguno|||
+SpawnQueue_Flush|T|func|L+2P|ninguno|||
+Entity_Spawn|T|func|L+2P|crates/sim/src/guion.rs:806 (crear_entidad)|||
+Obj_LeaveGround|T|func|L+2P|crates/sim/src/jugador.rs:649 (actualizar)|||
+Entity_RelocBase|V|func|L+2P|crates/assets/src/bsd/entity.rs:214 (parse_raw)|||
+Entity_RelocClass2|V|func|L+2P|crates/assets/src/bsd/entity.rs:148 (parse)|||
+Entity_RelocClass6|V|func|L+2P|crates/assets/src/bsd/entity.rs:148 (parse)|||
+Entity_RelocClass3|V|func|L+2P|crates/assets/src/bsd/entity.rs:148 (parse)|||
+Scene_InitEntityScripts|T|func|L+2P|crates/sim/src/guion.rs:755 (arrancar_guiones); crates/game/src/partid|||
+Scene_InitEntities|V|func|L+2P|crates/assets/src/bsd/entity.rs:260 (parse); crates/assets/src/bsd/ent|||
+LoadPaths|V|func|L+2P|crates/assets/src/bsd/level.rs:124 (parse_paths)|||
+FindPlayerStart|V|func|L+2P|crates/game/src/nivel.rs:246 (inicio)|||
+Player_PlaceAtStart|T|func|L+2P|crates/game/src/partida.rs:163 (inicio); crates/sim/src/mundo.rs:128 (|||
+Scene_ClearSpawned|T|func|L+2P|crates/sim/src/guion.rs:755 (arrancar_guiones); crates/game/src/partid|||
+AnimSpinProp_Update|T|func|L+2P|crates/sim/src/mundo.rs:524 (paso_objetos)|||
+AnimSpinProp_Create|T|func|L+2P|crates/sim/src/mundo.rs:462 (add_objeto); crates/game/src/escenario.rs|||
+Trigger_InSphere|V|func|L+2P|crates/sim/src/guion.rs:378 (contiene)|||
+Trigger_InCylinder|V|func|L+2P|crates/sim/src/guion.rs:378 (contiene); crates/sim/src/jugador.rs:1061|||
+Trigger_InBox|V|func|L+2P|crates/sim/src/guion.rs:378 (contiene)|||
+Trigger_Contains|V|func|L+2P|crates/sim/src/guion.rs:378 (contiene)|||
+Trigger_SendEnterPlayer|T|func|L+2P|crates/sim/src/guion.rs:1797 (volumen)|||
+Trigger_SendEnterOther|T|func|L+2P|crates/sim/src/guion.rs:1797 (volumen)|||
+Trigger_OnEnter|T|func|L+2P|crates/sim/src/guion.rs:1797 (volumen)|||
+Trigger_SendLeavePlayer|T|func|L+2P|crates/sim/src/guion.rs:1797 (volumen)|||
+Trigger_SendLeaveOther|T|func|L+2P|crates/sim/src/guion.rs:1797 (volumen)|||
+Trigger_OnLeave|T|func|L+2P|crates/sim/src/guion.rs:1797 (volumen)|||
+Obj_UpdateTriggers|T|func|L+2P|crates/sim/src/guion.rs:1699 (disparadores)|||
+Obj_FindTriggers|T|func|L+2P|crates/sim/src/guion.rs:1699 (disparadores)|||
+Obj_CheckTriggers|T|func|L+2P|crates/sim/src/mundo.rs:149 (paso); crates/sim/src/mundo.rs:1054 (paso|||
+Trigger_SendAction|T|func|L+2P|crates/sim/src/guion.rs:1820 (actuar)|||
+Obj_NotifyTriggers|T|func|L+2P|crates/sim/src/guion.rs:1820 (actuar); crates/sim/src/arma_fija.rs:189|||

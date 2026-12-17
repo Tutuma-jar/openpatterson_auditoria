@@ -1,0 +1,12 @@
+d55c8d5 nativo: Opción --vectores-mem para el tope de líneas mem por llamada -> 0 nativo 0
+2a0ffa3 sim: Bitácora de los eventos que corren los guiones, para las pruebas del oráculo -> 0
+1360cba sim: El jugador corre el guion de su entidad de inicio -> 0
+38e0339 replay: Trazas de regresión con el guion del jugador -> 0
+d0f256b oraculo: Pruebas de T6 de las etiquetas, los volúmenes, los objetivos y los colores animados -> 0
+f39eccb oraculo: Pruebas de T6 de la carga de la escena y las entidades -> 0
+80c43f7 sim: El arma fija cabecea con la cruceta sin triángulo y con el stick izquierdo -> 0
+44a2af7 docs: El orden del jugador y el arma fija, y el suelo de los objetos fijos -> 0
+0c8309a nativo: Emula las escrituras con un inmediato en la memoria baja -> 0 nativo 0
+240a718 oraculo: Enemy_SetRangeVars con el jugador agachado del nativo -> 0
+093c5c7 docs: La matriz del jugador que leen los soldados, también muerto -> 0
+FIN

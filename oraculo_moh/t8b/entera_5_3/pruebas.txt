@@ -1,0 +1,12 @@
+camera_init: 87 llamadas
+camera_shake: 487 sacudidas, 3650 pasos
+camera_reset_offsets: 87 llamadas, 18 muertes (4 con el ojo bajado)
+camera_step_offsets: 2165 pasos
+camera_vista_animada: 2165 pasos
+camera_build_matrix: 58485 matrices (2183 de la cámara de la muerte); la derecha encoge hasta 39 %
+camera_update_primer_paso: 18 muertes del nativo, 8 del port
+camera_from_anim: 2166 llamadas
+camera_pose_model: 2145 llamadas; saltadas 13 sin pose y 8 con la pose mezclada
+camera_update_muerte: 18 muertes (4 agachado), 2165 pasos: 2144 con las metas de la pose de un fotograma, 21 sin ella; 2165 poses; 210 con Obj_StopOnHit
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 26.90s
+

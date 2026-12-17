@@ -1,0 +1,44 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t3_e5\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t3_e5\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t3_e5\tools\oraculo)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t3_e5\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t3_e5\crates\net)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t3_e5\crates\app)
+    Finished `release` profile [optimized] target(s) in 57.53s
+     Running tests\t3_m01.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_t3_antes\release\build\oraculo/a5a48f2fa1468781\out\t3_m01-a5a48f2fa1468781.exe)
+
+running 9 tests
+inl_ToSV: 24 llamadas comparadas
+test inl_to_sv ... ok
+inl_DistXZ: 1051 llamadas comparadas
+test inl_dist_xz ... ok
+inl_DistVec: 1071 llamadas comparadas
+test inl_dist_vec ... ok
+
+thread 'mira_level2p' (5792) panicked at tools\oraculo\tests\t3_m01.rs:323:5:
+jugador.ctl.crossY: paso 660 jugador.ctl.crossY: nativo 71 port 70 (2 pasos)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test mira_level2p ... FAILED
+test estadisticas_level2p ... ok
+player_on_damage: 28 con la esfera a 400, 70 con la ametralladora fija
+Player_OnDamage: 483 llamadas comparadas
+Player_Stand: 99 llamadas comparadas
+test player_stand ... ok
+test player_on_damage ... ok
+
+thread 'mira_stick' (24820) panicked at tools\oraculo\tests\t3_m01.rs:376:9:
+apuntar_stick_1_1: jugador.ctl.crossY: paso 660 jugador.ctl.crossY: nativo 130 port 129 (2 pasos)
+jugador.ctl.pitch: paso 631 jugador.ctl.pitch: nativo 3683520 port 3680595 (59 pasos)
+test mira_stick ... FAILED
+PlayerScale: 1320 llamadas comparadas
+test player_scale ... ok
+
+failures:
+
+failures:
+    mira_level2p
+    mira_stick
+
+test result: FAILED. 7 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.65s
+
+error: test failed, to rerun pass `-p oraculo --test t3_m01`

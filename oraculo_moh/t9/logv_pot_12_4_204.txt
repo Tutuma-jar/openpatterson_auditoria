@@ -1,0 +1,2 @@
+nativo: pasos hechos; vsync=14410 paso=00001C20 semilla=7D1AF0A8 pos=080400C8,0AD10000,F33E115E salud=00200000 pos2=00476BC6,0AAD0000,FDAB00D7 salud2=00200000; DrawOTag=14396 primitivas=5418361; spu órdenes=15447 voces=756; CD lecturas=128 sectores=2449; lecturas bajas=800
+C:/Users/Pablo/Documents/Proyectos/oraculo_moh/vectores_t9/pot_12_4_204\pot_12_4_204.traza.txt: 0 pasos con mando aproximado

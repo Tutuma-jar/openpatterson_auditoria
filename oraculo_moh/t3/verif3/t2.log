@@ -1,0 +1,155 @@
+    Finished `release` profile [optimized] target(s) in 0.36s
+     Running tests\t2_m02.rs (target\release\build\oraculo/71e0a35edd88d530\out\t2_m02-71e0a35edd88d530.exe)
+
+running 74 tests
+Coll_FindFloor: 197 llamadas iguales (0 con varias zonas candidatas)
+test coll_find_floor_ ... ok
+Coll_FindFloorCopy: 197 llamadas iguales (0 con varias zonas candidatas)
+test coll_find_floor_copy ... ok
+Coll_FindPoly: 196 llamadas iguales
+test coll_find_poly ... ok
+Coll_FloorAt: 197 llamadas iguales
+test coll_floor_at ... ok
+Coll_PointInTri: 360 llamadas iguales
+test coll_point_in_tri ... ok
+Coll_HeightAt: 195 llamadas iguales
+test coll_height_at ... ok
+Coll_WorldFloorAt: 197 llamadas iguales
+test coll_world_floor_at ... ok
+Decal_Add: 119 llamadas iguales (59 la ponen, 60 no)
+test decal_add ... ok
+Coll_TraceTree: 1209 llamadas iguales (648 con choque; 366 con varias zonas candidatas)
+test coll_trace_tree ... ok
+Coll_RayTris: 1259 llamadas iguales (386 con choque)
+test coll_ray_tris ... ok
+Decal_FitOnY: 17 llamadas iguales (3 mueven el centro)
+test decal_fit_on_y ... ok
+Decal_FitOnX: 19 llamadas iguales (2 mueven el centro)
+test decal_fit_on_x ... ok
+Coll_TraceZone: 1200 llamadas iguales (647 con choque; 359 con varias zonas candidatas)
+test coll_trace_zone ... ok
+Decal_FitOnZ: 23 llamadas iguales (2 mueven el centro)
+test decal_fit_on_z ... ok
+Decal_SetQuad: 59 llamadas iguales (0 sin todas las esquinas en el vector)
+test decal_set_quad ... ok
+Floor_FindPoly: 1298 llamadas iguales
+test floor_find_poly ... ok
+Floor_ListZones: 22 listas iguales
+test floor_list_zones ... ok
+FormatNumber: 266 llamadas iguales
+test format_number ... ok
+inl_DotRow0: 1159 llamadas iguales
+test inl_dot_row0 ... ok
+inl_Lerp: 1197 llamadas iguales
+test inl_lerp ... ok
+inl_MinMaxY: 1260 llamadas iguales
+test inl_min_max_y ... ok
+Floor_HeightAt: 1243 llamadas iguales
+test floor_height_at ... ok
+inl_OutsideXZ: 1320 llamadas iguales
+test inl_outside_xz ... ok
+inl_ScaleDamage: 45 llamadas iguales (clases {1, 5, 8})
+test inl_scale_damage ... ok
+inl_RayDots: 1260 llamadas iguales
+test inl_ray_dots ... ok
+inl_SubSV: 1260 llamadas iguales
+test inl_sub_sv ... ok
+nativo: 32 balas nacen quietas en 1_1; port: 4 comprobadas
+test la_bala_del_jugador_no_se_mueve_al_nacer_si_es_el_ultimo ... ok
+Floor_PointInTri: 1320 llamadas iguales
+test floor_point_in_tri ... ok
+Obj_BoundsTouch: 1320 llamadas iguales (23 se tocan)
+test obj_bounds_touch ... ok
+Obj_DirToLocal: 371 llamadas iguales
+test obj_dir_to_local ... ok
+Obj_Collide: 791 llamadas (429 sin planos, 0 con un objeto escalado, 6 chocan)
+test obj_collide ... ok
+Player_UpdateAim: 15204 llamadas iguales (1860 acercan el blanco, 779 marcan; 44138 objetos mirados: 22569 con caja, 4518 jugadores)
+test mira_del_jugador ... ok
+Floor_ZoneAt: 1320 llamadas iguales
+test floor_zone_at ... ok
+Obj_Hurt: 328 llamadas iguales (268 al jugador, 20 mueren, 0 invulnerables)
+test obj_hurt ... ok
+Obj_PointsToLocal: 407 llamadas iguales
+test obj_points_to_local ... ok
+Obj_RayParts: 756 llamadas iguales (107 cortan)
+test obj_ray_parts ... ok
+Obj_SetBoxFromPoints: 64 llamadas iguales (1792 palabras de planos, 896 sin cambio)
+test obj_set_box_from_points ... ok
+Obj_FindFloor: 1202 llamadas iguales; 118 con varias zonas con suelo, 78 distintas
+test obj_find_floor ... ok
+Obj_FloorHeight: 1202 llamadas iguales; 118 con varias zonas con suelo, 78 distintas
+test obj_floor_height ... ok
+Obj_RayPartsFromPrev: 756 llamadas iguales (107 cortan)
+test obj_ray_parts_from_prev ... ok
+Obj_TraceLine: 123 llamadas iguales (3 cortan)
+test obj_trace_line ... ok
+Obj_TraceMove: 279 llamadas iguales (246 sin planos, 0 cortan; corte_cara da lo mismo en 33)
+test obj_trace_move ... ok
+Obj_TraceFromPrev: 801 llamadas iguales (411 cortan)
+test obj_trace_from_prev ... ok
+objetos que ve la mira: {1770: true, 1771: false, 1772: false, 1774: false, 1775: false, 1776: true, 1777: true, 1778: false, 1779: false}
+test objetos_que_ve_la_mira ... ok
+Projectile_AimAngles: 373 llamadas iguales (369 hacia un blanco)
+test projectile_aim_angles ... ok
+Projectile_SetTracer: 524 llamadas iguales (0 con prevPos distinto de pos)
+test projectile_set_tracer ... ok
+Obj_TraceSphere: 1140 llamadas iguales (107 cortan)
+test obj_trace_sphere ... ok
+Vec_AnglesTo: 462 llamadas iguales
+test vec_angles_to ... ok
+Vec_AnglesTo al azar: 20000 iguales; 10000 con puntos enteros, 5780 con una diferencia de 0x8000 o más
+test vec_angles_to_al_azar ... ok
+Vec_DirToAngles: 44 llamadas iguales
+test vec_dir_to_angles ... ok
+Wall_BoxTouchesPlane: 1065 llamadas iguales
+test wall_box_touches_plane ... ok
+radio del otro jugador en la mira: el 1 mira al 0 2290 iguales (12 en pasos en que cambia), el 0 mira al 1 2228 iguales (3 en pasos en que cambia)
+test radio_del_otro_jugador_en_la_mira ... ok
+Wall_PlaneDist: 1032 llamadas iguales
+test wall_plane_dist ... ok
+Wall_PushOut: 939 llamadas iguales
+test wall_push_out ... ok
+Wall_TestTri: 1320 llamadas iguales (7 pueden llegar a NCLIP en planta)
+test wall_test_tri ... ok
+Wall_TriNear: 1119 llamadas iguales
+test wall_tri_near ... ok
+Wall_PickPlane: 1027 llamadas iguales (12 con más de 8 planos sin comparar)
+test wall_pick_plane ... ok
+Obj_SlideOnWalls: 723 llamadas sin IA iguales (158 con paredes cerca); 597 con IA sin comparar
+test obj_slide_on_walls ... ok
+Walls_Collect: 1236 llamadas iguales (114 con planos)
+test walls_collect ... ok
+Obj_SetPartKinds: 1258 llamadas iguales (205 cambian piezas, 133 sin piezas, 379 de soldados y perros)
+test obj_set_part_kinds ... ok
+Walls_CollectInZone: 1236 llamadas iguales (114 con planos; 230 con varias zonas cercanas)
+test walls_collect_in_zone ... ok
+Walls_CollectTris: 1301 llamadas iguales (76 añaden; 0 con count > 16 sin comparar)
+test walls_collect_tris ... ok
+Walls_ListZones: 22 listas iguales
+test walls_list_zones ... ok
+Walls_ZoneAt: 1320 llamadas iguales
+test walls_zone_at ... ok
+Walls_ZoneNear: 1320 llamadas iguales
+test walls_zone_near ... ok
+World_FloorAt: 1194 llamadas iguales; 76 con varias zonas con suelo, 60 distintas (divergencia «El suelo con varias zonas»)
+test world_floor_at ... ok
+World_TraceLine: 1156 llamadas iguales (736 con choque)
+test world_trace_line ... ok
+Zone_Contains: 1229 llamadas iguales
+test zone_contains ... ok
+Zone_FindFloor: 1309 llamadas iguales (394 con varias zonas candidatas)
+test zone_find_floor ... ok
+Zone_FloorAt: 1270 llamadas iguales
+test zone_floor_at ... ok
+Zone_Init: 88 zonas iguales
+test zone_init ... ok
+Zone_Register: 88 zonas iguales
+test zone_register ... ok
+Zone_TouchesSegment: 1188 llamadas iguales (3 la cruzan)
+test zone_touches_segment ... ok
+Zones_Collect: 21 listas iguales
+test zones_collect ... ok
+
+test result: ok. 74 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 39.13s
+

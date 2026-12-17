@@ -1,0 +1,121 @@
+# inl_Max src/level/inlines.h:101 static firma: s32 a:s32 b:s32
+llamada 1 paso=0
+  desde Sound_DistVolume
+  arg a:s32=0
+  arg b:s32=256
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=256
+llamada 2 paso=0
+  desde Sound_DistVolume
+  arg a:s32=0
+  arg b:s32=4096
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=4096
+llamada 3 paso=0
+  desde inl_Max3
+  arg a:s32=26
+  arg b:s32=57
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=57
+llamada 4 paso=0
+  desde inl_Max3
+  arg a:s32=57
+  arg b:s32=82
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=82
+llamada 5 paso=0
+  desde inl_Max3
+  arg a:s32=124
+  arg b:s32=99
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=124
+llamada 6 paso=0
+  desde inl_Max3
+  arg a:s32=124
+  arg b:s32=40
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=124
+llamada 7 paso=1
+  desde Obj_CalcHitPoints
+  arg a:s32=32767
+  arg b:s32=-12882
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-12982,179,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=32767
+llamada 8 paso=1
+  desde Obj_CalcHitPoints
+  arg a:s32=32767
+  arg b:s32=279
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-12982,179,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=32767
+llamada 9 paso=1
+  desde Obj_CalcHitPoints
+  arg a:s32=32767
+  arg b:s32=17065
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-12982,179,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=32767
+llamada 10 paso=1
+  desde inl_OutsideXZ
+  arg a:s32=-13370
+  arg b:s32=-13369
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,419,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=-13369
+llamada 11 paso=1
+  desde inl_OutsideXZ
+  arg a:s32=-13544
+  arg b:s32=-13369
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,419,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=-13369
+llamada 12 paso=1
+  desde inl_OutsideXZ
+  arg a:s32=-13369
+  arg b:s32=-13584
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,419,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=-13369
+llamada 13 paso=1
+  desde inl_OutsideXZ
+  arg a:s32=-13369
+  arg b:s32=-13368
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,419,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=-13368
+llamada 14 paso=1
+  desde inl_OutsideXZ
+  arg a:s32=-13584
+  arg b:s32=-13368
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,419,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=-13368
+llamada 15 paso=1
+  desde inl_OutsideXZ
+  arg a:s32=-13368
+  arg b:s32=-13313
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,419,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=-13313
+llamada 16 paso=1
+  desde inl_OutsideXZ
+  arg a:s32=-13313
+  arg b:s32=-13347
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,419,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=-13313
+llamada 17 paso=1
+  desde inl_OutsideXZ
+  arg a:s32=-13338
+  arg b:s32=-13281
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,419,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=-13281
+llamada 18 paso=1
+  desde inl_OutsideXZ
+  arg a:s32=-13281
+  arg b:s32=-13369
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,419,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=-13281
+llamada 19 paso=1
+  desde inl_OutsideXZ
+  arg a:s32=-13281
+  arg b:s32=-13227
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,419,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=-13227
+llamada 20 paso=1
+  desde inl_OutsideXZ
+  arg a:s32=-13227
+  arg b:s32=-13368
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,419,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=-13227

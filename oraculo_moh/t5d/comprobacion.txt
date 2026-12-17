@@ -1,0 +1,4 @@
+t5d (REHAZ T5, E2): Enemy_SetAttachments de 4_2, 4_3, 5_3 y 9_2 con --vectores-max 1500 --vectores-ctl 1 --vectores-jugador 1.
+Las 1500 llamadas de cada una son las mismas que las de t5c (mismo número y paso). Quitando las líneas
+`*g_pPlayerObj.` y el valor de antes de las líneas `mem` (restos del anfitrión en la memoria recién reservada
+para la granada), los archivos son idénticos a los de t5c (cmp). Los de t5c quedan en t5d/anteriores.

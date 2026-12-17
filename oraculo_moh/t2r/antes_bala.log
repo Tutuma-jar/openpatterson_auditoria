@@ -1,0 +1,30 @@
+   Compiling libgte v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T2R_antes\crates\libgte)
+   Compiling disc v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T2R_antes\crates\disc)
+   Compiling platform v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T2R_antes\crates\platform)
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T2R_antes\crates\sim)
+   Compiling assets v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T2R_antes\crates\assets)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T2R_antes\crates\game)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T2R_antes\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T2R_antes\crates\net)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T2R_antes\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T2R_antes\crates\app)
+    Finished `release` profile [optimized] target(s) in 54.58s
+     Running tests\t2_m02.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_antes\release\build\oraculo/71e0a35edd88d530\out\t2_m02-71e0a35edd88d530.exe)
+
+running 1 test
+
+thread 'la_bala_del_jugador_no_se_mueve_al_nacer_si_es_el_ultimo' (21680) panicked at tools\oraculo\tests\t2_m02.rs:2590:17:
+assertion `left == right` failed: port, paso 150: la bala del jugador se ha movido al nacer
+  left: Vec3Fx { x: Fx(-625768768), y: Fx(16204736), z: Fx(1035279552) }
+ right: Vec3Fx { x: Fx(-668336128), y: Fx(14483456), z: Fx(1042808832) }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test la_bala_del_jugador_no_se_mueve_al_nacer_si_es_el_ultimo ... FAILED
+
+failures:
+
+failures:
+    la_bala_del_jugador_no_se_mueve_al_nacer_si_es_el_ultimo
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 67 filtered out; finished in 0.64s
+
+error: test failed, to rerun pass `-p oraculo --test t2_m02`

@@ -1,0 +1,141 @@
+Mem_AllocFromSizes|V|nativo_level|||nivel_2_1: 1 llamadas, primera en el paso 0 (17 en|memoria del original: el port no reparte un montón de la PSX (diseño)|aceptada: di|crates/assets/src/bsd/mod.rs:87 (Bsd::pa
+CdLoadFileBestFit|V|nativo_level|||nivel_2_1: 1 llamadas, primera en el paso 0 (17 en|el port lee el disco con su lector ISO 9660 (crate disc): no hay equiv|aceptada: di|crates/assets/src/bsd/mod.rs:87 (Bsd::pa
+Level_ReadOptions|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 1 llamadas, primera en el paso 0 (17 en|||crates/game/src/shell/progreso.rs:292 (d
+Level_ReadOptions|T|nativo_level2p|||nivel_2_1: 1 llamadas, primera en el paso 0 (17 en|nativo_level2p: el nativo de dos jugadores no está montado (N1/N2 solo|pendiente: f|crates/app/src/lib.rs:375 (opciones_part
+Frame_Wait|P|nativo_level|||nivel_2_1: 1799 llamadas, primera en el paso 1 (30|P: no hay todavía comparador de primitivas ni de órdenes de la SPU (el|pendiente: f|ninguno
+Frame_Flush|P|nativo_level|||nivel_2_1: 1799 llamadas, primera en el paso 1 (30|P: no hay todavía comparador de primitivas ni de órdenes de la SPU (el|pendiente: f|crates/app/src/lib.rs:2151 (frame)
+Frame_Begin|P|nativo_level|||nivel_2_1: 1799 llamadas, primera en el paso 1 (30|P: no hay todavía comparador de primitivas ni de órdenes de la SPU (el|pendiente: f|crates/app/src/lib.rs:2151 (frame); crat
+Frame_IdleStep|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 3596 llamadas, primera en el paso 1 (61|||crates/sim/src/guion.rs:785 (paso_guione
+Frame_IdleWork|T|nativo_level||||inalcanzable en el nativo: el VSync del arnés llega sin espera, así qu|rechazada: n|crates/sim/src/guion.rs:785 (paso_guione
+Frame_Sync|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 1799 llamadas, primera en el paso 1 (30|||crates/platform/src/time.rs:52 (advance)
+Frame_VSyncCallback|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 3599 llamadas, primera en el paso 0 (61|||ninguno
+inl_PushMatrix|P|nativo_level|||nivel_2_1: 8629 llamadas, primera en el paso 1 (25|P: no hay todavía comparador de primitivas ni de órdenes de la SPU (el|pendiente: f|ninguno
+inl_PopMatrix|P|nativo_level|||nivel_2_1: 8629 llamadas, primera en el paso 1 (25|P: no hay todavía comparador de primitivas ni de órdenes de la SPU (el|pendiente: f|ninguno
+inl_Abs|T|nativo_level|igual|tools/oraculo/tests/t1_m13.rs::inl_abs|nivel_2_1: 1801 llamadas, primera en el paso 1 (72|||ninguno
+inl_Min|T|nativo_level|igual|tools/oraculo/tests/t1_m13.rs::inl_min|nivel_2_1: 341697 llamadas, primera en el paso 1 (|||ninguno
+inl_Max|T|nativo_level|igual|tools/oraculo/tests/t1_m13.rs::inl_max|nivel_2_1: 398615 llamadas, primera en el paso 0 (|||ninguno
+inl_Min3|T|nativo_level|igual|tools/oraculo/tests/t1_m13.rs::inl_min3|nivel_2_1: 97424 llamadas, primera en el paso 1 (3|||ninguno
+inl_Max3|T|nativo_level|igual|tools/oraculo/tests/t1_m13.rs::inl_max3|nivel_2_1: 68660 llamadas, primera en el paso 0 (2|||ninguno
+inl_Rand|V|nativo_level|arreglado|crates/sim/src/rand.rs::tests::el_produc|nivel_1_1: 283 llamadas, primera en el paso 153 (1|||crates/sim/src/rand.rs:25 (hasta)
+inl_DotSV|V|nativo_level|||nivel_1_1: 9543 llamadas, primera en el paso 39 (2|V: los vectores del nativo solo traen los punteros (la matriz del GTE |pendiente: f|crates/sim/src/enemigo.rs:366 (punto_sv)
+inl_DotRow|V|nativo_level|||nivel_1_1: 121 llamadas, primera en el paso 34 (56|V: los vectores del nativo solo traen los punteros (la matriz del GTE |pendiente: f|crates/sim/src/gte.rs:14 (punto); crates
+inl_Dist|V|nativo_level|||nivel_2_1: 1801 llamadas, primera en el paso 1 (72|V: los vectores del nativo solo traen los punteros (la matriz del GTE |pendiente: f|crates/sim/src/enemigo.rs:284 (aprox); c
+inl_ObjFromHandle|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 101232 llamadas, primera en el paso 0 (|||crates/sim/src/entidad.rs:134 (get)
+inl_QuatToMatrix|V|nativo_level|||nivel_2_1: 18902 llamadas, primera en el paso 2 (6|V: los vectores del nativo solo traen los punteros (la matriz del GTE |pendiente: f|crates/assets/src/bsd/pose.rs:101 (quat_
+inl_Scale|V|nativo_level|||nivel_1_1: 4362 llamadas, primera en el paso 39 (1|V: los vectores del nativo solo traen los punteros (la matriz del GTE |pendiente: f|crates/sim/src/rayo.rs:75 (en_hoja)
+inl_TriOnScreen|P|nativo_level|||nivel_1_1: 752 llamadas, primera en el paso 258 (5|P: no hay todavía comparador de primitivas ni de órdenes de la SPU (el|pendiente: f|ninguno
+inl_TriNear|P|nativo_level|||nivel_5_1: 49 llamadas, primera en el paso 407 (52|P: no hay todavía comparador de primitivas ni de órdenes de la SPU (el|pendiente: f|ninguno
+ObjFromHandle|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_1_1: 64 llamadas, primera en el paso 150 (18|||crates/sim/src/entidad.rs:134 (get)
+Level_ResetGraph|P|nativo_level|||nivel_2_1: 1 llamadas, primera en el paso 0 (17 en|P: no hay todavía comparador de primitivas ni de órdenes de la SPU (el|pendiente: f|ninguno
+LevelInit_Stub|T|nativo_level||||inalcanzable: función vacía sin llamadas en el decomp|rechazada: s|ninguno
+Level_InitSystems|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 1 llamadas, primera en el paso 0 (17 en|||crates/app/src/lib.rs:562 (cargar)
+ShutdownSystem|P|nativo_level||||inalcanzable en el oráculo: solo al salir del juego|pendiente: f|ninguno
+MainLoop|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 1799 llamadas, primera en el paso 0 (30|||crates/app/src/lib.rs:1920 (tick); crate
+ResetLevelStats|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 1 llamadas, primera en el paso 0 (22 en|||crates/sim/src/mundo.rs:93 (new)
+Player_Restart|T|nativo_level|arreglado|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 1 llamadas, primera en el paso 0 (22 en|||crates/sim/src/armas.rs:484 (reiniciar);
+Player_NewLife|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 1 llamadas, primera en el paso 0 (22 en|||crates/game/src/partida.rs:259 (vida_nue
+Decals_Reset|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 1 llamadas, primera en el paso 0 (22 en|||crates/game/src/partida.rs:259 (vida_nue
+InitNewLife|T|nativo_level|arreglado|crates/sim/src/cielo.rs::tests::gasta_51|nivel_2_1: 1 llamadas, primera en el paso 0 (22 en|||crates/game/src/partida.rs:259 (vida_nue
+UpdateLevelStats|T|nativo_level||||sin escenario: solo al acabar el nivel (ningún escenario de 1800 pasos|pendiente: f|crates/game/src/partida.rs:358 (resultad
+Level_Exit|T|nativo_level||||sin escenario: solo al acabar el nivel|pendiente: f|crates/app/src/lib.rs:1380 (volver_a_she
+SetBackColor|P|nativo_level|||nivel_2_1: 1 llamadas, primera en el paso 0 (17 en|P: no hay todavía comparador de primitivas ni de órdenes de la SPU (el|pendiente: f|crates/app/src/lib.rs:1228 (frame_desc)
+InitLevel|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 1 llamadas, primera en el paso 0 (17 en|||crates/app/src/lib.rs:562 (cargar)
+Level_Respawn|T|nativo_level|||nivel_1_3: 1 llamadas, primera en el paso 1580 (5 |corre en 5 niveles, siempre después de diferencias anteriores (semilla|rechazada: c|crates/app/src/lib.rs:1095 (vida_nueva_s
+Pause_StrafeEdge|T|nativo_level||||sin escenario: menú de pausa (ninguna grabación pausa)|pendiente: f|ninguno
+Pause_YawEdge|T|nativo_level||||sin escenario: menú de pausa|pendiente: f|ninguno
+inl_CopyText|P|nativo_level||||sin escenario: menú de pausa|pendiente: f|ninguno
+SaveLayers|P|nativo_level||||sin escenario: menú de pausa|pendiente: f|crates/app/src/hud.rs:122 (primitivas)
+MuteVoices|P|nativo_level||||sin escenario: menú de pausa|pendiente: f|crates/app/src/sonido.rs:259 (pausar)
+ShowMain|P|nativo_level||||sin escenario: menú de pausa|pendiente: f|crates/app/src/pausa.rs:153 (panel); cra
+ShowConfirm|P|nativo_level||||sin escenario: menú de pausa|pendiente: f|crates/app/src/pausa.rs:153 (panel); cra
+Pause_Update|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 1799 llamadas, primera en el paso 0 (30|||crates/app/src/pausa.rs:100 (paso); crat
+Level_Run|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 1 llamadas, primera en el paso 0 (17 en|||crates/app/src/lib.rs:1920 (tick); crate
+inl_Cheat|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 2 llamadas, primera en el paso 0 (34 en|||ninguno
+level_entry|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 1 llamadas, primera en el paso 0 (17 en|||crates/app/src/lib.rs:1397 (jugar); crat
+PauseSprites_Reset|T|nativo_level||||sin escenario: menú de pausa|pendiente: f|ninguno
+PauseSprites_Link|P|nativo_level|||nivel_2_1: 1799 llamadas, primera en el paso 1 (30|P: no hay todavía comparador de primitivas ni de órdenes de la SPU (el|pendiente: f|ninguno
+Level_ShowEndScreen|P|nativo_level||||sin escenario: pantalla de fin de nivel|pendiente: f|crates/app/src/lib.rs:1028 (apagar); cra
+SimpleObjectDeleteHandler|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 2 llamadas, primera en el paso 1 (707 e|||crates/sim/src/guion.rs:888 (borrar_obje
+ObjectDeleteHandler|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 1 llamadas, primera en el paso 1 (39 en|||crates/sim/src/guion.rs:888 (borrar_obje
+Obj_InViewDist|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 5453 llamadas, primera en el paso 6 (12|||ninguno
+Obj_TickOffscreen|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 5453 llamadas, primera en el paso 6 (12|||ninguno
+Obj_DefaultDraw|P|nativo_level|||nivel_2_1: 12560 llamadas, primera en el paso 1 (1|P: no hay todavía comparador de primitivas ni de órdenes de la SPU (el|pendiente: f|crates/app/src/lib.rs:1526 (draws); crat
+Obj_UpdateMatrix|V|nativo_level|igual|tools/oraculo/tests/t1_m13.rs::obj_updat|nivel_2_1: 16189 llamadas, primera en el paso 0 (2|||crates/sim/src/gte.rs:25 (rot_yxz); crat
+Obj_RotMatrix|V|nativo_level|igual|tools/oraculo/tests/t1_m13.rs::obj_updat|nivel_2_1: 10761 llamadas, primera en el paso 6 (7|||crates/sim/src/gte.rs:25 (rot_yxz)
+ObjDef_Get|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 267 llamadas, primera en el paso 0 (411|||ninguno
+ObjDef_Find|V|nativo_level|||nivel_2_1: 29 llamadas, primera en el paso 0 (768 |el port resuelve los ObjDef por índice al cargar (assets), no por búsq|rechazada: h|crates/assets/src/bsd/mod.rs:113 (obj_de
+InitRenderObject|P|nativo_level|||nivel_2_1: 16 llamadas, primera en el paso 0 (375 |P: no hay todavía comparador de primitivas ni de órdenes de la SPU (el|pendiente: f|crates/app/src/personajes.rs:349 (add)
+RenderObj_InitByType|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 3 llamadas, primera en el paso 0 (181 e|||crates/sim/src/anim.rs:466 (cambiar_mode
+FreeRenderObject|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 6 llamadas, primera en el paso 0 (475 e|||ninguno
+Obj_InitDefaults|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 11 llamadas, primera en el paso 0 (876 |||crates/sim/src/mundo.rs:462 (add_objeto)
+Obj_Create|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 11 llamadas, primera en el paso 0 (876 |||crates/sim/src/mundo.rs:462 (add_objeto)
+ObjList_InsertAfterCamera|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 10 llamadas, primera en el paso 0 (535 |||crates/sim/src/mundo.rs:524 (paso_objeto
+ObjList_Append|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_1_1: 51 llamadas, primera en el paso 150 (32|||ninguno
+FrameEnd_Stub|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 1799 llamadas, primera en el paso 0 (30|||ninguno
+ObjList_Remove|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 2 llamadas, primera en el paso 1 (720 e|||crates/sim/src/entidad.rs:124 (borrar)
+Obj_Delete|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 2 llamadas, primera en el paso 1 (720 e|||crates/sim/src/guion.rs:888 (borrar_obje
+Obj_UpdateAll|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 1800 llamadas, primera en el paso 1 (30|||crates/sim/src/mundo.rs:149 (paso); crat
+Obj_CollideAll|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 1800 llamadas, primera en el paso 1 (30|||crates/sim/src/mundo.rs:370 (choques)
+Obj_DrawAll|P|nativo_level|||nivel_2_1: 1799 llamadas, primera en el paso 1 (30|P: no hay todavía comparador de primitivas ni de órdenes de la SPU (el|pendiente: f|crates/app/src/lib.rs:1526 (draws)
+Obj_SavePrevPos|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 12561 llamadas, primera en el paso 1 (1|||crates/sim/src/enemigo.rs:1153 (mover_y_
+Obj_Move|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 12561 llamadas, primera en el paso 1 (1|||crates/sim/src/jugador.rs:941 (mover); c
+Obj_SetPos|T|nativo_level||||inalcanzable en los escenarios: 0 llamadas en los 17 niveles que corre|rechazada: n|ninguno
+Obj_DrawModel|P|nativo_level|||nivel_2_1: 7107 llamadas, primera en el paso 1 (78|P: no hay todavía comparador de primitivas ni de órdenes de la SPU (el|pendiente: f|crates/app/src/personajes.rs:583 (draws)
+Attachment_SetGteMatrix|P|nativo_level|||nivel_2_1: 3522 llamadas, primera en el paso 6 (59|P: no hay todavía comparador de primitivas ni de órdenes de la SPU (el|pendiente: f|crates/app/src/personajes.rs:218 (en_jun
+Attachment_Draw|P|nativo_level|||nivel_2_1: 5283 llamadas, primera en el paso 6 (94|P: no hay todavía comparador de primitivas ni de órdenes de la SPU (el|pendiente: f|crates/app/src/personajes.rs:583 (draws)
+Attachments_Draw|P|nativo_level|||nivel_2_1: 1761 llamadas, primera en el paso 6 (31|P: no hay todavía comparador de primitivas ni de órdenes de la SPU (el|pendiente: f|crates/app/src/personajes.rs:583 (draws)
+Obj_ApplyLights|T|nativo_level||||inalcanzable en los escenarios: 0 llamadas en los 17 niveles|rechazada: l|ninguno
+SpawnEntityByType|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 1 llamadas, primera en el paso 0 (18 en|||crates/sim/src/mundo.rs:462 (add_objeto)
+Obj_FindByType|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 1 llamadas, primera en el paso 5 (551 e|||crates/sim/src/enemigo.rs:1916 (por_tipo
+AiBlock_Alloc|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 1 llamadas, primera en el paso 5 (44 en|||ninguno
+Vec_ApproxDistXZ|V|nativo_level|igual|tools/oraculo/tests/t1_m13.rs::vec_appro|nivel_1_1: 32 llamadas, primera en el paso 150 (87|||crates/sim/src/partida.rs:378 (distancia
+Entity_SpawnPosed|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 6 llamadas, primera en el paso 5 (106 e|||crates/sim/src/mundo.rs:462 (add_objeto)
+Obj_OnGoalSet|T|nativo_level||||inalcanzable en los escenarios: 0 llamadas en los 17 niveles|rechazada: n|crates/sim/src/guion.rs:988 (destino)
+Handle_IsObject|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 887 llamadas, primera en el paso 0 (350|||ninguno
+Handle_Set|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 42585 llamadas, primera en el paso 0 (6|||ninguno
+Handle_Make|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 11 llamadas, primera en el paso 0 (876 |||ninguno
+Handle_Index|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 130 llamadas, primera en el paso 0 (792|||ninguno
+Handle_Clear|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 42498 llamadas, primera en el paso 0 (6|||ninguno
+Handle_IsStale|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 938 llamadas, primera en el paso 0 (420|||crates/sim/src/entidad.rs:134 (get)
+Handle_Register|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 11 llamadas, primera en el paso 0 (876 |||crates/sim/src/entidad.rs:105 (crear)
+Handle_MarkForDelete|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 2 llamadas, primera en el paso 1 (720 e|||ninguno
+Handle_DeleteMarked|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 1198 llamadas, primera en el paso 3 (20|||crates/sim/src/entidad.rs:124 (borrar)
+VectorNormalS|V|nativo_level||||inalcanzable: el nativo usa el ensamblador del SLUS (asm_VectorNormal*|rechazada: e|crates/sim/src/objetos.rs:553 (normaliza
+VectorNormal_Core|V|nativo_level||||inalcanzable: el nativo usa asm_VectorNormal_Core del SLUS|rechazada: s|crates/sim/src/objetos.rs:553 (normaliza
+InitHeap|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 2 llamadas, primera en el paso 0 (34 en|||ninguno
+HeapAlloc|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 33 llamadas, primera en el paso 0 (1293|||ninguno
+free|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 5 llamadas, primera en el paso 0 (787 e|||ninguno
+main|T|nativo_level||||inalcanzable en nativo_level: el arnés entra por level_entry|pendiente: f|crates/app/src/lib.rs:1425 (atender_shel
+CdGetRootDir|V|nativo_level|||nivel_2_1: 1 llamadas, primera en el paso 0 (17 en|el port lee el disco con su lector ISO 9660 (crate disc): no hay equiv|aceptada: di|crates/disc/src/iso.rs:40 (read_tree)
+CdSearchFile|V|nativo_level|||nivel_2_1: 10 llamadas, primera en el paso 0 (192 |el port lee el disco con su lector ISO 9660 (crate disc): no hay equiv|aceptada: di|crates/disc/src/lib.rs:90 (find); crates
+CdFindInDir|V|nativo_level|||nivel_2_1: 14 llamadas, primera en el paso 0 (260 |el port lee el disco con su lector ISO 9660 (crate disc): no hay equiv|aceptada: di|crates/disc/src/iso.rs:65 (read_dir)
+ratan2|V|nativo_level|arreglado|tools/nativo/tests/gte_cruzado.rs::libgt|nivel_2_1: 1434 llamadas, primera en el paso 8 (11|||crates/libgte/src/lib.rs:66 (ratan2)
+rand|V|nativo_level|igual|tools/oraculo/tests/t1_m13.rs::rand|nivel_2_1: 521 llamadas, primera en el paso 0 (927|||crates/sim/src/rand.rs:19 (rand)
+srand|V|nativo_level||||de la shell: nativo_level no la llama (0 llamadas); la semilla viene d|pendiente: f|crates/sim/src/rand.rs:14 (new)
+ApplyRotMatrix|V|nativo_level|||nivel_2_1: 3597 llamadas, primera en el paso 0 (80|V: los vectores del nativo solo traen los punteros (la matriz del GTE |pendiente: f|crates/sim/src/gte.rs:72 (girar)
+libc_abs|T|nativo_level|igual|tools/oraculo/tests/t1_m13.rs::libc_abs|nivel_2_1: 944356 llamadas, primera en el paso 0 (|||ninguno
+RotMatrixX|T|nativo_level|||nivel_5_1: 2 llamadas, primera en el paso 335 (6 e|corre solo en 2 niveles (6 llamadas) y tras otras diferencias; RotMatr|rechazada: h|ninguno
+SquareRoot0|V|nativo_level|arreglado|tools/nativo/tests/gte_cruzado.rs::libgt|nivel_2_1: 255 llamadas, primera en el paso 0 (121|||crates/libgte/src/lib.rs:119 (raiz0)
+TransMatrix|P|nativo_level|||nivel_2_1: 34149 llamadas, primera en el paso 0 (4|P: no hay todavía comparador de primitivas ni de órdenes de la SPU (el|pendiente: f|ninguno
+RotMatrixY|P|nativo_level|||nivel_2_1: 1800 llamadas, primera en el paso 1 (29|P: no hay todavía comparador de primitivas ni de órdenes de la SPU (el|pendiente: f|crates/app/src/hud.rs:309 (radar)
+ApplyMatrixLV|V|nativo_level|||nivel_2_1: 16019 llamadas, primera en el paso 1 (2|V: los vectores del nativo solo traen los punteros (la matriz del GTE |pendiente: f|crates/sim/src/acople.rs:94 (colocar)
+RotTrans|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_1_1: 57 llamadas, primera en el paso 251 (60|||crates/sim/src/camara.rs:235 (paso)
+OuterProduct12|P|nativo_level|||nivel_2_1: 3600 llamadas, primera en el paso 1 (61|P: no hay todavía comparador de primitivas ni de órdenes de la SPU (el|pendiente: f|crates/app/src/lib.rs:401 (camara)
+ScaleMatrix|P|nativo_level|||nivel_2_1: 21588 llamadas, primera en el paso 0 (4|P: no hay todavía comparador de primitivas ni de órdenes de la SPU (el|pendiente: f|ninguno
+RotMatrix|V|nativo_level|arreglado|tools/nativo/tests/gte_cruzado.rs::libgt|nivel_1_1: 384 llamadas, primera en el paso 153 (1|||crates/sim/src/gte.rs:49 (rot_xyz)
+RotTransSV|T|nativo_level|igual|tools/replay oraculo::grabaciones/oracul|nivel_2_1: 3600 llamadas, primera en el paso 1 (59|||crates/sim/src/camara.rs:235 (paso)
+RotMatrixYXZ|V|nativo_level|arreglado|tools/nativo/tests/gte_cruzado.rs::libgt|nivel_2_1: 39527 llamadas, primera en el paso 0 (4|||crates/sim/src/gte.rs:25 (rot_yxz); crat
+TransposeMatrix|V|nativo_level|||nivel_1_1: 228 llamadas, primera en el paso 39 (72|V: los vectores del nativo solo traen los punteros (la matriz del GTE |pendiente: f|crates/sim/src/acople.rs:119 (angulos_de
+SquareRoot12|V|nativo_level|arreglado|tools/nativo/tests/gte_cruzado.rs::libgt|nivel_1_1: 2813 llamadas, primera en el paso 1 (58|||crates/libgte/src/lib.rs:108 (raiz12)
+MulMatrix2|V|nativo_level|||nivel_2_1: 16018 llamadas, primera en el paso 1 (2|V: los vectores del nativo solo traen los punteros (la matriz del GTE |pendiente: f|crates/sim/src/acople.rs:94 (colocar)
+RotMatrixZ|P|nativo_level|||nivel_2_1: 1799 llamadas, primera en el paso 1 (45|P: no hay todavía comparador de primitivas ni de órdenes de la SPU (el|pendiente: f|crates/app/src/efectos.rs:292 (actualiza
+rcos|V|nativo_level|igual|tools/oraculo/tests/t1_m13.rs::rcos|nivel_2_1: 2129 llamadas, primera en el paso 0 (36|||crates/libgte/src/lib.rs:59 (rcos)
+rsin|V|nativo_level|igual|tools/oraculo/tests/t1_m13.rs::rsin|nivel_2_1: 2129 llamadas, primera en el paso 0 (15|||crates/libgte/src/lib.rs:48 (rsin)
+sin_1|V|nativo_level||||inalcanzable: el nativo no la compila (el decomp la tiene en el SDK pe|aceptada: in|crates/libgte/src/lib.rs:48 (rsin)
+ApplyMatrixSV|P|nativo_level|||nivel_1_1: 384 llamadas, primera en el paso 153 (1|P: no hay todavía comparador de primitivas ni de órdenes de la SPU (el|pendiente: f|ninguno
+libc_labs|T|nativo_level|igual|tools/oraculo/tests/t1_m13.rs::libc_labs|nivel_1_1: 1245 llamadas, primera en el paso 39 (3|||ninguno
+SetRotMatrix|P|nativo_level||||inalcanzable: el nativo no la compila (el decomp la tiene en el SDK pe|pendiente: f|ninguno
+RotTransPers|P|nativo_level||||inalcanzable: el nativo no la compila (el decomp la tiene en el SDK pe|pendiente: f|ninguno
+MulMatrix|P|nativo_level||||inalcanzable: el nativo no la compila (el decomp la tiene en el SDK pe|pendiente: f|ninguno
+SetTransMatrix|P|nativo_level||||inalcanzable: el nativo no la compila (el decomp la tiene en el SDK pe|pendiente: f|ninguno
+MulMatrix0|P|nativo_level||||inalcanzable: el nativo no la compila (el decomp la tiene en el SDK pe|pendiente: f|ninguno

@@ -1,0 +1,17 @@
+# Mem_InitPool src/shell/memory.c:11 firma: s32 memPoolSize:s32
+llamada 1 paso=0
+  desde Shell_Init
+  arg memPoolSize:s32=358400
+  vuelve=0
+  mem g_HeapPeak (ram:80039D58): 0 -> 22401
+  mem g_HeapSerial (ram:80039D70): 65536 -> 131072
+  mem g_HeapUsed (ram:80039D78): 0 -> 22401
+  mem g_HeapMinFree (ram:80039D80): 76671 -> 54270
+  mem g_HeapFree (ram:80039D88): 76671 -> 54270
+  mem g_MemPoolSize (ram:8007A28C): 0 -> 358400
+  mem g_MemPool (ram:8007A290): 0 -> 2149210080
+  mem ram:800D17F0: 76671 -> 54270
+  mem ram:800D17FC: 894697520 -> 894719921
+  mem ram:801A57D0: 0 -> 22401
+  mem ram:801A57D8: 0 -> 2147549184
+  mem ram:801A57DC: 0 -> 895544350

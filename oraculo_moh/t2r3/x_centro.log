@@ -1,0 +1,19 @@
+    Finished `release` profile [optimized] target(s) in 0.63s
+     Running tests\t2_m02.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_antes\release\build\oraculo/71e0a35edd88d530\out\t2_m02-71e0a35edd88d530.exe)
+
+running 1 test
+Player_UpdateAim: 12984 llamadas iguales (0 acercan el blanco, 0 marcan; 41918 objetos mirados: 22569 con caja, 2298 jugadores)
+
+thread 'mira_del_jugador' (14484) panicked at tools\oraculo\tests\t2_m02.rs:2737:5:
+assertion failed: acercan > 0
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test mira_del_jugador ... FAILED
+
+failures:
+
+failures:
+    mira_del_jugador
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 70 filtered out; finished in 5.35s
+
+error: test failed, to rerun pass `-p oraculo --test t2_m02`

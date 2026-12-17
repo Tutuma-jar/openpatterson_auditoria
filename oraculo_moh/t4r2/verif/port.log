@@ -1,0 +1,4 @@
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R2\tools\oraculo)
+    Finished `release` profile [optimized] target(s) in 18.43s
+     Running `C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision\release\oraculo.exe port 'C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue' grabaciones/oraculo/arma_fija_9_4.opgrab 'C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t4r2/af94_port.traza.txt'`
+C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t4r2/af94_port.traza.txt: 281 pasos

@@ -1,0 +1,65 @@
+id,crate,archivo,linea,fin,lineas,lineas_cambiadas,fn,citas,modulo_asignado
+crates/app/src/efectos.rs:158,app,crates/app/src/efectos.rs,158,202,45,45,dibujos_v2,V2_DrawParticles,M03
+crates/app/src/efectos.rs:292,app,crates/app/src/efectos.rs,292,574,283,173,actualizar,Burst_Draw Decal_InitPrim Decals_Draw Dog_Draw DustPuffs_Draw Enemy_Draw Flash_Draw Projectile_DrawSmoke Projectile_DrawTracer RotMatrixZ Sparks_Draw V2_DrawParticles inl_TriVisible,M03
+crates/app/src/lib.rs:469,app,crates/app/src/lib.rs,469,474,6,6,vista_lejos,Obj_BoundsInView,M04
+crates/app/src/lib.rs:1526,app,crates/app/src/lib.rs,1526,1652,127,96,draws,FixedGun_Draw Obj_BoundsInView Obj_Delete,M04
+crates/app/src/personajes.rs:44,app,crates/app/src/personajes.rs,44,63,20,20,mezcla,Obj_PoseSkeleton inl_Slerp3Quarters inl_SlerpHalf inl_SlerpQuarter,M04
+crates/app/src/personajes.rs:109,app,crates/app/src/personajes.rs,109,132,24,24,vestir,AnimCmd_Frame RenderObj_SkinVerts,M04
+crates/app/src/personajes.rs:218,app,crates/app/src/personajes.rs,218,227,10,10,en_junta,Obj_JointPos,M04
+crates/app/src/personajes.rs:813,app,crates/app/src/personajes.rs,813,835,23,23,posar,RenderObj_JointToWorld,M04
+crates/assets/src/dos_jugadores.rs:160,assets,crates/assets/src/dos_jugadores.rs,160,162,3,3,pickup,Pickup_FindKind,M03
+crates/assets/src/bsd/pose.rs:145,assets,crates/assets/src/bsd/pose.rs,145,170,26,1,skin,RenderObj_SkinVerts Skin_TransformBones,M04
+crates/game/src/escenario.rs:284,game,crates/game/src/escenario.rs,284,286,3,3,del_juego_de_armas,Pickup_CreateForEntity,M03
+crates/game/src/escenario.rs:296,game,crates/game/src/escenario.rs,296,303,8,8,limites_recogible,Pickup_Create,M03
+crates/game/src/escenario.rs:307,game,crates/game/src/escenario.rs,307,336,30,10,recogibles,Pickup_Create,M03
+crates/game/src/escenario.rs:1114,game,crates/game/src/escenario.rs,1114,1121,8,8,v2,V2_Create,M03
+crates/render/src/escena.rs:17,render,crates/render/src/escena.rs,17,42,26,3,tsp_tri_con,TexAnim_ApplyFrame,M04
+crates/render/src/escena.rs:52,render,crates/render/src/escena.rs,52,71,20,1,tsp_mesh_con,TexAnim_ApplyFrame,M04
+crates/sim/src/acople.rs:119,sim,crates/sim/src/acople.rs,119,138,20,2,angulos_de_la_matriz,Matrix_ToAngles SquareRoot12,M03
+crates/sim/src/acople.rs:142,sim,crates/sim/src/acople.rs,142,177,36,5,lanzar,Attachment_Launch,M03
+crates/sim/src/alarma.rs:80,sim,crates/sim/src/alarma.rs,80,96,17,16,marcar_muerta,Enemy_OnDelete Obj_Delete,M03
+crates/sim/src/anim.rs:541,sim,crates/sim/src/anim.rs,541,585,45,1,poner,Obj_SetAnim,M04
+crates/sim/src/anim.rs:613,sim,crates/sim/src/anim.rs,613,671,59,1,disparadores,Obj_CheckAnimTriggers,M04
+crates/sim/src/anim.rs:785,sim,crates/sim/src/anim.rs,785,1045,261,3,orden,AnimCmd_Null49 Anim_Exec Obj_SetVar Obj_XorVar,M04
+crates/sim/src/armas.rs:562,sim,crates/sim/src/armas.rs,562,571,10,9,poner_anim,Obj_SetAnim,M04
+crates/sim/src/enemigo.rs:226,sim,crates/sim/src/enemigo.rs,226,247,22,2,acoples,Enemy_Create Enemy_InitAttachments,M03
+crates/sim/src/enemigo.rs:300,sim,crates/sim/src/enemigo.rs,300,304,5,5,distancia_xz,Obj_DistXZ,M03
+crates/sim/src/enemigo.rs:735,sim,crates/sim/src/enemigo.rs,735,747,13,13,punto_en,Obj_JointPos,M04
+crates/sim/src/enemigo.rs:852,sim,crates/sim/src/enemigo.rs,852,999,148,8,new,Dog_Create Enemy_Create,M03
+crates/sim/src/enemigo.rs:1024,sim,crates/sim/src/enemigo.rs,1024,1108,85,8,actualizar,Dog_Update Enemy_SpawnHitFx Enemy_Update Level_ReadOptions,M03
+crates/sim/src/enemigo.rs:1180,sim,crates/sim/src/enemigo.rs,1180,1183,4,4,punto_junta,RenderObj_JointToWorld,M04
+crates/sim/src/enemigo.rs:1411,sim,crates/sim/src/enemigo.rs,1411,1440,30,3,paso_ia,Ai_Step,M04
+crates/sim/src/enemigo.rs:1449,sim,crates/sim/src/enemigo.rs,1449,1465,17,5,perseguir,Ai_Chase,M04
+crates/sim/src/enemigo.rs:1596,sim,crates/sim/src/enemigo.rs,1596,1652,57,4,girar_hacia,Ai_TurnToward,M04
+crates/sim/src/enemigo.rs:1658,sim,crates/sim/src/enemigo.rs,1658,1701,44,44,evitar_paredes,Ai_AvoidWalls,M04
+crates/sim/src/enemigo.rs:1932,sim,crates/sim/src/enemigo.rs,1932,1953,22,3,mas_cercano,Obj_FindNearestOfType,M03
+crates/sim/src/enemigo.rs:1992,sim,crates/sim/src/enemigo.rs,1992,2012,21,6,en_la_mira,Ai_InSightsOf,M03
+crates/sim/src/enemigo.rs:2164,sim,crates/sim/src/enemigo.rs,2164,2194,31,1,buscar_punto,Ai_FindScenePoint,M04
+crates/sim/src/enemigo.rs:2197,sim,crates/sim/src/enemigo.rs,2197,2226,30,1,probar,Obj_ProbeMove,M03
+crates/sim/src/enemigo.rs:2241,sim,crates/sim/src/enemigo.rs,2241,2353,113,7,disparar,Enemy_Fire,M03
+crates/sim/src/enemigo.rs:2459,sim,crates/sim/src/enemigo.rs,2459,2471,13,1,retroceder,Bullet_PullBack,M03
+crates/sim/src/enemigo.rs:2522,sim,crates/sim/src/enemigo.rs,2522,2588,67,40,paso_acoples,Enemy_UpdateAttachments,M03
+crates/sim/src/enemigo.rs:2591,sim,crates/sim/src/enemigo.rs,2591,2593,3,1,distancia_xz,Obj_DistXZ,M03
+crates/sim/src/enemigo.rs:2621,sim,crates/sim/src/enemigo.rs,2621,2686,66,3,ordenar_acoples,Enemy_SetAttachments,M03
+crates/sim/src/enemigo.rs:3175,sim,crates/sim/src/enemigo.rs,3175,3251,77,12,consulta,AnimCmd_Query,M04
+crates/sim/src/guion.rs:988,sim,crates/sim/src/guion.rs,988,1026,39,4,destino,Enemy_OnGoalSet Obj_OnGoalSet Obj_SetGoal,M03
+crates/sim/src/mundo.rs:761,sim,crates/sim/src/mundo.rs,761,810,50,42,paso_v2,Obj_Move V2_Update,M03
+crates/sim/src/mundo.rs:815,sim,crates/sim/src/mundo.rs,815,817,3,2,animar_objeto,AnimCmd_SendMsgSelf,M04
+crates/sim/src/mundo.rs:821,sim,crates/sim/src/mundo.rs,821,892,72,12,animar_objeto_con,FixedGun_Update Obj_SetVar,M04
+crates/sim/src/mundo.rs:895,sim,crates/sim/src/mundo.rs,895,930,36,1,add_enemigo,Enemy_Create,M03
+crates/sim/src/mundo.rs:934,sim,crates/sim/src/mundo.rs,934,936,3,3,mando0,Obj_CheckAnimTriggers,M04
+crates/sim/src/mundo.rs:1054,sim,crates/sim/src/mundo.rs,1054,1152,99,46,paso_enemigos,AnimCmd_Alarm AnimCmd_RequestTo AnimCmd_SendMsg Enemy_AlertOthers Enemy_AlertStep Enemy_OnDelete ObjList_InsertAfterCamera Obj_Delete Obj_UpdateAll,M03
+crates/sim/src/mundo.rs:1155,sim,crates/sim/src/mundo.rs,1155,1204,50,23,aplicar,Grenade_HandleRequests,M03
+crates/sim/src/proyectil.rs:1228,sim,crates/sim/src/proyectil.rs,1228,1247,20,20,personaje_cercano,Obj_FindNearest,M03
+crates/sim/src/proyectil.rs:1252,sim,crates/sim/src/proyectil.rs,1252,1339,88,88,peticiones_granada,Grenade_HandleRequests Obj_UpdateAll,M03
+crates/sim/src/recogible.rs:125,sim,crates/sim/src/recogible.rs,125,157,33,9,poner_recogible,Pickup_Create,M03
+crates/sim/src/recogible.rs:163,sim,crates/sim/src/recogible.rs,163,200,38,38,poner_recogible_partida,Pickup_Create,M03
+crates/sim/src/recogible.rs:262,sim,crates/sim/src/recogible.rs,262,278,17,5,soltar,Pickup_Drop Pickup_DropFromProp,M03
+crates/sim/src/recogible.rs:282,sim,crates/sim/src/recogible.rs,282,378,97,35,recoger,HealthPickup_OnTouch MsgPickup_OnTouch Obj_Delete Pickup_OnTouch Player_AddAmmo,M03
+crates/sim/src/recogible.rs:544,sim,crates/sim/src/recogible.rs,544,573,30,1,coger,HealthPickup_OnTouch MsgPickup_OnTouch Pickup_OnTouch,M03
+crates/sim/src/v2.rs:157,sim,crates/sim/src/v2.rs,157,182,26,26,new,V2_Create,M03
+crates/sim/src/v2.rs:186,sim,crates/sim/src/v2.rs,186,188,3,3,poner_boca,V2_Update,M03
+crates/sim/src/v2.rs:193,sim,crates/sim/src/v2.rs,193,307,115,115,paso,V2_Update,M03
+crates/sim/src/v2.rs:321,sim,crates/sim/src/v2.rs,321,344,24,24,emitir_humo,V2_EmitSmoke,M03
+crates/sim/src/v2.rs:347,sim,crates/sim/src/v2.rs,347,370,24,24,emitir_estallido,V2_EmitBlast,M03
+crates/sim/src/v2.rs:374,sim,crates/sim/src/v2.rs,374,478,105,105,mover_emisor,V2_UpdateEmitter,M03

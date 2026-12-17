@@ -1,0 +1,44 @@
+check 073f833 0
+check 00ee621 0
+check 7e53ddd 0
+e9_no_oye 101 fallos=39 llamadas distintas del nativo; la primera: 4_1 llamada 7 (paso 124): petición de b: port Some(65536), nativo Some(0) aparte=
+crates/sim/src/mundo.rs
+e9_ojo_sin_alcance 0 fallos= aparte=
+crates/sim/src/enemigo.rs
+e9_ojo_sin_campo 101 fallos=5 llamadas distintas del nativo; la primera: 4_1 llamada 7 (paso 124): petición de b: port Some(65536), nativo Some(0) aparte=
+crates/sim/src/enemigo.rs
+e8_el_primero 101 fallos=18 llamadas distintas del nativo; la primera: 4_2 llamada 7 (paso 358): apuntados: port [786442], nativo [851979] aparte=
+crates/sim/src/mundo.rs
+e8_sin_sacar 101 fallos=39 llamadas distintas del nativo; la primera: 4_1 llamada 7 (paso 124): apuntados: port [589827], nativo [] aparte=
+crates/sim/src/mundo.rs
+e8_sin_peticion 101 fallos=15 llamadas distintas del nativo; la primera: 5_1 llamada 7 (paso 449): petición de b: port Some(0), nativo Some(65536) aparte=
+crates/sim/src/mundo.rs
+temblor_mas_uno 101 fallos=309 llamadas distintas del nativo; la primera: 1_1 llamada 218 (paso 251): tiro 0: velocidad (del rumbo y la rapidez del nativo): port Vec3Fx { x: Fx(-41494208), y: Fx(1164352), z: Fx(7655872) }, nativo Vec3Fx { x: Fx(-41504512), y: Fx(1226176), z: Fx(7583744) } aparte=
+crates/sim/src/enemigo.rs
+cabeceo_al_reves 101 fallos=304 llamadas distintas del nativo; la primera: 1_1 llamada 218 (paso 251): tiro 0: velocidad (del rumbo y la rapidez del nativo): port Vec3Fx { x: Fx(-41329344), y: Fx(4070080), z: Fx(7552832) }, nativo Vec3Fx { x: Fx(-41504512), y: Fx(1226176), z: Fx(7583744) } aparte=
+crates/sim/src/enemigo.rs
+disparo_medio_volumen 101 fallos=109 llamadas distintas del nativo; la primera: 4_3 llamada 1107 (paso 419, sin el azar del tono): voz 4 (volumen): port 32768, nativo 65536 aparte=
+crates/sim/src/enemigo.rs
+culatazo_medio_volumen 101 fallos=2 llamadas distintas del nativo; la primera: 9_2 llamada 8 (paso 1112, sin el azar del tono): voz 7 (volumen): port 65536, nativo 131072 aparte=
+crates/sim/src/proyectil.rs
+culatazo_otro_tono 101 fallos=2 llamadas distintas del nativo; la primera: 4_3 llamada 114 (paso 1500, sin el azar del tono): voz 4 (azar del tono): port 12288, nativo 13107 aparte=
+crates/sim/src/proyectil.rs
+cabeza_medio_volumen 101 fallos=1 llamadas distintas del nativo; la primera: 4_3 llamada 114 (paso 1500, sin el azar del tono): voz 2 (volumen): port 65536, nativo 131072 aparte=
+crates/sim/src/enemigo.rs
+bala_de_actor 101 fallos=9 llamadas distintas del nativo; la primera: 4_1 llamada 1 (paso 122): vars[13]: port Some(100), nativo Some(68) aparte=
+crates/sim/src/proyectil.rs
+bala_desde_pos 101 fallos=10 llamadas distintas del nativo; la primera: 4_1 llamada 1 (paso 122): state: port Some(32), nativo Some(64) aparte=
+crates/sim/src/proyectil.rs
+explosion_medio_dano 0 fallos= aparte=
+crates/sim/src/proyectil.rs
+explosion_sin_pieza 0 fallos= aparte=
+crates/sim/src/proyectil.rs
+pieza_sin_gastar 0 fallos= aparte=
+crates/sim/src/proyectil.rs
+pieza_sin_normal 101 fallos=3 llamadas distintas del nativo; la primera: 4_3 llamada 114 (paso 1500, sin el azar del tono): pieza 0 del jugador: port Some(8), nativo Some(1) aparte=
+crates/sim/src/proyectil.rs
+salud_sin_grande 101 fallos=11 llamadas distintas del nativo; la primera: 3_2 llamada 1 (paso 3): amount: port Some(0), nativo Some(4194304) aparte=
+crates/sim/src/recogible.rs
+pieza_que_no_golpea 0 fallos= aparte=
+crates/sim/src/enemigo.rs
+FIN

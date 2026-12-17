@@ -1,0 +1,8 @@
+ninguna t3=0 oraculo=0 
+fija t3=101 oraculo=1 test player_on_damage ... FAILED test result: FAILED. 7 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.77s 
+montar t3=0 oraculo=1 
+mira2p t3=101 oraculo=1 test mira_level2p ... FAILED test result: FAILED. 7 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.80s 
+sintri t3=101 oraculo=1 test mira_level2p ... FAILED test result: FAILED. 7 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.79s 
+stats t3=101 oraculo=1 test estadisticas_level2p ... FAILED test result: FAILED. 7 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.63s 
+pie t3=101 oraculo=- test player_stand ... FAILED test result: FAILED. 7 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.77s 
+FIN

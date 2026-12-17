@@ -1,0 +1,30 @@
+    Finished `release` profile [optimized] target(s) in 0.67s
+     Running tests\t2_m02.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_antes\release\build\oraculo/71e0a35edd88d530\out\t2_m02-71e0a35edd88d530.exe)
+
+running 6 tests
+objetos que ve la mira: {1770: true, 1771: false, 1772: false, 1774: false, 1775: false, 1776: true, 1777: true, 1778: false, 1779: false}
+test objetos_que_ve_la_mira ... ok
+Projectile_AimAngles: 373 llamadas iguales (369 hacia un blanco)
+test projectile_aim_angles ... ok
+Vec_AnglesTo: 462 llamadas iguales
+test vec_angles_to ... ok
+
+thread 'vec_angles_to_al_azar' (24440) panicked at tools\oraculo\tests\t2_m02.rs:1984:13:
+assertion `left == right` failed: línea 2: arma_fija::angulos([15169, -3721, -22699], [-7333, 32349, -6175])
+  left: (-38993920, -40042496)
+ right: (34799616, -40042496)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test vec_angles_to_al_azar ... FAILED
+radio del otro jugador en la mira: el 1 mira al 0 2378 iguales (12 en pasos en que cambia), el 0 mira al 1 2140 iguales (3 en pasos en que cambia)
+test radio_del_otro_jugador_en_la_mira ... ok
+Player_UpdateAim: 15204 llamadas iguales (1860 acercan el blanco, 779 marcan; 44138 objetos mirados: 22569 con caja, 4518 jugadores)
+test mira_del_jugador ... ok
+
+failures:
+
+failures:
+    vec_angles_to_al_azar
+
+test result: FAILED. 5 passed; 1 failed; 0 ignored; 0 measured; 68 filtered out; finished in 4.70s
+
+error: test failed, to rerun pass `-p oraculo --test t2_m02`

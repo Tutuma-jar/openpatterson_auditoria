@@ -1,0 +1,48 @@
+id,crate,archivo,linea,fin,lineas,lineas_cambiadas,fn,citas,modulo_asignado
+crates/app/src/efectos.rs:133,app,crates/app/src/efectos.rs,133,142,10,10,abrir,Burst_Draw Sparks_Draw,M06
+crates/app/src/efectos.rs:147,app,crates/app/src/efectos.rs,147,153,7,7,semiejes,Sprite_Draw,M06
+crates/app/src/efectos.rs:231,app,crates/app/src/efectos.rs,231,268,38,9,paso,RotMatrix Sparks_Update,M06
+crates/app/src/estallidos.rs:288,app,crates/app/src/estallidos.rs,288,358,71,34,paso,Explosion_Create Obj_Delete,M06
+crates/app/src/estallidos.rs:434,app,crates/app/src/estallidos.rs,434,529,96,2,crear_restos,Debris_Create,M06
+crates/app/src/estallidos.rs:535,app,crates/app/src/estallidos.rs,535,567,33,3,crear_rafaga,Burst_Create Burst_Spawn inl_SetHitNormal,M06
+crates/app/src/estallidos.rs:572,app,crates/app/src/estallidos.rs,572,579,8,3,destello,ScreenFlash_Create ScreenFlash_Update,M06
+crates/app/src/estallidos.rs:590,app,crates/app/src/estallidos.rs,590,628,39,5,trozos,Debris_Draw RotMatrixYXZ,M06
+crates/app/src/estallidos.rs:632,app,crates/app/src/estallidos.rs,632,705,74,6,crear,Explosion_Create,M06
+crates/app/src/estallidos.rs:779,app,crates/app/src/estallidos.rs,779,833,55,2,dibujos,Explosion_Draw Sprite_Draw,M06
+crates/app/src/estallidos.rs:838,app,crates/app/src/estallidos.rs,838,840,3,3,medio,Sprite_Draw,M06
+crates/app/src/estallidos.rs:844,app,crates/app/src/estallidos.rs,844,861,18,18,avanzar_luz,Explosion_Update,M06
+crates/app/src/hud.rs:106,app,crates/app/src/hud.rs,106,113,8,8,fundidos_reaparicion,Player_UpdateDead ScreenFade_Create ScreenFade_Draw,M06
+crates/app/src/hud.rs:240,app,crates/app/src/hud.rs,240,303,64,62,textos_partida,Text_AddFading,M06
+crates/app/src/hud.rs:535,app,crates/app/src/hud.rs,535,570,36,5,anillo,HealthRing_Init HitIndicator_Draw Radar_Draw Radar_InitRing,M06
+crates/app/src/lib.rs:223,app,crates/app/src/lib.rs,223,230,8,8,brillo_apagado,Screen_FadeOut,M06
+crates/app/src/lib.rs:1228,app,crates/app/src/lib.rs,1228,1293,66,30,frame_desc,Compartment_DrawPolys Level_SetState,M05
+crates/app/src/lib.rs:2151,app,crates/app/src/lib.rs,2151,2258,108,36,frame,Screen_FadeOut,M06
+crates/app/src/pausa.rs:153,app,crates/app/src/pausa.rs,153,161,9,6,panel,Panel_Create Panel_DrawAll,M06
+crates/app/src/personajes.rs:298,app,crates/app/src/personajes.rs,298,303,6,6,limites_caja,Obj_SetBoundsFromBox,M05
+crates/app/src/personajes.rs:403,app,crates/app/src/personajes.rs,403,543,141,64,sync,Entity_Spawn Flash_Draw,M05
+crates/app/src/sonido.rs:382,app,crates/app/src/sonido.rs,382,487,106,19,paso,AnimCmd_PlaySound Sound_PlayOnVoice Sound_Update,M06
+crates/assets/src/bsd/guion.rs:196,assets,crates/assets/src/bsd/guion.rs,196,298,103,2,decodificar,DebugPrintf,M05
+crates/assets/src/bsd/objdef.rs:333,assets,crates/assets/src/bsd/objdef.rs,333,385,53,7,vert_file,ObjDef_RelocVerts,M05
+crates/game/src/escenario.rs:155,game,crates/game/src/escenario.rs,155,280,126,13,guion,Entity_OnPlayerEnter,M05
+crates/game/src/escenario.rs:917,game,crates/game/src/escenario.rs,917,975,59,14,armas,LoadScene,M05
+crates/game/src/escenario.rs:1026,game,crates/game/src/escenario.rs,1026,1111,86,6,cajas,BoxProp_Create Prop_Create SolidProp_Create V2_Create,M05
+crates/game/src/nivel.rs:137,game,crates/game/src/nivel.rs,137,241,105,67,cargar_con,LoadExtraObjDefs LoadScene SceneDef_LoadSoundBanks,M05
+crates/game/src/nivel.rs:246,game,crates/game/src/nivel.rs,246,257,12,5,inicio,FindPlayerStart,M05
+crates/game/src/partida.rs:34,game,crates/game/src/partida.rs,34,156,123,34,crear_seguido,Func_Spawn Pickup_CreateForEntity Scene_InitEntityScripts Shell_Init rand srand,M05
+crates/game/src/partida.rs:163,game,crates/game/src/partida.rs,163,174,12,4,inicio,Player_PlaceAtStart,M05
+crates/sim/src/arma_fija.rs:279,sim,crates/sim/src/arma_fija.rs,279,391,113,55,paso_arma_fija,FixedGun_Update,M05
+crates/sim/src/guion.rs:378,sim,crates/sim/src/guion.rs,378,421,44,7,contiene,Trigger_Contains,M05
+crates/sim/src/guion.rs:806,sim,crates/sim/src/guion.rs,806,853,48,20,crear_entidad,Entity_Spawn Entity_SpawnOnce Pickup_Create,M05
+crates/sim/src/guion.rs:858,sim,crates/sim/src/guion.rs,858,883,26,26,colocar_en_entidad,Obj_PlaceAtEntity SpawnEntityDef,M05
+crates/sim/src/guion.rs:928,sim,crates/sim/src/guion.rs,928,984,57,12,efecto,SpawnEffect inl_SetHitNormal,M05
+crates/sim/src/guion.rs:1699,sim,crates/sim/src/guion.rs,1699,1794,96,1,disparadores,Obj_FindTriggers Obj_UpdateTriggers,M05
+crates/sim/src/mundo.rs:462,sim,crates/sim/src/mundo.rs,462,519,58,21,add_objeto,AnimSpinProp_Create BoxProp_Create Entity_SpawnPosed FixedGun_Create Prop_Create V2_Create,M05
+crates/sim/src/mundo.rs:524,sim,crates/sim/src/mundo.rs,524,576,53,7,paso_objetos,AnimProp_Update AnimSpinProp_Update ObjList_InsertAfterCamera SolidProp_Update V2_Update,M05
+crates/sim/src/objetos.rs:270,sim,crates/sim/src/objetos.rs,270,272,3,2,corte,Obj_CollideAll Prop_OnTouch,M05
+crates/sim/src/proyectil.rs:270,sim,crates/sim/src/proyectil.rs,270,282,13,13,nuevo,Smoke_Init,M06
+crates/sim/src/proyectil.rs:286,sim,crates/sim/src/proyectil.rs,286,353,68,68,paso,Smoke_SetPos Smoke_Update,M06
+crates/sim/src/proyectil.rs:391,sim,crates/sim/src/proyectil.rs,391,395,5,4,normal_hacia,inl_SetHitNormal,M06
+crates/sim/src/proyectil.rs:1841,sim,crates/sim/src/proyectil.rs,1841,1871,31,10,estallar,Explosion_Create Explosion_PlaySound inl_SetHitNormal,M06
+crates/sim/src/proyectil.rs:1876,sim,crates/sim/src/proyectil.rs,1876,1886,11,11,heredar,Explosion_Create inl_SetHitNormal,M06
+crates/sim/src/proyectil.rs:1891,sim,crates/sim/src/proyectil.rs,1891,1904,14,6,sacudir_cerca,Camera_Shake Explosion_Update inl_DistAbs,M06
+crates/sim/src/sonido.rs:185,sim,crates/sim/src/sonido.rs,185,196,12,12,sonar_entrada,InitNewLife PlaySfx0,M06

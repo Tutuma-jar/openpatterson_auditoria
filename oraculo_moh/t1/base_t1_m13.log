@@ -1,0 +1,61 @@
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling thiserror v2.0.21
+   Compiling serde_core v1.0.230
+   Compiling serde v1.0.230
+   Compiling libgte v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t1\base\crates\libgte)
+   Compiling disc v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t1\base\crates\disc)
+   Compiling assets v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t1\base\crates\assets)
+   Compiling syn v3.0.10
+   Compiling thiserror-impl v2.0.21
+   Compiling serde_derive v1.0.230
+   Compiling cobs v0.3.0
+   Compiling postcard v1.1.3
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t1\base\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t1\base\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t1\base\tools\oraculo)
+    Finished `release` profile [optimized] target(s) in 23.49s
+     Running tests\t1_m13.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t1\target_base\release\build\oraculo/528e1ad7079db093\out\t1_m13-528e1ad7079db093.exe)
+
+running 8 tests
+inl_Rand: 2 llamadas iguales
+test inl_rand ... ok
+
+thread 'square_root12' (30988) panicked at tools\oraculo\tests\t1_m13.rs:78:13:
+assertion `left == right` failed: 1_1_arriba SquareRoot12(650) llamada 1
+  left: 1631
+ right: 1629
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+rcos: 100 llamadas iguales
+test rcos ... ok
+rand: 100 llamadas iguales
+
+thread 'square_root0' (24064) panicked at tools\oraculo\tests\t1_m13.rs:78:13:
+assertion `left == right` failed: o2_1_1 SquareRoot0(-122368120) llamada 12
+  left: 0
+ right: 8112
+rsin: 100 llamadas iguales
+test rand ... ok
+test rsin ... ok
+test square_root12 ... FAILED
+test square_root0 ... FAILED
+
+thread 'ratan2' (31572) panicked at tools\oraculo\tests\t1_m13.rs:114:13:
+assertion `left == right` failed: 1_1_arriba ratan2(1200, 3915) llamada 2
+  left: 193
+ right: 194
+test ratan2 ... FAILED
+Obj_UpdateMatrix: 100 llamadas con escala 1 iguales
+test obj_update_matrix ... ok
+
+failures:
+
+failures:
+    ratan2
+    square_root0
+    square_root12
+
+test result: FAILED. 5 passed; 3 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+error: test failed, to rerun pass `-p oraculo --test t1_m13`

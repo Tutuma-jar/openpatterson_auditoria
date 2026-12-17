@@ -1,0 +1,118 @@
+# inl_CopyText src/level/main_loop.c:604 static firma: v dst:p.TextEntry src:p.TextEntry
+llamada 1 paso=16
+  desde SaveLayers
+  arg dst:p.TextEntry=ram:8009CD10
+  arg src:p.TextEntry=ram:80099F8C
+  *dst.src=0
+  *dst.x=0
+  *dst.y=0
+  *dst.r=0
+  *dst.g=0
+  *dst.b=0
+  *dst.f=0
+  *dst.c=0
+  *dst.fadeTime=0
+  *dst.fadeSteps=0
+  *dst.mask=0
+  *dst.fadeStep[0]=0
+  *dst.fadeStep[1]=0
+  *dst.fadeStep[2]=0
+  *dst.id=0
+  *src.src=ram:8003CF98
+  *src.x=10
+  *src.y=70
+  *src.r=110
+  *src.g=88
+  *src.b=44
+  *src.f=1
+  *src.c=24
+  *src.fadeTime=24
+  *src.fadeSteps=0
+  *src.mask=1
+  *src.fadeStep[0]=10
+  *src.fadeStep[1]=8
+  *src.fadeStep[2]=4
+  *src.id=2
+  gte rot=24630,-6,-134,4,15390,-152,44,82,8193 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  despues *dst.src=ram:8003CF98
+  despues *dst.x=10
+  despues *dst.y=70
+  despues *dst.r=110
+  despues *dst.g=88
+  despues *dst.b=44
+  despues *dst.f=1
+  despues *dst.c=24
+  despues *dst.fadeTime=24
+  despues *dst.mask=1
+  despues *dst.fadeStep[0]=10
+  despues *dst.fadeStep[1]=8
+  despues *dst.fadeStep[2]=4
+  despues *dst.id=2
+  mem g_PauseSavedTexts (ram:8009CD10): 0 -> 2147733400
+  mem g_PauseSavedTexts+0x4 (ram:8009CD14): 0 -> 4587530
+  mem g_PauseSavedTexts+0x8 (ram:8009CD18): 0 -> 19683438
+  mem g_PauseSavedTexts+0xC (ram:8009CD1C): 0 -> 24
+  mem g_PauseSavedTexts+0x10 (ram:8009CD20): 0 -> 24
+  mem g_PauseSavedTexts+0x18 (ram:8009CD28): 0 -> 1
+  mem g_PauseSavedTexts+0x1C (ram:8009CD2C): 0 -> 33818634
+llamada 2 paso=16
+  desde Pause_Update
+  arg dst:p.TextEntry=ram:80099F8C
+  arg src:p.TextEntry=ram:8009CD10
+  *dst.src=ram:8003C52C
+  *dst.x=148
+  *dst.y=48
+  *dst.r=128
+  *dst.g=128
+  *dst.b=128
+  *dst.f=0
+  *dst.c=-1
+  *dst.fadeTime=-2
+  *dst.fadeSteps=0
+  *dst.mask=1
+  *dst.fadeStep[0]=0
+  *dst.fadeStep[1]=0
+  *dst.fadeStep[2]=0
+  *dst.id=1
+  *src.src=ram:8003CF98
+  *src.x=10
+  *src.y=70
+  *src.r=110
+  *src.g=88
+  *src.b=44
+  *src.f=1
+  *src.c=24
+  *src.fadeTime=24
+  *src.fadeSteps=0
+  *src.mask=1
+  *src.fadeStep[0]=10
+  *src.fadeStep[1]=8
+  *src.fadeStep[2]=4
+  *src.id=2
+  gte rot=24630,-6,-134,4,15390,-152,44,82,8193 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  despues *dst.src=ram:8003CF98
+  despues *dst.x=10
+  despues *dst.y=70
+  despues *dst.r=110
+  despues *dst.g=88
+  despues *dst.b=44
+  despues *dst.f=1
+  despues *dst.c=24
+  despues *dst.fadeTime=24
+  despues *dst.fadeStep[0]=10
+  despues *dst.fadeStep[1]=8
+  despues *dst.fadeStep[2]=4
+  despues *dst.id=2
+  mem g.g_Texts[2].src: ram:8003C52C -> ram:8003CF98
+  mem g.g_Texts[2].x: 148 -> 10
+  mem g.g_Texts[2].y: 48 -> 70
+  mem g.g_Texts[2].r: 128 -> 110
+  mem g.g_Texts[2].g: 128 -> 88
+  mem g.g_Texts[2].b: 128 -> 44
+  mem g.g_Texts[2].f: 0 -> 1
+  mem g.g_Texts[2].c: -1 -> 24
+  mem g.g_Texts[2].fadeTime: -2 -> 24
+  mem g.g_Texts[2].fadeStep[0]: 0 -> 10
+  mem g.g_Texts[2].fadeStep[1]: 0 -> 8
+  mem g.g_Texts[2].fadeStep[2]: 0 -> 4
+  mem g.g_Texts[2].id: 1 -> 2

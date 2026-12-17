@@ -1,0 +1,2 @@
+nativo: pasos hechos; vsync=7210 paso=00000E10 semilla=0A47F4CD pos=F376E407,02D10000,D2516D39 salud=00200000 pos2=F989B69C,00770000,E7E3454D salud2=00200000; DrawOTag=7196 primitivas=2757287; spu órdenes=7800 voces=380; CD lecturas=90 sectores=1643; lecturas bajas=532
+C:/Users/Pablo/Documents/Proyectos/oraculo_moh/vectores_t9/azar_12_2\azar_12_2.traza.txt: 0 pasos con mando aproximado

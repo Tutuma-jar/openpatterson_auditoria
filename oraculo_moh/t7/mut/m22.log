@@ -1,0 +1,24 @@
+
+running 2 tests
+test matriz_de_la_vista ... FAILED
+test sound_to_listener ... ok
+
+failures:
+
+---- matriz_de_la_vista stdout ----
+
+thread 'matriz_de_la_vista' (28344) panicked at tools\oraculo\tests\t7_m06.rs:2585:13:
+apuntar_1_1 paso 1: port [[-2838, -2, -7684], [-58, 6144, 18], [7684, 82, -2838]], nativo [[-2844, -2, -7702], [-48, 5130, 16], [7686, 82, -2838]]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    matriz_de_la_vista
+
+test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 27 filtered out; finished in 16.98s
+
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7b\crates\app)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7b\tools\oraculo)
+    Finished `release` profile [optimized] target(s) in 12.97s
+     Running tests\t7_m06.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t7w\release\build\oraculo/030c67ae62df3524\out\t7_m06-030c67ae62df3524.exe)
+error: test failed, to rerun pass `-p oraculo --test t7_m06`

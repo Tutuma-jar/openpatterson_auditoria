@@ -1,0 +1,17 @@
+r2_control G
+r2_reg_filtro0_no_quita G
+r2_reg_sustituye_nunca G
+r2_reg_duplica G
+r2_func_reg_sin_ent G
+r2_func_quitar_sin_ent G
+r2_func_quitar_todo G
+r2_objetivo_id_texto G
+r2_ambito_ent_ptr G
+r2_sale_jugador_como_otro G
+r2_colocar_soldado_rot R
+r2_colocar_mas_1_t6 R
+r2_prop_pos_y R
+r2_carga_sin_herencia R
+r2_herencia_sin_disparadores R
+r2_herencia_sin_anim R
+r2_herencia_sin_partes R

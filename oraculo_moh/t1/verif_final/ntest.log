@@ -1,0 +1,43 @@
+   Compiling nativo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\tools\nativo)
+    Finished `release` profile [optimized + debuginfo] target(s) in 2.59s
+     Running unittests src\main.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target\i686-pc-windows-msvc\release\build\nativo/802d1d5fc016d704\out\nativo_level-802d1d5fc016d704.exe)
+
+running 6 tests
+test disco::pruebas::posiciones ... ok
+test gte::pruebas::irgb_orgb ... ok
+test entrada::pruebas::entrada ... ok
+test gte::pruebas::sqr_y_banderas ... ok
+test gte::pruebas::rtps_identidad ... ok
+test gte::pruebas::lzcr_cuenta_ceros_y_unos ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\gte_cruzado.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target\i686-pc-windows-msvc\release\build\nativo/dd61435b9223d4d7\out\gte_cruzado-dd61435b9223d4d7.exe)
+
+running 15 tests
+test disco::pruebas::posiciones ... ok
+test gte::pruebas::irgb_orgb ... ok
+test gte::pruebas::lzcr_cuenta_ceros_y_unos ... ok
+test gte::pruebas::rtps_identidad ... ok
+test gte::pruebas::sqr_y_banderas ... ok
+test libgte::tests::arcotangente ... ok
+test libgte::tests::raiz_de_negativos_lee_la_tabla_de_senos ... ok
+test libgte::tests::raiz_de_libgte ... ok
+test libgte::tests::raiz_en_4_12 ... ok
+test libgte::tests::igual_que_el_seno_redondeado ... ok
+test libgte::tests::simetrias_y_periodo ... ok
+test libgte::tests::valores_conocidos ... ok
+test libgte::tests::raiz_por_defecto ... ok
+test ordenes_del_gte_iguales_que_las_del_port ... ok
+test libgte_del_port_frente_al_slus_del_disco ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.67s
+
+     Running tests\nivel_1_1.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target\i686-pc-windows-msvc\release\build\nativo/51a6df4b2a5d75c1\out\nivel_1_1-51a6df4b2a5d75c1.exe)
+
+running 2 tests
+test nivel_1_1_diez_mil_pasos_deterministas_y_salida_del_jugador ... ok
+test nivel_1_1_traza_determinista_con_y_sin_registro_de_llamadas ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 16.54s
+

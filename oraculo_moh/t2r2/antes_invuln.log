@@ -1,0 +1,23 @@
+    Finished `release` profile [optimized] target(s) in 0.12s
+     Running unittests src\lib.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_antes\release\build\sim/5d8629f83260d802\out\sim-5d8629f83260d802.exe)
+
+running 1 test
+test proyectil::tests::el_jugador_invulnerable_no_pierde_salud ... FAILED
+
+failures:
+
+---- proyectil::tests::el_jugador_invulnerable_no_pierde_salud stdout ----
+
+thread 'proyectil::tests::el_jugador_invulnerable_no_pierde_salud' (24860) panicked at crates\sim\src\proyectil.rs:3266:9:
+assertion `left == right` failed
+  left: 8126464
+ right: 8388608
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    proyectil::tests::el_jugador_invulnerable_no_pierde_salud
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 122 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p sim --lib`

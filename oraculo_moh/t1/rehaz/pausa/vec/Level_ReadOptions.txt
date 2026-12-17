@@ -1,0 +1,28 @@
+# Level_ReadOptions src/level/cd.c:719 firma: v
+llamada 1 paso=0
+  desde level_entry
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=0,0 h=0
+  mem g.g_LevelResult+0x10: 0 -> 65535
+  mem g.g_LevelResult+0x14: 0 -> 65535
+  mem g.g_LevelResult+0x18: 0 -> 65535
+  mem g.g_LevelResult+0x1C: 0 -> 65535
+  mem g.g_LevelResult+0x20: 0 -> 65535
+  mem g.g_LevelResult+0x24: 0 -> 65535
+  mem g.g_LevelResult+0x28: 0 -> 65535
+  mem g.g_LevelResult+0x2C: 0 -> 65535
+  mem g.g_LevelResult+0x30: 0 -> 65535
+  mem g.g_LevelResult+0x34: 0 -> 65535
+  mem g.g_LevelResult+0x38: 0 -> 65535
+  mem g.g_LevelResult+0x3C: 0 -> 65535
+  mem g.g_LevelResult+0x40: 0 -> 65535
+  mem g.g_Weapons[7].ammo: 0 -> 65535
+  mem g.g_LevelParams.mission: 0 -> 1
+  mem g.g_LevelParams.level: 0 -> 1
+  mem g.g_LevelParams.music: 0 -> 4
+  mem g.g_LevelParams.sound: 0 -> 168
+  mem g.g_LevelParams.difficulty: 0 -> 1
+  mem g.g_LevelParams.lives: 0 -> 5
+  mem g.g_LevelParams.game: 0 -> 1
+  mem g.g_LevelParams.stereo: 0 -> 1
+  mem g.g_LevelParams.vibration: 0 -> 3
+  mem g.g_LevelParams.autoAim: 0 -> 1

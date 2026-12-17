@@ -1,0 +1,2 @@
+piloto: acaba en 1_3 con 2 soldados en pie, 1 muertos por el camino, vida 45
+C:/Users/Pablo/Documents/Proyectos/oraculo_moh/o2/esc/nivel_1_3.opgrab: nivel 1_3, 1800 pasos

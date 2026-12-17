@@ -1,0 +1,24 @@
+# T8: cielo, cámara, fogonazo, marcas, carga
+Sky_FillGradient
+Sky_FillGradientAlt
+Sky_InitGradient
+Stars_Init
+InitMoon
+Moon_InitPrims
+Moon_Draw
+Camera_FromAnim
+Camera_Shake
+Obj_StopOnHit
+Camera_Init
+Camera_Create
+Camera_ResetOffsets
+Camera_SetTarget
+Camera_SetEyeExtra
+Flash_Trigger
+Flash_Init
+Decal_InitPrim
+ObjDef_InitFromTSP
+Compartment_LoadNow
+DrawCtx_SetViewSize
+InitDisplay
+Sky_DrawGradient

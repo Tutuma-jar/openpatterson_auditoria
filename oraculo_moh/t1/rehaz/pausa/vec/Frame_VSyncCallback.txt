@@ -1,0 +1,5 @@
+# Frame_VSyncCallback src/level/idle.c:118 firma: v
+llamada 1 paso=0
+  desde VSyncCallback
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g.g_VSyncTicks: 0 -> 1

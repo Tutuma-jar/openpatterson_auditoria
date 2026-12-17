@@ -1,0 +1,3841 @@
+# InitRenderObject src/level/objects.c:355 firma: s32 inst:p.RenderObj def:p.ObjDef flags:s32 obj:p.Obj
+llamada 1 paso=0
+  desde Obj_Create
+  arg inst:p.RenderObj=ram:800F028C
+  arg def:p.ObjDef=ram:80169E88
+  arg flags:s32=343
+  arg obj:p.Obj=ram:800EFDA0
+  *inst.buf=0
+  *inst.flags=0
+  *inst.def=0
+  *inst.padC[0]=0
+  *inst.padC[1]=0
+  *inst.padC[2]=0
+  *inst.padC[3]=0
+  *inst.padC[4]=0
+  *inst.padC[5]=0
+  *inst.padC[6]=0
+  *inst.padC[7]=0
+  *inst.unused14=0
+  *inst.unused18=0
+  *inst.unused1C=0
+  *inst.tris=0
+  *inst.trisColored=0
+  *inst.trisFirst=0
+  *inst.verts=0
+  *inst.prevVerts=0
+  *inst.blendAnim=0
+  *inst.blendFrame=0
+  *inst.numVerts=0
+  *inst.blend=0
+  *inst.blendFrameFix=0
+  *inst.numNormals=0
+  *inst.normals=0
+  *inst.colors=0
+  *inst.ownOt[0]=0
+  *inst.ownOt[1]=0
+  *inst.hOwner=0
+  *inst.owner=0
+  *inst.sel[0].anim=-1
+  *inst.sel[0].frame=0
+  *inst.sel[0].blendFrame=0
+  *inst.sel[0].shownAnim=-1
+  *inst.sel[0].shownFrame=0
+  *inst.sel[0].padA=0
+  *inst.semiTrans=0
+  *inst.alpha=0
+  *inst.numAnims=0
+  *inst.numJoints=0
+  *inst.skel=0
+  *inst.poseAnims=0
+  *inst.skinMesh=0
+  *inst.skinVerts=0
+  *inst.bones=0
+  *inst.pose=0
+  *inst.prevPose=0
+  *inst.poseBuf=0
+  *inst.jointPos=0
+  *inst.rootPos.vx=0
+  *inst.rootPos.vy=0
+  *inst.rootPos.vz=0
+  *inst.rootPos.pad=0
+  *inst.prevRootPos.vx=0
+  *inst.prevRootPos.vy=0
+  *inst.prevRootPos.vz=0
+  *inst.prevRootPos.pad=0
+  *inst.zMin=0
+  *inst.zMax=0
+  *inst.zShift=0
+  *def.id=-874239613
+  *def.vertFile=0
+  *def.anim=ram:801EE1F0
+  *def.animFile=ram:801E3458
+  *def.tsp=0
+  *def.tspNodes=0
+  *def.tspColors=0
+  *def.geomTaken=0
+  *def.unused20=0
+  *def.unused24=0
+  *def.unused28=0
+  *def.tris=0
+  *def.trisColored=0
+  *def.trisFirst=0
+  *def.skinMesh=ram:801D3C88
+  *def.extent.vx=0
+  *def.extent.vy=0
+  *def.extent.vz=0
+  *def.extent.pad=0
+  *def.skinVerts=ram:801E0EC0
+  *def.verts=0
+  *def.numVerts=0
+  *def.numNormals=0
+  *def.normals=0
+  *def.firstAnim=0
+  *def.numVertAnims=0
+  *def.vertAnims=0
+  *def.bones=ram:801D351C
+  *def.height=12320768
+  *def.scale.x=65536
+  *def.scale.y=65536
+  *def.scale.z=65536
+  *def.numTriggers=5
+  *def.triggers=ram:801E37E0
+  *def.anims=ram:801E3460
+  *def.numAnims=12
+  *def.numParts=1
+  *def.parts=ram:801E3798
+  *def.colors=ram:801E3458
+  *def.soundBank=3
+  *def.padCA[0]=0
+  *def.padCA[1]=0
+  *def.unusedCC.vx=0
+  *def.unusedCC.vy=0
+  *def.unusedCC.vz=0
+  *def.unusedCC.pad=0
+  *def.throwJoint=13
+  *def.throwJoint2=13
+  *def.parentId=-1202499926
+  *def.altModels[0]=-1
+  *def.altModels[1]=-1
+  *def.altModels[2]=-1
+  *def.altModels[3]=-1
+  *def.type=2
+  *obj.handle=131073
+  *obj.next=0
+  *obj.type=0
+  *obj.flags=0
+  *obj.flags2=0
+  *obj.collideMask=0
+  *obj.rideFlags=0
+  *obj.entity=0
+  *obj.scriptBytes[0]=0
+  *obj.scriptBytes[1]=0
+  *obj.scriptBytes[2]=0
+  *obj.scriptBytes[3]=0
+  *obj.scriptBytes[4]=0
+  *obj.scriptBytes[5]=0
+  *obj.scriptBytes[6]=0
+  *obj.scriptBytes[7]=0
+  *obj.updateStamp=0
+  *obj.hParent=0
+  *obj.hAttach=0
+  *obj.attachJoint=0
+  *obj.instance=0
+  *obj.numParts=0
+  *obj.state=0
+  *obj.request=0
+  *obj.scriptFlags=0
+  *obj.touchMuteFrames=0
+  *obj.invulnFrames=0
+  *obj.vars[0]=0
+  *obj.vars[1]=0
+  *obj.vars[2]=0
+  *obj.vars[3]=0
+  *obj.vars[4]=0
+  *obj.vars[5]=0
+  *obj.vars[6]=0
+  *obj.vars[7]=0
+  *obj.vars[8]=0
+  *obj.vars[9]=0
+  *obj.vars[10]=0
+  *obj.vars[11]=0
+  *obj.vars[12]=0
+  *obj.vars[13]=0
+  *obj.vars[14]=0
+  *obj.vars[15]=0
+  *obj.vars[16]=0
+  *obj.vars[17]=0
+  *obj.vars[18]=0
+  *obj.vars[19]=0
+  *obj.vars[20]=0
+  *obj.vars[21]=0
+  *obj.vars[22]=0
+  *obj.vars[23]=0
+  *obj.vars[24]=0
+  *obj.vars[25]=0
+  *obj.vars[26]=0
+  *obj.vars[27]=0
+  *obj.vars[28]=0
+  *obj.vars[29]=0
+  *obj.vars[30]=0
+  *obj.vars[31]=0
+  *obj.vars[32]=0
+  *obj.vars[33]=0
+  *obj.vars[34]=0
+  *obj.vars[35]=0
+  *obj.vars[36]=0
+  *obj.vars[37]=0
+  *obj.vars[38]=0
+  *obj.vars[39]=0
+  *obj.varBits[0]=0
+  *obj.maxHealth=0
+  *obj.health=6553600
+  *obj.damage=0
+  *obj.soundVoice=0
+  *obj.render=ram:800F028C
+  *obj.chan[0].cutMask=0
+  *obj.chan[0].blendMask=0
+  *obj.chan[0].lockMask=0
+  *obj.chan[0].lockMask2=0
+  *obj.chan[0].anim=0
+  *obj.chan[0].pos=0
+  *obj.chan[0].toFrame=-1
+  *obj.chan[0].animIdx=-1
+  *obj.chan[0].wait=0
+  *obj.chan[0].depth=0
+  *obj.chan[0].trig=ram:800F033C
+  *obj.chan[0].calls[0].ret=0
+  *obj.chan[0].calls[0].root=0
+  *obj.chan[0].calls[0].cmds=0
+  *obj.chan[0].calls[0].numCmds=0
+  *obj.chan[0].calls[0].padE=0
+  *obj.chan[0].calls[1].ret=0
+  *obj.chan[0].calls[1].root=0
+  *obj.chan[0].calls[1].cmds=0
+  *obj.chan[0].calls[1].numCmds=0
+  *obj.chan[0].calls[1].padE=0
+  *obj.chan[0].calls[2].ret=0
+  *obj.chan[0].calls[2].root=0
+  *obj.chan[0].calls[2].cmds=0
+  *obj.chan[0].calls[2].numCmds=0
+  *obj.chan[0].calls[2].padE=0
+  *obj.chan[0].calls[3].ret=0
+  *obj.chan[0].calls[3].root=0
+  *obj.chan[0].calls[3].cmds=0
+  *obj.chan[0].calls[3].numCmds=0
+  *obj.chan[0].calls[3].padE=0
+  *obj.chan[0].calls[4].ret=0
+  *obj.chan[0].calls[4].root=0
+  *obj.chan[0].calls[4].cmds=0
+  *obj.chan[0].calls[4].numCmds=0
+  *obj.chan[0].calls[4].padE=0
+  *obj.chan[1].cutMask=0
+  *obj.chan[1].blendMask=0
+  *obj.chan[1].lockMask=0
+  *obj.chan[1].lockMask2=0
+  *obj.chan[1].anim=0
+  *obj.chan[1].pos=0
+  *obj.chan[1].toFrame=-1
+  *obj.chan[1].animIdx=-1
+  *obj.chan[1].wait=0
+  *obj.chan[1].depth=0
+  *obj.chan[1].trig=ram:800F0468
+  *obj.chan[1].calls[0].ret=0
+  *obj.chan[1].calls[0].root=0
+  *obj.chan[1].calls[0].cmds=0
+  *obj.chan[1].calls[0].numCmds=0
+  *obj.chan[1].calls[0].padE=0
+  *obj.chan[1].calls[1].ret=0
+  *obj.chan[1].calls[1].root=0
+  *obj.chan[1].calls[1].cmds=0
+  *obj.chan[1].calls[1].numCmds=0
+  *obj.chan[1].calls[1].padE=0
+  *obj.chan[1].calls[2].ret=0
+  *obj.chan[1].calls[2].root=0
+  *obj.chan[1].calls[2].cmds=0
+  *obj.chan[1].calls[2].numCmds=0
+  *obj.chan[1].calls[2].padE=0
+  *obj.chan[1].calls[3].ret=0
+  *obj.chan[1].calls[3].root=0
+  *obj.chan[1].calls[3].cmds=0
+  *obj.chan[1].calls[3].numCmds=0
+  *obj.chan[1].calls[3].padE=0
+  *obj.chan[1].calls[4].ret=0
+  *obj.chan[1].calls[4].root=0
+  *obj.chan[1].calls[4].cmds=0
+  *obj.chan[1].calls[4].numCmds=0
+  *obj.chan[1].calls[4].padE=0
+  *obj.numTriggers=5
+  *obj.move.x=0
+  *obj.move.y=0
+  *obj.move.z=0
+  *obj.accel=0
+  *obj.speed=0
+  *obj.maxSpeed=0
+  *obj.floorY=0
+  *obj.pos.x=0
+  *obj.pos.y=0
+  *obj.pos.z=0
+  *obj.vel.x=0
+  *obj.vel.y=0
+  *obj.vel.z=0
+  *obj.velScale=65536
+  *obj.rot.x=0
+  *obj.rot.y=0
+  *obj.rot.z=0
+  *obj.spin.x=0
+  *obj.spin.y=0
+  *obj.spin.z=0
+  *obj.modelRot.x=0
+  *obj.modelRot.y=0
+  *obj.modelRot.z=0
+  *obj.knock.x=0
+  *obj.knock.y=0
+  *obj.knock.z=0
+  *obj.prevPos.x=0
+  *obj.prevPos.y=0
+  *obj.prevPos.z=0
+  *obj.prevRot.x=0
+  *obj.prevRot.y=0
+  *obj.prevRot.z=0
+  *obj.scale.x=65536
+  *obj.scale.y=65536
+  *obj.scale.z=65536
+  *obj.animStepX=0
+  *obj.animStepY=0
+  *obj.animStepZ=0
+  *obj.pad282[0]=0
+  *obj.pad282[1]=0
+  *obj.onGround=1
+  *obj.side=1
+  *obj.sidePrev=1
+  *obj.offscreenLeft=1
+  *obj.offscreenFrames=1
+  *obj.seen=0
+  *obj.drawn=0
+  *obj.ambient[0]=64
+  *obj.ambient[1]=64
+  *obj.ambient[2]=64
+  *obj.ambient[3]=0
+  *obj.lights[0].color.vx=128
+  *obj.lights[0].color.vy=128
+  *obj.lights[0].color.vz=128
+  *obj.lights[0].color.pad=0
+  *obj.lights[0].dir.vx=4096
+  *obj.lights[0].dir.vy=4096
+  *obj.lights[0].dir.vz=4096
+  *obj.lights[0].dir.pad=0
+  *obj.lights[1].color.vx=0
+  *obj.lights[1].color.vy=0
+  *obj.lights[1].color.vz=0
+  *obj.lights[1].color.pad=0
+  *obj.lights[1].dir.vx=0
+  *obj.lights[1].dir.vy=0
+  *obj.lights[1].dir.vz=0
+  *obj.lights[1].dir.pad=0
+  *obj.lights[2].color.vx=0
+  *obj.lights[2].color.vy=0
+  *obj.lights[2].color.vz=0
+  *obj.lights[2].color.pad=0
+  *obj.lights[2].dir.vx=0
+  *obj.lights[2].dir.vy=0
+  *obj.lights[2].dir.vz=0
+  *obj.lights[2].dir.pad=0
+  *obj.height=0
+  *obj.boundLocal.vx=0
+  *obj.boundLocal.vy=0
+  *obj.boundLocal.vz=0
+  *obj.boundLocal.pad=0
+  *obj.bound.vx=0
+  *obj.bound.vy=0
+  *obj.bound.vz=0
+  *obj.bound.pad=0
+  *obj.boundRadius=100
+  *obj.boundJoint=-1
+  *obj.radius=0
+  *obj.numPlanes=0
+  *obj.boxLo.vx=0
+  *obj.boxLo.vy=0
+  *obj.boxLo.vz=0
+  *obj.boxLo.pad=0
+  *obj.boxHi.vx=0
+  *obj.boxHi.vy=0
+  *obj.boxHi.vz=0
+  *obj.boxHi.pad=0
+  *obj.planes=0
+  *obj.parts=0
+  *obj.partsMin.x=0
+  *obj.partsMin.y=0
+  *obj.partsMin.z=0
+  *obj.partsMax.x=0
+  *obj.partsMax.y=0
+  *obj.partsMax.z=0
+  *obj.partHitDepth=0
+  *obj.trace.point.vx=0
+  *obj.trace.point.vy=0
+  *obj.trace.point.vz=0
+  *obj.trace.point.pad=0
+  *obj.trace.normal.vx=0
+  *obj.trace.normal.vy=0
+  *obj.trace.normal.vz=0
+  *obj.trace.normal.pad=0
+  *obj.trace.v0.vx=0
+  *obj.trace.v0.vy=0
+  *obj.trace.v0.vz=0
+  *obj.trace.v0.pad=0
+  *obj.trace.v1.vx=0
+  *obj.trace.v1.vy=0
+  *obj.trace.v1.vz=0
+  *obj.trace.v1.pad=0
+  *obj.trace.v2.vx=0
+  *obj.trace.v2.vy=0
+  *obj.trace.v2.vz=0
+  *obj.trace.v2.pad=0
+  *obj.m.m[0][0]=0
+  *obj.m.m[0][1]=0
+  *obj.m.m[0][2]=0
+  *obj.m.m[1][0]=0
+  *obj.m.m[1][1]=0
+  *obj.m.m[1][2]=0
+  *obj.m.m[2][0]=0
+  *obj.m.m[2][1]=0
+  *obj.m.m[2][2]=0
+  *obj.m.t[0]=0
+  *obj.m.t[1]=0
+  *obj.m.t[2]=0
+  *obj.pad360[0]=0
+  *obj.pad360[1]=0
+  *obj.pad360[2]=0
+  *obj.pad360[3]=0
+  *obj.hitNormal.vx=0
+  *obj.hitNormal.vy=0
+  *obj.hitNormal.vz=0
+  *obj.hitNormal.pad=0
+  *obj.onUpdate=0
+  *obj.onDraw=0
+  *obj.onDamage=0
+  *obj.onCollide=0
+  *obj.onTouch=0
+  *obj.onUnused=0
+  *obj.onDelete=0
+  *obj.ctl=ram:800F016C
+  *obj.ai=0
+  *obj.cell=65535
+  *obj.triggerMask=0
+  *obj.prevCell=65535
+  *obj.prevTriggerMask=0
+  *obj.poseStamp=0
+  *obj.goal.vx=0
+  *obj.goal.vy=0
+  *obj.goal.vz=0
+  *obj.goal.pad=0
+  *obj.goalRot.vx=0
+  *obj.goalRot.vy=0
+  *obj.goalRot.vz=0
+  *obj.goalRot.pad=0
+  *obj.pad3B4[0]=0
+  *obj.pad3B4[1]=0
+  *obj.pad3B4[2]=0
+  *obj.pad3B4[3]=0
+  *obj.pad3B4[4]=0
+  *obj.pad3B4[5]=0
+  *obj.pad3B4[6]=0
+  *obj.pad3B4[7]=0
+  *obj.safePos.x=0
+  *obj.safePos.y=0
+  *obj.safePos.z=0
+  *obj.wallRadius=100
+  *obj.shotWeapon=-1
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  despues *inst.buf=ram:800EFB80
+  despues *inst.flags=351
+  despues *inst.def=ram:80169E88
+  despues *inst.blendAnim=-1
+  despues *inst.blendFrame=-1
+  despues *inst.colors=ram:801E3458
+  despues *inst.alpha=128
+  despues *inst.numAnims=335
+  despues *inst.numJoints=22
+  despues *inst.skel=ram:801EE1F0
+  despues *inst.poseAnims=ram:801EE1F4
+  despues *inst.skinMesh=ram:801D3C88
+  despues *inst.skinVerts=ram:801E0EC0
+  despues *inst.bones=ram:801D351C
+  despues *inst.prevPose=ram:800EFC30
+  despues *inst.poseBuf=ram:800EFB80
+  despues *inst.jointPos=ram:800EFCE0
+  despues *inst.rootPos.vx=-5
+  despues *inst.rootPos.vy=-155
+  despues *inst.rootPos.vz=-3
+  despues *inst.prevRootPos.vx=-5
+  despues *inst.prevRootPos.vy=-155
+  despues *inst.prevRootPos.vz=-3
+  despues *def.geomTaken=1
+  despues *obj.numParts=1
+  despues *obj.height=12320768
+  mem D_80000000+0x4 (ram:80000004): 0 -> 1
+  mem D_80000000+0x8 (ram:80000008): 0 -> 7
+  mem D_80000000+0xC (ram:8000000C): 0 -> 7
+  mem D_80000000+0x10 (ram:80000010): 0 -> 65536
+  mem D_80000000+0x14 (ram:80000014): 0 -> 65536
+  mem D_80000000+0x18 (ram:80000018): 0 -> 2148467340
+  mem D_80000000+0x1C (ram:8000001C): 0 -> 1376277
+  mem D_80000000+0x30 (ram:80000030): 0 -> 100
+  mem D_80000000+0x34 (ram:80000034): 0 -> 100
+  mem D_80000000+0x38 (ram:80000038): 0 -> 10000
+  mem D_80000000+0x44 (ram:80000044): 0 -> 65516
+  mem g_HeapPeak (ram:80039D58): 68901 -> 68935
+  mem g_HeapSerial (ram:80039D70): 1441792 -> 1507328
+  mem g_HeapUsed (ram:80039D78): 68901 -> 68935
+  mem g_HeapMinFree (ram:80039D80): 7770 -> 7736
+  mem g.g_HeapFree: 7770 -> 7736
+  mem ram:800D17F0: 7770 -> 7736
+  mem ram:800D17FC: 894766421 -> 894766455
+  mem ram:800EFB70: 0 -> 34
+  mem ram:800EFB78: 0 -> 2148925440
+  mem ram:800EFB7C: 0 -> 894190461
+  mem ram:800EFB80: 0 -> 2147286747
+  mem ram:800EFB84: 0 -> 3237539845
+  mem ram:800EFB88: 0 -> 1004552509
+  mem ram:800EFB8C: 0 -> 1132411935
+  mem ram:800EFB90: 0 -> 1128840190
+  mem ram:800EFB94: 0 -> 3414571879
+  mem ram:800EFB98: 0 -> 3104093002
+  mem ram:800EFB9C: 0 -> 828257083
+  mem ram:800EFBA0: 0 -> 3151184504
+  mem ram:800EFBA4: 0 -> 851722079
+  mem ram:800EFBA8: 0 -> 812043018
+  mem ram:800EFBAC: 0 -> 3139580133
+  mem ram:800EFBB0: 0 -> 1095614728
+  mem ram:800EFBB4: 0 -> 3218815968
+  mem ram:800EFBB8: 0 -> 1005666350
+  mem ram:800EFBBC: 0 -> 1076805595
+  mem ram:800EFBC0: 0 -> 3296869361
+  mem ram:800EFBC4: 0 -> 1279149219
+  mem ram:800EFBC8: 0 -> 1166329216
+  mem ram:800EFBCC: 0 -> 3378465870
+  mem ram:800EFBD0: 0 -> 1278298353
+  mem ram:800EFBD4: 0 -> 1505430062
+  mem ram:800EFBD8: 0 -> 1039467935
+  mem ram:800EFBDC: 0 -> 887307874
+  mem ram:800EFBE0: 0 -> 1652428170
+  mem ram:800EFBE4: 0 -> 3973726492
+  mem ram:800EFBE8: 0 -> 2164587506
+  mem ram:800EFBEC: 0 -> 4058425058
+  mem ram:800EFBF0: 0 -> 3950227256
+  mem ram:800EFBF4: 0 -> 2616129364
+  mem ram:800EFBF8: 0 -> 834586647
+  mem ram:800EFBFC: 0 -> 3299889840
+  mem ram:800EFC00: 0 -> 604132107
+  mem ram:800EFC04: 0 -> 2147286747
+  mem ram:800EFC08: 0 -> 3237539845
+  mem ram:800EFC0C: 0 -> 1004552509
+  mem ram:800EFC10: 0 -> 1177368902
+  mem ram:800EFC14: 0 -> 1105050670
+  mem ram:800EFC18: 0 -> 3416145189
+  mem ram:800EFC1C: 0 -> 3104093002
+  mem ram:800EFC20: 0 -> 785920827
+  mem ram:800EFC24: 0 -> 3154330774
+  mem ram:800EFC28: 0 -> 884096523
+  mem ram:800EFC2C: 0 -> 812043049
+  mem ram:800EFC30: 0 -> 2147286747
+  mem ram:800EFC34: 0 -> 3237539845
+  mem ram:800EFC38: 0 -> 1004552509
+  mem ram:800EFC3C: 0 -> 1132411935
+  mem ram:800EFC40: 0 -> 1128840190
+  mem ram:800EFC44: 0 -> 3414571879
+  mem ram:800EFC48: 0 -> 3104093002
+  mem ram:800EFC4C: 0 -> 828257083
+  mem ram:800EFC50: 0 -> 3151184504
+  mem ram:800EFC54: 0 -> 851722079
+  mem ram:800EFC58: 0 -> 812043018
+  mem ram:800EFC5C: 0 -> 3139580133
+  mem ram:800EFC60: 0 -> 1095614728
+  mem ram:800EFC64: 0 -> 3218815968
+  mem ram:800EFC68: 0 -> 1005666350
+  mem ram:800EFC6C: 0 -> 1076805595
+  mem ram:800EFC70: 0 -> 3296869361
+  mem ram:800EFC74: 0 -> 1279149219
+  mem ram:800EFC78: 0 -> 1166329216
+  mem ram:800EFC7C: 0 -> 3378465870
+  mem ram:800EFC80: 0 -> 1278298353
+  mem ram:800EFC84: 0 -> 1505430062
+  mem ram:800EFC88: 0 -> 1039467935
+  mem ram:800EFC8C: 0 -> 887307874
+  mem ram:800EFC90: 0 -> 1652428170
+  mem ram:800EFC94: 0 -> 3973726492
+  mem ram:800EFC98: 0 -> 2164587506
+  mem ram:800EFC9C: 0 -> 4058425058
+  mem ram:800EFCA0: 0 -> 3950227256
+  mem ram:800EFCA4: 0 -> 2616129364
+  mem ram:800EFCA8: 0 -> 834586647
+  mem ram:800EFCAC: 0 -> 3299889840
+  mem ram:800EFCB0: 0 -> 604132107
+  mem ram:800EFCB4: 0 -> 2147286747
+  mem ram:800EFCB8: 0 -> 3237539845
+  mem ram:800EFCBC: 0 -> 1004552509
+  mem ram:800EFCC0: 0 -> 1177368902
+  mem ram:800EFCC4: 0 -> 1105050670
+  mem ram:800EFCC8: 0 -> 3416145189
+  mem ram:800EFCCC: 0 -> 3104093002
+  mem ram:800EFCD0: 0 -> 785920827
+  mem ram:800EFCD4: 0 -> 3154330774
+  mem ram:800EFCD8: 0 -> 884096523
+  mem ram:800EFCDC: 0 -> 812043049
+  mem ram:800EFDD4: 0 -> 65536
+  mem ram:800F0074: 0 -> 12320768
+  mem ram:800F028C: 0 -> 2148465536
+  mem ram:800F0290: 0 -> 351
+  mem ram:800F0294: 0 -> 2148966024
+  mem ram:800F02C0: 0 -> 4294967295
+  mem ram:800F02C4: 0 -> 4294967295
+  mem ram:800F02D4: 0 -> 2149463128
+  mem ram:800F02F8: 0 -> 128
+  mem ram:800F02FC: 0 -> 1442127
+  mem ram:800F0300: 0 -> 2149507568
+  mem ram:800F0304: 0 -> 2149507572
+  mem ram:800F0308: 0 -> 2149399688
+  mem ram:800F030C: 0 -> 2149453504
+  mem ram:800F0310: 0 -> 2149397788
+  mem ram:800F0318: 0 -> 2148465712
+  mem ram:800F031C: 0 -> 2148465536
+  mem ram:800F0320: 0 -> 2148465888
+  mem ram:800F0324: 0 -> 4284874747
+  mem ram:800F0328: 0 -> 65533
+  mem ram:800F032C: 0 -> 4284874747
+  mem ram:800F0330: 0 -> 65533
+  mem ram:80169EA4: 0 -> 1
+llamada 2 paso=0
+  desde Obj_Create
+  arg inst:p.RenderObj=ram:800EEF3C
+  arg def:p.ObjDef=ram:80169F88
+  arg flags:s32=327
+  arg obj:p.Obj=ram:800EE860
+  *inst.buf=0
+  *inst.flags=0
+  *inst.def=0
+  *inst.padC[0]=0
+  *inst.padC[1]=0
+  *inst.padC[2]=0
+  *inst.padC[3]=0
+  *inst.padC[4]=0
+  *inst.padC[5]=0
+  *inst.padC[6]=0
+  *inst.padC[7]=0
+  *inst.unused14=0
+  *inst.unused18=0
+  *inst.unused1C=0
+  *inst.tris=0
+  *inst.trisColored=0
+  *inst.trisFirst=0
+  *inst.verts=0
+  *inst.prevVerts=0
+  *inst.blendAnim=0
+  *inst.blendFrame=0
+  *inst.numVerts=0
+  *inst.blend=0
+  *inst.blendFrameFix=0
+  *inst.numNormals=0
+  *inst.normals=0
+  *inst.colors=0
+  *inst.ownOt[0]=0
+  *inst.ownOt[1]=0
+  *inst.hOwner=0
+  *inst.owner=0
+  *inst.sel[0].anim=-1
+  *inst.sel[0].frame=0
+  *inst.sel[0].blendFrame=0
+  *inst.sel[0].shownAnim=-1
+  *inst.sel[0].shownFrame=0
+  *inst.sel[0].padA=0
+  *inst.semiTrans=0
+  *inst.alpha=0
+  *inst.numAnims=0
+  *inst.numJoints=0
+  *inst.skel=0
+  *inst.poseAnims=0
+  *inst.skinMesh=0
+  *inst.skinVerts=0
+  *inst.bones=0
+  *inst.pose=0
+  *inst.prevPose=0
+  *inst.poseBuf=0
+  *inst.jointPos=0
+  *inst.rootPos.vx=0
+  *inst.rootPos.vy=0
+  *inst.rootPos.vz=0
+  *inst.rootPos.pad=0
+  *inst.prevRootPos.vx=0
+  *inst.prevRootPos.vy=0
+  *inst.prevRootPos.vz=0
+  *inst.prevRootPos.pad=0
+  *inst.zMin=0
+  *inst.zMax=0
+  *inst.zShift=0
+  *def.id=1326598003
+  *def.vertFile=0
+  *def.anim=ram:801E390C
+  *def.animFile=ram:801E392C
+  *def.tsp=0
+  *def.tspNodes=0
+  *def.tspColors=0
+  *def.geomTaken=0
+  *def.unused20=0
+  *def.unused24=0
+  *def.unused28=0
+  *def.tris=0
+  *def.trisColored=0
+  *def.trisFirst=0
+  *def.skinMesh=ram:801D3C90
+  *def.extent.vx=0
+  *def.extent.vy=0
+  *def.extent.vz=0
+  *def.extent.pad=0
+  *def.skinVerts=ram:801E0EC8
+  *def.verts=0
+  *def.numVerts=0
+  *def.numNormals=0
+  *def.normals=0
+  *def.firstAnim=2
+  *def.numVertAnims=0
+  *def.vertAnims=0
+  *def.bones=ram:801D36E8
+  *def.height=12320768
+  *def.scale.x=65536
+  *def.scale.y=65536
+  *def.scale.z=65536
+  *def.numTriggers=30
+  *def.triggers=ram:801E3F50
+  *def.anims=ram:801E3934
+  *def.numAnims=17
+  *def.numParts=4
+  *def.parts=ram:801E3E30
+  *def.colors=ram:801E392C
+  *def.soundBank=2
+  *def.padCA[0]=0
+  *def.padCA[1]=0
+  *def.unusedCC.vx=0
+  *def.unusedCC.vy=0
+  *def.unusedCC.vz=0
+  *def.unusedCC.pad=0
+  *def.throwJoint=22
+  *def.throwJoint2=22
+  *def.parentId=-1
+  *def.altModels[0]=-1
+  *def.altModels[1]=-1
+  *def.altModels[2]=-1
+  *def.altModels[3]=-1
+  *def.type=1
+  *obj.handle=196610
+  *obj.next=0
+  *obj.type=0
+  *obj.flags=0
+  *obj.flags2=0
+  *obj.collideMask=0
+  *obj.rideFlags=0
+  *obj.entity=0
+  *obj.scriptBytes[0]=0
+  *obj.scriptBytes[1]=0
+  *obj.scriptBytes[2]=0
+  *obj.scriptBytes[3]=0
+  *obj.scriptBytes[4]=0
+  *obj.scriptBytes[5]=0
+  *obj.scriptBytes[6]=0
+  *obj.scriptBytes[7]=0
+  *obj.updateStamp=0
+  *obj.hParent=0
+  *obj.hAttach=0
+  *obj.attachJoint=0
+  *obj.instance=0
+  *obj.numParts=0
+  *obj.state=0
+  *obj.request=0
+  *obj.scriptFlags=0
+  *obj.touchMuteFrames=0
+  *obj.invulnFrames=0
+  *obj.vars[0]=0
+  *obj.vars[1]=0
+  *obj.vars[2]=0
+  *obj.vars[3]=0
+  *obj.vars[4]=0
+  *obj.vars[5]=0
+  *obj.vars[6]=0
+  *obj.vars[7]=0
+  *obj.vars[8]=0
+  *obj.vars[9]=0
+  *obj.vars[10]=0
+  *obj.vars[11]=0
+  *obj.vars[12]=0
+  *obj.vars[13]=0
+  *obj.vars[14]=0
+  *obj.vars[15]=0
+  *obj.vars[16]=0
+  *obj.vars[17]=0
+  *obj.vars[18]=0
+  *obj.vars[19]=0
+  *obj.vars[20]=0
+  *obj.vars[21]=0
+  *obj.vars[22]=0
+  *obj.vars[23]=0
+  *obj.vars[24]=0
+  *obj.vars[25]=0
+  *obj.vars[26]=0
+  *obj.vars[27]=0
+  *obj.vars[28]=0
+  *obj.vars[29]=0
+  *obj.vars[30]=0
+  *obj.vars[31]=0
+  *obj.vars[32]=0
+  *obj.vars[33]=0
+  *obj.vars[34]=0
+  *obj.vars[35]=0
+  *obj.vars[36]=0
+  *obj.vars[37]=0
+  *obj.vars[38]=0
+  *obj.vars[39]=0
+  *obj.varBits[0]=0
+  *obj.maxHealth=0
+  *obj.health=6553600
+  *obj.damage=0
+  *obj.soundVoice=0
+  *obj.render=ram:800EEF3C
+  *obj.chan[0].cutMask=0
+  *obj.chan[0].blendMask=0
+  *obj.chan[0].lockMask=0
+  *obj.chan[0].lockMask2=0
+  *obj.chan[0].anim=0
+  *obj.chan[0].pos=0
+  *obj.chan[0].toFrame=-1
+  *obj.chan[0].animIdx=-1
+  *obj.chan[0].wait=0
+  *obj.chan[0].depth=0
+  *obj.chan[0].trig=ram:800EF10C
+  *obj.chan[0].calls[0].ret=0
+  *obj.chan[0].calls[0].root=0
+  *obj.chan[0].calls[0].cmds=0
+  *obj.chan[0].calls[0].numCmds=0
+  *obj.chan[0].calls[0].padE=0
+  *obj.chan[0].calls[1].ret=0
+  *obj.chan[0].calls[1].root=0
+  *obj.chan[0].calls[1].cmds=0
+  *obj.chan[0].calls[1].numCmds=0
+  *obj.chan[0].calls[1].padE=0
+  *obj.chan[0].calls[2].ret=0
+  *obj.chan[0].calls[2].root=0
+  *obj.chan[0].calls[2].cmds=0
+  *obj.chan[0].calls[2].numCmds=0
+  *obj.chan[0].calls[2].padE=0
+  *obj.chan[0].calls[3].ret=0
+  *obj.chan[0].calls[3].root=0
+  *obj.chan[0].calls[3].cmds=0
+  *obj.chan[0].calls[3].numCmds=0
+  *obj.chan[0].calls[3].padE=0
+  *obj.chan[0].calls[4].ret=0
+  *obj.chan[0].calls[4].root=0
+  *obj.chan[0].calls[4].cmds=0
+  *obj.chan[0].calls[4].numCmds=0
+  *obj.chan[0].calls[4].padE=0
+  *obj.chan[1].cutMask=0
+  *obj.chan[1].blendMask=0
+  *obj.chan[1].lockMask=0
+  *obj.chan[1].lockMask2=0
+  *obj.chan[1].anim=0
+  *obj.chan[1].pos=0
+  *obj.chan[1].toFrame=-1
+  *obj.chan[1].animIdx=-1
+  *obj.chan[1].wait=0
+  *obj.chan[1].depth=0
+  *obj.chan[1].trig=ram:800EF5BC
+  *obj.chan[1].calls[0].ret=0
+  *obj.chan[1].calls[0].root=0
+  *obj.chan[1].calls[0].cmds=0
+  *obj.chan[1].calls[0].numCmds=0
+  *obj.chan[1].calls[0].padE=0
+  *obj.chan[1].calls[1].ret=0
+  *obj.chan[1].calls[1].root=0
+  *obj.chan[1].calls[1].cmds=0
+  *obj.chan[1].calls[1].numCmds=0
+  *obj.chan[1].calls[1].padE=0
+  *obj.chan[1].calls[2].ret=0
+  *obj.chan[1].calls[2].root=0
+  *obj.chan[1].calls[2].cmds=0
+  *obj.chan[1].calls[2].numCmds=0
+  *obj.chan[1].calls[2].padE=0
+  *obj.chan[1].calls[3].ret=0
+  *obj.chan[1].calls[3].root=0
+  *obj.chan[1].calls[3].cmds=0
+  *obj.chan[1].calls[3].numCmds=0
+  *obj.chan[1].calls[3].padE=0
+  *obj.chan[1].calls[4].ret=0
+  *obj.chan[1].calls[4].root=0
+  *obj.chan[1].calls[4].cmds=0
+  *obj.chan[1].calls[4].numCmds=0
+  *obj.chan[1].calls[4].padE=0
+  *obj.numTriggers=20
+  *obj.move.x=0
+  *obj.move.y=0
+  *obj.move.z=0
+  *obj.accel=0
+  *obj.speed=0
+  *obj.maxSpeed=0
+  *obj.floorY=0
+  *obj.pos.x=0
+  *obj.pos.y=0
+  *obj.pos.z=0
+  *obj.vel.x=0
+  *obj.vel.y=0
+  *obj.vel.z=0
+  *obj.velScale=65536
+  *obj.rot.x=0
+  *obj.rot.y=0
+  *obj.rot.z=0
+  *obj.spin.x=0
+  *obj.spin.y=0
+  *obj.spin.z=0
+  *obj.modelRot.x=0
+  *obj.modelRot.y=0
+  *obj.modelRot.z=0
+  *obj.knock.x=0
+  *obj.knock.y=0
+  *obj.knock.z=0
+  *obj.prevPos.x=0
+  *obj.prevPos.y=0
+  *obj.prevPos.z=0
+  *obj.prevRot.x=0
+  *obj.prevRot.y=0
+  *obj.prevRot.z=0
+  *obj.scale.x=65536
+  *obj.scale.y=65536
+  *obj.scale.z=65536
+  *obj.animStepX=0
+  *obj.animStepY=0
+  *obj.animStepZ=0
+  *obj.pad282[0]=0
+  *obj.pad282[1]=0
+  *obj.onGround=1
+  *obj.side=1
+  *obj.sidePrev=1
+  *obj.offscreenLeft=1
+  *obj.offscreenFrames=1
+  *obj.seen=0
+  *obj.drawn=0
+  *obj.ambient[0]=64
+  *obj.ambient[1]=64
+  *obj.ambient[2]=64
+  *obj.ambient[3]=0
+  *obj.lights[0].color.vx=128
+  *obj.lights[0].color.vy=128
+  *obj.lights[0].color.vz=128
+  *obj.lights[0].color.pad=0
+  *obj.lights[0].dir.vx=4096
+  *obj.lights[0].dir.vy=4096
+  *obj.lights[0].dir.vz=4096
+  *obj.lights[0].dir.pad=0
+  *obj.lights[1].color.vx=0
+  *obj.lights[1].color.vy=0
+  *obj.lights[1].color.vz=0
+  *obj.lights[1].color.pad=0
+  *obj.lights[1].dir.vx=0
+  *obj.lights[1].dir.vy=0
+  *obj.lights[1].dir.vz=0
+  *obj.lights[1].dir.pad=0
+  *obj.lights[2].color.vx=0
+  *obj.lights[2].color.vy=0
+  *obj.lights[2].color.vz=0
+  *obj.lights[2].color.pad=0
+  *obj.lights[2].dir.vx=0
+  *obj.lights[2].dir.vy=0
+  *obj.lights[2].dir.vz=0
+  *obj.lights[2].dir.pad=0
+  *obj.height=0
+  *obj.boundLocal.vx=0
+  *obj.boundLocal.vy=0
+  *obj.boundLocal.vz=0
+  *obj.boundLocal.pad=0
+  *obj.bound.vx=0
+  *obj.bound.vy=0
+  *obj.bound.vz=0
+  *obj.bound.pad=0
+  *obj.boundRadius=100
+  *obj.boundJoint=-1
+  *obj.radius=0
+  *obj.numPlanes=0
+  *obj.boxLo.vx=0
+  *obj.boxLo.vy=0
+  *obj.boxLo.vz=0
+  *obj.boxLo.pad=0
+  *obj.boxHi.vx=0
+  *obj.boxHi.vy=0
+  *obj.boxHi.vz=0
+  *obj.boxHi.pad=0
+  *obj.planes=0
+  *obj.parts=ram:800EEFEC
+  *obj.partsMin.x=0
+  *obj.partsMin.y=0
+  *obj.partsMin.z=0
+  *obj.partsMax.x=0
+  *obj.partsMax.y=0
+  *obj.partsMax.z=0
+  *obj.partHitDepth=0
+  *obj.trace.point.vx=0
+  *obj.trace.point.vy=0
+  *obj.trace.point.vz=0
+  *obj.trace.point.pad=0
+  *obj.trace.normal.vx=0
+  *obj.trace.normal.vy=0
+  *obj.trace.normal.vz=0
+  *obj.trace.normal.pad=0
+  *obj.trace.v0.vx=0
+  *obj.trace.v0.vy=0
+  *obj.trace.v0.vz=0
+  *obj.trace.v0.pad=0
+  *obj.trace.v1.vx=0
+  *obj.trace.v1.vy=0
+  *obj.trace.v1.vz=0
+  *obj.trace.v1.pad=0
+  *obj.trace.v2.vx=0
+  *obj.trace.v2.vy=0
+  *obj.trace.v2.vz=0
+  *obj.trace.v2.pad=0
+  *obj.m.m[0][0]=0
+  *obj.m.m[0][1]=0
+  *obj.m.m[0][2]=0
+  *obj.m.m[1][0]=0
+  *obj.m.m[1][1]=0
+  *obj.m.m[1][2]=0
+  *obj.m.m[2][0]=0
+  *obj.m.m[2][1]=0
+  *obj.m.m[2][2]=0
+  *obj.m.t[0]=0
+  *obj.m.t[1]=0
+  *obj.m.t[2]=0
+  *obj.pad360[0]=0
+  *obj.pad360[1]=0
+  *obj.pad360[2]=0
+  *obj.pad360[3]=0
+  *obj.hitNormal.vx=0
+  *obj.hitNormal.vy=0
+  *obj.hitNormal.vz=0
+  *obj.hitNormal.pad=0
+  *obj.onUpdate=0
+  *obj.onDraw=0
+  *obj.onDamage=0
+  *obj.onCollide=0
+  *obj.onTouch=0
+  *obj.onUnused=0
+  *obj.onDelete=0
+  *obj.ctl=ram:800EEC2C
+  *obj.ai=0
+  *obj.cell=65535
+  *obj.triggerMask=0
+  *obj.prevCell=65535
+  *obj.prevTriggerMask=0
+  *obj.poseStamp=0
+  *obj.goal.vx=0
+  *obj.goal.vy=0
+  *obj.goal.vz=0
+  *obj.goal.pad=0
+  *obj.goalRot.vx=0
+  *obj.goalRot.vy=0
+  *obj.goalRot.vz=0
+  *obj.goalRot.pad=0
+  *obj.pad3B4[0]=0
+  *obj.pad3B4[1]=0
+  *obj.pad3B4[2]=0
+  *obj.pad3B4[3]=0
+  *obj.pad3B4[4]=0
+  *obj.pad3B4[5]=0
+  *obj.pad3B4[6]=0
+  *obj.pad3B4[7]=0
+  *obj.safePos.x=0
+  *obj.safePos.y=0
+  *obj.safePos.z=0
+  *obj.wallRadius=100
+  *obj.shotWeapon=-1
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  despues *inst.buf=ram:800ED620
+  despues *inst.flags=335
+  despues *inst.def=ram:80169F88
+  despues *inst.blendAnim=-1
+  despues *inst.blendFrame=-1
+  despues *inst.colors=ram:801E392C
+  despues *inst.ownOt[0]=ram:800ED848
+  despues *inst.ownOt[1]=ram:800EE048
+  despues *inst.alpha=128
+  despues *inst.numAnims=7
+  despues *inst.numJoints=23
+  despues *inst.skel=ram:801E390C
+  despues *inst.poseAnims=ram:801E3910
+  despues *inst.skinMesh=ram:801D3C90
+  despues *inst.skinVerts=ram:801E0EC8
+  despues *inst.bones=ram:801D36E8
+  despues *inst.prevPose=ram:800ED6D8
+  despues *inst.poseBuf=ram:800ED620
+  despues *inst.jointPos=ram:800ED790
+  despues *inst.rootPos.vx=-1
+  despues *inst.rootPos.vy=481
+  despues *inst.rootPos.vz=-126
+  despues *inst.prevRootPos.vx=-1
+  despues *inst.prevRootPos.vy=481
+  despues *inst.prevRootPos.vz=-126
+  despues *def.geomTaken=1
+  despues *obj.numParts=4
+  despues *obj.height=12320768
+  mem g_HeapPeak (ram:80039D58): 69241 -> 69533
+  mem g_HeapSerial (ram:80039D70): 1638400 -> 1703936
+  mem g_HeapUsed (ram:80039D78): 69241 -> 69533
+  mem g_HeapMinFree (ram:80039D80): 7430 -> 7138
+  mem g.g_HeapFree: 7430 -> 7138
+  mem ram:800D17F0: 7430 -> 7138
+  mem ram:800D17FC: 894766761 -> 894767053
+  mem ram:800ED610: 0 -> 292
+  mem ram:800ED618: 0 -> 2149122048
+  mem ram:800ED61C: 0 -> 893993595
+  mem ram:800ED620: 0 -> 2058354688
+  mem ram:800ED624: 0 -> 3570929083
+  mem ram:800ED628: 0 -> 1258826559
+  mem ram:800ED62C: 0 -> 725603560
+  mem ram:800ED630: 0 -> 3571993352
+  mem ram:800ED634: 0 -> 1258826559
+  mem ram:800ED638: 0 -> 725603560
+  mem ram:800ED63C: 0 -> 3571993352
+  mem ram:800ED640: 0 -> 1258826559
+  mem ram:800ED644: 0 -> 725603560
+  mem ram:800ED648: 0 -> 726092552
+  mem ram:800ED64C: 0 -> 18642678
+  mem ram:800ED650: 0 -> 2031487590
+  mem ram:800ED654: 0 -> 4121370809
+  mem ram:800ED658: 0 -> 751791718
+  mem ram:800ED65C: 0 -> 1228857896
+  mem ram:800ED660: 0 -> 3955138164
+  mem ram:800ED664: 0 -> 2175539158
+  mem ram:800ED668: 0 -> 432403659
+  mem ram:800ED66C: 0 -> 4152983950
+  mem ram:800ED670: 0 -> 2126111386
+  mem ram:800ED674: 0 -> 1455014887
+  mem ram:800ED678: 0 -> 2729689851
+  mem ram:800ED67C: 0 -> 3782758973
+  mem ram:800ED680: 0 -> 1388422023
+  mem ram:800ED684: 0 -> 2727604663
+  mem ram:800ED688: 0 -> 47205046
+  mem ram:800ED68C: 0 -> 4107505700
+  mem ram:800ED690: 0 -> 480890783
+  mem ram:800ED694: 0 -> 1368282168
+  mem ram:800ED698: 0 -> 1368907717
+  mem ram:800ED69C: 0 -> 4179451385
+  mem ram:800ED6A0: 0 -> 4032593836
+  mem ram:800ED6A4: 0 -> 4289746569
+  mem ram:800ED6A8: 0 -> 3452765669
+  mem ram:800ED6AC: 0 -> 2058354688
+  mem ram:800ED6B0: 0 -> 3570929083
+  mem ram:800ED6B4: 0 -> 1258826559
+  mem ram:800ED6B8: 0 -> 725603560
+  mem ram:800ED6BC: 0 -> 3571993352
+  mem ram:800ED6C0: 0 -> 1258826559
+  mem ram:800ED6C4: 0 -> 725603560
+  mem ram:800ED6C8: 0 -> 3571993352
+  mem ram:800ED6CC: 0 -> 1258826559
+  mem ram:800ED6D0: 0 -> 725603560
+  mem ram:800ED6D4: 0 -> 726092552
+  mem ram:800ED6D8: 0 -> 2058354688
+  mem ram:800ED6DC: 0 -> 3570929083
+  mem ram:800ED6E0: 0 -> 1258826559
+  mem ram:800ED6E4: 0 -> 725603560
+  mem ram:800ED6E8: 0 -> 3571993352
+  mem ram:800ED6EC: 0 -> 1258826559
+  mem ram:800ED6F0: 0 -> 725603560
+  mem ram:800ED6F4: 0 -> 3571993352
+  mem ram:800ED6F8: 0 -> 1258826559
+  mem ram:800ED6FC: 0 -> 725603560
+  mem ram:800ED700: 0 -> 726092552
+  mem ram:800ED704: 0 -> 18642678
+  mem ram:800ED708: 0 -> 2031487590
+  mem ram:800ED70C: 0 -> 4121370809
+  mem ram:800ED710: 0 -> 751791718
+  mem ram:800ED714: 0 -> 1228857896
+  mem ram:800ED718: 0 -> 3955138164
+  mem ram:800ED71C: 0 -> 2175539158
+  mem ram:800ED720: 0 -> 432403659
+  mem ram:800ED724: 0 -> 4152983950
+  mem ram:800ED728: 0 -> 2126111386
+  mem ram:800ED72C: 0 -> 1455014887
+  mem ram:800ED730: 0 -> 2729689851
+  mem ram:800ED734: 0 -> 3782758973
+  mem ram:800ED738: 0 -> 1388422023
+  mem ram:800ED73C: 0 -> 2727604663
+  mem ram:800ED740: 0 -> 47205046
+  mem ram:800ED744: 0 -> 4107505700
+  mem ram:800ED748: 0 -> 480890783
+  mem ram:800ED74C: 0 -> 1368282168
+  mem ram:800ED750: 0 -> 1368907717
+  mem ram:800ED754: 0 -> 4179451385
+  mem ram:800ED758: 0 -> 4032593836
+  mem ram:800ED75C: 0 -> 4289746569
+  mem ram:800ED760: 0 -> 3452765669
+  mem ram:800ED764: 0 -> 2058354688
+  mem ram:800ED768: 0 -> 3570929083
+  mem ram:800ED76C: 0 -> 1258826559
+  mem ram:800ED770: 0 -> 725603560
+  mem ram:800ED774: 0 -> 3571993352
+  mem ram:800ED778: 0 -> 1258826559
+  mem ram:800ED77C: 0 -> 725603560
+  mem ram:800ED780: 0 -> 3571993352
+  mem ram:800ED784: 0 -> 1258826559
+  mem ram:800ED788: 0 -> 725603560
+  mem ram:800ED78C: 0 -> 726092552
+  mem ram:800EE894: 0 -> 262144
+  mem ram:800EEB34: 0 -> 12320768
+  mem ram:800EEF3C: 0 -> 2148455968
+  mem ram:800EEF40: 0 -> 335
+  mem ram:800EEF44: 0 -> 2148966280
+  mem ram:800EEF70: 0 -> 4294967295
+  mem ram:800EEF74: 0 -> 4294967295
+  mem ram:800EEF84: 0 -> 2149464364
+  mem ram:800EEF88: 0 -> 2148456520
+  mem ram:800EEF8C: 0 -> 2148458568
+  mem ram:800EEFA8: 0 -> 128
+  mem ram:800EEFAC: 0 -> 1507335
+  mem ram:800EEFB0: 0 -> 2149464332
+  mem ram:800EEFB4: 0 -> 2149464336
+  mem ram:800EEFB8: 0 -> 2149399696
+  mem ram:800EEFBC: 0 -> 2149453512
+  mem ram:800EEFC0: 0 -> 2149398248
+  mem ram:800EEFC8: 0 -> 2148456152
+  mem ram:800EEFCC: 0 -> 2148455968
+  mem ram:800EEFD0: 0 -> 2148456336
+  mem ram:800EEFD4: 0 -> 31588351
+  mem ram:800EEFD8: 0 -> 65410
+  mem ram:800EEFDC: 0 -> 31588351
+  mem ram:800EEFE0: 0 -> 65410
+  mem ram:800EEFF0: 0 -> 1
+  mem ram:800EEFF4: 0 -> 7
+  mem ram:800EEFF8: 0 -> 7
+  mem ram:800EEFFC: 0 -> 65536
+  mem ram:800EF000: 0 -> 65536
+  mem ram:800EF004: 0 -> 2148462396
+  mem ram:800EF008: 0 -> 1441814
+  mem ram:800EF01C: 0 -> 50
+  mem ram:800EF020: 0 -> 50
+  mem ram:800EF024: 0 -> 2500
+  mem ram:800EF02C: 0 -> 4291100602
+  mem ram:800EF030: 0 -> 10
+  mem ram:800EF038: 0 -> 2
+  mem ram:800EF03C: 0 -> 1
+  mem ram:800EF040: 0 -> 1
+  mem ram:800EF04C: 0 -> 2148462396
+  mem ram:800EF050: 0 -> 4294901758
+  mem ram:800EF064: 0 -> 30
+  mem ram:800EF068: 0 -> 30
+  mem ram:800EF06C: 0 -> 900
+  mem ram:800EF074: 0 -> 4294180860
+  mem ram:800EF078: 0 -> 21
+  mem ram:800EF080: 0 -> 4
+  mem ram:800EF084: 0 -> 1
+  mem ram:800EF088: 0 -> 1
+  mem ram:800EF094: 0 -> 2148462396
+  mem ram:800EF098: 0 -> 4294901758
+  mem ram:800EF0AC: 0 -> 70
+  mem ram:800EF0B0: 0 -> 70
+  mem ram:800EF0B4: 0 -> 4900
+  mem ram:800EF0BC: 0 -> 3670004
+  mem ram:800EF0C0: 0 -> 14
+  mem ram:800EF0C8: 0 -> 8
+  mem ram:800EF0CC: 0 -> 1
+  mem ram:800EF0D0: 0 -> 1
+  mem ram:800EF0DC: 0 -> 2148462396
+  mem ram:800EF0E0: 0 -> 4294967295
+  mem ram:800EF0F4: 0 -> 70
+  mem ram:800EF0F8: 0 -> 70
+  mem ram:800EF0FC: 0 -> 4900
+  mem ram:800EF104: 0 -> 4291035124
+  mem ram:800EF108: 0 -> 14
+  mem ram:80169FA4: 0 -> 1
+llamada 3 paso=0
+  desde RenderObj_InitByType
+  arg inst:p.RenderObj=ram:800EEF3C
+  arg def:p.ObjDef=ram:80169F88
+  arg flags:s32=327
+  arg obj:p.Obj=obj[00030002]
+  *inst.buf=0
+  *inst.flags=327
+  *inst.def=ram:80169F88
+  *inst.padC[0]=0
+  *inst.padC[1]=0
+  *inst.padC[2]=0
+  *inst.padC[3]=0
+  *inst.padC[4]=0
+  *inst.padC[5]=0
+  *inst.padC[6]=0
+  *inst.padC[7]=0
+  *inst.unused14=0
+  *inst.unused18=0
+  *inst.unused1C=0
+  *inst.tris=0
+  *inst.trisColored=0
+  *inst.trisFirst=0
+  *inst.verts=0
+  *inst.prevVerts=0
+  *inst.blendAnim=-1
+  *inst.blendFrame=-1
+  *inst.numVerts=0
+  *inst.blend=0
+  *inst.blendFrameFix=-1
+  *inst.numNormals=0
+  *inst.normals=0
+  *inst.colors=ram:801E392C
+  *inst.ownOt[0]=ram:800ED848
+  *inst.ownOt[1]=ram:800EE048
+  *inst.hOwner=0
+  *inst.owner=0
+  *inst.sel[0].anim=2
+  *inst.sel[0].frame=1
+  *inst.sel[0].blendFrame=3
+  *inst.sel[0].shownAnim=-1
+  *inst.sel[0].shownFrame=0
+  *inst.sel[0].padA=0
+  *inst.semiTrans=0
+  *inst.alpha=128
+  *inst.numAnims=7
+  *inst.numJoints=23
+  *inst.skel=ram:801E390C
+  *inst.poseAnims=ram:801E3910
+  *inst.skinMesh=ram:801D3C90
+  *inst.skinVerts=ram:801E0EC8
+  *inst.bones=ram:801D36E8
+  *inst.pose=0
+  *inst.prevPose=ram:800ED6D8
+  *inst.poseBuf=ram:800ED620
+  *inst.jointPos=ram:800ED790
+  *inst.rootPos.vx=-1
+  *inst.rootPos.vy=481
+  *inst.rootPos.vz=-127
+  *inst.rootPos.pad=0
+  *inst.prevRootPos.vx=-1
+  *inst.prevRootPos.vy=481
+  *inst.prevRootPos.vz=-126
+  *inst.prevRootPos.pad=0
+  *inst.zMin=0
+  *inst.zMax=0
+  *inst.zShift=0
+  *def.id=1326598003
+  *def.vertFile=0
+  *def.anim=ram:801E390C
+  *def.animFile=ram:801E392C
+  *def.tsp=0
+  *def.tspNodes=0
+  *def.tspColors=0
+  *def.geomTaken=0
+  *def.unused20=0
+  *def.unused24=0
+  *def.unused28=0
+  *def.tris=0
+  *def.trisColored=0
+  *def.trisFirst=0
+  *def.skinMesh=ram:801D3C90
+  *def.extent.vx=0
+  *def.extent.vy=0
+  *def.extent.vz=0
+  *def.extent.pad=0
+  *def.skinVerts=ram:801E0EC8
+  *def.verts=0
+  *def.numVerts=0
+  *def.numNormals=0
+  *def.normals=0
+  *def.firstAnim=2
+  *def.numVertAnims=0
+  *def.vertAnims=0
+  *def.bones=ram:801D36E8
+  *def.height=12320768
+  *def.scale.x=65536
+  *def.scale.y=65536
+  *def.scale.z=65536
+  *def.numTriggers=30
+  *def.triggers=ram:801E3F50
+  *def.anims=ram:801E3934
+  *def.numAnims=17
+  *def.numParts=4
+  *def.parts=ram:801E3E30
+  *def.colors=ram:801E392C
+  *def.soundBank=2
+  *def.padCA[0]=0
+  *def.padCA[1]=0
+  *def.unusedCC.vx=0
+  *def.unusedCC.vy=0
+  *def.unusedCC.vz=0
+  *def.unusedCC.pad=0
+  *def.throwJoint=22
+  *def.throwJoint2=22
+  *def.parentId=-1
+  *def.altModels[0]=-1
+  *def.altModels[1]=-1
+  *def.altModels[2]=-1
+  *def.altModels[3]=-1
+  *def.type=1
+  *obj.handle=196610
+  *obj.next=0
+  *obj.type=1
+  *obj.flags=41
+  *obj.flags2=135168
+  *obj.collideMask=-2011150768
+  *obj.rideFlags=0
+  *obj.entity=ram:8016CA6C
+  *obj.scriptBytes[0]=128
+  *obj.scriptBytes[1]=0
+  *obj.scriptBytes[2]=0
+  *obj.scriptBytes[3]=0
+  *obj.scriptBytes[4]=0
+  *obj.scriptBytes[5]=0
+  *obj.scriptBytes[6]=0
+  *obj.scriptBytes[7]=0
+  *obj.updateStamp=0
+  *obj.hParent=0
+  *obj.hAttach=0
+  *obj.attachJoint=0
+  *obj.instance=0
+  *obj.numParts=4
+  *obj.state=131072
+  *obj.request=0
+  *obj.scriptFlags=0
+  *obj.touchMuteFrames=0
+  *obj.invulnFrames=0
+  *obj.vars[0]=0
+  *obj.vars[1]=0
+  *obj.vars[2]=0
+  *obj.vars[3]=0
+  *obj.vars[4]=0
+  *obj.vars[5]=0
+  *obj.vars[6]=0
+  *obj.vars[7]=0
+  *obj.vars[8]=0
+  *obj.vars[9]=0
+  *obj.vars[10]=0
+  *obj.vars[11]=0
+  *obj.vars[12]=-1
+  *obj.vars[13]=0
+  *obj.vars[14]=0
+  *obj.vars[15]=0
+  *obj.vars[16]=0
+  *obj.vars[17]=0
+  *obj.vars[18]=0
+  *obj.vars[19]=0
+  *obj.vars[20]=0
+  *obj.vars[21]=0
+  *obj.vars[22]=0
+  *obj.vars[23]=0
+  *obj.vars[24]=0
+  *obj.vars[25]=0
+  *obj.vars[26]=0
+  *obj.vars[27]=0
+  *obj.vars[28]=0
+  *obj.vars[29]=0
+  *obj.vars[30]=0
+  *obj.vars[31]=0
+  *obj.vars[32]=0
+  *obj.vars[33]=0
+  *obj.vars[34]=0
+  *obj.vars[35]=0
+  *obj.vars[36]=0
+  *obj.vars[37]=0
+  *obj.vars[38]=0
+  *obj.vars[39]=0
+  *obj.varBits[0]=0
+  *obj.maxHealth=8388608
+  *obj.health=8388608
+  *obj.damage=0
+  *obj.soundVoice=0
+  *obj.render=ram:800EEF3C
+  *obj.chan[0].cutMask=0
+  *obj.chan[0].blendMask=-1
+  *obj.chan[0].lockMask=0
+  *obj.chan[0].lockMask2=0
+  *obj.chan[0].anim=ram:801E3A34
+  *obj.chan[0].pos=ram:801E3E30
+  *obj.chan[0].toFrame=22
+  *obj.chan[0].animIdx=16
+  *obj.chan[0].wait=0
+  *obj.chan[0].depth=0
+  *obj.chan[0].trig=ram:800EF10C
+  *obj.chan[0].calls[0].ret=0
+  *obj.chan[0].calls[0].root=0
+  *obj.chan[0].calls[0].cmds=0
+  *obj.chan[0].calls[0].numCmds=0
+  *obj.chan[0].calls[0].padE=0
+  *obj.chan[0].calls[1].ret=0
+  *obj.chan[0].calls[1].root=0
+  *obj.chan[0].calls[1].cmds=0
+  *obj.chan[0].calls[1].numCmds=0
+  *obj.chan[0].calls[1].padE=0
+  *obj.chan[0].calls[2].ret=0
+  *obj.chan[0].calls[2].root=0
+  *obj.chan[0].calls[2].cmds=0
+  *obj.chan[0].calls[2].numCmds=0
+  *obj.chan[0].calls[2].padE=0
+  *obj.chan[0].calls[3].ret=0
+  *obj.chan[0].calls[3].root=0
+  *obj.chan[0].calls[3].cmds=0
+  *obj.chan[0].calls[3].numCmds=0
+  *obj.chan[0].calls[3].padE=0
+  *obj.chan[0].calls[4].ret=0
+  *obj.chan[0].calls[4].root=0
+  *obj.chan[0].calls[4].cmds=0
+  *obj.chan[0].calls[4].numCmds=0
+  *obj.chan[0].calls[4].padE=0
+  *obj.chan[1].cutMask=0
+  *obj.chan[1].blendMask=0
+  *obj.chan[1].lockMask=0
+  *obj.chan[1].lockMask2=0
+  *obj.chan[1].anim=0
+  *obj.chan[1].pos=0
+  *obj.chan[1].toFrame=-1
+  *obj.chan[1].animIdx=-1
+  *obj.chan[1].wait=0
+  *obj.chan[1].depth=0
+  *obj.chan[1].trig=ram:800EF5BC
+  *obj.chan[1].calls[0].ret=0
+  *obj.chan[1].calls[0].root=0
+  *obj.chan[1].calls[0].cmds=0
+  *obj.chan[1].calls[0].numCmds=0
+  *obj.chan[1].calls[0].padE=0
+  *obj.chan[1].calls[1].ret=0
+  *obj.chan[1].calls[1].root=0
+  *obj.chan[1].calls[1].cmds=0
+  *obj.chan[1].calls[1].numCmds=0
+  *obj.chan[1].calls[1].padE=0
+  *obj.chan[1].calls[2].ret=0
+  *obj.chan[1].calls[2].root=0
+  *obj.chan[1].calls[2].cmds=0
+  *obj.chan[1].calls[2].numCmds=0
+  *obj.chan[1].calls[2].padE=0
+  *obj.chan[1].calls[3].ret=0
+  *obj.chan[1].calls[3].root=0
+  *obj.chan[1].calls[3].cmds=0
+  *obj.chan[1].calls[3].numCmds=0
+  *obj.chan[1].calls[3].padE=0
+  *obj.chan[1].calls[4].ret=0
+  *obj.chan[1].calls[4].root=0
+  *obj.chan[1].calls[4].cmds=0
+  *obj.chan[1].calls[4].numCmds=0
+  *obj.chan[1].calls[4].padE=0
+  *obj.numTriggers=20
+  *obj.move.x=0
+  *obj.move.y=0
+  *obj.move.z=0
+  *obj.accel=0
+  *obj.speed=0
+  *obj.maxSpeed=2359296
+  *obj.floorY=0
+  *obj.pos.x=-850788352
+  *obj.pos.y=27459584
+  *obj.pos.z=1111818240
+  *obj.vel.x=0
+  *obj.vel.y=0
+  *obj.vel.z=0
+  *obj.velScale=65536
+  *obj.rot.x=0
+  *obj.rot.y=81985536
+  *obj.rot.z=0
+  *obj.spin.x=0
+  *obj.spin.y=0
+  *obj.spin.z=0
+  *obj.modelRot.x=0
+  *obj.modelRot.y=0
+  *obj.modelRot.z=0
+  *obj.knock.x=0
+  *obj.knock.y=0
+  *obj.knock.z=0
+  *obj.prevPos.x=-850788352
+  *obj.prevPos.y=27459584
+  *obj.prevPos.z=1111818240
+  *obj.prevRot.x=0
+  *obj.prevRot.y=81985536
+  *obj.prevRot.z=0
+  *obj.scale.x=65536
+  *obj.scale.y=65536
+  *obj.scale.z=65536
+  *obj.animStepX=0
+  *obj.animStepY=0
+  *obj.animStepZ=0
+  *obj.pad282[0]=0
+  *obj.pad282[1]=0
+  *obj.onGround=0
+  *obj.side=1
+  *obj.sidePrev=1
+  *obj.offscreenLeft=1
+  *obj.offscreenFrames=1
+  *obj.seen=0
+  *obj.drawn=0
+  *obj.ambient[0]=64
+  *obj.ambient[1]=64
+  *obj.ambient[2]=64
+  *obj.ambient[3]=0
+  *obj.lights[0].color.vx=128
+  *obj.lights[0].color.vy=128
+  *obj.lights[0].color.vz=128
+  *obj.lights[0].color.pad=0
+  *obj.lights[0].dir.vx=4096
+  *obj.lights[0].dir.vy=4096
+  *obj.lights[0].dir.vz=4096
+  *obj.lights[0].dir.pad=0
+  *obj.lights[1].color.vx=0
+  *obj.lights[1].color.vy=0
+  *obj.lights[1].color.vz=0
+  *obj.lights[1].color.pad=0
+  *obj.lights[1].dir.vx=0
+  *obj.lights[1].dir.vy=0
+  *obj.lights[1].dir.vz=0
+  *obj.lights[1].dir.pad=0
+  *obj.lights[2].color.vx=0
+  *obj.lights[2].color.vy=0
+  *obj.lights[2].color.vz=0
+  *obj.lights[2].color.pad=0
+  *obj.lights[2].dir.vx=0
+  *obj.lights[2].dir.vy=0
+  *obj.lights[2].dir.vz=0
+  *obj.lights[2].dir.pad=0
+  *obj.height=15728640
+  *obj.boundLocal.vx=0
+  *obj.boundLocal.vy=-100
+  *obj.boundLocal.vz=0
+  *obj.boundLocal.pad=0
+  *obj.bound.vx=0
+  *obj.bound.vy=0
+  *obj.bound.vz=0
+  *obj.bound.pad=0
+  *obj.boundRadius=200
+  *obj.boundJoint=-1
+  *obj.radius=100
+  *obj.numPlanes=0
+  *obj.boxLo.vx=0
+  *obj.boxLo.vy=0
+  *obj.boxLo.vz=0
+  *obj.boxLo.pad=0
+  *obj.boxHi.vx=0
+  *obj.boxHi.vy=0
+  *obj.boxHi.vz=0
+  *obj.boxHi.pad=0
+  *obj.planes=0
+  *obj.parts=ram:800EEFEC
+  *obj.partsMin.x=0
+  *obj.partsMin.y=0
+  *obj.partsMin.z=0
+  *obj.partsMax.x=0
+  *obj.partsMax.y=0
+  *obj.partsMax.z=0
+  *obj.partHitDepth=0
+  *obj.trace.point.vx=0
+  *obj.trace.point.vy=0
+  *obj.trace.point.vz=0
+  *obj.trace.point.pad=0
+  *obj.trace.normal.vx=0
+  *obj.trace.normal.vy=0
+  *obj.trace.normal.vz=0
+  *obj.trace.normal.pad=0
+  *obj.trace.v0.vx=0
+  *obj.trace.v0.vy=0
+  *obj.trace.v0.vz=0
+  *obj.trace.v0.pad=0
+  *obj.trace.v1.vx=0
+  *obj.trace.v1.vy=0
+  *obj.trace.v1.vz=0
+  *obj.trace.v1.pad=0
+  *obj.trace.v2.vx=0
+  *obj.trace.v2.vy=0
+  *obj.trace.v2.vz=0
+  *obj.trace.v2.pad=0
+  *obj.m.m[0][0]=-1398
+  *obj.m.m[0][1]=0
+  *obj.m.m[0][2]=3850
+  *obj.m.m[1][0]=0
+  *obj.m.m[1][1]=4096
+  *obj.m.m[1][2]=0
+  *obj.m.m[2][0]=-3850
+  *obj.m.m[2][1]=0
+  *obj.m.m[2][2]=-1398
+  *obj.m.t[0]=-12982
+  *obj.m.t[1]=419
+  *obj.m.t[2]=16965
+  *obj.pad360[0]=0
+  *obj.pad360[1]=0
+  *obj.pad360[2]=0
+  *obj.pad360[3]=0
+  *obj.hitNormal.vx=0
+  *obj.hitNormal.vy=0
+  *obj.hitNormal.vz=0
+  *obj.hitNormal.pad=0
+  *obj.onUpdate=&Player_Update
+  *obj.onDraw=&Player_Draw
+  *obj.onDamage=&Player_OnDamage
+  *obj.onCollide=&Player_OnCollide
+  *obj.onTouch=&Player_OnTouch
+  *obj.onUnused=0
+  *obj.onDelete=&Player_OnDelete
+  *obj.ctl=ram:800EEC2C
+  *obj.ai=0
+  *obj.cell=65535
+  *obj.triggerMask=0
+  *obj.prevCell=65535
+  *obj.prevTriggerMask=0
+  *obj.poseStamp=0
+  *obj.goal.vx=0
+  *obj.goal.vy=0
+  *obj.goal.vz=0
+  *obj.goal.pad=0
+  *obj.goalRot.vx=0
+  *obj.goalRot.vy=0
+  *obj.goalRot.vz=0
+  *obj.goalRot.pad=0
+  *obj.pad3B4[0]=0
+  *obj.pad3B4[1]=0
+  *obj.pad3B4[2]=0
+  *obj.pad3B4[3]=0
+  *obj.pad3B4[4]=0
+  *obj.pad3B4[5]=0
+  *obj.pad3B4[6]=0
+  *obj.pad3B4[7]=0
+  *obj.safePos.x=-850788352
+  *obj.safePos.y=27459584
+  *obj.safePos.z=1111818240
+  *obj.wallRadius=128
+  *obj.shotWeapon=-1
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  despues *inst.buf=ram:800ED620
+  despues *inst.flags=335
+  despues *inst.sel[0].anim=-1
+  despues *inst.sel[0].frame=0
+  despues *inst.rootPos.vz=-126
+  despues *def.geomTaken=1
+  despues *obj.height=12320768
+  mem g_HeapRover (ram:80039C40): 2148341744 -> 2148468128
+  mem g_HeapSerial (ram:80039D70): 1703936 -> 1769472
+  mem g_HeapUsed (ram:80039D78): 69200 -> 69492
+  mem g.g_HeapFree: 7471 -> 7179
+  mem ram:800D17F0: 7430 -> 7138
+  mem ram:800D17FC: 894640377 -> 894640669
+  mem ram:800ED614: 2148468128 -> 0
+  mem ram:800ED618: 0 -> 2149187584
+  mem ram:800ED61C: 893993595 -> 893928059
+  mem jugador.height: 15728640 -> 12320768
+  mem jugador.render.buf: 0 -> ram:800ED620
+  mem jugador.render.flags: 327 -> 335
+  mem jugador.render.sel[0].anim: 2 -> -1
+  mem jugador.render.sel[0].frame: 1 -> 0
+  mem jugador.render.rootPos.vz: -127 -> -126
+  mem ram:80169FA4: 0 -> 1
+llamada 4 paso=0
+  desde Obj_Create
+  arg inst:p.RenderObj=ram:800ED284
+  arg def:p.ObjDef=ram:8016B488
+  arg flags:s32=343
+  arg obj:p.Obj=ram:800ECEA0
+  *inst.buf=0
+  *inst.flags=0
+  *inst.def=0
+  *inst.padC[0]=0
+  *inst.padC[1]=0
+  *inst.padC[2]=0
+  *inst.padC[3]=0
+  *inst.padC[4]=0
+  *inst.padC[5]=0
+  *inst.padC[6]=0
+  *inst.padC[7]=0
+  *inst.unused14=0
+  *inst.unused18=0
+  *inst.unused1C=0
+  *inst.tris=0
+  *inst.trisColored=0
+  *inst.trisFirst=0
+  *inst.verts=0
+  *inst.prevVerts=0
+  *inst.blendAnim=0
+  *inst.blendFrame=0
+  *inst.numVerts=0
+  *inst.blend=0
+  *inst.blendFrameFix=0
+  *inst.numNormals=0
+  *inst.normals=0
+  *inst.colors=0
+  *inst.ownOt[0]=0
+  *inst.ownOt[1]=0
+  *inst.hOwner=0
+  *inst.owner=0
+  *inst.sel[0].anim=-1
+  *inst.sel[0].frame=0
+  *inst.sel[0].blendFrame=0
+  *inst.sel[0].shownAnim=-1
+  *inst.sel[0].shownFrame=0
+  *inst.sel[0].padA=0
+  *inst.semiTrans=0
+  *inst.alpha=0
+  *inst.numAnims=0
+  *inst.numJoints=0
+  *inst.skel=0
+  *inst.poseAnims=0
+  *inst.skinMesh=0
+  *inst.skinVerts=0
+  *inst.bones=0
+  *inst.pose=0
+  *inst.prevPose=0
+  *inst.poseBuf=0
+  *inst.jointPos=0
+  *inst.rootPos.vx=0
+  *inst.rootPos.vy=0
+  *inst.rootPos.vz=0
+  *inst.rootPos.pad=0
+  *inst.prevRootPos.vx=0
+  *inst.prevRootPos.vy=0
+  *inst.prevRootPos.vz=0
+  *inst.prevRootPos.pad=0
+  *inst.zMin=0
+  *inst.zMax=0
+  *inst.zShift=0
+  *def.id=1771441436
+  *def.vertFile=0
+  *def.anim=0
+  *def.animFile=0
+  *def.tsp=0
+  *def.tspNodes=0
+  *def.tspColors=0
+  *def.geomTaken=0
+  *def.unused20=0
+  *def.unused24=0
+  *def.unused28=0
+  *def.tris=ram:801E9650
+  *def.trisColored=0
+  *def.trisFirst=0
+  *def.skinMesh=0
+  *def.extent.vx=0
+  *def.extent.vy=0
+  *def.extent.vz=0
+  *def.extent.pad=0
+  *def.skinVerts=0
+  *def.verts=ram:801E9560
+  *def.numVerts=20
+  *def.numNormals=0
+  *def.normals=0
+  *def.firstAnim=0
+  *def.numVertAnims=0
+  *def.vertAnims=0
+  *def.bones=0
+  *def.height=10485760
+  *def.scale.x=65536
+  *def.scale.y=65536
+  *def.scale.z=65536
+  *def.numTriggers=0
+  *def.triggers=0
+  *def.anims=0
+  *def.numAnims=0
+  *def.numParts=1
+  *def.parts=ram:801E96F4
+  *def.colors=ram:801E9600
+  *def.soundBank=0
+  *def.padCA[0]=0
+  *def.padCA[1]=0
+  *def.unusedCC.vx=0
+  *def.unusedCC.vy=0
+  *def.unusedCC.vz=0
+  *def.unusedCC.pad=0
+  *def.throwJoint=-1
+  *def.throwJoint2=0
+  *def.parentId=-1
+  *def.altModels[0]=-1
+  *def.altModels[1]=-1
+  *def.altModels[2]=-1
+  *def.altModels[3]=-1
+  *def.type=6000
+  *obj.handle=262147
+  *obj.next=0
+  *obj.type=0
+  *obj.flags=0
+  *obj.flags2=0
+  *obj.collideMask=0
+  *obj.rideFlags=0
+  *obj.entity=0
+  *obj.scriptBytes[0]=0
+  *obj.scriptBytes[1]=0
+  *obj.scriptBytes[2]=0
+  *obj.scriptBytes[3]=0
+  *obj.scriptBytes[4]=0
+  *obj.scriptBytes[5]=0
+  *obj.scriptBytes[6]=0
+  *obj.scriptBytes[7]=0
+  *obj.updateStamp=0
+  *obj.hParent=0
+  *obj.hAttach=0
+  *obj.attachJoint=0
+  *obj.instance=0
+  *obj.numParts=0
+  *obj.state=0
+  *obj.request=0
+  *obj.scriptFlags=0
+  *obj.touchMuteFrames=0
+  *obj.invulnFrames=0
+  *obj.vars[0]=0
+  *obj.vars[1]=0
+  *obj.vars[2]=0
+  *obj.vars[3]=0
+  *obj.vars[4]=0
+  *obj.vars[5]=0
+  *obj.vars[6]=0
+  *obj.vars[7]=0
+  *obj.vars[8]=0
+  *obj.vars[9]=0
+  *obj.vars[10]=0
+  *obj.vars[11]=0
+  *obj.vars[12]=0
+  *obj.vars[13]=0
+  *obj.vars[14]=0
+  *obj.vars[15]=0
+  *obj.vars[16]=0
+  *obj.vars[17]=0
+  *obj.vars[18]=0
+  *obj.vars[19]=0
+  *obj.vars[20]=0
+  *obj.vars[21]=0
+  *obj.vars[22]=0
+  *obj.vars[23]=0
+  *obj.vars[24]=0
+  *obj.vars[25]=0
+  *obj.vars[26]=0
+  *obj.vars[27]=0
+  *obj.vars[28]=0
+  *obj.vars[29]=0
+  *obj.vars[30]=0
+  *obj.vars[31]=0
+  *obj.vars[32]=0
+  *obj.vars[33]=0
+  *obj.vars[34]=0
+  *obj.vars[35]=0
+  *obj.vars[36]=0
+  *obj.vars[37]=0
+  *obj.vars[38]=0
+  *obj.vars[39]=0
+  *obj.varBits[0]=0
+  *obj.maxHealth=0
+  *obj.health=6553600
+  *obj.damage=0
+  *obj.soundVoice=0
+  *obj.render=ram:800ED284
+  *obj.chan[0].cutMask=0
+  *obj.chan[0].blendMask=0
+  *obj.chan[0].lockMask=0
+  *obj.chan[0].lockMask2=0
+  *obj.chan[0].anim=0
+  *obj.chan[0].pos=0
+  *obj.chan[0].toFrame=-1
+  *obj.chan[0].animIdx=-1
+  *obj.chan[0].wait=0
+  *obj.chan[0].depth=0
+  *obj.chan[0].trig=0
+  *obj.chan[0].calls[0].ret=0
+  *obj.chan[0].calls[0].root=0
+  *obj.chan[0].calls[0].cmds=0
+  *obj.chan[0].calls[0].numCmds=0
+  *obj.chan[0].calls[0].padE=0
+  *obj.chan[0].calls[1].ret=0
+  *obj.chan[0].calls[1].root=0
+  *obj.chan[0].calls[1].cmds=0
+  *obj.chan[0].calls[1].numCmds=0
+  *obj.chan[0].calls[1].padE=0
+  *obj.chan[0].calls[2].ret=0
+  *obj.chan[0].calls[2].root=0
+  *obj.chan[0].calls[2].cmds=0
+  *obj.chan[0].calls[2].numCmds=0
+  *obj.chan[0].calls[2].padE=0
+  *obj.chan[0].calls[3].ret=0
+  *obj.chan[0].calls[3].root=0
+  *obj.chan[0].calls[3].cmds=0
+  *obj.chan[0].calls[3].numCmds=0
+  *obj.chan[0].calls[3].padE=0
+  *obj.chan[0].calls[4].ret=0
+  *obj.chan[0].calls[4].root=0
+  *obj.chan[0].calls[4].cmds=0
+  *obj.chan[0].calls[4].numCmds=0
+  *obj.chan[0].calls[4].padE=0
+  *obj.chan[1].cutMask=0
+  *obj.chan[1].blendMask=0
+  *obj.chan[1].lockMask=0
+  *obj.chan[1].lockMask2=0
+  *obj.chan[1].anim=0
+  *obj.chan[1].pos=0
+  *obj.chan[1].toFrame=-1
+  *obj.chan[1].animIdx=-1
+  *obj.chan[1].wait=0
+  *obj.chan[1].depth=0
+  *obj.chan[1].trig=0
+  *obj.chan[1].calls[0].ret=0
+  *obj.chan[1].calls[0].root=0
+  *obj.chan[1].calls[0].cmds=0
+  *obj.chan[1].calls[0].numCmds=0
+  *obj.chan[1].calls[0].padE=0
+  *obj.chan[1].calls[1].ret=0
+  *obj.chan[1].calls[1].root=0
+  *obj.chan[1].calls[1].cmds=0
+  *obj.chan[1].calls[1].numCmds=0
+  *obj.chan[1].calls[1].padE=0
+  *obj.chan[1].calls[2].ret=0
+  *obj.chan[1].calls[2].root=0
+  *obj.chan[1].calls[2].cmds=0
+  *obj.chan[1].calls[2].numCmds=0
+  *obj.chan[1].calls[2].padE=0
+  *obj.chan[1].calls[3].ret=0
+  *obj.chan[1].calls[3].root=0
+  *obj.chan[1].calls[3].cmds=0
+  *obj.chan[1].calls[3].numCmds=0
+  *obj.chan[1].calls[3].padE=0
+  *obj.chan[1].calls[4].ret=0
+  *obj.chan[1].calls[4].root=0
+  *obj.chan[1].calls[4].cmds=0
+  *obj.chan[1].calls[4].numCmds=0
+  *obj.chan[1].calls[4].padE=0
+  *obj.numTriggers=0
+  *obj.move.x=0
+  *obj.move.y=0
+  *obj.move.z=0
+  *obj.accel=0
+  *obj.speed=0
+  *obj.maxSpeed=0
+  *obj.floorY=0
+  *obj.pos.x=0
+  *obj.pos.y=0
+  *obj.pos.z=0
+  *obj.vel.x=0
+  *obj.vel.y=0
+  *obj.vel.z=0
+  *obj.velScale=65536
+  *obj.rot.x=0
+  *obj.rot.y=0
+  *obj.rot.z=0
+  *obj.spin.x=0
+  *obj.spin.y=0
+  *obj.spin.z=0
+  *obj.modelRot.x=0
+  *obj.modelRot.y=0
+  *obj.modelRot.z=0
+  *obj.knock.x=0
+  *obj.knock.y=0
+  *obj.knock.z=0
+  *obj.prevPos.x=0
+  *obj.prevPos.y=0
+  *obj.prevPos.z=0
+  *obj.prevRot.x=0
+  *obj.prevRot.y=0
+  *obj.prevRot.z=0
+  *obj.scale.x=65536
+  *obj.scale.y=65536
+  *obj.scale.z=65536
+  *obj.animStepX=0
+  *obj.animStepY=0
+  *obj.animStepZ=0
+  *obj.pad282[0]=0
+  *obj.pad282[1]=0
+  *obj.onGround=1
+  *obj.side=1
+  *obj.sidePrev=1
+  *obj.offscreenLeft=1
+  *obj.offscreenFrames=1
+  *obj.seen=0
+  *obj.drawn=0
+  *obj.ambient[0]=64
+  *obj.ambient[1]=64
+  *obj.ambient[2]=64
+  *obj.ambient[3]=0
+  *obj.lights[0].color.vx=128
+  *obj.lights[0].color.vy=128
+  *obj.lights[0].color.vz=128
+  *obj.lights[0].color.pad=0
+  *obj.lights[0].dir.vx=4096
+  *obj.lights[0].dir.vy=4096
+  *obj.lights[0].dir.vz=4096
+  *obj.lights[0].dir.pad=0
+  *obj.lights[1].color.vx=0
+  *obj.lights[1].color.vy=0
+  *obj.lights[1].color.vz=0
+  *obj.lights[1].color.pad=0
+  *obj.lights[1].dir.vx=0
+  *obj.lights[1].dir.vy=0
+  *obj.lights[1].dir.vz=0
+  *obj.lights[1].dir.pad=0
+  *obj.lights[2].color.vx=0
+  *obj.lights[2].color.vy=0
+  *obj.lights[2].color.vz=0
+  *obj.lights[2].color.pad=0
+  *obj.lights[2].dir.vx=0
+  *obj.lights[2].dir.vy=0
+  *obj.lights[2].dir.vz=0
+  *obj.lights[2].dir.pad=0
+  *obj.height=0
+  *obj.boundLocal.vx=0
+  *obj.boundLocal.vy=0
+  *obj.boundLocal.vz=0
+  *obj.boundLocal.pad=0
+  *obj.bound.vx=0
+  *obj.bound.vy=0
+  *obj.bound.vz=0
+  *obj.bound.pad=0
+  *obj.boundRadius=100
+  *obj.boundJoint=-1
+  *obj.radius=0
+  *obj.numPlanes=0
+  *obj.boxLo.vx=0
+  *obj.boxLo.vy=0
+  *obj.boxLo.vz=0
+  *obj.boxLo.pad=0
+  *obj.boxHi.vx=0
+  *obj.boxHi.vy=0
+  *obj.boxHi.vz=0
+  *obj.boxHi.pad=0
+  *obj.planes=0
+  *obj.parts=ram:800ED334
+  *obj.partsMin.x=0
+  *obj.partsMin.y=0
+  *obj.partsMin.z=0
+  *obj.partsMax.x=0
+  *obj.partsMax.y=0
+  *obj.partsMax.z=0
+  *obj.partHitDepth=0
+  *obj.trace.point.vx=0
+  *obj.trace.point.vy=0
+  *obj.trace.point.vz=0
+  *obj.trace.point.pad=0
+  *obj.trace.normal.vx=0
+  *obj.trace.normal.vy=0
+  *obj.trace.normal.vz=0
+  *obj.trace.normal.pad=0
+  *obj.trace.v0.vx=0
+  *obj.trace.v0.vy=0
+  *obj.trace.v0.vz=0
+  *obj.trace.v0.pad=0
+  *obj.trace.v1.vx=0
+  *obj.trace.v1.vy=0
+  *obj.trace.v1.vz=0
+  *obj.trace.v1.pad=0
+  *obj.trace.v2.vx=0
+  *obj.trace.v2.vy=0
+  *obj.trace.v2.vz=0
+  *obj.trace.v2.pad=0
+  *obj.m.m[0][0]=0
+  *obj.m.m[0][1]=0
+  *obj.m.m[0][2]=0
+  *obj.m.m[1][0]=0
+  *obj.m.m[1][1]=0
+  *obj.m.m[1][2]=0
+  *obj.m.m[2][0]=0
+  *obj.m.m[2][1]=0
+  *obj.m.m[2][2]=0
+  *obj.m.t[0]=0
+  *obj.m.t[1]=0
+  *obj.m.t[2]=0
+  *obj.pad360[0]=0
+  *obj.pad360[1]=0
+  *obj.pad360[2]=0
+  *obj.pad360[3]=0
+  *obj.hitNormal.vx=0
+  *obj.hitNormal.vy=0
+  *obj.hitNormal.vz=0
+  *obj.hitNormal.pad=0
+  *obj.onUpdate=0
+  *obj.onDraw=0
+  *obj.onDamage=0
+  *obj.onCollide=0
+  *obj.onTouch=0
+  *obj.onUnused=0
+  *obj.onDelete=0
+  *obj.ctl=ram:800ED26C
+  *obj.ai=0
+  *obj.cell=65535
+  *obj.triggerMask=0
+  *obj.prevCell=65535
+  *obj.prevTriggerMask=0
+  *obj.poseStamp=0
+  *obj.goal.vx=0
+  *obj.goal.vy=0
+  *obj.goal.vz=0
+  *obj.goal.pad=0
+  *obj.goalRot.vx=0
+  *obj.goalRot.vy=0
+  *obj.goalRot.vz=0
+  *obj.goalRot.pad=0
+  *obj.pad3B4[0]=0
+  *obj.pad3B4[1]=0
+  *obj.pad3B4[2]=0
+  *obj.pad3B4[3]=0
+  *obj.pad3B4[4]=0
+  *obj.pad3B4[5]=0
+  *obj.pad3B4[6]=0
+  *obj.pad3B4[7]=0
+  *obj.safePos.x=0
+  *obj.safePos.y=0
+  *obj.safePos.z=0
+  *obj.wallRadius=100
+  *obj.shotWeapon=-1
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  despues *inst.flags=351
+  despues *inst.def=ram:8016B488
+  despues *inst.tris=ram:801E9650
+  despues *inst.verts=ram:801E9560
+  despues *inst.blendAnim=-1
+  despues *inst.blendFrame=-1
+  despues *inst.numVerts=20
+  despues *inst.colors=ram:801E9600
+  despues *inst.alpha=128
+  despues *def.geomTaken=1
+  despues *obj.numParts=1
+  despues *obj.height=10485760
+  mem ram:800ECED4: 0 -> 65536
+  mem ram:800ED174: 0 -> 10485760
+  mem ram:800ED288: 0 -> 351
+  mem ram:800ED28C: 0 -> 2148971656
+  mem ram:800ED2A4: 0 -> 2149488208
+  mem ram:800ED2B0: 0 -> 2149487968
+  mem ram:800ED2B8: 0 -> 4294967295
+  mem ram:800ED2BC: 0 -> 4294967295
+  mem ram:800ED2C0: 0 -> 20
+  mem ram:800ED2CC: 0 -> 2149488128
+  mem ram:800ED2F0: 0 -> 128
+  mem ram:800ED338: 0 -> 1
+  mem ram:800ED33C: 0 -> 1
+  mem ram:800ED340: 0 -> 1
+  mem ram:800ED344: 0 -> 655360
+  mem ram:800ED348: 0 -> 655360
+  mem ram:800ED34C: 0 -> 2148455044
+  mem ram:800ED350: 0 -> 131073
+  mem ram:800ED364: 0 -> 100
+  mem ram:800ED368: 0 -> 100
+  mem ram:800ED36C: 0 -> 10000
+  mem ram:8016B4A4: 0 -> 1
+llamada 5 paso=0
+  desde Obj_Create
+  arg inst:p.RenderObj=ram:800ECD94
+  arg def:p.ObjDef=ram:8016B588
+  arg flags:s32=343
+  arg obj:p.Obj=ram:800EC9B0
+  *inst.buf=0
+  *inst.flags=0
+  *inst.def=0
+  *inst.padC[0]=0
+  *inst.padC[1]=0
+  *inst.padC[2]=0
+  *inst.padC[3]=0
+  *inst.padC[4]=0
+  *inst.padC[5]=0
+  *inst.padC[6]=0
+  *inst.padC[7]=0
+  *inst.unused14=0
+  *inst.unused18=0
+  *inst.unused1C=0
+  *inst.tris=0
+  *inst.trisColored=0
+  *inst.trisFirst=0
+  *inst.verts=0
+  *inst.prevVerts=0
+  *inst.blendAnim=0
+  *inst.blendFrame=0
+  *inst.numVerts=0
+  *inst.blend=0
+  *inst.blendFrameFix=0
+  *inst.numNormals=0
+  *inst.normals=0
+  *inst.colors=0
+  *inst.ownOt[0]=0
+  *inst.ownOt[1]=0
+  *inst.hOwner=0
+  *inst.owner=0
+  *inst.sel[0].anim=-1
+  *inst.sel[0].frame=0
+  *inst.sel[0].blendFrame=0
+  *inst.sel[0].shownAnim=-1
+  *inst.sel[0].shownFrame=0
+  *inst.sel[0].padA=0
+  *inst.semiTrans=0
+  *inst.alpha=0
+  *inst.numAnims=0
+  *inst.numJoints=0
+  *inst.skel=0
+  *inst.poseAnims=0
+  *inst.skinMesh=0
+  *inst.skinVerts=0
+  *inst.bones=0
+  *inst.pose=0
+  *inst.prevPose=0
+  *inst.poseBuf=0
+  *inst.jointPos=0
+  *inst.rootPos.vx=0
+  *inst.rootPos.vy=0
+  *inst.rootPos.vz=0
+  *inst.rootPos.pad=0
+  *inst.prevRootPos.vx=0
+  *inst.prevRootPos.vy=0
+  *inst.prevRootPos.vz=0
+  *inst.prevRootPos.pad=0
+  *inst.zMin=0
+  *inst.zMax=0
+  *inst.zShift=0
+  *def.id=137063914
+  *def.vertFile=0
+  *def.anim=0
+  *def.animFile=0
+  *def.tsp=0
+  *def.tspNodes=0
+  *def.tspColors=0
+  *def.geomTaken=0
+  *def.unused20=0
+  *def.unused24=0
+  *def.unused28=0
+  *def.tris=ram:801E982C
+  *def.trisColored=0
+  *def.trisFirst=0
+  *def.skinMesh=0
+  *def.extent.vx=0
+  *def.extent.vy=0
+  *def.extent.vz=0
+  *def.extent.pad=0
+  *def.skinVerts=0
+  *def.verts=ram:801E973C
+  *def.numVerts=20
+  *def.numNormals=0
+  *def.normals=0
+  *def.firstAnim=0
+  *def.numVertAnims=0
+  *def.vertAnims=0
+  *def.bones=0
+  *def.height=10485760
+  *def.scale.x=65536
+  *def.scale.y=65536
+  *def.scale.z=65536
+  *def.numTriggers=0
+  *def.triggers=0
+  *def.anims=0
+  *def.numAnims=0
+  *def.numParts=1
+  *def.parts=ram:801E98D0
+  *def.colors=ram:801E97DC
+  *def.soundBank=0
+  *def.padCA[0]=0
+  *def.padCA[1]=0
+  *def.unusedCC.vx=0
+  *def.unusedCC.vy=0
+  *def.unusedCC.vz=0
+  *def.unusedCC.pad=0
+  *def.throwJoint=-1
+  *def.throwJoint2=0
+  *def.parentId=-1
+  *def.altModels[0]=-1
+  *def.altModels[1]=-1
+  *def.altModels[2]=-1
+  *def.altModels[3]=-1
+  *def.type=6000
+  *obj.handle=327684
+  *obj.next=0
+  *obj.type=0
+  *obj.flags=0
+  *obj.flags2=0
+  *obj.collideMask=0
+  *obj.rideFlags=0
+  *obj.entity=0
+  *obj.scriptBytes[0]=0
+  *obj.scriptBytes[1]=0
+  *obj.scriptBytes[2]=0
+  *obj.scriptBytes[3]=0
+  *obj.scriptBytes[4]=0
+  *obj.scriptBytes[5]=0
+  *obj.scriptBytes[6]=0
+  *obj.scriptBytes[7]=0
+  *obj.updateStamp=0
+  *obj.hParent=0
+  *obj.hAttach=0
+  *obj.attachJoint=0
+  *obj.instance=0
+  *obj.numParts=0
+  *obj.state=0
+  *obj.request=0
+  *obj.scriptFlags=0
+  *obj.touchMuteFrames=0
+  *obj.invulnFrames=0
+  *obj.vars[0]=0
+  *obj.vars[1]=0
+  *obj.vars[2]=0
+  *obj.vars[3]=0
+  *obj.vars[4]=0
+  *obj.vars[5]=0
+  *obj.vars[6]=0
+  *obj.vars[7]=0
+  *obj.vars[8]=0
+  *obj.vars[9]=0
+  *obj.vars[10]=0
+  *obj.vars[11]=0
+  *obj.vars[12]=0
+  *obj.vars[13]=0
+  *obj.vars[14]=0
+  *obj.vars[15]=0
+  *obj.vars[16]=0
+  *obj.vars[17]=0
+  *obj.vars[18]=0
+  *obj.vars[19]=0
+  *obj.vars[20]=0
+  *obj.vars[21]=0
+  *obj.vars[22]=0
+  *obj.vars[23]=0
+  *obj.vars[24]=0
+  *obj.vars[25]=0
+  *obj.vars[26]=0
+  *obj.vars[27]=0
+  *obj.vars[28]=0
+  *obj.vars[29]=0
+  *obj.vars[30]=0
+  *obj.vars[31]=0
+  *obj.vars[32]=0
+  *obj.vars[33]=0
+  *obj.vars[34]=0
+  *obj.vars[35]=0
+  *obj.vars[36]=0
+  *obj.vars[37]=0
+  *obj.vars[38]=0
+  *obj.vars[39]=0
+  *obj.varBits[0]=0
+  *obj.maxHealth=0
+  *obj.health=6553600
+  *obj.damage=0
+  *obj.soundVoice=0
+  *obj.render=ram:800ECD94
+  *obj.chan[0].cutMask=0
+  *obj.chan[0].blendMask=0
+  *obj.chan[0].lockMask=0
+  *obj.chan[0].lockMask2=0
+  *obj.chan[0].anim=0
+  *obj.chan[0].pos=0
+  *obj.chan[0].toFrame=-1
+  *obj.chan[0].animIdx=-1
+  *obj.chan[0].wait=0
+  *obj.chan[0].depth=0
+  *obj.chan[0].trig=0
+  *obj.chan[0].calls[0].ret=0
+  *obj.chan[0].calls[0].root=0
+  *obj.chan[0].calls[0].cmds=0
+  *obj.chan[0].calls[0].numCmds=0
+  *obj.chan[0].calls[0].padE=0
+  *obj.chan[0].calls[1].ret=0
+  *obj.chan[0].calls[1].root=0
+  *obj.chan[0].calls[1].cmds=0
+  *obj.chan[0].calls[1].numCmds=0
+  *obj.chan[0].calls[1].padE=0
+  *obj.chan[0].calls[2].ret=0
+  *obj.chan[0].calls[2].root=0
+  *obj.chan[0].calls[2].cmds=0
+  *obj.chan[0].calls[2].numCmds=0
+  *obj.chan[0].calls[2].padE=0
+  *obj.chan[0].calls[3].ret=0
+  *obj.chan[0].calls[3].root=0
+  *obj.chan[0].calls[3].cmds=0
+  *obj.chan[0].calls[3].numCmds=0
+  *obj.chan[0].calls[3].padE=0
+  *obj.chan[0].calls[4].ret=0
+  *obj.chan[0].calls[4].root=0
+  *obj.chan[0].calls[4].cmds=0
+  *obj.chan[0].calls[4].numCmds=0
+  *obj.chan[0].calls[4].padE=0
+  *obj.chan[1].cutMask=0
+  *obj.chan[1].blendMask=0
+  *obj.chan[1].lockMask=0
+  *obj.chan[1].lockMask2=0
+  *obj.chan[1].anim=0
+  *obj.chan[1].pos=0
+  *obj.chan[1].toFrame=-1
+  *obj.chan[1].animIdx=-1
+  *obj.chan[1].wait=0
+  *obj.chan[1].depth=0
+  *obj.chan[1].trig=0
+  *obj.chan[1].calls[0].ret=0
+  *obj.chan[1].calls[0].root=0
+  *obj.chan[1].calls[0].cmds=0
+  *obj.chan[1].calls[0].numCmds=0
+  *obj.chan[1].calls[0].padE=0
+  *obj.chan[1].calls[1].ret=0
+  *obj.chan[1].calls[1].root=0
+  *obj.chan[1].calls[1].cmds=0
+  *obj.chan[1].calls[1].numCmds=0
+  *obj.chan[1].calls[1].padE=0
+  *obj.chan[1].calls[2].ret=0
+  *obj.chan[1].calls[2].root=0
+  *obj.chan[1].calls[2].cmds=0
+  *obj.chan[1].calls[2].numCmds=0
+  *obj.chan[1].calls[2].padE=0
+  *obj.chan[1].calls[3].ret=0
+  *obj.chan[1].calls[3].root=0
+  *obj.chan[1].calls[3].cmds=0
+  *obj.chan[1].calls[3].numCmds=0
+  *obj.chan[1].calls[3].padE=0
+  *obj.chan[1].calls[4].ret=0
+  *obj.chan[1].calls[4].root=0
+  *obj.chan[1].calls[4].cmds=0
+  *obj.chan[1].calls[4].numCmds=0
+  *obj.chan[1].calls[4].padE=0
+  *obj.numTriggers=0
+  *obj.move.x=0
+  *obj.move.y=0
+  *obj.move.z=0
+  *obj.accel=0
+  *obj.speed=0
+  *obj.maxSpeed=0
+  *obj.floorY=0
+  *obj.pos.x=0
+  *obj.pos.y=0
+  *obj.pos.z=0
+  *obj.vel.x=0
+  *obj.vel.y=0
+  *obj.vel.z=0
+  *obj.velScale=65536
+  *obj.rot.x=0
+  *obj.rot.y=0
+  *obj.rot.z=0
+  *obj.spin.x=0
+  *obj.spin.y=0
+  *obj.spin.z=0
+  *obj.modelRot.x=0
+  *obj.modelRot.y=0
+  *obj.modelRot.z=0
+  *obj.knock.x=0
+  *obj.knock.y=0
+  *obj.knock.z=0
+  *obj.prevPos.x=0
+  *obj.prevPos.y=0
+  *obj.prevPos.z=0
+  *obj.prevRot.x=0
+  *obj.prevRot.y=0
+  *obj.prevRot.z=0
+  *obj.scale.x=65536
+  *obj.scale.y=65536
+  *obj.scale.z=65536
+  *obj.animStepX=0
+  *obj.animStepY=0
+  *obj.animStepZ=0
+  *obj.pad282[0]=0
+  *obj.pad282[1]=0
+  *obj.onGround=1
+  *obj.side=1
+  *obj.sidePrev=1
+  *obj.offscreenLeft=1
+  *obj.offscreenFrames=1
+  *obj.seen=0
+  *obj.drawn=0
+  *obj.ambient[0]=64
+  *obj.ambient[1]=64
+  *obj.ambient[2]=64
+  *obj.ambient[3]=0
+  *obj.lights[0].color.vx=128
+  *obj.lights[0].color.vy=128
+  *obj.lights[0].color.vz=128
+  *obj.lights[0].color.pad=0
+  *obj.lights[0].dir.vx=4096
+  *obj.lights[0].dir.vy=4096
+  *obj.lights[0].dir.vz=4096
+  *obj.lights[0].dir.pad=0
+  *obj.lights[1].color.vx=0
+  *obj.lights[1].color.vy=0
+  *obj.lights[1].color.vz=0
+  *obj.lights[1].color.pad=0
+  *obj.lights[1].dir.vx=0
+  *obj.lights[1].dir.vy=0
+  *obj.lights[1].dir.vz=0
+  *obj.lights[1].dir.pad=0
+  *obj.lights[2].color.vx=0
+  *obj.lights[2].color.vy=0
+  *obj.lights[2].color.vz=0
+  *obj.lights[2].color.pad=0
+  *obj.lights[2].dir.vx=0
+  *obj.lights[2].dir.vy=0
+  *obj.lights[2].dir.vz=0
+  *obj.lights[2].dir.pad=0
+  *obj.height=0
+  *obj.boundLocal.vx=0
+  *obj.boundLocal.vy=0
+  *obj.boundLocal.vz=0
+  *obj.boundLocal.pad=0
+  *obj.bound.vx=0
+  *obj.bound.vy=0
+  *obj.bound.vz=0
+  *obj.bound.pad=0
+  *obj.boundRadius=100
+  *obj.boundJoint=-1
+  *obj.radius=0
+  *obj.numPlanes=0
+  *obj.boxLo.vx=0
+  *obj.boxLo.vy=0
+  *obj.boxLo.vz=0
+  *obj.boxLo.pad=0
+  *obj.boxHi.vx=0
+  *obj.boxHi.vy=0
+  *obj.boxHi.vz=0
+  *obj.boxHi.pad=0
+  *obj.planes=0
+  *obj.parts=ram:800ECE44
+  *obj.partsMin.x=0
+  *obj.partsMin.y=0
+  *obj.partsMin.z=0
+  *obj.partsMax.x=0
+  *obj.partsMax.y=0
+  *obj.partsMax.z=0
+  *obj.partHitDepth=0
+  *obj.trace.point.vx=0
+  *obj.trace.point.vy=0
+  *obj.trace.point.vz=0
+  *obj.trace.point.pad=0
+  *obj.trace.normal.vx=0
+  *obj.trace.normal.vy=0
+  *obj.trace.normal.vz=0
+  *obj.trace.normal.pad=0
+  *obj.trace.v0.vx=0
+  *obj.trace.v0.vy=0
+  *obj.trace.v0.vz=0
+  *obj.trace.v0.pad=0
+  *obj.trace.v1.vx=0
+  *obj.trace.v1.vy=0
+  *obj.trace.v1.vz=0
+  *obj.trace.v1.pad=0
+  *obj.trace.v2.vx=0
+  *obj.trace.v2.vy=0
+  *obj.trace.v2.vz=0
+  *obj.trace.v2.pad=0
+  *obj.m.m[0][0]=0
+  *obj.m.m[0][1]=0
+  *obj.m.m[0][2]=0
+  *obj.m.m[1][0]=0
+  *obj.m.m[1][1]=0
+  *obj.m.m[1][2]=0
+  *obj.m.m[2][0]=0
+  *obj.m.m[2][1]=0
+  *obj.m.m[2][2]=0
+  *obj.m.t[0]=0
+  *obj.m.t[1]=0
+  *obj.m.t[2]=0
+  *obj.pad360[0]=0
+  *obj.pad360[1]=0
+  *obj.pad360[2]=0
+  *obj.pad360[3]=0
+  *obj.hitNormal.vx=0
+  *obj.hitNormal.vy=0
+  *obj.hitNormal.vz=0
+  *obj.hitNormal.pad=0
+  *obj.onUpdate=0
+  *obj.onDraw=0
+  *obj.onDamage=0
+  *obj.onCollide=0
+  *obj.onTouch=0
+  *obj.onUnused=0
+  *obj.onDelete=0
+  *obj.ctl=ram:800ECD7C
+  *obj.ai=0
+  *obj.cell=65535
+  *obj.triggerMask=0
+  *obj.prevCell=65535
+  *obj.prevTriggerMask=0
+  *obj.poseStamp=0
+  *obj.goal.vx=0
+  *obj.goal.vy=0
+  *obj.goal.vz=0
+  *obj.goal.pad=0
+  *obj.goalRot.vx=0
+  *obj.goalRot.vy=0
+  *obj.goalRot.vz=0
+  *obj.goalRot.pad=0
+  *obj.pad3B4[0]=0
+  *obj.pad3B4[1]=0
+  *obj.pad3B4[2]=0
+  *obj.pad3B4[3]=0
+  *obj.pad3B4[4]=0
+  *obj.pad3B4[5]=0
+  *obj.pad3B4[6]=0
+  *obj.pad3B4[7]=0
+  *obj.safePos.x=0
+  *obj.safePos.y=0
+  *obj.safePos.z=0
+  *obj.wallRadius=100
+  *obj.shotWeapon=-1
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  despues *inst.flags=351
+  despues *inst.def=ram:8016B588
+  despues *inst.tris=ram:801E982C
+  despues *inst.verts=ram:801E973C
+  despues *inst.blendAnim=-1
+  despues *inst.blendFrame=-1
+  despues *inst.numVerts=20
+  despues *inst.colors=ram:801E97DC
+  despues *inst.alpha=128
+  despues *def.geomTaken=1
+  despues *obj.numParts=1
+  despues *obj.height=10485760
+  mem ram:800EC9E4: 0 -> 65536
+  mem ram:800ECC84: 0 -> 10485760
+  mem ram:800ECD98: 0 -> 351
+  mem ram:800ECD9C: 0 -> 2148971912
+  mem ram:800ECDB4: 0 -> 2149488684
+  mem ram:800ECDC0: 0 -> 2149488444
+  mem ram:800ECDC8: 0 -> 4294967295
+  mem ram:800ECDCC: 0 -> 4294967295
+  mem ram:800ECDD0: 0 -> 20
+  mem ram:800ECDDC: 0 -> 2149488604
+  mem ram:800ECE00: 0 -> 128
+  mem ram:800ECE48: 0 -> 1
+  mem ram:800ECE4C: 0 -> 1
+  mem ram:800ECE50: 0 -> 1
+  mem ram:800ECE54: 0 -> 655360
+  mem ram:800ECE58: 0 -> 655360
+  mem ram:800ECE5C: 0 -> 2148453780
+  mem ram:800ECE60: 0 -> 131073
+  mem ram:800ECE74: 0 -> 100
+  mem ram:800ECE78: 0 -> 100
+  mem ram:800ECE7C: 0 -> 10000
+  mem ram:8016B5A4: 0 -> 1
+llamada 6 paso=0
+  desde Compartment_LoadNow
+  arg inst:p.RenderObj=ram:80098D8C
+  arg def:p.ObjDef=ram:8009898C
+  arg flags:s32=22
+  arg obj:p.Obj=0
+  *inst.buf=0
+  *inst.flags=0
+  *inst.def=0
+  *inst.padC[0]=0
+  *inst.padC[1]=0
+  *inst.padC[2]=0
+  *inst.padC[3]=0
+  *inst.padC[4]=0
+  *inst.padC[5]=0
+  *inst.padC[6]=0
+  *inst.padC[7]=0
+  *inst.unused14=0
+  *inst.unused18=0
+  *inst.unused1C=0
+  *inst.tris=0
+  *inst.trisColored=0
+  *inst.trisFirst=0
+  *inst.verts=0
+  *inst.prevVerts=0
+  *inst.blendAnim=0
+  *inst.blendFrame=0
+  *inst.numVerts=0
+  *inst.blend=0
+  *inst.blendFrameFix=0
+  *inst.numNormals=0
+  *inst.normals=0
+  *inst.colors=0
+  *inst.ownOt[0]=0
+  *inst.ownOt[1]=0
+  *inst.hOwner=0
+  *inst.owner=0
+  *inst.sel[0].anim=0
+  *inst.sel[0].frame=0
+  *inst.sel[0].blendFrame=0
+  *inst.sel[0].shownAnim=0
+  *inst.sel[0].shownFrame=0
+  *inst.sel[0].padA=0
+  *inst.semiTrans=0
+  *inst.alpha=0
+  *inst.numAnims=0
+  *inst.numJoints=0
+  *inst.skel=0
+  *inst.poseAnims=0
+  *inst.skinMesh=0
+  *inst.skinVerts=0
+  *inst.bones=0
+  *inst.pose=0
+  *inst.prevPose=0
+  *inst.poseBuf=0
+  *inst.jointPos=0
+  *inst.rootPos.vx=0
+  *inst.rootPos.vy=0
+  *inst.rootPos.vz=0
+  *inst.rootPos.pad=0
+  *inst.prevRootPos.vx=0
+  *inst.prevRootPos.vy=0
+  *inst.prevRootPos.vz=0
+  *inst.prevRootPos.pad=0
+  *inst.zMin=0
+  *inst.zMax=0
+  *inst.zShift=0
+  *def.id=0
+  *def.vertFile=0
+  *def.anim=0
+  *def.animFile=0
+  *def.tsp=ram:8012DBA0
+  *def.tspNodes=ram:8012DBE0
+  *def.tspColors=ram:80138D44
+  *def.geomTaken=0
+  *def.unused20=0
+  *def.unused24=0
+  *def.unused28=0
+  *def.tris=0
+  *def.trisColored=0
+  *def.trisFirst=0
+  *def.skinMesh=0
+  *def.extent.vx=0
+  *def.extent.vy=0
+  *def.extent.vz=0
+  *def.extent.pad=0
+  *def.skinVerts=0
+  *def.verts=ram:8013650C
+  *def.numVerts=1287
+  *def.numNormals=0
+  *def.normals=ram:80138D44
+  *def.firstAnim=0
+  *def.numVertAnims=0
+  *def.vertAnims=0
+  *def.bones=0
+  *def.height=0
+  *def.scale.x=0
+  *def.scale.y=0
+  *def.scale.z=0
+  *def.numTriggers=0
+  *def.triggers=0
+  *def.anims=0
+  *def.numAnims=0
+  *def.numParts=0
+  *def.parts=0
+  *def.colors=0
+  *def.soundBank=0
+  *def.padCA[0]=0
+  *def.padCA[1]=0
+  *def.unusedCC.vx=0
+  *def.unusedCC.vy=0
+  *def.unusedCC.vz=0
+  *def.unusedCC.pad=0
+  *def.throwJoint=0
+  *def.throwJoint2=0
+  *def.parentId=0
+  *def.altModels[0]=0
+  *def.altModels[1]=0
+  *def.altModels[2]=0
+  *def.altModels[3]=0
+  *def.type=0
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  despues *inst.flags=30
+  despues *inst.def=ram:8009898C
+  despues *inst.verts=ram:8013650C
+  despues *inst.numVerts=1287
+  despues *inst.normals=ram:80138D44
+  despues *inst.sel[0].anim=-1
+  despues *inst.alpha=128
+  despues *def.geomTaken=1
+  mem g.g_CompartmentDefs[0].geomTaken: 0 -> 1
+  mem g.g_CompartmentRender[0].flags: 0 -> 30
+  mem g.g_CompartmentRender[0].def: 0 -> ram:8009898C
+  mem g.g_CompartmentRender[0].verts: 0 -> ram:8013650C
+  mem g.g_CompartmentRender[0].numVerts: 0 -> 1287
+  mem g.g_CompartmentRender[0].normals: 0 -> ram:80138D44
+  mem g.g_CompartmentRender[0].sel[0].anim: 0 -> -1
+  mem g.g_CompartmentRender[0].alpha: 0 -> 128
+llamada 7 paso=0
+  desde Compartment_LoadNow
+  arg inst:p.RenderObj=ram:80098E3C
+  arg def:p.ObjDef=ram:80098A8C
+  arg flags:s32=22
+  arg obj:p.Obj=0
+  *inst.buf=0
+  *inst.flags=0
+  *inst.def=0
+  *inst.padC[0]=0
+  *inst.padC[1]=0
+  *inst.padC[2]=0
+  *inst.padC[3]=0
+  *inst.padC[4]=0
+  *inst.padC[5]=0
+  *inst.padC[6]=0
+  *inst.padC[7]=0
+  *inst.unused14=0
+  *inst.unused18=0
+  *inst.unused1C=0
+  *inst.tris=0
+  *inst.trisColored=0
+  *inst.trisFirst=0
+  *inst.verts=0
+  *inst.prevVerts=0
+  *inst.blendAnim=0
+  *inst.blendFrame=0
+  *inst.numVerts=0
+  *inst.blend=0
+  *inst.blendFrameFix=0
+  *inst.numNormals=0
+  *inst.normals=0
+  *inst.colors=0
+  *inst.ownOt[0]=0
+  *inst.ownOt[1]=0
+  *inst.hOwner=0
+  *inst.owner=0
+  *inst.sel[0].anim=0
+  *inst.sel[0].frame=0
+  *inst.sel[0].blendFrame=0
+  *inst.sel[0].shownAnim=0
+  *inst.sel[0].shownFrame=0
+  *inst.sel[0].padA=0
+  *inst.semiTrans=0
+  *inst.alpha=0
+  *inst.numAnims=0
+  *inst.numJoints=0
+  *inst.skel=0
+  *inst.poseAnims=0
+  *inst.skinMesh=0
+  *inst.skinVerts=0
+  *inst.bones=0
+  *inst.pose=0
+  *inst.prevPose=0
+  *inst.poseBuf=0
+  *inst.jointPos=0
+  *inst.rootPos.vx=0
+  *inst.rootPos.vy=0
+  *inst.rootPos.vz=0
+  *inst.rootPos.pad=0
+  *inst.prevRootPos.vx=0
+  *inst.prevRootPos.vy=0
+  *inst.prevRootPos.vz=0
+  *inst.prevRootPos.pad=0
+  *inst.zMin=0
+  *inst.zMax=0
+  *inst.zShift=0
+  *def.id=0
+  *def.vertFile=0
+  *def.anim=0
+  *def.animFile=0
+  *def.tsp=ram:80119620
+  *def.tspNodes=ram:80119660
+  *def.tspColors=ram:80122FC0
+  *def.geomTaken=0
+  *def.unused20=0
+  *def.unused24=0
+  *def.unused28=0
+  *def.tris=0
+  *def.trisColored=0
+  *def.trisFirst=0
+  *def.skinMesh=0
+  *def.extent.vx=0
+  *def.extent.vy=0
+  *def.extent.vz=0
+  *def.extent.pad=0
+  *def.skinVerts=0
+  *def.verts=ram:80120FE8
+  *def.numVerts=1019
+  *def.numNormals=0
+  *def.normals=ram:80122FC0
+  *def.firstAnim=0
+  *def.numVertAnims=0
+  *def.vertAnims=0
+  *def.bones=0
+  *def.height=0
+  *def.scale.x=0
+  *def.scale.y=0
+  *def.scale.z=0
+  *def.numTriggers=0
+  *def.triggers=0
+  *def.anims=0
+  *def.numAnims=0
+  *def.numParts=0
+  *def.parts=0
+  *def.colors=0
+  *def.soundBank=0
+  *def.padCA[0]=0
+  *def.padCA[1]=0
+  *def.unusedCC.vx=0
+  *def.unusedCC.vy=0
+  *def.unusedCC.vz=0
+  *def.unusedCC.pad=0
+  *def.throwJoint=0
+  *def.throwJoint2=0
+  *def.parentId=0
+  *def.altModels[0]=0
+  *def.altModels[1]=0
+  *def.altModels[2]=0
+  *def.altModels[3]=0
+  *def.type=0
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  despues *inst.flags=30
+  despues *inst.def=ram:80098A8C
+  despues *inst.verts=ram:80120FE8
+  despues *inst.numVerts=1019
+  despues *inst.normals=ram:80122FC0
+  despues *inst.sel[0].anim=-1
+  despues *inst.alpha=128
+  despues *def.geomTaken=1
+  mem g.g_CompartmentDefs[1].geomTaken: 0 -> 1
+  mem g.g_CompartmentRender[1].flags: 0 -> 30
+  mem g.g_CompartmentRender[1].def: 0 -> ram:80098A8C
+  mem g.g_CompartmentRender[1].verts: 0 -> ram:80120FE8
+  mem g.g_CompartmentRender[1].numVerts: 0 -> 1019
+  mem g.g_CompartmentRender[1].normals: 0 -> ram:80122FC0
+  mem g.g_CompartmentRender[1].sel[0].anim: 0 -> -1
+  mem g.g_CompartmentRender[1].alpha: 0 -> 128
+llamada 8 paso=0
+  desde Compartment_LoadNow
+  arg inst:p.RenderObj=ram:80098EEC
+  arg def:p.ObjDef=ram:80098B8C
+  arg flags:s32=22
+  arg obj:p.Obj=0
+  *inst.buf=0
+  *inst.flags=0
+  *inst.def=0
+  *inst.padC[0]=0
+  *inst.padC[1]=0
+  *inst.padC[2]=0
+  *inst.padC[3]=0
+  *inst.padC[4]=0
+  *inst.padC[5]=0
+  *inst.padC[6]=0
+  *inst.padC[7]=0
+  *inst.unused14=0
+  *inst.unused18=0
+  *inst.unused1C=0
+  *inst.tris=0
+  *inst.trisColored=0
+  *inst.trisFirst=0
+  *inst.verts=0
+  *inst.prevVerts=0
+  *inst.blendAnim=0
+  *inst.blendFrame=0
+  *inst.numVerts=0
+  *inst.blend=0
+  *inst.blendFrameFix=0
+  *inst.numNormals=0
+  *inst.normals=0
+  *inst.colors=0
+  *inst.ownOt[0]=0
+  *inst.ownOt[1]=0
+  *inst.hOwner=0
+  *inst.owner=0
+  *inst.sel[0].anim=0
+  *inst.sel[0].frame=0
+  *inst.sel[0].blendFrame=0
+  *inst.sel[0].shownAnim=0
+  *inst.sel[0].shownFrame=0
+  *inst.sel[0].padA=0
+  *inst.semiTrans=0
+  *inst.alpha=0
+  *inst.numAnims=0
+  *inst.numJoints=0
+  *inst.skel=0
+  *inst.poseAnims=0
+  *inst.skinMesh=0
+  *inst.skinVerts=0
+  *inst.bones=0
+  *inst.pose=0
+  *inst.prevPose=0
+  *inst.poseBuf=0
+  *inst.jointPos=0
+  *inst.rootPos.vx=0
+  *inst.rootPos.vy=0
+  *inst.rootPos.vz=0
+  *inst.rootPos.pad=0
+  *inst.prevRootPos.vx=0
+  *inst.prevRootPos.vy=0
+  *inst.prevRootPos.vz=0
+  *inst.prevRootPos.pad=0
+  *inst.zMin=0
+  *inst.zMax=0
+  *inst.zShift=0
+  *def.id=0
+  *def.vertFile=0
+  *def.anim=0
+  *def.animFile=0
+  *def.tsp=ram:801050A0
+  *def.tspNodes=ram:801050E0
+  *def.tspColors=ram:8010FCF8
+  *def.geomTaken=0
+  *def.unused20=0
+  *def.unused24=0
+  *def.unused28=0
+  *def.tris=0
+  *def.trisColored=0
+  *def.trisFirst=0
+  *def.skinMesh=0
+  *def.extent.vx=0
+  *def.extent.vy=0
+  *def.extent.vz=0
+  *def.extent.pad=0
+  *def.skinVerts=0
+  *def.verts=ram:8010DA88
+  *def.numVerts=1102
+  *def.numNormals=0
+  *def.normals=ram:8010FCF8
+  *def.firstAnim=0
+  *def.numVertAnims=0
+  *def.vertAnims=0
+  *def.bones=0
+  *def.height=0
+  *def.scale.x=0
+  *def.scale.y=0
+  *def.scale.z=0
+  *def.numTriggers=0
+  *def.triggers=0
+  *def.anims=0
+  *def.numAnims=0
+  *def.numParts=0
+  *def.parts=0
+  *def.colors=0
+  *def.soundBank=0
+  *def.padCA[0]=0
+  *def.padCA[1]=0
+  *def.unusedCC.vx=0
+  *def.unusedCC.vy=0
+  *def.unusedCC.vz=0
+  *def.unusedCC.pad=0
+  *def.throwJoint=0
+  *def.throwJoint2=0
+  *def.parentId=0
+  *def.altModels[0]=0
+  *def.altModels[1]=0
+  *def.altModels[2]=0
+  *def.altModels[3]=0
+  *def.type=0
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  despues *inst.flags=30
+  despues *inst.def=ram:80098B8C
+  despues *inst.verts=ram:8010DA88
+  despues *inst.numVerts=1102
+  despues *inst.normals=ram:8010FCF8
+  despues *inst.sel[0].anim=-1
+  despues *inst.alpha=128
+  despues *def.geomTaken=1
+  mem g.g_CompartmentDefs[2].geomTaken: 0 -> 1
+  mem g.g_CompartmentRender[2].flags: 0 -> 30
+  mem g.g_CompartmentRender[2].def: 0 -> ram:80098B8C
+  mem g.g_CompartmentRender[2].verts: 0 -> ram:8010DA88
+  mem g.g_CompartmentRender[2].numVerts: 0 -> 1102
+  mem g.g_CompartmentRender[2].normals: 0 -> ram:8010FCF8
+  mem g.g_CompartmentRender[2].sel[0].anim: 0 -> -1
+  mem g.g_CompartmentRender[2].alpha: 0 -> 128
+llamada 9 paso=0
+  desde Compartment_LoadNow
+  arg inst:p.RenderObj=ram:80098F9C
+  arg def:p.ObjDef=ram:80098C8C
+  arg flags:s32=22
+  arg obj:p.Obj=0
+  *inst.buf=0
+  *inst.flags=0
+  *inst.def=0
+  *inst.padC[0]=0
+  *inst.padC[1]=0
+  *inst.padC[2]=0
+  *inst.padC[3]=0
+  *inst.padC[4]=0
+  *inst.padC[5]=0
+  *inst.padC[6]=0
+  *inst.padC[7]=0
+  *inst.unused14=0
+  *inst.unused18=0
+  *inst.unused1C=0
+  *inst.tris=0
+  *inst.trisColored=0
+  *inst.trisFirst=0
+  *inst.verts=0
+  *inst.prevVerts=0
+  *inst.blendAnim=0
+  *inst.blendFrame=0
+  *inst.numVerts=0
+  *inst.blend=0
+  *inst.blendFrameFix=0
+  *inst.numNormals=0
+  *inst.normals=0
+  *inst.colors=0
+  *inst.ownOt[0]=0
+  *inst.ownOt[1]=0
+  *inst.hOwner=0
+  *inst.owner=0
+  *inst.sel[0].anim=0
+  *inst.sel[0].frame=0
+  *inst.sel[0].blendFrame=0
+  *inst.sel[0].shownAnim=0
+  *inst.sel[0].shownFrame=0
+  *inst.sel[0].padA=0
+  *inst.semiTrans=0
+  *inst.alpha=0
+  *inst.numAnims=0
+  *inst.numJoints=0
+  *inst.skel=0
+  *inst.poseAnims=0
+  *inst.skinMesh=0
+  *inst.skinVerts=0
+  *inst.bones=0
+  *inst.pose=0
+  *inst.prevPose=0
+  *inst.poseBuf=0
+  *inst.jointPos=0
+  *inst.rootPos.vx=0
+  *inst.rootPos.vy=0
+  *inst.rootPos.vz=0
+  *inst.rootPos.pad=0
+  *inst.prevRootPos.vx=0
+  *inst.prevRootPos.vy=0
+  *inst.prevRootPos.vz=0
+  *inst.prevRootPos.pad=0
+  *inst.zMin=0
+  *inst.zMax=0
+  *inst.zShift=0
+  *def.id=0
+  *def.vertFile=0
+  *def.anim=0
+  *def.animFile=0
+  *def.tsp=ram:800F0B20
+  *def.tspNodes=ram:800F0B60
+  *def.tspColors=ram:800FA734
+  *def.geomTaken=0
+  *def.unused20=0
+  *def.unused24=0
+  *def.unused28=0
+  *def.tris=0
+  *def.trisColored=0
+  *def.trisFirst=0
+  *def.skinMesh=0
+  *def.extent.vx=0
+  *def.extent.vy=0
+  *def.extent.vz=0
+  *def.extent.pad=0
+  *def.skinVerts=0
+  *def.verts=ram:800F8AB4
+  *def.numVerts=912
+  *def.numNormals=0
+  *def.normals=ram:800FA734
+  *def.firstAnim=0
+  *def.numVertAnims=0
+  *def.vertAnims=0
+  *def.bones=0
+  *def.height=0
+  *def.scale.x=0
+  *def.scale.y=0
+  *def.scale.z=0
+  *def.numTriggers=0
+  *def.triggers=0
+  *def.anims=0
+  *def.numAnims=0
+  *def.numParts=0
+  *def.parts=0
+  *def.colors=0
+  *def.soundBank=0
+  *def.padCA[0]=0
+  *def.padCA[1]=0
+  *def.unusedCC.vx=0
+  *def.unusedCC.vy=0
+  *def.unusedCC.vz=0
+  *def.unusedCC.pad=0
+  *def.throwJoint=0
+  *def.throwJoint2=0
+  *def.parentId=0
+  *def.altModels[0]=0
+  *def.altModels[1]=0
+  *def.altModels[2]=0
+  *def.altModels[3]=0
+  *def.type=0
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  despues *inst.flags=30
+  despues *inst.def=ram:80098C8C
+  despues *inst.verts=ram:800F8AB4
+  despues *inst.numVerts=912
+  despues *inst.normals=ram:800FA734
+  despues *inst.sel[0].anim=-1
+  despues *inst.alpha=128
+  despues *def.geomTaken=1
+  mem g.g_CompartmentDefs[3].geomTaken: 0 -> 1
+  mem g.g_CompartmentRender[3].flags: 0 -> 30
+  mem g.g_CompartmentRender[3].def: 0 -> ram:80098C8C
+  mem g.g_CompartmentRender[3].verts: 0 -> ram:800F8AB4
+  mem g.g_CompartmentRender[3].numVerts: 0 -> 912
+  mem g.g_CompartmentRender[3].normals: 0 -> ram:800FA734
+  mem g.g_CompartmentRender[3].sel[0].anim: 0 -> -1
+  mem g.g_CompartmentRender[3].alpha: 0 -> 128
+llamada 10 paso=1
+  desde Obj_Create
+  arg inst:p.RenderObj=ram:800EC46C
+  arg def:p.ObjDef=ram:8016BB88
+  arg flags:s32=21
+  arg obj:p.Obj=ram:800EC0A0
+  *inst.buf=0
+  *inst.flags=0
+  *inst.def=0
+  *inst.padC[0]=0
+  *inst.padC[1]=0
+  *inst.padC[2]=0
+  *inst.padC[3]=0
+  *inst.padC[4]=0
+  *inst.padC[5]=0
+  *inst.padC[6]=0
+  *inst.padC[7]=0
+  *inst.unused14=0
+  *inst.unused18=0
+  *inst.unused1C=0
+  *inst.tris=0
+  *inst.trisColored=0
+  *inst.trisFirst=0
+  *inst.verts=0
+  *inst.prevVerts=0
+  *inst.blendAnim=0
+  *inst.blendFrame=0
+  *inst.numVerts=0
+  *inst.blend=0
+  *inst.blendFrameFix=0
+  *inst.numNormals=0
+  *inst.normals=0
+  *inst.colors=0
+  *inst.ownOt[0]=0
+  *inst.ownOt[1]=0
+  *inst.hOwner=0
+  *inst.owner=0
+  *inst.sel[0].anim=-1
+  *inst.sel[0].frame=0
+  *inst.sel[0].blendFrame=0
+  *inst.sel[0].shownAnim=-1
+  *inst.sel[0].shownFrame=0
+  *inst.sel[0].padA=0
+  *inst.semiTrans=0
+  *inst.alpha=0
+  *inst.numAnims=0
+  *inst.numJoints=0
+  *inst.skel=0
+  *inst.poseAnims=0
+  *inst.skinMesh=0
+  *inst.skinVerts=0
+  *inst.bones=0
+  *inst.pose=0
+  *inst.prevPose=0
+  *inst.poseBuf=0
+  *inst.jointPos=0
+  *inst.rootPos.vx=0
+  *inst.rootPos.vy=0
+  *inst.rootPos.vz=0
+  *inst.rootPos.pad=0
+  *inst.prevRootPos.vx=0
+  *inst.prevRootPos.vy=0
+  *inst.prevRootPos.vz=0
+  *inst.prevRootPos.pad=0
+  *inst.zMin=0
+  *inst.zMax=0
+  *inst.zShift=0
+  *def.id=-1025293484
+  *def.vertFile=0
+  *def.anim=0
+  *def.animFile=ram:801ECAC0
+  *def.tsp=0
+  *def.tspNodes=0
+  *def.tspColors=0
+  *def.geomTaken=0
+  *def.unused20=0
+  *def.unused24=0
+  *def.unused28=0
+  *def.tris=ram:801EC8BC
+  *def.trisColored=0
+  *def.trisFirst=0
+  *def.skinMesh=0
+  *def.extent.vx=0
+  *def.extent.vy=0
+  *def.extent.vz=0
+  *def.extent.pad=0
+  *def.skinVerts=0
+  *def.verts=ram:801EC70C
+  *def.numVerts=36
+  *def.numNormals=0
+  *def.normals=0
+  *def.firstAnim=0
+  *def.numVertAnims=0
+  *def.vertAnims=0
+  *def.bones=0
+  *def.height=10485760
+  *def.scale.x=65536
+  *def.scale.y=65536
+  *def.scale.z=65536
+  *def.numTriggers=0
+  *def.triggers=0
+  *def.anims=ram:801ECAC8
+  *def.numAnims=2
+  *def.numParts=0
+  *def.parts=0
+  *def.colors=ram:801EC82C
+  *def.soundBank=0
+  *def.padCA[0]=0
+  *def.padCA[1]=0
+  *def.unusedCC.vx=0
+  *def.unusedCC.vy=0
+  *def.unusedCC.vz=0
+  *def.unusedCC.pad=0
+  *def.throwJoint=-1
+  *def.throwJoint2=0
+  *def.parentId=-1
+  *def.altModels[0]=-1
+  *def.altModels[1]=-1
+  *def.altModels[2]=-1
+  *def.altModels[3]=-1
+  *def.type=6001
+  *obj.handle=458758
+  *obj.next=0
+  *obj.type=0
+  *obj.flags=0
+  *obj.flags2=0
+  *obj.collideMask=0
+  *obj.rideFlags=0
+  *obj.entity=0
+  *obj.scriptBytes[0]=0
+  *obj.scriptBytes[1]=0
+  *obj.scriptBytes[2]=0
+  *obj.scriptBytes[3]=0
+  *obj.scriptBytes[4]=0
+  *obj.scriptBytes[5]=0
+  *obj.scriptBytes[6]=0
+  *obj.scriptBytes[7]=0
+  *obj.updateStamp=0
+  *obj.hParent=0
+  *obj.hAttach=0
+  *obj.attachJoint=0
+  *obj.instance=0
+  *obj.numParts=0
+  *obj.state=0
+  *obj.request=0
+  *obj.scriptFlags=0
+  *obj.touchMuteFrames=0
+  *obj.invulnFrames=0
+  *obj.vars[0]=0
+  *obj.vars[1]=0
+  *obj.vars[2]=0
+  *obj.vars[3]=0
+  *obj.vars[4]=0
+  *obj.vars[5]=0
+  *obj.vars[6]=0
+  *obj.vars[7]=0
+  *obj.vars[8]=0
+  *obj.vars[9]=0
+  *obj.vars[10]=0
+  *obj.vars[11]=0
+  *obj.vars[12]=0
+  *obj.vars[13]=0
+  *obj.vars[14]=0
+  *obj.vars[15]=0
+  *obj.vars[16]=0
+  *obj.vars[17]=0
+  *obj.vars[18]=0
+  *obj.vars[19]=0
+  *obj.vars[20]=0
+  *obj.vars[21]=0
+  *obj.vars[22]=0
+  *obj.vars[23]=0
+  *obj.vars[24]=0
+  *obj.vars[25]=0
+  *obj.vars[26]=0
+  *obj.vars[27]=0
+  *obj.vars[28]=0
+  *obj.vars[29]=0
+  *obj.vars[30]=0
+  *obj.vars[31]=0
+  *obj.vars[32]=0
+  *obj.vars[33]=0
+  *obj.vars[34]=0
+  *obj.vars[35]=0
+  *obj.vars[36]=0
+  *obj.vars[37]=0
+  *obj.vars[38]=0
+  *obj.vars[39]=0
+  *obj.varBits[0]=0
+  *obj.maxHealth=0
+  *obj.health=6553600
+  *obj.damage=0
+  *obj.soundVoice=0
+  *obj.render=ram:800EC46C
+  *obj.chan[0].cutMask=0
+  *obj.chan[0].blendMask=0
+  *obj.chan[0].lockMask=0
+  *obj.chan[0].lockMask2=0
+  *obj.chan[0].anim=0
+  *obj.chan[0].pos=0
+  *obj.chan[0].toFrame=-1
+  *obj.chan[0].animIdx=-1
+  *obj.chan[0].wait=0
+  *obj.chan[0].depth=0
+  *obj.chan[0].trig=0
+  *obj.chan[0].calls[0].ret=0
+  *obj.chan[0].calls[0].root=0
+  *obj.chan[0].calls[0].cmds=0
+  *obj.chan[0].calls[0].numCmds=0
+  *obj.chan[0].calls[0].padE=0
+  *obj.chan[0].calls[1].ret=0
+  *obj.chan[0].calls[1].root=0
+  *obj.chan[0].calls[1].cmds=0
+  *obj.chan[0].calls[1].numCmds=0
+  *obj.chan[0].calls[1].padE=0
+  *obj.chan[0].calls[2].ret=0
+  *obj.chan[0].calls[2].root=0
+  *obj.chan[0].calls[2].cmds=0
+  *obj.chan[0].calls[2].numCmds=0
+  *obj.chan[0].calls[2].padE=0
+  *obj.chan[0].calls[3].ret=0
+  *obj.chan[0].calls[3].root=0
+  *obj.chan[0].calls[3].cmds=0
+  *obj.chan[0].calls[3].numCmds=0
+  *obj.chan[0].calls[3].padE=0
+  *obj.chan[0].calls[4].ret=0
+  *obj.chan[0].calls[4].root=0
+  *obj.chan[0].calls[4].cmds=0
+  *obj.chan[0].calls[4].numCmds=0
+  *obj.chan[0].calls[4].padE=0
+  *obj.chan[1].cutMask=0
+  *obj.chan[1].blendMask=0
+  *obj.chan[1].lockMask=0
+  *obj.chan[1].lockMask2=0
+  *obj.chan[1].anim=0
+  *obj.chan[1].pos=0
+  *obj.chan[1].toFrame=-1
+  *obj.chan[1].animIdx=-1
+  *obj.chan[1].wait=0
+  *obj.chan[1].depth=0
+  *obj.chan[1].trig=0
+  *obj.chan[1].calls[0].ret=0
+  *obj.chan[1].calls[0].root=0
+  *obj.chan[1].calls[0].cmds=0
+  *obj.chan[1].calls[0].numCmds=0
+  *obj.chan[1].calls[0].padE=0
+  *obj.chan[1].calls[1].ret=0
+  *obj.chan[1].calls[1].root=0
+  *obj.chan[1].calls[1].cmds=0
+  *obj.chan[1].calls[1].numCmds=0
+  *obj.chan[1].calls[1].padE=0
+  *obj.chan[1].calls[2].ret=0
+  *obj.chan[1].calls[2].root=0
+  *obj.chan[1].calls[2].cmds=0
+  *obj.chan[1].calls[2].numCmds=0
+  *obj.chan[1].calls[2].padE=0
+  *obj.chan[1].calls[3].ret=0
+  *obj.chan[1].calls[3].root=0
+  *obj.chan[1].calls[3].cmds=0
+  *obj.chan[1].calls[3].numCmds=0
+  *obj.chan[1].calls[3].padE=0
+  *obj.chan[1].calls[4].ret=0
+  *obj.chan[1].calls[4].root=0
+  *obj.chan[1].calls[4].cmds=0
+  *obj.chan[1].calls[4].numCmds=0
+  *obj.chan[1].calls[4].padE=0
+  *obj.numTriggers=0
+  *obj.move.x=0
+  *obj.move.y=0
+  *obj.move.z=0
+  *obj.accel=0
+  *obj.speed=0
+  *obj.maxSpeed=0
+  *obj.floorY=0
+  *obj.pos.x=0
+  *obj.pos.y=0
+  *obj.pos.z=0
+  *obj.vel.x=0
+  *obj.vel.y=0
+  *obj.vel.z=0
+  *obj.velScale=65536
+  *obj.rot.x=0
+  *obj.rot.y=0
+  *obj.rot.z=0
+  *obj.spin.x=0
+  *obj.spin.y=0
+  *obj.spin.z=0
+  *obj.modelRot.x=0
+  *obj.modelRot.y=0
+  *obj.modelRot.z=0
+  *obj.knock.x=0
+  *obj.knock.y=0
+  *obj.knock.z=0
+  *obj.prevPos.x=0
+  *obj.prevPos.y=0
+  *obj.prevPos.z=0
+  *obj.prevRot.x=0
+  *obj.prevRot.y=0
+  *obj.prevRot.z=0
+  *obj.scale.x=65536
+  *obj.scale.y=65536
+  *obj.scale.z=65536
+  *obj.animStepX=0
+  *obj.animStepY=0
+  *obj.animStepZ=0
+  *obj.pad282[0]=0
+  *obj.pad282[1]=0
+  *obj.onGround=1
+  *obj.side=1
+  *obj.sidePrev=1
+  *obj.offscreenLeft=1
+  *obj.offscreenFrames=1
+  *obj.seen=0
+  *obj.drawn=0
+  *obj.ambient[0]=64
+  *obj.ambient[1]=64
+  *obj.ambient[2]=64
+  *obj.ambient[3]=0
+  *obj.lights[0].color.vx=128
+  *obj.lights[0].color.vy=128
+  *obj.lights[0].color.vz=128
+  *obj.lights[0].color.pad=0
+  *obj.lights[0].dir.vx=4096
+  *obj.lights[0].dir.vy=4096
+  *obj.lights[0].dir.vz=4096
+  *obj.lights[0].dir.pad=0
+  *obj.lights[1].color.vx=0
+  *obj.lights[1].color.vy=0
+  *obj.lights[1].color.vz=0
+  *obj.lights[1].color.pad=0
+  *obj.lights[1].dir.vx=0
+  *obj.lights[1].dir.vy=0
+  *obj.lights[1].dir.vz=0
+  *obj.lights[1].dir.pad=0
+  *obj.lights[2].color.vx=0
+  *obj.lights[2].color.vy=0
+  *obj.lights[2].color.vz=0
+  *obj.lights[2].color.pad=0
+  *obj.lights[2].dir.vx=0
+  *obj.lights[2].dir.vy=0
+  *obj.lights[2].dir.vz=0
+  *obj.lights[2].dir.pad=0
+  *obj.height=0
+  *obj.boundLocal.vx=0
+  *obj.boundLocal.vy=0
+  *obj.boundLocal.vz=0
+  *obj.boundLocal.pad=0
+  *obj.bound.vx=0
+  *obj.bound.vy=0
+  *obj.bound.vz=0
+  *obj.bound.pad=0
+  *obj.boundRadius=100
+  *obj.boundJoint=-1
+  *obj.radius=0
+  *obj.numPlanes=0
+  *obj.boxLo.vx=0
+  *obj.boxLo.vy=0
+  *obj.boxLo.vz=0
+  *obj.boxLo.pad=0
+  *obj.boxHi.vx=0
+  *obj.boxHi.vy=0
+  *obj.boxHi.vz=0
+  *obj.boxHi.pad=0
+  *obj.planes=0
+  *obj.parts=0
+  *obj.partsMin.x=0
+  *obj.partsMin.y=0
+  *obj.partsMin.z=0
+  *obj.partsMax.x=0
+  *obj.partsMax.y=0
+  *obj.partsMax.z=0
+  *obj.partHitDepth=0
+  *obj.trace.point.vx=0
+  *obj.trace.point.vy=0
+  *obj.trace.point.vz=0
+  *obj.trace.point.pad=0
+  *obj.trace.normal.vx=0
+  *obj.trace.normal.vy=0
+  *obj.trace.normal.vz=0
+  *obj.trace.normal.pad=0
+  *obj.trace.v0.vx=0
+  *obj.trace.v0.vy=0
+  *obj.trace.v0.vz=0
+  *obj.trace.v0.pad=0
+  *obj.trace.v1.vx=0
+  *obj.trace.v1.vy=0
+  *obj.trace.v1.vz=0
+  *obj.trace.v1.pad=0
+  *obj.trace.v2.vx=0
+  *obj.trace.v2.vy=0
+  *obj.trace.v2.vz=0
+  *obj.trace.v2.pad=0
+  *obj.m.m[0][0]=0
+  *obj.m.m[0][1]=0
+  *obj.m.m[0][2]=0
+  *obj.m.m[1][0]=0
+  *obj.m.m[1][1]=0
+  *obj.m.m[1][2]=0
+  *obj.m.m[2][0]=0
+  *obj.m.m[2][1]=0
+  *obj.m.m[2][2]=0
+  *obj.m.t[0]=0
+  *obj.m.t[1]=0
+  *obj.m.t[2]=0
+  *obj.pad360[0]=0
+  *obj.pad360[1]=0
+  *obj.pad360[2]=0
+  *obj.pad360[3]=0
+  *obj.hitNormal.vx=0
+  *obj.hitNormal.vy=0
+  *obj.hitNormal.vz=0
+  *obj.hitNormal.pad=0
+  *obj.onUpdate=0
+  *obj.onDraw=0
+  *obj.onDamage=0
+  *obj.onCollide=0
+  *obj.onTouch=0
+  *obj.onUnused=0
+  *obj.onDelete=0
+  *obj.ctl=0
+  *obj.ai=0
+  *obj.cell=65535
+  *obj.triggerMask=0
+  *obj.prevCell=65535
+  *obj.prevTriggerMask=0
+  *obj.poseStamp=0
+  *obj.goal.vx=0
+  *obj.goal.vy=0
+  *obj.goal.vz=0
+  *obj.goal.pad=0
+  *obj.goalRot.vx=0
+  *obj.goalRot.vy=0
+  *obj.goalRot.vz=0
+  *obj.goalRot.pad=0
+  *obj.pad3B4[0]=0
+  *obj.pad3B4[1]=0
+  *obj.pad3B4[2]=0
+  *obj.pad3B4[3]=0
+  *obj.pad3B4[4]=0
+  *obj.pad3B4[5]=0
+  *obj.pad3B4[6]=0
+  *obj.pad3B4[7]=0
+  *obj.safePos.x=0
+  *obj.safePos.y=0
+  *obj.safePos.z=0
+  *obj.wallRadius=100
+  *obj.shotWeapon=-1
+  gte rot=24630,-6,-134,4,15390,-152,44,82,8193 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1
+  despues *inst.buf=ram:800EBDC0
+  despues *inst.flags=29
+  despues *inst.def=ram:8016BB88
+  despues *inst.tris=ram:801EC8BC
+  despues *inst.verts=ram:800EBDC0
+  despues *inst.prevVerts=ram:800EBEE0
+  despues *inst.blendAnim=-1
+  despues *inst.blendFrame=-1
+  despues *inst.numVerts=36
+  despues *inst.colors=ram:800EC000
+  despues *inst.alpha=128
+  despues *def.geomTaken=1
+  despues *obj.height=10485760
+  mem g_HeapPeak (ram:80039D58): 69836 -> 69882
+  mem g_HeapSerial (ram:80039D70): 2162688 -> 2228224
+  mem g_HeapUsed (ram:80039D78): 69836 -> 69882
+  mem g_HeapMinFree (ram:80039D80): 6835 -> 6789
+  mem g.g_HeapFree: 6835 -> 6789
+  mem ram:800D17F0: 6794 -> 6748
+  mem ram:800D17FC: 894641013 -> 894641059
+  mem ram:800EBDB0: 0 -> 46
+  mem ram:800EBDB8: 0 -> 2149646336
+  mem ram:800EBDBC: 0 -> 893469553
+  mem ram:800EBDC0: 0 -> 1048597
+  mem ram:800EBDC4: 0 -> 8323204
+  mem ram:800EBDC8: 0 -> 1114091
+  mem ram:800EBDCC: 0 -> 8323204
+  mem ram:800EBDD0: 0 -> 1114131
+  mem ram:800EBDD4: 0 -> 8323079
+  mem ram:800EBDD8: 0 -> 1179629
+  mem ram:800EBDDC: 0 -> 8323079
+  mem ram:800EBDE0: 0 -> 4293787648
+  mem ram:800EBDE4: 0 -> 8323204
+  mem ram:800EBDE8: 0 -> 4293656576
+  mem ram:800EBDEC: 0 -> 8323080
+  mem ram:800EBDF0: 0 -> 4294770685
+  mem ram:800EBDF4: 0 -> 8388474
+  mem ram:800EBDF8: 0 -> 4294705155
+  mem ram:800EBDFC: 0 -> 8388474
+  mem ram:800EBE00: 0 -> 4294246400
+  mem ram:800EBE04: 0 -> 8388474
+  mem ram:800EBE08: 0 -> 524293
+  mem ram:800EBE0C: 0 -> 8323234
+  mem ram:800EBE10: 0 -> 589819
+  mem ram:800EBE14: 0 -> 8323234
+  mem ram:800EBE18: 0 -> 4294836224
+  mem ram:800EBE1C: 0 -> 8323235
+  mem ram:800EBE20: 0 -> 4290838528
+  mem ram:800EBE24: 0 -> 8388478
+  mem ram:800EBE28: 0 -> 4290707456
+  mem ram:800EBE2C: 0 -> 8388528
+  mem ram:800EBE30: 0 -> 4293984256
+  mem ram:800EBE34: 0 -> 8388543
+  mem ram:800EBE38: 0 -> 4294246400
+  mem ram:800EBE3C: 0 -> 8388474
+  mem ram:800EBE40: 0 -> 1113875
+  mem ram:800EBE44: 0 -> 8323087
+  mem ram:800EBE48: 0 -> 1114093
+  mem ram:800EBE4C: 0 -> 8323088
+  mem ram:800EBE50: 0 -> 1114092
+  mem ram:800EBE54: 0 -> 8323176
+  mem ram:800EBE58: 0 -> 1113875
+  mem ram:800EBE5C: 0 -> 8323170
+  mem ram:800EBE60: 0 -> 4294574018
+  mem ram:800EBE64: 0 -> 8388474
+  mem ram:800EBE68: 0 -> 4294574077
+  mem ram:800EBE6C: 0 -> 8388473
+  mem ram:800EBE70: 0 -> 4294574070
+  mem ram:800EBE74: 0 -> 8388528
+  mem ram:800EBE78: 0 -> 4294574017
+  mem ram:800EBE7C: 0 -> 8388525
+  mem ram:800EBE80: 0 -> 4294508606
+  mem ram:800EBE84: 0 -> 8388474
+  mem ram:800EBE88: 0 -> 4294508546
+  mem ram:800EBE8C: 0 -> 8388473
+  mem ram:800EBE90: 0 -> 4294508553
+  mem ram:800EBE94: 0 -> 8388528
+  mem ram:800EBE98: 0 -> 4294508606
+  mem ram:800EBE9C: 0 -> 8388525
+  mem ram:800EBEA0: 0 -> 1048814
+  mem ram:800EBEA4: 0 -> 8323087
+  mem ram:800EBEA8: 0 -> 1048595
+  mem ram:800EBEAC: 0 -> 8323088
+  mem ram:800EBEB0: 0 -> 1048596
+  mem ram:800EBEB4: 0 -> 8323176
+  mem ram:800EBEB8: 0 -> 1048813
+  mem ram:800EBEBC: 0 -> 8323170
+  mem ram:800EBEC0: 0 -> 4290838528
+  mem ram:800EBEC4: 0 -> 8388478
+  mem ram:800EBEC8: 0 -> 4290707456
+  mem ram:800EBECC: 0 -> 8388529
+  mem ram:800EBED0: 0 -> 4293984256
+  mem ram:800EBED4: 0 -> 8388543
+  mem ram:800EBED8: 0 -> 4294246400
+  mem ram:800EBEDC: 0 -> 8388474
+  mem ram:800EC000: 0 -> 4010797
+  mem ram:800EC004: 0 -> 4010797
+  mem ram:800EC008: 0 -> 4010797
+  mem ram:800EC00C: 0 -> 4010797
+  mem ram:800EC010: 0 -> 6703929
+  mem ram:800EC014: 0 -> 6703929
+  mem ram:800EC018: 0 -> 4010797
+  mem ram:800EC01C: 0 -> 4010797
+  mem ram:800EC020: 0 -> 4010797
+  mem ram:800EC024: 0 -> 4010797
+  mem ram:800EC028: 0 -> 4010797
+  mem ram:800EC02C: 0 -> 4010797
+  mem ram:800EC030: 0 -> 4010797
+  mem ram:800EC034: 0 -> 4010797
+  mem ram:800EC038: 0 -> 6703929
+  mem ram:800EC03C: 0 -> 4010797
+  mem ram:800EC040: 0 -> 4010797
+  mem ram:800EC044: 0 -> 4010797
+  mem ram:800EC048: 0 -> 4010797
+  mem ram:800EC04C: 0 -> 4010797
+  mem ram:800EC050: 0 -> 4010797
+  mem ram:800EC054: 0 -> 4010797
+  mem ram:800EC058: 0 -> 4010797
+  mem ram:800EC05C: 0 -> 4010797
+  mem ram:800EC060: 0 -> 4010797
+  mem ram:800EC064: 0 -> 4010797
+  mem ram:800EC068: 0 -> 4010797
+  mem ram:800EC06C: 0 -> 4010797
+  mem ram:800EC070: 0 -> 4010797
+  mem ram:800EC074: 0 -> 4010797
+  mem ram:800EC078: 0 -> 4010797
+  mem ram:800EC07C: 0 -> 4010797
+  mem ram:800EC080: 0 -> 4010797
+  mem ram:800EC084: 0 -> 4010797
+  mem ram:800EC088: 0 -> 6703929
+  mem ram:800EC08C: 0 -> 4010797
+  mem ram:800EC374: 0 -> 10485760
+  mem ram:800EC46C: 0 -> 2148449728
+  mem ram:800EC470: 0 -> 29
+  mem ram:800EC474: 0 -> 2148973448
+  mem ram:800EC48C: 0 -> 2149501116
+  mem ram:800EC498: 0 -> 2148449728
+  mem ram:800EC49C: 0 -> 2148450016
+  mem ram:800EC4A0: 0 -> 4294967295
+  mem ram:800EC4A4: 0 -> 4294967295
+  mem ram:800EC4A8: 0 -> 36
+  mem ram:800EC4B4: 0 -> 2148450304
+  mem ram:800EC4D8: 0 -> 128
+  mem ram:8016BBA4: 0 -> 1

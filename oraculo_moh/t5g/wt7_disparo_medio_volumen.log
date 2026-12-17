@@ -1,0 +1,35 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz5\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz5\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz5\tools\oraculo)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz5\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz5\crates\net)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz5\crates\app)
+    Finished `release` profile [optimized] target(s) in 48.84s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 1 test
+test enemy_fire ... Enemy_Fire: 35237 llamadas comparadas (58 sin el azar del tono); saltadas {"tiro del nativo con algún campo sin cambiar en mem (hueco reciclado con el mismo valor)": 4}
+  4_3 llamada 1107 (paso 419, sin el azar del tono): voz 4 (volumen): port 32768, nativo 65536
+  4_3 llamada 1379 (paso 487, sin el azar del tono): voz 1 (volumen): port 32768, nativo 65536
+  5_3 llamada 203 (paso 79, sin el azar del tono): voz 2 (volumen): port 32768, nativo 65536
+  5_3 llamada 251 (paso 95, sin el azar del tono): voz 1 (volumen): port 32768, nativo 65536
+  5_3 llamada 723 (paso 252, sin el azar del tono): voz 3 (volumen): port 32768, nativo 65536
+  5_3 llamada 738 (paso 257, sin el azar del tono): voz 13 (volumen): port 32768, nativo 65536
+  5_3 llamada 753 (paso 262, sin el azar del tono): voz 8 (volumen): port 32768, nativo 65536
+  5_3 llamada 768 (paso 267, sin el azar del tono): voz 1 (volumen): port 32768, nativo 65536
+  5_3 llamada 783 (paso 272, sin el azar del tono): voz 9 (volumen): port 32768, nativo 65536
+  5_3 llamada 828 (paso 287, sin el azar del tono): voz 2 (volumen): port 32768, nativo 65536
+
+thread 'enemy_fire' (10048) panicked at tools\oraculo\tests\t5_m03.rs:147:9:
+Enemy_Fire: 109 llamadas distintas del nativo; la primera: 4_3 llamada 1107 (paso 419, sin el azar del tono): voz 4 (volumen): port 32768, nativo 65536
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    enemy_fire
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 28 filtered out; finished in 174.52s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

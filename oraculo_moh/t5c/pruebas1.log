@@ -1,0 +1,57 @@
+    Finished `release` profile [optimized] target(s) in 0.32s
+     Running tests\t5_m03.rs (target\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 5 tests
+test dog_on_damage ... Dog_OnDamage: 103 llamadas comparadas; saltadas {}
+ok
+test enemy_fire ... Enemy_Fire: 35183 llamadas comparadas; saltadas {}
+  4_3 llamada 1107 (paso 419): azar: port 3941681413, nativo 1272565082
+  4_3 llamada 1379 (paso 487): azar: port 1312673392, nativo 1071068649
+  5_3 llamada 203 (paso 79): azar: port 1835933489, nativo 3058329110
+  5_3 llamada 251 (paso 95): azar: port 1796486817, nativo 3787882694
+  5_3 llamada 302 (paso 112): azar: port 3339064652, nativo 1557948821
+  5_3 llamada 723 (paso 252): azar: port 3820144281, nativo 3740753246
+  5_3 llamada 738 (paso 257): azar: port 1569117527, nativo 4289955908
+  5_3 llamada 753 (paso 262): azar: port 2366556224, nativo 2983129977
+  5_3 llamada 768 (paso 267): azar: port 3675174610, nativo 2036597667
+  5_3 llamada 783 (paso 272): azar: port 3432646194, nativo 2284064643
+
+thread 'enemy_fire' (33200) panicked at tools\oraculo\tests\t5_m03.rs:118:9:
+Enemy_Fire: 167 llamadas distintas del nativo; la primera: 4_3 llamada 1107 (paso 419): azar: port 3941681413, nativo 1272565082
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+test enemy_on_damage ... Enemy_OnDamage: 554 llamadas comparadas; saltadas {"tiro en la cabeza que tira el azar del casco (los acoples no están en los vectores)": 7}
+ok
+test enemy_set_attachments ... Enemy_SetAttachments: 25549 llamadas comparadas; saltadas {}
+  5_1 llamada 160 (paso 335): granadas: port 1, nativo 0
+  7_2 llamada 831 (paso 570): granadas: port 1, nativo 0
+  7_2 llamada 1195 (paso 752): granadas: port 1, nativo 0
+  arma_fija_9_4 llamada 156 (paso 199): granadas: port 1, nativo 0
+  arma_fija_9_4 llamada 331 (paso 258): granadas: port 1, nativo 0
+
+thread 'enemy_set_attachments' (9832) panicked at tools\oraculo\tests\t5_m03.rs:118:9:
+Enemy_SetAttachments: 5 llamadas distintas del nativo; la primera: 5_1 llamada 160 (paso 335): granadas: port 1, nativo 0
+FAILED
+test enemy_update_attachments ... Enemy_UpdateAttachments: 35339 llamadas comparadas; saltadas {"acaba de enderezar una suelta (dropKind de su entidad)": 4}
+  4_1 llamada 544 (paso 291): azar: port 1680197749, nativo 3869782026
+  4_1 llamada 550 (paso 294): azar: port 2334938963, nativo 1638836368
+  4_2 llamada 1190 (paso 418): azar: port 2894100644, nativo 2320336397
+  4_2 llamada 1202 (paso 422): azar: port 2095593922, nativo 3733316563
+  5_3 llamada 899 (paso 311): azar: port 1278060811, nativo 3799286760
+  7_1 llamada 537 (paso 282): azar: port 3936450782, nativo 4081601215
+  7_1 llamada 613 (paso 320): azar: port 3262550585, nativo 2116014206
+
+thread 'enemy_update_attachments' (27844) panicked at tools\oraculo\tests\t5_m03.rs:118:9:
+Enemy_UpdateAttachments: 7 llamadas distintas del nativo; la primera: 4_1 llamada 544 (paso 291): azar: port 1680197749, nativo 3869782026
+FAILED
+
+failures:
+
+failures:
+    enemy_fire
+    enemy_set_attachments
+    enemy_update_attachments
+
+test result: FAILED. 2 passed; 3 failed; 0 ignored; 0 measured; 22 filtered out; finished in 353.30s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

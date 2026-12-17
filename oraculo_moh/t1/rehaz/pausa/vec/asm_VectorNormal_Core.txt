@@ -1,0 +1,4 @@
+# asm_VectorNormal_Core src/main/game_800169FC.c:0 firma: v
+llamada 1 paso=1
+  desde asm_VectorNormal
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-12982,179,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400

@@ -1,0 +1,25 @@
+vectores_t5 {'nuevas': 17, 'rot.x': 17, 'rot.y': 17, 'speed': 17, 'prevPos.x': 17, 'type': 11}
+vectores_t5 {'nuevas': 16, 'rot.x': 16, 'rot.y': 16, 'speed': 16, 'prevPos.x': 16, 'type': 1}
+vectores_t5 {'nuevas': 3, 'rot.x': 3, 'rot.y': 3, 'speed': 3, 'prevPos.x': 3, 'type': 1}
+vectores_t5 {}
+vectores_t5 {}
+vectores_t5 {}
+vectores_t5 {'nuevas': 3, 'rot.x': 3, 'rot.y': 3, 'speed': 3, 'prevPos.x': 3, 'type': 1}
+vectores_t5 {}
+vectores_t5 {}
+vectores_t5 {}
+vectores_t5 {'nuevas': 12, 'rot.x': 12, 'rot.y': 12, 'speed': 12, 'prevPos.x': 12, 'type': 10}
+vectores_t5 {'nuevas': 3, 'rot.x': 3, 'rot.y': 3, 'speed': 3, 'prevPos.x': 3, 'type': 3}
+vectores_t5 {'nuevas': 9, 'rot.x': 8, 'rot.y': 9, 'speed': 9, 'prevPos.x': 9, 'type': 1}
+vectores_t5 {'nuevas': 13, 'rot.x': 13, 'rot.y': 13, 'speed': 13, 'prevPos.x': 13, 'type': 5}
+vectores_t5 {'nuevas': 48, 'rot.x': 48, 'rot.y': 48, 'speed': 48, 'prevPos.x': 48, 'type': 20}
+vectores_t5 {'nuevas': 20, 'rot.x': 19, 'rot.y': 19, 'speed': 19, 'prevPos.x': 20, 'type': 3}
+vectores_t5 {'nuevas': 26, 'rot.x': 25, 'rot.y': 26, 'speed': 26, 'prevPos.x': 26, 'type': 14}
+vectores_t5 {'nuevas': 16, 'rot.x': 16, 'rot.y': 16, 'speed': 16, 'prevPos.x': 16, 'type': 2}
+vectores_t5 {}
+vectores_t5 {'nuevas': 87, 'rot.x': 87, 'rot.y': 87, 'speed': 86, 'prevPos.x': 87, 'type': 31}
+vectores_t5 {}
+vectores_t5 {'nuevas': 16, 'rot.x': 16, 'rot.y': 16, 'speed': 16, 'prevPos.x': 16, 'type': 14}
+vectores_t5 {'nuevas': 15, 'rot.x': 15, 'rot.y': 15, 'speed': 15, 'prevPos.x': 15, 'type': 13}
+vectores_t5 {'nuevas': 14, 'rot.x': 13, 'rot.y': 14, 'speed': 13, 'prevPos.x': 14, 'type': 2}
+total {'nuevas': 318, 'rot.x': 314, 'rot.y': 317, 'speed': 315, 'prevPos.x': 318, 'type': 132}

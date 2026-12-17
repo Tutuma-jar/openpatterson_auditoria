@@ -1,0 +1,7 @@
+m02 Debris_Update (4420653) detectada: thread 'debris_se_borran' (12932) panicked at tools\oraculo\tests\t7_m06.rs:1753:13: / assertion `left == right` failed: apuntar_1_1 paso 402: restos obj[000C000B]
+m04 Debris_Create (4420653) detectada: thread 'debris_crear' (4276) panicked at tools\oraculo\tests\t7_m06.rs:1085:13: / assertion `left == right` failed: apuntar_level2p_12_1 paso 821: crea con 5 vivos
+m20 SoundBank_TonePitch (4420653) detectada: thread 'sound_bank_tone_pitch' (20616) panicked at tools\oraculo\tests\t7_m06.rs:885:13: / assertion `left == right` failed: apuntar_1_1: banco 0, onda 0
+m21 Sound_DistVolume (4420653) detectada: thread 'sound_dist_volume' (1548) panicked at tools\oraculo\tests\t7_m06.rs:907:13: / assertion `left == right` failed: apuntar_1_1 paso 56: distancia 7050, curva 0
+m22 Sound_ToListener (4420653) detectada: thread 'matriz_de_la_vista' (9644) panicked at tools\oraculo\tests\t7_m06.rs:2178:13:
+m28 PlaySfx0 (4420653) detectada: thread 'play_sfx0' (32312) panicked at tools\oraculo\tests\t7_m06.rs:135:5: / assertion `left == right` failed: los sonidos del mundo recién hecho
+fin

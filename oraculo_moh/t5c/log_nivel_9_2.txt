@@ -1,0 +1,2 @@
+nativo: pasos hechos; vsync=3610 paso=00000708 semilla=6BB31688 pos=301BF400,FEE20000,B4B56400 salud=00800000; DrawOTag=1797 primitivas=905533; spu órdenes=6682 voces=459; CD lecturas=71 sectores=1965; lecturas bajas=43027
+C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t5c\w_nivel_9_2\nivel_9_2.traza.txt: 0 pasos con mando aproximado

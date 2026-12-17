@@ -1,0 +1,6 @@
+11 (3, None, Some(14), None, Some(118), Some(Jugador(0)))
+11 (3, None, Some(13), None, Some(118), Some(Jugador(0)))
+11 (3, None, Some(12), None, Some(118), Some(Jugador(0)))
+1352 (3, None, Some(14), None, Some(118), Some(Jugador(0)))
+1352 (3, None, Some(13), None, Some(118), Some(Jugador(0)))
+1352 (3, None, Some(12), None, Some(118), Some(Jugador(0)))

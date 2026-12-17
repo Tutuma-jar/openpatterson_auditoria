@@ -1,0 +1,35 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R2\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R2\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R2\tools\oraculo)
+   Compiling replay v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R2\tools\replay)
+    Finished `release` profile [optimized] target(s) in 31.85s
+     Running `C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision\release\replay.exe todas 'C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue' grabaciones`
+grabaciones\combate_1_1.opgrab: igual (1800 pasos)
+grabaciones\combate_1_3.opgrab: igual (1800 pasos)
+grabaciones\combate_dos_jugadores_1_1.opgrab: igual (1800 pasos)
+grabaciones\dos_jugadores_1_1.opgrab: igual (900 pasos)
+grabaciones\escalera_1_2_0.opgrab: igual (231 pasos)
+grabaciones\escalera_1_2_1.opgrab: igual (231 pasos)
+grabaciones\escalera_1_3_0.opgrab: igual (231 pasos)
+grabaciones\paseo_1_1.opgrab: igual (900 pasos)
+grabaciones\paseo_1_2.opgrab: igual (900 pasos)
+grabaciones\paseo_1_3.opgrab: igual (900 pasos)
+grabaciones\piloto_1_1.opgrab: distinta desde el paso 3172
+  esperada:   3172 223C79B5F0F3F886 | ED77F60D 00920000 31136772 4410000 00000000 000000 0 5 983
+  obtenida:   3172 949C9E3375C1D7BE | ED77F60D 00920000 31136772 4410000 00000000 000000 0 5 983
+grabaciones\piloto_1_2.opgrab: igual (5400 pasos)
+grabaciones\piloto_1_3.opgrab: distinta desde el paso 4356
+  esperada:   4356 C20D5DF03968F6DD | 11399D4C 08B30000 240F774F EF90000 00000000 000000 0 3 983
+  obtenida:   4356 95EA9633A2624C9D | 11399D4C 08B30000 240F774F EF90000 00000000 000000 0 3 983
+grabaciones\piloto_2_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_3_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_4_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_5_1.opgrab: distinta desde el paso 2489
+  esperada:   2489 9EE9FC8BFBC08ABF | F5894D27 01CB0000 F779EA29 1770000 00000000 000000 0 7 999
+  obtenida:   2489 F040F06DAF27579E | F5894D27 01CB0000 F779EA29 1770000 00000000 000000 0 7 999
+grabaciones\piloto_7_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_9_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_dos_jugadores_1_1.opgrab: igual (3600 pasos)
+20 grabaciones, 3 distintas
+
+error: process didn't exit successfully: `C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision\release\replay.exe todas 'C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue' grabaciones` (exit code: 1)

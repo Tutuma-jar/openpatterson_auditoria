@@ -1,0 +1,27 @@
+cargo test --release -p oraculo --test t9_level2p --no-fail-fast
+
+running 12 tests
+test match_read_limits ... ok
+test powerup_init_potenciadores ... ok
+test powerup_init_health ... ok
+test pickup_find_kind ... ok
+test partida_dos_jugadores ... ok
+test player_init ... ok
+test player_next_slot ... ok
+test player_set_crouching ... ok
+test player_select_weapon ... ok
+test player_set_standing ... ok
+test inl_rival ... ok
+test obj_approx_dist_xz ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 38.31s
+
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T9R_mut\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T9R_mut\crates\game)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T9R_mut\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T9R_mut\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T9R_mut\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T9R_mut\crates\app)
+    Finished `release` profile [optimized] target(s) in 29.09s
+     Running tests\t9_level2p.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision_wt\release\build\oraculo/eae88a0f2b205b50\out\t9_level2p-eae88a0f2b205b50.exe)
+

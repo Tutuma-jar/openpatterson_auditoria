@@ -1,0 +1,25 @@
+    Finished `release` profile [optimized] target(s) in 0.26s
+     Running unittests src\lib.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_antes\release\build\sim/5d8629f83260d802\out\sim-5d8629f83260d802.exe)
+
+running 5 tests
+test proyectil::tests::la_mira_ve_la_caja2 ... ok
+test proyectil::tests::la_mira_usa_el_radio_del_otro_jugador ... FAILED
+test proyectil::tests::la_mira_no_ve_el_v2 ... ok
+test proyectil::tests::la_mira_se_acerca_al_objeto_que_tapa_el_blanco ... ok
+test proyectil::tests::la_mira_ve_al_otro_jugador ... ok
+
+failures:
+
+---- proyectil::tests::la_mira_usa_el_radio_del_otro_jugador stdout ----
+
+thread 'proyectil::tests::la_mira_usa_el_radio_del_otro_jugador' (4724) panicked at crates\sim\src\proyectil.rs:3732:9:
+con radio 400 en z = 1500 la bala va por x = 34
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    proyectil::tests::la_mira_usa_el_radio_del_otro_jugador
+
+test result: FAILED. 4 passed; 1 failed; 0 ignored; 0 measured; 122 filtered out; finished in 0.03s
+
+error: test failed, to rerun pass `-p sim --lib`

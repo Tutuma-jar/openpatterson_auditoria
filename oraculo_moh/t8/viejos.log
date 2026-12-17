@@ -1,0 +1,15 @@
+e363ab3 app: La cámara de la muerte se monta en camara_de_puntos, des | huella 1 | regresion 1 | t8_m07 falla: nada
+0d78df7 sim: La matriz de la vista no normaliza la derecha ni la verti | huella 1 | regresion 1 | t8_m07 falla: nada
+28d0de1 sim: La cámara de la muerte empieza el paso después de Playe | huella 0 | regresion 0 | t8_m07 falla: nada
+1b5545e oraculo: Camera_FromAnim y Camera_Shake del port se comparan c | huella 0 | regresion 0 | t8_m07 falla: nada
+ab63586 sim: La cámara de la muerte empieza con los desplazamientos d | huella 0 | regresion 0 | t8_m07 falla: camera_reset_offsets result: 
+e818d0c oraculo: Las estrellas, el degradado del cielo y sus relámpag | huella 0 | regresion 0 | t8_m07 falla: camera_reset_offsets result: 
+ff92751 render: La luna se deja de dibujar donde la GTE satura, con el | huella 0 | regresion 0 | t8_m07 falla: camera_reset_offsets result: 
+3b9b80c oraculo: Lo que ObjDef_InitFromTSP lee de los compartimentos s | huella 0 | regresion 0 | t8_m07 falla: camera_reset_offsets result: 
+061e745 oraculo: La distancia de visión de Camera_Init se compara con | huella 0 | regresion 0 | t8_m07 falla: camera_reset_offsets result: 
+af9d699 game: La cámara de la muerte sigue de una vida a otra, sin vo | huella 0 | regresion 0 | t8_m07 falla: camera_reset_offsets result: 
+d8d72b1 oraculo: La articulación y la posición del fogonazo que pone | huella 0 | regresion 0 | t8_m07 falla: camera_reset_offsets result: 
+d7266c5 oraculo: La primitiva de las marcas de Decal_InitPrim se compa | huella 0 | regresion 0 | t8_m07 falla: camera_reset_offsets result: 
+c2c00fd grabaciones: Las trazas de regresión y los estados frente al  | huella 0 | regresion 1 | t8_m07 falla: camera_reset_offsets result: 
+2378322 sim: La huella dorada con la cámara de la muerte de T8 | huella 1 | regresion 1 | t8_m07 falla: camera_reset_offsets result: 
+fin

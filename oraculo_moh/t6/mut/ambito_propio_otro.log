@@ -1,0 +1,247 @@
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling windows-link v0.2.1
+   Compiling cfg-if v1.0.5
+   Compiling cfg_aliases v0.2.2
+   Compiling thiserror v2.0.21
+   Compiling log v0.4.35
+   Compiling foldhash v0.2.0
+   Compiling equivalent v1.0.3
+   Compiling autocfg v1.5.1
+   Compiling bitflags v2.13.2
+   Compiling windows-strings v0.5.1
+   Compiling windows-result v0.4.1
+   Compiling windows-threading v0.2.1
+   Compiling libm v0.2.16
+   Compiling khronos_api v3.1.0
+   Compiling hashbrown v0.17.2
+   Compiling serde_core v1.0.230
+   Compiling zerocopy v0.8.66
+   Compiling xml-rs v0.8.29
+   Compiling num-traits v0.2.19
+   Compiling parking_lot_core v0.9.12
+   Compiling serde v1.0.230
+   Compiling raw-window-handle v0.6.2
+   Compiling rustc-hash v1.1.0
+   Compiling naga v31.0.1
+   Compiling libloading v0.8.9
+   Compiling smallvec v1.16.6
+   Compiling once_cell v1.21.4
+   Compiling ash v0.38.0+1.3.281
+   Compiling pastey v0.2.3
+   Compiling scopeguard v1.2.0
+   Compiling unicode-width v0.2.3
+   Compiling indexmap v2.14.2
+   Compiling gl_generator v0.14.0
+   Compiling bit-vec v0.10.2
+   Compiling libc v0.2.191
+   Compiling macro_rules_attribute-proc_macro v0.2.3
+   Compiling codespan-reporting v0.13.1
+   Compiling syn v3.0.10
+   Compiling syn v2.0.119
+   Compiling bit-set v0.11.1
+   Compiling lock_api v0.4.14
+   Compiling macro_rules_attribute v0.2.3
+   Compiling spirv v0.4.0+sdk-1.4.341.0
+   Compiling glutin_wgl_sys v0.6.1
+   Compiling khronos-egl v6.0.0
+   Compiling cpufeatures v0.3.2
+   Compiling arrayvec v0.7.9
+   Compiling libgte v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut2\crates\libgte)
+   Compiling allocator-api2 v0.2.22
+   Compiling typenum v1.20.1
+   Compiling static_assertions v1.1.0
+   Compiling parking_lot v0.12.5
+   Compiling hashbrown v0.16.1
+   Compiling wgpu-hal v31.0.1
+   Compiling windows_x86_64_msvc v0.52.6
+   Compiling presser v0.3.1
+   Compiling hybrid-array v0.4.16
+   Compiling windows-link v0.101.0
+   Compiling memchr v2.8.4
+   Compiling windows-sys v0.101.0
+   Compiling wgpu-sync v31.0.1
+   Compiling ordered-float v5.4.0
+   Compiling simd-adler32 v0.3.10
+   Compiling rand_core v0.10.1
+   Compiling range-alloc v0.1.5
+   Compiling glow v0.18.0
+   Compiling profiling v1.0.18
+   Compiling crossbeam-utils v0.8.23
+   Compiling getrandom v0.4.4
+   Compiling regex-syntax v0.8.12
+   Compiling aho-corasick v1.1.5
+   Compiling renderdoc-sys v1.1.0
+   Compiling block-buffer v0.12.2
+   Compiling crypto-common v0.2.2
+   Compiling assets v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut2\crates\assets)
+   Compiling wgpu-core v31.0.1
+   Compiling httparse v1.10.1
+   Compiling crc32fast v1.5.6
+   Compiling thiserror-impl v2.0.21
+   Compiling bytemuck_derive v1.12.1
+   Compiling serde_derive v1.0.230
+   Compiling const-oid v0.10.3
+   Compiling once_cell_polyfill v1.70.2
+   Compiling litrs v1.1.0
+   Compiling adler2 v2.0.1
+   Compiling regex-automata v0.4.19
+   Compiling anstyle v1.0.15
+   Compiling utf8parse v0.2.2
+   Compiling bytemuck v1.25.2
+   Compiling windows-interface v0.59.3
+   Compiling windows-implement v0.60.2
+   Compiling zerocopy-derive v0.8.66
+   Compiling cobs v0.3.0
+   Compiling anstyle-parse v1.0.1
+   Compiling naga-types v31.0.1
+   Compiling anstyle-wincon v3.0.12
+   Compiling document-features v0.2.12
+   Compiling digest v0.11.3
+   Compiling wgpu-types v31.0.1
+   Compiling windows-core v0.62.2
+   Compiling windows-targets v0.52.6
+   Compiling windows-numerics v0.3.1
+   Compiling windows-collections v0.3.2
+   Compiling windows-future v0.3.2
+   Compiling regex v1.13.2
+   Compiling anstyle-query v1.1.6
+   Compiling chacha20 v0.10.2
+   Compiling wgpu v31.0.1
+   Compiling winit v0.30.13
+   Compiling disc v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut2\crates\disc)
+   Compiling cpal v0.18.2
+   Compiling windows v0.62.2
+   Compiling uuid v1.26.1
+   Compiling jiff-core v1.1.1
+   Compiling colorchoice v1.0.6
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling itoa v1.0.19
+   Compiling tracing-core v0.1.36
+   Compiling gilrs v0.11.2
+   Compiling pin-project-lite v0.2.19
+   Compiling bytes v1.12.2
+   Compiling postcard v1.1.3
+   Compiling tracing v0.1.44
+   Compiling anstream v1.0.1
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut2\crates\sim)
+   Compiling jiff v1.1.1
+   Compiling http v1.6.0
+   Compiling rand v0.10.5
+   Compiling env_filter v2.1.0
+   Compiling concurrent-queue v2.5.0
+   Compiling windows-sys v0.52.0
+   Compiling sha1 v0.11.0
+   Compiling miniz_oxide v0.9.1
+   Compiling fnv v1.0.7
+   Compiling dpi v0.1.2
+   Compiling smol_str v0.2.2
+   Compiling cursor-icon v1.2.0
+   Compiling data-encoding v2.11.1
+   Compiling vec_map v0.8.2
+   Compiling dasp_sample v0.11.0
+   Compiling unicode-segmentation v1.14.0
+   Compiling flate2 v1.1.11
+   Compiling miniz_oxide v0.8.9
+   Compiling half v2.7.1
+   Compiling tungstenite v0.30.0
+   Compiling fdeflate v0.3.7
+   Compiling env_logger v0.11.13
+   Compiling glam v0.34.3
+   Compiling web-time v1.1.0
+   Compiling pollster v1.0.3
+   Compiling png v0.18.1
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut2\crates\game)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut2\crates\net)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut2\tools\oraculo)
+   Compiling wgpu-naga-bridge v31.0.1
+   Compiling gpu-allocator v0.28.0
+   Compiling gilrs-core v0.6.8
+   Compiling platform v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut2\crates\platform)
+   Compiling wgpu-core-deps-windows v31.0.1
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut2\crates\render)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut2\crates\app)
+    Finished `release` profile [optimized] target(s) in 1m 56s
+     Running tests\t6_m05.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t6w2\release\build\oraculo/e2e8770449dec669\out\t6_m05-e2e8770449dec669.exe)
+
+running 2 tests
+1_1: directos 64 de 64 (port 64); cola 2 de 2 (port 2)
+1_1: 123 campos, 125 valores
+1_2: directos 100 de 100 (port 100); cola 4 de 4 (port 4)
+1_2: 163 campos, 168 valores
+1_3: directos 82 de 163 (port 82); cola 5 de 8 (port 7)
+  evento 5: solo en el nativo, paso 262 (27, Some(Entidad(89)), None, Some(Entidad(89)), None, None)
+1_3: 135 campos, 141 valores
+2_1: directos 81 de 81 (port 81); cola 13 de 13 (port 13)
+2_1: 118 campos, 125 valores
+2_2: directos 53 de 53 (port 53); cola 15 de 15 (port 15)
+2_2: 95 campos, 109 valores
+2_3: directos 100 de 100 (port 100); cola 18 de 18 (port 18)
+2_3: 171 campos, 181 valores
+2_4: directos 51 de 51 (port 51); cola 0 de 0 (port 0)
+2_4: 78 campos, 82 valores
+3_1: directos 89 de 89 (port 89); cola 3 de 4 (port 3)
+  evento 3: solo en el nativo, paso 22 (109, Some(Entidad(9)), None, Some(Entidad(9)), None, None)
+3_1: 172 campos, 177 valores
+3_2: directos 115 de 115 (port 115); cola 14 de 15 (port 14)
+  evento 14: solo en el nativo, paso 11 (153, Some(Entidad(149)), None, None, Some(131), Some(Jugador(0)))
+  3_2: g.g_ScriptTextY: nativo [(0, 120), (11, 132)], port [(0, 120)]
+3_2: 163 campos, 183 valores
+3_3: directos 152 de 152 (port 152); cola 3 de 3 (port 3)
+3_3: 212 campos, 216 valores
+3_4: directos 52 de 52 (port 52); cola 0 de 0 (port 0)
+3_4: 89 campos, 94 valores
+4_1: directos 123 de 245 (port 123); cola 2 de 2 (port 2)
+4_1: 225 campos, 226 valores
+4_2: directos 167 de 167 (port 192); cola 10 de 10 (port 10)
+4_2: 260 campos, 268 valores
+4_3: directos 163 de 174 (port 248); cola 7 de 17 (port 19)
+4_3: 142 campos, 150 valores
+5_1: directos 207 de 415 (port 208); cola 7 de 14 (port 7)
+5_1: 314 campos, 323 valores
+5_3: directos 259 de 388 (port 259); cola 3 de 6 (port 6)
+5_3: 195 campos, 197 valores
+5_4: directos 251 de 251 (port 501); cola 0 de 0 (port 0)
+5_4: 187 campos, 195 valores
+7_1: directos 209 de 209 (port 209); cola 4 de 6 (port 6)
+7_1: 179 campos, 183 valores
+7_2: directos 86 de 171 (port 86); cola 2 de 4 (port 2)
+7_2: 138 campos, 141 valores
+7_3: directos 101 de 101 (port 101); cola 0 de 0 (port 0)
+7_3: 162 campos, 165 valores
+9_2: directos 205 de 308 (port 308); cola 5 de 10 (port 10)
+9_2: 173 campos, 179 valores
+9_4: directos 70 de 70 (port 70); cola 1 de 1 (port 1)
+9_4: 93 campos, 111 valores
+apuntar_1_1: directos 64 de 64 (port 64); cola 2 de 2 (port 2)
+apuntar_1_1: 123 campos, 125 valores
+apuntar_level2p_12_1: directos 88 de 88 (port 88); cola 0 de 0 (port 0)
+apuntar_level2p_12_1: 104 campos, 187 valores
+apuntar_stick_1_1: directos 64 de 64 (port 64); cola 2 de 2 (port 2)
+apuntar_stick_1_1: 123 campos, 125 valores
+arma_fija_9_4: directos 70 de 73 (port 74); cola 2 de 19 (port 7)
+arma_fija_9_4: 93 campos, 111 valores
+lanzar_stick_1_1: 124 campos, 126 valores
+lanzar_stick_1_1: directos 64 de 64 (port 64); cola 1 de 1 (port 1)
+level2p_12_1: 104 campos, 187 valores
+
+thread 'guiones_estado' (17952) panicked at tools\oraculo\tests\t6_m05.rs:794:5:
+1 campos distintos
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test guiones_estado ... FAILED
+level2p_12_1: directos 88 de 88 (port 88); cola 0 de 0 (port 0)
+
+thread 'guiones_eventos' (25720) panicked at tools\oraculo\tests\t6_m05.rs:595:5:
+3 diferencias
+test guiones_eventos ... FAILED
+
+failures:
+
+failures:
+    guiones_estado
+    guiones_eventos
+
+test result: FAILED. 0 passed; 2 failed; 0 ignored; 0 measured; 8 filtered out; finished in 11.48s
+
+error: test failed, to rerun pass `-p oraculo --test t6_m05`

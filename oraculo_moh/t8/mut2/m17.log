@@ -1,0 +1,27 @@
+cargo test --release -p game --test disco -- la_camara_de_la_muerte
+
+running 2 tests
+test la_camara_de_la_muerte_agachado ... ok
+test la_camara_de_la_muerte ... FAILED
+
+failures:
+
+---- la_camara_de_la_muerte stdout ----
+
+thread 'la_camara_de_la_muerte' (5776) panicked at crates\game\tests\disco.rs:1199:9:
+assertion `left == right` failed: 0
+  left: [0, 0, 0]
+ right: [0, 81985536, 0]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    la_camara_de_la_muerte
+
+test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 25 filtered out; finished in 0.28s
+
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8_mut\crates\game)
+    Finished `release` profile [optimized] target(s) in 10.37s
+     Running tests\disco.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t8w\release\build\game/5853e8b66720ffe8\out\disco-5853e8b66720ffe8.exe)
+error: test failed, to rerun pass `-p game --test disco`
+

@@ -1,0 +1,4 @@
+# PauseSprites_Reset src/level/main_loop.c:1018 firma: v
+llamada 1 paso=270
+  desde Pause_Update
+  gte rot=24610,5,-1005,-2,15390,-81,333,42,8186 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400

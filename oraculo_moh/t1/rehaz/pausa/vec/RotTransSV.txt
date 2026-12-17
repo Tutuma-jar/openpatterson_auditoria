@@ -1,0 +1,15 @@
+# RotTransSV SDK 0x80016B30 firma: (SDK: a0-a3 -> v0)
+llamada 1 paso=1
+  arg a0:u32=x86:0154EEF0
+  arg a1:u32=x86:0154EEF0
+  arg a2:u32=x86:0154EEA4
+  arg a3:u32=0
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0 (0x00000000)
+llamada 2 paso=1
+  arg a0:u32=x86:0154EEE8
+  arg a1:u32=x86:0154EEE8
+  arg a2:u32=x86:0154EEA4
+  arg a3:u32=0
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0 (0x00000000)

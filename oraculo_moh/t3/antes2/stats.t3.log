@@ -1,0 +1,40 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t3_rehacer\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t3_rehacer\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t3_rehacer\tools\oraculo)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t3_rehacer\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t3_rehacer\crates\render)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t3_rehacer\crates\app)
+    Finished `release` profile [optimized] target(s) in 1m 06s
+     Running tests\t3_m01.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_t3_antes\release\build\oraculo/a5a48f2fa1468781\out\t3_m01-a5a48f2fa1468781.exe)
+
+running 8 tests
+inl_ToSV: 24 llamadas comparadas
+test inl_to_sv ... ok
+inl_DistXZ: 1051 llamadas comparadas
+inl_DistVec: 1071 llamadas comparadas
+test inl_dist_xz ... ok
+test inl_dist_vec ... ok
+
+thread 'estadisticas_level2p' (33888) panicked at tools\oraculo\tests\t3_m01.rs:345:9:
+level2p_12_1: g.g_LevelMelee: paso 1553 g.g_LevelMelee: nativo 0 port 1 (247 pasos)
+g.g_LevelShots: paso 64 g.g_LevelShots: nativo 0 port 1 (1736 pasos)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test estadisticas_level2p ... FAILED
+mira_level2p: 1798 pasos con la mira igual
+test mira_level2p ... ok
+Player_Stand: 99 llamadas comparadas
+test player_stand ... ok
+player_on_damage: 28 con la esfera a 400, 70 con la ametralladora fija
+Player_OnDamage: 483 llamadas comparadas
+test player_on_damage ... ok
+PlayerScale: 1320 llamadas comparadas
+test player_scale ... ok
+
+failures:
+
+failures:
+    estadisticas_level2p
+
+test result: FAILED. 7 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.57s
+
+error: test failed, to rerun pass `-p oraculo --test t3_m01`

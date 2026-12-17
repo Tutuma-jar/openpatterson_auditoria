@@ -1,0 +1,19 @@
+r01 Text_AddFading: t7: aviso_de_lo_cogido
+r02 Burst_Spawn (largo_estelas): t7: explosion_crear
+r17 Smoke_SetPos (llamada del juego): t7: smoke_set_pos
+r13i HitIndicator_Show (vuelta a la resta tras pasar a enteros): t7: nada | todas rc=1
+c1 Sparks_Create (base): t7: chispas_de_los_impactos
+c2 Sparks_Create (RotMatrix): t7: chispas_de_los_impactos
+c3 Sparks_Update (color): t7: chispas_de_los_impactos
+c4 Sparks_Spawn (sin VectorNormalSS): t7: burst_spawn, chispas_de_los_impactos
+x01 Sparks_Update/Create (orden en Efectos::paso): t7: nada | app: efectos::tests::las_chispas_se_ven_y_se_apagan
+x02 Sparks_Spawn (sitio en Efectos::paso): t7: nada | app: nada
+f1 ScreenFade_Create (LEVEL2P deshecho en al_empezar): t7: fundidos_de_pantalla
+x03 ScreenFade_Create (LEVEL2P deshecho en la llamada): t7: nada | app: nada
+f2 ScreenFade_Update (color): t7: fundidos_de_pantalla
+x04 ScreenFade_Create (muerte: cuándo empieza): t7: nada
+s1 DelayedSound_Create (tope): t7: nada
+s1b DelayedSound_Create (tono): t7: delayed_sound_create
+s2 Burst_Update (se borra): t7: explosion_luz_y_estelas
+d1 DelayedSound_Update (tono, r16): t7: delayed_sound_update
+FIN

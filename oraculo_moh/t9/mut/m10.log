@@ -1,0 +1,14 @@
+
+running 1 test
+test partida_dos_jugadores ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 11 filtered out; finished in 0.46s
+
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\game)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\net)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\app)
+    Finished `release` profile [optimized] target(s) in 34.28s
+     Running tests\t9_level2p.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t9\target_w\release\build\oraculo/eae88a0f2b205b50\out\t9_level2p-eae88a0f2b205b50.exe)

@@ -1,0 +1,97 @@
+id,carpeta,archivo,linea,fin,lineas,funcion,tipo,config,modulo,estado,motivo,provisional,equivalente_port,candidatos_port
+src/level/camera.c:13,src/level,src/level/camera.c,13,20,8,Camera_SetEyeExtra,func,L+2P,M07,por confirmar (tema),,,,crates/sim/src/camara.rs; crates/sim/src/arma_fija.rs; crates/sim/src/jugador.rs
+src/level/camera.c:23,src/level,src/level/camera.c,23,29,7,Camera_Shake,func,L+2P,M07,con equivalente,,,crates/sim/src/jugador.rs:321 (sacudir); crates/sim/src/proyectil.rs:1067 (sacudir_cerca) (+1),crates/sim/src/camara.rs; crates/sim/src/arma_fija.rs; crates/sim/src/jugador.rs
+src/level/camera.c:40,src/level,src/level/camera.c,40,53,14,Camera_StepOffsets,func,L+2P,M07,divergencia declarada,,,crates/sim/src/camara.rs:240 (paso),crates/sim/src/camara.rs; crates/sim/src/arma_fija.rs; crates/sim/src/jugador.rs
+src/level/camera.c:56,src/level,src/level/camera.c,56,79,24,Camera_PoseModel,func,L+2P,M07,por confirmar (tema),,,,crates/sim/src/camara.rs; crates/sim/src/arma_fija.rs; crates/sim/src/jugador.rs
+src/level/camera.c:128,src/level,src/level/camera.c,128,160,33,Camera_FromAnim,func,L+2P,M07,con equivalente,,,crates/sim/src/camara.rs:231 (paso),crates/sim/src/camara.rs; crates/sim/src/arma_fija.rs; crates/sim/src/jugador.rs
+src/level/camera.c:163,src/level,src/level/camera.c,163,205,43,Camera_Update,func,L+2P,M07,con equivalente,,,crates/app/src/lib.rs:331 (camara); crates/sim/src/camara.rs:203 (paso); crates/sim/src/jugador.rs:327 (temblar) (+1),crates/sim/src/camara.rs; crates/sim/src/arma_fija.rs; crates/sim/src/jugador.rs
+src/level/camera.c:208,src/level,src/level/camera.c,208,215,8,Camera_OnDelete,func,L+2P,M07,por confirmar (tema),,,,crates/sim/src/camara.rs; crates/sim/src/arma_fija.rs; crates/sim/src/jugador.rs
+src/level/camera.c:218,src/level,src/level/camera.c,218,229,12,Camera_ResetOffsets,func,L+2P,M07,con equivalente,,,crates/app/src/lib.rs:294 (camara); crates/sim/src/arma_fija.rs:150 (paso_montado); crates/sim/src/camara.rs:175 (new) (+3),crates/sim/src/camara.rs; crates/sim/src/arma_fija.rs; crates/sim/src/jugador.rs
+src/level/camera.c:233,src/level,src/level/camera.c,233,237,5,Obj_Touches,func,L,M07,por confirmar (tema),,,,crates/sim/src/camara.rs; crates/sim/src/arma_fija.rs; crates/sim/src/jugador.rs
+src/level/camera.c:240,src/level,src/level/camera.c,240,246,7,Obj_StopOnHit,func,L,M07,con equivalente,,,crates/sim/src/camara.rs:262 (mover),crates/sim/src/camara.rs; crates/sim/src/arma_fija.rs; crates/sim/src/jugador.rs
+src/level/camera.c:251,src/level,src/level/camera.c,251,304,54,Camera_Init,func,L+2P,M07,por confirmar (tema),,,,crates/sim/src/camara.rs; crates/sim/src/arma_fija.rs; crates/sim/src/jugador.rs
+src/level/camera.c:308,src/level,src/level/camera.c,308,354,47,Camera_Create,func,L+2P,M07,con equivalente,,si,crates/game/src/escenario.rs:419 (camara); crates/sim/src/camara.rs:137 (new),crates/sim/src/camara.rs; crates/sim/src/arma_fija.rs; crates/sim/src/jugador.rs
+src/level/camera.c:357,src/level,src/level/camera.c,357,365,9,inl_YawDiff,static,L+2P,M07,por confirmar (tema),,,,crates/sim/src/camara.rs; crates/sim/src/arma_fija.rs; crates/sim/src/jugador.rs
+src/level/camera.c:368,src/level,src/level/camera.c,368,491,124,Camera_UpdateLookAt,func,L+2P,M07,con equivalente,,,crates/sim/src/camara.rs:245 (paso),crates/sim/src/camara.rs; crates/sim/src/arma_fija.rs; crates/sim/src/jugador.rs
+src/level/camera.c:494,src/level,src/level/camera.c,494,680,187,Camera_Follow,func,L+2P,M07,con equivalente,,,crates/sim/src/camara.rs:245 (paso),crates/sim/src/camara.rs; crates/sim/src/arma_fija.rs; crates/sim/src/jugador.rs
+src/level/camera.c:683,src/level,src/level/camera.c,683,702,20,Camera_SetTarget,func,L+2P,M07,por confirmar (tema),,,,crates/sim/src/camara.rs; crates/sim/src/arma_fija.rs; crates/sim/src/jugador.rs
+src/level/camera.c:705,src/level,src/level/camera.c,705,749,45,Camera_BuildMatrix,func,L+2P,M07,con equivalente,,,crates/render/src/camara.rs:76 (sz_row),crates/sim/src/camara.rs; crates/sim/src/arma_fija.rs; crates/sim/src/jugador.rs
+src/level/camera.c:753,src/level,src/level/camera.c,753,797,45,Camera_UpdateView,func,L+2P,M07,por confirmar (tema),,,,crates/sim/src/camara.rs; crates/sim/src/arma_fija.rs; crates/sim/src/jugador.rs
+src/level/display.c:17,src/level,src/level/display.c,17,20,4,DrawCtx_SetViewSize,func,L+2P,M07,por confirmar (tema),,,,crates/render/src/camara.rs
+src/level/display.c:23,src/level,src/level/display.c,23,39,17,DrawCtx_SetEnvs,func,L+2P,M07,por confirmar (tema),,,,crates/render/src/camara.rs
+src/level/display.c:50,src/level,src/level/display.c,50,80,31,InitDisplay,func,L+2P,M07,con equivalente,,,crates/render/src/camara.rs:8 (-),crates/render/src/camara.rs
+src/level/display.c:83,src/level,src/level/display.c,83,97,15,DrawFrame,func,L+2P,M07,por confirmar (tema),,,,crates/render/src/camara.rs
+src/level/particles.c:15,src/level,src/level/particles.c,15,17,3,Flash_Trigger,func,L+2P,M07,con equivalente,,,crates/sim/src/armas.rs:193 (-); crates/sim/src/enemigo.rs:430 (-),crates/app/src/efectos.rs; crates/app/src/estallidos.rs; crates/app/src/personajes.rs
+src/level/particles.c:22,src/level,src/level/particles.c,22,29,8,Flash_Init,func,L+2P,M07,con equivalente,,,crates/app/src/efectos.rs:26 (-),crates/app/src/efectos.rs; crates/app/src/estallidos.rs; crates/app/src/personajes.rs
+src/level/particles.c:32,src/level,src/level/particles.c,32,79,48,Flash_Draw,func,L+2P,M07,con equivalente,,,crates/app/src/efectos.rs:158 (actualizar); crates/app/src/personajes.rs:187 (sync); crates/app/src/personajes.rs:512 (fogonazo) (+1),crates/app/src/efectos.rs; crates/app/src/estallidos.rs; crates/app/src/personajes.rs
+src/level/render.c:14,src/level,src/level/render.c,14,21,8,inl_RenderOwner,inline,L+2P,M07,por confirmar (tema),,,,crates/render/src/escena.rs
+src/level/render.c:24,src/level,src/level/render.c,24,31,8,inl_OwnerRender,inline,L+2P,M07,por confirmar (tema),,,,crates/render/src/escena.rs
+src/level/render.c:56,src/level,src/level/render.c,56,103,48,RenderObj_CalcDepth,func,L+2P,M07,por confirmar (tema),,,,crates/render/src/escena.rs
+src/level/render.c:106,src/level,src/level/render.c,106,111,6,inl_RootModel,inline,L+2P,M07,por confirmar (tema),,,,crates/render/src/escena.rs
+src/level/render.c:114,src/level,src/level/render.c,114,116,3,inl_LoadTri,inline,L+2P,M07,por confirmar (tema),,,,crates/render/src/escena.rs
+src/level/render.c:119,src/level,src/level/render.c,119,127,9,inl_Copy3,inline,L+2P,M07,por confirmar (tema),,,,crates/render/src/escena.rs
+src/level/render.c:130,src/level,src/level/render.c,130,135,6,inl_AddTri,inline,L+2P,M07,por confirmar (tema),,,,crates/render/src/escena.rs
+src/level/render.c:138,src/level,src/level/render.c,138,144,7,inl_InitScratch,inline,L+2P,M07,por confirmar (tema),,,,crates/render/src/escena.rs
+src/level/render.c:147,src/level,src/level/render.c,147,154,8,inl_OwnOtZ,inline,L+2P,M07,por confirmar (tema),,,,crates/render/src/escena.rs
+src/level/render.c:164,src/level,src/level/render.c,164,307,144,RenderObj_DrawTris,func,L+2P,M07,con equivalente,,,crates/render/src/escena.rs:72 (objdef_mesh),crates/render/src/escena.rs
+src/level/render.c:334,src/level,src/level/render.c,334,506,173,RenderObj_DrawSkinMesh,func,L+2P,M07,divergencia declarada,,,crates/render/src/escena.rs:102 (skin_mesh),crates/render/src/escena.rs
+src/level/render.c:509,src/level,src/level/render.c,509,691,183,RenderObj_DrawSkinMeshAlpha,func,L+2P,M07,por confirmar (tema),,,,crates/render/src/escena.rs
+src/level/render.c:694,src/level,src/level/render.c,694,699,6,inl_InitScratchPart,inline,L+2P,M07,por confirmar (tema),,,,crates/render/src/escena.rs
+src/level/render.c:720,src/level,src/level/render.c,720,865,146,RenderObj_DrawPartTris,func,L+2P,M07,por confirmar (tema),,,,crates/render/src/escena.rs
+src/level/render.c:868,src/level,src/level/render.c,868,873,6,inl_MaxS16,inline,L+2P,M07,por confirmar (tema),,,,crates/render/src/escena.rs
+src/level/render.c:876,src/level,src/level/render.c,876,886,11,inl_OtClamp,inline,L+2P,M07,por confirmar (tema),,,,crates/render/src/escena.rs
+src/level/render.c:889,src/level,src/level/render.c,889,894,6,inl_OtMax,inline,L+2P,M07,por confirmar (tema),,,,crates/render/src/escena.rs
+src/level/render.c:897,src/level,src/level/render.c,897,906,10,inl_Or,inline,L+2P,M07,por confirmar (tema),,,,crates/render/src/escena.rs
+src/level/render.c:911,src/level,src/level/render.c,911,1019,109,RenderObj_Draw,func,L+2P,M07,por confirmar (tema),,,,crates/render/src/escena.rs
+src/level/render.c:1023,src/level,src/level/render.c,1023,1104,82,RenderObj_DrawSkinned,func,L+2P,M07,por confirmar (tema),,,,crates/render/src/escena.rs
+src/level/render.c:1108,src/level,src/level/render.c,1108,1160,53,RenderObj_DrawSkinnedTwoPass,func,L+2P,M07,por confirmar (tema),,,,crates/render/src/escena.rs
+src/level/sky.c:31,src/level,src/level/sky.c,31,44,14,Moon_InitPrims,func,L+2P,M07,con equivalente,,,crates/render/src/cielo.rs:158 (moon_mesh),crates/render/src/cielo.rs; crates/app/src/cielo.rs
+src/level/sky.c:48,src/level,src/level/sky.c,48,68,21,Moon_Draw,func,L,M07,por confirmar (tema),,,,crates/render/src/cielo.rs; crates/app/src/cielo.rs
+src/level/sky.c:71,src/level,src/level/sky.c,71,166,96,Sky_DrawStars,func,L,M07,divergencia declarada,,,crates/render/src/cielo.rs:121 (stars_mesh),crates/render/src/cielo.rs; crates/app/src/cielo.rs
+src/level/sky.c:170,src/level,src/level/sky.c,170,204,35,Stars_Init,func,L+2P,M07,divergencia declarada,,,crates/render/src/cielo.rs:103 (stars),crates/render/src/cielo.rs; crates/app/src/cielo.rs
+src/level/sky.c:215,src/level,src/level/sky.c,215,228,14,InitMoon,func,L+2P,M07,con equivalente,,,crates/app/src/cielo.rs:8 (-); crates/render/src/cielo.rs:90 (-),crates/render/src/cielo.rs; crates/app/src/cielo.rs
+src/level/sky.c:231,src/level,src/level/sky.c,231,266,36,Sky_InitGradient,func,L+2P,M07,por confirmar (tema),,,,crates/render/src/cielo.rs; crates/app/src/cielo.rs
+src/level/sky.c:284,src/level,src/level/sky.c,284,415,132,Sky_FillGradient,func,L+2P,M07,con equivalente,,,crates/render/src/cielo.rs:18 (sky_bands),crates/render/src/cielo.rs; crates/app/src/cielo.rs
+src/level/sky.c:420,src/level,src/level/sky.c,420,569,150,Sky_FillGradientAlt,func,L,M07,por confirmar (tema),,,,crates/render/src/cielo.rs; crates/app/src/cielo.rs
+src/level/sky.c:577,src/level,src/level/sky.c,577,600,24,Sky_DrawGradient,func,L,M07,por confirmar (tema),,,,crates/render/src/cielo.rs; crates/app/src/cielo.rs
+src/level/sky.c:604,src/level,src/level/sky.c,604,659,56,Fatal_ShowCode,func,L+2P,M07,por confirmar (tema),,,,crates/render/src/cielo.rs; crates/app/src/cielo.rs
+src/level/tsp.c:33,src/level,src/level/tsp.c,33,85,53,inl_NodeInView,static,L+2P,M07,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level/tsp.c:88,src/level,src/level/tsp.c,88,106,19,inl_CullNode,static,L+2P,M07,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level/tsp.c:109,src/level,src/level/tsp.c,109,125,17,inl_CullNodeMask,static,L+2P,M07,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level/tsp.c:128,src/level,src/level/tsp.c,128,138,11,inl_InitCullView,static,L+2P,M07,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level/tsp.c:153,src/level,src/level/tsp.c,153,200,48,Compartment_CullTree,func,L+2P,M07,con equivalente,,,crates/assets/src/tsp.rs:201 (-),crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level/tsp.c:204,src/level,src/level/tsp.c,204,225,22,Compartment_Draw,func,L+2P,M07,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level/tsp.c:228,src/level,src/level/tsp.c,228,246,19,Decal_InitPrim,func,L+2P,M07,con equivalente,,,crates/app/src/efectos.rs:277 (actualizar),crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level/tsp.c:249,src/level,src/level/tsp.c,249,263,15,inl_TriDepth,static,L+2P,M07,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level/tsp.c:266,src/level,src/level/tsp.c,266,287,22,inl_TriVisible,static,L+2P,M07,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level/tsp.c:290,src/level,src/level/tsp.c,290,351,62,Decals_Draw,func,L+2P,M07,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level/tsp.c:359,src/level,src/level/tsp.c,359,454,96,ObjDef_InitFromTSP,func,L+2P,M07,con equivalente,,,crates/assets/src/tsp.rs:362 (nodes),crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level/tsp.c:462,src/level,src/level/tsp.c,462,466,5,StartCompartmentStream,func,L+2P,M07,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level/tsp.c:474,src/level,src/level/tsp.c,474,484,11,FinishCompartmentLoad,func,L+2P,M07,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level/tsp.c:487,src/level,src/level/tsp.c,487,501,15,Compartment_LoadNow,func,L+2P,M07,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level/tsp.c:512,src/level,src/level/tsp.c,512,520,9,DeleteTSPFile,func,L+2P,M07,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level/tsp.c:524,src/level,src/level/tsp.c,524,532,9,VisNode_Contains,func,L+2P,M07,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level/tsp.c:536,src/level,src/level/tsp.c,536,553,18,VisNode_Find,func,L+2P,M07,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level/tsp.c:557,src/level,src/level/tsp.c,557,561,5,VisTree_FindAt,func,L+2P,M07,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level/tsp.c:565,src/level,src/level/tsp.c,565,575,11,Compartment_VisAtCamera,func,L+2P,M07,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level/tsp.c:580,src/level,src/level/tsp.c,580,596,17,Scene_VisAtCamera,func,L+2P,M07,por confirmar (tema),,,,crates/assets/src/tsp.rs; crates/app/src/efectos.rs
+src/level/view.c:8,src/level,src/level/view.c,8,28,21,Vec_Normalize,func,L+2P,M07,sin equivalente,,,,
+src/level/view.c:31,src/level,src/level/view.c,31,34,4,Plane_Init,func,L+2P,M07,sin equivalente,,,,
+src/level/view.c:37,src/level,src/level/view.c,37,41,5,Plane_Delete,func,L+2P,M07,sin equivalente,,,,
+src/level/view.c:45,src/level,src/level/view.c,45,60,16,Plane_FromPoints,func,L+2P,M07,sin equivalente,,,,
+src/level/view.c:63,src/level,src/level/view.c,63,77,15,View_Init,func,L+2P,M07,sin equivalente,,,,
+src/level/view.c:80,src/level,src/level/view.c,80,97,18,View_Delete,func,L+2P,M07,sin equivalente,,,,
+src/level/view.c:101,src/level,src/level/view.c,101,161,61,View_BuildFrustum,func,L+2P,M07,sin equivalente,,,,
+src/level/view.c:164,src/level,src/level/view.c,164,166,3,Plane_CalcD,func,L+2P,M07,sin equivalente,,,,
+src/main/comp_draw.h:14,src/main,src/main/comp_draw.h,14,316,303,Tri_Subdivide,func,-,M07,por confirmar (tema),,,,crates/assets/src/tsp.rs
+src/main/comp_draw.h:325,src/main,src/main/comp_draw.h,325,680,356,Tri_SubdivideMulti,func,-,M07,por confirmar (tema),,,,crates/assets/src/tsp.rs
+src/main/comp_draw.h:686,src/main,src/main/comp_draw.h,686,742,57,Tri_Emit,func,-,M07,por confirmar (tema),,,,crates/assets/src/tsp.rs
+src/main/comp_draw.h:753,src/main,src/main/comp_draw.h,753,1173,421,Compartment_DrawPolys,func,-,M07,con equivalente,,,crates/assets/src/tsp.rs:11 (-),crates/assets/src/tsp.rs
+src/main/comp_draw.h:1182,src/main,src/main/comp_draw.h,1182,1345,164,CompTri_Project,func,-,M07,por confirmar (tema),,,,crates/assets/src/tsp.rs
+src/main/comp_draw.h:1353,src/main,src/main/comp_draw.h,1353,1732,380,CompTri_Shade,func,-,M07,por confirmar (tema),,,,crates/assets/src/tsp.rs
+src/main/comp_draw.h:1736,src/main,src/main/comp_draw.h,1736,1762,27,Comp_BoxOverlap,func,-,M07,por confirmar (tema),,,,crates/assets/src/tsp.rs
+src/main/game_80010000.c:232,src/main,src/main/game_80010000.c,232,496,265,Compartment_CullTreeAsm,func,-,M07,sin equivalente,,,,
+src/main/skin_asm.h:12,src/main,src/main/skin_asm.h,12,222,211,Skin_TransformBones,func,-,M07,divergencia declarada,,,crates/assets/src/bsd/pose.rs:147 (skin),crates/assets/src/bsd/pose.rs
+src/main/skin_asm.h:226,src/main,src/main/skin_asm.h,226,290,65,Quat_ToMatrix,func,-,M07,divergencia declarada,,,crates/assets/src/bsd/pose.rs:114 (quat_matrix),crates/assets/src/bsd/pose.rs
+src/main/skin_asm.h:297,src/main,src/main/skin_asm.h,297,355,59,Ot_Splice,func,-,M07,por confirmar (tema),,,,crates/assets/src/bsd/pose.rs
+src/main/skin_asm.h:361,src/main,src/main/skin_asm.h,361,402,42,Ot_CheckLoop,func,-,M07,por confirmar (tema),,,,crates/assets/src/bsd/pose.rs

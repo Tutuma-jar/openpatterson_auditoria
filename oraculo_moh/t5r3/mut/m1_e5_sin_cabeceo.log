@@ -1,0 +1,35 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R3_wt\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R3_wt\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R3_wt\tools\oraculo)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R3_wt\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R3_wt\crates\render)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R3_wt\crates\app)
+    Finished `release` profile [optimized] target(s) in 49.80s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 1 test
+test attachment_launch ... Attachment_Launch: 0 llamadas comparadas (0 sin el azar del tono); saltadas {}
+  4_1 llamada 1 (paso 288): frente x: port Some(3615), nativo Some(3614)
+  4_1 llamada 2 (paso 289): frente x: port Some(3618), nativo Some(3617)
+  4_2 llamada 1 (paso 412): frente x: port Some(-3444), nativo Some(-3439); frente z: port Some(2218), nativo Some(2214)
+  4_2 llamada 2 (paso 413): frente x: port Some(-3630), nativo Some(-3624); frente z: port Some(1898), nativo Some(1894)
+  4_2 llamada 3 (paso 560): frente x: port Some(-4094), nativo Some(-4089); frente z: port Some(126), nativo Some(125)
+  4_2 llamada 4 (paso 648): frente x: port Some(-4094), nativo Some(-4089); frente z: port Some(126), nativo Some(125)
+  4_3 llamada 1 (paso 1500): frente x: port Some(-2642), nativo Some(-2638); frente z: port Some(-3130), nativo Some(-3125)
+  4_3 llamada 2 (paso 1502): frente x: port Some(-2613), nativo Some(-2609); frente z: port Some(-3154), nativo Some(-3149)
+  5_3 llamada 1 (paso 309): frente x: port Some(3846), nativo Some(3838); frente z: port Some(1409), nativo Some(1406)
+  7_1 llamada 1 (paso 264): frente z: port Some(2181), nativo Some(2180)
+
+thread 'attachment_launch' (8080) panicked at tools\oraculo\tests\t5_m03.rs:147:9:
+Attachment_Launch: 15 llamadas distintas del nativo; la primera: 4_1 llamada 1 (paso 288): frente x: port Some(3615), nativo Some(3614)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    attachment_launch
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 28 filtered out; finished in 0.03s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

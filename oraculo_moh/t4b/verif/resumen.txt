@@ -1,0 +1,15 @@
+fmt 0
+clippy 0
+wasm 0
+test 0
+t3 0
+t2 0
+t1 0
+todas 0
+oraculo 0
+t4 0
+FIN
+nfmt 0
+nclippy 0
+ntest 0
+FIN2

@@ -1,0 +1,188 @@
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\tools\oraculo)
+    Finished `release` profile [optimized] target(s) in 10.59s
+     Running tests\t5_m03.rs (target\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 1 test
+test enemy_fire has been running for over 60 seconds
+Enemy_Fire: 35183 llamadas comparadas; saltadas {}
+  4_3 llamada 1107 (paso 419): azar: port 3941681413, nativo 1272565082
+  4_3 llamada 1379 (paso 487): azar: port 1312673392, nativo 1071068649
+  5_3 llamada 203 (paso 79): azar: port 1835933489, nativo 3058329110
+  5_3 llamada 251 (paso 95): azar: port 1796486817, nativo 3787882694
+  5_3 llamada 302 (paso 112): azar: port 3339064652, nativo 1557948821
+  5_3 llamada 723 (paso 252): azar: port 3820144281, nativo 3740753246
+  5_3 llamada 738 (paso 257): azar: port 1569117527, nativo 4289955908
+  5_3 llamada 753 (paso 262): azar: port 2366556224, nativo 2983129977
+  5_3 llamada 768 (paso 267): azar: port 3675174610, nativo 2036597667
+  5_3 llamada 783 (paso 272): azar: port 3432646194, nativo 2284064643
+  5_3 llamada 798 (paso 277): azar: port 3758841629, nativo 3376448914
+  5_3 llamada 813 (paso 282): azar: port 361845844, nativo 59420669
+  5_3 llamada 828 (paso 287): azar: port 1612025012, nativo 21229789
+  5_3 llamada 843 (paso 292): azar: port 2187162900, nativo 2632917437
+  5_3 llamada 858 (paso 297): azar: port 1208028532, nativo 3594797725
+  5_3 llamada 873 (paso 302): azar: port 4119797543, nativo 681072084
+  5_3 llamada 888 (paso 307): azar: port 364592391, nativo 1203457588
+  5_3 llamada 903 (paso 312): azar: port 3163278055, nativo 1963062932
+  5_3 llamada 918 (paso 317): azar: port 888719559, nativo 738479860
+  5_3 llamada 933 (paso 322): azar: port 2937489548, nativo 2457533397
+  5_3 llamada 1012 (paso 349): azar: port 1443370903, nativo 2926329220
+  5_3 llamada 1032 (paso 355): azar: port 2975631653, nativo 768465658
+  5_3 llamada 1047 (paso 360): azar: port 2210860402, nativo 436577731
+  5_3 llamada 1062 (paso 365): azar: port 2617328035, nativo 4120562848
+  5_3 llamada 1077 (paso 370): azar: port 1714965891, nativo 3823704832
+  5_3 llamada 1087 (paso 375): azar: port 1339877755, nativo 542446488
+  5_3 llamada 1097 (paso 380): azar: port 3090400174, nativo 3124593999
+  5_3 llamada 1107 (paso 385): azar: port 3158888474, nativo 3901011787
+  5_3 llamada 1117 (paso 390): azar: port 3363713107, nativo 1134955920
+  5_3 llamada 1127 (paso 395): azar: port 582528930, nativo 124933171
+  5_3 llamada 1137 (paso 400): azar: port 2977436762, nativo 3186640523
+  5_3 llamada 1138 (paso 401): azar: port 4005048549, nativo 3111176122
+  5_3 llamada 1147 (paso 405): azar: port 1740406361, nativo 3952548382
+  5_3 llamada 1157 (paso 410): azar: port 404455680, nativo 1795431737
+  5_3 llamada 1167 (paso 415): azar: port 3114770666, nativo 4267900891
+  5_3 llamada 1177 (paso 420): azar: port 1175767795, nativo 3617760176
+  5_3 llamada 1187 (paso 425): azar: port 3959136450, nativo 3173695187
+  5_3 llamada 1341 (paso 502): azar: port 4502893, nativo 198616482
+  5_3 llamada 1351 (paso 507): azar: port 2502547940, nativo 2911727181
+  5_3 llamada 1382 (paso 523): azar: port 3100944883, nativo 2739312304
+  5_3 llamada 1399 (paso 531): azar: port 341402731, nativo 3161099208
+  5_3 llamada 1409 (paso 536): azar: port 73818394, nativo 3309925451
+  5_3 llamada 1419 (paso 541): azar: port 3103080584, nativo 3947239969
+  5_3 llamada 1429 (paso 546): azar: port 825991912, nativo 158809345
+  5_3 llamada 1439 (paso 551): azar: port 430093640, nativo 4214444001
+  5_3 llamada 1449 (paso 556): azar: port 854594507, nativo 2957146024
+  5_3 llamada 1459 (paso 561): azar: port 1005625850, nativo 2552976299
+  5_3 llamada 1464 (paso 564): azar: port 1447297931, nativo 2089553000
+  5_3 llamada 1469 (paso 566): azar: port 2649574759, nativo 2420737812
+  5_3 llamada 1479 (paso 571): azar: port 2724261021, nativo 2311767314
+  7_1 llamada 1190 (paso 609): azar: port 291411047, nativo 623297044
+  7_1 llamada 1205 (paso 614): azar: port 1884543852, nativo 2182579509
+  7_1 llamada 1220 (paso 619): azar: port 34191688, nativo 1783104481
+  7_1 llamada 1235 (paso 624): azar: port 2513560560, nativo 4184956265
+  7_1 llamada 1265 (paso 634): azar: port 3457952289, nativo 1297755718
+  7_1 llamada 1280 (paso 639): azar: port 170123293, nativo 4076696210
+  7_1 llamada 1298 (paso 645): azar: port 1207780615, nativo 4232623668
+  7_1 llamada 1313 (paso 650): azar: port 457867207, nativo 2895198708
+  7_1 llamada 1328 (paso 655): azar: port 2075893419, nativo 4236040456
+  7_1 llamada 1346 (paso 661): azar: port 1328189159, nativo 3662899860
+  7_1 llamada 1361 (paso 666): azar: port 3691483975, nativo 3993208692
+  7_1 llamada 1376 (paso 671): azar: port 420215339, nativo 3096759944
+  7_1 llamada 1391 (paso 676): azar: port 931254364, nativo 3001675621
+  7_1 llamada 1406 (paso 681): azar: port 596695636, nativo 2016067069
+  7_1 llamada 1430 (paso 689): azar: port 2947387208, nativo 3359515105
+  7_1 llamada 1478 (paso 705): azar: port 3861372867, nativo 3103383616
+  7_1 llamada 1493 (paso 710): azar: port 725858680, nativo 4180195409
+  9_2 llamada 69 (paso 50): azar: port 2985864803, nativo 2409011808
+  9_2 llamada 84 (paso 55): azar: port 1005798542, nativo 3108742319
+  9_2 llamada 99 (paso 60): azar: port 3553385367, nativo 2679452036
+  9_2 llamada 114 (paso 65): azar: port 2921178912, nativo 2387351769
+  9_2 llamada 121 (paso 67): azar: port 697145729, nativo 1356192294
+  9_2 llamada 129 (paso 70): azar: port 1727524364, nativo 2338337621
+  9_2 llamada 144 (paso 75): azar: port 3453706785, nativo 3302295110
+  9_2 llamada 159 (paso 80): azar: port 1192052251, nativo 1608860600
+  9_2 llamada 181 (paso 87): azar: port 877781677, nativo 2025613794
+  9_2 llamada 196 (paso 92): azar: port 2970607865, nativo 1944377406
+  9_2 llamada 198 (paso 93): azar: port 1021612981, nativo 3310500426
+  9_2 llamada 211 (paso 97): azar: port 2553823234, nativo 4143975699
+  9_2 llamada 213 (paso 98): azar: port 481129576, nativo 2143449217
+  9_2 llamada 226 (paso 102): azar: port 89540803, nativo 1505400128
+  9_2 llamada 241 (paso 107): azar: port 3227104160, nativo 3366742873
+  9_2 llamada 256 (paso 112): azar: port 2049409536, nativo 2557381177
+  9_2 llamada 271 (paso 117): azar: port 1681653856, nativo 2682886425
+  9_2 llamada 286 (paso 122): azar: port 4050048330, nativo 3741420731
+  9_2 llamada 465 (paso 182): azar: port 999157037, nativo 2004869730
+  9_2 llamada 480 (paso 187): azar: port 2433860167, nativo 2007730804
+  9_2 llamada 495 (paso 192): azar: port 1386117904, nativo 3042539017
+  9_2 llamada 510 (paso 197): azar: port 3532497610, nativo 2362427
+  9_2 llamada 525 (paso 202): azar: port 2604114521, nativo 872246814
+  9_2 llamada 549 (paso 210): azar: port 529017226, nativo 341699579
+  9_2 llamada 564 (paso 215): azar: port 2778973582, nativo 1187025327
+  9_2 llamada 579 (paso 220): azar: port 3855800812, nativo 2444550581
+  9_2 llamada 594 (paso 225): azar: port 494457635, nativo 2363015200
+  9_2 llamada 609 (paso 230): azar: port 865933928, nativo 2891980417
+  9_2 llamada 657 (paso 246): azar: port 1541139984, nativo 1334668553
+  9_2 llamada 672 (paso 251): azar: port 1800810417, nativo 3391122582
+  9_2 llamada 687 (paso 256): azar: port 3043059489, nativo 208348998
+  9_2 llamada 702 (paso 261): azar: port 1053259255, nativo 1961405540
+  9_2 llamada 717 (paso 266): azar: port 1000023036, nativo 1995262597
+  9_2 llamada 732 (paso 271): azar: port 1963062932, nativo 3043968317
+  9_2 llamada 747 (paso 276): azar: port 2542888544, nativo 1683621657
+  9_2 llamada 762 (paso 281): azar: port 2975631653, nativo 768465658
+  9_2 llamada 777 (paso 286): azar: port 2587438455, nativo 2000473572
+  9_2 llamada 784 (paso 288): azar: port 1657337217, nativo 3978561062
+  9_2 llamada 792 (paso 291): azar: port 3293152, nativo 2887492249
+  9_2 llamada 807 (paso 296): azar: port 633348974, nativo 4071541263
+  9_2 llamada 825 (paso 302): azar: port 1260695941, nativo 1049906138
+  9_2 llamada 829 (paso 303): azar: port 3707496955, nativo 2343520792
+  9_2 llamada 840 (paso 307): azar: port 2311401391, nativo 232181692
+  9_2 llamada 844 (paso 308): azar: port 4253218497, nativo 2990018150
+  9_2 llamada 857 (paso 312): azar: port 424691295, nativo 3373865132
+  9_2 llamada 859 (paso 313): azar: port 1339877755, nativo 542446488
+  9_2 llamada 872 (paso 317): azar: port 2122842323, nativo 2254099472
+  9_2 llamada 874 (paso 318): azar: port 1085001326, nativo 2032179471
+  9_2 llamada 887 (paso 322): azar: port 2967600276, nativo 430297917
+  9_2 llamada 889 (paso 323): azar: port 892096000, nativo 2007066169
+  9_2 llamada 902 (paso 327): azar: port 4019285822, nativo 415592863
+  9_2 llamada 904 (paso 328): azar: port 3002557145, nativo 541680798
+  9_2 llamada 917 (paso 332): azar: port 2433907628, nativo 3113566325
+  9_2 llamada 919 (paso 333): azar: port 1907790916, nativo 4236380461
+  9_2 llamada 932 (paso 337): azar: port 2429791522, nativo 3006088115
+  9_2 llamada 934 (paso 338): azar: port 1594953884, nativo 570149541
+  9_2 llamada 947 (paso 342): azar: port 1577324360, nativo 1578279393
+  9_2 llamada 962 (paso 347): azar: port 4290665022, nativo 1837072543
+  9_2 llamada 963 (paso 348): azar: port 2123336736, nativo 546347481
+  9_2 llamada 973 (paso 351): azar: port 1007093233, nativo 2083726806
+  9_2 llamada 977 (paso 352): azar: port 2155155501, nativo 1284753762
+  9_2 llamada 978 (paso 353): azar: port 2822734377, nativo 292100526
+  9_2 llamada 988 (paso 356): azar: port 170444984, nativo 3067459217
+  9_2 llamada 992 (paso 357): azar: port 2987390672, nativo 1658824393
+  9_2 llamada 1003 (paso 361): azar: port 338278588, nativo 3916767301
+  9_2 llamada 1007 (paso 362): azar: port 1018585940, nativo 2464420605
+  9_2 llamada 1008 (paso 363): azar: port 53594714, nativo 3816211595
+  9_2 llamada 1018 (paso 366): azar: port 3091496601, nativo 387102046
+  9_2 llamada 1022 (paso 367): azar: port 1255197034, nativo 708853339
+  9_2 llamada 1023 (paso 368): azar: port 4116289696, nativo 1869016153
+  9_2 llamada 1033 (paso 371): azar: port 2216862197, nativo 1217776522
+  9_2 llamada 1037 (paso 372): azar: port 1556637809, nativo 160241238
+  9_2 llamada 1038 (paso 373): azar: port 3066535583, nativo 3008179180
+  9_2 llamada 1048 (paso 376): azar: port 2515051934, nativo 3971537023
+  9_2 llamada 1052 (paso 377): azar: port 4206198186, nativo 1728871835
+  9_2 llamada 1067 (paso 382): azar: port 1395404096, nativo 521729145
+  9_2 llamada 1068 (paso 383): azar: port 4271135907, nativo 2725727136
+  9_2 llamada 1082 (paso 387): azar: port 1786046595, nativo 183572992
+  9_2 llamada 1083 (paso 388): azar: port 1240179346, nativo 331932771
+  9_2 llamada 1131 (paso 404): azar: port 4119811094, nativo 3634999703
+  9_2 llamada 1146 (paso 409): azar: port 1642763638, nativo 3115304823
+  9_2 llamada 1167 (paso 416): azar: port 3327335086, nativo 2484572239
+  9_2 llamada 1182 (paso 421): azar: port 2927845935, nativo 892686396
+  9_2 llamada 1197 (paso 426): azar: port 3153118750, nativo 991276799
+  9_2 llamada 1317 (paso 886): azar: port 2914122203, nativo 155864184
+  9_2 llamada 1318 (paso 886): azar: port 525097143, nativo 2870196260
+  arma_fija_9_4 llamada 565 (paso 209): azar: port 3895996165, nativo 2703080282
+  arma_fija_9_4 llamada 585 (paso 214): azar: port 3080534568, nativo 949625665
+  arma_fija_9_4 llamada 605 (paso 219): azar: port 735771229, nativo 2775785426
+  arma_fija_9_4 llamada 625 (paso 224): azar: port 1845608443, nativo 2522834968
+  arma_fija_9_4 llamada 653 (paso 231): azar: port 1625456140, nativo 3424617301
+  arma_fija_9_4 llamada 673 (paso 236): azar: port 2015778797, nativo 90953250
+  arma_fija_9_4 llamada 693 (paso 241): azar: port 734505678, nativo 3814895087
+  arma_fija_9_4 llamada 713 (paso 246): azar: port 3668181570, nativo 2442216019
+  arma_fija_9_4 llamada 733 (paso 251): azar: port 3966807670, nativo 3865472119
+  arma_fija_9_4 llamada 753 (paso 256): azar: port 3229077516, nativo 1773104469
+  arma_fija_9_4 llamada 773 (paso 261): azar: port 3513818645, nativo 375121194
+  arma_fija_9_4 llamada 793 (paso 266): azar: port 95057248, nativo 2174183961
+  arma_fija_9_4 llamada 813 (paso 271): azar: port 1937957362, nativo 1119756355
+  arma_fija_9_4 llamada 833 (paso 276): azar: port 2838425705, nativo 4034038510
+
+thread 'enemy_fire' (28268) panicked at tools\oraculo\tests\t5_m03.rs:120:9:
+Enemy_Fire: 167 llamadas distintas del nativo; la primera: 4_3 llamada 1107 (paso 419): azar: port 3941681413, nativo 1272565082
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test enemy_fire ... FAILED
+
+failures:
+
+failures:
+    enemy_fire
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 26 filtered out; finished in 175.65s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

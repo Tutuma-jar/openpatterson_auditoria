@@ -1,0 +1,239 @@
+# psx_free src/main/main_text2.c:526 firma: v addr:p
+llamada 1 paso=0
+  desde LoadScene
+  arg addr:p=ram:801302A0
+  *addr[0..32]=10 00 00 00 08 00 00 00 2C 00 00 00 10 00 FE 01 10 00 01 00 42 88 CE B9 10 C2 E7 9C 08 A1 29 A5
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g_HeapUsed (ram:80039D78): 52437 -> 0
+  mem g.g_HeapFree: 24234 -> 76671
+  mem ram:800D17F0: 24234 -> 76671
+  mem ram:800D17FC: 894749957 -> 894697520
+  mem ram:80130294: 0 -> 2148341744
+  mem ram:80130298: 2147549184 -> 0
+llamada 2 paso=0
+  desde FreeHandlerRegData
+  arg addr:p=ram:800F05B0
+  *addr[0..32]=00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g_HeapUsed (ram:80039D78): 69533 -> 69492
+  mem g.g_HeapFree: 7138 -> 7179
+  mem ram:800D17F4: 2148341744 -> 2148468128
+  mem ram:800D17FC: 894767053 -> 894640669
+  mem ram:800F05A4: 0 -> 2148341744
+  mem ram:800F05A8: 2148794368 -> 0
+  mem ram:800F05AC: 894321526 -> 894774150
+llamada 3 paso=0
+  desde Mem_FreeLater
+  arg addr:p=ram:800ED620
+  *addr[0..32]=00 00 B0 7A BB 0D D8 D4 3F 2B 08 4B E8 D4 3F 2B 08 4B E8 D4 3F 2B 08 4B E8 D4 3F 2B 08 4B E8 D4
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g_HeapUsed (ram:80039D78): 69492 -> 69200
+  mem g.g_HeapFree: 7179 -> 7471
+  mem ram:800D17F0: 7138 -> 7430
+  mem ram:800D17FC: 894640669 -> 894640377
+  mem ram:800ED614: 0 -> 2148468128
+  mem ram:800ED618: 2149122048 -> 0
+llamada 4 paso=3
+  desde FreeLater_Update
+  arg addr:p=ram:800EC9B0
+  *addr[0..32]=04 00 05 00 A0 CE 0E 80 65 00 00 00 00 82 0A 47 11 02 04 00 01 00 00 00 00 00 00 00 6C CC 16 80
+  gte rot=24630,-6,-134,4,15390,-152,44,82,8193 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g_HeapRover (ram:80039C40): 2148468128 -> 2148341744
+  mem g_HeapUsed (ram:80039D78): 69882 -> 69803
+  mem g.g_HeapFree: 6789 -> 6868
+  mem ram:800D17F4: 2148468128 -> 2148452768
+  mem ram:800D17FC: 894641059 -> 894656419
+  mem ram:800EC9A4: 0 -> 2148468128
+  mem ram:800EC9A8: 2149384192 -> 0
+  mem ram:800EC9AC: 893731664 -> 894647728
+llamada 5 paso=4
+  desde FreeLater_Update
+  arg addr:p=ram:800ECEA0
+  *addr[0..32]=03 00 04 00 E0 93 16 80 65 00 00 00 00 82 0A 47 11 02 04 00 01 00 00 00 00 00 00 00 64 CC 16 80
+  gte rot=24630,-6,-134,4,15390,-152,44,82,8193 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g_HeapRover (ram:80039C40): 2148341744 -> 2148452768
+  mem g_HeapUsed (ram:80039D78): 69803 -> 69724
+  mem g.g_HeapFree: 6868 -> 6947
+  mem ram:800EC9A0: 79 -> 158
+  mem ram:800EC9AC: 894647728 -> 894647649
+  mem ram:800ECE94: 0 -> 2148468128
+  mem ram:800ECE98: 2149318656 -> 0
+llamada 6 paso=16
+  desde FreeLater_Update
+  arg addr:p=ram:800EC530
+  *addr[0..32]=05 00 06 00 E0 93 16 80 32 00 00 00 00 00 0A 00 03 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  gte rot=24630,-6,-134,4,15390,-152,44,82,8193 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g_HeapRover (ram:80039C40): 2148452768 -> 2148341744
+  mem g_HeapUsed (ram:80039D78): 69724 -> 69655
+  mem g.g_HeapFree: 6947 -> 7016
+  mem ram:800D17F4: 2148452768 -> 2148451616
+  mem ram:800D17FC: 894656419 -> 894657571
+  mem ram:800EC524: 0 -> 2148452768
+  mem ram:800EC528: 2149515264 -> 0
+  mem ram:800EC52C: 893600602 -> 894663098
+llamada 7 paso=270
+  desde ?
+  arg addr:p=ram:800EFA80
+  *addr[0..32]=00 00 4A CD 00 00 F4 00 00 00 45 42 00 00 05 CE 00 00 F6 00 00 00 00 42 00 00 00 00 00 00 FF FF
+  gte rot=24610,5,-1005,-2,15390,-81,333,42,8186 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g_HeapRover (ram:80039C40): 2148341744 -> 2148452768
+  mem g_HeapUsed (ram:80039D78): 69655 -> 69639
+  mem g.g_HeapFree: 7016 -> 7032
+  mem ram:800EC9A4: 2148468128 -> 2148465264
+  mem ram:800EC9AC: 894647649 -> 894650513
+  mem ram:800EFA74: 0 -> 2148468128
+  mem ram:800EFA78: 2148990976 -> 0
+  mem ram:800EFA7C: 894124943 -> 894647791
+llamada 8 paso=270
+  desde FileList_Free
+  arg addr:p=ram:800EC980
+  *addr[0..32]=00 00 00 00 E9 0A 00 00 C0 24 31 00 4D 31 5F 31 2E 56 42 3B 31 00 00 00 00 00 00 00 00 00 00 00
+  gte rot=24610,5,-1005,-2,15390,-81,333,42,8186 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g_HeapRover (ram:80039C40): 2148452768 -> 2148451616
+  mem g_HeapUsed (ram:80039D78): 69639 -> 69636
+  mem g.g_HeapFree: 7032 -> 7035
+  mem ram:800EC520: 69 -> 230
+  mem ram:800EC524: 2148452768 -> 2148465264
+  mem ram:800EC52C: 894663098 -> 894650441
+  mem ram:800EC970: 3 -> 161
+  mem ram:800EC974: 0 -> 2148465264
+  mem ram:800EC978: 2149449728 -> 0
+llamada 9 paso=270
+  desde FileList_Free
+  arg addr:p=ram:80142120
+  *addr[0..32]=00 00 00 00 52 18 00 00 34 EF 00 00 31 5F 31 5F 43 39 2E 54 53 50 3B 31 00 BA AB AA 8E 88 EE 88
+  gte rot=24610,5,-1005,-2,15390,-81,333,42,8186 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g_HeapRover (ram:80039C40): 2148451616 -> 2148468128
+  mem g_HeapUsed (ram:80039D78): 69636 -> 69633
+  mem g.g_HeapFree: 7035 -> 7038
+  mem ram:800F05A4: 2148341744 -> 2148802832
+  mem ram:800F05AC: 894774150 -> 894313062
+  mem ram:80142114: 0 -> 2148341744
+  mem ram:80142118: 2148335616 -> 0
+  mem ram:8014211C: 894780316 -> 894774188
+llamada 10 paso=270
+  desde FileList_Free
+  arg addr:p=ram:80142150
+  *addr[0..32]=00 00 00 00 2A 18 00 00 70 3D 01 00 31 5F 31 5F 43 38 2E 54 53 50 3B 31 00 BB AA EA 8E 88 E8 8E
+  gte rot=24610,5,-1005,-2,15390,-81,333,42,8186 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g_HeapRover (ram:80039C40): 2148468128 -> 2148802832
+  mem g_HeapUsed (ram:80039D78): 69633 -> 69630
+  mem g.g_HeapFree: 7038 -> 7041
+  mem ram:80142110: 3 -> 6
+  mem ram:8014211C: 894774188 -> 894774185
+  mem ram:80142144: 0 -> 2148341744
+  mem ram:80142148: 2148270080 -> 0
+llamada 11 paso=270
+  desde FileList_Free
+  arg addr:p=ram:80142180
+  *addr[0..32]=00 00 00 00 02 18 00 00 DA 3B 01 00 31 5F 31 5F 43 37 2E 54 53 50 3B 31 00 AB A6 BA BB EE AE EE
+  gte rot=24610,5,-1005,-2,15390,-81,333,42,8186 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g_HeapUsed (ram:80039D78): 69630 -> 69627
+  mem g.g_HeapFree: 7041 -> 7044
+  mem ram:80142110: 6 -> 9
+  mem ram:8014211C: 894774185 -> 894774182
+  mem ram:80142174: 0 -> 2148341744
+  mem ram:80142178: 2148204544 -> 0
+llamada 12 paso=270
+  desde FileList_Free
+  arg addr:p=ram:801421B0
+  *addr[0..32]=00 00 00 00 DE 17 00 00 8C 1B 01 00 31 5F 31 5F 43 36 2E 54 53 50 3B 31 00 5B A8 A2 ED EA AA EA
+  gte rot=24610,5,-1005,-2,15390,-81,333,42,8186 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g_HeapUsed (ram:80039D78): 69627 -> 69624
+  mem g.g_HeapFree: 7044 -> 7047
+  mem ram:80142110: 9 -> 12
+  mem ram:8014211C: 894774182 -> 894774179
+  mem ram:801421A4: 0 -> 2148341744
+  mem ram:801421A8: 2148139008 -> 0
+llamada 13 paso=270
+  desde FileList_Free
+  arg addr:p=ram:801421E0
+  *addr[0..32]=00 00 00 00 BD 17 00 00 5C 04 01 00 31 5F 31 5F 43 35 2E 54 53 50 3B 31 00 4B BB 22 EA BA 42 BA
+  gte rot=24610,5,-1005,-2,15390,-81,333,42,8186 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g_HeapUsed (ram:80039D78): 69624 -> 69621
+  mem g.g_HeapFree: 7047 -> 7050
+  mem ram:80142110: 12 -> 15
+  mem ram:8014211C: 894774179 -> 894774176
+  mem ram:801421D4: 0 -> 2148341744
+  mem ram:801421D8: 2148073472 -> 0
+llamada 14 paso=270
+  desde FileList_Free
+  arg addr:p=ram:80142210
+  *addr[0..32]=00 00 00 00 9A 17 00 00 6C 11 01 00 31 5F 31 5F 43 34 2E 54 53 50 3B 31 00 55 1A 54 BA 4B AB 4B
+  gte rot=24610,5,-1005,-2,15390,-81,333,42,8186 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g_HeapUsed (ram:80039D78): 69621 -> 69618
+  mem g.g_HeapFree: 7050 -> 7053
+  mem ram:80142110: 15 -> 18
+  mem ram:8014211C: 894774176 -> 894774173
+  mem ram:80142204: 0 -> 2148341744
+  mem ram:80142208: 2148007936 -> 0
+llamada 15 paso=270
+  desde FileList_Free
+  arg addr:p=ram:80142240
+  *addr[0..32]=00 00 00 00 78 17 00 00 62 09 01 00 31 5F 31 5F 43 33 2E 54 53 50 3B 31 00 51 5A 10 AA 55 24 22
+  gte rot=24610,5,-1005,-2,15390,-81,333,42,8186 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g_HeapUsed (ram:80039D78): 69618 -> 69615
+  mem g.g_HeapFree: 7053 -> 7056
+  mem ram:80142110: 18 -> 21
+  mem ram:8014211C: 894774173 -> 894774170
+  mem ram:80142234: 0 -> 2148341744
+  mem ram:80142238: 2147942400 -> 0
+llamada 16 paso=270
+  desde FileList_Free
+  arg addr:p=ram:80142270
+  *addr[0..32]=00 00 00 00 58 17 00 00 62 F8 00 00 31 5F 31 5F 43 32 2E 54 53 50 3B 31 00 51 15 B4 A5 15 11 20
+  gte rot=24610,5,-1005,-2,15390,-81,333,42,8186 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g_HeapUsed (ram:80039D78): 69615 -> 69612
+  mem g.g_HeapFree: 7056 -> 7059
+  mem ram:80142110: 21 -> 24
+  mem ram:8014211C: 894774170 -> 894774167
+  mem ram:80142264: 0 -> 2148341744
+  mem ram:80142268: 2147876864 -> 0
+llamada 17 paso=270
+  desde FileList_Free
+  arg addr:p=ram:801422A0
+  *addr[0..32]=00 00 00 00 34 17 00 00 E0 1F 01 00 31 5F 31 5F 43 31 2E 54 53 50 3B 31 00 10 5B 51 55 55 11 00
+  gte rot=24610,5,-1005,-2,15390,-81,333,42,8186 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g_HeapUsed (ram:80039D78): 69612 -> 69609
+  mem g.g_HeapFree: 7059 -> 7062
+  mem ram:80142110: 24 -> 27
+  mem ram:8014211C: 894774167 -> 894774164
+  mem ram:80142294: 0 -> 2148341744
+  mem ram:80142298: 2147811328 -> 0
+llamada 18 paso=270
+  desde FreeHandlerRegData
+  arg addr:p=ram:800ED390
+  *addr[0..32]=00 00 00 00 00 00 00 00 00 00 00 00 78 E9 0A 80 F4 DC 0A 80 00 00 00 00 00 00 00 00 B0 E4 0A 80
+  gte rot=24610,5,-1005,-2,15390,-81,333,42,8186 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g_HeapRover (ram:80039C40): 2148802832 -> 2148451616
+  mem g_HeapUsed (ram:80039D78): 69609 -> 69568
+  mem g.g_HeapFree: 7062 -> 7103
+  mem ram:800EC520: 230 -> 271
+  mem ram:800EC52C: 894650441 -> 894650400
+  mem ram:800ED384: 0 -> 2148465264
+  mem ram:800ED388: 2149253120 -> 0
+llamada 19 paso=270
+  desde FreeLater_Flush
+  arg addr:p=ram:800EFB80
+  *addr[0..32]=DB FE FC 7F 05 F0 F8 C0 3D 41 E0 3B 1F 3C 7F 43 FE BB 48 43 67 3B 86 CB 4A B3 04 B9 3B 33 5E 31
+  gte rot=24610,5,-1005,-2,15390,-81,333,42,8186 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g_HeapRover (ram:80039C40): 2148451616 -> 2148465264
+  mem g_HeapUsed (ram:80039D78): 69568 -> 69534
+  mem g.g_HeapFree: 7103 -> 7137
+  mem ram:800EFA70: 16 -> 50
+  mem ram:800EFA7C: 894647791 -> 894647757
+  mem ram:800EFB74: 0 -> 2148468128
+  mem ram:800EFB78: 2148925440 -> 0
+llamada 20 paso=270
+  desde FreeLater_Flush
+  arg addr:p=ram:800EFDA0
+  *addr[0..32]=01 00 02 00 A0 C0 0E 80 02 00 00 00 02 00 02 00 13 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  gte rot=24610,5,-1005,-2,15390,-81,333,42,8186 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g_HeapUsed (ram:80039D78): 69534 -> 69405
+  mem g.g_HeapFree: 7137 -> 7266
+  mem ram:800EFA70: 50 -> 220
+  mem ram:800EFA74: 2148468128 -> 2148802832
+  mem ram:800EFA7C: 894647757 -> 894312883
+  mem ram:800EFD90: 129 -> 170
+  mem ram:800EFD94: 0 -> 2148802832
+  mem ram:800EFD98: 2148859904 -> 0

@@ -1,0 +1,39 @@
+
+running 3 tests
+test debris_se_borran ... FAILED
+test debris_empiezan_el_paso_siguiente ... FAILED
+test debris_actualizar ... ok
+
+failures:
+
+---- debris_se_borran stdout ----
+
+thread 'debris_se_borran' (12932) panicked at tools\oraculo\tests\t7_m06.rs:1753:13:
+assertion `left == right` failed: apuntar_1_1 paso 402: restos obj[000C000B]
+  left: 434
+ right: 435
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- debris_empiezan_el_paso_siguiente stdout ----
+
+thread 'debris_empiezan_el_paso_siguiente' (6772) panicked at tools\oraculo\tests\t7_m06.rs:1293:9:
+assertion `left == right` failed: Esquirlas
+  left: GrupoRestos { trozos: [Trozo { pos: [393216, -983040, -262144], vel: [196608, -1114112, -262144], ang: [660, 443, 1795], vida: 27, espera: 0, muerto: false, gris: 42, tri: false, ancho: 11, alto: 8 }, Trozo { pos: [786432, -1245184, 262144], vel: [589824, -1376256, 0], ang: [1438, 1520, 3956], vida: 31, espera: 0, muerto: false, gris: 66, tri: false, ancho: 9, alto: 10 }, Trozo { pos: [524288, 196608, -524288], vel: [327680, 65536, -589824], ang: [1606, 920, 3587], vida: 33, espera: 0, muerto: false, gris: 56, tri: false, ancho: 11, alto: 5 }], escala: 65536, roce: 131072, gravedad: 131072, caida_max: 4915200, giro: [150, 100, 200], textura: Textura { uv: [208, 224], lado: 15, clut: 16318 }, vivo: true }
+ right: GrupoRestos { trozos: [Trozo { pos: [65536, 131072, 131072], vel: [327680, -1245184, -393216], ang: [510, 343, 1595], vida: 28, espera: 0, muerto: false, gris: 42, tri: false, ancho: 11, alto: 8 }, Trozo { pos: [65536, 131072, 196608], vel: [720896, -1507328, 65536], ang: [1288, 1420, 3756], vida: 32, espera: 0, muerto: false, gris: 66, tri: false, ancho: 9, alto: 10 }, Trozo { pos: [65536, 131072, 196608], vel: [458752, -65536, -720896], ang: [1456, 820, 3387], vida: 34, espera: 0, muerto: false, gris: 56, tri: false, ancho: 11, alto: 5 }], escala: 65536, roce: 131072, gravedad: 131072, caida_max: 4915200, giro: [150, 100, 200], textura: Textura { uv: [208, 224], lado: 15, clut: 16318 }, vivo: true }
+
+
+failures:
+    debris_empiezan_el_paso_siguiente
+    debris_se_borran
+
+test result: FAILED. 1 passed; 2 failed; 0 ignored; 0 measured; 23 filtered out; finished in 4.51s
+
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\crates\game)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\crates\app)
+    Finished `release` profile [optimized] target(s) in 22.43s
+     Running tests\t7_m06.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t7w\release\build\oraculo/030c67ae62df3524\out\t7_m06-030c67ae62df3524.exe)
+error: test failed, to rerun pass `-p oraculo --test t7_m06`

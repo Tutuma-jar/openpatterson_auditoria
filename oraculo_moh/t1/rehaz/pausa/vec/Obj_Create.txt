@@ -1,0 +1,1159 @@
+# Obj_Create src/level/objects.c:754 firma: p.Obj createFlags:s32 ctlSize:s32 model:s32 renderFlags:s32 numParts:s32 numTriggers:s32 numPlanes:s32 objDef:p.ObjDef
+llamada 1 paso=0
+  desde Scene_Create
+  arg createFlags:s32=0
+  arg ctlSize:s32=28
+  arg model:s32=-1
+  arg renderFlags:s32=0
+  arg numParts:s32=0
+  arg numTriggers:s32=0
+  arg numPlanes:s32=0
+  arg objDef:p.ObjDef=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:801693E0
+  mem g_HeapSerial (ram:80039D70): 196608 -> 262144
+  mem g_HeapUsed (ram:80039D78): 37761 -> 37825
+  mem g.g_HeapFree: 38910 -> 38846
+  mem g_ObjectGenCounter (ram:8009D670): 0 -> 1
+  mem g_ObjectTableCount (ram:8009D674): 0 -> 1
+  mem g.g_ObjectTable[0]: 0 -> ram:801693E0
+  mem g_ObjectGen (ram:8009DA78): 0 -> 1
+  mem ram:800D17F0: 38910 -> 38846
+  mem ram:800D17FC: 894735281 -> 894735345
+  mem ram:801693D0: 1108417185 -> 64
+  mem ram:801693D4: 286331153 -> 0
+  mem ram:801693D8: 339808529 -> 2147680256
+  mem ram:801693DC: 4294965162 -> 895435615
+  mem ram:801693E0: 318767103 -> 65536
+  mem ram:801693E4: 2752582721 -> 0
+  mem ram:801693E8: 286331204 -> 0
+  mem ram:801693EC: 2870022417 -> 0
+  mem ram:801693F0: 840020545 -> 0
+  mem ram:801693F4: 286331153 -> 0
+  mem ram:801693F8: 336662852 -> 0
+  mem ram:801693FC: 4294964625 -> 0
+  mem ram:80169400: 3187671039 -> 0
+  mem ram:80169404: 1245778193 -> 0
+  mem ram:80169408: 289477697 -> 0
+  mem ram:8016940C: 588321041 -> 0
+  mem ram:80169410: 840114961 -> 0
+  mem ram:80169414: 286331153 -> 0
+  mem ram:80169418: 1091843140 -> 0
+  mem ram:8016941C: 4294967050 -> 0
+  mem ram:80169420: 4026531839 -> 0
+  mem ram:80169424: 1151603019 -> 0
+  mem ram:80169428: 286474564 -> 0
+  mem ram:8016942C: 588321041 -> 0
+  mem ram:80169430: 3124932881 -> 0
+  mem ram:80169434: 286331153 -> 0
+  mem ram:80169438: 2973844497 -> 0
+  mem ram:8016943C: 4294967294 -> 0
+  mem ram:80169440: 4294967295 -> 0
+  mem ram:80169444: 1145193637 -> 0
+  mem ram:80169448: 286565187 -> 0
+  mem ram:8016944C: 2484146449 -> 0
+  mem ram:80169450: 2854883604 -> 0
+  mem ram:80169454: 1091637521 -> 0
+  mem ram:80169458: 1531199764 -> 0
+  mem ram:8016945C: 4294967295 -> 0
+  mem ram:80169460: 4294967295 -> 0
+  mem ram:80169464: 2219059951 -> 0
+  mem ram:80169468: 286374202 -> 0
+  mem ram:8016946C: 2484146449 -> 0
+  mem ram:80169470: 2837713172 -> 0
+  mem ram:80169474: 1141969169 -> 0
+  mem ram:80169478: 4272165140 -> 0
+  mem ram:8016947C: 4294967295 -> 0
+  mem ram:80169480: 4294967295 -> 0
+  mem ram:80169484: 3024395519 -> 0
+  mem ram:80169488: 289507626 -> 0
+  mem ram:8016948C: 2484146449 -> 0
+  mem ram:80169490: 691081492 -> 0
+  mem ram:80169494: 1145311505 -> 0
+  mem ram:80169498: 4292481300 -> 0
+  mem ram:8016949C: 4294967295 -> 0
+  mem ram:801694A0: 4294967295 -> 0
+  mem ram:801694A4: 2218262527 -> 0
+  mem ram:801694A8: 1094955643 -> 0
+  mem ram:801694AC: 554778948 -> 0
+  mem ram:801694B0: 1141969171 -> 0
+  mem ram:801694B4: 1149453329 -> 0
+  mem ram:801694B8: 4294939411 -> 0
+  mem ram:801694BC: 4294967295 -> 0
+  mem ram:801694C0: 4294967295 -> 0
+  mem ram:801694C4: 3127902207 -> 0
+  mem ram:801694C8: 1091808184 -> 0
+  mem ram:801694CC: 289621043 -> 0
+  mem ram:801694D0: 1091637521 -> 0
+  mem ram:801694D4: 322180113 -> 6553600
+  mem ram:801694D8: 4294964899 -> 0
+  mem ram:801694DC: 4294967295 -> 0
+  mem ram:801694E0: 4294967295 -> 0
+  mem ram:801694E4: 3238002687 -> 0
+  mem ram:801694E8: 1145342859 -> 0
+  mem ram:801694EC: 286475332 -> 0
+  mem ram:801694F0: 286331153 -> 0
+  mem ram:801694F4: 859902993 -> 0
+  mem ram:801694F8: 4294967047 -> 0
+  mem ram:80169500: 4294967295 -> 0
+  mem ram:80169504: 4294967295 -> 0
+  mem ram:80169508: 876905165 -> 0
+  mem ram:8016950C: 286340163 -> 0
+  mem ram:80169510: 286331153 -> 0
+  mem ram:80169514: 3644080401 -> 0
+  mem ram:80169518: 4294967295 -> 0
+  mem ram:8016951C: 4294967295 -> 0
+  mem ram:80169520: 4294967295 -> 0
+  mem ram:80169524: 4294967295 -> 0
+  mem ram:80169528: 884654335 -> 0
+  mem ram:8016952C: 286344259 -> 0
+  mem ram:80169530: 286331153 -> 0
+  mem ram:80169534: 4292322321 -> 0
+  mem ram:80169538: 4294967295 -> 0
+  mem ram:8016953C: 4294967295 -> 0
+  mem ram:80169540: 4294967295 -> 0
+  mem ram:80169544: 4294967295 -> 0
+  mem ram:80169548: 3119513599 -> 0
+  mem ram:8016954C: 286344259 -> 0
+  mem ram:80169550: 873534481 -> 0
+  mem ram:80169554: 4294964779 -> 0
+  mem ram:80169558: 4294967295 -> 0
+  mem ram:8016955C: 4294967295 -> 0
+  mem ram:80169560: 16 -> 0
+  mem ram:80169564: 8 -> 0
+  mem ram:80169568: 44 -> 0
+  mem ram:8016956C: 16450544 -> 0
+  mem ram:80169570: 65552 -> 4294967295
+  mem ram:80169574: 2216886271 -> 0
+  mem ram:80169578: 2775620911 -> 0
+  mem ram:8016957C: 2498403629 -> 0
+  mem ram:80169580: 3398930633 -> 0
+  mem ram:80169584: 2567680499 -> 0
+  mem ram:80169588: 3054812758 -> 0
+  mem ram:8016958C: 2849146980 -> 0
+  mem ram:80169590: 36007 -> 0
+  mem ram:80169594: 524 -> 0
+  mem ram:80169598: 1008 -> 0
+  mem ram:8016959C: 2097160 -> 0
+  mem ram:801695A0: 4294967295 -> 0
+  mem ram:801695A4: 4294967295 -> 0
+  mem ram:801695A8: 4294967295 -> 0
+  mem ram:801695AC: 4294967295 -> 0
+  mem ram:801695B0: 4294967295 -> 0
+  mem ram:801695B4: 4294967295 -> 0
+  mem ram:801695B8: 4294967295 -> 0
+  mem ram:801695BC: 4294967295 -> 0
+  mem ram:801695C0: 4294967295 -> 0
+  mem ram:801695C4: 4294967295 -> 0
+  mem ram:801695C8: 4294967295 -> 0
+  mem ram:801695CC: 4294967295 -> 0
+  mem ram:801695D0: 4294967295 -> 0
+  mem ram:801695D4: 4294967295 -> 0
+  mem ram:801695D8: 4294967295 -> 0
+  mem ram:801695DC: 4294967295 -> 0
+  mem ram:801695E0: 4294967295 -> 0
+  mem ram:801695E4: 4294967295 -> 0
+  mem ram:801695E8: 4294967295 -> 0
+  mem ram:801695EC: 4294967295 -> 0
+  mem ram:801695F0: 4294967295 -> 0
+  mem ram:801695F4: 3239182335 -> 0
+  mem ram:801695F8: 4294906316 -> 0
+  mem ram:801695FC: 4294967295 -> 0
+  mem ram:80169600: 4294967295 -> 0
+  mem ram:80169604: 2532057087 -> 65536
+  mem ram:80169608: 4056835140 -> 0
+  mem ram:8016960C: 4294967295 -> 0
+  mem ram:80169610: 4294967295 -> 0
+  mem ram:80169614: 3544633343 -> 0
+  mem ram:80169618: 476657851 -> 0
+  mem ram:8016961C: 4294967295 -> 0
+  mem ram:80169620: 4294967295 -> 0
+  mem ram:80169624: 3174690815 -> 0
+  mem ram:80169628: 3868428970 -> 0
+  mem ram:8016962C: 4294967057 -> 0
+  mem ram:80169630: 4294967295 -> 0
+  mem ram:80169634: 3100876031 -> 0
+  mem ram:80169638: 1128106666 -> 0
+  mem ram:8016963C: 4294909157 -> 0
+  mem ram:80169640: 3489660927 -> 0
+  mem ram:80169644: 3149452524 -> 0
+  mem ram:80169648: 3149433787 -> 0
+  mem ram:8016964C: 4294961469 -> 0
+  mem ram:80169650: 1847590911 -> 65536
+  mem ram:80169654: 2863316281 -> 65536
+  mem ram:80169658: 2004532155 -> 65536
+  mem ram:8016965C: 4294022074 -> 0
+  mem ram:80169660: 2531393535 -> 0
+  mem ram:80169664: 2004331475 -> 1
+  mem ram:80169668: 2004531386 -> 1
+  mem ram:8016966C: 4294850727 -> 1
+  mem ram:80169670: 2532114431 -> 1
+  mem ram:80169674: 2004319187 -> 1
+  mem ram:80169678: 2058935738 -> 0
+  mem ram:8016967C: 4279580842 -> 0
+  mem ram:80169680: 2532114431 -> 4210752
+  mem ram:80169684: 2004331475 -> 8388736
+  mem ram:80169688: 3145940410 -> 128
+  mem ram:8016968C: 4279582139 -> 268439552
+  mem ram:80169690: 2514558975 -> 4096
+  mem ram:80169694: 2007676980 -> 0
+  mem ram:80169698: 2368986023 -> 0
+  mem ram:8016969C: 4291118040 -> 0
+  mem ram:801696A0: 1240211455 -> 0
+  mem ram:801696A4: 2007731508 -> 0
+  mem ram:801696A8: 3543391143 -> 0
+  mem ram:801696AC: 4279669720 -> 0
+  mem ram:801696B0: 878625279 -> 0
+  mem ram:801696B4: 2007743965 -> 0
+  mem ram:801696B8: 2368965239 -> 0
+  mem ram:801696BC: 4280194008 -> 0
+  mem ram:801696C0: 2370235423 -> 0
+  mem ram:801696C4: 2863315896 -> 0
+  mem ram:801696C8: 3174292394 -> 4294901860
+  mem ram:801696CC: 4280177368 -> 0
+  mem ram:801696D0: 2370170063 -> 0
+  mem ram:801696D4: 2864416955 -> 0
+  mem ram:801696D8: 3711122827 -> 0
+  mem ram:801696DC: 4280181821 -> 0
+  mem ram:801696E0: 3544575519 -> 0
+  mem ram:801696E4: 3722264029 -> 0
+  mem ram:801696E8: 580461117 -> 0
+  mem ram:801696EC: 4294763924 -> 0
+  mem ram:801696F0: 1163837727 -> 0
+  mem ram:801696F4: 1110022468 -> 0
+  mem ram:801696F8: 1726934629 -> 0
+  mem ram:801696FC: 4294045422 -> 0
+  mem ram:80169700: 4006351359 -> 0
+  mem ram:80169704: 3865470566 -> 0
+  mem ram:80169708: 3435973836 -> 0
+  mem ram:8016970C: 4294906305 -> 0
+  mem ram:80169710: 301989887 -> 0
+  mem ram:80169714: 483183633 -> 0
+  mem ram:80169718: 286331153 -> 0
+  mem ram:8016971C: 4294967295 -> 0
+  mem ram:80169720: 4294967295 -> 0
+  mem ram:80169724: 4044488703 -> 0
+  mem ram:80169728: 4294967295 -> 0
+  mem ram:8016972C: 4294967295 -> 0
+  mem ram:80169730: 4294967295 -> 0
+  mem ram:80169734: 4294967295 -> 0
+  mem ram:80169738: 4294967295 -> 0
+  mem ram:8016973C: 4294967295 -> 0
+  mem ram:80169740: 4294967295 -> 0
+  mem ram:80169744: 4294967295 -> 0
+  mem ram:80169748: 4294967295 -> 0
+  mem ram:8016974C: 4294967295 -> 0
+  mem ram:80169750: 4294967295 -> 0
+  mem ram:80169754: 4294967295 -> 0
+  mem ram:80169758: 4294967295 -> 0
+  mem ram:8016975C: 4294967295 -> 0
+  mem ram:80169760: 4294967295 -> 0
+  mem ram:80169764: 4294967295 -> 0
+  mem ram:80169768: 4294967295 -> 2148964268
+  mem ram:8016976C: 4294967295 -> 0
+  mem ram:80169770: 4294967295 -> 65535
+  mem ram:80169774: 4294967295 -> 0
+  mem ram:80169778: 4294967295 -> 65535
+  mem ram:8016977C: 4294967295 -> 0
+  mem ram:80169780: 4294967295 -> 0
+  mem ram:80169784: 4294967295 -> 0
+  mem ram:80169788: 4294967295 -> 0
+  mem ram:8016978C: 4294967295 -> 0
+  mem ram:80169790: 4294967295 -> 0
+  mem ram:80169794: 4294967295 -> 0
+  mem ram:80169798: 4294967295 -> 0
+  mem ram:8016979C: 4294967295 -> 0
+  mem ram:801697A0: 16 -> 0
+  mem ram:801697A4: 8 -> 0
+  mem ram:801697A8: 44 -> 4294901860
+  mem ram:801697AC: 16253936 -> 0
+  mem ram:801697B0: 65552 -> 0
+  mem ram:801697B4: 1740599263 -> 0
+  mem ram:801697B8: 647913343 -> 0
+  mem ram:801697BC: 509430559 -> 0
+  mem ram:801697C0: 163253756 -> 0
+  mem ram:801697C4: 20383065 -> 0
+  mem ram:801697C8: 13828340 -> 0
+  mem ram:801697CC: 131214 -> 0
+llamada 2 paso=0
+  desde Camera_Create
+  arg createFlags:s32=1
+  arg ctlSize:s32=288
+  arg model:s32=-874239613
+  arg renderFlags:s32=343
+  arg numParts:s32=0
+  arg numTriggers:s32=5
+  arg numPlanes:s32=0
+  arg objDef:p.ObjDef=ram:80169E88
+  *objDef.id=-874239613
+  *objDef.vertFile=0
+  *objDef.anim=ram:801EE1F0
+  *objDef.animFile=ram:801E3458
+  *objDef.tsp=0
+  *objDef.tspNodes=0
+  *objDef.tspColors=0
+  *objDef.geomTaken=0
+  *objDef.unused20=0
+  *objDef.unused24=0
+  *objDef.unused28=0
+  *objDef.tris=0
+  *objDef.trisColored=0
+  *objDef.trisFirst=0
+  *objDef.skinMesh=ram:801D3C88
+  *objDef.extent.vx=0
+  *objDef.extent.vy=0
+  *objDef.extent.vz=0
+  *objDef.extent.pad=0
+  *objDef.skinVerts=ram:801E0EC0
+  *objDef.verts=0
+  *objDef.numVerts=0
+  *objDef.numNormals=0
+  *objDef.normals=0
+  *objDef.firstAnim=0
+  *objDef.numVertAnims=0
+  *objDef.vertAnims=0
+  *objDef.bones=ram:801D351C
+  *objDef.height=12320768
+  *objDef.scale.x=65536
+  *objDef.scale.y=65536
+  *objDef.scale.z=65536
+  *objDef.numTriggers=5
+  *objDef.triggers=ram:801E37E0
+  *objDef.anims=ram:801E3460
+  *objDef.numAnims=12
+  *objDef.numParts=1
+  *objDef.parts=ram:801E3798
+  *objDef.colors=ram:801E3458
+  *objDef.soundBank=3
+  *objDef.padCA[0]=0
+  *objDef.padCA[1]=0
+  *objDef.unusedCC.vx=0
+  *objDef.unusedCC.vy=0
+  *objDef.unusedCC.vz=0
+  *objDef.unusedCC.pad=0
+  *objDef.throwJoint=13
+  *objDef.throwJoint2=13
+  *objDef.parentId=-1202499926
+  *objDef.altModels[0]=-1
+  *objDef.altModels[1]=-1
+  *objDef.altModels[2]=-1
+  *objDef.altModels[3]=-1
+  *objDef.type=2
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:800EFDA0
+  despues *objDef.geomTaken=1
+  mem D_80000000+0x4 (ram:80000004): 0 -> 1
+  mem D_80000000+0x8 (ram:80000008): 0 -> 7
+  mem D_80000000+0xC (ram:8000000C): 0 -> 7
+  mem D_80000000+0x10 (ram:80000010): 0 -> 65536
+  mem D_80000000+0x14 (ram:80000014): 0 -> 65536
+  mem D_80000000+0x18 (ram:80000018): 0 -> 2148467340
+  mem D_80000000+0x1C (ram:8000001C): 0 -> 1376277
+  mem D_80000000+0x30 (ram:80000030): 0 -> 100
+  mem D_80000000+0x34 (ram:80000034): 0 -> 100
+  mem D_80000000+0x38 (ram:80000038): 0 -> 10000
+  mem D_80000000+0x44 (ram:80000044): 0 -> 65516
+  mem g_HeapPeak (ram:80039D58): 68772 -> 68935
+  mem g_HeapSerial (ram:80039D70): 1376256 -> 1507328
+  mem g_HeapUsed (ram:80039D78): 68772 -> 68935
+  mem g_HeapMinFree (ram:80039D80): 7899 -> 7736
+  mem g.g_HeapFree: 7899 -> 7736
+  mem g_ObjectGenCounter (ram:8009D670): 1 -> 2
+  mem g_ObjectTableCount (ram:8009D674): 1 -> 2
+  mem g.g_ObjectTable[1]: 0 -> ram:800EFDA0
+  mem g_ObjectGen+0x4 (ram:8009DA7C): 0 -> 2
+  mem ram:800D17F0: 7899 -> 7736
+  mem ram:800D17FC: 894766292 -> 894766455
+  mem ram:800EFB70: 0 -> 34
+  mem ram:800EFB78: 0 -> 2148925440
+  mem ram:800EFB7C: 0 -> 894190461
+  mem ram:800EFB80: 0 -> 2147286747
+  mem ram:800EFB84: 0 -> 3237539845
+  mem ram:800EFB88: 0 -> 1004552509
+  mem ram:800EFB8C: 0 -> 1132411935
+  mem ram:800EFB90: 0 -> 1128840190
+  mem ram:800EFB94: 0 -> 3414571879
+  mem ram:800EFB98: 0 -> 3104093002
+  mem ram:800EFB9C: 0 -> 828257083
+  mem ram:800EFBA0: 0 -> 3151184504
+  mem ram:800EFBA4: 0 -> 851722079
+  mem ram:800EFBA8: 0 -> 812043018
+  mem ram:800EFBAC: 0 -> 3139580133
+  mem ram:800EFBB0: 0 -> 1095614728
+  mem ram:800EFBB4: 0 -> 3218815968
+  mem ram:800EFBB8: 0 -> 1005666350
+  mem ram:800EFBBC: 0 -> 1076805595
+  mem ram:800EFBC0: 0 -> 3296869361
+  mem ram:800EFBC4: 0 -> 1279149219
+  mem ram:800EFBC8: 0 -> 1166329216
+  mem ram:800EFBCC: 0 -> 3378465870
+  mem ram:800EFBD0: 0 -> 1278298353
+  mem ram:800EFBD4: 0 -> 1505430062
+  mem ram:800EFBD8: 0 -> 1039467935
+  mem ram:800EFBDC: 0 -> 887307874
+  mem ram:800EFBE0: 0 -> 1652428170
+  mem ram:800EFBE4: 0 -> 3973726492
+  mem ram:800EFBE8: 0 -> 2164587506
+  mem ram:800EFBEC: 0 -> 4058425058
+  mem ram:800EFBF0: 0 -> 3950227256
+  mem ram:800EFBF4: 0 -> 2616129364
+  mem ram:800EFBF8: 0 -> 834586647
+  mem ram:800EFBFC: 0 -> 3299889840
+  mem ram:800EFC00: 0 -> 604132107
+  mem ram:800EFC04: 0 -> 2147286747
+  mem ram:800EFC08: 0 -> 3237539845
+  mem ram:800EFC0C: 0 -> 1004552509
+  mem ram:800EFC10: 0 -> 1177368902
+  mem ram:800EFC14: 0 -> 1105050670
+  mem ram:800EFC18: 0 -> 3416145189
+  mem ram:800EFC1C: 0 -> 3104093002
+  mem ram:800EFC20: 0 -> 785920827
+  mem ram:800EFC24: 0 -> 3154330774
+  mem ram:800EFC28: 0 -> 884096523
+  mem ram:800EFC2C: 0 -> 812043049
+  mem ram:800EFC30: 0 -> 2147286747
+  mem ram:800EFC34: 0 -> 3237539845
+  mem ram:800EFC38: 0 -> 1004552509
+  mem ram:800EFC3C: 0 -> 1132411935
+  mem ram:800EFC40: 0 -> 1128840190
+  mem ram:800EFC44: 0 -> 3414571879
+  mem ram:800EFC48: 0 -> 3104093002
+  mem ram:800EFC4C: 0 -> 828257083
+  mem ram:800EFC50: 0 -> 3151184504
+  mem ram:800EFC54: 0 -> 851722079
+  mem ram:800EFC58: 0 -> 812043018
+  mem ram:800EFC5C: 0 -> 3139580133
+  mem ram:800EFC60: 0 -> 1095614728
+  mem ram:800EFC64: 0 -> 3218815968
+  mem ram:800EFC68: 0 -> 1005666350
+  mem ram:800EFC6C: 0 -> 1076805595
+  mem ram:800EFC70: 0 -> 3296869361
+  mem ram:800EFC74: 0 -> 1279149219
+  mem ram:800EFC78: 0 -> 1166329216
+  mem ram:800EFC7C: 0 -> 3378465870
+  mem ram:800EFC80: 0 -> 1278298353
+  mem ram:800EFC84: 0 -> 1505430062
+  mem ram:800EFC88: 0 -> 1039467935
+  mem ram:800EFC8C: 0 -> 887307874
+  mem ram:800EFC90: 0 -> 1652428170
+  mem ram:800EFC94: 0 -> 3973726492
+  mem ram:800EFC98: 0 -> 2164587506
+  mem ram:800EFC9C: 0 -> 4058425058
+  mem ram:800EFCA0: 0 -> 3950227256
+  mem ram:800EFCA4: 0 -> 2616129364
+  mem ram:800EFCA8: 0 -> 834586647
+  mem ram:800EFCAC: 0 -> 3299889840
+  mem ram:800EFCB0: 0 -> 604132107
+  mem ram:800EFCB4: 0 -> 2147286747
+  mem ram:800EFCB8: 0 -> 3237539845
+  mem ram:800EFCBC: 0 -> 1004552509
+  mem ram:800EFCC0: 0 -> 1177368902
+  mem ram:800EFCC4: 0 -> 1105050670
+  mem ram:800EFCC8: 0 -> 3416145189
+  mem ram:800EFCCC: 0 -> 3104093002
+  mem ram:800EFCD0: 0 -> 785920827
+  mem ram:800EFCD4: 0 -> 3154330774
+  mem ram:800EFCD8: 0 -> 884096523
+  mem ram:800EFCDC: 0 -> 812043049
+  mem ram:800EFD90: 0 -> 129
+  mem ram:800EFD98: 0 -> 2148859904
+  mem ram:800EFD9C: 0 -> 894255902
+  mem ram:800EFDA0: 0 -> 131073
+  mem ram:800EFDD4: 0 -> 65536
+  mem ram:800EFE94: 0 -> 6553600
+  mem ram:800EFEA0: 0 -> 2148467340
+  mem ram:800EFEBC: 0 -> 4294967295
+  mem ram:800EFEC4: 0 -> 2148467516
+  mem ram:800EFF30: 0 -> 4294967295
+  mem ram:800EFF38: 0 -> 2148467816
+  mem ram:800EFF8C: 0 -> 5
+  mem ram:800EFFC4: 0 -> 65536
+  mem ram:800F0010: 0 -> 65536
+  mem ram:800F0014: 0 -> 65536
+  mem ram:800F0018: 0 -> 65536
+  mem ram:800F0024: 0 -> 1
+  mem ram:800F0028: 0 -> 1
+  mem ram:800F002C: 0 -> 1
+  mem ram:800F0030: 0 -> 1
+  mem ram:800F0034: 0 -> 1
+  mem ram:800F0040: 0 -> 4210752
+  mem ram:800F0044: 0 -> 8388736
+  mem ram:800F0048: 0 -> 128
+  mem ram:800F004C: 0 -> 268439552
+  mem ram:800F0050: 0 -> 4096
+  mem ram:800F0074: 0 -> 12320768
+  mem ram:800F0088: 0 -> 4294901860
+  mem ram:800F0128: 0 -> 2148467052
+  mem ram:800F0130: 0 -> 65535
+  mem ram:800F0138: 0 -> 65535
+  mem ram:800F0168: 0 -> 4294901860
+  mem ram:800F028C: 0 -> 2148465536
+  mem ram:800F0290: 0 -> 351
+  mem ram:800F0294: 0 -> 2148966024
+  mem ram:800F02C0: 0 -> 4294967295
+  mem ram:800F02C4: 0 -> 4294967295
+  mem ram:800F02D4: 0 -> 2149463128
+  mem ram:800F02E8: 0 -> 65535
+  mem ram:800F02EC: 0 -> 4294901760
+  mem ram:800F02F8: 0 -> 128
+  mem ram:800F02FC: 0 -> 1442127
+  mem ram:800F0300: 0 -> 2149507568
+  mem ram:800F0304: 0 -> 2149507572
+  mem ram:800F0308: 0 -> 2149399688
+  mem ram:800F030C: 0 -> 2149453504
+  mem ram:800F0310: 0 -> 2149397788
+  mem ram:800F0318: 0 -> 2148465712
+  mem ram:800F031C: 0 -> 2148465536
+  mem ram:800F0320: 0 -> 2148465888
+  mem ram:800F0324: 0 -> 4284874747
+  mem ram:800F0328: 0 -> 65533
+  mem ram:800F032C: 0 -> 4284874747
+  mem ram:800F0330: 0 -> 65533
+  mem ram:80169EA4: 0 -> 1
+llamada 3 paso=0
+  desde Player_Create
+  arg createFlags:s32=3
+  arg ctlSize:s32=784
+  arg model:s32=1326598003
+  arg renderFlags:s32=327
+  arg numParts:s32=0
+  arg numTriggers:s32=20
+  arg numPlanes:s32=0
+  arg objDef:p.ObjDef=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:800EE860
+  mem g_HeapPeak (ram:80039D58): 68951 -> 69533
+  mem g_HeapSerial (ram:80039D70): 1572864 -> 1703936
+  mem g_HeapUsed (ram:80039D78): 68951 -> 69533
+  mem g_HeapMinFree (ram:80039D80): 7720 -> 7138
+  mem g.g_HeapFree: 7720 -> 7138
+  mem g_ObjectGenCounter (ram:8009D670): 2 -> 3
+  mem g_ObjectTableCount (ram:8009D674): 2 -> 3
+  mem g.g_ObjectTable[2]: 0 -> ram:800EE860
+  mem g_ObjectGen+0x8 (ram:8009DA80): 0 -> 3
+  mem ram:800D17F0: 7720 -> 7138
+  mem ram:800D17FC: 894766471 -> 894767053
+  mem ram:800ED610: 0 -> 292
+  mem ram:800ED618: 0 -> 2149122048
+  mem ram:800ED61C: 0 -> 893993595
+  mem ram:800ED620: 0 -> 2058354688
+  mem ram:800ED624: 0 -> 3570929083
+  mem ram:800ED628: 0 -> 1258826559
+  mem ram:800ED62C: 0 -> 725603560
+  mem ram:800ED630: 0 -> 3571993352
+  mem ram:800ED634: 0 -> 1258826559
+  mem ram:800ED638: 0 -> 725603560
+  mem ram:800ED63C: 0 -> 3571993352
+  mem ram:800ED640: 0 -> 1258826559
+  mem ram:800ED644: 0 -> 725603560
+  mem ram:800ED648: 0 -> 726092552
+  mem ram:800ED64C: 0 -> 18642678
+  mem ram:800ED650: 0 -> 2031487590
+  mem ram:800ED654: 0 -> 4121370809
+  mem ram:800ED658: 0 -> 751791718
+  mem ram:800ED65C: 0 -> 1228857896
+  mem ram:800ED660: 0 -> 3955138164
+  mem ram:800ED664: 0 -> 2175539158
+  mem ram:800ED668: 0 -> 432403659
+  mem ram:800ED66C: 0 -> 4152983950
+  mem ram:800ED670: 0 -> 2126111386
+  mem ram:800ED674: 0 -> 1455014887
+  mem ram:800ED678: 0 -> 2729689851
+  mem ram:800ED67C: 0 -> 3782758973
+  mem ram:800ED680: 0 -> 1388422023
+  mem ram:800ED684: 0 -> 2727604663
+  mem ram:800ED688: 0 -> 47205046
+  mem ram:800ED68C: 0 -> 4107505700
+  mem ram:800ED690: 0 -> 480890783
+  mem ram:800ED694: 0 -> 1368282168
+  mem ram:800ED698: 0 -> 1368907717
+  mem ram:800ED69C: 0 -> 4179451385
+  mem ram:800ED6A0: 0 -> 4032593836
+  mem ram:800ED6A4: 0 -> 4289746569
+  mem ram:800ED6A8: 0 -> 3452765669
+  mem ram:800ED6AC: 0 -> 2058354688
+  mem ram:800ED6B0: 0 -> 3570929083
+  mem ram:800ED6B4: 0 -> 1258826559
+  mem ram:800ED6B8: 0 -> 725603560
+  mem ram:800ED6BC: 0 -> 3571993352
+  mem ram:800ED6C0: 0 -> 1258826559
+  mem ram:800ED6C4: 0 -> 725603560
+  mem ram:800ED6C8: 0 -> 3571993352
+  mem ram:800ED6CC: 0 -> 1258826559
+  mem ram:800ED6D0: 0 -> 725603560
+  mem ram:800ED6D4: 0 -> 726092552
+  mem ram:800ED6D8: 0 -> 2058354688
+  mem ram:800ED6DC: 0 -> 3570929083
+  mem ram:800ED6E0: 0 -> 1258826559
+  mem ram:800ED6E4: 0 -> 725603560
+  mem ram:800ED6E8: 0 -> 3571993352
+  mem ram:800ED6EC: 0 -> 1258826559
+  mem ram:800ED6F0: 0 -> 725603560
+  mem ram:800ED6F4: 0 -> 3571993352
+  mem ram:800ED6F8: 0 -> 1258826559
+  mem ram:800ED6FC: 0 -> 725603560
+  mem ram:800ED700: 0 -> 726092552
+  mem ram:800ED704: 0 -> 18642678
+  mem ram:800ED708: 0 -> 2031487590
+  mem ram:800ED70C: 0 -> 4121370809
+  mem ram:800ED710: 0 -> 751791718
+  mem ram:800ED714: 0 -> 1228857896
+  mem ram:800ED718: 0 -> 3955138164
+  mem ram:800ED71C: 0 -> 2175539158
+  mem ram:800ED720: 0 -> 432403659
+  mem ram:800ED724: 0 -> 4152983950
+  mem ram:800ED728: 0 -> 2126111386
+  mem ram:800ED72C: 0 -> 1455014887
+  mem ram:800ED730: 0 -> 2729689851
+  mem ram:800ED734: 0 -> 3782758973
+  mem ram:800ED738: 0 -> 1388422023
+  mem ram:800ED73C: 0 -> 2727604663
+  mem ram:800ED740: 0 -> 47205046
+  mem ram:800ED744: 0 -> 4107505700
+  mem ram:800ED748: 0 -> 480890783
+  mem ram:800ED74C: 0 -> 1368282168
+  mem ram:800ED750: 0 -> 1368907717
+  mem ram:800ED754: 0 -> 4179451385
+  mem ram:800ED758: 0 -> 4032593836
+  mem ram:800ED75C: 0 -> 4289746569
+  mem ram:800ED760: 0 -> 3452765669
+  mem ram:800ED764: 0 -> 2058354688
+  mem ram:800ED768: 0 -> 3570929083
+  mem ram:800ED76C: 0 -> 1258826559
+  mem ram:800ED770: 0 -> 725603560
+  mem ram:800ED774: 0 -> 3571993352
+  mem ram:800ED778: 0 -> 1258826559
+  mem ram:800ED77C: 0 -> 725603560
+  mem ram:800ED780: 0 -> 3571993352
+  mem ram:800ED784: 0 -> 1258826559
+  mem ram:800ED788: 0 -> 725603560
+  mem ram:800ED78C: 0 -> 726092552
+  mem ram:800EE850: 0 -> 290
+  mem ram:800EE858: 0 -> 2149056512
+  mem ram:800EE85C: 0 -> 894059133
+  mem ram:800EE860: 0 -> 196610
+  mem ram:800EE894: 0 -> 262144
+  mem ram:800EE954: 0 -> 6553600
+  mem ram:800EE960: 0 -> 2148462396
+  mem ram:800EE97C: 0 -> 4294967295
+  mem ram:800EE984: 0 -> 2148462860
+  mem ram:800EE9F0: 0 -> 4294967295
+  mem ram:800EE9F8: 0 -> 2148464060
+  mem ram:800EEA4C: 0 -> 20
+  mem ram:800EEA84: 0 -> 65536
+  mem ram:800EEAD0: 0 -> 65536
+  mem ram:800EEAD4: 0 -> 65536
+  mem ram:800EEAD8: 0 -> 65536
+  mem ram:800EEAE4: 0 -> 1
+  mem ram:800EEAE8: 0 -> 1
+  mem ram:800EEAEC: 0 -> 1
+  mem ram:800EEAF0: 0 -> 1
+  mem ram:800EEAF4: 0 -> 1
+  mem ram:800EEB00: 0 -> 4210752
+  mem ram:800EEB04: 0 -> 8388736
+  mem ram:800EEB08: 0 -> 128
+  mem ram:800EEB0C: 0 -> 268439552
+  mem ram:800EEB10: 0 -> 4096
+  mem ram:800EEB34: 0 -> 12320768
+  mem ram:800EEB48: 0 -> 4294901860
+  mem ram:800EEB64: 0 -> 2148462572
+  mem ram:800EEBE8: 0 -> 2148461612
+  mem ram:800EEBF0: 0 -> 65535
+  mem ram:800EEBF8: 0 -> 65535
+  mem ram:800EEC28: 0 -> 4294901860
+  mem ram:800EEF3C: 0 -> 2148455968
+  mem ram:800EEF40: 0 -> 335
+  mem ram:800EEF44: 0 -> 2148966280
+  mem ram:800EEF70: 0 -> 4294967295
+  mem ram:800EEF74: 0 -> 4294967295
+  mem ram:800EEF84: 0 -> 2149464364
+  mem ram:800EEF88: 0 -> 2148456520
+  mem ram:800EEF8C: 0 -> 2148458568
+  mem ram:800EEF98: 0 -> 65535
+  mem ram:800EEF9C: 0 -> 4294901760
+  mem ram:800EEFA8: 0 -> 128
+  mem ram:800EEFAC: 0 -> 1507335
+  mem ram:800EEFB0: 0 -> 2149464332
+  mem ram:800EEFB4: 0 -> 2149464336
+  mem ram:800EEFB8: 0 -> 2149399696
+  mem ram:800EEFBC: 0 -> 2149453512
+  mem ram:800EEFC0: 0 -> 2149398248
+  mem ram:800EEFC8: 0 -> 2148456152
+  mem ram:800EEFCC: 0 -> 2148455968
+  mem ram:800EEFD0: 0 -> 2148456336
+  mem ram:800EEFD4: 0 -> 31588351
+  mem ram:800EEFD8: 0 -> 65410
+  mem ram:800EEFDC: 0 -> 31588351
+  mem ram:800EEFE0: 0 -> 65410
+  mem ram:800EEFF0: 0 -> 1
+  mem ram:800EEFF4: 0 -> 7
+  mem ram:800EEFF8: 0 -> 7
+  mem ram:800EEFFC: 0 -> 65536
+  mem ram:800EF000: 0 -> 65536
+  mem ram:800EF004: 0 -> 2148462396
+  mem ram:800EF008: 0 -> 1441814
+  mem ram:800EF01C: 0 -> 50
+  mem ram:800EF020: 0 -> 50
+  mem ram:800EF024: 0 -> 2500
+  mem ram:800EF02C: 0 -> 4291100602
+  mem ram:800EF030: 0 -> 10
+  mem ram:800EF038: 0 -> 2
+  mem ram:800EF03C: 0 -> 1
+  mem ram:800EF040: 0 -> 1
+  mem ram:800EF04C: 0 -> 2148462396
+  mem ram:800EF050: 0 -> 4294901758
+  mem ram:800EF064: 0 -> 30
+  mem ram:800EF068: 0 -> 30
+  mem ram:800EF06C: 0 -> 900
+  mem ram:800EF074: 0 -> 4294180860
+  mem ram:800EF078: 0 -> 21
+  mem ram:800EF080: 0 -> 4
+  mem ram:800EF084: 0 -> 1
+  mem ram:800EF088: 0 -> 1
+  mem ram:800EF094: 0 -> 2148462396
+  mem ram:800EF098: 0 -> 4294901758
+  mem ram:800EF0AC: 0 -> 70
+  mem ram:800EF0B0: 0 -> 70
+  mem ram:800EF0B4: 0 -> 4900
+  mem ram:800EF0BC: 0 -> 3670004
+  mem ram:800EF0C0: 0 -> 14
+  mem ram:800EF0C8: 0 -> 8
+  mem ram:800EF0CC: 0 -> 1
+  mem ram:800EF0D0: 0 -> 1
+  mem ram:800EF0DC: 0 -> 2148462396
+  mem ram:800EF0E0: 0 -> 4294967295
+  mem ram:800EF0F4: 0 -> 70
+  mem ram:800EF0F8: 0 -> 70
+  mem ram:800EF0FC: 0 -> 4900
+  mem ram:800EF104: 0 -> 4291035124
+  mem ram:800EF108: 0 -> 14
+  mem ram:80169FA4: 0 -> 1
+llamada 4 paso=0
+  desde Pickup_Create
+  arg createFlags:s32=3
+  arg ctlSize:s32=24
+  arg model:s32=1771441436
+  arg renderFlags:s32=343
+  arg numParts:s32=0
+  arg numTriggers:s32=0
+  arg numPlanes:s32=0
+  arg objDef:p.ObjDef=0
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:800ECEA0
+  mem g_HeapPeak (ram:80039D58): 69533 -> 69612
+  mem g_HeapSerial (ram:80039D70): 1835008 -> 1900544
+  mem g_HeapUsed (ram:80039D78): 69533 -> 69612
+  mem g_HeapMinFree (ram:80039D80): 7138 -> 7059
+  mem g.g_HeapFree: 7138 -> 7059
+  mem g_ObjectGenCounter (ram:8009D670): 3 -> 4
+  mem g_ObjectTableCount (ram:8009D674): 3 -> 4
+  mem g.g_ObjectTable[3]: 0 -> ram:800ECEA0
+  mem g_ObjectGen+0xC (ram:8009DA84): 0 -> 4
+  mem ram:800D17F0: 7097 -> 7018
+  mem ram:800D17FC: 894640710 -> 894640789
+  mem ram:800ECE90: 0 -> 79
+  mem ram:800ECE98: 0 -> 2149318656
+  mem ram:800ECE9C: 0 -> 893797200
+  mem ram:800ECEA0: 0 -> 262147
+  mem ram:800ECED4: 0 -> 65536
+  mem ram:800ECF94: 0 -> 6553600
+  mem ram:800ECFA0: 0 -> 2148455044
+  mem ram:800ECFBC: 0 -> 4294967295
+  mem ram:800ED030: 0 -> 4294967295
+  mem ram:800ED0C4: 0 -> 65536
+  mem ram:800ED110: 0 -> 65536
+  mem ram:800ED114: 0 -> 65536
+  mem ram:800ED118: 0 -> 65536
+  mem ram:800ED124: 0 -> 1
+  mem ram:800ED128: 0 -> 1
+  mem ram:800ED12C: 0 -> 1
+  mem ram:800ED130: 0 -> 1
+  mem ram:800ED134: 0 -> 1
+  mem ram:800ED140: 0 -> 4210752
+  mem ram:800ED144: 0 -> 8388736
+  mem ram:800ED148: 0 -> 128
+  mem ram:800ED14C: 0 -> 268439552
+  mem ram:800ED150: 0 -> 4096
+  mem ram:800ED174: 0 -> 10485760
+  mem ram:800ED188: 0 -> 4294901860
+  mem ram:800ED1A4: 0 -> 2148455220
+  mem ram:800ED228: 0 -> 2148455020
+  mem ram:800ED230: 0 -> 65535
+  mem ram:800ED238: 0 -> 65535
+  mem ram:800ED268: 0 -> 4294901860
+  mem ram:800ED288: 0 -> 351
+  mem ram:800ED28C: 0 -> 2148971656
+  mem ram:800ED2A4: 0 -> 2149488208
+  mem ram:800ED2B0: 0 -> 2149487968
+  mem ram:800ED2B8: 0 -> 4294967295
+  mem ram:800ED2BC: 0 -> 4294967295
+  mem ram:800ED2C0: 0 -> 20
+  mem ram:800ED2CC: 0 -> 2149488128
+  mem ram:800ED2E0: 0 -> 65535
+  mem ram:800ED2E4: 0 -> 4294901760
+  mem ram:800ED2F0: 0 -> 128
+  mem ram:800ED338: 0 -> 1
+  mem ram:800ED33C: 0 -> 1
+  mem ram:800ED340: 0 -> 1
+  mem ram:800ED344: 0 -> 655360
+  mem ram:800ED348: 0 -> 655360
+  mem ram:800ED34C: 0 -> 2148455044
+  mem ram:800ED350: 0 -> 131073
+  mem ram:800ED364: 0 -> 100
+  mem ram:800ED368: 0 -> 100
+  mem ram:800ED36C: 0 -> 10000
+  mem ram:8016B4A4: 0 -> 1
+llamada 5 paso=0
+  desde Pickup_Create
+  arg createFlags:s32=3
+  arg ctlSize:s32=24
+  arg model:s32=137063914
+  arg renderFlags:s32=343
+  arg numParts:s32=0
+  arg numTriggers:s32=0
+  arg numPlanes:s32=0
+  arg objDef:p.ObjDef=0
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:800EC9B0
+  mem g_HeapPeak (ram:80039D58): 69612 -> 69691
+  mem g_HeapSerial (ram:80039D70): 1900544 -> 1966080
+  mem g_HeapUsed (ram:80039D78): 69612 -> 69691
+  mem g_HeapMinFree (ram:80039D80): 7059 -> 6980
+  mem g.g_HeapFree: 7059 -> 6980
+  mem g_ObjectGenCounter (ram:8009D670): 4 -> 5
+  mem g_ObjectTableCount (ram:8009D674): 4 -> 5
+  mem g.g_ObjectTable[4]: 0 -> ram:800EC9B0
+  mem g_ObjectGen+0x10 (ram:8009DA88): 0 -> 5
+  mem ram:800D17F0: 7018 -> 6939
+  mem ram:800D17FC: 894640789 -> 894640868
+  mem ram:800EC9A0: 0 -> 79
+  mem ram:800EC9A8: 0 -> 2149384192
+  mem ram:800EC9AC: 0 -> 893731664
+  mem ram:800EC9B0: 0 -> 327684
+  mem ram:800EC9E4: 0 -> 65536
+  mem ram:800ECAA4: 0 -> 6553600
+  mem ram:800ECAB0: 0 -> 2148453780
+  mem ram:800ECACC: 0 -> 4294967295
+  mem ram:800ECB40: 0 -> 4294967295
+  mem ram:800ECBD4: 0 -> 65536
+  mem ram:800ECC20: 0 -> 65536
+  mem ram:800ECC24: 0 -> 65536
+  mem ram:800ECC28: 0 -> 65536
+  mem ram:800ECC34: 0 -> 1
+  mem ram:800ECC38: 0 -> 1
+  mem ram:800ECC3C: 0 -> 1
+  mem ram:800ECC40: 0 -> 1
+  mem ram:800ECC44: 0 -> 1
+  mem ram:800ECC50: 0 -> 4210752
+  mem ram:800ECC54: 0 -> 8388736
+  mem ram:800ECC58: 0 -> 128
+  mem ram:800ECC5C: 0 -> 268439552
+  mem ram:800ECC60: 0 -> 4096
+  mem ram:800ECC84: 0 -> 10485760
+  mem ram:800ECC98: 0 -> 4294901860
+  mem ram:800ECCB4: 0 -> 2148453956
+  mem ram:800ECD38: 0 -> 2148453756
+  mem ram:800ECD40: 0 -> 65535
+  mem ram:800ECD48: 0 -> 65535
+  mem ram:800ECD78: 0 -> 4294901860
+  mem ram:800ECD98: 0 -> 351
+  mem ram:800ECD9C: 0 -> 2148971912
+  mem ram:800ECDB4: 0 -> 2149488684
+  mem ram:800ECDC0: 0 -> 2149488444
+  mem ram:800ECDC8: 0 -> 4294967295
+  mem ram:800ECDCC: 0 -> 4294967295
+  mem ram:800ECDD0: 0 -> 20
+  mem ram:800ECDDC: 0 -> 2149488604
+  mem ram:800ECDF0: 0 -> 65535
+  mem ram:800ECDF4: 0 -> 4294901760
+  mem ram:800ECE00: 0 -> 128
+  mem ram:800ECE48: 0 -> 1
+  mem ram:800ECE4C: 0 -> 1
+  mem ram:800ECE50: 0 -> 1
+  mem ram:800ECE54: 0 -> 655360
+  mem ram:800ECE58: 0 -> 655360
+  mem ram:800ECE5C: 0 -> 2148453780
+  mem ram:800ECE60: 0 -> 131073
+  mem ram:800ECE74: 0 -> 100
+  mem ram:800ECE78: 0 -> 100
+  mem ram:800ECE7C: 0 -> 10000
+  mem ram:8016B5A4: 0 -> 1
+llamada 6 paso=0
+  desde ScreenFade_Create
+  arg createFlags:s32=0
+  arg ctlSize:s32=116
+  arg model:s32=-1
+  arg renderFlags:s32=0
+  arg numParts:s32=0
+  arg numTriggers:s32=0
+  arg numPlanes:s32=0
+  arg objDef:p.ObjDef=0
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:800EC530
+  mem g_HeapPeak (ram:80039D58): 69694 -> 69763
+  mem g_HeapSerial (ram:80039D70): 2031616 -> 2097152
+  mem g_HeapUsed (ram:80039D78): 69694 -> 69763
+  mem g_HeapMinFree (ram:80039D80): 6977 -> 6908
+  mem g.g_HeapFree: 6977 -> 6908
+  mem g_ObjectGenCounter (ram:8009D670): 5 -> 6
+  mem g_ObjectTableCount (ram:8009D674): 5 -> 6
+  mem g.g_ObjectTable[5]: 0 -> ram:800EC530
+  mem g_ObjectGen+0x14 (ram:8009DA8C): 0 -> 6
+  mem ram:800D17F0: 6936 -> 6867
+  mem ram:800D17FC: 894640871 -> 894640940
+  mem ram:800EC520: 0 -> 69
+  mem ram:800EC528: 0 -> 2149515264
+  mem ram:800EC52C: 0 -> 893600602
+  mem ram:800EC530: 0 -> 393221
+  mem ram:800EC624: 0 -> 6553600
+  mem ram:800EC64C: 0 -> 4294967295
+  mem ram:800EC6C0: 0 -> 4294967295
+  mem ram:800EC754: 0 -> 65536
+  mem ram:800EC7A0: 0 -> 65536
+  mem ram:800EC7A4: 0 -> 65536
+  mem ram:800EC7A8: 0 -> 65536
+  mem ram:800EC7B4: 0 -> 1
+  mem ram:800EC7B8: 0 -> 1
+  mem ram:800EC7BC: 0 -> 1
+  mem ram:800EC7C0: 0 -> 1
+  mem ram:800EC7C4: 0 -> 1
+  mem ram:800EC7D0: 0 -> 4210752
+  mem ram:800EC7D4: 0 -> 8388736
+  mem ram:800EC7D8: 0 -> 128
+  mem ram:800EC7DC: 0 -> 268439552
+  mem ram:800EC7E0: 0 -> 4096
+  mem ram:800EC818: 0 -> 4294901860
+  mem ram:800EC8B8: 0 -> 2148452604
+  mem ram:800EC8C0: 0 -> 65535
+  mem ram:800EC8C8: 0 -> 65535
+  mem ram:800EC8F8: 0 -> 4294901860
+llamada 7 paso=1
+  desde AnimSpinProp_Create
+  arg createFlags:s32=3
+  arg ctlSize:s32=0
+  arg model:s32=-1025293484
+  arg renderFlags:s32=21
+  arg numParts:s32=0
+  arg numTriggers:s32=0
+  arg numPlanes:s32=0
+  arg objDef:p.ObjDef=ram:8016BB88
+  *objDef.id=-1025293484
+  *objDef.vertFile=0
+  *objDef.anim=0
+  *objDef.animFile=ram:801ECAC0
+  *objDef.tsp=0
+  *objDef.tspNodes=0
+  *objDef.tspColors=0
+  *objDef.geomTaken=0
+  *objDef.unused20=0
+  *objDef.unused24=0
+  *objDef.unused28=0
+  *objDef.tris=ram:801EC8BC
+  *objDef.trisColored=0
+  *objDef.trisFirst=0
+  *objDef.skinMesh=0
+  *objDef.extent.vx=0
+  *objDef.extent.vy=0
+  *objDef.extent.vz=0
+  *objDef.extent.pad=0
+  *objDef.skinVerts=0
+  *objDef.verts=ram:801EC70C
+  *objDef.numVerts=36
+  *objDef.numNormals=0
+  *objDef.normals=0
+  *objDef.firstAnim=0
+  *objDef.numVertAnims=0
+  *objDef.vertAnims=0
+  *objDef.bones=0
+  *objDef.height=10485760
+  *objDef.scale.x=65536
+  *objDef.scale.y=65536
+  *objDef.scale.z=65536
+  *objDef.numTriggers=0
+  *objDef.triggers=0
+  *objDef.anims=ram:801ECAC8
+  *objDef.numAnims=2
+  *objDef.numParts=0
+  *objDef.parts=0
+  *objDef.colors=ram:801EC82C
+  *objDef.soundBank=0
+  *objDef.padCA[0]=0
+  *objDef.padCA[1]=0
+  *objDef.unusedCC.vx=0
+  *objDef.unusedCC.vy=0
+  *objDef.unusedCC.vz=0
+  *objDef.unusedCC.pad=0
+  *objDef.throwJoint=-1
+  *objDef.throwJoint2=0
+  *objDef.parentId=-1
+  *objDef.altModels[0]=-1
+  *objDef.altModels[1]=-1
+  *objDef.altModels[2]=-1
+  *objDef.altModels[3]=-1
+  *objDef.type=6001
+  gte rot=24630,-6,-134,4,15390,-152,44,82,8193 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:800EC0A0
+  despues *objDef.geomTaken=1
+  mem g_HeapPeak (ram:80039D58): 69763 -> 69882
+  mem g_HeapSerial (ram:80039D70): 2097152 -> 2228224
+  mem g_HeapUsed (ram:80039D78): 69763 -> 69882
+  mem g_HeapMinFree (ram:80039D80): 6908 -> 6789
+  mem g.g_HeapFree: 6908 -> 6789
+  mem g_ObjectGenCounter (ram:8009D670): 6 -> 7
+  mem g_ObjectTableCount (ram:8009D674): 6 -> 7
+  mem g.g_ObjectTable[6]: 0 -> ram:800EC0A0
+  mem g_ObjectGen+0x18 (ram:8009DA90): 0 -> 7
+  mem ram:800D17F0: 6867 -> 6748
+  mem ram:800D17FC: 894640940 -> 894641059
+  mem ram:800EBDB0: 0 -> 46
+  mem ram:800EBDB8: 0 -> 2149646336
+  mem ram:800EBDBC: 0 -> 893469553
+  mem ram:800EBDC0: 0 -> 1048597
+  mem ram:800EBDC4: 0 -> 8323204
+  mem ram:800EBDC8: 0 -> 1114091
+  mem ram:800EBDCC: 0 -> 8323204
+  mem ram:800EBDD0: 0 -> 1114131
+  mem ram:800EBDD4: 0 -> 8323079
+  mem ram:800EBDD8: 0 -> 1179629
+  mem ram:800EBDDC: 0 -> 8323079
+  mem ram:800EBDE0: 0 -> 4293787648
+  mem ram:800EBDE4: 0 -> 8323204
+  mem ram:800EBDE8: 0 -> 4293656576
+  mem ram:800EBDEC: 0 -> 8323080
+  mem ram:800EBDF0: 0 -> 4294770685
+  mem ram:800EBDF4: 0 -> 8388474
+  mem ram:800EBDF8: 0 -> 4294705155
+  mem ram:800EBDFC: 0 -> 8388474
+  mem ram:800EBE00: 0 -> 4294246400
+  mem ram:800EBE04: 0 -> 8388474
+  mem ram:800EBE08: 0 -> 524293
+  mem ram:800EBE0C: 0 -> 8323234
+  mem ram:800EBE10: 0 -> 589819
+  mem ram:800EBE14: 0 -> 8323234
+  mem ram:800EBE18: 0 -> 4294836224
+  mem ram:800EBE1C: 0 -> 8323235
+  mem ram:800EBE20: 0 -> 4290838528
+  mem ram:800EBE24: 0 -> 8388478
+  mem ram:800EBE28: 0 -> 4290707456
+  mem ram:800EBE2C: 0 -> 8388528
+  mem ram:800EBE30: 0 -> 4293984256
+  mem ram:800EBE34: 0 -> 8388543
+  mem ram:800EBE38: 0 -> 4294246400
+  mem ram:800EBE3C: 0 -> 8388474
+  mem ram:800EBE40: 0 -> 1113875
+  mem ram:800EBE44: 0 -> 8323087
+  mem ram:800EBE48: 0 -> 1114093
+  mem ram:800EBE4C: 0 -> 8323088
+  mem ram:800EBE50: 0 -> 1114092
+  mem ram:800EBE54: 0 -> 8323176
+  mem ram:800EBE58: 0 -> 1113875
+  mem ram:800EBE5C: 0 -> 8323170
+  mem ram:800EBE60: 0 -> 4294574018
+  mem ram:800EBE64: 0 -> 8388474
+  mem ram:800EBE68: 0 -> 4294574077
+  mem ram:800EBE6C: 0 -> 8388473
+  mem ram:800EBE70: 0 -> 4294574070
+  mem ram:800EBE74: 0 -> 8388528
+  mem ram:800EBE78: 0 -> 4294574017
+  mem ram:800EBE7C: 0 -> 8388525
+  mem ram:800EBE80: 0 -> 4294508606
+  mem ram:800EBE84: 0 -> 8388474
+  mem ram:800EBE88: 0 -> 4294508546
+  mem ram:800EBE8C: 0 -> 8388473
+  mem ram:800EBE90: 0 -> 4294508553
+  mem ram:800EBE94: 0 -> 8388528
+  mem ram:800EBE98: 0 -> 4294508606
+  mem ram:800EBE9C: 0 -> 8388525
+  mem ram:800EBEA0: 0 -> 1048814
+  mem ram:800EBEA4: 0 -> 8323087
+  mem ram:800EBEA8: 0 -> 1048595
+  mem ram:800EBEAC: 0 -> 8323088
+  mem ram:800EBEB0: 0 -> 1048596
+  mem ram:800EBEB4: 0 -> 8323176
+  mem ram:800EBEB8: 0 -> 1048813
+  mem ram:800EBEBC: 0 -> 8323170
+  mem ram:800EBEC0: 0 -> 4290838528
+  mem ram:800EBEC4: 0 -> 8388478
+  mem ram:800EBEC8: 0 -> 4290707456
+  mem ram:800EBECC: 0 -> 8388529
+  mem ram:800EBED0: 0 -> 4293984256
+  mem ram:800EBED4: 0 -> 8388543
+  mem ram:800EBED8: 0 -> 4294246400
+  mem ram:800EBEDC: 0 -> 8388474
+  mem ram:800EC000: 0 -> 4010797
+  mem ram:800EC004: 0 -> 4010797
+  mem ram:800EC008: 0 -> 4010797
+  mem ram:800EC00C: 0 -> 4010797
+  mem ram:800EC010: 0 -> 6703929
+  mem ram:800EC014: 0 -> 6703929
+  mem ram:800EC018: 0 -> 4010797
+  mem ram:800EC01C: 0 -> 4010797
+  mem ram:800EC020: 0 -> 4010797
+  mem ram:800EC024: 0 -> 4010797
+  mem ram:800EC028: 0 -> 4010797
+  mem ram:800EC02C: 0 -> 4010797
+  mem ram:800EC030: 0 -> 4010797
+  mem ram:800EC034: 0 -> 4010797
+  mem ram:800EC038: 0 -> 6703929
+  mem ram:800EC03C: 0 -> 4010797
+  mem ram:800EC040: 0 -> 4010797
+  mem ram:800EC044: 0 -> 4010797
+  mem ram:800EC048: 0 -> 4010797
+  mem ram:800EC04C: 0 -> 4010797
+  mem ram:800EC050: 0 -> 4010797
+  mem ram:800EC054: 0 -> 4010797
+  mem ram:800EC058: 0 -> 4010797
+  mem ram:800EC05C: 0 -> 4010797
+  mem ram:800EC060: 0 -> 4010797
+  mem ram:800EC064: 0 -> 4010797
+  mem ram:800EC068: 0 -> 4010797
+  mem ram:800EC06C: 0 -> 4010797
+  mem ram:800EC070: 0 -> 4010797
+  mem ram:800EC074: 0 -> 4010797
+  mem ram:800EC078: 0 -> 4010797
+  mem ram:800EC07C: 0 -> 4010797
+  mem ram:800EC080: 0 -> 4010797
+  mem ram:800EC084: 0 -> 4010797
+  mem ram:800EC088: 0 -> 6703929
+  mem ram:800EC08C: 0 -> 4010797
+  mem ram:800EC090: 0 -> 73
+  mem ram:800EC098: 0 -> 2149580800
+  mem ram:800EC09C: 0 -> 893535062
+  mem ram:800EC0A0: 0 -> 458758
+  mem ram:800EC194: 0 -> 6553600
+  mem ram:800EC1A0: 0 -> 2148451436
+  mem ram:800EC1BC: 0 -> 4294967295
+  mem ram:800EC230: 0 -> 4294967295
+  mem ram:800EC2C4: 0 -> 65536
+  mem ram:800EC310: 0 -> 65536
+  mem ram:800EC314: 0 -> 65536
+  mem ram:800EC318: 0 -> 65536
+  mem ram:800EC324: 0 -> 1
+  mem ram:800EC328: 0 -> 1
+  mem ram:800EC32C: 0 -> 1
+  mem ram:800EC330: 0 -> 1
+  mem ram:800EC334: 0 -> 1
+  mem ram:800EC340: 0 -> 4210752
+  mem ram:800EC344: 0 -> 8388736
+  mem ram:800EC348: 0 -> 128
+  mem ram:800EC34C: 0 -> 268439552
+  mem ram:800EC350: 0 -> 4096
+  mem ram:800EC374: 0 -> 10485760
+  mem ram:800EC388: 0 -> 4294901860
+  mem ram:800EC430: 0 -> 65535
+  mem ram:800EC438: 0 -> 65535
+  mem ram:800EC468: 0 -> 4294901860
+  mem ram:800EC46C: 0 -> 2148449728
+  mem ram:800EC470: 0 -> 29
+  mem ram:800EC474: 0 -> 2148973448
+  mem ram:800EC48C: 0 -> 2149501116
+  mem ram:800EC498: 0 -> 2148449728
+  mem ram:800EC49C: 0 -> 2148450016
+  mem ram:800EC4A0: 0 -> 4294967295
+  mem ram:800EC4A4: 0 -> 4294967295
+  mem ram:800EC4A8: 0 -> 36
+  mem ram:800EC4B4: 0 -> 2148450304
+  mem ram:800EC4C8: 0 -> 65535
+  mem ram:800EC4CC: 0 -> 4294901760
+  mem ram:800EC4D8: 0 -> 128
+  mem ram:8016BBA4: 0 -> 1

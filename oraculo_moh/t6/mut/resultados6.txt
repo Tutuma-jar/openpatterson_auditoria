@@ -1,0 +1,3 @@
+ambito_propio_otro FALLA
+ambito_entidad_otra FALLA
+HECHO

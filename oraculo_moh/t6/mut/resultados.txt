@@ -1,0 +1,22 @@
+etiqueta_igual_par FALLA
+cilindro_borde FALLA
+caja_mas_1 PASA
+objetivo_delante FALLA
+color_contador_mas_1 FALLA
+registro_al_final FALLA
+quitar_nunca FALLA
+olvidar_nada PASA
+mandar_a_muertos PASA
+atiende_msg0_no PASA
+tic_desfasado PASA
+crear_siempre PASA
+ganado_no PASA
+primarios_mas_1 FALLA
+bandera_guion_otra PASA
+volumen_al_reves FALLA
+dentro_sin_mascara FALLA
+directo_sin_correr FALLA
+menor_o_igual NO_APLICA
+colocar_mas_1 PASA
+arma_fija_sin_disparo PASA
+HECHO

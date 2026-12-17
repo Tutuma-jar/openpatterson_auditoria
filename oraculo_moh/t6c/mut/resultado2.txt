@@ -1,0 +1,17 @@
+== anims (scene_def_reloc_anims, 1 sitios): FALLA
+    SceneDef_RelocAnims: 2 llamadas comparadas en 28 grabaciones; saltadas {}
+      1_1 llamada 1 (paso 0): anims[5].frames: port Some(127), nativo Some(126)
+      1_2 llamada 1 (paso 0): anims[5].frames: port Some(127), nativo Some(126)
+    thread 'scene_def_reloc_anims' (9128) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+== bones2 (scene_def_reloc_bones, 1 sitios): FALLA
+    SceneDef_RelocBones: 2 llamadas comparadas en 28 grabaciones; saltadas {}
+      1_1 llamada 1 (paso 0): bones[1].child: port None, nativo Some(0); bones[2].child: port None, nativo Some(1); bones[4].child: port None, nativo Some(3); bones[5].child: port Some(2), nativo Some(4); bones[7].child: port None, nativo Some(6); bones[9].child: port None, nativo Some(8); bones[10].chi
+      1_2 llamada 1 (paso 0): bones[1].child: port None, nativo Some(0); bones[2].child: port None, nativo Some(1); bones[4].child: port None, nativo Some(3); bones[5].child: port Some(2), nativo Some(4); bones[7].child: port None, nativo Some(6); bones[9].child: port None, nativo Some(8); bones[10].chi
+    thread 'scene_def_reloc_bones' (36380) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+== objdef_parts2 (obj_def_relocate, 1 sitios): PASA
+    ObjDef_Relocate: 1018 llamadas comparadas en 28 grabaciones; saltadas {}
+== init_ent (scene_init_entities_, 1 sitios): FALLA
+    Scene_InitEntities: 0 llamadas comparadas en 28 grabaciones; saltadas {}
+      1_1 llamada 1 (paso 0): [4].def: port 332, nativo 328; [4].def antes: port 332, nativo 328
+      1_2 llamada 1 (paso 0): [4].def: port 220, nativo 216; [4].def antes: port 220, nativo 216
+    thread 'scene_init_entities_' (15500) panicked at tools\oraculo\tests\t6_carga.rs:187:9:

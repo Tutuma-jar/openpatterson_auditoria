@@ -1,0 +1,16 @@
+7ac494e oraculo: El comparador P junta los dos pasos de lóg -> 0
+2167477 sim: La explosión daña 9 pasos y tiembla en su pri -> 0
+28689db app: Las imágenes, la luz y las estelas de la explo -> 0
+c8476ff app: Los restos avanzan desde el paso siguiente y co -> 0
+a11d508 sim: La estela del cohete normaliza la velocidad com -> 0
+c0c863f app: Las estelas de la explosión salen en entero co -> 0
+044ba6c app: El volumen de las voces se mide en los ejes de  -> 0
+717b138 oraculo: Prueba de cuándo se borran los restos con  -> 0
+0bd615c oraculo: Pruebas de los casquillos y del indicador d -> 0
+5e77dfb sim: Los textos de los guiones se descuentan antes d -> 0
+ca5d2dd sim: La flecha del indicador de golpes pasa a entero -> 0
+0f7abf4 grabaciones: Las trazas de 1_3 con los textos de los -> 0
+e808d1b oraculo: Los restos rechazados con dos jugadores se  -> 0
+a17e484 oraculo: Prueba de la matriz de la vista del oyente  -> 0
+4420653 oraculo: Prueba del sonido de entrada de 9_4 con la  -> 0
+FIN

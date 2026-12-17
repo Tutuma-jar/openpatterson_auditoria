@@ -1,0 +1,39 @@
+# crates/sim/src/enemigo.rs
+# - '            (s, s >> 1, cerca)'
+# + '            (s, s >> 2, cerca)'
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\tools\oraculo)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\render)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\app)
+    Finished `release` profile [optimized] target(s) in 2m 08s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 1 test
+test enemy_set_range_vars ... Enemy_SetRangeVars: 0 con el jugador agachado
+Enemy_SetRangeVars: 0 llamadas comparadas (0 sin el azar del tono); saltadas {}
+  1_1 llamada 1 (paso 34): vars[5..8]: port [Some(3000), Some(750), Some(1000)], nativo [Some(3000), Some(1500), Some(1000)]
+  1_1 llamada 2 (paso 35): vars[5..8]: port [Some(3000), Some(750), Some(1000)], nativo [Some(3000), Some(1500), Some(1000)]
+  1_1 llamada 3 (paso 36): vars[5..8]: port [Some(3000), Some(750), Some(1000)], nativo [Some(3000), Some(1500), Some(1000)]
+  1_1 llamada 4 (paso 37): vars[5..8]: port [Some(3000), Some(750), Some(1000)], nativo [Some(3000), Some(1500), Some(1000)]
+  1_1 llamada 5 (paso 38): vars[5..8]: port [Some(3000), Some(750), Some(1000)], nativo [Some(3000), Some(1500), Some(1000)]
+  1_1 llamada 6 (paso 39): vars[5..8]: port [Some(3000), Some(750), Some(1000)], nativo [Some(3000), Some(1500), Some(1000)]
+  1_1 llamada 7 (paso 40): vars[5..8]: port [Some(3000), Some(750), Some(1000)], nativo [Some(3000), Some(1500), Some(1000)]
+  1_1 llamada 8 (paso 41): vars[5..8]: port [Some(3000), Some(750), Some(1000)], nativo [Some(3000), Some(1500), Some(1000)]
+  1_1 llamada 9 (paso 42): vars[5..8]: port [Some(3000), Some(750), Some(1000)], nativo [Some(3000), Some(1500), Some(1000)]
+  1_1 llamada 10 (paso 43): vars[5..8]: port [Some(3000), Some(750), Some(1000)], nativo [Some(3000), Some(1500), Some(1000)]
+
+thread 'enemy_set_range_vars' (16812) panicked at tools\oraculo\tests\t5_m03.rs:147:9:
+Enemy_SetRangeVars: 1440 llamadas distintas del nativo; la primera: 1_1 llamada 1 (paso 34): vars[5..8]: port [Some(3000), Some(750), Some(1000)], nativo [Some(3000), Some(1500), Some(1000)]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    enemy_set_range_vars
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 28 filtered out; finished in 13.31s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

@@ -1,0 +1,13 @@
+fmt 0
+clippy 0
+wasm 0
+test 0
+t4 0
+t3 0
+t2 0
+t1 0
+todas 0
+FIN
+oraculo 0
+port 0
+FIN2

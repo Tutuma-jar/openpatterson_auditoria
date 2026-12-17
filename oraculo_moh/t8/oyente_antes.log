@@ -1,0 +1,21 @@
+    Finished `release` profile [optimized] target(s) in 0.32s
+     Running tests\t8_m07.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t8\release\build\oraculo/0663fef4808a7a37\out\t8_m07-0663fef4808a7a37.exe)
+
+running 1 test
+test camara_de_la_muerte ... FAILED
+
+failures:
+
+---- camara_de_la_muerte stdout ----
+
+thread 'camara_de_la_muerte' (6360) panicked at tools\oraculo\tests\t8_m07.rs:165:17:
+nivel_1_3 paso 1451: fila 0: port [[8044, 1506, -390], [-862, 3732, -3396], [-714, 5402, 6116]], nativo [[3136, 588, -154], [-336, 1454, -1324], [-716, 5402, 6118]]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    camara_de_la_muerte
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 1 filtered out; finished in 0.29s
+
+error: test failed, to rerun pass `-p oraculo --test t8_m07`

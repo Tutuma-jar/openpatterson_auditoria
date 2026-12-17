@@ -1,0 +1,71 @@
+cargo test --release -p oraculo --test t8_m07 --no-fail-fast
+
+running 18 tests
+test decal_init_prim ... ok
+test camera_shake ... ok
+test camara_de_la_muerte ... ok
+test camera_reset_offsets ... ok
+test camera_step_offsets ... ok
+test sky_fill_gradient_alt ... ok
+test camera_vista_animada ... ok
+test camera_build_matrix ... ok
+test sky_fill_gradient ... ok
+test moon_draw ... ok
+test objdef_init_from_tsp ... ok
+test stars_init ... ok
+test camera_init ... ok
+test flash_init ... ok
+test camera_update_primer_paso ... ok
+test camera_from_anim ... ok
+test camera_pose_model ... ok
+test camera_update_muerte ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 27.95s
+
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T8R_mut\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T8R_mut\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T8R_mut\tools\oraculo)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T8R_mut\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T8R_mut\crates\net)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T8R_mut\crates\app)
+    Finished `release` profile [optimized] target(s) in 56.26s
+     Running tests\t8_m07.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision_tmp\release\build\oraculo/0663fef4808a7a37\out\t8_m07-0663fef4808a7a37.exe)
+
+cargo test --release -p game --test disco -- la_camara_de_la_muerte
+
+running 2 tests
+test la_camara_de_la_muerte_agachado ... ok
+test la_camara_de_la_muerte ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 25 filtered out; finished in 0.38s
+
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T8R_mut\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T8R_mut\crates\game)
+    Finished `release` profile [optimized] target(s) in 28.17s
+     Running tests\disco.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision_tmp\release\build\game/5853e8b66720ffe8\out\disco-5853e8b66720ffe8.exe)
+
+cargo test --release -p game --test disco -- grabaciones_de_regresion
+
+running 1 test
+test grabaciones_de_regresion ... FAILED
+
+failures:
+
+---- grabaciones_de_regresion stdout ----
+
+thread 'grabaciones_de_regresion' (12816) panicked at crates\game\tests\disco.rs:141:9:
+assertion `left == right` failed: C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T8R_mut\crates\game\../../grabaciones\combate_dos_jugadores_1_1.opgrab
+  left: Some(500)
+ right: None
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    grabaciones_de_regresion
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 26 filtered out; finished in 0.91s
+
+    Finished `release` profile [optimized] target(s) in 0.10s
+     Running tests\disco.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision_tmp\release\build\game/5853e8b66720ffe8\out\disco-5853e8b66720ffe8.exe)
+error: test failed, to rerun pass `-p game --test disco`
+

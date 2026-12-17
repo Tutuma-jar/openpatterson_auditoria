@@ -1,0 +1,106 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\game)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\net)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\app)
+    Finished `release` profile [optimized] target(s) in 25.31s
+     Running tests\t4_m04.rs (target\release\build\oraculo/bd77cffa570f5807\out\t4_m04-bd77cffa570f5807.exe)
+
+running 61 tests
+test ai_clear_move_flags ... ok
+test anim_cmd_and_var ... ok
+test anim_cmd_clear_flags ... ok
+test anim_cmd_clear_triggers ... ok
+test ai_reset_size ... ok
+test anim_cmd_add_var ... ok
+test anim_cmd_goto ... ok
+test anim_cmd_get_anim1 ... ok
+test anim_cmd_has_anim ... ok
+test anim_cmd_force_anim ... ok
+test anim_cmd_mul_var ... ok
+test anim_cmd_nop11 ... ok
+test anim_cmd_nop15 ... ok
+test anim_cmd_nop43 ... ok
+test anim_cmd_nop9 ... ok
+test anim_cmd_null49 ... ok
+test anim_cmd_or_var ... ok
+test anim_cmd_call ... ok
+test anim_cmd_random_var_rare ... ok
+test anim_cmd_goto_b ... ok
+test anim_cmd_if ... ok
+test anim_cmd_set_alpha ... ok
+test anim_cmd_set_anim1 ... FAILED
+test anim_cmd_set_anim_chance ... ok
+test anim_cmd_set_flags ... ok
+test anim_cmd_set_masks ... ok
+test anim_cmd_random_var ... ok
+test anim_cmd_set_semi_trans ... ok
+test anim_cmd_return ... ok
+test anim_cmd_set_anim ... ok
+test anim_cmd_stop_anim1 ... ok
+test anim_cmd_set_trigger_alt ... ok
+test anim_cmd_set_trigger ... ok
+test anim_cmd_xor_var ... ok
+test anim_cmd_set_var ... ok
+test anim_cmd_sub_var ... ok
+test inl_pose_frame ... ok
+test inl_slerp_3_quarters ... ok
+test inl_slerp_half ... ok
+test inl_slerp_quarter ... ok
+test matrix_from_pos_rot_scale ... ok
+test obj_and_var ... ok
+test obj_angle_to ... ok
+test anim_eval_arg ... ok
+test obj_clear_vars ... ok
+test obj_def_reloc_anims ... FAILED
+test anim_cmd_wait ... ok
+test anim_exec ... ok
+test obj_or_var ... ok
+test obj_pose_skeleton ... ok
+test obj_check_anim_triggers ... ok
+test obj_get_var ... ok
+test obj_set_anim ... ok
+test obj_xor_var ... ok
+test pose_unpack ... ok
+test obj_set_var ... ok
+test render_obj_skin_verts ... FAILED
+test render_obj_unpack_pose ... ok
+test render_obj_joint_to_world ... FAILED
+test obj_var_ptr ... ok
+test obj_update_anim ... ok
+
+failures:
+
+---- anim_cmd_set_anim1 stdout ----
+
+thread 'anim_cmd_set_anim1' (19792) panicked at tools\oraculo\tests\t4_m04.rs:164:32:
+falta el puntero chan[1].anim.cmds
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- obj_def_reloc_anims stdout ----
+
+thread 'obj_def_reloc_anims' (31680) panicked at tools\oraculo\tests\t4_m04.rs:45:60:
+called `Result::unwrap()` on an `Err` value: "línea 2268: mem: «  mem ... (15 cambios más)»"
+
+---- render_obj_skin_verts stdout ----
+
+thread 'render_obj_skin_verts' (6336) panicked at tools\oraculo\tests\t4_m04.rs:45:60:
+called `Result::unwrap()` on an `Err` value: "línea 512: mem: «  mem ... (440 cambios más)»"
+
+---- render_obj_joint_to_world stdout ----
+RenderObj_JointToWorld: 0 llamadas comparadas; saltadas {"otra llamada": 1320}
+
+thread 'render_obj_joint_to_world' (14796) panicked at tools\oraculo\tests\t4_m04.rs:446:13:
+RenderObj_JointToWorld: ninguna llamada comparada
+
+
+failures:
+    anim_cmd_set_anim1
+    obj_def_reloc_anims
+    render_obj_joint_to_world
+    render_obj_skin_verts
+
+test result: FAILED. 57 passed; 4 failed; 0 ignored; 0 measured; 0 filtered out; finished in 137.80s
+
+error: test failed, to rerun pass `-p oraculo --test t4_m04`

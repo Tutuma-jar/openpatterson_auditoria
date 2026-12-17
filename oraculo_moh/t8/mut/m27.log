@@ -1,0 +1,26 @@
+
+running 1 test
+test flash_init ... FAILED
+
+failures:
+
+---- flash_init stdout ----
+
+thread 'flash_init' (29120) panicked at tools\oraculo\tests\t8_m07.rs:1016:13:
+assertion `left == right` failed: apuntar_1_1 paso 0: articulación del fogonazo del arma 12
+  left: 22
+ right: 19
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    flash_init
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 14 filtered out; finished in 0.14s
+
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\crates\app)
+    Finished `release` profile [optimized] target(s) in 15.56s
+     Running tests\t8_m07.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t8w\release\build\oraculo/0663fef4808a7a37\out\t8_m07-0663fef4808a7a37.exe)
+error: test failed, to rerun pass `-p oraculo --test t8_m07`

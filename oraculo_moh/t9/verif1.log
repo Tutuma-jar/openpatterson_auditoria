@@ -1,0 +1,95 @@
+== 6661073 sim: La cámara de la muerte tiembla antes de moverse, choca con la altura del jugador y saca las metas de la última pose posada, también de una muerte a otra 14 cambios
+      1 error: 3 targets failed:
+      1 error: test failed, to rerun pass `-p game --test disco`
+      1 error: test failed, to rerun pass `-p oraculo --test t3_m01`
+      1 error: test failed, to rerun pass `-p sim --lib`
+      1 test grabaciones_de_regresion ... FAILED
+      1 test mira_stick ... FAILED
+      1 test proyectil::tests::un_tiro_en_la_cabeza_mata ... FAILED
+      1 test result: FAILED. 131 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+      1 test result: FAILED. 26 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.75s
+      1 test result: FAILED. 8 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.37s
+     14 test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+      1 test result: ok. 0 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+      1 test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+      1 test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.18s
+      1 test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+      1 test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.73s
+      1 test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+      1 test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.05s
+      1 test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+      1 test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+      1 test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+      2 test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+      1 test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.44s
+      1 test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 46.07s
+      1 test result: ok. 23 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.28s
+      1 test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 23.86s
+      1 test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.18s
+      1 test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.73s
+      1 test result: ok. 33 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.61s
+      1 test result: ok. 55 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+      3 test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+      1 test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+      1 test result: ok. 74 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.32s
+      1 test result: ok. 74 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.40s
+      1 test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+      1 thread 'grabaciones_de_regresion' (7336) panicked at crates\game\tests\disco.rs:141:9:
+      1 thread 'mira_stick' (18784) panicked at tools\oraculo\tests\t3_m01.rs:376:9:
+      1 thread 'proyectil::tests::un_tiro_en_la_cabeza_mata' (7248) panicked at crates\sim\src\proyectil.rs:3822:9:
+-- t1_m13 (vectores_t1)
+test result: ok. 23 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.29s
+-- t2_m02 (vectores_t2)
+test result: ok. 74 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 20.31s
+-- t3_m01 (vectores_t3)
+test mira_stick ... FAILED
+thread 'mira_stick' (24536) panicked at tools\oraculo\tests\t3_m01.rs:376:9:
+test result: FAILED. 8 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.63s
+-- t4_m04 (vectores_t4)
+-- t5_m03 (vectores_t5)
+test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 328.19s
+-- t6_m05 (vectores_t6)
+test guiones_eventos ... FAILED
+test guiones_estado ... FAILED
+thread 'guiones_eventos' (4340) panicked at tools\oraculo\tests\t6_m05.rs:595:5:
+thread 'guiones_estado' (27760) panicked at tools\oraculo\tests\t6_m05.rs:794:5:
+test result: FAILED. 8 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.90s
+-- t6_carga (vectores_t6)
+test scene_init_entities_ ... FAILED
+test scene_def_reloc_bones ... FAILED
+test scene_def_reloc_anim_keys ... FAILED
+test obj_def_relocate ... FAILED
+thread 'scene_init_entities_' (35000) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+thread 'scene_def_reloc_bones' (32792) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+thread 'scene_def_reloc_anim_keys' (7104) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+thread 'obj_def_relocate' (34904) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+test result: FAILED. 13 passed; 4 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.32s
+-- t8_m07 (vectores_t8)
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 27.46s
+-- t9_level2p (vectores_t9)
+test powerup_init_potenciadores ... FAILED
+thread 'powerup_init_potenciadores' (25104) panicked at tools\oraculo\tests\t9_level2p.rs:70:29:
+test result: FAILED. 6 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.05s
+warning: unused variable: `esc`
+   --> crates\sim\src\jugador.rs:910:29
+    |
+910 |     fn controlar(&mut self, esc: &Escenario, e: &mut Entidad, c: &Comando, escalera: bool, m: u8) {
+    |                             ^^^ help: if this is intentional, prefix it with an underscore: `_esc`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+error[E0063]: missing field `alto` in initializer of `DefArma`
+   --> crates\game\src\escenario.rs:926:18
+    |
+926 |             Some(DefArma {
+    |                  ^^^^^^^ missing `alto`
+
+For more information about this error, try `rustc --explain E0063`.
+error: could not compile `game` (lib) due to 1 previous error
+-- todas
+  esperada:      0 D750748C7AD7F040 | CD4A0000 01A30000 42450000 4E30000 00000000 800000 0 0 0 | CD4A0000 01A30000 42450000 4E30000 00000000 800000 0 0 0
+  obtenida:      0 472553468F56716C | CD4A0000 01A30000 42450000 4E30000 00000000 800000 0 0 0 | CD4A0000 01A30000 42450000 4E30000 00000000 800000 0 0 0
+20 grabaciones, 20 distintas
+-- oraculo
+30 grabaciones frente al nativo: 0 iguales, 10 cambian respecto a su .estado
+== fin

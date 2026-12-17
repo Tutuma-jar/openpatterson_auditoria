@@ -1,0 +1,33 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\game)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\net)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T6R_wt\crates\app)
+    Finished `release` profile [optimized] target(s) in 22.71s
+     Running tests\t6_m05.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision_wt\release\build\oraculo/e2e8770449dec669\out\t6_m05-e2e8770449dec669.exe)
+
+running 1 test
+test fixed_gun_update_cabeceo ... FixedGun_Update (cabeceo): 39 llamadas comparadas; saltadas {}
+  arma_cabeceo_9_4 paso 249: nativo (rot.x, lookGoal.y) (3014656, -14417920) port Some((2949120, -14417920))
+  arma_cabeceo_9_4 paso 252: nativo (rot.x, lookGoal.y) (4915200, -15007744) port Some((4849664, -15007744))
+  arma_cabeceo_9_4 paso 257: nativo (rot.x, lookGoal.y) (4521984, -14827520) port Some((4456448, -14827520))
+  arma_cabeceo_9_4 paso 267: nativo (rot.x, lookGoal.y) (4521984, -14827520) port Some((4456448, -14827520))
+  arma_cabeceo_9_4 paso 270: nativo (rot.x, lookGoal.y) (6422528, -15417344) port Some((6356992, -15417344))
+  arma_cabeceo_9_4 paso 271: nativo (rot.x, lookGoal.y) (7012352, -15613952) port Some((6946816, -15613952))
+  arma_cabeceo_9_4 paso 272: nativo (rot.x, lookGoal.y) (6422528, -15417344) port Some((6356992, -15417344))
+  arma_cabeceo_9_4 paso 275: nativo (rot.x, lookGoal.y) (4521984, -14827520) port Some((4456448, -14827520))
+
+thread 'fixed_gun_update_cabeceo' (23052) panicked at tools\oraculo\tests\t6_m05.rs:121:9:
+FixedGun_Update (cabeceo): 8 de 39 llamadas distintas
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    fixed_gun_update_cabeceo
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 9 filtered out; finished in 0.38s
+
+error: test failed, to rerun pass `-p oraculo --test t6_m05`

@@ -1,0 +1,20 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T2R_antes\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T2R_antes\crates\game)
+    Finished `release` profile [optimized] target(s) in 23.11s
+     Running tests\disco.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_antes\release\build\game/5853e8b66720ffe8\out\disco-5853e8b66720ffe8.exe)
+
+running 1 test
+
+thread 'la_granada_sale_de_la_mano' (6556) panicked at crates\game\tests\disco.rs:1313:5:
+[382, 70, -175]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test la_granada_sale_de_la_mano ... FAILED
+
+failures:
+
+failures:
+    la_granada_sale_de_la_mano
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 24 filtered out; finished in 0.25s
+
+error: test failed, to rerun pass `-p game --test disco`

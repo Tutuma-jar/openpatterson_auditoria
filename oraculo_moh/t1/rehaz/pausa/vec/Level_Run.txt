@@ -1,0 +1,306 @@
+# Level_Run src/level/main_loop.c:893 firma: v
+llamada 1 paso=0
+  desde level_entry
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  despues gte rot=24610,5,-1005,-2,15390,-81,333,42,8186 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem D_80000000+0x4 (ram:80000004): 0 -> 1
+  mem D_80000000+0x8 (ram:80000008): 0 -> 7
+  mem D_80000000+0xC (ram:8000000C): 0 -> 7
+  mem D_80000000+0x10 (ram:80000010): 0 -> 65536
+  mem D_80000000+0x14 (ram:80000014): 0 -> 65536
+  mem D_80000000+0x18 (ram:80000018): 0 -> 2148467340
+  mem D_80000000+0x1C (ram:8000001C): 0 -> 1376277
+  mem D_80000000+0x20 (ram:80000020): 0 -> 4294954314
+  mem D_80000000+0x24 (ram:80000024): 0 -> 244
+  mem D_80000000+0x28 (ram:80000028): 0 -> 16965
+  mem D_80000000+0x30 (ram:80000030): 0 -> 100
+  mem D_80000000+0x34 (ram:80000034): 0 -> 100
+  mem D_80000000+0x38 (ram:80000038): 0 -> 10000
+  mem D_80000000+0x44 (ram:80000044): 0 -> 65516
+  mem g.g_SectorBuf[0]: 0 -> 25
+  mem g.g_SectorBuf[1]: 0 -> 30
+  mem g.g_SectorBuf[2]: 0 -> 248
+  mem g.g_SectorBuf[3]: 0 -> 29
+  mem g.g_SectorBuf[4]: 0 -> 248
+  mem g.g_SectorBuf[5]: 0 -> 25
+  mem g.g_SectorBuf[6]: 0 -> 248
+  mem g.g_SectorBuf[7]: 0 -> 25
+  mem g.g_SectorBuf[8]: 0 -> 24
+  mem g.g_SectorBuf[9]: 0 -> 26
+  mem g.g_SectorBuf[10]: 0 -> 248
+  mem g.g_SectorBuf[11]: 0 -> 25
+  mem g.g_SectorBuf[12]: 0 -> 24
+  mem g.g_SectorBuf[13]: 0 -> 26
+  mem g.g_SectorBuf[14]: 0 -> 248
+  mem g.g_SectorBuf[15]: 0 -> 25
+  mem g.g_SectorBuf[16]: 0 -> 247
+  mem g.g_SectorBuf[17]: 0 -> 25
+  mem g.g_SectorBuf[18]: 0 -> 24
+  mem g.g_SectorBuf[19]: 0 -> 34
+  mem g_CdReadBuf (ram:80038590): 2148310416 -> 2149568448
+  mem g_CdReadSectors (ram:80038594): 288 -> 120
+  mem g_CdReadPos (ram:8003859C): 2230016 -> 1054208
+  mem g_DirNames+0x10 (ram:80038E48): 0 -> 1096040772
+  mem g_DirNames+0x20 (ram:80038E58): 0 -> 827216717
+  mem g_DirNames+0x30 (ram:80038E68): 0 -> 827086412
+  mem g_DirNames+0x40 (ram:80038E78): 0 -> 808542001
+  mem g_DirNames+0x44 (ram:80038E7C): 0 -> 1178686510
+  mem g_DirNames+0x48 (ram:80038E80): 0 -> 12603
+  mem g_DirNames+0x50 (ram:80038E88): 0 -> 774987569
+  mem g_DirNames+0x54 (ram:80038E8C): 0 -> 994333506
+  mem g_DirNames+0x58 (ram:80038E90): 0 -> 49
+  mem g_DirNames+0x60 (ram:80038E98): 0 -> 810570580
+  mem g_DirNames+0x70 (ram:80038EA8): 0 -> 1597071153
+  mem g_DirNames+0x74 (ram:80038EAC): 0 -> 1412313411
+  mem g_DirNames+0x78 (ram:80038EB0): 0 -> 825970771
+  mem g_DirNames+0x80 (ram:80038EB8): 0 -> 1597071153
+  mem g_DirNames+0x84 (ram:80038EBC): 0 -> 1412313667
+  mem g_DirNames+0x88 (ram:80038EC0): 0 -> 825970771
+  mem g_DirNames+0x90 (ram:80038EC8): 0 -> 1597071153
+  mem g_DirNames+0x94 (ram:80038ECC): 0 -> 1412313923
+  mem g_DirNames+0x98 (ram:80038ED0): 0 -> 825970771
+  mem g_DirNames+0xA0 (ram:80038ED8): 0 -> 1597071153
+  mem g_DirNames+0xA4 (ram:80038EDC): 0 -> 1412314179
+  mem g_DirNames+0xA8 (ram:80038EE0): 0 -> 825970771
+  mem g_DirNames+0xB0 (ram:80038EE8): 0 -> 1597071153
+  mem g_DirNames+0xB4 (ram:80038EEC): 0 -> 1412314435
+  mem g_DirNames+0xB8 (ram:80038EF0): 0 -> 825970771
+  mem g_DirNames+0xC0 (ram:80038EF8): 0 -> 1597071153
+  mem g_DirNames+0xC4 (ram:80038EFC): 0 -> 1412314691
+  mem g_DirNames+0xC8 (ram:80038F00): 0 -> 825970771
+  mem g_DirNames+0xD0 (ram:80038F08): 0 -> 1597071153
+  mem g_DirNames+0xD4 (ram:80038F0C): 0 -> 1412314947
+  mem g_DirNames+0xD8 (ram:80038F10): 0 -> 825970771
+  mem g_DirNames+0xE0 (ram:80038F18): 0 -> 1597071153
+  mem g_DirNames+0xE4 (ram:80038F1C): 0 -> 1412315203
+  mem g_DirNames+0xE8 (ram:80038F20): 0 -> 825970771
+  mem g_DirNames+0xF0 (ram:80038F28): 0 -> 1597071153
+  mem g_DirNames+0xF4 (ram:80038F2C): 0 -> 1412315459
+  mem g_DirNames+0xF8 (ram:80038F30): 0 -> 825970771
+  mem g_DirNames+0x100 (ram:80038F38): 0 -> 828322125
+  mem g_DirNames+0x104 (ram:80038F3C): 0 -> 994203182
+  mem g_DirNames+0x108 (ram:80038F40): 0 -> 49
+  mem g_DirNames+0x110 (ram:80038F48): 0 -> 1431586130
+  mem g_DirNames+0x114 (ram:80038F4C): 0 -> 1412320850
+  mem g_DirNames+0x118 (ram:80038F50): 0 -> 825969993
+  mem g_DirLocs+0x8 (ram:80039640): 0 -> 1303
+  mem g_DirLocs+0xC (ram:80039644): 0 -> 1
+  mem g_DirLocs+0x10 (ram:80039648): 0 -> 1676
+  mem g_DirLocs+0x14 (ram:8003964C): 0 -> 1
+  mem g_DirLocs+0x18 (ram:80039650): 0 -> 1677
+  mem g_DirLocs+0x1C (ram:80039654): 0 -> 1
+  mem g_DirLocs+0x20 (ram:80039658): 0 -> 1974
+  mem g_DirLocs+0x24 (ram:8003965C): 0 -> 838960
+  mem g_DirLocs+0x28 (ram:80039660): 0 -> 1678
+  mem g_DirLocs+0x2C (ram:80039664): 0 -> 605788
+  mem g_DirLocs+0x30 (ram:80039668): 0 -> 5939
+  mem g_DirLocs+0x34 (ram:8003966C): 0 -> 1
+  mem g_DirLocs+0x38 (ram:80039670): 0 -> 5940
+  mem g_DirLocs+0x3C (ram:80039674): 0 -> 73696
+  mem g_DirLocs+0x40 (ram:80039678): 0 -> 5976
+  mem g_DirLocs+0x44 (ram:8003967C): 0 -> 63586
+  mem g_DirLocs+0x48 (ram:80039680): 0 -> 6008
+  mem g_DirLocs+0x4C (ram:80039684): 0 -> 67938
+  mem g_DirLocs+0x50 (ram:80039688): 0 -> 6042
+  mem g_DirLocs+0x54 (ram:8003968C): 0 -> 69996
+  mem g_DirLocs+0x58 (ram:80039690): 0 -> 6077
+  mem g_DirLocs+0x5C (ram:80039694): 0 -> 66652
+  mem g_DirLocs+0x60 (ram:80039698): 0 -> 6110
+  mem g_DirLocs+0x64 (ram:8003969C): 0 -> 72588
+  mem g_DirLocs+0x68 (ram:800396A0): 0 -> 6146
+  mem g_DirLocs+0x6C (ram:800396A4): 0 -> 80858
+  mem g_DirLocs+0x70 (ram:800396A8): 0 -> 6186
+  mem g_DirLocs+0x74 (ram:800396AC): 0 -> 81264
+  mem g_DirLocs+0x78 (ram:800396B0): 0 -> 6226
+  mem g_DirLocs+0x7C (ram:800396B4): 0 -> 61236
+  mem g_DirLocs+0x80 (ram:800396B8): 0 -> 2793
+  mem g_DirLocs+0x84 (ram:800396BC): 0 -> 3220672
+  mem g_DirLocs+0x88 (ram:800396C0): 0 -> 940
+  mem g_DirLocs+0x8C (ram:800396C4): 0 -> 245780
+  mem g_DirVals+0x8 (ram:80039A40): 0 -> 1096040772
+  mem g_DirVals+0xC (ram:80039A44): 0 -> 1923257489
+  mem g_DirVals+0x10 (ram:80039A48): 0 -> 2750343901
+  mem g_DirVals+0x14 (ram:80039A4C): 0 -> 2750343901
+  mem g_DirVals+0x18 (ram:80039A50): 0 -> 2750343901
+  mem g_DirVals+0x1C (ram:80039A54): 0 -> 3560914481
+  mem g_DirVals+0x20 (ram:80039A58): 0 -> 3560914481
+  mem g_DirVals+0x24 (ram:80039A5C): 0 -> 3560914481
+  mem g_DirVals+0x28 (ram:80039A60): 0 -> 3560914481
+  mem g_DirVals+0x2C (ram:80039A64): 0 -> 3560914481
+  mem g_DirVals+0x30 (ram:80039A68): 0 -> 3560914481
+  mem g_DirVals+0x34 (ram:80039A6C): 0 -> 3560914481
+  mem g_DirVals+0x38 (ram:80039A70): 0 -> 3560914481
+  mem g_DirVals+0x3C (ram:80039A74): 0 -> 3560914481
+  mem g_DirVals+0x40 (ram:80039A78): 0 -> 2750343901
+  mem g_LevelExitReason (ram:80039C58): 4 -> 1
+  mem g.g_LevelReloads: 0 -> 1
+  mem g_ScreenColorR (ram:80039D24): 0 -> 6179919
+  mem g_DirNameNext (ram:80039D34): 2147716680 -> 2147716952
+  mem g_DirLocNext (ram:80039D3C): 2147718720 -> 2147718856
+  mem g_DirValNext (ram:80039D40): 2147719740 -> 2147719808
+  mem g_HeapPeak (ram:80039D58): 0 -> 15363
+  mem g_HeapSerial (ram:80039D70): 65536 -> 131072
+  mem g_HeapMinFree (ram:80039D80): 76671 -> 61308
+  mem g.g_Zones[0].x0: 0 -> -13756
+  mem g.g_Zones[0].z0: 0 -> 10287
+  mem g.g_Zones[0].x1: 0 -> -3024
+  mem g.g_Zones[0].z1: 0 -> 17902
+  mem g.g_Zones[0].numNodes: 0 -> 125
+  mem g.g_Zones[0].numIndices: 0 -> 1496
+  mem g.g_Zones[0].numTris: 0 -> 854
+  mem g.g_Zones[0].numVerts: 0 -> 531
+  mem g.g_Zones[0].numNormals: 0 -> 734
+  mem g.g_Zones[0].nodes: 0 -> ram:8013A302
+  mem g.g_Zones[0].indices: 0 -> ram:8013A6EA
+  mem g.g_Zones[0].verts: 0 -> ram:8013B29C
+  mem g.g_Zones[0].normals: 0 -> ram:8013C334
+  mem g.g_Zones[0].tris: 0 -> ram:8013DA24
+  mem g.g_Zones[1].x0: 0 -> -4214
+  mem g.g_Zones[1].z0: 0 -> 12386
+  mem g.g_Zones[1].x1: 0 -> 8505
+  mem g.g_Zones[1].z1: 0 -> 18792
+  mem g.g_Zones[1].numNodes: 0 -> 121
+  mem g.g_Zones[1].numIndices: 0 -> 1365
+  mem g.g_Zones[1].numTris: 0 -> 721
+  mem g.g_Zones[1].numVerts: 0 -> 461
+  mem g.g_Zones[1].numNormals: 0 -> 696
+  mem g.g_Zones[1].nodes: 0 -> ram:80123FBE
+  mem g.g_Zones[1].indices: 0 -> ram:80124386
+  mem g.g_Zones[1].verts: 0 -> ram:80124E30
+  mem g.g_Zones[1].normals: 0 -> ram:80125C98
+  mem g.g_Zones[1].tris: 0 -> ram:80127258
+  mem g.g_Zones[2].x0: 0 -> 990
+  mem g.g_Zones[2].z0: 0 -> 6990
+  mem g.g_Zones[2].x1: 0 -> 10567
+  mem g.g_Zones[2].z1: 0 -> 15310
+  mem g.g_Zones[2].numNodes: 0 -> 113
+  mem g.g_Zones[2].numIndices: 0 -> 1271
+  mem g.g_Zones[2].numTris: 0 -> 705
+  mem g.g_Zones[2].numVerts: 0 -> 484
+  mem g.g_Zones[2].numNormals: 0 -> 628
+  mem g.g_Zones[2].nodes: 0 -> ram:80110E42
+  mem g.g_Zones[2].indices: 0 -> ram:801111CA
+  mem g.g_Zones[2].verts: 0 -> ram:80111BB8
+  mem g.g_Zones[2].normals: 0 -> ram:80112AD8
+  mem g.g_Zones[2].tris: 0 -> ram:80113E78
+  mem g.g_Zones[3].x0: 0 -> -3839
+  mem g.g_Zones[3].z0: 0 -> -2689
+  mem g.g_Zones[3].x1: 0 -> 5104
+  mem g.g_Zones[3].z1: 0 -> 8741
+  mem g.g_Zones[3].numNodes: 0 -> 145
+  mem g.g_Zones[3].numIndices: 0 -> 1893
+  mem g.g_Zones[3].numTris: 0 -> 958
+  mem g.g_Zones[3].numVerts: 0 -> 583
+  mem g.g_Zones[3].numNormals: 0 -> 898
+  mem g.g_Zones[3].nodes: 0 -> ram:800FB586
+  mem g.g_Zones[3].indices: 0 -> ram:800FBA0E
+  mem g.g_Zones[3].verts: 0 -> ram:800FC8D8
+  mem g.g_Zones[3].normals: 0 -> ram:800FDB10
+  mem g.g_Zones[3].tris: 0 -> ram:800FF720
+  mem g_CollTriCount (ram:80090E88): 0 -> 23200
+  mem g.g_VoiceState[0]: 0 -> 1
+  mem g_SoundBanks (ram:800910E8): 0 -> 45072
+  mem g_SoundBanks+0x4 (ram:800910EC): 0 -> 287968
+  mem g_SoundBanks+0x8 (ram:800910F0): 0 -> 343536
+  mem g_SoundBanks+0xC (ram:800910F4): 0 -> 360528
+  mem g_SoundBanks+0x20 (ram:80091108): 0 -> 2148083260
+  mem g_SoundBanks+0x24 (ram:8009110C): 0 -> 2148083772
+  mem g_SoundBanks+0x28 (ram:80091110): 0 -> 2148084284
+  mem g_SoundBanks+0x2C (ram:80091114): 0 -> 2148084796
+  mem g.g_Voices[1].snd: 0 -> 19
+  mem g.g_Voices[1].volume: 0 -> 16711680
+  mem g.g_Voices[1].baseVolume: 0 -> 131072
+  mem g.g_Voices[1].pitch: 0 -> 32768
+  mem g.g_Voices[1].x: 0 -> -12982
+  mem g.g_Voices[1].y: 0 -> 484
+  mem g.g_Voices[1].z: 0 -> 16965
+  mem g.g_Voices[2].snd: 0 -> 32
+  mem g.g_Voices[2].volume: 0 -> 8388608
+  mem g.g_Voices[2].baseVolume: 0 -> 65536
+  mem g.g_Voices[2].pitch: 0 -> 65536
+  mem g.g_Voices[2].pitchRand: 0 -> 13107
+  mem g.g_Voices[2].x: 0 -> -12982
+  mem g.g_Voices[2].y: 0 -> 484
+  mem g.g_Voices[2].z: 0 -> 16965
+  mem g.g_Voices[3].snd: 0 -> 23
+  mem g.g_Voices[3].volume: 0 -> 8388608
+  mem g.g_Voices[3].baseVolume: 0 -> 65536
+  mem g.g_Voices[3].pitch: 0 -> 32767
+  mem g.g_Voices[3].x: 0 -> -12982
+  mem g.g_Voices[3].y: 0 -> 484
+  mem g.g_Voices[3].z: 0 -> 16965
+  mem g.g_Voices[4].snd: 0 -> 32
+  mem g.g_Voices[4].volume: 0 -> 8388608
+  mem g.g_Voices[4].baseVolume: 0 -> 65536
+  mem g.g_Voices[4].pitch: 0 -> 65536
+  mem g.g_Voices[4].pitchRand: 0 -> 13107
+  mem g.g_Voices[4].x: 0 -> -12982
+  mem g.g_Voices[4].y: 0 -> 449
+  mem g.g_Voices[4].z: 0 -> 16965
+  mem g.g_Voices[5].snd: 0 -> 1
+  mem g.g_Voices[5].bank: 0 -> 2
+  mem g.g_Voices[5].volume: 0 -> 8388608
+  mem g.g_Voices[5].baseVolume: 0 -> 65536
+  mem g.g_Voices[5].pitch: 0 -> 32767
+  mem g.g_Voices[5].x: 0 -> -12982
+  mem g.g_Voices[5].y: 0 -> 484
+  mem g.g_Voices[5].z: 0 -> 16965
+  mem g.g_Voices[6].snd: 0 -> 1
+  mem g.g_Voices[6].bank: 0 -> 2
+  mem g.g_Voices[6].volume: 0 -> 16711680
+  mem g.g_Voices[6].baseVolume: 0 -> 131072
+  mem g.g_Voices[6].pitch: 0 -> 32767
+  mem g.g_Voices[6].x: 0 -> -12982
+  mem g.g_Voices[6].y: 0 -> 484
+  mem g.g_Voices[6].z: 0 -> 16965
+  mem g_SoundTonePitch (ram:8009163C): 0 -> 134219776
+  mem g_SoundTonePitch+0x4 (ram:80091640): 0 -> 134219776
+  mem g_SoundTonePitch+0x10 (ram:8009164C): 0 -> 134219776
+  mem g_SoundTonePitch+0x14 (ram:80091650): 0 -> 134219776
+  mem g_SoundTonePitch+0x20 (ram:8009165C): 0 -> 134219776
+  mem g_SoundTonePitch+0x24 (ram:80091660): 0 -> 134219776
+  mem g_SoundTonePitch+0x30 (ram:8009166C): 0 -> 134219776
+  mem g_SoundTonePitch+0x34 (ram:80091670): 0 -> 134219776
+  mem g_SoundTonePitch+0x40 (ram:8009167C): 0 -> 134219776
+  mem g_SoundTonePitch+0x44 (ram:80091680): 0 -> 134219776
+  mem g_SoundTonePitch+0x50 (ram:8009168C): 0 -> 134219776
+  mem g_SoundTonePitch+0x54 (ram:80091690): 0 -> 134219776
+  mem g_SoundTonePitch+0x60 (ram:8009169C): 0 -> 134219776
+  mem g_SoundTonePitch+0x64 (ram:800916A0): 0 -> 134219776
+  mem g_SoundTonePitch+0x70 (ram:800916AC): 0 -> 134219776
+  mem g_SoundTonePitch+0x74 (ram:800916B0): 0 -> 134219776
+  mem g_SoundTonePitch+0x80 (ram:800916BC): 0 -> 134219776
+  mem g_SoundTonePitch+0x84 (ram:800916C0): 0 -> 134219776
+  mem g_SoundTonePitch+0x90 (ram:800916CC): 0 -> 134219776
+  mem g_SoundTonePitch+0x94 (ram:800916D0): 0 -> 134219776
+  mem g_SoundTonePitch+0xA0 (ram:800916DC): 0 -> 134219776
+  mem g_SoundTonePitch+0xA4 (ram:800916E0): 0 -> 134219776
+  mem g_SoundTonePitch+0xB0 (ram:800916EC): 0 -> 134219776
+  mem g_SoundTonePitch+0xB4 (ram:800916F0): 0 -> 134219776
+  mem g_SoundTonePitch+0xC0 (ram:800916FC): 0 -> 134219776
+  mem g_SoundTonePitch+0xC4 (ram:80091700): 0 -> 134219776
+  mem g_SoundTonePitch+0xD0 (ram:8009170C): 0 -> 134219776
+  mem g_SoundTonePitch+0xD4 (ram:80091710): 0 -> 134219776
+  mem g_SoundTonePitch+0xE0 (ram:8009171C): 0 -> 134219776
+  mem g_SoundTonePitch+0xE4 (ram:80091720): 0 -> 134219776
+  mem g_SoundTonePitch+0xF0 (ram:8009172C): 0 -> 134219776
+  mem g_SoundTonePitch+0xF4 (ram:80091730): 0 -> 134219776
+  mem g_SoundTonePitch+0x100 (ram:8009173C): 0 -> 134219776
+  mem g_SoundTonePitch+0x104 (ram:80091740): 0 -> 134219776
+  mem g_SoundTonePitch+0x110 (ram:8009174C): 0 -> 134219776
+  mem g_SoundTonePitch+0x114 (ram:80091750): 0 -> 134219776
+  mem g_SoundTonePitch+0x120 (ram:8009175C): 0 -> 134219776
+  mem g_SoundTonePitch+0x124 (ram:80091760): 0 -> 134219776
+  mem g_SoundTonePitch+0x130 (ram:8009176C): 0 -> 134219776
+  mem g_SoundTonePitch+0x134 (ram:80091770): 0 -> 134219776
+  mem g_SoundTonePitch+0x140 (ram:8009177C): 0 -> 134219776
+  mem g_SoundTonePitch+0x144 (ram:80091780): 0 -> 134219776
+  mem g_SoundTonePitch+0x150 (ram:8009178C): 0 -> 134219776
+  mem g_SoundTonePitch+0x154 (ram:80091790): 0 -> 134219776
+  mem g_SoundTonePitch+0x160 (ram:8009179C): 0 -> 134219776
+  mem g_SoundTonePitch+0x164 (ram:800917A0): 0 -> 134219776
+  mem g_SoundTonePitch+0x170 (ram:800917AC): 0 -> 134219776
+  mem g_SoundTonePitch+0x174 (ram:800917B0): 0 -> 134219776
+  mem g_SoundTonePitch+0x180 (ram:800917BC): 0 -> 134219776
+  mem g_SoundTonePitch+0x184 (ram:800917C0): 0 -> 134219776
+  mem ... (265027 cambios más)

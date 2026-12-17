@@ -1,0 +1,141 @@
+# rcos SDK 0x8001C908 firma: (SDK: a0-a3 -> v0)
+llamada 1 paso=0
+  arg a0:u32=0
+  arg a1:u32=x86:004BF241
+  arg a2:u32=&Text_Clear
+  arg a3:u32=x86:0047BC28
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=0,0 h=0
+  vuelve=4096 (0x00001000)
+llamada 2 paso=0
+  arg a0:u32=x86:00000080
+  arg a1:u32=x86:004BF241
+  arg a2:u32=&Text_Clear
+  arg a3:u32=x86:00001000
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=0,0 h=0
+  vuelve=4017 (0x00000FB1)
+llamada 3 paso=0
+  arg a0:u32=x86:00000080
+  arg a1:u32=x86:00000080
+  arg a2:u32=x86:00000FB1
+  arg a3:u32=x86:00001000
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=0,0 h=0
+  vuelve=4017 (0x00000FB1)
+llamada 4 paso=0
+  arg a0:u32=x86:00000100
+  arg a1:u32=x86:00000080
+  arg a2:u32=x86:00000FB1
+  arg a3:u32=x86:00000FB1
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=0,0 h=0
+  vuelve=3784 (0x00000EC8)
+llamada 5 paso=0
+  arg a0:u32=x86:00000100
+  arg a1:u32=x86:00000100
+  arg a2:u32=x86:00000EC8
+  arg a3:u32=x86:00000FB1
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=0,0 h=0
+  vuelve=3784 (0x00000EC8)
+llamada 6 paso=0
+  arg a0:u32=x86:00000180
+  arg a1:u32=x86:00000100
+  arg a2:u32=x86:00000EC8
+  arg a3:u32=x86:00000EC8
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=0,0 h=0
+  vuelve=3406 (0x00000D4E)
+llamada 7 paso=0
+  arg a0:u32=x86:00000180
+  arg a1:u32=x86:00000180
+  arg a2:u32=x86:00000D4E
+  arg a3:u32=x86:00000EC8
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=0,0 h=0
+  vuelve=3406 (0x00000D4E)
+llamada 8 paso=0
+  arg a0:u32=x86:00000200
+  arg a1:u32=x86:00000180
+  arg a2:u32=x86:00000D4E
+  arg a3:u32=x86:00000D4E
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=0,0 h=0
+  vuelve=2896 (0x00000B50)
+llamada 9 paso=0
+  arg a0:u32=x86:00000200
+  arg a1:u32=x86:00000200
+  arg a2:u32=x86:00000B50
+  arg a3:u32=x86:00000D4E
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=0,0 h=0
+  vuelve=2896 (0x00000B50)
+llamada 10 paso=0
+  arg a0:u32=x86:00000280
+  arg a1:u32=x86:00000200
+  arg a2:u32=x86:00000B50
+  arg a3:u32=x86:00000B50
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=0,0 h=0
+  vuelve=2276 (0x000008E4)
+llamada 11 paso=0
+  arg a0:u32=x86:00000280
+  arg a1:u32=x86:00000280
+  arg a2:u32=x86:000008E4
+  arg a3:u32=x86:00000B50
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=0,0 h=0
+  vuelve=2276 (0x000008E4)
+llamada 12 paso=0
+  arg a0:u32=x86:00000300
+  arg a1:u32=x86:00000280
+  arg a2:u32=x86:000008E4
+  arg a3:u32=x86:000008E4
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=0,0 h=0
+  vuelve=1567 (0x0000061F)
+llamada 13 paso=0
+  arg a0:u32=x86:00000300
+  arg a1:u32=x86:00000300
+  arg a2:u32=x86:0000061F
+  arg a3:u32=x86:000008E4
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=0,0 h=0
+  vuelve=1567 (0x0000061F)
+llamada 14 paso=0
+  arg a0:u32=x86:00000380
+  arg a1:u32=x86:00000300
+  arg a2:u32=x86:0000061F
+  arg a3:u32=x86:0000061F
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=0,0 h=0
+  vuelve=799 (0x0000031F)
+llamada 15 paso=0
+  arg a0:u32=x86:00000380
+  arg a1:u32=x86:00000380
+  arg a2:u32=x86:0000031F
+  arg a3:u32=x86:0000061F
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=0,0 h=0
+  vuelve=799 (0x0000031F)
+llamada 16 paso=0
+  arg a0:u32=x86:00000400
+  arg a1:u32=x86:00000380
+  arg a2:u32=x86:0000031F
+  arg a3:u32=x86:0000031F
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=0,0 h=0
+  vuelve=0 (0x00000000)
+llamada 17 paso=0
+  arg a0:u32=x86:00000400
+  arg a1:u32=x86:00000400
+  arg a2:u32=0
+  arg a3:u32=x86:0000031F
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=0,0 h=0
+  vuelve=0 (0x00000000)
+llamada 18 paso=0
+  arg a0:u32=x86:00000480
+  arg a1:u32=x86:00000400
+  arg a2:u32=0
+  arg a3:u32=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=0,0 h=0
+  vuelve=4294966497 (0xFFFFFCE1)
+llamada 19 paso=0
+  arg a0:u32=x86:00000480
+  arg a1:u32=x86:00000480
+  arg a2:u32=x86:FFFFFCE1
+  arg a3:u32=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=0,0 h=0
+  vuelve=4294966497 (0xFFFFFCE1)
+llamada 20 paso=0
+  arg a0:u32=x86:00000500
+  arg a1:u32=x86:00000480
+  arg a2:u32=x86:FFFFFCE1
+  arg a3:u32=x86:FFFFFCE1
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=0,0 h=0
+  vuelve=4294965729 (0xFFFFF9E1)

@@ -1,0 +1,34 @@
+# crates/sim/src/enemigo.rs
+# - '                vida: VIDA_NUBE,'
+# + '                vida: VIDA_NUBE - 1,'
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\tools\oraculo)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\net)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\app)
+    Finished `release` profile [optimized] target(s) in 59.85s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 1 test
+test dust_puff_add ... DustPuff_Add: 0 llamadas comparadas (0 sin el azar del tono); saltadas {"primera nube ocupada": 2}
+  4_1 llamada 1 (paso 210): life: port 59, nativo 60
+  4_2 llamada 1 (paso 559): life: port 59, nativo 60
+  4_3 llamada 1 (paso 1501): life: port 59, nativo 60
+  5_1 llamada 1 (paso 448): life: port 59, nativo 60
+  5_3 llamada 1 (paso 431): life: port 59, nativo 60
+  9_2 llamada 1 (paso 1113): life: port 59, nativo 60
+
+thread 'dust_puff_add' (20144) panicked at tools\oraculo\tests\t5_m03.rs:147:9:
+DustPuff_Add: 6 llamadas distintas del nativo; la primera: 4_1 llamada 1 (paso 210): life: port 59, nativo 60
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    dust_puff_add
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 28 filtered out; finished in 0.05s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

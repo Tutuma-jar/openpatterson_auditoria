@@ -1,0 +1,10 @@
+ambito_envia_otro t6:guiones_eventos,guiones_estado
+guion_de_entidad t6:guiones_eventos,guiones_estado
+manejador_otro t6:guiones_eventos,guiones_estado
+jugadores_despues t6:guiones_eventos,guiones_estado
+vida_sin_vaciar t6:guiones_eventos,guiones_estado
+volumen_otro_al_reves t6:guiones_eventos,guiones_estado
+bits_guion_corridos t6:guiones_eventos,guiones_estado
+mandar_otro_mensaje t6:guiones_eventos,guiones_estado
+recogible_mas_1 replay
+inicio_mas_1 replay

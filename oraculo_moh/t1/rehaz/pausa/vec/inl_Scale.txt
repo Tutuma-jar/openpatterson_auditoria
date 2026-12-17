@@ -1,0 +1,221 @@
+# inl_Scale src/level/inlines.h:242 static firma: v t:s32 d:p out:p
+llamada 1 paso=39
+  desde Coll_RayTris
+  arg t:s32=2403
+  arg d:p=scratch:1F800018
+  arg out:p=scratch:1F800010
+  *d[0..32]=CD 08 81 00 CA FC E3 01 21 42 49 0F 1E CF E3 01 85 40 1B 0E C1 00 9C 00 A1 00 94 00 04 01 96 00
+  *out[0..32]=FA 00 00 00 AF CE E3 01 CD 08 81 00 CA FC E3 01 21 42 49 0F 1E CF E3 01 85 40 1B 0E C1 00 9C 00
+  gte rot=-12232,287,16691,0,4096,0,-9979,416,15869 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  despues *out[0..32]=29 05 4B 00 1D FE E3 01 CD 08 81 00 CA FC E3 01 21 42 49 0F 1E CF E3 01 85 40 1B 0E C1 00 9C 00
+  mem scratch:1F800010: 250 -> 4916521
+  mem scratch:1F800014: 31706799 -> 31718941
+llamada 2 paso=39
+  desde Coll_RayTris
+  arg t:s32=2728
+  arg d:p=scratch:1F800018
+  arg out:p=scratch:1F800010
+  *d[0..32]=CD 08 81 00 CA FC E3 01 84 01 85 FF 89 FF E3 01 09 00 B4 FF FE FD 9C 00 0D 00 30 00 F9 FF 96 00
+  *out[0..32]=61 D5 6A 01 50 3F E3 01 CD 08 81 00 CA FC E3 01 84 01 85 FF 89 FF E3 01 09 00 B4 FF FE FD 9C 00
+  gte rot=-12232,287,16691,0,-123,-1,-9979,416,15869 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  despues *out[0..32]=DC 05 55 00 DC FD E3 01 CD 08 81 00 CA FC E3 01 84 01 85 FF 89 FF E3 01 09 00 B4 FF FE FD 9C 00
+  mem scratch:1F800010: 23778657 -> 5572060
+  mem scratch:1F800014: 31670096 -> 31718876
+llamada 3 paso=39
+  desde Coll_RayTris
+  arg t:s32=2585
+  arg d:p=scratch:1F800018
+  arg out:p=scratch:1F800010
+  *d[0..32]=CD 08 81 00 CA FC E3 01 00 01 C8 FF 92 FF E3 01 D2 FE ED FF 48 FE 9C 00 05 00 23 00 FA FF 96 00
+  *out[0..32]=14 D6 74 01 0F 3F E3 01 CD 08 81 00 CA FC E3 01 00 01 C8 FF 92 FF E3 01 D2 FE ED FF 48 FE 9C 00
+  gte rot=-12232,287,16691,0,-56,-1,-9979,416,15869 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  despues *out[0..32]=8D 05 51 00 F9 FD E3 01 CD 08 81 00 CA FC E3 01 00 01 C8 FF 92 FF E3 01 D2 FE ED FF 48 FE 9C 00
+  mem scratch:1F800010: 24434196 -> 5309837
+  mem scratch:1F800014: 31670031 -> 31718905
+llamada 4 paso=39
+  desde Coll_RayTris
+  arg t:s32=2531
+  arg d:p=scratch:1F800018
+  arg out:p=scratch:1F800010
+  *d[0..32]=CD 08 81 00 CA FC E3 01 B1 00 C4 FF AF FF E3 01 3F FF C2 FF F4 FD 9C 00 06 00 1A 00 FA FF 96 00
+  *out[0..32]=C5 D5 70 01 2C 3F E3 01 CD 08 81 00 CA FC E3 01 B1 00 C4 FF AF FF E3 01 3F FF C2 FF F4 FD 9C 00
+  gte rot=-12232,287,16691,0,-60,-1,-9979,416,15869 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  despues *out[0..32]=70 05 4F 00 04 FE E3 01 CD 08 81 00 CA FC E3 01 B1 00 C4 FF AF FF E3 01 3F FF C2 FF F4 FD 9C 00
+  mem scratch:1F800010: 24171973 -> 5178736
+  mem scratch:1F800014: 31670060 -> 31718916
+llamada 5 paso=39
+  desde Coll_RayTris
+  arg t:s32=2454
+  arg d:p=scratch:1F800018
+  arg out:p=scratch:1F800010
+  *d[0..32]=CD 08 81 00 CA FC E3 01 94 00 C2 FF BA FF E3 01 1A 00 C2 FF 12 FF 9C 00 02 00 08 00 FE FF 96 00
+  *out[0..32]=A8 D5 6E 01 37 3F E3 01 CD 08 81 00 CA FC E3 01 94 00 C2 FF BA FF E3 01 1A 00 C2 FF 12 FF 9C 00
+  gte rot=-12232,287,16691,0,-62,-1,-9979,416,15869 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  despues *out[0..32]=45 05 4D 00 13 FE E3 01 CD 08 81 00 CA FC E3 01 94 00 C2 FF BA FF E3 01 1A 00 C2 FF 12 FF 9C 00
+  mem scratch:1F800010: 24040872 -> 5047621
+  mem scratch:1F800014: 31670071 -> 31718931
+llamada 6 paso=39
+  desde Coll_RayTris
+  arg t:s32=2427
+  arg d:p=scratch:1F800018
+  arg out:p=scratch:1F800010
+  *d[0..32]=CD 08 81 00 CA FC E3 01 03 00 DF FF DB FE E3 01 7B FF 58 00 22 00 9C 00 06 00 09 00 FE FF 96 00
+  *out[0..32]=7D D5 6C 01 46 3F E3 01 CD 08 81 00 CA FC E3 01 03 00 DF FF DB FE E3 01 7B FF 58 00 22 00 9C 00
+  gte rot=-12232,287,16691,0,-33,-1,-9979,416,15869 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  despues *out[0..32]=36 05 4C 00 18 FE E3 01 CD 08 81 00 CA FC E3 01 03 00 DF FF DB FE E3 01 7B FF 58 00 22 00 9C 00
+  mem scratch:1F800010: 23909757 -> 4982070
+  mem scratch:1F800014: 31670086 -> 31718936
+llamada 7 paso=39
+  desde Coll_RayTris
+  arg t:s32=2461
+  arg d:p=scratch:1F800018
+  arg out:p=scratch:1F800010
+  *d[0..32]=CD 08 81 00 CA FC E3 01 F4 FF DE FF E0 FE E3 01 9A FF 1F 00 12 FF 9C 00 04 00 06 00 FF FF 96 00
+  *out[0..32]=6E D5 6B 01 4B 3F E3 01 CD 08 81 00 CA FC E3 01 F4 FF DE FF E0 FE E3 01 9A FF 1F 00 12 FF 9C 00
+  gte rot=-12232,287,16691,0,-34,-1,-9979,416,15869 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  despues *out[0..32]=49 05 4D 00 12 FE E3 01 CD 08 81 00 CA FC E3 01 F4 FF DE FF E0 FE E3 01 9A FF 1F 00 12 FF 9C 00
+  mem scratch:1F800010: 23844206 -> 5047625
+  mem scratch:1F800014: 31670091 -> 31718930
+llamada 8 paso=39
+  desde Coll_RayTris
+  arg t:s32=2500
+  arg d:p=scratch:1F800018
+  arg out:p=scratch:1F800010
+  *d[0..32]=CD 08 81 00 CA FC E3 01 E9 FF DF FF F7 FD E3 01 E2 FF 00 00 1D FF 9C 00 01 00 02 00 FF FF 96 00
+  *out[0..32]=81 D5 6C 01 45 3F E3 01 CD 08 81 00 CA FC E3 01 E9 FF DF FF F7 FD E3 01 E2 FF 00 00 1D FF 9C 00
+  gte rot=-12232,287,16691,0,-33,-1,-9979,416,15869 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  despues *out[0..32]=5F 05 4E 00 0A FE E3 01 CD 08 81 00 CA FC E3 01 E9 FF DF FF F7 FD E3 01 E2 FF 00 00 1D FF 9C 00
+  mem scratch:1F800010: 23909761 -> 5113183
+  mem scratch:1F800014: 31670085 -> 31718922
+llamada 9 paso=39
+  desde Coll_RayTris
+  arg t:s32=2322
+  arg d:p=scratch:1F800018
+  arg out:p=scratch:1F800010
+  *d[0..32]=CD 08 81 00 CA FC E3 01 69 00 FF FF AE 00 E3 01 E6 FF 3E 00 EE 00 9C 00 FD FF F8 FF 01 00 96 00
+  *out[0..32]=97 D5 6D 01 3D 3F E3 01 CD 08 81 00 CA FC E3 01 69 00 FF FF AE 00 E3 01 E6 FF 3E 00 EE 00 9C 00
+  gte rot=-12232,287,16691,0,-1,-1,-9979,416,15869 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  despues *out[0..32]=FD 04 49 00 2E FE E3 01 CD 08 81 00 CA FC E3 01 69 00 FF FF AE 00 E3 01 E6 FF 3E 00 EE 00 9C 00
+  mem scratch:1F800010: 23975319 -> 4785405
+  mem scratch:1F800014: 31670077 -> 31718958
+llamada 10 paso=39
+  desde Coll_RayTris
+  arg t:s32=2496
+  arg d:p=scratch:1F800018
+  arg out:p=scratch:1F800010
+  *d[0..32]=CD 08 81 00 CA FC E3 01 07 00 FA FF D2 00 E3 01 8E 01 C7 FF AC 00 9C 00 02 00 14 00 00 00 96 00
+  *out[0..32]=35 D5 68 01 61 3F E3 01 CD 08 81 00 CA FC E3 01 07 00 FA FF D2 00 E3 01 8E 01 C7 FF AC 00 9C 00
+  gte rot=-12232,287,16691,0,-6,-1,-9979,416,15869 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  despues *out[0..32]=5C 05 4E 00 0B FE E3 01 CD 08 81 00 CA FC E3 01 07 00 FA FF D2 00 E3 01 8E 01 C7 FF AC 00 9C 00
+  mem scratch:1F800010: 23647541 -> 5113180
+  mem scratch:1F800014: 31670113 -> 31718923
+llamada 11 paso=40
+  desde Coll_RayTris
+  arg t:s32=2403
+  arg d:p=scratch:1F800018
+  arg out:p=scratch:1F800010
+  *d[0..32]=CD 08 81 00 CA FC 66 05 9C FA 10 F6 F0 09 66 05 9C FA 10 F6 F0 09 66 05 9C FA 10 F6 F0 09 66 05
+  *out[0..32]=9C FA 10 F6 F0 09 66 05 CD 08 81 00 CA FC 66 05 9C FA 10 F6 F0 09 66 05 9C FA 10 F6 F0 09 66 05
+  gte rot=-12232,287,16691,0,4096,0,-9979,416,15869 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  despues *out[0..32]=29 05 4B 00 1D FE 66 05 CD 08 81 00 CA FC 66 05 9C FA 10 F6 F0 09 66 05 9C FA 10 F6 F0 09 66 05
+  mem scratch:1F800010: 4128307868 -> 4916521
+  mem scratch:1F800014: 90573296 -> 90635805
+llamada 12 paso=40
+  desde Coll_RayTris
+  arg t:s32=2728
+  arg d:p=scratch:1F800018
+  arg out:p=scratch:1F800010
+  *d[0..32]=CD 08 81 00 CA FC 66 05 84 01 85 FF 89 FF 66 05 09 00 B4 FF FE FD 66 05 0D 00 30 00 F9 FF 66 05
+  *out[0..32]=61 D5 6A 01 50 3F 66 05 CD 08 81 00 CA FC 66 05 84 01 85 FF 89 FF 66 05 09 00 B4 FF FE FD 66 05
+  gte rot=-12232,287,16691,0,-123,-1,-9979,416,15869 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  despues *out[0..32]=DC 05 55 00 DC FD 66 05 CD 08 81 00 CA FC 66 05 84 01 85 FF 89 FF 66 05 09 00 B4 FF FE FD 66 05
+  mem scratch:1F800010: 23778657 -> 5572060
+  mem scratch:1F800014: 90586960 -> 90635740
+llamada 13 paso=40
+  desde Coll_RayTris
+  arg t:s32=2585
+  arg d:p=scratch:1F800018
+  arg out:p=scratch:1F800010
+  *d[0..32]=CD 08 81 00 CA FC 66 05 00 01 C8 FF 92 FF 66 05 D2 FE ED FF 48 FE 66 05 05 00 23 00 FA FF 66 05
+  *out[0..32]=14 D6 74 01 0F 3F 66 05 CD 08 81 00 CA FC 66 05 00 01 C8 FF 92 FF 66 05 D2 FE ED FF 48 FE 66 05
+  gte rot=-12232,287,16691,0,-56,-1,-9979,416,15869 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  despues *out[0..32]=8D 05 51 00 F9 FD 66 05 CD 08 81 00 CA FC 66 05 00 01 C8 FF 92 FF 66 05 D2 FE ED FF 48 FE 66 05
+  mem scratch:1F800010: 24434196 -> 5309837
+  mem scratch:1F800014: 90586895 -> 90635769
+llamada 14 paso=40
+  desde Coll_RayTris
+  arg t:s32=2531
+  arg d:p=scratch:1F800018
+  arg out:p=scratch:1F800010
+  *d[0..32]=CD 08 81 00 CA FC 66 05 B1 00 C4 FF AF FF 66 05 3F FF C2 FF F4 FD 66 05 06 00 1A 00 FA FF 66 05
+  *out[0..32]=C5 D5 70 01 2C 3F 66 05 CD 08 81 00 CA FC 66 05 B1 00 C4 FF AF FF 66 05 3F FF C2 FF F4 FD 66 05
+  gte rot=-12232,287,16691,0,-60,-1,-9979,416,15869 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  despues *out[0..32]=70 05 4F 00 04 FE 66 05 CD 08 81 00 CA FC 66 05 B1 00 C4 FF AF FF 66 05 3F FF C2 FF F4 FD 66 05
+  mem scratch:1F800010: 24171973 -> 5178736
+  mem scratch:1F800014: 90586924 -> 90635780
+llamada 15 paso=40
+  desde Coll_RayTris
+  arg t:s32=2454
+  arg d:p=scratch:1F800018
+  arg out:p=scratch:1F800010
+  *d[0..32]=CD 08 81 00 CA FC 66 05 94 00 C2 FF BA FF 66 05 1A 00 C2 FF 12 FF 66 05 02 00 08 00 FE FF 66 05
+  *out[0..32]=A8 D5 6E 01 37 3F 66 05 CD 08 81 00 CA FC 66 05 94 00 C2 FF BA FF 66 05 1A 00 C2 FF 12 FF 66 05
+  gte rot=-12232,287,16691,0,-62,-1,-9979,416,15869 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  despues *out[0..32]=45 05 4D 00 13 FE 66 05 CD 08 81 00 CA FC 66 05 94 00 C2 FF BA FF 66 05 1A 00 C2 FF 12 FF 66 05
+  mem scratch:1F800010: 24040872 -> 5047621
+  mem scratch:1F800014: 90586935 -> 90635795
+llamada 16 paso=40
+  desde Coll_RayTris
+  arg t:s32=2427
+  arg d:p=scratch:1F800018
+  arg out:p=scratch:1F800010
+  *d[0..32]=CD 08 81 00 CA FC 66 05 03 00 DF FF DB FE 66 05 7B FF 58 00 22 00 66 05 06 00 09 00 FE FF 66 05
+  *out[0..32]=7D D5 6C 01 46 3F 66 05 CD 08 81 00 CA FC 66 05 03 00 DF FF DB FE 66 05 7B FF 58 00 22 00 66 05
+  gte rot=-12232,287,16691,0,-33,-1,-9979,416,15869 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  despues *out[0..32]=36 05 4C 00 18 FE 66 05 CD 08 81 00 CA FC 66 05 03 00 DF FF DB FE 66 05 7B FF 58 00 22 00 66 05
+  mem scratch:1F800010: 23909757 -> 4982070
+  mem scratch:1F800014: 90586950 -> 90635800
+llamada 17 paso=40
+  desde Coll_RayTris
+  arg t:s32=2461
+  arg d:p=scratch:1F800018
+  arg out:p=scratch:1F800010
+  *d[0..32]=CD 08 81 00 CA FC 66 05 F4 FF DE FF E0 FE 66 05 9A FF 1F 00 12 FF 66 05 04 00 06 00 FF FF 66 05
+  *out[0..32]=6E D5 6B 01 4B 3F 66 05 CD 08 81 00 CA FC 66 05 F4 FF DE FF E0 FE 66 05 9A FF 1F 00 12 FF 66 05
+  gte rot=-12232,287,16691,0,-34,-1,-9979,416,15869 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  despues *out[0..32]=49 05 4D 00 12 FE 66 05 CD 08 81 00 CA FC 66 05 F4 FF DE FF E0 FE 66 05 9A FF 1F 00 12 FF 66 05
+  mem scratch:1F800010: 23844206 -> 5047625
+  mem scratch:1F800014: 90586955 -> 90635794
+llamada 18 paso=40
+  desde Coll_RayTris
+  arg t:s32=2500
+  arg d:p=scratch:1F800018
+  arg out:p=scratch:1F800010
+  *d[0..32]=CD 08 81 00 CA FC 66 05 E9 FF DF FF F7 FD 66 05 E2 FF 00 00 1D FF 66 05 01 00 02 00 FF FF 66 05
+  *out[0..32]=81 D5 6C 01 45 3F 66 05 CD 08 81 00 CA FC 66 05 E9 FF DF FF F7 FD 66 05 E2 FF 00 00 1D FF 66 05
+  gte rot=-12232,287,16691,0,-33,-1,-9979,416,15869 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  despues *out[0..32]=5F 05 4E 00 0A FE 66 05 CD 08 81 00 CA FC 66 05 E9 FF DF FF F7 FD 66 05 E2 FF 00 00 1D FF 66 05
+  mem scratch:1F800010: 23909761 -> 5113183
+  mem scratch:1F800014: 90586949 -> 90635786
+llamada 19 paso=40
+  desde Coll_RayTris
+  arg t:s32=2322
+  arg d:p=scratch:1F800018
+  arg out:p=scratch:1F800010
+  *d[0..32]=CD 08 81 00 CA FC 66 05 69 00 FF FF AE 00 66 05 E6 FF 3E 00 EE 00 66 05 FD FF F8 FF 01 00 66 05
+  *out[0..32]=97 D5 6D 01 3D 3F 66 05 CD 08 81 00 CA FC 66 05 69 00 FF FF AE 00 66 05 E6 FF 3E 00 EE 00 66 05
+  gte rot=-12232,287,16691,0,-1,-1,-9979,416,15869 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  despues *out[0..32]=FD 04 49 00 2E FE 66 05 CD 08 81 00 CA FC 66 05 69 00 FF FF AE 00 66 05 E6 FF 3E 00 EE 00 66 05
+  mem scratch:1F800010: 23975319 -> 4785405
+  mem scratch:1F800014: 90586941 -> 90635822
+llamada 20 paso=40
+  desde Coll_RayTris
+  arg t:s32=2496
+  arg d:p=scratch:1F800018
+  arg out:p=scratch:1F800010
+  *d[0..32]=CD 08 81 00 CA FC 66 05 07 00 FA FF D2 00 66 05 8E 01 C7 FF AC 00 66 05 02 00 14 00 00 00 66 05
+  *out[0..32]=35 D5 68 01 61 3F 66 05 CD 08 81 00 CA FC 66 05 07 00 FA FF D2 00 66 05 8E 01 C7 FF AC 00 66 05
+  gte rot=-12232,287,16691,0,-6,-1,-9979,416,15869 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  despues *out[0..32]=5C 05 4E 00 0B FE 66 05 CD 08 81 00 CA FC 66 05 07 00 FA FF D2 00 66 05 8E 01 C7 FF AC 00 66 05
+  mem scratch:1F800010: 23647541 -> 5113180
+  mem scratch:1F800014: 90586977 -> 90635787

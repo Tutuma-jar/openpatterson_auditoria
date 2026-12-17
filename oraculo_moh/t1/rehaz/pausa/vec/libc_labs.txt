@@ -1,0 +1,71 @@
+# libc_labs SDK 0x8001DB60 firma: (SDK: a0-a3 -> v0)
+llamada 1 paso=39
+  arg a0:u32=x86:FFFFFC38
+  arg a1:u32=0
+  arg a2:u32=0
+  arg a3:u32=0
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=968 (0x000003C8)
+llamada 2 paso=39
+  arg a0:u32=x86:000003A6
+  arg a1:u32=0
+  arg a2:u32=0
+  arg a3:u32=0
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=934 (0x000003A6)
+llamada 3 paso=39
+  arg a0:u32=x86:00003127
+  arg a1:u32=0
+  arg a2:u32=0
+  arg a3:u32=0
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=12583 (0x00003127)
+llamada 4 paso=39
+  arg a0:u32=x86:FFFFFFED
+  arg a1:u32=x86:016DD594
+  arg a2:u32=x86:01E33F3E
+  arg a3:u32=x86:8335E7B9
+  gte rot=-6215,-31947,3794,0,56,0,-9979,416,3 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=19 (0x00000013)
+llamada 5 paso=39
+  arg a0:u32=x86:FFFFFFFD
+  arg a1:u32=x86:016DD594
+  arg a2:u32=x86:01E33F3E
+  arg a3:u32=x86:8335E7B9
+  gte rot=-6215,-31947,3794,0,56,0,-9979,416,3 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3 (0x00000003)
+llamada 6 paso=40
+  arg a0:u32=x86:FFFFFFFD
+  arg a1:u32=x86:016DD594
+  arg a2:u32=x86:05663F3E
+  arg a3:u32=x86:8335E7B9
+  gte rot=-6215,-31947,3794,0,56,0,-9979,416,3 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3 (0x00000003)
+llamada 7 paso=41
+  arg a0:u32=x86:FFFFFFFE
+  arg a1:u32=x86:016DD594
+  arg a2:u32=x86:01E33F3E
+  arg a3:u32=x86:8335E7B9
+  gte rot=-6215,-31947,3794,0,56,0,-9979,416,3 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2 (0x00000002)
+llamada 8 paso=42
+  arg a0:u32=0
+  arg a1:u32=x86:016DD594
+  arg a2:u32=x86:01E33F3E
+  arg a3:u32=x86:8335E7B9
+  gte rot=-6215,-31947,3794,0,56,0,-9979,416,3 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0 (0x00000000)
+llamada 9 paso=43
+  arg a0:u32=x86:FFFFFFFF
+  arg a1:u32=x86:016DD594
+  arg a2:u32=x86:05663F3E
+  arg a3:u32=x86:8335E7B9
+  gte rot=-6215,-31947,3794,0,56,0,-9979,416,3 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=1 (0x00000001)
+llamada 10 paso=43
+  arg a0:u32=0
+  arg a1:u32=x86:016DD594
+  arg a2:u32=x86:05663F3E
+  arg a3:u32=x86:8335E7B9
+  gte rot=-6215,-31947,3794,0,56,0,-9979,416,3 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0 (0x00000000)

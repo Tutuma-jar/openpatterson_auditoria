@@ -1,0 +1,6 @@
+BASE FMT FALLA (15 diferencias)
+error: very complex type used. Consider factoring parts into `type` definitions
+  --> crates\app\src\lib.rs:79:14
+error: could not compile `app` (lib) due to 1 previous error
+error: could not compile `app` (lib test) due to 1 previous error
+BASE CLIPPY fin=0

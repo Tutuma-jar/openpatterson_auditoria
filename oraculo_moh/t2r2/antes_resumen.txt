@@ -1,0 +1,4 @@
+antes_mira 101
+antes_invuln 101
+antes_v 0
+FIN

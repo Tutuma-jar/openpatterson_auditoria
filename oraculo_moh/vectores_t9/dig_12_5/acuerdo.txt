@@ -1,0 +1,1 @@
+893 con el arma de tiro a tiro el cuerpo gira con Player_UpdateAim (spin.y, que sigue a la punta del arma hacia la mira) y anda según ese giro: en el 893 el jugador 0 tiene al 1 bajo la mira y su spin.y salta a -79 unidades frente a las -60 de la vista; el port anda según la vista (aproximación de la mira; hallazgo)

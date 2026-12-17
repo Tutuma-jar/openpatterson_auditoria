@@ -1,0 +1,48 @@
+cargo test --release -p oraculo --test t8_m07
+
+running 18 tests
+test decal_init_prim ... ok
+test camera_init ... ok
+test camera_shake ... ok
+test camara_de_la_muerte ... ok
+test camera_step_offsets ... ok
+test sky_fill_gradient_alt ... ok
+test moon_draw ... ok
+test camera_vista_animada ... ok
+test camera_reset_offsets ... ok
+test objdef_init_from_tsp ... ok
+test sky_fill_gradient ... ok
+test camera_build_matrix ... ok
+test stars_init ... ok
+test camera_update_muerte ... FAILED
+test flash_init ... ok
+test camera_update_primer_paso ... ok
+test camera_from_anim ... ok
+test camera_pose_model ... ok
+
+failures:
+
+---- camera_update_muerte stdout ----
+
+thread 'camera_update_muerte' (13784) panicked at tools\oraculo\tests\t8_m07.rs:1399:25:
+assertion `left == right` failed: agachado_1_3 paso 1529: metas
+  left: [[-393216, -3080192, 6160384], [3276800, 917504, 18087936], [10878976, -9633792, 4784128]]
+ right: [[-196608, -2490368, 7405568], [458752, 2621440, 19398656], [11862016, 1835008, 4784128]]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    camera_update_muerte
+
+test result: FAILED. 17 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 16.70s
+
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8_mut\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8_mut\crates\game)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8_mut\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8_mut\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8_mut\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8_mut\crates\app)
+    Finished `release` profile [optimized] target(s) in 20.58s
+     Running tests\t8_m07.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t8w\release\build\oraculo/0663fef4808a7a37\out\t8_m07-0663fef4808a7a37.exe)
+error: test failed, to rerun pass `-p oraculo --test t8_m07`
+

@@ -1,0 +1,6 @@
+13 (3, None, Some(20), None, Some(89), Some(Jugador(0)))
+13 (3, None, Some(19), None, Some(89), Some(Jugador(0)))
+517 (3, None, Some(22), None, Some(90), Some(Jugador(0)))
+517 (3, None, Some(21), None, Some(90), Some(Jugador(0)))
+1748 (3, None, Some(20), None, Some(89), Some(Jugador(0)))
+1748 (3, None, Some(19), None, Some(89), Some(Jugador(0)))

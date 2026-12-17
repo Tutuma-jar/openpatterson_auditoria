@@ -1,0 +1,29 @@
+
+running 1 test
+test player_set_crouching ... FAILED
+
+failures:
+
+---- player_set_crouching stdout ----
+
+thread 'player_set_crouching' (25720) panicked at tools\oraculo\tests\t9_level2p.rs:321:13:
+assertion `left == right` failed: apuntar_level2p_12_1 llamada 1 paso 759
+  left: (9830400, 0, -80)
+ right: (9830400, 0, -150)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    player_set_crouching
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 11 filtered out; finished in 0.09s
+
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\game)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\app)
+    Finished `release` profile [optimized] target(s) in 35.72s
+     Running tests\t9_level2p.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t9\target_w\release\build\oraculo/eae88a0f2b205b50\out\t9_level2p-eae88a0f2b205b50.exe)
+error: test failed, to rerun pass `-p oraculo --test t9_level2p`

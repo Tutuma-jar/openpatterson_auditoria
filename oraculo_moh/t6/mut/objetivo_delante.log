@@ -1,0 +1,35 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\game)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\app)
+    Finished `release` profile [optimized] target(s) in 25.49s
+     Running tests\t6_m05.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t6w\release\build\oraculo/e2e8770449dec669\out\t6_m05-e2e8770449dec669.exe)
+
+running 1 test
+Objective_Add: 123 llamadas comparadas; saltadas {}
+  1_1 llamada 2: nativo [(5, 19), (4, 18)] port [(4, 18), (5, 19)]
+  1_2 llamada 2: nativo [(10, 217), (9, 216)] port [(9, 216), (10, 217)]
+  1_2 llamada 3: nativo [(10, 217), (9, 216), (11, 218)] port [(11, 218), (10, 217), (9, 216)]
+  1_3 llamada 2: nativo [(14, 223), (15, 224)] port [(15, 224), (14, 223)]
+  1_3 llamada 3: nativo [(14, 223), (15, 224), (16, 225)] port [(16, 225), (14, 223), (15, 224)]
+  1_3 llamada 5: nativo [(14, 223), (15, 224)] port [(15, 224), (14, 223)]
+  1_3 llamada 6: nativo [(14, 223), (15, 224), (16, 225)] port [(16, 225), (14, 223), (15, 224)]
+  2_1 llamada 2: nativo [(19, 47), (20, 45)] port [(20, 45), (19, 47)]
+  2_1 llamada 3: nativo [(19, 47), (20, 45), (21, 46)] port [(21, 46), (19, 47), (20, 45)]
+  2_2 llamada 2: nativo [(27, 52), (26, 46)] port [(26, 46), (27, 52)]
+
+thread 'objective_add' (25704) panicked at tools\oraculo\tests\t6_m05.rs:121:9:
+Objective_Add: 86 de 123 llamadas distintas
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test objective_add ... FAILED
+
+failures:
+
+failures:
+    objective_add
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 9 filtered out; finished in 0.01s
+
+error: test failed, to rerun pass `-p oraculo --test t6_m05`

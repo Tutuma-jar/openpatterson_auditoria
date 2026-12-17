@@ -1,0 +1,7 @@
+3ad29e3 sim: La flecha del indicador de golpes resta en 16.16 antes de pasar a enteros como HitIndicator_Show -> 0
+c9b7c83 oraculo: El largo de las estelas de cada explosión se compara con el var0 del nativo -> 0
+e2435e0 oraculo: El aviso de lo cogido de la prueba lo pone coger, como en el juego -> 0
+7e54383 oraculo: Prueba de desde dónde suelta el humo el cohete que mueve el juego, con el Smoke_SetPos del nativo -> 0
+1fe7fe2 app: Las chispas de los impactos se calculan en entero como Sparks_Create -> 0
+f422602 app: Con dos jugadores no hay fundido a negro al empezar, como en el InitNewLife de LEVEL2P -> 0
+d6abaf8 oraculo: El tono del casquillo de la prueba de DelayedSound_Update sale de su DelayedSound_Create del nativo -> 0

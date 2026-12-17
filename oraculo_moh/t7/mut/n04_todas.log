@@ -1,0 +1,24 @@
+grabaciones\combate_1_1.opgrab: igual (1800 pasos)
+grabaciones\combate_1_3.opgrab: igual (1800 pasos)
+grabaciones\combate_dos_jugadores_1_1.opgrab: igual (1800 pasos)
+grabaciones\dos_jugadores_1_1.opgrab: igual (900 pasos)
+grabaciones\escalera_1_2_0.opgrab: igual (231 pasos)
+grabaciones\escalera_1_2_1.opgrab: igual (231 pasos)
+grabaciones\escalera_1_3_0.opgrab: igual (231 pasos)
+grabaciones\paseo_1_1.opgrab: igual (900 pasos)
+grabaciones\paseo_1_2.opgrab: igual (900 pasos)
+grabaciones\paseo_1_3.opgrab: igual (900 pasos)
+grabaciones\piloto_1_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_1_2.opgrab: igual (5400 pasos)
+grabaciones\piloto_1_3.opgrab: igual (5400 pasos)
+grabaciones\piloto_2_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_3_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_4_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_5_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_7_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_9_1.opgrab: distinta desde el paso 4194
+  esperada:   4194 D229DC93A9E4A1B2 | F263DC5F 01380000 FEF72A57 C1E0000 00000000 490000 0 8 99
+  obtenida:   4194 1D676096D85FC84D | F263DC5F 01380000 FEF72A57 C1E0000 00000000 490000 0 8 99
+grabaciones\piloto_dos_jugadores_1_1.opgrab: igual (3600 pasos)
+20 grabaciones, 1 distintas
+salida 1

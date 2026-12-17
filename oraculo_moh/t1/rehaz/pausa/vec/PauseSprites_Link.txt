@@ -1,0 +1,4 @@
+# PauseSprites_Link src/level/main_loop.c:1027 firma: v
+llamada 1 paso=1
+  desde DrawFrame
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=-12982,421,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400

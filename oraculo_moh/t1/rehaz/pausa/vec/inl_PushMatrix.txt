@@ -1,0 +1,16 @@
+# inl_PushMatrix src/level/inlines.h:53 static firma: v
+llamada 1 paso=0
+  desde Sound_CalcVolume
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g.g_GteSaveTop: 0 -> 32
+  mem g.g_GteSaveStack[0]: 0 -> 138
+  mem g.g_GteSaveStack[1]: 0 -> 250
+  mem g.g_GteSaveStack[4]: 0 -> 10
+  mem g.g_GteSaveStack[5]: 0 -> 15
+  mem g.g_GteSaveStack[9]: 0 -> 16
+  mem g.g_GteSaveStack[12]: 0 -> 246
+  mem g.g_GteSaveStack[13]: 0 -> 240
+  mem g.g_GteSaveStack[16]: 0 -> 138
+  mem g.g_GteSaveStack[17]: 0 -> 250
+  mem g.g_GteSaveStack[18]: 0 -> 255
+  mem g.g_GteSaveStack[19]: 0 -> 255

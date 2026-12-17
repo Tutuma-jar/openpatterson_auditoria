@@ -1,0 +1,5 @@
+m26 Flash_Init (d7266c5) detectada: thread 'flash_init' (28676) panicked at tools\oraculo\tests\t8_m07.rs:1023:13: / assertion `left == right` failed: apuntar_1_1 paso 0: posición del fogonazo del arma 12
+m27 Flash_Init (d7266c5) detectada: thread 'flash_init' (29120) panicked at tools\oraculo\tests\t8_m07.rs:1016:13: / assertion `left == right` failed: apuntar_1_1 paso 0: articulación del fogonazo del arma 12
+m28 Decal_InitPrim (d7266c5) detectada: thread 'decal_init_prim' (16532) panicked at tools\oraculo\tests\t8_m07.rs:1056:13: / assertion `left == right` failed: apuntar_1_1 paso 402: UV
+m29 Decal_InitPrim (d7266c5) detectada: thread 'decal_init_prim' (24436) panicked at tools\oraculo\tests\t8_m07.rs:1049:13: / assertion `left == right` failed: apuntar_1_1 paso 402: gris
+fin

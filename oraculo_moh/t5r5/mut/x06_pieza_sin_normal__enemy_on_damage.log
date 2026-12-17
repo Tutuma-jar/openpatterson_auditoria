@@ -1,0 +1,40 @@
+# crates/sim/src/proyectil.rs
+# - '        p.clase = parte::NORMAL;\n    }\n    Some(sonido)'
+# + '        p.clase = p.clase;\n    }\n    Some(sonido)'
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\sim)
+warning: useless assignment of field of type `i32` to itself
+    --> crates\sim\src\proyectil.rs:3097:9
+     |
+3097 |         p.clase = p.clase;
+     |         ^^^^^^^^^^^^^^^^^
+     |
+     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\tools\oraculo)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\net)
+warning: `sim` (lib) generated 1 warning
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\render)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R5_wt\crates\app)
+    Finished `release` profile [optimized] target(s) in 1m 06s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 1 test
+test enemy_on_damage ... Enemy_OnDamage: 558 llamadas comparadas (1 sin el azar del tono); saltadas {}
+  4_3 llamada 114 (paso 1500, sin el azar del tono): pieza 0 del jugador: port Some(8), nativo Some(1)
+  9_2 llamada 8 (paso 1112, sin el azar del tono): pieza 0 del jugador: port Some(8), nativo Some(1)
+  9_2 llamada 31 (paso 1147, sin el azar del tono): pieza 0 del jugador: port Some(8), nativo Some(1)
+
+thread 'enemy_on_damage' (19136) panicked at tools\oraculo\tests\t5_m03.rs:147:9:
+Enemy_OnDamage: 3 llamadas distintas del nativo; la primera: 4_3 llamada 114 (paso 1500, sin el azar del tono): pieza 0 del jugador: port Some(8), nativo Some(1)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    enemy_on_damage
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 28 filtered out; finished in 4.03s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

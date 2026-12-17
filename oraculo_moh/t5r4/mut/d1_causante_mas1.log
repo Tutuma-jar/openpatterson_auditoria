@@ -1,0 +1,34 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R4_wt\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R4_wt\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R4_wt\tools\oraculo)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R4_wt\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R4_wt\crates\net)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R4_wt\crates\app)
+    Finished `release` profile [optimized] target(s) in 54.50s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 2 tests
+test dog_on_damage ... Dog_OnDamage: 103 llamadas comparadas (0 sin el azar del tono); saltadas {}
+ok
+test enemy_on_damage ... Enemy_OnDamage: 554 llamadas comparadas (3 sin el azar del tono); saltadas {}
+  4_1 llamada 1 (paso 122): health: port Some(360447), nativo Some(360448)
+  5_1 llamada 1 (paso 447): health: port Some(425983), nativo Some(425984)
+  5_1 llamada 2 (paso 461): health: port Some(327679), nativo Some(327680)
+  5_3 llamada 9 (paso 430): health: port Some(294911), nativo Some(294912); vars[13]: port Some(74), nativo Some(75)
+  7_1 llamada 1 (paso 220): health: port Some(360447), nativo Some(360448)
+  7_1 llamada 2 (paso 264, sin el azar del tono): health: port Some(360447), nativo Some(360448)
+  7_1 llamada 3 (paso 285): health: port Some(196607), nativo Some(196608)
+
+thread 'enemy_on_damage' (468) panicked at tools\oraculo\tests\t5_m03.rs:147:9:
+Enemy_OnDamage: 7 llamadas distintas del nativo; la primera: 4_1 llamada 1 (paso 122): health: port Some(360447), nativo Some(360448)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    enemy_on_damage
+
+test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 27 filtered out; finished in 4.23s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

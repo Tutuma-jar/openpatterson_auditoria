@@ -1,0 +1,7 @@
+a1 2167477 daño 25 pasos: falla: explosion_dano_y_temblor
+a1b 2167477 temblor al crear: falla: explosion_dano_y_temblor
+a2 28689db estelas al crear: falla: explosion_luz_y_estelas
+a3 c8476ff sin tope 2P: falla: debris_crear
+a5 c0c863f estelas en f32: falla: burst_create
+a6 044ba6c ejes unitarios en f32: falla: sound_calc_volume, sound_to_listener
+FIN

@@ -1,0 +1,33 @@
+id,crate,archivo,linea,fin,lineas,lineas_cambiadas,fn,citas,modulo_asignado
+crates/app/src/fija.rs:49,app,crates/app/src/fija.rs,49,56,8,8,legal,Shell_ShowStill,M10
+crates/app/src/fija.rs:60,app,crates/app/src/fija.rs,60,67,8,8,hacia_nivel,Shell_Exit,M10
+crates/app/src/fija.rs:71,app,crates/app/src/fija.rs,71,78,8,8,hacia_shell,Shell_Init Shell_ShowStill,M10
+crates/app/src/fija.rs:82,app,crates/app/src/fija.rs,82,88,7,7,color_hacia_nivel,Shell_Exit,M10
+crates/app/src/lib.rs:1380,app,crates/app/src/lib.rs,1380,1394,15,3,volver_a_shell,Shell_Init,M10
+crates/app/src/lib.rs:1425,app,crates/app/src/lib.rs,1425,1512,88,41,atender_shell,Shell_Exit,M10
+crates/app/src/lib.rs:1755,app,crates/app/src/lib.rs,1755,1918,164,20,create,Shell_ShowStill TitleMenu_Create,M10
+crates/app/src/lib.rs:1920,app,crates/app/src/lib.rs,1920,2149,230,92,tick,Movie_PollSkip PadRead Shell_Init Shell_ShowStill,M10
+crates/app/src/shell.rs:58,app,crates/app/src/shell.rs,58,79,22,6,new,Shell_Init,M10
+crates/app/src/shell.rs:84,app,crates/app/src/shell.rs,84,90,7,7,crear_fondo,Shell_Init TitleMenu_Create,M10
+crates/app/src/shell.rs:94,app,crates/app/src/shell.rs,94,99,6,6,fondo,TitleMenu_OnEnter,M12
+crates/app/src/shell.rs:215,app,crates/app/src/shell.rs,215,221,7,7,volumen,Snd_ApplyOptions SsSetMVol SsSetMute,M10
+crates/app/src/shell.rs:234,app,crates/app/src/shell.rs,234,245,12,11,tocar,PlaySfx,M10
+crates/app/src/shell.rs:249,app,crates/app/src/shell.rs,249,256,8,8,aplicar_opciones,Snd_ApplyOptions SsSetMute SsUtSetVVol,M10
+crates/app/src/shell.rs:259,app,crates/app/src/shell.rs,259,261,3,2,cd_en_mono,MovieMenu_OnDraw Snd_SetCdMix,M10
+crates/app/src/sonido.rs:249,app,crates/app/src/sonido.rs,249,256,8,8,volumen_voces,Snd_ApplyOptions SsUtSetVVol,M10
+crates/app/src/sonido.rs:306,app,crates/app/src/sonido.rs,306,328,23,22,efecto,Sfx_AllocVoice Sfx_KeyOn,M10
+crates/app/src/sonido.rs:615,app,crates/app/src/sonido.rs,615,622,8,8,cd_en_mono,DsMix Snd_SetCdMix,M10
+crates/game/src/partida.rs:210,game,crates/game/src/partida.rs,210,244,35,2,pasar,Progress_SaveWeapons,M10
+crates/game/src/shell/flujo.rs:273,game,crates/game/src/shell/flujo.rs,273,328,56,8,new,Shell_Init,M10
+crates/game/src/shell/flujo.rs:476,game,crates/game/src/shell/flujo.rs,476,513,38,7,volver,AudioMenu_Create Menu_FreeAll Shell_Exit Shell_Init,M10
+crates/game/src/shell/flujo.rs:516,game,crates/game/src/shell/flujo.rs,516,535,20,4,cargado,Load_ApplyGame Load_Step,M12
+crates/game/src/shell/flujo.rs:539,game,crates/game/src/shell/flujo.rs,539,548,10,8,guardado,Save_Step,M12
+crates/game/src/shell/flujo.rs:588,game,crates/game/src/shell/flujo.rs,588,761,174,7,al_entrar,MovieMenu_OnEnter Screen_Enter,M10
+crates/game/src/shell/flujo.rs:869,game,crates/game/src/shell/flujo.rs,869,1065,197,2,leer,OptionMenu_OnInput,M12
+crates/game/src/shell/flujo.rs:1069,game,crates/game/src/shell/flujo.rs,1069,1222,154,26,atender,Save_Step,M12
+crates/game/src/shell/flujo.rs:1529,game,crates/game/src/shell/flujo.rs,1529,1651,123,4,pmeval_entrar,PmEval_ShowComplete PmEval_ShowMission,M12
+crates/game/src/shell/flujo.rs:1653,game,crates/game/src/shell/flujo.rs,1653,1724,72,4,eval_entrar,Eval_ShowGunEval,M11
+crates/game/src/shell/flujo.rs:1730,game,crates/game/src/shell/flujo.rs,1730,1758,29,29,commend_pagina,Commend_ShowMedals Commend_ShowPage,M11
+crates/game/src/shell/flujo.rs:1816,game,crates/game/src/shell/flujo.rs,1816,1851,36,5,audio_cambiar,Snd_ApplyOptions,M10
+crates/game/src/shell/mod.rs:129,game,crates/game/src/shell/mod.rs,129,152,24,24,imagen_fija,Still_DrawFrame,M10
+crates/game/src/shell/mod.rs:176,game,crates/game/src/shell/mod.rs,176,207,32,32,leer,MenuImage_Load,M11

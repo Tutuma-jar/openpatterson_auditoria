@@ -1,0 +1,48 @@
+cargo test --release -p oraculo --test t8_m07
+
+running 18 tests
+test camera_shake ... FAILED
+test decal_init_prim ... ok
+test camera_init ... ok
+test objdef_init_from_tsp ... ok
+test moon_draw ... ok
+test sky_fill_gradient_alt ... ok
+test camera_step_offsets ... ok
+test camara_de_la_muerte ... ok
+test camera_reset_offsets ... ok
+test camera_vista_animada ... ok
+test sky_fill_gradient ... ok
+test stars_init ... ok
+test camera_build_matrix ... ok
+test flash_init ... ok
+test camera_update_primer_paso ... ok
+test camera_from_anim ... ok
+test camera_pose_model ... ok
+test camera_update_muerte ... ok
+
+failures:
+
+---- camera_shake stdout ----
+
+thread 'camera_shake' (13556) panicked at tools\oraculo\tests\t8_m07.rs:465:17:
+assertion `left == right` failed
+  left: (20, 10)
+ right: (21, 10)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    camera_shake
+
+test result: FAILED. 17 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 29.41s
+
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8_mut\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8_mut\crates\game)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8_mut\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8_mut\crates\net)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8_mut\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8_mut\crates\app)
+    Finished `release` profile [optimized] target(s) in 26.53s
+     Running tests\t8_m07.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t8w\release\build\oraculo/0663fef4808a7a37\out\t8_m07-0663fef4808a7a37.exe)
+error: test failed, to rerun pass `-p oraculo --test t8_m07`
+

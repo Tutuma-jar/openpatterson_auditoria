@@ -1,0 +1,33 @@
+grabaciones\combate_1_1.opgrab: distinta desde el paso 243
+  esperada:    243 DF9DF3796DA199F7 | CD366013 01E40000 40376498 46BE400 FDBAEA00 800000 1 0 99
+  obtenida:    243 C8030B0DBF342F2E | CD366013 01E40000 40376498 46BE400 FDBAEA00 800000 1 0 99
+grabaciones\combate_1_3.opgrab: igual (1800 pasos)
+grabaciones\combate_dos_jugadores_1_1.opgrab: distinta desde el paso 429
+  esperada:    429 521ADB4E403F17B8 | CF792EBB 01E40000 3EFD4170 9A4C000 01BDC000 800000 1 1 98 | CE477875 01E40000 4168E403 3A40400 FDEBDD00 800000 0 6 991
+  obtenida:    429 7674DDEA0A3AF46A | CF792EBB 01E40000 3EFD4170 9A4C000 01BDC000 800000 1 1 98 | CE477875 01E40000 4168E403 3A40400 FDEBDD00 800000 0 6 991
+grabaciones\dos_jugadores_1_1.opgrab: igual (900 pasos)
+grabaciones\escalera_1_2_0.opgrab: igual (231 pasos)
+grabaciones\escalera_1_2_1.opgrab: igual (231 pasos)
+grabaciones\escalera_1_3_0.opgrab: igual (231 pasos)
+grabaciones\paseo_1_1.opgrab: igual (900 pasos)
+grabaciones\paseo_1_2.opgrab: igual (900 pasos)
+grabaciones\paseo_1_3.opgrab: igual (900 pasos)
+grabaciones\piloto_1_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_1_2.opgrab: igual (5400 pasos)
+grabaciones\piloto_1_3.opgrab: igual (5400 pasos)
+grabaciones\piloto_2_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_3_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_4_1.opgrab: distinta desde el paso 488
+  esperada:    488 24331BF38E8F1B21 | 0F13DE26 02470000 036923C9 2870000 FFD50000 6C0000 0 1 991
+  obtenida:    488 B9557AECF6117821 | 0F13DE26 02470000 036923C9 2870000 FFD50000 6C0000 0 1 991
+grabaciones\piloto_5_1.opgrab: distinta desde el paso 2331
+  esperada:   2331 1E92B58ECD0A7251 | F75693AD 00900000 F1527C6B 0C60000 00000000 800000 0 7 999
+  obtenida:   2331 9764E71778F1AC9D | F75693AD 00900000 F1527C6B 0C60000 00000000 800000 0 7 999
+grabaciones\piloto_7_1.opgrab: distinta desde el paso 776
+  esperada:    776 3880A31796A0766A | F5B1B7CC FF640000 C79BE66E ADC0000 FFF40000 000000 0 0 991
+  obtenida:    776 66E6129767122455 | F5B1B7CC FF640000 C79BE66E ADC0000 FFF40000 000000 0 0 991
+grabaciones\piloto_9_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_dos_jugadores_1_1.opgrab: distinta desde el paso 393
+  esperada:    393 D96A5DE5C399D1D8 | E68E675D 01650000 3D169158 4060000 00000000 800000 0 4 999 | CE9D100E 01E40000 441A87C7 AA30E00 02AA0000 800000 1 1 97
+  obtenida:    393 3CE61A376694A57D | E68E675D 01650000 3D169158 4060000 00000000 800000 0 4 999 | CE9D100E 01E40000 441A87C7 AA30E00 02AA0000 800000 1 1 97
+20 grabaciones, 6 distintas

@@ -1,0 +1,25 @@
+
+running 1 test
+test chispas_de_los_impactos ... FAILED
+
+failures:
+
+---- chispas_de_los_impactos stdout ----
+
+thread 'chispas_de_los_impactos' (35748) panicked at tools\oraculo\tests\t7_m06.rs:1684:32:
+assertion `left == right` failed: apuntar_1_1 paso 396: grupo 000A0009, paso 396
+  left: Some(GrupoChispas { chispas: [Chispa { desde: [-698744832, 19464192, 1062666240], hasta: [-698482688, 16384000, 1060044800], color: [240, 72, 0] }, Chispa { desde: [-698875904, 19660800, 1063256064], hasta: [-699990016, 19136512, 1062666240], color: [240, 72, 0] }, Chispa { desde: [-698155008, 18939904, 1063452672], hasta: [-699006976, 18415616, 1062600704], color: [240, 72, 0] }, Chispa { desde: [-698220544, 19136512, 1063452672], hasta: [-697827328, 19202048, 1062141952], color: [240, 72, 0] }, Chispa { desde: [-698155008, 19070976, 1063059456], hasta: [-698155008, 19202048, 1062076416], color: [240, 72, 0] }, Chispa { desde: [-697958400, 19529728, 1062993920], hasta: [-698351616, 19267584, 1061748736], color: [240, 72, 0] }, Chispa { desde: [-698155008, 19660800, 1063518208], hasta: [-697958400, 19922944, 1062666240], color: [240, 72, 0] }, Chispa { desde: [-698482688, 19136512, 1062797312], hasta: [-700710912, 19988480, 1058996224], color: [240, 72, 0] }], vida: 4 })
+ right: Some(GrupoChispas { chispas: [Chispa { desde: [-698744832, 19464192, 1062666240], hasta: [-698482688, 16449536, 1060110336], color: [240, 72, 0] }, Chispa { desde: [-698875904, 19660800, 1063256064], hasta: [-699990016, 19136512, 1062731776], color: [240, 72, 0] }, Chispa { desde: [-698155008, 18939904, 1063452672], hasta: [-699006976, 18415616, 1062666240], color: [240, 72, 0] }, Chispa { desde: [-698220544, 19136512, 1063452672], hasta: [-697827328, 19202048, 1062141952], color: [240, 72, 0] }, Chispa { desde: [-698155008, 19070976, 1063059456], hasta: [-698155008, 19202048, 1062141952], color: [240, 72, 0] }, Chispa { desde: [-697958400, 19529728, 1062993920], hasta: [-698351616, 19267584, 1061814272], color: [240, 72, 0] }, Chispa { desde: [-698155008, 19660800, 1063518208], hasta: [-697958400, 19922944, 1062731776], color: [240, 72, 0] }, Chispa { desde: [-698482688, 19136512, 1062797312], hasta: [-700710912, 19988480, 1059061760], color: [240, 72, 0] }], vida: 4 })
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    chispas_de_los_impactos
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 28 filtered out; finished in 0.04s
+
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7b\crates\app)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7b\tools\oraculo)
+    Finished `release` profile [optimized] target(s) in 12.89s
+     Running tests\t7_m06.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t7w\release\build\oraculo/030c67ae62df3524\out\t7_m06-030c67ae62df3524.exe)
+error: test failed, to rerun pass `-p oraculo --test t7_m06`

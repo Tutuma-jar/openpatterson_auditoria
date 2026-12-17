@@ -1,0 +1,2 @@
+thread 'recarga_del_principio' (4396) panicked at tools\oraculo\tests\t7_m06.rs:77:9:
+nivel_1_1: 9 pasos; sonidos: 8 iguales; 6 pedidos en el nativo, 5 en el port | primera diferencia de sonidos: paso 3 |   solo nativo: banco=2 muestra=1 vol=131072 vol_azar=0 tono=32767 tono_azar=0 bucle=0 alcance=0 banderas=0 | nativo (sin pareja en el port): ot F4:128 FT4:24 G4:64 GT3:3194 MODO:8 TILE:112 TILE1:64; 2D 0; encendidos de la SPU 7

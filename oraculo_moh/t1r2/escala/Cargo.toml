@@ -1,0 +1,8 @@
+[package]
+name = "escala"
+version = "0.1.0"
+edition = "2024"
+[dependencies]
+game = { path = "C:/Users/Pablo/Documents/Proyectos/oraculo_moh/worktrees/T1R_2/crates/game" }
+disc = { path = "C:/Users/Pablo/Documents/Proyectos/oraculo_moh/worktrees/T1R_2/crates/disc" }
+[workspace]

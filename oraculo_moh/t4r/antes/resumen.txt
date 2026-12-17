@@ -1,0 +1,13 @@
+ninguna test 0
+ninguna oraculo 0
+f1 test 101
+f1 oraculo 0
+f2 test 101
+f2 oraculo 1
+f3 test 101
+f3 oraculo 1
+f4 test 101
+f4 oraculo 1
+perro test 0
+perro oraculo 0
+FIN

@@ -1,0 +1,321 @@
+# HeapAlloc src/main/main_text2.c:424 firma: p size:s32 a:s32 b:s32
+llamada 1 paso=0
+  desde psx_malloc
+  arg size:s32=838961
+  arg a:s32=0
+  arg b:s32=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:801302A0
+  mem g_HeapPeak (ram:80039D58): 0 -> 52437
+  mem g_HeapSerial (ram:80039D70): 65536 -> 131072
+  mem g_HeapUsed (ram:80039D78): 0 -> 52437
+  mem g_HeapMinFree (ram:80039D80): 76671 -> 24234
+  mem g.g_HeapFree: 76671 -> 24234
+  mem ram:800D17F0: 76671 -> 24234
+  mem ram:800D17FC: 894697520 -> 894749957
+  mem ram:80130290: 0 -> 52437
+  mem ram:80130298: 0 -> 2147549184
+  mem ram:8013029C: 0 -> 895514314
+llamada 2 paso=0
+  desde psx_malloc
+  arg size:s32=604160
+  arg a:s32=0
+  arg b:s32=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:801697E0
+  mem g_HeapSerial (ram:80039D70): 131072 -> 196608
+  mem g_HeapUsed (ram:80039D78): 0 -> 37761
+  mem g.g_HeapFree: 76671 -> 38910
+  mem ram:800D17F0: 76671 -> 38910
+  mem ram:800D17FC: 894697520 -> 894735281
+  mem ram:801697D0: 0 -> 37761
+  mem ram:801697D4: 524 -> 0
+  mem ram:801697D8: 12583920 -> 2147614720
+  mem ram:801697DC: 2097160 -> 895463454
+llamada 3 paso=0
+  desde HeapCalloc
+  arg size:s32=1000
+  arg a:s32=0
+  arg b:s32=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:801693E0
+  mem g_HeapSerial (ram:80039D70): 196608 -> 262144
+  mem g_HeapUsed (ram:80039D78): 37761 -> 37825
+  mem g.g_HeapFree: 38910 -> 38846
+  mem ram:800D17F0: 38910 -> 38846
+  mem ram:800D17FC: 894735281 -> 894735345
+  mem ram:801693D0: 1108417185 -> 64
+  mem ram:801693D4: 286331153 -> 0
+  mem ram:801693D8: 339808529 -> 2147680256
+  mem ram:801693DC: 4294965162 -> 895435615
+llamada 4 paso=0
+  desde psx_malloc
+  arg size:s32=160000
+  arg a:s32=0
+  arg b:s32=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:801422D0
+  mem g_HeapSerial (ram:80039D70): 262144 -> 327680
+  mem g_HeapUsed (ram:80039D78): 37825 -> 47826
+  mem g.g_HeapFree: 38846 -> 28845
+  mem ram:800D17F0: 38846 -> 28845
+  mem ram:800D17FC: 894735345 -> 894745346
+  mem ram:801422C0: 587206673 -> 10001
+  mem ram:801422C4: 590558002 -> 0
+  mem ram:801422C8: 457250129 -> 2147745792
+  mem ram:801422CC: 286612049 -> 895360142
+llamada 5 paso=0
+  desde psx_malloc
+  arg size:s32=28
+  arg a:s32=0
+  arg b:s32=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:801422A0
+  mem g_HeapSerial (ram:80039D70): 327680 -> 393216
+  mem g_HeapUsed (ram:80039D78): 47826 -> 47829
+  mem g.g_HeapFree: 28845 -> 28842
+  mem ram:800D17F0: 28845 -> 28842
+  mem ram:800D17FC: 894745346 -> 894745349
+  mem ram:80142290: 537989396 -> 3
+  mem ram:80142294: 66099 -> 0
+  mem ram:80142298: 1095832913 -> 2147811328
+  mem ram:8014229C: 286348709 -> 895304604
+llamada 6 paso=0
+  desde psx_malloc
+  arg size:s32=83311
+  arg a:s32=0
+  arg b:s32=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:8012DBA0
+  mem g_HeapPeak (ram:80039D58): 52437 -> 53061
+  mem g_HeapSerial (ram:80039D70): 917504 -> 983040
+  mem g_HeapUsed (ram:80039D78): 47853 -> 53061
+  mem g_HeapMinFree (ram:80039D80): 24234 -> 23610
+  mem g.g_HeapFree: 28818 -> 23610
+  mem ram:800D17F0: 28818 -> 23610
+  mem ram:800D17FC: 894745373 -> 894750581
+  mem ram:8012DB90: 0 -> 5208
+  mem ram:8012DB98: 0 -> 2148401152
+  mem ram:8012DB9C: 0 -> 894709575
+llamada 7 paso=0
+  desde psx_malloc
+  arg size:s32=572
+  arg a:s32=0
+  arg b:s32=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:800F08D0
+  mem g_HeapPeak (ram:80039D58): 68685 -> 68722
+  mem g_HeapSerial (ram:80039D70): 1179648 -> 1245184
+  mem g_HeapUsed (ram:80039D78): 68685 -> 68722
+  mem g_HeapMinFree (ram:80039D80): 7986 -> 7949
+  mem g.g_HeapFree: 7986 -> 7949
+  mem ram:800D17F0: 7986 -> 7949
+  mem ram:800D17FC: 894766205 -> 894766242
+  mem ram:800F08C0: 0 -> 37
+  mem ram:800F08C8: 0 -> 2148663296
+  mem ram:800F08CC: 0 -> 894452602
+llamada 8 paso=0
+  desde psx_malloc
+  arg size:s32=128
+  arg a:s32=0
+  arg b:s32=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:800F0840
+  mem g_HeapPeak (ram:80039D58): 68722 -> 68731
+  mem g_HeapSerial (ram:80039D70): 1245184 -> 1310720
+  mem g_HeapUsed (ram:80039D78): 68722 -> 68731
+  mem g_HeapMinFree (ram:80039D80): 7949 -> 7940
+  mem g.g_HeapFree: 7949 -> 7940
+  mem ram:800D17F0: 7949 -> 7940
+  mem ram:800D17FC: 894766242 -> 894766251
+  mem ram:800F0830: 0 -> 9
+  mem ram:800F0838: 0 -> 2148728832
+  mem ram:800F083C: 0 -> 894387094
+llamada 9 paso=0
+  desde psx_malloc
+  arg size:s32=632
+  arg a:s32=0
+  arg b:s32=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:800F05B0
+  mem g_HeapPeak (ram:80039D58): 68731 -> 68772
+  mem g_HeapSerial (ram:80039D70): 1310720 -> 1376256
+  mem g_HeapUsed (ram:80039D78): 68731 -> 68772
+  mem g_HeapMinFree (ram:80039D80): 7940 -> 7899
+  mem g.g_HeapFree: 7940 -> 7899
+  mem ram:800D17F0: 7940 -> 7899
+  mem ram:800D17FC: 894766251 -> 894766292
+  mem ram:800F05A0: 0 -> 41
+  mem ram:800F05A8: 0 -> 2148794368
+  mem ram:800F05AC: 0 -> 894321526
+llamada 10 paso=0
+  desde HeapCalloc
+  arg size:s32=2036
+  arg a:s32=0
+  arg b:s32=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:800EFDA0
+  mem g_HeapPeak (ram:80039D58): 68772 -> 68901
+  mem g_HeapSerial (ram:80039D70): 1376256 -> 1441792
+  mem g_HeapUsed (ram:80039D78): 68772 -> 68901
+  mem g_HeapMinFree (ram:80039D80): 7899 -> 7770
+  mem g.g_HeapFree: 7899 -> 7770
+  mem ram:800D17F0: 7899 -> 7770
+  mem ram:800D17FC: 894766292 -> 894766421
+  mem ram:800EFD90: 0 -> 129
+  mem ram:800EFD98: 0 -> 2148859904
+  mem ram:800EFD9C: 0 -> 894255902
+llamada 11 paso=0
+  desde psx_malloc
+  arg size:s32=528
+  arg a:s32=0
+  arg b:s32=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:800EFB80
+  mem g_HeapPeak (ram:80039D58): 68901 -> 68935
+  mem g_HeapSerial (ram:80039D70): 1441792 -> 1507328
+  mem g_HeapUsed (ram:80039D78): 68901 -> 68935
+  mem g_HeapMinFree (ram:80039D80): 7770 -> 7736
+  mem g.g_HeapFree: 7770 -> 7736
+  mem ram:800D17F0: 7770 -> 7736
+  mem ram:800D17FC: 894766421 -> 894766455
+  mem ram:800EFB70: 0 -> 34
+  mem ram:800EFB78: 0 -> 2148925440
+  mem ram:800EFB7C: 0 -> 894190461
+llamada 12 paso=0
+  desde psx_malloc
+  arg size:s32=240
+  arg a:s32=0
+  arg b:s32=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:800EFA80
+  mem g_HeapPeak (ram:80039D58): 68935 -> 68951
+  mem g_HeapSerial (ram:80039D70): 1507328 -> 1572864
+  mem g_HeapUsed (ram:80039D78): 68935 -> 68951
+  mem g_HeapMinFree (ram:80039D80): 7736 -> 7720
+  mem g.g_HeapFree: 7736 -> 7720
+  mem ram:800D17F0: 7736 -> 7720
+  mem ram:800D17FC: 894766455 -> 894766471
+  mem ram:800EFA70: 0 -> 16
+  mem ram:800EFA78: 0 -> 2148990976
+  mem ram:800EFA7C: 0 -> 894124943
+llamada 13 paso=0
+  desde HeapCalloc
+  arg size:s32=4620
+  arg a:s32=0
+  arg b:s32=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:800EE860
+  mem g_HeapPeak (ram:80039D58): 68951 -> 69241
+  mem g_HeapSerial (ram:80039D70): 1572864 -> 1638400
+  mem g_HeapUsed (ram:80039D78): 68951 -> 69241
+  mem g_HeapMinFree (ram:80039D80): 7720 -> 7430
+  mem g.g_HeapFree: 7720 -> 7430
+  mem ram:800D17F0: 7720 -> 7430
+  mem ram:800D17FC: 894766471 -> 894766761
+  mem ram:800EE850: 0 -> 290
+  mem ram:800EE858: 0 -> 2149056512
+  mem ram:800EE85C: 0 -> 894059133
+llamada 14 paso=0
+  desde psx_malloc
+  arg size:s32=4648
+  arg a:s32=0
+  arg b:s32=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:800ED620
+  mem g_HeapPeak (ram:80039D58): 69241 -> 69533
+  mem g_HeapSerial (ram:80039D70): 1638400 -> 1703936
+  mem g_HeapUsed (ram:80039D78): 69241 -> 69533
+  mem g_HeapMinFree (ram:80039D80): 7430 -> 7138
+  mem g.g_HeapFree: 7430 -> 7138
+  mem ram:800D17F0: 7430 -> 7138
+  mem ram:800D17FC: 894766761 -> 894767053
+  mem ram:800ED610: 0 -> 292
+  mem ram:800ED618: 0 -> 2149122048
+  mem ram:800ED61C: 0 -> 893993595
+llamada 15 paso=0
+  desde HeapCalloc
+  arg size:s32=1244
+  arg a:s32=0
+  arg b:s32=0
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:800ECEA0
+  mem g_HeapPeak (ram:80039D58): 69533 -> 69612
+  mem g_HeapSerial (ram:80039D70): 1835008 -> 1900544
+  mem g_HeapUsed (ram:80039D78): 69533 -> 69612
+  mem g_HeapMinFree (ram:80039D80): 7138 -> 7059
+  mem g.g_HeapFree: 7138 -> 7059
+  mem ram:800D17F0: 7097 -> 7018
+  mem ram:800D17FC: 894640710 -> 894640789
+  mem ram:800ECE90: 0 -> 79
+  mem ram:800ECE98: 0 -> 2149318656
+  mem ram:800ECE9C: 0 -> 893797200
+llamada 16 paso=0
+  desde HeapCalloc
+  arg size:s32=1088
+  arg a:s32=0
+  arg b:s32=0
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:800EC530
+  mem g_HeapPeak (ram:80039D58): 69694 -> 69763
+  mem g_HeapSerial (ram:80039D70): 2031616 -> 2097152
+  mem g_HeapUsed (ram:80039D78): 69694 -> 69763
+  mem g_HeapMinFree (ram:80039D80): 6977 -> 6908
+  mem g.g_HeapFree: 6977 -> 6908
+  mem ram:800D17F0: 6936 -> 6867
+  mem ram:800D17FC: 894640871 -> 894640940
+  mem ram:800EC520: 0 -> 69
+  mem ram:800EC528: 0 -> 2149515264
+  mem ram:800EC52C: 0 -> 893600602
+llamada 17 paso=1
+  desde HeapCalloc
+  arg size:s32=1148
+  arg a:s32=0
+  arg b:s32=0
+  gte rot=24630,-6,-134,4,15390,-152,44,82,8193 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:800EC0A0
+  mem g_HeapPeak (ram:80039D58): 69763 -> 69836
+  mem g_HeapSerial (ram:80039D70): 2097152 -> 2162688
+  mem g_HeapUsed (ram:80039D78): 69763 -> 69836
+  mem g_HeapMinFree (ram:80039D80): 6908 -> 6835
+  mem g.g_HeapFree: 6908 -> 6835
+  mem ram:800D17F0: 6867 -> 6794
+  mem ram:800D17FC: 894640940 -> 894641013
+  mem ram:800EC090: 0 -> 73
+  mem ram:800EC098: 0 -> 2149580800
+  mem ram:800EC09C: 0 -> 893535062
+llamada 18 paso=1
+  desde psx_malloc
+  arg size:s32=720
+  arg a:s32=0
+  arg b:s32=0
+  gte rot=24630,-6,-134,4,15390,-152,44,82,8193 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:800EBDC0
+  mem g_HeapPeak (ram:80039D58): 69836 -> 69882
+  mem g_HeapSerial (ram:80039D70): 2162688 -> 2228224
+  mem g_HeapUsed (ram:80039D78): 69836 -> 69882
+  mem g_HeapMinFree (ram:80039D80): 6835 -> 6789
+  mem g.g_HeapFree: 6835 -> 6789
+  mem ram:800D17F0: 6794 -> 6748
+  mem ram:800D17FC: 894641013 -> 894641059
+  mem ram:800EBDB0: 0 -> 46
+  mem ram:800EBDB8: 0 -> 2149646336
+  mem ram:800EBDBC: 0 -> 893469553
+llamada 19 paso=270
+  desde psx_malloc
+  arg size:s32=245781
+  arg a:s32=0
+  arg b:s32=0
+  gte rot=24610,5,-1005,-2,15390,-81,333,42,8186 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=ram:801C0FC0
+  mem g_HeapPeak (ram:80039D58): 0 -> 15363
+  mem g_HeapSerial (ram:80039D70): 65536 -> 131072
+  mem g_HeapUsed (ram:80039D78): 0 -> 15363
+  mem g_HeapMinFree (ram:80039D80): 76671 -> 61308
+  mem g.g_HeapFree: 76671 -> 61308
+  mem ram:800D17F0: 76671 -> 61308
+  mem ram:800D17FC: 894697520 -> 894712883
+  mem ram:801C0FB0: 2852537110 -> 15363
+  mem ram:801C0FB4: 612683428 -> 0
+  mem ram:801C0FB8: 3191453682 -> 2147549184
+  mem ram:801C0FBC: 3612488637 -> 895551388

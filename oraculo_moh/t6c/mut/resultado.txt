@@ -1,0 +1,80 @@
+anims NO ENCONTRADO
+== keys (scene_def_reloc_anim_keys, 1 sitios): FALLA
+    SceneDef_RelocAnimKeys: 2 llamadas comparadas en 28 grabaciones; saltadas {}
+      1_1 llamada 1 (paso 0): animKeys[7].quats: port Some(23), nativo Some(420)
+      1_2 llamada 1 (paso 0): animKeys[7].quats: port Some(23), nativo Some(420)
+    thread 'scene_def_reloc_anim_keys' (29308) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+== bones (scene_def_reloc_bones, 1 sitios): PASA
+    SceneDef_RelocBones: 34 llamadas comparadas en 28 grabaciones; saltadas {}
+== meshes (scene_def_reloc_skin_meshes, 1 sitios): FALLA
+    SceneDef_RelocSkinMeshes: 2 llamadas comparadas en 28 grabaciones; saltadas {}
+      1_1 llamada 1 (paso 0): skinMeshes[0].polys[0]: port [7F, 7F, 7F, 34, 7F, 7F, 7F, CD, 7F, 7F, 7F, CD, 1B, 93, A8, 78, 0E, A5, 9A, 00, 0E, 91, 0F, 0D, 02, 0D, 08, 0D], archivo [7F, 7F, 7F, 34, 7F, 7F, 7F, CD, 7F, 7F, 7F, CD, 1A, A7, A8, 78, 0E, A5, 9A, 00, 1B, 93, 04, 0D, 02, 0D, 0F, 0D]; skinMeshe
+      1_2 llamada 1 (paso 0): skinMeshes[0].polys[0]: port [7F, 7F, 7F, 34, 7F, 7F, 7F, CD, 7F, 7F, 7F, CD, 1B, 93, A8, 78, 0E, A5, 9A, 00, 0E, 91, 0F, 0D, 02, 0D, 08, 0D], archivo [7F, 7F, 7F, 34, 7F, 7F, 7F, CD, 7F, 7F, 7F, CD, 1A, A7, A8, 78, 0E, A5, 9A, 00, 1B, 93, 04, 0D, 02, 0D, 0F, 0D]; skinMeshe
+    thread 'scene_def_reloc_skin_meshes' (18612) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+== sets (scene_def_reloc_skin_vert_sets, 1 sitios): FALLA
+    SceneDef_RelocSkinVertSets: 6 llamadas comparadas en 28 grabaciones; saltadas {}
+      1_1 llamada 1 (paso 0): skinVertSets[1]: grupos: port 22, nativo 23; skinVertSets[1].groups[7]: port 12 vértices, archivo 0 (grupo 29); skinVertSets[1].groups[8]: port 16 vértices, archivo 12 (grupo 30); skinVertSets[1].groups[9]: port 17 vértices, archivo 16 (grupo 31); skinVertSets[1].groups[10]
+      1_2 llamada 1 (paso 0): skinVertSets[1]: grupos: port 22, nativo 23; skinVertSets[1].groups[7]: port 12 vértices, archivo 0 (grupo 29); skinVertSets[1].groups[8]: port 16 vértices, archivo 12 (grupo 30); skinVertSets[1].groups[9]: port 17 vértices, archivo 16 (grupo 31); skinVertSets[1].groups[10]
+    thread 'scene_def_reloc_skin_vert_sets' (10980) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+== groups (scene_def_reloc_skin_vert_groups, 1 sitios): FALLA
+    SceneDef_RelocSkinVertGroups: 4 llamadas comparadas en 28 grabaciones; saltadas {}
+      1_1 llamada 1 (paso 0): grupo 3 (skinVertSets[0].groups[3]): port 10 vértices, nativo 11 desde Some(10)
+      1_2 llamada 1 (paso 0): grupo 3 (skinVertSets[0].groups[3]): port 10 vértices, nativo 11 desde Some(10)
+    thread 'scene_def_reloc_skin_vert_groups' (21192) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+== objdef_bones (obj_def_relocate, 1 sitios): FALLA
+    ObjDef_Relocate: 772 llamadas comparadas en 28 grabaciones; saltadas {}
+      1_1 llamada 2 (paso 0): bones: port Some(22), nativo Some(21)
+      1_1 llamada 3 (paso 0): bones: port Some(45), nativo Some(44)
+    thread 'obj_def_relocate' (28924) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+== objdef_cmds (obj_def_relocate, 1 sitios): FALLA
+    ObjDef_Relocate: 826 llamadas comparadas en 28 grabaciones; saltadas {}
+      1_1 llamada 2 (paso 0): anims[2].numCmds: port 6, nativo 7; anims[2].cmds: port [33554461, 32768, 13107, 65536, 0, 0], nativo [33554461, 32768, 13107, 65536, 0, 0, 956301312]
+      1_1 llamada 3 (paso 0): anims[2].numCmds: port 33, nativo 34; anims[2].cmds: port [218103812, 16384, 486539270, 218103812, 2, 486539267, 1107296320, 1, 318767242, 1, 1107296320, 2, 318767242, 0, 1107296320, 4, 318767243, 1, 1107296320, 8, 318767243, 0, 318767107, 0, 318767105, 0, 318767108, 0, 268
+    thread 'obj_def_relocate' (23016) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+== objdef_anim (obj_def_relocate, 1 sitios): FALLA
+    ObjDef_Relocate: 891 llamadas comparadas en 28 grabaciones; saltadas {}
+      1_1 llamada 3 (paso 0): anim: port Some([Some(0), Some(0), Some(2), Some(3), Some(4), Some(5), Some(6)]), nativo Some([Some(0), Some(1), Some(2), Some(3), Some(4), Some(5), Some(6)])
+      1_1 llamada 5 (paso 0): anim: port Some([Some(7), Some(9), Some(9), Some(10), Some(10), Some(11), Some(12)]), nativo Some([Some(7), Some(8), Some(9), Some(10), Some(10), Some(11), Some(12)])
+    thread 'obj_def_relocate' (10252) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+== objdef_parts (obj_def_relocate, 1 sitios): FALLA
+    thread 'obj_def_relocate' (6368) panicked at tools\oraculo\tests\t6_carga.rs:122:69:
+== propsets (load_property_sets, 1 sitios): FALLA
+    LoadPropertySets: 0 llamadas comparadas en 28 grabaciones; saltadas {}
+      1_1 llamada 1 (paso 0): [0].pad: port Ok(254), nativo Ok(2); [1].pad: port Ok(253), nativo Ok(2); [2].pad: port Ok(254), nativo Ok(7); [3].pad: port Ok(253), nativo Ok(1); [4].pad: port Ok(251), nativo Ok(1); [5].pad: port Ok(252), nativo Ok(1); [6].pad: port Ok(247), nativo Ok(1); [7].pad: port O
+      1_2 llamada 1 (paso 0): [0].pad: port Ok(253), nativo Ok(1); [1].pad: port Ok(253), nativo Ok(1); [2].pad: port Ok(252), nativo Ok(2); [3].pad: port Ok(252), nativo Ok(2); [4].pad: port Ok(253), nativo Ok(5); [5].pad: port Ok(253), nativo Ok(2); [6].pad: port Ok(249), nativo Ok(1); [7].pad: port O
+    thread 'load_property_sets' (21776) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+== paths (load_paths, 1 sitios): FALLA
+    LoadPaths: 0 llamadas comparadas en 26 grabaciones; saltadas {}
+      1_1 llamada 1 (paso 0): [0].key: port 0, nativo 213; [1].key: port 0, nativo 214; [2].key: port 0, nativo 1; [3].key: port 0, nativo 2; [4].key: port 0, nativo 3; [5].key: port 0, nativo 4; [6].key: port 0, nativo 6; [7].key: port 0, nativo 107; [8].key: port 0, nativo 101; [9].key: port 0, nativo
+      1_2 llamada 1 (paso 0): [0].key: port 0, nativo 1; [1].key: port 0, nativo 2; [2].key: port 0, nativo 3; [3].key: port 0, nativo 4; [4].key: port 0, nativo 5; [5].key: port 0, nativo 8; [6].key: port 0, nativo 9; [7].key: port 0, nativo 10; [8].key: port 0, nativo 11; [9].key: port 0, nativo 12; [
+    thread 'load_paths' (24236) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+== ent_base (entity_reloc_base_, 1 sitios): FALLA
+    Entity_RelocBase: 315 llamadas comparadas en 28 grabaciones; saltadas {}
+      1_1 llamada 1 (paso 0): tags: port [], nativo [65630, 196652]
+      1_1 llamada 3 (paso 0): tags: port [], nativo [65542]
+    thread 'entity_reloc_base_' (13452) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+== ent_c2 (entity_reloc_class2, 1 sitios): FALLA
+    Entity_RelocClass2: 12 llamadas comparadas en 28 grabaciones; saltadas {}
+      1_1 llamada 1 (paso 0): health: port 1, nativo 20
+      1_1 llamada 2 (paso 0): health: port 1, nativo 20
+    thread 'entity_reloc_class2' (21800) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+== ent_c3 (entity_reloc_class3, 1 sitios): FALLA
+    Entity_RelocClass3: 16 llamadas comparadas en 26 grabaciones; saltadas {}
+      1_1 llamada 1 (paso 0): objDefs: port [2320640288, 1857331800, 3817496448], nativo [3817496448, 1857331800, 2320640288]
+      1_1 llamada 2 (paso 0): objDefs: port [2320640288, 1857331800, 3817496448], nativo [3817496448, 1857331800, 2320640288]
+    thread 'entity_reloc_class3' (15160) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+== ent_c6 (entity_reloc_class6, 1 sitios): FALLA
+    Entity_RelocClass6: 13 llamadas comparadas en 19 grabaciones; saltadas {}
+      1_1 llamada 1 (paso 0): x6C: port 0, nativo 1
+      1_2 llamada 2 (paso 0): x6C: port 0, nativo 1
+    thread 'entity_reloc_class6' (29628) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+init_ent NO ENCONTRADO
+== inicio (find_player_start, 2 sitios): FALLA
+    FindPlayerStart: 5 llamadas comparadas en 28 grabaciones; saltadas {}
+      1_1 llamada 1 (paso 0): inicio: port Some(([-12982, 419, 16965], [0, 0, 1251])), nativo Some(([-12982, 419, 16965], [0, 1251, 0]))
+      1_3 llamada 1 (paso 0): inicio: port Some(([-3007, -140, 2980], [0, 0, 2048])), nativo Some(([-3007, -140, 2980], [0, 2048, 0]))
+    thread 'find_player_start' (20556) panicked at tools\oraculo\tests\t6_carga.rs:187:9:
+== limites (obj_set_bounds_from_box, 1 sitios): FALLA
+    Obj_SetBoundsFromBox: 5 llamadas comparadas en 2 grabaciones; saltadas {"BoxProp_Create (la caja de la entidad)": 1}
+      1_3 llamada 2 (paso 10): boundRadius: port 189.0, nativo 188.0
+    thread 'obj_set_bounds_from_box' (17976) panicked at tools\oraculo\tests\t6_carga.rs:187:9:

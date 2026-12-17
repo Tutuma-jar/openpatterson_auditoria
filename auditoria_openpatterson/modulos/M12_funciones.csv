@@ -1,0 +1,166 @@
+id,carpeta,archivo,linea,fin,lineas,funcion,tipo,config,modulo,estado,motivo,provisional,equivalente_port,candidatos_port
+src/shell/load_menu.c:32,src/shell,src/shell/load_menu.c,32,51,20,LoadMenu_Create,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/load_menu.c:58,src/shell,src/shell/load_menu.c,58,107,50,LoadMenu_OnEnter,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/load_menu.c:111,src/shell,src/shell/load_menu.c,111,123,13,LoadMenu_OnLeave,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/load_menu.c:126,src/shell,src/shell/load_menu.c,126,129,4,LoadMenu_OnDestroy,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/load_menu.c:137,src/shell,src/shell/load_menu.c,137,200,64,LoadMenu_OnCommand,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/load_menu.c:230,src/shell,src/shell/load_menu.c,230,372,143,Load_Step,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/load_menu.c:375,src/shell,src/shell/load_menu.c,375,382,8,Load_ApplyGame,func,-,M12,con equivalente,,,crates/game/src/shell/flujo.rs:487 (cargado),crates/game/src/shell/flujo.rs
+src/shell/load_menu.c:393,src/shell,src/shell/load_menu.c,393,428,36,Load_BuildList,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/load_menu.c:431,src/shell,src/shell/load_menu.c,431,486,56,Load_ShowPrompt,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/load_menu.c:489,src/shell,src/shell/load_menu.c,489,555,67,LoadMenu_OnDraw,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/load_menu.c:558,src/shell,src/shell/load_menu.c,558,600,43,Load_DrawList,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/load_menu.c:603,src/shell,src/shell/load_menu.c,603,634,32,LoadMenu_OnInput,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/load_menu.c:639,src/shell,src/shell/load_menu.c,639,642,4,Load_OnCardDone,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/medals_menu.c:18,src/shell,src/shell/medals_menu.c,18,40,23,MedalsMenu_Create,func,-,M12,sin equivalente,,,,
+src/shell/medals_menu.c:51,src/shell,src/shell/medals_menu.c,51,103,53,MedalsMenu_OnEnter,func,-,M12,sin equivalente,,,,
+src/shell/medals_menu.c:106,src/shell,src/shell/medals_menu.c,106,108,3,MedalsMenu_OnLeave,func,-,M12,sin equivalente,,,,
+src/shell/medals_menu.c:111,src/shell,src/shell/medals_menu.c,111,114,4,MedalsMenu_OnDestroy,func,-,M12,sin equivalente,,,,
+src/shell/medals_menu.c:121,src/shell,src/shell/medals_menu.c,121,152,32,MedalsMenu_OnCommand,func,-,M12,sin equivalente,,,,
+src/shell/medals_menu.c:155,src/shell,src/shell/medals_menu.c,155,157,3,MedalsMenu_OnDraw,func,-,M12,sin equivalente,,,,
+src/shell/medals_menu.c:160,src/shell,src/shell/medals_menu.c,160,182,23,MedalsMenu_OnInput,func,-,M12,sin equivalente,,,,
+src/shell/mission_menu.c:21,src/shell,src/shell/mission_menu.c,21,39,19,FindOptionU,inline,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/mission_menu.c:48,src/shell,src/shell/mission_menu.c,48,70,23,MissionMenu_Create,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/mission_menu.c:80,src/shell,src/shell/mission_menu.c,80,94,15,MissionMenu_OnEnter,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/mission_menu.c:97,src/shell,src/shell/mission_menu.c,97,99,3,MissionMenu_OnLeave,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/mission_menu.c:102,src/shell,src/shell/mission_menu.c,102,105,4,MissionMenu_OnDestroy,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/mission_menu.c:117,src/shell,src/shell/mission_menu.c,117,179,63,MissionMenu_OnCommand,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/mission_menu.c:186,src/shell,src/shell/mission_menu.c,186,213,28,Mission_HideAll,func,-,M12,con equivalente,,,crates/game/src/shell/flujo.rs:1374 (mision_refrescar),crates/game/src/shell/flujo.rs
+src/shell/mission_menu.c:217,src/shell,src/shell/mission_menu.c,217,225,9,Mission_LevelState,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/mission_menu.c:228,src/shell,src/shell/mission_menu.c,228,236,9,Mission_LevelStars,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/mission_menu.c:248,src/shell,src/shell/mission_menu.c,248,341,94,Mission_ShowLevels,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/mission_menu.c:346,src/shell,src/shell/mission_menu.c,346,407,62,Mission_ShowMissions,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/mission_menu.c:412,src/shell,src/shell/mission_menu.c,412,419,8,Mission_Refresh,func,-,M12,con equivalente,,,crates/game/src/shell/flujo.rs:1365 (mision_refrescar),crates/game/src/shell/flujo.rs
+src/shell/mission_menu.c:422,src/shell,src/shell/mission_menu.c,422,424,3,MissionMenu_OnDraw,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/mission_menu.c:427,src/shell,src/shell/mission_menu.c,427,474,48,MissionMenu_OnInput,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/movie_menu.c:24,src/shell,src/shell/movie_menu.c,24,93,70,MovieMenu_Create,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs; crates/app/src/lib.rs
+src/shell/movie_menu.c:107,src/shell,src/shell/movie_menu.c,107,157,51,MovieMenu_OnEnter,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs; crates/app/src/lib.rs
+src/shell/movie_menu.c:161,src/shell,src/shell/movie_menu.c,161,166,6,MovieMenu_OnLeave,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs; crates/app/src/lib.rs
+src/shell/movie_menu.c:169,src/shell,src/shell/movie_menu.c,169,171,3,MovieMenu_OnDestroy,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs; crates/app/src/lib.rs
+src/shell/movie_menu.c:194,src/shell,src/shell/movie_menu.c,194,243,50,MovieMenu_OnCommand,func,-,M12,con equivalente,,,crates/game/src/shell/flujo.rs:419 (video_acabado),crates/game/src/shell/flujo.rs; crates/app/src/lib.rs
+src/shell/movie_menu.c:250,src/shell,src/shell/movie_menu.c,250,262,13,Movie_HasBriefItem,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs; crates/app/src/lib.rs
+src/shell/movie_menu.c:269,src/shell,src/shell/movie_menu.c,269,281,13,Movie_HasGalleryItem,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs; crates/app/src/lib.rs
+src/shell/movie_menu.c:284,src/shell,src/shell/movie_menu.c,284,315,32,MovieMenu_OnDraw,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs; crates/app/src/lib.rs
+src/shell/movie_menu.c:318,src/shell,src/shell/movie_menu.c,318,334,17,Movie_DrawBorder,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs; crates/app/src/lib.rs
+src/shell/movie_menu.c:338,src/shell,src/shell/movie_menu.c,338,357,20,Movie_PollSkip,func,-,M12,con equivalente,,,crates/app/src/lib.rs:1428 (tick),crates/game/src/shell/flujo.rs; crates/app/src/lib.rs
+src/shell/mult_opt_menu.c:15,src/shell,src/shell/mult_opt_menu.c,15,23,9,Any6,inline,-,M12,sin equivalente,,,,
+src/shell/mult_opt_menu.c:37,src/shell,src/shell/mult_opt_menu.c,37,62,26,MultOptMenu_Create,func,-,M12,sin equivalente,,,,
+src/shell/mult_opt_menu.c:74,src/shell,src/shell/mult_opt_menu.c,74,87,14,MultOptMenu_OnEnter,func,-,M12,sin equivalente,,,,
+src/shell/mult_opt_menu.c:90,src/shell,src/shell/mult_opt_menu.c,90,113,24,MultOpt_EnableStages,func,-,M12,sin equivalente,,,,
+src/shell/mult_opt_menu.c:116,src/shell,src/shell/mult_opt_menu.c,116,118,3,MultOptMenu_OnLeave,func,-,M12,sin equivalente,,,,
+src/shell/mult_opt_menu.c:121,src/shell,src/shell/mult_opt_menu.c,121,124,4,MultOptMenu_OnDestroy,func,-,M12,sin equivalente,,,,
+src/shell/mult_opt_menu.c:134,src/shell,src/shell/mult_opt_menu.c,134,186,53,MultOptMenu_OnCommand,func,-,M12,sin equivalente,,,,
+src/shell/mult_opt_menu.c:189,src/shell,src/shell/mult_opt_menu.c,189,191,3,MultOptMenu_OnDraw,func,-,M12,sin equivalente,,,,
+src/shell/mult_opt_menu.c:194,src/shell,src/shell/mult_opt_menu.c,194,219,26,MultOptMenu_OnInput,func,-,M12,sin equivalente,,,,
+src/shell/option_menu.c:18,src/shell,src/shell/option_menu.c,18,40,23,OptionMenu_Create,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/option_menu.c:49,src/shell,src/shell/option_menu.c,49,59,11,OptionMenu_OnEnter,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/option_menu.c:62,src/shell,src/shell/option_menu.c,62,64,3,OptionMenu_OnLeave,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/option_menu.c:67,src/shell,src/shell/option_menu.c,67,70,4,OptionMenu_OnDestroy,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/option_menu.c:79,src/shell,src/shell/option_menu.c,79,116,38,OptionMenu_OnCommand,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/option_menu.c:119,src/shell,src/shell/option_menu.c,119,121,3,OptionMenu_OnDraw,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/option_menu.c:124,src/shell,src/shell/option_menu.c,124,146,23,OptionMenu_OnInput,func,-,M12,con equivalente,,,crates/game/src/shell/flujo.rs:1005 (leer),crates/game/src/shell/flujo.rs
+src/shell/play_menu.c:18,src/shell,src/shell/play_menu.c,18,40,23,PlayMenu_Create,func,-,M12,sin equivalente,,,,
+src/shell/play_menu.c:48,src/shell,src/shell/play_menu.c,48,67,20,PlayMenu_OnEnter,func,-,M12,sin equivalente,,,,
+src/shell/play_menu.c:70,src/shell,src/shell/play_menu.c,70,72,3,PlayMenu_OnLeave,func,-,M12,sin equivalente,,,,
+src/shell/play_menu.c:75,src/shell,src/shell/play_menu.c,75,78,4,PlayMenu_OnDestroy,func,-,M12,sin equivalente,,,,
+src/shell/play_menu.c:82,src/shell,src/shell/play_menu.c,82,155,74,PlayMenu_OnCommand,func,-,M12,sin equivalente,,,,
+src/shell/play_menu.c:159,src/shell,src/shell/play_menu.c,159,174,16,PlayMenu_OnDraw,func,-,M12,sin equivalente,,,,
+src/shell/play_menu.c:177,src/shell,src/shell/play_menu.c,177,226,50,PlayMenu_OnInput,func,-,M12,sin equivalente,,,,
+src/shell/pm_eval_menu.c:32,src/shell,src/shell/pm_eval_menu.c,32,57,26,PmEvalMenu_Create,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs; crates/game/src/shell/flujo.rs
+src/shell/pm_eval_menu.c:68,src/shell,src/shell/pm_eval_menu.c,68,90,23,PmEvalMenu_OnEnter,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs; crates/game/src/shell/flujo.rs
+src/shell/pm_eval_menu.c:94,src/shell,src/shell/pm_eval_menu.c,94,103,10,PmEvalMenu_OnLeave,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs; crates/game/src/shell/flujo.rs
+src/shell/pm_eval_menu.c:106,src/shell,src/shell/pm_eval_menu.c,106,109,4,PmEvalMenu_OnDestroy,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs; crates/game/src/shell/flujo.rs
+src/shell/pm_eval_menu.c:113,src/shell,src/shell/pm_eval_menu.c,113,134,22,PmEval_PickMedal,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs; crates/game/src/shell/flujo.rs
+src/shell/pm_eval_menu.c:137,src/shell,src/shell/pm_eval_menu.c,137,149,13,PmEval_ShowResult,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs; crates/game/src/shell/flujo.rs
+src/shell/pm_eval_menu.c:153,src/shell,src/shell/pm_eval_menu.c,153,165,13,PmEval_ShowComplete,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs; crates/game/src/shell/flujo.rs
+src/shell/pm_eval_menu.c:175,src/shell,src/shell/pm_eval_menu.c,175,197,23,PmEval_ShowOverall,func,-,M12,con equivalente,,,crates/game/src/shell/progreso.rs:472 (calificar),crates/game/src/shell/progreso.rs; crates/game/src/shell/flujo.rs
+src/shell/pm_eval_menu.c:204,src/shell,src/shell/pm_eval_menu.c,204,256,53,PmEval_ShowGunEval,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs; crates/game/src/shell/flujo.rs
+src/shell/pm_eval_menu.c:263,src/shell,src/shell/pm_eval_menu.c,263,275,13,PmEval_ShowMission,func,-,M12,con equivalente,,,crates/game/src/shell/flujo.rs:1555 (pmeval_entrar),crates/game/src/shell/progreso.rs; crates/game/src/shell/flujo.rs
+src/shell/pm_eval_menu.c:282,src/shell,src/shell/pm_eval_menu.c,282,303,22,PmEval_ShowFavWeapon,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs; crates/game/src/shell/flujo.rs
+src/shell/pm_eval_menu.c:309,src/shell,src/shell/pm_eval_menu.c,309,315,7,PmEval_FormatNumber,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs; crates/game/src/shell/flujo.rs
+src/shell/pm_eval_menu.c:322,src/shell,src/shell/pm_eval_menu.c,322,353,32,PmEval_FormatStats,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs; crates/game/src/shell/flujo.rs
+src/shell/pm_eval_menu.c:356,src/shell,src/shell/pm_eval_menu.c,356,377,22,PmEval_BuildText,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs; crates/game/src/shell/flujo.rs
+src/shell/pm_eval_menu.c:380,src/shell,src/shell/pm_eval_menu.c,380,388,9,PmEval_BuildBuffer,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs; crates/game/src/shell/flujo.rs
+src/shell/pm_eval_menu.c:397,src/shell,src/shell/pm_eval_menu.c,397,419,23,PmEval_BuildNumber,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs; crates/game/src/shell/flujo.rs
+src/shell/pm_eval_menu.c:431,src/shell,src/shell/pm_eval_menu.c,431,474,44,PmEvalMenu_OnCommand,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs; crates/game/src/shell/flujo.rs
+src/shell/pm_eval_menu.c:479,src/shell,src/shell/pm_eval_menu.c,479,484,6,PmEvalMenu_OnDraw,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs; crates/game/src/shell/flujo.rs
+src/shell/pm_eval_menu.c:487,src/shell,src/shell/pm_eval_menu.c,487,499,13,PmEval_DrawText,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs; crates/game/src/shell/flujo.rs
+src/shell/pm_eval_menu.c:502,src/shell,src/shell/pm_eval_menu.c,502,522,21,PmEvalMenu_OnInput,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs; crates/game/src/shell/flujo.rs
+src/shell/pname_menu.c:22,src/shell,src/shell/pname_menu.c,22,44,23,PNameMenu_Create,func,-,M12,sin equivalente,,,,
+src/shell/pname_menu.c:52,src/shell,src/shell/pname_menu.c,52,65,14,PNameMenu_OnEnter,func,-,M12,sin equivalente,,,,
+src/shell/pname_menu.c:71,src/shell,src/shell/pname_menu.c,71,80,10,PNameMenu_OnLeave,func,-,M12,sin equivalente,,,,
+src/shell/pname_menu.c:83,src/shell,src/shell/pname_menu.c,83,86,4,PNameMenu_OnDestroy,func,-,M12,sin equivalente,,,,
+src/shell/pname_menu.c:98,src/shell,src/shell/pname_menu.c,98,175,78,PNameMenu_OnCommand,func,-,M12,sin equivalente,,,,
+src/shell/pname_menu.c:179,src/shell,src/shell/pname_menu.c,179,229,51,PName_PressKey,func,-,M12,sin equivalente,,,,
+src/shell/pname_menu.c:232,src/shell,src/shell/pname_menu.c,232,234,3,PNameMenu_OnDraw,func,-,M12,sin equivalente,,,,
+src/shell/pname_menu.c:237,src/shell,src/shell/pname_menu.c,237,275,39,PNameMenu_OnInput,func,-,M12,sin equivalente,,,,
+src/shell/post_mis_menu.c:21,src/shell,src/shell/post_mis_menu.c,21,44,24,PostMisMenu_Create,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/post_mis_menu.c:53,src/shell,src/shell/post_mis_menu.c,53,62,10,PostMisMenu_OnEnter,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/post_mis_menu.c:65,src/shell,src/shell/post_mis_menu.c,65,67,3,PostMisMenu_OnLeave,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/post_mis_menu.c:70,src/shell,src/shell/post_mis_menu.c,70,73,4,PostMisMenu_OnDestroy,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/post_mis_menu.c:76,src/shell,src/shell/post_mis_menu.c,76,81,6,PostMis_EnableItem,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/post_mis_menu.c:98,src/shell,src/shell/post_mis_menu.c,98,181,84,PostMis_Setup,func,-,M12,con equivalente,,,crates/game/src/shell/flujo.rs:1665 (postmis_preparar),crates/game/src/shell/flujo.rs
+src/shell/post_mis_menu.c:198,src/shell,src/shell/post_mis_menu.c,198,286,89,PostMisMenu_OnCommand,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/post_mis_menu.c:289,src/shell,src/shell/post_mis_menu.c,289,291,3,PostMisMenu_OnDraw,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/post_mis_menu.c:294,src/shell,src/shell/post_mis_menu.c,294,368,75,PostMisMenu_OnInput,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/flujo.rs
+src/shell/save_menu.c:30,src/shell,src/shell/save_menu.c,30,49,20,SaveMenu_Create,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs
+src/shell/save_menu.c:56,src/shell,src/shell/save_menu.c,56,112,57,SaveMenu_OnEnter,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs
+src/shell/save_menu.c:116,src/shell,src/shell/save_menu.c,116,128,13,SaveMenu_OnLeave,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs
+src/shell/save_menu.c:131,src/shell,src/shell/save_menu.c,131,134,4,SaveMenu_OnDestroy,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs
+src/shell/save_menu.c:142,src/shell,src/shell/save_menu.c,142,234,93,SaveMenu_OnCommand,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs
+src/shell/save_menu.c:267,src/shell,src/shell/save_menu.c,267,425,159,Save_Step,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs
+src/shell/save_menu.c:437,src/shell,src/shell/save_menu.c,437,469,33,Save_BuildList,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs
+src/shell/save_menu.c:472,src/shell,src/shell/save_menu.c,472,534,63,Save_ShowPrompt,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs
+src/shell/save_menu.c:547,src/shell,src/shell/save_menu.c,547,632,86,Save_MakeTitle,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs
+src/shell/save_menu.c:635,src/shell,src/shell/save_menu.c,635,701,67,SaveMenu_OnDraw,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs
+src/shell/save_menu.c:704,src/shell,src/shell/save_menu.c,704,746,43,Save_DrawList,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs
+src/shell/save_menu.c:749,src/shell,src/shell/save_menu.c,749,793,45,SaveMenu_OnInput,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs
+src/shell/save_menu.c:798,src/shell,src/shell/save_menu.c,798,801,4,Save_OnCardDone,func,-,M12,por confirmar (tema),,,,crates/game/src/shell/progreso.rs
+src/shell/secret_menu.c:19,src/shell,src/shell/secret_menu.c,19,41,23,SecretMenu_Create,func,-,M12,sin equivalente,,,,
+src/shell/secret_menu.c:46,src/shell,src/shell/secret_menu.c,46,53,8,SecretMenu_OnEnter,func,-,M12,sin equivalente,,,,
+src/shell/secret_menu.c:56,src/shell,src/shell/secret_menu.c,56,58,3,SecretMenu_OnLeave,func,-,M12,sin equivalente,,,,
+src/shell/secret_menu.c:61,src/shell,src/shell/secret_menu.c,61,64,4,SecretMenu_OnDestroy,func,-,M12,sin equivalente,,,,
+src/shell/secret_menu.c:68,src/shell,src/shell/secret_menu.c,68,98,31,Secret_ShowUnlocked,func,-,M12,sin equivalente,,,,
+src/shell/secret_menu.c:108,src/shell,src/shell/secret_menu.c,108,134,27,Cheat_SetFromOption,inline,-,M12,sin equivalente,,,,
+src/shell/secret_menu.c:140,src/shell,src/shell/secret_menu.c,140,179,40,SecretMenu_OnCommand,func,-,M12,sin equivalente,,,,
+src/shell/secret_menu.c:182,src/shell,src/shell/secret_menu.c,182,184,3,SecretMenu_OnDraw,func,-,M12,sin equivalente,,,,
+src/shell/secret_menu.c:187,src/shell,src/shell/secret_menu.c,187,213,27,SecretMenu_OnInput,func,-,M12,sin equivalente,,,,
+src/shell/slide_menu.c:20,src/shell,src/shell/slide_menu.c,20,43,24,SlideMenu_Create,func,-,M12,sin equivalente,,,,
+src/shell/slide_menu.c:57,src/shell,src/shell/slide_menu.c,57,75,19,SlideMenu_OnEnter,func,-,M12,sin equivalente,,,,
+src/shell/slide_menu.c:78,src/shell,src/shell/slide_menu.c,78,80,3,SlideMenu_OnLeave,func,-,M12,sin equivalente,,,,
+src/shell/slide_menu.c:83,src/shell,src/shell/slide_menu.c,83,86,4,SlideMenu_OnDestroy,func,-,M12,sin equivalente,,,,
+src/shell/slide_menu.c:93,src/shell,src/shell/slide_menu.c,93,119,27,SlideMenu_OnCommand,func,-,M12,sin equivalente,,,,
+src/shell/slide_menu.c:122,src/shell,src/shell/slide_menu.c,122,124,3,SlideMenu_OnDraw,func,-,M12,sin equivalente,,,,
+src/shell/slide_menu.c:127,src/shell,src/shell/slide_menu.c,127,146,20,SlideMenu_OnInput,func,-,M12,sin equivalente,,,,
+src/shell/title_menu.c:37,src/shell,src/shell/title_menu.c,37,94,58,TitleMenu_Create,func,-,M12,sin equivalente,,,,
+src/shell/title_menu.c:104,src/shell,src/shell/title_menu.c,104,146,43,TitleMenu_OnEnter,func,-,M12,sin equivalente,,,,
+src/shell/title_menu.c:149,src/shell,src/shell/title_menu.c,149,151,3,TitleMenu_OnLeave,func,-,M12,sin equivalente,,,,
+src/shell/title_menu.c:154,src/shell,src/shell/title_menu.c,154,157,4,TitleMenu_OnDestroy,func,-,M12,sin equivalente,,,,
+src/shell/title_menu.c:160,src/shell,src/shell/title_menu.c,160,168,9,Title_EnableItems,func,-,M12,sin equivalente,,,,
+src/shell/title_menu.c:190,src/shell,src/shell/title_menu.c,190,330,141,TitleMenu_OnCommand,func,-,M12,sin equivalente,,,,
+src/shell/title_menu.c:333,src/shell,src/shell/title_menu.c,333,374,42,TitleMenu_OnDraw,func,-,M12,sin equivalente,,,,
+src/shell/title_menu.c:377,src/shell,src/shell/title_menu.c,377,388,12,PlaySfxP_A430,inline,-,M12,sin equivalente,,,,
+src/shell/title_menu.c:391,src/shell,src/shell/title_menu.c,391,445,55,TitleMenu_OnInput,func,-,M12,sin equivalente,,,,
+src/shell/uniform_menu.c:23,src/shell,src/shell/uniform_menu.c,23,45,23,UniformMenu_Create,func,-,M12,sin equivalente,,,,
+src/shell/uniform_menu.c:58,src/shell,src/shell/uniform_menu.c,58,76,19,UniformMenu_OnEnter,func,-,M12,sin equivalente,,,,
+src/shell/uniform_menu.c:79,src/shell,src/shell/uniform_menu.c,79,106,28,Uniform_ShowUnlocked,func,-,M12,sin equivalente,,,,
+src/shell/uniform_menu.c:109,src/shell,src/shell/uniform_menu.c,109,111,3,UniformMenu_OnLeave,func,-,M12,sin equivalente,,,,
+src/shell/uniform_menu.c:114,src/shell,src/shell/uniform_menu.c,114,117,4,UniformMenu_OnDestroy,func,-,M12,sin equivalente,,,,
+src/shell/uniform_menu.c:122,src/shell,src/shell/uniform_menu.c,122,207,86,UniformMenu_OnCommand,func,-,M12,sin equivalente,,,,
+src/shell/uniform_menu.c:210,src/shell,src/shell/uniform_menu.c,210,212,3,UniformMenu_OnDraw,func,-,M12,sin equivalente,,,,
+src/shell/uniform_menu.c:215,src/shell,src/shell/uniform_menu.c,215,267,53,UniformMenu_OnInput,func,-,M12,sin equivalente,,,,
+src/shell/video_menu.c:34,src/shell,src/shell/video_menu.c,34,92,59,VideoMenu_Create,func,-,M12,sin equivalente,,,,
+src/shell/video_menu.c:100,src/shell,src/shell/video_menu.c,100,114,15,VideoMenu_OnEnter,func,-,M12,sin equivalente,,,,
+src/shell/video_menu.c:117,src/shell,src/shell/video_menu.c,117,119,3,VideoMenu_OnLeave,func,-,M12,sin equivalente,,,,
+src/shell/video_menu.c:122,src/shell,src/shell/video_menu.c,122,125,4,VideoMenu_OnDestroy,func,-,M12,sin equivalente,,,,
+src/shell/video_menu.c:135,src/shell,src/shell/video_menu.c,135,179,45,VideoMenu_OnCommand,func,-,M12,sin equivalente,,,,
+src/shell/video_menu.c:183,src/shell,src/shell/video_menu.c,183,212,30,VideoMenu_OnDraw,func,-,M12,sin equivalente,,,,
+src/shell/video_menu.c:215,src/shell,src/shell/video_menu.c,215,238,24,VideoMenu_OnInput,func,-,M12,sin equivalente,,,,
+src/shell/war_menu.c:21,src/shell,src/shell/war_menu.c,21,43,23,WarMenu_Create,func,-,M12,sin equivalente,,,,
+src/shell/war_menu.c:49,src/shell,src/shell/war_menu.c,49,58,10,WarMenu_OnEnter,func,-,M12,sin equivalente,,,,
+src/shell/war_menu.c:61,src/shell,src/shell/war_menu.c,61,63,3,WarMenu_OnLeave,func,-,M12,sin equivalente,,,,
+src/shell/war_menu.c:66,src/shell,src/shell/war_menu.c,66,69,4,WarMenu_OnDestroy,func,-,M12,sin equivalente,,,,
+src/shell/war_menu.c:73,src/shell,src/shell/war_menu.c,73,92,20,War_ShowPrompt,func,-,M12,sin equivalente,,,,
+src/shell/war_menu.c:108,src/shell,src/shell/war_menu.c,108,187,80,WarMenu_OnCommand,func,-,M12,sin equivalente,,,,
+src/shell/war_menu.c:190,src/shell,src/shell/war_menu.c,190,192,3,WarMenu_OnDraw,func,-,M12,sin equivalente,,,,
+src/shell/war_menu.c:195,src/shell,src/shell/war_menu.c,195,275,81,WarMenu_OnInput,func,-,M12,sin equivalente,,,,

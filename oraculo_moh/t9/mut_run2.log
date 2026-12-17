@@ -1,0 +1,4 @@
+m06 Player_SelectWeapon (d8fd4ee) detectada: thread 'player_select_weapon' (22684) panicked at tools\oraculo\tests\t9_level2p.rs:441:17: / assertion `left == right` failed: apuntar_level2p_12_1 llamada 1 paso 0: la altura /   left: Some(12386304) /  right: Some(12320768)
+m26 Player_GetCtlMode (d8fd4ee) NO DETECTADA: 
+m27 Player_UpdateAim (d8fd4ee) detectada: thread 'partida_dos_jugadores' (34572) panicked at tools\oraculo\tests\t9_level2p.rs:549:21: / assertion `left == right` failed: dig_12_2 paso 166 jugador 0: pos.x /   left: Some(-143043421) /  right: Some(-143223645)
+m28 Player_UpdateAim (d8fd4ee) detectada: thread 'partida_dos_jugadores' (9636) panicked at tools\oraculo\tests\t9_level2p.rs:549:21: / assertion `left == right` failed: dig_12_2 paso 1067 jugador 1: pos.x /   left: Some(106290837) /  right: Some(106249877)

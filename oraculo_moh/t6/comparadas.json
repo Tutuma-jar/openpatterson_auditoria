@@ -1,0 +1,862 @@
+{
+"Entity_SpawnOnce": [
+398,
+346,
+28
+],
+"Script_DeleteObj": [
+2,
+0,
+0
+],
+"Level_SetState": [
+70,
+48,
+24
+],
+"SpawnEffect": [
+2,
+0,
+0
+],
+"ScriptSound_Play": [
+1,
+1,
+1
+],
+"ScriptSound_Stop": [
+0,
+0,
+0
+],
+"ShowScriptText": [
+1,
+1,
+1
+],
+"Entity_HasTag": [
+0,
+0,
+0
+],
+"Entity_ShareTag": [
+11328,
+9485,
+26
+],
+"RunQuery": [
+2,
+0,
+0
+],
+"Objective_Add": [
+123,
+81,
+26
+],
+"Objective_Remove": [
+0,
+0,
+0
+],
+"Objective_Complete": [
+0,
+0,
+0
+],
+"ScriptTexAnim_Step": [
+0,
+0,
+0
+],
+"ScriptTexAnim_SetFrame": [
+0,
+0,
+0
+],
+"Objective_IsDone": [
+0,
+0,
+0
+],
+"Query_IsPlayer": [
+0,
+0,
+0
+],
+"Query_IsDead": [
+2,
+0,
+0
+],
+"Obj_SetGoal": [
+0,
+0,
+0
+],
+"Tim_UploadCount": [
+0,
+0,
+0
+],
+"LoadTexture": [
+0,
+0,
+0
+],
+"ObjDef_RelocVerts": [
+0,
+0,
+0
+],
+"Tim_UploadList": [
+34,
+34,
+28
+],
+"SceneDef_LoadSoundBanks": [
+34,
+34,
+28
+],
+"SceneFree_Stub": [
+0,
+0,
+0
+],
+"FreeLevelData": [
+28,
+28,
+28
+],
+"SceneDef_RelocAnims": [
+34,
+34,
+28
+],
+"SceneDef_RelocAnimKeys": [
+34,
+34,
+28
+],
+"SceneDef_RelocBones": [
+34,
+34,
+28
+],
+"SceneDef_RelocSkinMeshes": [
+34,
+34,
+28
+],
+"SceneDef_RelocSkinVertSets": [
+34,
+34,
+28
+],
+"SceneDef_RelocSkinVertGroups": [
+34,
+34,
+28
+],
+"LoadPropertySets": [
+28,
+28,
+28
+],
+"CreatePlayer_Stub": [
+0,
+0,
+0
+],
+"ObjDef_Relocate": [
+1018,
+1018,
+28
+],
+"CreateCameraAndPlayer": [
+26,
+26,
+26
+],
+"LoadScene": [
+28,
+28,
+28
+],
+"Obj_SetBoundsFromBox": [
+7,
+5,
+3
+],
+"Prop_OnTouch": [
+2292,
+2074,
+6
+],
+"Prop_Create": [
+34,
+27,
+9
+],
+"FixedGun_Draw": [
+3841,
+3695,
+3
+],
+"FixedGun_Update": [
+3841,
+3695,
+3
+],
+"FixedGun_OnTouch": [
+109,
+0,
+0
+],
+"FixedGun_Create": [
+3,
+3,
+3
+],
+"AnimProp_Update": [
+3600,
+894,
+1
+],
+"AnimProp_Create": [
+4,
+2,
+1
+],
+"SolidProp_Update": [
+12985,
+11682,
+4
+],
+"SolidProp_Create": [
+9,
+8,
+4
+],
+"BoxProp_Draw": [
+36295,
+34809,
+5
+],
+"BoxProp_Create": [
+23,
+21,
+5
+],
+"Alarm_Create": [
+0,
+0,
+0
+],
+"Alarm_Update": [
+0,
+0,
+0
+],
+"Alarm_OnDelete": [
+0,
+0,
+0
+],
+"Alarm_Start": [
+0,
+0,
+0
+],
+"Scene_UpdateAnimColors": [
+47480,
+39159,
+28
+],
+"Prim_SelectBuffer": [
+51044,
+42727,
+28
+],
+"Prim_Begin": [
+612979,
+529328,
+28
+],
+"Prim_End": [
+560909,
+486148,
+28
+],
+"Scene_Update": [
+47480,
+39159,
+28
+],
+"Scene_Draw": [
+51044,
+42727,
+28
+],
+"Compartment_Free": [
+0,
+0,
+0
+],
+"Scene_OnDelete": [
+0,
+0,
+0
+],
+"Compartments_LoadInitial": [
+39,
+28,
+28
+],
+"Scene_Create": [
+28,
+28,
+28
+],
+"CompStream_Reset": [
+39,
+28,
+28
+],
+"CompStream_IsLoaded": [
+0,
+0,
+0
+],
+"CompStream_ListMissing": [
+31594,
+26051,
+28
+],
+"CompStream_NotWanted": [
+0,
+0,
+0
+],
+"CompStream_ListSpare": [
+31594,
+26051,
+28
+],
+"CompStream_SetZone": [
+0,
+0,
+0
+],
+"CompStream_Step": [
+31594,
+26051,
+28
+],
+"DebugPrintf": [
+0,
+0,
+0
+],
+"Obj_IsDying": [
+173,
+114,
+22
+],
+"Script_PushVarClass1": [
+0,
+0,
+0
+],
+"Script_PushVarClass2": [
+0,
+0,
+0
+],
+"Script_PushVarClass3": [
+0,
+0,
+0
+],
+"Script_PushVarClass4": [
+0,
+0,
+0
+],
+"Script_PushVarClass5": [
+0,
+0,
+0
+],
+"Script_PushVarClass6": [
+0,
+0,
+0
+],
+"Script_PushVar": [
+0,
+0,
+0
+],
+"Script_FlagAddr": [
+704,
+539,
+28
+],
+"Script_FindIndex": [
+9977,
+6739,
+28
+],
+"Obj_SetScriptFlags": [
+45,
+20,
+9
+],
+"MsgSys_Init": [
+67,
+56,
+28
+],
+"MsgSys_Shutdown": [
+39,
+28,
+28
+],
+"Msg_Send": [
+5140,
+4216,
+28
+],
+"MsgSys_PendingCount": [
+0,
+0,
+0
+],
+"MsgSys_ProcessNextMessage": [
+126395,
+104229,
+28
+],
+"MsgSys_ProcessPendingMessages": [
+0,
+0,
+0
+],
+"Msg_SendMessageDirectly": [
+5840,
+3930,
+28
+],
+"Msg_Initialize": [
+5728,
+3893,
+28
+],
+"inl_HandlerRefersTo": [
+528050,
+402575,
+28
+],
+"UnregisterObjectMessages": [
+2714,
+2196,
+28
+],
+"CreateHandlerRegData": [
+67,
+56,
+28
+],
+"FreeHandlerRegData": [
+106,
+84,
+28
+],
+"AllocateHandlerRegistration": [
+8604,
+5921,
+28
+],
+"FreeHandlerRegistration": [
+210,
+124,
+24
+],
+"RegisterMessage": [
+8604,
+5921,
+28
+],
+"UnregisterMessage": [
+1243,
+1019,
+28
+],
+"SendMessage": [
+5157,
+4228,
+28
+],
+"QueueMessage": [
+176,
+129,
+22
+],
+"inl_ScriptPeek": [
+84358,
+57541,
+28
+],
+"inl_ScopeObj": [
+15796,
+10704,
+28
+],
+"inl_ScopeEntity": [
+15796,
+10704,
+28
+],
+"Script_Run": [
+4137,
+2809,
+28
+],
+"AlignUp": [
+83,
+61,
+12
+],
+"GetHandlerRec": [
+12849,
+8735,
+28
+],
+"Func_RegisterMsg": [
+8604,
+5921,
+28
+],
+"Func_UnregisterMsg": [
+136,
+104,
+22
+],
+"Func_SendMsg": [
+17,
+12,
+5
+],
+"Func_SendMsgTo": [
+0,
+0,
+0
+],
+"Func_SetScriptFlags": [
+45,
+20,
+9
+],
+"Func_Spawn": [
+398,
+346,
+28
+],
+"Func_DeleteObj": [
+2,
+0,
+0
+],
+"Func_Effect": [
+2,
+0,
+0
+],
+"Func_PlaySound": [
+1,
+1,
+1
+],
+"Func_StopSound": [
+0,
+0,
+0
+],
+"Func_SetLevelState": [
+70,
+48,
+24
+],
+"Func_Query": [
+2,
+0,
+0
+],
+"Func_AddObjective": [
+123,
+81,
+26
+],
+"Func_RemoveObjective": [
+0,
+0,
+0
+],
+"Func_CompleteObjective": [
+0,
+0,
+0
+],
+"Func_IsObjectiveDone": [
+0,
+0,
+0
+],
+"Func_StepTexAnim": [
+0,
+0,
+0
+],
+"Func_SetTexAnimFrame": [
+0,
+0,
+0
+],
+"Func_ShowText": [
+1,
+1,
+1
+],
+"Func_HasTag": [
+0,
+0,
+0
+],
+"Func_ShareTag": [
+0,
+0,
+0
+],
+"Func_SetGoal": [
+0,
+0,
+0
+],
+"inl_HandleValid": [
+17,
+4,
+3
+],
+"MsgEvent_HasReceiver": [
+176,
+129,
+22
+],
+"inl_SetPrevPos": [
+71,
+60,
+28
+],
+"inl_SetPrevRot": [
+71,
+60,
+28
+],
+"Obj_PlaceAtEntity": [
+297,
+247,
+28
+],
+"SpawnEntity": [
+35,
+35,
+28
+],
+"SpawnEntityDef": [
+555,
+120,
+26
+],
+"SpawnEntityPickup": [
+241,
+226,
+19
+],
+"Entity_OnLeave": [
+4,
+4,
+2
+],
+"Entity_OnPlayerEnter": [
+5,
+5,
+3
+],
+"SpawnQueue_Reset": [
+39,
+28,
+28
+],
+"SpawnQueue_Push": [
+400,
+0,
+0
+],
+"SpawnQueue_Step": [
+31594,
+26053,
+28
+],
+"SpawnQueue_Flush": [
+0,
+0,
+0
+],
+"Entity_Spawn": [
+796,
+346,
+28
+],
+"Obj_LeaveGround": [
+46,
+46,
+3
+],
+"Entity_RelocBase": [
+3621,
+3621,
+28
+],
+"Entity_RelocClass2": [
+576,
+576,
+28
+],
+"Entity_RelocClass6": [
+289,
+289,
+19
+],
+"Entity_RelocClass3": [
+957,
+957,
+26
+],
+"Scene_InitEntityScripts": [
+39,
+28,
+28
+],
+"Scene_InitEntities": [
+28,
+28,
+28
+],
+"LoadPaths": [
+26,
+26,
+26
+],
+"FindPlayerStart": [
+101,
+90,
+28
+],
+"Player_PlaceAtStart": [
+71,
+60,
+28
+],
+"Scene_ClearSpawned": [
+39,
+28,
+28
+],
+"AnimSpinProp_Update": [
+1857,
+1857,
+4
+],
+"AnimSpinProp_Create": [
+4,
+4,
+4
+],
+"Trigger_InSphere": [
+0,
+0,
+0
+],
+"Trigger_InCylinder": [
+66022,
+58432,
+27
+],
+"Trigger_InBox": [
+13696,
+13597,
+4
+],
+"Trigger_Contains": [
+79718,
+72029,
+27
+],
+"Trigger_SendEnterPlayer": [
+99,
+82,
+25
+],
+"Trigger_SendEnterOther": [
+2,
+2,
+2
+],
+"Trigger_OnEnter": [
+106,
+89,
+27
+],
+"Trigger_SendLeavePlayer": [
+78,
+62,
+18
+],
+"Trigger_SendLeaveOther": [
+0,
+0,
+0
+],
+"Trigger_OnLeave": [
+82,
+66,
+20
+],
+"Obj_UpdateTriggers": [
+125295,
+102254,
+28
+],
+"Obj_FindTriggers": [
+125295,
+102254,
+28
+],
+"Obj_CheckTriggers": [
+130235,
+106319,
+28
+],
+"Trigger_SendAction": [
+4,
+0,
+0
+],
+"Obj_NotifyTriggers": [
+13,
+11,
+2
+]
+}

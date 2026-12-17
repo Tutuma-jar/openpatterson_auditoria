@@ -1,0 +1,212 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\game)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\net)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\app)
+    Finished `release` profile [optimized] target(s) in 30.23s
+     Running tests\t6_m05.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t6w\release\build\oraculo/e2e8770449dec669\out\t6_m05-e2e8770449dec669.exe)
+
+running 2 tests
+1_1: directos 64 de 64 (port 64); cola 0 de 2 (port 1)
+  evento 0: nativo paso 1 (3, None, Some(104), None, Some(105), Some(Jugador(0))), port paso 49 (3, None, Some(104), None, Some(105), Some(Jugador(0)))
+  1_1: ent[14].flags: nativo [(0, 0), (33, 1)], port [(0, 0)]
+1_1: 123 campos, 125 valores
+1_2: directos 99 de 100 (port 100); cola 0 de 4 (port 4)
+  evento 99: nativo paso 14 (0, Some(Entidad(148)), None, None, None, None), port paso 661 (0, Some(Entidad(148)), None, None, None, None)
+  evento 0: nativo paso 14 (3, None, Some(148), None, Some(22), Some(Jugador(0))), port paso 661 (3, None, Some(148), None, Some(22), Some(Jugador(0)))
+  1_2: ent[148].flags: nativo [(0, 0), (14, 1)], port [(0, 0), (661, 1)]
+  1_2: ent[59].flags: nativo [(0, 0), (15, 1)], port [(0, 0), (661, 1)]
+  1_2: ent[72].flags: nativo [(0, 0), (14, 1)], port [(0, 0), (661, 1)]
+  1_2: ent[80].flags: nativo [(0, 0), (14, 1)], port [(0, 0), (661, 1)]
+1_2: 163 campos, 168 valores
+1_3: directos 80 de 163 (port 82); cola 0 de 8 (port 8)
+  evento 80: nativo paso 10 (0, Some(Entidad(95)), None, None, None, None), port paso 225 (0, Some(Entidad(95)), None, None, None, None)
+  evento 0: nativo paso 10 (3, None, Some(95), None, Some(91), Some(Jugador(0))), port paso 225 (3, None, Some(95), None, Some(91), Some(Jugador(0)))
+  1_3: ent[86].flags: nativo [(0, 0), (224, 1)], port [(0, 0), (233, 1)]
+  1_3: ent[87].flags: nativo [(0, 0), (224, 1)], port [(0, 0), (233, 1)]
+  1_3: ent[89].flags: nativo [(0, 0), (224, 1)], port [(0, 0), (233, 1)]
+  1_3: ent[91].flags: nativo [(0, 0), (10, 1)], port [(0, 0), (225, 1)]
+  1_3: ent[95].flags: nativo [(0, 0), (10, 1)], port [(0, 0), (225, 1)]
+1_3: 135 campos, 141 valores
+2_1: directos 75 de 81 (port 75); cola 0 de 13 (port 0)
+  evento 75: solo en el nativo, paso 5 (0, Some(Entidad(16)), None, None, None, None)
+  evento 0: solo en el nativo, paso 5 (3, None, Some(16), None, Some(19), Some(Jugador(0)))
+  2_1: ent[10].flags: nativo [(0, 0), (8, 1)], port [(0, 0)]
+  2_1: ent[16].flags: nativo [(0, 0), (5, 1)], port [(0, 0)]
+  2_1: ent[5].flags: nativo [(0, 0), (5, 1)], port [(0, 0)]
+  2_1: ent[7].flags: nativo [(0, 0), (5, 1)], port [(0, 0)]
+  2_1: ent[8].flags: nativo [(0, 0), (8, 1)], port [(0, 0)]
+  2_1: ent[9].flags: nativo [(0, 0), (8, 1)], port [(0, 0)]
+2_1: 118 campos, 125 valores
+2_2: directos 46 de 53 (port 46); cola 0 de 15 (port 4)
+  evento 46: solo en el nativo, paso 14 (0, Some(Entidad(69)), None, None, None, None)
+  evento 0: nativo paso 1 (3, None, Some(43), None, Some(41), Some(Jugador(0))), port paso 14 (3, None, Some(43), None, Some(41), Some(Jugador(0)))
+  2_2: ent[31].flags: nativo [(0, 0), (15, 1)], port [(0, 0)]
+  2_2: ent[39].flags: nativo [(0, 0), (3, 1)], port [(0, 0), (14, 1)]
+  2_2: ent[40].flags: nativo [(0, 0), (3, 1)], port [(0, 0), (14, 1)]
+  2_2: ent[42].flags: nativo [(0, 0), (3, 1)], port [(0, 0), (14, 1)]
+  2_2: ent[43].flags: nativo [(0, 0), (1, 1)], port [(0, 0), (14, 1)]
+  2_2: ent[59].flags: nativo [(0, 0), (15, 1)], port [(0, 0)]
+  2_2: ent[5].flags: nativo [(0, 0), (16, 1)], port [(0, 0)]
+  2_2: ent[60].flags: nativo [(0, 0), (15, 1)], port [(0, 0)]
+  2_2: ent[61].flags: nativo [(0, 0), (14, 1)], port [(0, 0)]
+  2_2: ent[69].flags: nativo [(0, 0), (14, 1)], port [(0, 0)]
+  2_2: ent[6].flags: nativo [(0, 0), (16, 1)], port [(0, 0)]
+  2_2: ent[76].flags: nativo [(0, 0), (14, 1)], port [(0, 0)]
+2_2: 95 campos, 109 valores
+2_3: directos 96 de 100 (port 98); cola 0 de 18 (port 6)
+  evento 96: nativo paso 22 (0, Some(Entidad(22)), None, None, None, None), port paso 54 (0, Some(Entidad(22)), None, None, None, None)
+  evento 0: nativo paso 21 (3, None, Some(112), None, Some(20), Some(Jugador(0))), port paso 54 (3, None, Some(112), None, Some(20), Some(Jugador(0)))
+  2_3: ent[112].flags: nativo [(0, 0), (21, 1)], port [(0, 0), (54, 1)]
+  2_3: ent[118].flags: nativo [(0, 0), (1305, 1)], port [(0, 0)]
+  2_3: ent[147].flags: nativo [(0, 0), (1305, 1)], port [(0, 0)]
+  2_3: ent[21].flags: nativo [(0, 0), (23, 1)], port [(0, 0), (54, 1)]
+  2_3: ent[22].flags: nativo [(0, 0), (22, 1)], port [(0, 0), (54, 1)]
+  2_3: ent[65].flags: nativo [(0, 0), (1305, 1)], port [(0, 0)]
+  2_3: ent[74].flags: nativo [(0, 0), (22, 1)], port [(0, 0), (54, 1)]
+  2_3: ent[75].flags: nativo [(0, 0), (21, 1)], port [(0, 0), (54, 1)]
+  2_3: ent[99].flags: nativo [(0, 0), (21, 1)], port [(0, 0), (54, 1)]
+2_3: 171 campos, 181 valores
+2_4: directos 51 de 51 (port 51); cola 0 de 0 (port 0)
+2_4: 78 campos, 82 valores
+3_1: directos 86 de 89 (port 89); cola 0 de 4 (port 4)
+  evento 86: nativo paso 21 (0, Some(Entidad(86)), None, None, None, None), port paso 41 (0, Some(Entidad(86)), None, None, None, None)
+  evento 0: nativo paso 21 (3, None, Some(86), None, Some(37), Some(Jugador(0))), port paso 41 (3, None, Some(86), None, Some(37), Some(Jugador(0)))
+  3_1: ent[85].flags: nativo [(0, 0), (21, 1)], port [(0, 0), (41, 1)]
+  3_1: ent[86].flags: nativo [(0, 0), (21, 1)], port [(0, 0), (41, 1)]
+  3_1: ent[9].flags: nativo [(0, 0), (21, 1)], port [(0, 0), (41, 1)]
+3_1: 172 campos, 177 valores
+3_2: directos 115 de 115 (port 115); cola 0 de 15 (port 11)
+  evento 0: nativo paso 1 (3, None, Some(156), None, Some(9), Some(Jugador(0))), port paso 175 (153, Some(Entidad(149)), None, None, Some(131), Some(Jugador(0)))
+  3_2: ent[11].flags: nativo [(0, 0), (3, 1)], port [(0, 0)]
+  3_2: ent[155].flags: nativo [(0, 0), (3, 1)], port [(0, 0)]
+  3_2: ent[156].flags: nativo [(0, 0), (1, 1)], port [(0, 0)]
+  3_2: ent[30].flags: nativo [(0, 0), (10, 1)], port [(0, 0), (177, 1)]
+  3_2: ent[31].flags: nativo [(0, 0), (10, 1)], port [(0, 0), (177, 1)]
+  3_2: ent[32].flags: nativo [(0, 0), (9, 1)], port [(0, 0), (177, 1)]
+  3_2: ent[33].flags: nativo [(0, 0), (9, 1)], port [(0, 0), (177, 1)]
+  3_2: ent[34].flags: nativo [(0, 0), (9, 1)], port [(0, 0), (177, 1)]
+  3_2: ent[35].flags: nativo [(0, 0), (8, 1)], port [(0, 0), (177, 1)]
+  3_2: ent[36].flags: nativo [(0, 0), (8, 1)], port [(0, 0), (177, 1)]
+  3_2: ent[37].flags: nativo [(0, 0), (8, 1)], port [(0, 0), (177, 1)]
+  3_2: ent[38].flags: nativo [(0, 0), (7, 1)], port [(0, 0), (177, 1)]
+  3_2: ent[39].flags: nativo [(0, 0), (7, 1)], port [(0, 0), (177, 1)]
+  3_2: ent[8].flags: nativo [(0, 0), (3, 1)], port [(0, 0)]
+  3_2: g.g_ScriptTextY: nativo [(0, 120), (11, 132)], port [(0, 120), (175, 132)]
+3_2: 163 campos, 183 valores
+3_3: directos 152 de 152 (port 152); cola 0 de 3 (port 0)
+  evento 0: solo en el nativo, paso 21 (3, None, Some(154), None, Some(11), Some(Jugador(0)))
+  3_3: ent[154].flags: nativo [(0, 0), (21, 1)], port [(0, 0)]
+  3_3: ent[59].flags: nativo [(0, 0), (21, 1)], port [(0, 0)]
+  3_3: ent[60].flags: nativo [(0, 0), (21, 1)], port [(0, 0)]
+3_3: 212 campos, 216 valores
+3_4: directos 52 de 52 (port 52); cola 0 de 0 (port 0)
+3_4: 89 campos, 94 valores
+4_1: directos 123 de 245 (port 123); cola 0 de 2 (port 2)
+  evento 0: nativo paso 19 (3, None, Some(146), None, Some(80), Some(Jugador(0))), port paso 29 (3, None, Some(146), None, Some(80), Some(Jugador(0)))
+4_2: directos 167 de 167 (port 167); cola 0 de 10 (port 10)
+  evento 0: nativo paso 18 (3, None, Some(155), None, Some(19), Some(Jugador(0))), port paso 33 (3, None, Some(155), None, Some(19), Some(Jugador(0)))
+4_1: 225 campos, 226 valores
+  4_2: ent[121].flags: nativo [(0, 0), (19, 1)], port [(0, 0), (33, 1)]
+  4_2: ent[153].flags: nativo [(0, 0), (18, 1)], port [(0, 0), (33, 1)]
+  4_2: ent[154].flags: nativo [(0, 0), (18, 1)], port [(0, 0), (33, 1)]
+  4_2: ent[155].flags: nativo [(0, 0), (18, 1)], port [(0, 0), (33, 1)]
+  4_2: ent[82].flags: nativo [(0, 0), (20, 1)], port [(0, 0), (33, 1)]
+  4_2: ent[83].flags: nativo [(0, 0), (20, 1)], port [(0, 0), (33, 1)]
+  4_2: ent[84].flags: nativo [(0, 0), (19, 1)], port [(0, 0), (33, 1)]
+4_2: 260 campos, 268 valores
+4_3: directos 80 de 174 (port 166); cola 0 de 17 (port 13)
+  evento 80: nativo paso 26 (0, Some(Entidad(15)), None, None, None, None), port paso 48 (0, Some(Entidad(15)), None, None, None, None)
+  evento 0: nativo paso 25 (3, None, Some(115), None, Some(113), Some(Jugador(0))), port paso 48 (3, None, Some(115), None, Some(113), Some(Jugador(0)))
+  4_3: ent[114].flags: nativo [(0, 0), (25, 1)], port [(0, 0), (48, 1)]
+  4_3: ent[115].flags: nativo [(0, 0), (25, 1)], port [(0, 0), (48, 1)]
+  4_3: ent[14].flags: nativo [(0, 0), (26, 1)], port [(0, 0), (48, 1)]
+  4_3: ent[15].flags: nativo [(0, 0), (26, 1)], port [(0, 0), (48, 1), (670, 2)]
+  4_3: ent[16].flags: nativo [(0, 0), (258, 1)], port [(0, 0), (266, 1)]
+  4_3: ent[17].flags: nativo [(0, 0), (258, 1)], port [(0, 0), (266, 1)]
+  4_3: ent[62].flags: nativo [(0, 0), (26, 1)], port [(0, 0), (48, 1)]
+4_3: 142 campos, 150 valores
+5_1: directos 206 de 415 (port 413); cola 0 de 14 (port 14)
+  evento 206: nativo paso 10 (0, Some(Entidad(256)), None, None, None, None), port paso 93 (0, Some(Entidad(256)), None, None, None, None)
+  evento 0: nativo paso 10 (3, None, Some(256), None, Some(243), Some(Jugador(0))), port paso 93 (3, None, Some(256), None, Some(243), Some(Jugador(0)))
+  5_1: ent[217].flags: nativo [(0, 0), (187, 1)], port [(0, 0)]
+  5_1: ent[256].flags: nativo [(0, 0), (10, 1)], port [(0, 0), (93, 1)]
+  5_1: ent[2].flags: nativo [(0, 0), (188, 1)], port [(0, 0)]
+  5_1: ent[3].flags: nativo [(0, 0), (188, 1)], port [(0, 0)]
+  5_1: ent[48].flags: nativo [(0, 0), (188, 1)], port [(0, 0)]
+  5_1: ent[49].flags: nativo [(0, 0), (187, 1)], port [(0, 0)]
+5_1: 314 campos, 323 valores
+5_3: directos 130 de 388 (port 388); cola 0 de 6 (port 6)
+  evento 130: solo en el nativo, paso 1180 (0, Some(Jugador(0)), None, None, None, None)
+  evento 0: nativo paso 11 (3, None, Some(14), None, Some(118), Some(Jugador(0))), port paso 28 (3, None, Some(14), None, Some(118), Some(Jugador(0)))
+  5_3: ent[14].flags: nativo [(0, 0), (11, 1)], port [(0, 0), (28, 1)]
+5_3: 195 campos, 197 valores
+5_4: directos 251 de 251 (port 501); cola 0 de 0 (port 0)
+5_4: 187 campos, 195 valores
+7_1: directos 105 de 209 (port 209); cola 0 de 6 (port 6)
+  evento 105: solo en el nativo, paso 858 (0, Some(Jugador(0)), None, None, None, None)
+  evento 0: nativo paso 13 (3, None, Some(20), None, Some(89), Some(Jugador(0))), port paso 144 (3, None, Some(20), None, Some(89), Some(Jugador(0)))
+  7_1: ent[20].flags: nativo [(0, 0), (13, 1)], port [(0, 0), (144, 1)]
+  7_1: ent[21].flags: nativo [(0, 0), (517, 1)], port [(0, 0), (625, 1)]
+  7_1: ent[22].flags: nativo [(0, 0), (517, 1)], port [(0, 0), (625, 1)]
+7_1: 179 campos, 183 valores
+7_2: directos 86 de 171 (port 86); cola 0 de 4 (port 2)
+  evento 0: solo en el nativo, paso 12 (3, None, Some(8), None, Some(9), Some(Jugador(0)))
+7_3: directos 101 de 101 (port 101); cola 0 de 0 (port 0)
+  7_2: ent[7].flags: nativo [(0, 0), (12, 1)], port [(0, 0)]
+  7_2: ent[8].flags: nativo [(0, 0), (12, 1)], port [(0, 0)]
+7_2: 138 campos, 141 valores
+9_2: directos 102 de 308 (port 104); cola 0 de 10 (port 5)
+  evento 102: solo en el nativo, paso 25 (0, Some(Entidad(65)), None, None, None, None)
+  evento 0: solo en el nativo, paso 25 (3, None, Some(65), None, Some(159), Some(Jugador(0)))
+7_3: 162 campos, 165 valores
+9_4: directos 70 de 70 (port 70); cola 0 de 1 (port 1)
+  evento 0: nativo paso 7 (3, None, Some(17), None, Some(10), Some(Jugador(0))), port paso 1 (20, None, Some(13), None, Some(42), Some(Jugador(0)))
+  9_2: ent[64].flags: nativo [(0, 0), (25, 1)], port [(0, 0)]
+  9_2: ent[65].flags: nativo [(0, 0), (25, 1)], port [(0, 0)]
+  9_2: ent[66].flags: nativo [(0, 0), (29, 1)], port [(0, 0)]
+  9_2: ent[82].flags: nativo [(0, 0), (28, 1)], port [(0, 0)]
+  9_2: ent[83].flags: nativo [(0, 0), (28, 1)], port [(0, 0)]
+9_2: 173 campos, 179 valores
+apuntar_1_1: directos 64 de 64 (port 64); cola 0 de 2 (port 1)
+  evento 0: nativo paso 1 (3, None, Some(104), None, Some(105), Some(Jugador(0))), port paso 49 (3, None, Some(104), None, Some(105), Some(Jugador(0)))
+apuntar_level2p_12_1: directos 88 de 88 (port 88); cola 0 de 0 (port 0)
+  9_4: ent[17].flags: nativo [(0, 0), (7, 1)], port [(0, 0)]
+9_4: 93 campos, 111 valores
+apuntar_stick_1_1: directos 64 de 64 (port 64); cola 0 de 2 (port 1)
+  evento 0: nativo paso 1 (3, None, Some(104), None, Some(105), Some(Jugador(0))), port paso 49 (3, None, Some(104), None, Some(105), Some(Jugador(0)))
+  apuntar_1_1: ent[14].flags: nativo [(0, 0), (33, 1)], port [(0, 0)]
+apuntar_1_1: 123 campos, 125 valores
+apuntar_level2p_12_1: 104 campos, 187 valores
+arma_fija_9_4: directos 70 de 73 (port 70); cola 0 de 19 (port 3)
+  evento 0: nativo paso 11 (3, None, Some(17), None, Some(10), Some(Jugador(0))), port paso 1 (20, None, Some(13), None, Some(42), Some(Jugador(0)))
+  apuntar_stick_1_1: ent[14].flags: nativo [(0, 0), (33, 1)], port [(0, 0)]
+apuntar_stick_1_1: 123 campos, 125 valores
+lanzar_stick_1_1: directos 64 de 64 (port 64); cola 0 de 1 (port 0)
+  evento 0: solo en el nativo, paso 1 (3, None, Some(104), None, Some(105), Some(Jugador(0)))
+level2p_12_1: directos 88 de 88 (port 88); cola 0 de 0 (port 0)
+
+thread 'guiones_eventos' (35664) panicked at tools\oraculo\tests\t6_m05.rs:595:5:
+33 diferencias
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test guiones_eventos ... FAILED
+  arma_fija_9_4: ent[17].flags: nativo [(0, 0), (11, 1)], port [(0, 0), (61, 1)]
+arma_fija_9_4: 93 campos, 111 valores
+  lanzar_stick_1_1: ent[104].flags: nativo [(0, 0), (1, 1)], port [(0, 0)]
+lanzar_stick_1_1: 124 campos, 126 valores
+level2p_12_1: 104 campos, 187 valores
+
+thread 'guiones_estado' (14332) panicked at tools\oraculo\tests\t6_m05.rs:794:5:
+94 campos distintos
+test guiones_estado ... FAILED
+
+failures:
+
+failures:
+    guiones_estado
+    guiones_eventos
+
+test result: FAILED. 0 passed; 2 failed; 0 ignored; 0 measured; 8 filtered out; finished in 11.35s
+
+error: test failed, to rerun pass `-p oraculo --test t6_m05`

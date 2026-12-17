@@ -1,0 +1,98 @@
+id,crate,archivo,linea,fin,lineas,lineas_cambiadas,fn,citas,modulo_asignado
+crates/app/src/estallidos.rs:363,app,crates/app/src/estallidos.rs,363,408,46,46,seguir_luz,Rocket_Create V2_Update,M02
+crates/app/src/hud.rs:122,app,crates/app/src/hud.rs,122,236,115,72,primitivas,HitIndicator_Draw Obj_DrawAll Player_Draw Player_DrawAimCross Player_DrawHud Player_UpdateAim SaveLayers ScreenFade_Update ScreenFlash_Create ShowScriptText Text_Draw,M01
+crates/app/src/hud.rs:576,app,crates/app/src/hud.rs,576,595,20,20,mascara_mira,Player_DrawScope,M01
+crates/app/src/lib.rs:482,app,crates/app/src/lib.rs,482,488,7,7,giro_granada,Matrix_FromPosRotScale Projectile_Draw,M02
+crates/app/src/lib.rs:875,app,crates/app/src/lib.rs,875,996,122,60,avanzar,Level_SetState Player_UpdateDead Sound_Play,M01
+crates/app/src/lib.rs:2307,app,crates/app/src/lib.rs,2307,2364,58,58,con_mando,CtlLoadScheme PlayerApplyOptions,M01
+crates/app/src/personajes.rs:741,app,crates/app/src/personajes.rs,741,810,70,38,sync,Obj_PoseSkeleton Player_Draw Player_UpdateAim,M01
+crates/app/src/vibracion.rs:16,app,crates/app/src/vibracion.rs,16,21,6,6,pedir,PadSetVibration,M01
+crates/app/src/vibracion.rs:25,app,crates/app/src/vibracion.rs,25,36,12,12,paso,PadRead,M01
+crates/game/src/escenario.rs:21,game,crates/game/src/escenario.rs,21,87,67,2,escenario,Player_Update,M01
+crates/game/src/escenario.rs:615,game,crates/game/src/escenario.rs,615,666,52,2,punto_junta,Obj_JointPos Player_ThrowGrenade Weapon_GetBarrelPoints,M01
+crates/sim/src/acople.rs:276,sim,crates/sim/src/acople.rs,276,283,8,6,suelo_en,Coll_WorldFloorAt,M02
+crates/sim/src/anim.rs:676,sim,crates/sim/src/anim.rs,676,703,28,19,cumple,PadButtonsPressed,M01
+crates/sim/src/arma_fija.rs:132,sim,crates/sim/src/arma_fija.rs,132,140,9,6,angulos,SquareRoot0 Vec_AnglesTo,M02
+crates/sim/src/arma_fija.rs:189,sim,crates/sim/src/arma_fija.rs,189,274,86,1,montar,Obj_CollideAll Obj_FacesAlong Obj_NotifyTriggers Obj_PartsTouch Player_OnDamage,M02
+crates/sim/src/arma_fija.rs:397,sim,crates/sim/src/arma_fija.rs,397,473,77,7,disparar_arma_fija,PadSetVibration,M01
+crates/sim/src/armas.rs:162,sim,crates/sim/src/armas.rs,162,190,29,29,poner_piezas,Obj_SetPartKinds,M02
+crates/sim/src/armas.rs:214,sim,crates/sim/src/armas.rs,214,285,72,72,orden,AnimCmd_SetOnObj Player_CountMelee,M01
+crates/sim/src/armas.rs:484,sim,crates/sim/src/armas.rs,484,534,51,4,reiniciar,Player_Reset Player_Restart,M01
+crates/sim/src/armas.rs:575,sim,crates/sim/src/armas.rs,575,611,37,19,seleccionar,Player_SelectWeapon RenderObj_InitByType,M01
+crates/sim/src/armas.rs:624,sim,crates/sim/src/armas.rs,624,631,8,2,guardar,Player_HolsterWeapon,M01
+crates/sim/src/armas.rs:634,sim,crates/sim/src/armas.rs,634,661,28,1,recargar,Player_Reload,M01
+crates/sim/src/armas.rs:785,sim,crates/sim/src/armas.rs,785,834,50,20,despues,Player_Update,M01
+crates/sim/src/armas.rs:846,sim,crates/sim/src/armas.rs,846,864,19,2,usar,Player_UseWeapon,M01
+crates/sim/src/armas.rs:867,sim,crates/sim/src/armas.rs,867,902,36,17,disparar,Player_Fire,M01
+crates/sim/src/armas.rs:906,sim,crates/sim/src/armas.rs,906,943,38,8,lanzar,Player_ThrowGrenade,M01
+crates/sim/src/camara.rs:178,sim,crates/sim/src/camara.rs,178,226,49,14,new,Camera_ResetOffsets Player_Die,M01
+crates/sim/src/camara.rs:302,sim,crates/sim/src/camara.rs,302,338,37,37,tocar_caja,Obj_Collide Obj_Touches,M02
+crates/sim/src/comando.rs:88,sim,crates/sim/src/comando.rs,88,98,11,11,botones,CtlLoadScheme,M01
+crates/sim/src/enemigo.rs:1195,sim,crates/sim/src/enemigo.rs,1195,1270,76,75,tocar_caja,Enemy_OnTouch Obj_Collide,M02
+crates/sim/src/enemigo.rs:1274,sim,crates/sim/src/enemigo.rs,1274,1408,135,37,mover,Enemy_OnCollide Obj_Move Obj_SlideOnWalls,M02
+crates/sim/src/enemigo.rs:1708,sim,crates/sim/src/enemigo.rs,1708,1822,115,25,danar,Dog_OnDamage Enemy_OnDamage Obj_DefaultOnDamage Obj_Hurt,M02
+crates/sim/src/enemigo.rs:2081,sim,crates/sim/src/enemigo.rs,2081,2105,25,1,poner_piezas,Obj_SetPartKinds,M02
+crates/sim/src/enemigo.rs:2358,sim,crates/sim/src/enemigo.rs,2358,2383,26,26,cana,Attachment_VertWorldPos Weapon_GetBarrelPoints,M01
+crates/sim/src/enemigo.rs:2387,sim,crates/sim/src/enemigo.rs,2387,2455,69,34,tiro,Projectile_Aim Projectile_AimAngles SquareRoot0 Vec_AnglesTo,M02
+crates/sim/src/enemigo.rs:2597,sim,crates/sim/src/enemigo.rs,2597,2618,22,3,granada,Grenade_Create,M02
+crates/sim/src/jugador.rs:329,sim,crates/sim/src/jugador.rs,329,340,12,12,reaparece_antes,Player_UpdateDead,M01
+crates/sim/src/jugador.rs:447,sim,crates/sim/src/jugador.rs,447,466,20,8,reaparecer,Player_Init Player_Reset Player_UpdateDead,M01
+crates/sim/src/jugador.rs:469,sim,crates/sim/src/jugador.rs,469,476,8,7,vibrar,PadSetVibration,M01
+crates/sim/src/jugador.rs:480,sim,crates/sim/src/jugador.rs,480,646,167,41,paso,CreateCameraAndPlayer Player_Die Player_Update Player_UpdateDead,M01
+crates/sim/src/jugador.rs:649,sim,crates/sim/src/jugador.rs,649,693,45,6,actualizar,Player_Crouch Player_Update,M01
+crates/sim/src/jugador.rs:735,sim,crates/sim/src/jugador.rs,735,779,45,12,controlar,Player_Control,M01
+crates/sim/src/jugador.rs:920,sim,crates/sim/src/jugador.rs,920,937,18,1,trepar,Player_ClimbLadder,M01
+crates/sim/src/jugador.rs:941,sim,crates/sim/src/jugador.rs,941,1041,101,21,mover,Obj_Move Player_OnCollide,M01
+crates/sim/src/mundo.rs:149,sim,crates/sim/src/mundo.rs,149,363,215,70,paso,Obj_Move Obj_NotifyTriggers Obj_UpdateTriggers PlayerApplyOptions Player_Die Player_Update Player_UpdateMounted,M01
+crates/sim/src/mundo.rs:370,sim,crates/sim/src/mundo.rs,370,458,89,50,choques,Enemy_OnTouch Obj_CollideAll Obj_Touches Player_Die Player_OnTouch,M01
+crates/sim/src/mundo.rs:720,sim,crates/sim/src/mundo.rs,720,755,36,13,picado_v2,V2_StartDive Vec_AnglesTo,M02
+crates/sim/src/mundo.rs:1011,sim,crates/sim/src/mundo.rs,1011,1043,33,33,otros_jugadores,Player_SelectWeapon,M01
+crates/sim/src/objetos.rs:97,sim,crates/sim/src/objetos.rs,97,101,5,5,arrancada,Obj_SetPartKinds,M02
+crates/sim/src/objetos.rs:427,sim,crates/sim/src/objetos.rs,427,507,81,34,chocar_movil,Obj_Collide,M02
+crates/sim/src/objetos.rs:511,sim,crates/sim/src/objetos.rs,511,549,39,38,chocar,Obj_Collide,M02
+crates/sim/src/objetos.rs:590,sim,crates/sim/src/objetos.rs,590,611,22,22,separar,Player_OnTouch,M01
+crates/sim/src/paredes.rs:194,sim,crates/sim/src/paredes.rs,194,257,64,14,en_zona,Walls_CollectInZone Walls_CollectTris,M02
+crates/sim/src/paredes.rs:283,sim,crates/sim/src/paredes.rs,283,300,18,7,recoger,Walls_Collect,M02
+crates/sim/src/paredes.rs:344,sim,crates/sim/src/paredes.rs,344,353,10,10,deslizar,Obj_SlideOnWalls,M02
+crates/sim/src/paredes.rs:358,sim,crates/sim/src/paredes.rs,358,390,33,33,ver_paredes,Obj_SlideOnWalls,M02
+crates/sim/src/paredes.rs:402,sim,crates/sim/src/paredes.rs,402,445,44,28,deslizar_ia,Obj_SlideOnWalls,M02
+crates/sim/src/partida.rs:451,sim,crates/sim/src/partida.rs,451,477,27,27,sumar_bajas,Player_AddKills,M01
+crates/sim/src/partida.rs:601,sim,crates/sim/src/partida.rs,601,615,15,15,reiniciar_potenciadores,Player_Reset,M01
+crates/sim/src/partida.rs:801,sim,crates/sim/src/partida.rs,801,808,8,8,puede_burlarse,Player_Update,M01
+crates/sim/src/proyectil.rs:177,sim,crates/sim/src/proyectil.rs,177,180,4,4,sortear_giro,Grenade_Create,M02
+crates/sim/src/proyectil.rs:191,sim,crates/sim/src/proyectil.rs,191,199,9,9,girar,Projectile_Update,M02
+crates/sim/src/proyectil.rs:211,sim,crates/sim/src/proyectil.rs,211,226,16,16,rebotar_giro,Projectile_OnCollide,M02
+crates/sim/src/proyectil.rs:470,sim,crates/sim/src/proyectil.rs,470,497,28,7,esquinas_marca,Decal_SetQuad RotMatrixYXZ,M02
+crates/sim/src/proyectil.rs:511,sim,crates/sim/src/proyectil.rs,511,541,31,8,poner,Decal_Add,M02
+crates/sim/src/proyectil.rs:583,sim,crates/sim/src/proyectil.rs,583,615,33,8,granada,Grenade_Create,M02
+crates/sim/src/proyectil.rs:660,sim,crates/sim/src/proyectil.rs,660,670,11,11,angulos_hacia,Vec_AnglesTo,M02
+crates/sim/src/proyectil.rs:743,sim,crates/sim/src/proyectil.rs,743,865,123,17,objetivos,Obj_CalcHitPoints Obj_UpdateMatrix,M02
+crates/sim/src/proyectil.rs:872,sim,crates/sim/src/proyectil.rs,872,932,61,8,mirar_enemigos,Obj_TraceSphere Player_UpdateAim,M01
+crates/sim/src/proyectil.rs:941,sim,crates/sim/src/proyectil.rs,941,1149,209,145,disparar,Player_Fire Player_ThrowGrenade Player_UpdateAim Player_UseWeapon Projectile_Aim Projectile_AimFromCamera Projectile_Create RenderObj_JointToWorld Weapon_GetBarrelPoints,M01
+crates/sim/src/proyectil.rs:1345,sim,crates/sim/src/proyectil.rs,1345,1383,39,39,avisar_granada,Projectile_OnCollide,M02
+crates/sim/src/proyectil.rs:1387,sim,crates/sim/src/proyectil.rs,1387,1561,175,94,paso_proyectil,Decal_Add Obj_CollideAll Obj_Move Obj_TraceMove Obj_UpdateAll Projectile_AimFromCamera Projectile_OnTouch Projectile_Sparks Projectile_Update Prop_OnTouch,M02
+crates/sim/src/proyectil.rs:1567,sim,crates/sim/src/proyectil.rs,1567,1593,27,27,rebotar,Projectile_OnCollide Vec_DirToAngles,M02
+crates/sim/src/proyectil.rs:1596,sim,crates/sim/src/proyectil.rs,1596,1606,11,11,chispazo,Projectile_Sparks,M02
+crates/sim/src/proyectil.rs:1610,sim,crates/sim/src/proyectil.rs,1610,1729,120,27,mover_granada,Grenade_Create Grenade_OnDamage Obj_Move Projectile_OnCollide Projectile_Update,M02
+crates/sim/src/proyectil.rs:1735,sim,crates/sim/src/proyectil.rs,1735,1803,69,67,granada_contra_objetos,Grenade_Create Obj_Collide Obj_CollideAll Obj_Create Projectile_OnTouch Prop_OnTouch,M02
+crates/sim/src/proyectil.rs:1908,sim,crates/sim/src/proyectil.rs,1908,2012,105,39,paso_explosiones,Grenade_OnDamage Obj_PartsTouch Player_OnDamage,M02
+crates/sim/src/proyectil.rs:2017,sim,crates/sim/src/proyectil.rs,2017,2038,22,12,objeto_en,Projectile_OnTouch,M02
+crates/sim/src/proyectil.rs:2077,sim,crates/sim/src/proyectil.rs,2077,2138,62,13,tocar_objeto,Obj_Hurt Prop_OnTouch,M02
+crates/sim/src/proyectil.rs:2142,sim,crates/sim/src/proyectil.rs,2142,2153,12,9,danar,Obj_DefaultOnDamage Obj_Hurt,M02
+crates/sim/src/proyectil.rs:2157,sim,crates/sim/src/proyectil.rs,2157,2173,17,17,dano_del_autor,Obj_Hurt,M02
+crates/sim/src/proyectil.rs:2177,sim,crates/sim/src/proyectil.rs,2177,2183,7,7,contar_acierto,Obj_Hurt,M02
+crates/sim/src/proyectil.rs:2187,sim,crates/sim/src/proyectil.rs,2187,2274,88,44,danar_enemigo,Dog_OnDamage Enemy_OnDamage Msg_SendMessageDirectly Obj_CollideAll Obj_Hurt Projectile_OnDamage Projectile_OnTouch rand,M02
+crates/sim/src/proyectil.rs:2278,sim,crates/sim/src/proyectil.rs,2278,2383,106,38,danar_jugador,HitIndicator_Show Obj_Hurt Player_Control Player_CountHitTaken Player_Die Player_OnDamage Player_UpdateAim,M01
+crates/sim/src/proyectil.rs:2497,sim,crates/sim/src/proyectil.rs,2497,2572,76,76,golpe_entre_jugadores,Obj_DefaultOnDamage Obj_Hurt Player_OnDamage,M02
+crates/sim/src/proyectil.rs:2579,sim,crates/sim/src/proyectil.rs,2579,2647,69,66,culatazo_a_objetos,Obj_Hurt Prop_OnTouch,M02
+crates/sim/src/proyectil.rs:2656,sim,crates/sim/src/proyectil.rs,2656,2765,110,108,tocado_por_jugador,Dog_OnDamage Enemy_OnDamage Obj_DefaultOnDamage Obj_DisarmParts Obj_FacesAlong Obj_Hurt,M02
+crates/sim/src/proyectil.rs:2770,sim,crates/sim/src/proyectil.rs,2770,2851,82,79,golpe_al_jugador,Player_OnDamage,M01
+crates/sim/src/proyectil.rs:2866,sim,crates/sim/src/proyectil.rs,2866,2890,25,13,golpe,Obj_RayPartsFromPrev,M02
+crates/sim/src/proyectil.rs:2914,sim,crates/sim/src/proyectil.rs,2914,2916,3,3,rumbo_de,Vec_DirToAngles,M02
+crates/sim/src/recogible.rs:385,sim,crates/sim/src/recogible.rs,385,404,20,20,dar_municion,Player_AddAmmo,M01
+crates/sim/src/suelo.rs:33,sim,crates/sim/src/suelo.rs,33,39,7,6,empinado,Zone_FloorAt,M02
+crates/sim/src/suelo.rs:117,sim,crates/sim/src/suelo.rs,117,134,18,18,en_hoja_coll,Coll_FindPoly,M02
+crates/sim/src/suelo.rs:138,sim,crates/sim/src/suelo.rs,138,140,3,2,en_zona,Zone_FindFloor,M02
+crates/sim/src/suelo.rs:186,sim,crates/sim/src/suelo.rs,186,188,3,2,suelo,World_FloorAt,M02
+crates/sim/src/suelo.rs:193,sim,crates/sim/src/suelo.rs,193,195,3,3,celda,Obj_FindFloor,M02
+crates/sim/src/suelo.rs:234,sim,crates/sim/src/suelo.rs,234,242,9,8,suelo_coll,Coll_WorldFloorAt,M02

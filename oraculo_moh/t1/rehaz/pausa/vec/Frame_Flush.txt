@@ -1,0 +1,223 @@
+# Frame_Flush src/level/display.c:110 firma: v
+llamada 1 paso=1
+  desde DrawFrame
+  gte rot=24630,-6,-134,4,15390,-152,44,82,8193 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g_HeapPeak (ram:80039D58): 69763 -> 69882
+  mem g_HeapSerial (ram:80039D70): 2097152 -> 2228224
+  mem g_HeapUsed (ram:80039D78): 69763 -> 69882
+  mem g_HeapMinFree (ram:80039D80): 6908 -> 6789
+  mem g.g_HeapFree: 6908 -> 6789
+  mem g_SpinPropCount (ram:800939D8): 0 -> 1
+  mem g.g_LastVSync: 12 -> 15
+  mem g_AnimExecArg (ram:80099EB4): 2148462488 -> 2148451528
+  mem g_AnimDef (ram:80099EBC): 2149464628 -> 2149501640
+  mem g_AnimChan (ram:80099EC4): 2148460900 -> 2148450724
+  mem g.g_VSyncTicks: 3 -> 4
+  mem g.g_FramesBehind: 0 -> 1
+  mem g.g_DrawCtx.frame: 0 -> 1
+  mem g_pHandlerRegFreeList (ram:8009D5B4): 2148198956 -> 2148198884
+  mem g_EventQueueHead (ram:8009D5B8): 0 -> 1
+  mem g_ObjectGenCounter (ram:8009D670): 6 -> 7
+  mem g_ObjectTableCount (ram:8009D674): 6 -> 7
+  mem g.g_ObjectTable[6]: 0 -> obj[00070006]
+  mem g_ObjectGen+0x18 (ram:8009DA90): 0 -> 7
+  mem g_DispSwapped (ram:800AB8E4): 0 -> 1
+  mem g_IdleStepTurn (ram:800AB8E8): 0 -> 1
+  mem g_VSyncHalf (ram:800AB8F0): 0 -> 1
+  mem g_ScriptStack (ram:800AD260): 11 -> 16
+  mem g_ScriptStack+0x4 (ram:800AD264): 1 -> 0
+  mem g_ScriptStack+0xC (ram:800AD26C): 0 -> 2148978084
+  mem g_HandlerRegPool+0x15A4 (ram:800AEA04): 2148198776 -> 2148198956
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2359694016 -> 3368109886
+  mem ram:800D17F0: 6867 -> 6748
+  mem ram:800D17FC: 894640940 -> 894641059
+  mem ram:800EBDB0: 0 -> 46
+  mem ram:800EBDB8: 0 -> 2149646336
+  mem ram:800EBDBC: 0 -> 893469553
+  mem ram:800EBDC0: 0 -> 1048597
+  mem ram:800EBDC4: 0 -> 8323204
+  mem ram:800EBDC8: 0 -> 1114091
+  mem ram:800EBDCC: 0 -> 8323204
+  mem ram:800EBDD0: 0 -> 1114131
+  mem ram:800EBDD4: 0 -> 8323079
+  mem ram:800EBDD8: 0 -> 1179629
+  mem ram:800EBDDC: 0 -> 8323079
+  mem ram:800EBDE0: 0 -> 4293787648
+  mem ram:800EBDE4: 0 -> 8323204
+  mem ram:800EBDE8: 0 -> 4293656576
+  mem ram:800EBDEC: 0 -> 8323080
+  mem ram:800EBDF0: 0 -> 4294770685
+  mem ram:800EBDF4: 0 -> 8388474
+  mem ram:800EBDF8: 0 -> 4294705155
+  mem ram:800EBDFC: 0 -> 8388474
+  mem ram:800EBE00: 0 -> 4294246400
+  mem ram:800EBE04: 0 -> 8388474
+  mem ram:800EBE08: 0 -> 524293
+  mem ram:800EBE0C: 0 -> 8323234
+  mem ram:800EBE10: 0 -> 589819
+  mem ram:800EBE14: 0 -> 8323234
+  mem ram:800EBE18: 0 -> 4294836224
+  mem ram:800EBE1C: 0 -> 8323235
+  mem ram:800EBE20: 0 -> 4290838528
+  mem ram:800EBE24: 0 -> 8388478
+  mem ram:800EBE28: 0 -> 4290707456
+  mem ram:800EBE2C: 0 -> 8388528
+  mem ram:800EBE30: 0 -> 4293984256
+  mem ram:800EBE34: 0 -> 8388543
+  mem ram:800EBE38: 0 -> 4294246400
+  mem ram:800EBE3C: 0 -> 8388474
+  mem ram:800EBE40: 0 -> 1113875
+  mem ram:800EBE44: 0 -> 8323087
+  mem ram:800EBE48: 0 -> 1114093
+  mem ram:800EBE4C: 0 -> 8323088
+  mem ram:800EBE50: 0 -> 1114092
+  mem ram:800EBE54: 0 -> 8323176
+  mem ram:800EBE58: 0 -> 1113875
+  mem ram:800EBE5C: 0 -> 8323170
+  mem ram:800EBE60: 0 -> 4294574018
+  mem ram:800EBE64: 0 -> 8388474
+  mem ram:800EBE68: 0 -> 4294574077
+  mem ram:800EBE6C: 0 -> 8388473
+  mem ram:800EBE70: 0 -> 4294574070
+  mem ram:800EBE74: 0 -> 8388528
+  mem ram:800EBE78: 0 -> 4294574017
+  mem ram:800EBE7C: 0 -> 8388525
+  mem ram:800EBE80: 0 -> 4294508606
+  mem ram:800EBE84: 0 -> 8388474
+  mem ram:800EBE88: 0 -> 4294508546
+  mem ram:800EBE8C: 0 -> 8388473
+  mem ram:800EBE90: 0 -> 4294508553
+  mem ram:800EBE94: 0 -> 8388528
+  mem ram:800EBE98: 0 -> 4294508606
+  mem ram:800EBE9C: 0 -> 8388525
+  mem ram:800EBEA0: 0 -> 1048814
+  mem ram:800EBEA4: 0 -> 8323087
+  mem ram:800EBEA8: 0 -> 1048595
+  mem ram:800EBEAC: 0 -> 8323088
+  mem ram:800EBEB0: 0 -> 1048596
+  mem ram:800EBEB4: 0 -> 8323176
+  mem ram:800EBEB8: 0 -> 1048813
+  mem ram:800EBEBC: 0 -> 8323170
+  mem ram:800EBEC0: 0 -> 4290838528
+  mem ram:800EBEC4: 0 -> 8388478
+  mem ram:800EBEC8: 0 -> 4290707456
+  mem ram:800EBECC: 0 -> 8388529
+  mem ram:800EBED0: 0 -> 4293984256
+  mem ram:800EBED4: 0 -> 8388543
+  mem ram:800EBED8: 0 -> 4294246400
+  mem ram:800EBEDC: 0 -> 8388474
+  mem ram:800EC000: 0 -> 4010797
+  mem ram:800EC004: 0 -> 4010797
+  mem ram:800EC008: 0 -> 4010797
+  mem ram:800EC00C: 0 -> 4010797
+  mem ram:800EC010: 0 -> 6703929
+  mem ram:800EC014: 0 -> 6703929
+  mem ram:800EC018: 0 -> 4010797
+  mem ram:800EC01C: 0 -> 4010797
+  mem ram:800EC020: 0 -> 4010797
+  mem ram:800EC024: 0 -> 4010797
+  mem ram:800EC028: 0 -> 4010797
+  mem ram:800EC02C: 0 -> 4010797
+  mem ram:800EC030: 0 -> 4010797
+  mem ram:800EC034: 0 -> 4010797
+  mem ram:800EC038: 0 -> 6703929
+  mem ram:800EC03C: 0 -> 4010797
+  mem ram:800EC040: 0 -> 4010797
+  mem ram:800EC044: 0 -> 4010797
+  mem ram:800EC048: 0 -> 4010797
+  mem ram:800EC04C: 0 -> 4010797
+  mem ram:800EC050: 0 -> 4010797
+  mem ram:800EC054: 0 -> 4010797
+  mem ram:800EC058: 0 -> 4010797
+  mem ram:800EC05C: 0 -> 4010797
+  mem ram:800EC060: 0 -> 4010797
+  mem ram:800EC064: 0 -> 4010797
+  mem ram:800EC068: 0 -> 4010797
+  mem ram:800EC06C: 0 -> 4010797
+  mem ram:800EC070: 0 -> 4010797
+  mem ram:800EC074: 0 -> 4010797
+  mem ram:800EC078: 0 -> 4010797
+  mem ram:800EC07C: 0 -> 4010797
+  mem ram:800EC080: 0 -> 4010797
+  mem ram:800EC084: 0 -> 4010797
+  mem ram:800EC088: 0 -> 6703929
+  mem ram:800EC08C: 0 -> 4010797
+  mem ram:800EC090: 0 -> 73
+  mem ram:800EC098: 0 -> 2149580800
+  mem ram:800EC09C: 0 -> 893535062
+  mem obj[00070006].handle: 0 -> 458758
+  mem obj[00070006].next: 0 -> obj[00060005]
+  mem obj[00070006].type: 0 -> 6001
+  mem obj[00070006].flags: 0 -> 50364420
+  mem obj[00070006].flags2: 0 -> 529
+  mem obj[00070006].entity: 0 -> ram:8016CDA4
+  mem obj[00070006].vars[0]: 0 -> 2
+  mem obj[00070006].vars[1]: 0 -> 1
+  mem obj[00070006].vars[6]: 0 -> 480
+  mem obj[00070006].maxHealth: 0 -> 1310720
+  mem obj[00070006].health: 0 -> 1310720
+  mem obj[00070006].render: 0 -> ram:800EC46C
+  mem obj[00070006].chan[0].blendMask: 0 -> -1
+  mem obj[00070006].chan[0].anim: 0 -> ram:801ECAC8
+  mem obj[00070006].chan[0].pos: 0 -> ram:801ECB10
+  mem obj[00070006].chan[0].toFrame: 0 -> -1
+  mem obj[00070006].chan[0].wait: 0 -> 1
+  mem obj[00070006].chan[1].toFrame: 0 -> -1
+  mem obj[00070006].chan[1].animIdx: 0 -> -1
+  mem obj[00070006].pos.x: 0 -> -786563072
+  mem obj[00070006].pos.y: 0 -> -46858240
+  mem obj[00070006].pos.z: 0 -> 862584832
+  mem obj[00070006].velScale: 0 -> 65536
+  mem obj[00070006].rot.y: 0 -> 22347776
+  mem obj[00070006].prevPos.x: 0 -> -786563072
+  mem obj[00070006].prevPos.y: 0 -> -46858240
+  mem obj[00070006].prevPos.z: 0 -> 862584832
+  mem obj[00070006].scale.x: 0 -> 65536
+  mem obj[00070006].scale.y: 0 -> 65536
+  mem obj[00070006].scale.z: 0 -> 65536
+  mem obj[00070006].onGround: 0 -> 1
+  mem obj[00070006].side: 0 -> 1
+  mem obj[00070006].sidePrev: 0 -> 1
+  mem obj[00070006].offscreenLeft: 0 -> 150
+  mem obj[00070006].offscreenFrames: 0 -> 150
+  mem obj[00070006].ambient[0]: 0 -> 64
+  mem obj[00070006].ambient[1]: 0 -> 64
+  mem obj[00070006].ambient[2]: 0 -> 64
+  mem obj[00070006].lights[0].color.vx: 0 -> 128
+  mem obj[00070006].lights[0].color.vy: 0 -> 128
+  mem obj[00070006].lights[0].color.vz: 0 -> 128
+  mem obj[00070006].lights[0].dir.vx: 0 -> 4096
+  mem obj[00070006].lights[0].dir.vy: 0 -> 4096
+  mem obj[00070006].lights[0].dir.vz: 0 -> 4096
+  mem obj[00070006].height: 0 -> 10485760
+  mem obj[00070006].boundJoint: 0 -> -1
+  mem obj[00070006].m.m[0][0]: 0 -> 4096
+  mem obj[00070006].m.m[1][1]: 0 -> 4096
+  mem obj[00070006].m.m[2][2]: 0 -> 4096
+  mem obj[00070006].onUpdate: 0 -> &AnimSpinProp_Update
+  mem obj[00070006].onDraw: 0 -> &Obj_DefaultDraw
+  mem obj[00070006].onDelete: 0 -> &ObjectDeleteHandler
+  mem obj[00070006].cell: 0 -> 65535
+  mem obj[00070006].prevCell: 0 -> 65535
+  mem obj[00070006].safePos.x: 0 -> -786563072
+  mem obj[00070006].safePos.y: 0 -> -46858240
+  mem obj[00070006].safePos.z: 0 -> 862584832
+  mem obj[00070006].wallRadius: 0 -> 100
+  mem obj[00070006].shotWeapon: 0 -> -1
+  mem obj[00070006].render.buf: 0 -> ram:800EBDC0
+  mem obj[00070006].render.flags: 0 -> 29
+  mem obj[00070006].render.def: 0 -> ram:8016BB88
+  mem obj[00070006].render.tris: 0 -> ram:801EC8BC
+  mem obj[00070006].render.verts: 0 -> ram:800EBDC0
+  mem obj[00070006].render.prevVerts: 0 -> ram:800EBEE0
+  mem obj[00070006].render.blendAnim: 0 -> -1
+  mem obj[00070006].render.blendFrame: 0 -> -1
+  mem obj[00070006].render.numVerts: 0 -> 36
+  mem obj[00070006].render.colors: 0 -> ram:800EC000
+  mem obj[00070006].render.sel[0].anim: 0 -> -1
+  mem obj[00070006].render.sel[0].shownAnim: 0 -> -1
+  mem obj[00070006].render.alpha: 0 -> 128
+  mem ram:800ED39C: 2148198884 -> 2148198776
+  mem obj[00020001].next: obj[00060005] -> obj[00070006]
+  mem ram:8016BBA4: 0 -> 1
+  mem ram:8016CDA4: 0 -> 1

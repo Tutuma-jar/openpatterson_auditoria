@@ -1,0 +1,48 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R2\crates\sim)
+warning: unused variable: `pos`
+   --> crates\sim\src\enemigo.rs:950:36
+    |
+950 | pub fn al_nacer(clase: ClaseActor, pos: Vec3Fx, rot: [i32; 3]) -> AlNacer {
+    |                                    ^^^ help: if this is intentional, prefix it with an underscore: `_pos`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `rot`
+   --> crates\sim\src\enemigo.rs:950:49
+    |
+950 | pub fn al_nacer(clase: ClaseActor, pos: Vec3Fx, rot: [i32; 3]) -> AlNacer {
+    |                                                 ^^^ help: if this is intentional, prefix it with an underscore: `_rot`
+
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R2\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R2\tools\oraculo)
+warning: `sim` (lib) generated 2 warnings (run `cargo fix --lib -p sim` to apply 2 suggestions)
+   Compiling replay v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R2\tools\replay)
+    Finished `release` profile [optimized] target(s) in 32.83s
+     Running `C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision\release\replay.exe todas 'C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue' grabaciones`
+grabaciones\combate_1_1.opgrab: igual (1800 pasos)
+grabaciones\combate_1_3.opgrab: igual (1800 pasos)
+grabaciones\combate_dos_jugadores_1_1.opgrab: igual (1800 pasos)
+grabaciones\dos_jugadores_1_1.opgrab: igual (900 pasos)
+grabaciones\escalera_1_2_0.opgrab: igual (231 pasos)
+grabaciones\escalera_1_2_1.opgrab: igual (231 pasos)
+grabaciones\escalera_1_3_0.opgrab: distinta desde el paso 47
+  esperada:     47 38EFF81A46B83A98 | 55EB6000 09978000 1E926000 A000000 00000000 800000 0 0 0
+  obtenida:     47 F214F4441E9EE9F4 | 55EB6000 09978000 1E926000 A000000 00000000 800000 0 0 0
+grabaciones\paseo_1_1.opgrab: igual (900 pasos)
+grabaciones\paseo_1_2.opgrab: igual (900 pasos)
+grabaciones\paseo_1_3.opgrab: igual (900 pasos)
+grabaciones\piloto_1_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_1_2.opgrab: igual (5400 pasos)
+grabaciones\piloto_1_3.opgrab: distinta desde el paso 753
+  esperada:    753 A2A060B6009DAC89 | FCB3C01A 02560000 0F715479 15F0000 00000000 800000 0 8 991
+  obtenida:    753 396847E0DD592EEE | FCB3C01A 02560000 0F715479 15F0000 00000000 800000 0 8 991
+grabaciones\piloto_2_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_3_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_4_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_5_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_7_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_9_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_dos_jugadores_1_1.opgrab: igual (3600 pasos)
+20 grabaciones, 2 distintas
+
+error: process didn't exit successfully: `C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision\release\replay.exe todas 'C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue' grabaciones` (exit code: 1)

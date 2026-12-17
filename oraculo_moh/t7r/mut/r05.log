@@ -1,0 +1,58 @@
+
+running 26 tests
+test burst_create ... ok
+test aviso_de_lo_cogido ... ok
+test burst_spawn ... ok
+test debris_se_borran ... ok
+test delayed_sound_create ... ok
+test debris_crear ... ok
+test explosion_actualizar_imagenes ... ok
+test debris_empiezan_el_paso_siguiente ... ok
+test explosion_dano_y_temblor ... ok
+test debris_actualizar ... ok
+test explosion_crear ... ok
+test inl_dist_abs ... ok
+test inl_set_hit_normal ... ok
+test explosion_luz_y_estelas ... ok
+test play_sfx0 ... ok
+test hit_indicator_show ... ok
+test smoke_init ... ok
+test smoke_update ... ok
+test sound_bank_tone_pitch ... ok
+test recarga_del_principio ... ok
+test sound_calc_volume ... FAILED
+test sound_to_listener ... FAILED
+test text_update_textos_de_guion ... ok
+test sound_dist_volume ... ok
+test delayed_sound_update ... ok
+test matriz_de_la_vista ... ok
+
+failures:
+
+---- sound_calc_volume stdout ----
+
+thread 'sound_calc_volume' (32100) panicked at tools\oraculo\tests\t7_m06.rs:1701:13:
+assertion `left == right` failed: apuntar_1_1 paso 5: voz 1, volumen 0x800000, [-3, 1, 1]
+  left: [5376, 5312]
+ right: [5376, 5376]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- sound_to_listener stdout ----
+
+thread 'sound_to_listener' (32048) panicked at tools\oraculo\tests\t7_m06.rs:1614:13:
+assertion `left == right` failed: apuntar_1_1 paso 1: [[-2844, -2, -7702], [-48, 5130, 16], [7686, 82, -2838]] [-12952, 421, 16953] [-12952, 421, 16953]
+  left: [-3, 1, 1]
+ right: [0, 0, 0]
+
+
+failures:
+    sound_calc_volume
+    sound_to_listener
+
+test result: FAILED. 24 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 20.63s
+
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R\crates\app)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R\tools\oraculo)
+    Finished `release` profile [optimized] target(s) in 12.66s
+     Running tests\t7_m06.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision\release\build\oraculo/030c67ae62df3524\out\t7_m06-030c67ae62df3524.exe)
+error: test failed, to rerun pass `-p oraculo --test t7_m06`

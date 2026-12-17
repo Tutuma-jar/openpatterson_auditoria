@@ -1,0 +1,29 @@
+
+running 1 test
+test camera_build_matrix ... FAILED
+
+failures:
+
+---- camera_build_matrix stdout ----
+
+thread 'camera_build_matrix' (7364) panicked at tools\oraculo\tests\t8_m07.rs:112:13:
+assertion `left == right` failed: apuntar_1_1 paso 97: ojo [-10997, 206, 16348], mirada [-10903, 208, 16171], lado [-11174, 206, 16253]
+  left: ([[-7238, -2, -3842], [-22, 5144, 42], [3852, 80, -7256]], [-4099, -486, 39298])
+ right: ([[-7294, -2, -3872], [-22, 5144, 42], [3852, 80, -7256]], [-4129, -486, 39298])
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    camera_build_matrix
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 12 filtered out; finished in 0.04s
+
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\crates\game)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\crates\app)
+    Finished `release` profile [optimized] target(s) in 22.16s
+     Running tests\t8_m07.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t8w\release\build\oraculo/0663fef4808a7a37\out\t8_m07-0663fef4808a7a37.exe)
+error: test failed, to rerun pass `-p oraculo --test t8_m07`

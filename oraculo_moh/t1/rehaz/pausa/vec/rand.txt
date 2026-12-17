@@ -1,0 +1,161 @@
+# psx_rand SDK 0x8001552C firma: (SDK: a0-a3 -> v0)
+llamada 1 paso=0
+  arg a0:u32=ram:800F02E8
+  arg a1:u32=ram:800EFEA4
+  arg a2:u32=x86:0044FDE8
+  arg a3:u32=x86:00000005
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0 (0x00000000)
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 0 -> 12345
+llamada 2 paso=0
+  arg a0:u32=x86:00000199
+  arg a1:u32=x86:00000018
+  arg a2:u32=x86:00000001
+  arg a3:u32=ram:80091190
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=21468 (0x000053DC)
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 12345 -> 3554416254
+llamada 3 paso=0
+  arg a0:u32=x86:004BF241
+  arg a1:u32=&Moon_InitPrims
+  arg a2:u32=x86:004A64A4
+  arg a3:u32=x86:0154EF8C
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=9988 (0x00002704)
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3554416254 -> 2802067423
+llamada 4 paso=0
+  arg a0:u32=ram:8009EC6E
+  arg a1:u32=&Moon_InitPrims
+  arg a2:u32=x86:000003FC
+  arg a3:u32=x86:0154EF8C
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=22117 (0x00005665)
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2802067423 -> 3596950572
+llamada 5 paso=0
+  arg a0:u32=ram:8009EC6E
+  arg a1:u32=&Moon_InitPrims
+  arg a2:u32=x86:000003FC
+  arg a3:u32=x86:0C663F08
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=3498 (0x00000DAA)
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3596950572 -> 229283573
+llamada 6 paso=0
+  arg a0:u32=ram:8009EC71
+  arg a1:u32=x86:000001B5
+  arg a2:u32=x86:000003FC
+  arg a3:u32=x86:00003848
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=16927 (0x0000421F)
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 229283573 -> 3256818826
+llamada 7 paso=0
+  arg a0:u32=ram:8009EC71
+  arg a1:u32=x86:000001B5
+  arg a2:u32=x86:000003FC
+  arg a3:u32=x86:16FEDC1D
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=16045 (0x00003EAD)
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3256818826 -> 1051550459
+llamada 8 paso=0
+  arg a0:u32=ram:8009EC75
+  arg a1:u32=x86:000007D5
+  arg a2:u32=x86:000003FC
+  arg a3:u32=x86:00004C50
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=19741 (0x00004D1D)
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1051550459 -> 3441282840
+llamada 9 paso=0
+  arg a0:u32=ram:8009EC75
+  arg a1:u32=x86:000007D5
+  arg a2:u32=x86:000003FC
+  arg a3:u32=x86:117954C8
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=12122 (0x00002F5A)
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3441282840 -> 2941955441
+llamada 10 paso=0
+  arg a0:u32=ram:8009EC7A
+  arg a1:u32=x86:000005EB
+  arg a2:u32=x86:000003FC
+  arg a3:u32=x86:00004270
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=8410 (0x000020DA)
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2941955441 -> 551188310
+llamada 11 paso=0
+  arg a0:u32=ram:8009EC7A
+  arg a1:u32=x86:000005EB
+  arg a2:u32=x86:000003FC
+  arg a3:u32=x86:24776838
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=12261 (0x00002FE5)
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 551188310 -> 2951033815
+llamada 12 paso=0
+  arg a0:u32=ram:8009EC80
+  arg a1:u32=x86:000005FC
+  arg a2:u32=x86:000003FC
+  arg a3:u32=x86:00006054
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=27052 (0x000069AC)
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2951033815 -> 1772930244
+llamada 13 paso=0
+  arg a0:u32=ram:8009EC80
+  arg a1:u32=x86:000005FC
+  arg a2:u32=x86:000003FC
+  arg a3:u32=x86:00A69001
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=5659 (0x0000161B)
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1772930244 -> 2518396845
+llamada 14 paso=0
+  arg a0:u32=ram:8009EC87
+  arg a1:u32=x86:000002C3
+  arg a2:u32=x86:000003FC
+  arg a3:u32=x86:00000CE2
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=9758 (0x0000261E)
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2518396845 -> 639546082
+llamada 15 paso=0
+  arg a0:u32=ram:8009EC87
+  arg a1:u32=x86:000002C3
+  arg a2:u32=x86:000003FC
+  arg a3:u32=x86:22A8781D
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=21087 (0x0000525F)
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 639546082 -> 1381971571
+llamada 16 paso=0
+  arg a0:u32=ram:8009EC87
+  arg a1:u32=x86:00000A4B
+  arg a2:u32=x86:000003FC
+  arg a3:u32=x86:00005DF8
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=25875 (0x00006513)
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1381971571 -> 1695770928
+llamada 17 paso=0
+  arg a0:u32=ram:8009EC87
+  arg a1:u32=x86:00000A4B
+  arg a2:u32=x86:000003FC
+  arg a3:u32=x86:039A1DD8
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=32368 (0x00007E70)
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1695770928 -> 2121308585
+llamada 18 paso=0
+  arg a0:u32=ram:8009EC88
+  arg a1:u32=x86:00000FCE
+  arg a2:u32=x86:000003FC
+  arg a3:u32=x86:00001E54
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=26233 (0x00006679)
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 2121308585 -> 3866696494
+llamada 19 paso=0
+  arg a0:u32=ram:8009EC88
+  arg a1:u32=x86:00000FCE
+  arg a2:u32=x86:000003FC
+  arg a3:u32=x86:02B75010
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=15212 (0x00003B6C)
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3866696494 -> 3144468175
+llamada 20 paso=0
+  arg a0:u32=ram:8009EC8A
+  arg a1:u32=x86:0000076D
+  arg a2:u32=x86:000003FC
+  arg a3:u32=x86:00001A4E
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=17661 (0x000044FD)
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 3144468175 -> 1157490780

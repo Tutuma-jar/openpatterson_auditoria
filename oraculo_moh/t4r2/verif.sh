@@ -1,0 +1,19 @@
+#!/bin/bash
+cd C:/Users/Pablo/Documents/Proyectos/oraculo_moh/worktrees/T4R2
+export CARGO_BUILD_JOBS=2 CARGO_TARGET_DIR=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision
+export OPENPATTERSON_DISC="C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue"
+L=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t4r2/verif; mkdir -p $L; : > $L/resumen.txt
+V=C:/Users/Pablo/Documents/Proyectos/oraculo_moh
+cargo fmt --all -- --check > $L/fmt.log 2>&1; echo "fmt $?" >> $L/resumen.txt
+cargo clippy --workspace --all-targets -- -D warnings > $L/clippy.log 2>&1; echo "clippy $?" >> $L/resumen.txt
+cargo clippy --workspace --target wasm32-unknown-unknown -- -D warnings > $L/wasm.log 2>&1; echo "wasm $?" >> $L/resumen.txt
+cargo test --release --workspace --no-fail-fast > $L/test.log 2>&1; echo "test $?" >> $L/resumen.txt
+ORACULO_VECTORES=$V/vectores_t4 cargo test --release -p oraculo --test t4_m04 -- --nocapture --test-threads=4 > $L/t4.log 2>&1; echo "t4 $?" >> $L/resumen.txt
+ORACULO_VECTORES=$V/vectores_t3 cargo test --release -p oraculo --test t3_m01 -- --test-threads=4 > $L/t3.log 2>&1; echo "t3 $?" >> $L/resumen.txt
+ORACULO_VECTORES=$V/vectores_t2 cargo test --release -p oraculo --test t2_m02 -- --test-threads=4 > $L/t2.log 2>&1; echo "t2 $?" >> $L/resumen.txt
+ORACULO_VECTORES=$V/vectores_t1 cargo test --release -p oraculo --test t1_m13 -- --test-threads=4 > $L/t1.log 2>&1; echo "t1 $?" >> $L/resumen.txt
+cargo run --release -p replay -- todas "$OPENPATTERSON_DISC" grabaciones > $L/todas.log 2>&1; echo "todas $?" >> $L/resumen.txt
+echo FIN >> $L/resumen.txt
+cargo run --release -p replay -- oraculo "$OPENPATTERSON_DISC" > $L/oraculo.log 2>&1; echo "oraculo $?" >> $L/resumen.txt
+cargo run --release -p oraculo -- port "$OPENPATTERSON_DISC" grabaciones/oraculo/arma_fija_9_4.opgrab C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t4r2/af94_port.traza.txt > $L/port.log 2>&1; echo "port $?" >> $L/resumen.txt
+echo FIN2 >> $L/resumen.txt

@@ -1,0 +1,24 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T8R\crates\sim)
+    Finished `release` profile [optimized] target(s) in 18.28s
+     Running unittests src\lib.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision\release\build\sim/5d8629f83260d802\out\sim-5d8629f83260d802.exe)
+
+running 1 test
+test mundo::tests::huella_dorada ... FAILED
+
+failures:
+
+---- mundo::tests::huella_dorada stdout ----
+
+thread 'mundo::tests::huella_dorada' (24800) panicked at crates\sim\src\mundo.rs:1434:9:
+assertion `left == right` failed
+  left: 8833089349028167124
+ right: 10587934575203658098
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    mundo::tests::huella_dorada
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 131 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p sim --lib`

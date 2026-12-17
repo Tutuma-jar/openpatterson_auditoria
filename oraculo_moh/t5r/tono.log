@@ -1,0 +1,44 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R_distxz\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R_distxz\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R_distxz\tools\oraculo)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R_distxz\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R_distxz\crates\net)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R_distxz\crates\app)
+    Finished `release` profile [optimized] target(s) in 1m 12s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 4 tests
+test dog_on_damage ... Dog_OnDamage: 103 llamadas comparadas; saltadas {}
+ok
+test enemy_fire ... Enemy_Fire: 35183 llamadas comparadas; saltadas {"T5R: tono apartado, resto igual": 167}
+ok
+test enemy_on_damage ... Enemy_OnDamage: 557 llamadas comparadas; saltadas {"tiro en la cabeza que tira el azar del casco (los acoples no están en los vectores)": 2}
+  7_1 llamada 2 (paso 264): T5R-TONO; acople 1: pos: port [-19726336, -16711680, -822345728], nativo [-20316160, -16711680, -822018048]
+  9_2 llamada 8 (paso 1112): T5R-TONO
+
+thread 'enemy_on_damage' (21992) panicked at tools\oraculo\tests\t5_m03.rs:123:9:
+Enemy_OnDamage: 2 llamadas distintas del nativo; la primera: 7_1 llamada 2 (paso 264): T5R-TONO; acople 1: pos: port [-19726336, -16711680, -822345728], nativo [-20316160, -16711680, -822018048]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+test enemy_update_attachments ... Enemy_UpdateAttachments: 35339 llamadas comparadas; saltadas {"acaba de enderezar una suelta (dropKind de su entidad)": 4}
+  4_1 llamada 544 (paso 291): T5R-TONO
+  4_1 llamada 550 (paso 294): T5R-TONO
+  4_2 llamada 1190 (paso 418): T5R-TONO
+  4_2 llamada 1202 (paso 422): T5R-TONO
+  5_3 llamada 899 (paso 311): T5R-TONO
+  7_1 llamada 537 (paso 282): T5R-TONO
+  7_1 llamada 613 (paso 320): T5R-TONO
+
+thread 'enemy_update_attachments' (29064) panicked at tools\oraculo\tests\t5_m03.rs:123:9:
+Enemy_UpdateAttachments: 7 llamadas distintas del nativo; la primera: 4_1 llamada 544 (paso 291): T5R-TONO
+FAILED
+
+failures:
+
+failures:
+    enemy_on_damage
+    enemy_update_attachments
+
+test result: FAILED. 2 passed; 2 failed; 0 ignored; 0 measured; 23 filtered out; finished in 374.37s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

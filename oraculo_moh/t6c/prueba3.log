@@ -1,0 +1,108 @@
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\tools\oraculo)
+    Finished `release` profile [optimized] target(s) in 11.30s
+     Running tests\t6_carga.rs (target\release\build\oraculo/f02b3946fd943f93\out\t6_carga-f02b3946fd943f93.exe)
+
+running 17 tests
+AlignUp: 35 llamadas comparadas en 13 grabaciones; saltadas {}
+test align_up ... ok
+Entity_RelocClass6: 289 llamadas comparadas en 19 grabaciones; saltadas {}
+test entity_reloc_class6 ... ok
+Entity_RelocClass3: 957 llamadas comparadas en 26 grabaciones; saltadas {}
+test entity_reloc_class3 ... ok
+LoadPaths: 26 llamadas comparadas en 26 grabaciones; saltadas {}
+test load_paths ... ok
+FindPlayerStart: 30 llamadas comparadas en 28 grabaciones; saltadas {}
+test find_player_start ... ok
+Entity_RelocClass2: 576 llamadas comparadas en 28 grabaciones; saltadas {}
+test entity_reloc_class2 ... ok
+Obj_SetBoundsFromBox: 6 llamadas comparadas en 2 grabaciones; saltadas {"BoxProp_Create (la caja de la entidad)": 1}
+test obj_set_bounds_from_box ... ok
+LoadPropertySets: 28 llamadas comparadas en 28 grabaciones; saltadas {}
+test load_property_sets ... ok
+Entity_RelocBase: 3621 llamadas comparadas en 28 grabaciones; saltadas {}
+test entity_reloc_base_ ... ok
+SceneDef_RelocAnims: 30 llamadas comparadas en 28 grabaciones; saltadas {}
+  apuntar_level2p_12_1 llamada 1 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\B\\GI_p1.BSD", "DATA\\TwoPlayr\\Players\\C\\Shock_p1.BSD"]
+  apuntar_level2p_12_1 llamada 2 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\D\\WermA_p2.BSD", "DATA\\TwoPlayr\\Players\\D\\WermC_p2.BSD"]
+  level2p_12_1 llamada 1 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\B\\GI_p1.BSD", "DATA\\TwoPlayr\\Players\\C\\Shock_p1.BSD"]
+  level2p_12_1 llamada 2 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\D\\WermA_p2.BSD", "DATA\\TwoPlayr\\Players\\D\\WermC_p2.BSD"]
+
+thread 'scene_def_reloc_anims' (7528) panicked at tools\oraculo\tests\t6_carga.rs:158:9:
+SceneDef_RelocAnims: 4 llamadas distintas del nativo; la primera: apuntar_level2p_12_1 llamada 1 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\B\\GI_p1.BSD", "DATA\\TwoPlayr\\Players\\C\\Shock_p1.BSD"]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test scene_def_reloc_anims ... FAILED
+SceneDef_RelocBones: 30 llamadas comparadas en 28 grabaciones; saltadas {}
+  apuntar_level2p_12_1 llamada 1 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\B\\GI_p1.BSD", "DATA\\TwoPlayr\\Players\\C\\Shock_p1.BSD"]
+  apuntar_level2p_12_1 llamada 2 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\D\\WermA_p2.BSD", "DATA\\TwoPlayr\\Players\\D\\WermC_p2.BSD"]
+  level2p_12_1 llamada 1 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\B\\GI_p1.BSD", "DATA\\TwoPlayr\\Players\\C\\Shock_p1.BSD"]
+  level2p_12_1 llamada 2 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\D\\WermA_p2.BSD", "DATA\\TwoPlayr\\Players\\D\\WermC_p2.BSD"]
+
+thread 'scene_def_reloc_bones' (28516) panicked at tools\oraculo\tests\t6_carga.rs:158:9:
+SceneDef_RelocBones: 4 llamadas distintas del nativo; la primera: apuntar_level2p_12_1 llamada 1 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\B\\GI_p1.BSD", "DATA\\TwoPlayr\\Players\\C\\Shock_p1.BSD"]
+test scene_def_reloc_bones ... FAILED
+SceneDef_RelocSkinMeshes: 30 llamadas comparadas en 28 grabaciones; saltadas {}
+  apuntar_level2p_12_1 llamada 1 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\B\\GI_p1.BSD", "DATA\\TwoPlayr\\Players\\C\\Shock_p1.BSD"]
+  apuntar_level2p_12_1 llamada 2 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\D\\WermA_p2.BSD", "DATA\\TwoPlayr\\Players\\D\\WermC_p2.BSD"]
+  level2p_12_1 llamada 1 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\B\\GI_p1.BSD", "DATA\\TwoPlayr\\Players\\C\\Shock_p1.BSD"]
+  level2p_12_1 llamada 2 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\D\\WermA_p2.BSD", "DATA\\TwoPlayr\\Players\\D\\WermC_p2.BSD"]
+
+thread 'scene_def_reloc_skin_meshes' (31716) panicked at tools\oraculo\tests\t6_carga.rs:158:9:
+SceneDef_RelocSkinMeshes: 4 llamadas distintas del nativo; la primera: apuntar_level2p_12_1 llamada 1 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\B\\GI_p1.BSD", "DATA\\TwoPlayr\\Players\\C\\Shock_p1.BSD"]
+test scene_def_reloc_skin_meshes ... FAILED
+SceneDef_RelocSkinVertGroups: 30 llamadas comparadas en 28 grabaciones; saltadas {}
+  apuntar_level2p_12_1 llamada 1 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\B\\GI_p1.BSD", "DATA\\TwoPlayr\\Players\\C\\Shock_p1.BSD"]
+  apuntar_level2p_12_1 llamada 2 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\D\\WermA_p2.BSD", "DATA\\TwoPlayr\\Players\\D\\WermC_p2.BSD"]
+  level2p_12_1 llamada 1 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\B\\GI_p1.BSD", "DATA\\TwoPlayr\\Players\\C\\Shock_p1.BSD"]
+  level2p_12_1 llamada 2 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\D\\WermA_p2.BSD", "DATA\\TwoPlayr\\Players\\D\\WermC_p2.BSD"]
+
+thread 'scene_def_reloc_skin_vert_groups' (13584) panicked at tools\oraculo\tests\t6_carga.rs:158:9:
+SceneDef_RelocSkinVertGroups: 4 llamadas distintas del nativo; la primera: apuntar_level2p_12_1 llamada 1 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\B\\GI_p1.BSD", "DATA\\TwoPlayr\\Players\\C\\Shock_p1.BSD"]
+test scene_def_reloc_skin_vert_groups ... FAILED
+SceneDef_RelocSkinVertSets: 30 llamadas comparadas en 28 grabaciones; saltadas {}
+  apuntar_level2p_12_1 llamada 1 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\B\\GI_p1.BSD", "DATA\\TwoPlayr\\Players\\C\\Shock_p1.BSD"]
+  apuntar_level2p_12_1 llamada 2 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\D\\WermA_p2.BSD", "DATA\\TwoPlayr\\Players\\D\\WermC_p2.BSD"]
+  level2p_12_1 llamada 1 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\B\\GI_p1.BSD", "DATA\\TwoPlayr\\Players\\C\\Shock_p1.BSD"]
+  level2p_12_1 llamada 2 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\D\\WermA_p2.BSD", "DATA\\TwoPlayr\\Players\\D\\WermC_p2.BSD"]
+
+thread 'scene_def_reloc_skin_vert_sets' (2296) panicked at tools\oraculo\tests\t6_carga.rs:158:9:
+SceneDef_RelocSkinVertSets: 4 llamadas distintas del nativo; la primera: apuntar_level2p_12_1 llamada 1 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\B\\GI_p1.BSD", "DATA\\TwoPlayr\\Players\\C\\Shock_p1.BSD"]
+test scene_def_reloc_skin_vert_sets ... FAILED
+Scene_InitEntities: 28 llamadas comparadas en 28 grabaciones; saltadas {}
+test scene_init_entities_ ... ok
+SceneDef_RelocAnimKeys: 30 llamadas comparadas en 28 grabaciones; saltadas {}
+  apuntar_level2p_12_1 llamada 1 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\B\\GI_p1.BSD", "DATA\\TwoPlayr\\Players\\C\\Shock_p1.BSD"]
+  apuntar_level2p_12_1 llamada 2 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\D\\WermA_p2.BSD", "DATA\\TwoPlayr\\Players\\D\\WermC_p2.BSD"]
+  level2p_12_1 llamada 1 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\B\\GI_p1.BSD", "DATA\\TwoPlayr\\Players\\C\\Shock_p1.BSD"]
+  level2p_12_1 llamada 2 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\D\\WermA_p2.BSD", "DATA\\TwoPlayr\\Players\\D\\WermC_p2.BSD"]
+
+thread 'scene_def_reloc_anim_keys' (13576) panicked at tools\oraculo\tests\t6_carga.rs:158:9:
+SceneDef_RelocAnimKeys: 4 llamadas distintas del nativo; la primera: apuntar_level2p_12_1 llamada 1 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\B\\GI_p1.BSD", "DATA\\TwoPlayr\\Players\\C\\Shock_p1.BSD"]
+test scene_def_reloc_anim_keys ... FAILED
+ObjDef_Relocate: 1010 llamadas comparadas en 28 grabaciones; saltadas {}
+  apuntar_level2p_12_1 llamada 1 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\B\\GI_p1.BSD", "DATA\\TwoPlayr\\Players\\C\\Shock_p1.BSD"]
+  apuntar_level2p_12_1 llamada 2 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\B\\GI_p1.BSD", "DATA\\TwoPlayr\\Players\\C\\Shock_p1.BSD"]
+  apuntar_level2p_12_1 llamada 3 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\D\\WermA_p2.BSD", "DATA\\TwoPlayr\\Players\\D\\WermC_p2.BSD"]
+  apuntar_level2p_12_1 llamada 4 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\D\\WermA_p2.BSD", "DATA\\TwoPlayr\\Players\\D\\WermC_p2.BSD"]
+  level2p_12_1 llamada 1 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\B\\GI_p1.BSD", "DATA\\TwoPlayr\\Players\\C\\Shock_p1.BSD"]
+  level2p_12_1 llamada 2 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\B\\GI_p1.BSD", "DATA\\TwoPlayr\\Players\\C\\Shock_p1.BSD"]
+  level2p_12_1 llamada 3 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\D\\WermA_p2.BSD", "DATA\\TwoPlayr\\Players\\D\\WermC_p2.BSD"]
+  level2p_12_1 llamada 4 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\D\\WermA_p2.BSD", "DATA\\TwoPlayr\\Players\\D\\WermC_p2.BSD"]
+
+thread 'obj_def_relocate' (29760) panicked at tools\oraculo\tests\t6_carga.rs:158:9:
+ObjDef_Relocate: 8 llamadas distintas del nativo; la primera: apuntar_level2p_12_1 llamada 1 (paso 0): varios .BSD con las secciones y los ids de la llamada: ["DATA\\TwoPlayr\\Players\\B\\GI_p1.BSD", "DATA\\TwoPlayr\\Players\\C\\Shock_p1.BSD"]
+test obj_def_relocate ... FAILED
+
+failures:
+
+failures:
+    obj_def_relocate
+    scene_def_reloc_anim_keys
+    scene_def_reloc_anims
+    scene_def_reloc_bones
+    scene_def_reloc_skin_meshes
+    scene_def_reloc_skin_vert_groups
+    scene_def_reloc_skin_vert_sets
+
+test result: FAILED. 10 passed; 7 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.21s
+
+error: test failed, to rerun pass `-p oraculo --test t6_carga`

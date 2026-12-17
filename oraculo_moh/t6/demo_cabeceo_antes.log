@@ -1,0 +1,32 @@
+   Compiling libgte v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_cabeceo\crates\libgte)
+   Compiling disc v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_cabeceo\crates\disc)
+   Compiling platform v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_cabeceo\crates\platform)
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_cabeceo\crates\sim)
+   Compiling assets v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_cabeceo\crates\assets)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_cabeceo\crates\game)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_cabeceo\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_cabeceo\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_cabeceo\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_cabeceo\crates\app)
+    Finished `release` profile [optimized] target(s) in 25.87s
+     Running tests\t6_m05.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t6w\release\build\oraculo/e2e8770449dec669\out\t6_m05-e2e8770449dec669.exe)
+
+running 1 test
+FixedGun_Update (cabeceo): 39 llamadas comparadas; saltadas {}
+  arma_cabeceo_9_4 paso 243: nativo (rot.x, lookGoal.y) (196608, -13516800) port Some((0, -13500416))
+  arma_cabeceo_9_4 paso 244: nativo (rot.x, lookGoal.y) (196608, -13565952) port Some((0, -13500416))
+  arma_cabeceo_9_4 paso 245: nativo (rot.x, lookGoal.y) (655360, -13664256) port Some((0, -13500416))
+
+thread 'fixed_gun_update_cabeceo' (17512) panicked at tools\oraculo\tests\t6_m05.rs:121:9:
+FixedGun_Update (cabeceo): 38 de 39 llamadas distintas
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test fixed_gun_update_cabeceo ... FAILED
+
+failures:
+
+failures:
+    fixed_gun_update_cabeceo
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 9 filtered out; finished in 0.41s
+
+error: test failed, to rerun pass `-p oraculo --test t6_m05`

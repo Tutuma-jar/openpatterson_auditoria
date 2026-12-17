@@ -1,0 +1,32 @@
+
+running 1 test
+1_1: 0 fines, 109 entidades
+1_2: 0 fines, 150 entidades
+1_3: 0 fines, 121 entidades
+2_1: 0 fines, 105 entidades
+2_2: 0 fines, 81 entidades
+2_3: 0 fines, 165 entidades
+2_4: 0 fines, 63 entidades
+3_1: 0 fines, 159 entidades
+3_2: 0 fines, 158 entidades
+3_3: 0 fines, 199 entidades
+3_4: 0 fines, 79 entidades
+4_1: 0 fines, 219 entidades
+4_2: 0 fines, 258 entidades
+4_3: 0 fines, 131 entidades
+5_1: 0 fines, 302 entidades
+5_2: 0 fines, 144 entidades
+5_3: 0 fines, 186 entidades
+5_4: 0 fines, 172 entidades
+7_1: 0 fines, 170 entidades
+7_2: 0 fines, 123 entidades
+7_3: 0 fines, 149 entidades
+8_1 no carga
+8_2 no carga
+9_1: 0 fines, 171 entidades
+9_2: 0 fines, 160 entidades
+9_3 no carga
+9_4: 0 fines, 79 entidades
+.
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.87s
+

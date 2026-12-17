@@ -1,0 +1,16 @@
+a11_alcance_doble oraculo 0
+a11_alcance_doble todas 0
+a12_alcance_7fff oraculo 0
+a12_alcance_7fff todas 0
+d02_pieza_no_golpe_con_dano oraculo 1
+d02_pieza_no_golpe_con_dano todas 1
+x01_explosion_medio_dano oraculo 1
+x01_explosion_medio_dano todas 1
+x02_explosion_sin_pieza oraculo 0
+x02_explosion_sin_pieza todas 1
+x05_piezas_sin_gastar oraculo 0
+x05_piezas_sin_gastar todas 0
+g01_perro_solo_si_herido oraculo 0
+g01_perro_solo_si_herido todas 0
+status: ''
+FIN

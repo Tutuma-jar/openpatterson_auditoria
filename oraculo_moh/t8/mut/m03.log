@@ -1,0 +1,34 @@
+
+running 2 tests
+test moon_draw ... FAILED
+test camara_de_la_muerte ... FAILED
+
+failures:
+
+---- moon_draw stdout ----
+
+thread 'moon_draw' (28728) panicked at tools\oraculo\tests\t8_m07.rs:863:17:
+apuntar_1_1 paso 276: x0: port 31.9, nativo 30
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- camara_de_la_muerte stdout ----
+
+thread 'camara_de_la_muerte' (30488) panicked at tools\oraculo\tests\t8_m07.rs:166:17:
+nivel_1_3 paso 1451: fila 0: port [[8044, 1506, -388], [-862, 3732, -3396], [-716, 5402, 6118]], nativo [[3136, 588, -154], [-336, 1454, -1324], [-716, 5402, 6118]]
+
+
+failures:
+    camara_de_la_muerte
+    moon_draw
+
+test result: FAILED. 0 passed; 2 failed; 0 ignored; 0 measured; 11 filtered out; finished in 0.32s
+
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\crates\game)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\crates\net)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8\crates\app)
+    Finished `release` profile [optimized] target(s) in 21.11s
+     Running tests\t8_m07.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t8w\release\build\oraculo/0663fef4808a7a37\out\t8_m07-0663fef4808a7a37.exe)
+error: test failed, to rerun pass `-p oraculo --test t8_m07`

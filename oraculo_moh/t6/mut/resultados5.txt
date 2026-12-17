@@ -1,0 +1,11 @@
+ambito_envia_otro PASA
+guion_de_entidad FALLA
+manejador_otro FALLA
+jugadores_despues FALLA
+vida_sin_vaciar FALLA
+volumen_otro_al_reves FALLA
+bits_guion_corridos FALLA
+mandar_otro_mensaje FALLA
+recogible_mas_1 FALLA
+inicio_mas_1 FALLA
+HECHO

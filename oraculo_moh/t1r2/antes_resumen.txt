@@ -1,0 +1,5 @@
+gc 101
+pausa 101
+rand 101
+rand_sim 101
+FIN

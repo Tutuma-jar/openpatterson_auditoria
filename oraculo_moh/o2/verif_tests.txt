@@ -1,0 +1,59 @@
+     Running unittests src\lib.rs (target\release\build\app/f84662e08ddcc06a\out\app-f84662e08ddcc06a.exe)
+test result: ok. 31 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.91s
+     Running unittests src\main.rs (target\release\build\app/15c5635cb269358c\out\openpatterson-15c5635cb269358c.exe)
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src\lib.rs (target\release\build\assets/86540e4656c3541f\out\assets-86540e4656c3541f.exe)
+test result: ok. 55 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+     Running tests\disco.rs (target\release\build\assets/b037befb4d19c3d5\out\disco-b037befb4d19c3d5.exe)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 46.46s
+     Running unittests src\lib.rs (target\release\build\disc/1ab673629a8dec4c\out\disc-1ab673629a8dec4c.exe)
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests\disco.rs (target\release\build\disc/baf5ffa0ea014d6a\out\disco-baf5ffa0ea014d6a.exe)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src\main.rs (target\release\build\extract/effd20ad583f2105\out\extract-effd20ad583f2105.exe)
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src\lib.rs (target\release\build\game/a497ec2b479b35db\out\game-a497ec2b479b35db.exe)
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests\disco.rs (target\release\build\game/03e81240ae5456f4\out\disco-03e81240ae5456f4.exe)
+test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 10.46s
+     Running tests\enemigos.rs (target\release\build\game/48dca04c763c7e58\out\enemigos-48dca04c763c7e58.exe)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.67s
+     Running unittests src\lib.rs (target\release\build\libgte/e5a34a1d17dd7025\out\libgte-e5a34a1d17dd7025.exe)
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src\lib.rs (target\release\build\net/7b0cb85232b995e6\out\net-7b0cb85232b995e6.exe)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests\lockstep.rs (target\release\build\net/2c72b1bec56a2ce4\out\lockstep-2c72b1bec56a2ce4.exe)
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+     Running unittests src\lib.rs (target\release\build\oraculo/92ef148b9850352b\out\oraculo-92ef148b9850352b.exe)
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src\main.rs (target\release\build\oraculo/63f5519d962f47f5\out\oraculo-63f5519d962f47f5.exe)
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests\grabaciones.rs (target\release\build\oraculo/bc621810e7085c93\out\grabaciones-bc621810e7085c93.exe)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.30s
+     Running unittests src\lib.rs (target\release\build\platform/3b28df877fd349c3\out\platform-3b28df877fd349c3.exe)
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.05s
+     Running unittests src\lib.rs (target\release\build\render/7fd5456bb7fce50d\out\render-7fd5456bb7fce50d.exe)
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests\mundo.rs (target\release\build\render/47430ca16c281733\out\mundo-47430ca16c281733.exe)
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.14s
+     Running unittests src\main.rs (target\release\build\replay/4e1cc9794a437d1c\out\replay-4e1cc9794a437d1c.exe)
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src\main.rs (target\release\build\servidor/939fd0d4990ae83f\out\servidor-939fd0d4990ae83f.exe)
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src\lib.rs (target\release\build\sim/c662e118a486cbfc\out\sim-c662e118a486cbfc.exe)
+test result: ok. 117 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+     Running tests\disco.rs (target\release\build\sim/f734d7101f7adac1\out\disco-f734d7101f7adac1.exe)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests\mando.rs (target\release\build\sim/01332948b746a5f3\out\mando-01332948b746a5f3.exe)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+exit=0

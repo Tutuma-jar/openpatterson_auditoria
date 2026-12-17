@@ -1,0 +1,27 @@
+../../t1r/or\nivel_1_1.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 rand.semilla: nativo 4097506444 port 662824084
+  antes: primera diferencia: paso 1 rand.semilla: nativo 4097506444 port 3692236519
+  antes:   jugador.obj.floorY: desde el paso 255 (1055 pasos): paso 255 jugador.obj.floorY: nativo 24707072 port 24576000
+  antes:   jugador.obj.health: desde el paso 254 (1041 pasos): paso 254 jugador.obj.health: nativo 7995392 port 8388608
+  antes:   jugador.obj.pos.y: desde el paso 255 (1055 pasos): paso 255 jugador.obj.pos.y: nativo 24707072 port 24576000
+  antes:   obj(1402).floorY: desde el paso 36 (134 pasos): paso 36 obj[00080007].floorY: nativo 21037056 port 20971520
+  antes:   obj(1402).pos.y: desde el paso 39 (132 pasos): paso 39 obj[00080007].pos.y: nativo 20643840 port 20709376
+  antes:   obj(1402).pos.z: desde el paso 37 (1764 pasos): paso 37 obj[00080007].pos.z: nativo 1035665408 port 1035730944
+  antes:   obj(1402).prevPos.y: desde el paso 40 (132 pasos): paso 40 obj[00080007].prevPos.y: nativo 20643840 port 20709376
+  antes:   obj(1402).prevPos.z: desde el paso 38 (1763 pasos): paso 38 obj[00080007].prevPos.z: nativo 1035665408 port 1035730944
+  antes:   rand.semilla: desde el paso 1 (1799 pasos): paso 1 rand.semilla: nativo 4097506444 port 3692236519
+  ahora: primera diferencia: paso 1 rand.semilla: nativo 4097506444 port 662824084
+  ahora:   jugador.obj.floorY: desde el paso 255 (1390 pasos): paso 255 jugador.obj.floorY: nativo 24707072 port 24576000
+  ahora:   jugador.obj.health: desde el paso 254 (1384 pasos): paso 254 jugador.obj.health: nativo 7995392 port 8388608
+  ahora:   jugador.obj.pos.y: desde el paso 255 (1390 pasos): paso 255 jugador.obj.pos.y: nativo 24707072 port 24576000
+  ahora:   obj(1402).floorY: desde el paso 36 (1742 pasos): paso 36 obj[00080007].floorY: nativo 21037056 port 20971520
+  ahora:   obj(1402).pos.y: desde el paso 39 (1740 pasos): paso 39 obj[00080007].pos.y: nativo 20643840 port 20709376
+  ahora:   obj(1402).pos.z: desde el paso 37 (1762 pasos): paso 37 obj[00080007].pos.z: nativo 1035665408 port 1035730944
+  ahora:   obj(1402).prevPos.y: desde el paso 40 (1739 pasos): paso 40 obj[00080007].prevPos.y: nativo 20643840 port 20709376
+  ahora:   obj(1402).prevPos.z: desde el paso 38 (1761 pasos): paso 38 obj[00080007].prevPos.z: nativo 1035665408 port 1035730944
+  ahora:   rand.semilla: desde el paso 1 (1799 pasos): paso 1 rand.semilla: nativo 4097506444 port 662824084
+../../t1r/or\nivel_2_1.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 1103527590
+  antes: primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+  antes:   rand.semilla: desde el paso 1 (1799 pasos): paso 1 rand.semilla: nativo 3583612070 port 4252610049
+  ahora: primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 1103527590
+  ahora:   rand.semilla: desde el paso 1 (1799 pasos): paso 1 rand.semilla: nativo 3583612070 port 1103527590
+2 grabaciones frente al nativo: 0 iguales, 2 cambian respecto a su .estado

@@ -1,0 +1,54 @@
+
+running 26 tests
+test burst_create ... ok
+test aviso_de_lo_cogido ... ok
+test burst_spawn ... ok
+test debris_se_borran ... ok
+test delayed_sound_create ... ok
+test debris_crear ... ok
+test explosion_actualizar_imagenes ... ok
+test debris_empiezan_el_paso_siguiente ... ok
+test explosion_dano_y_temblor ... ok
+test debris_actualizar ... ok
+test explosion_crear ... ok
+test inl_dist_abs ... ok
+test inl_set_hit_normal ... ok
+test explosion_luz_y_estelas ... ok
+test play_sfx0 ... ok
+test hit_indicator_show ... ok
+test smoke_init ... ok
+test smoke_update ... FAILED
+test sound_bank_tone_pitch ... ok
+test recarga_del_principio ... ok
+test sound_dist_volume ... ok
+test delayed_sound_update ... ok
+test text_update_textos_de_guion ... ok
+test sound_calc_volume ... ok
+test matriz_de_la_vista ... ok
+test sound_to_listener ... ok
+
+failures:
+
+---- smoke_update stdout ----
+
+thread 'smoke_update' (15004) panicked at tools\oraculo\tests\t7_m06.rs:1460:13:
+assertion `left == right` failed: cohete_7_1 paso 162
+  left: ([(0, Bocanada { pos: Vec3Fx { x: Fx(260177920), y: Fx(-27131904), z: Fx(-1105264640) }, vel: [0, -458640, 0], vida: 9, viva: true }), (1, Bocanada { pos: Vec3Fx { x: Fx(260374528), y: Fx(-27131904), z: Fx(-1105133568) }, vel: [1065120, -1549440, 580800], vida: 13, viva: true }), (2, Bocanada { pos: Vec3Fx { x: Fx(260308992), y: Fx(-27131904), z: Fx(-1105068032) }, vel: [552464, -301488, 351472], vida: 10, viva: true })], [0, -25, 0], 97, 1)
+ right: ([(0, Bocanada { pos: Vec3Fx { x: Fx(260177920), y: Fx(-27131904), z: Fx(-1105264640) }, vel: [0, -393120, 0], vida: 9, viva: true }), (1, Bocanada { pos: Vec3Fx { x: Fx(260374528), y: Fx(-27131904), z: Fx(-1105133568) }, vel: [1029616, -1497792, 561440], vida: 13, viva: true }), (2, Bocanada { pos: Vec3Fx { x: Fx(260308992), y: Fx(-27131904), z: Fx(-1105068032) }, vel: [502240, -274080, 319520], vida: 10, viva: true })], [0, -25, 0], 97, 1)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    smoke_update
+
+test result: FAILED. 25 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 25.18s
+
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R\crates\game)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R\crates\net)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R\crates\app)
+    Finished `release` profile [optimized] target(s) in 20.85s
+     Running tests\t7_m06.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision\release\build\oraculo/030c67ae62df3524\out\t7_m06-030c67ae62df3524.exe)
+error: test failed, to rerun pass `-p oraculo --test t7_m06`

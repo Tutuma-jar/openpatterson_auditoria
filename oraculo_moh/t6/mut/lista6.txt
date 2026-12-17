@@ -1,0 +1,2 @@
+ambito_propio_otro t6:guiones_eventos,guiones_estado
+ambito_entidad_otra t6:guiones_eventos,guiones_estado

@@ -1,0 +1,33 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\game)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\net)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_mut\crates\app)
+    Finished `release` profile [optimized] target(s) in 28.76s
+     Running tests\t6_m05.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t6w\release\build\oraculo/e2e8770449dec669\out\t6_m05-e2e8770449dec669.exe)
+
+running 2 tests
+Trigger_InCylinder: 66022 llamadas comparadas; saltadas {}
+  4_3 llamada 252: nativo 0 port true
+
+thread 'trigger_in_cylinder' (1316) panicked at tools\oraculo\tests\t6_m05.rs:121:9:
+Trigger_InCylinder: 1 de 66022 llamadas distintas
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test trigger_in_cylinder ... FAILED
+Trigger_Contains: 79718 llamadas comparadas; saltadas {}
+  4_3 llamada 252: nativo 0 port true
+
+thread 'trigger_contains' (21312) panicked at tools\oraculo\tests\t6_m05.rs:121:9:
+Trigger_Contains: 1 de 79718 llamadas distintas
+test trigger_contains ... FAILED
+
+failures:
+
+failures:
+    trigger_contains
+    trigger_in_cylinder
+
+test result: FAILED. 0 passed; 2 failed; 0 ignored; 0 measured; 8 filtered out; finished in 3.49s
+
+error: test failed, to rerun pass `-p oraculo --test t6_m05`

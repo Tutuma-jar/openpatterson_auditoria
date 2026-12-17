@@ -1,0 +1,15 @@
+# OuterProduct12 SDK 0x80016578 firma: (SDK: a0-a3 -> v0)
+llamada 1 paso=1
+  arg a0:u32=x86:0154EE68
+  arg a1:u32=x86:0154EE48
+  arg a2:u32=x86:0154EE88
+  arg a3:u32=x86:FFFFFA7A
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-12982,179,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0 (0x00000000)
+llamada 2 paso=1
+  arg a0:u32=x86:0154EE88
+  arg a1:u32=x86:0154EE68
+  arg a2:u32=x86:0154EE78
+  arg a3:u32=x86:FFFFFA7A
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=-12982,179,16965 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=0 (0x00000000)

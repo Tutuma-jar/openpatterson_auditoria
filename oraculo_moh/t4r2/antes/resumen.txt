@@ -1,0 +1,13 @@
+ninguna test 0
+ninguna todas 0
+ninguna oraculo 0
+e1 test 101
+e1 todas 1
+e1 oraculo 0
+e2 test 101
+e2 todas 1
+e2 oraculo 1
+x test 0
+x todas 1
+x oraculo 1
+FIN

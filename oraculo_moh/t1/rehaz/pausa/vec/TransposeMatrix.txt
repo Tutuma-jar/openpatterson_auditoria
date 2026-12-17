@@ -1,0 +1,8 @@
+# TransposeMatrix SDK 0x8001BC28 firma: (SDK: a0-a3 -> v0)
+llamada 1 paso=39
+  arg a0:u32=ram:800F026C
+  arg a1:u32=x86:0154EE34
+  arg a2:u32=0
+  arg a3:u32=0
+  gte rot=4096,0,0,0,4096,0,0,0,4096 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=22343220 (0x0154EE34)

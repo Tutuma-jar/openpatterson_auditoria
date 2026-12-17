@@ -1,0 +1,10 @@
+# Handle_DeleteMarked src/level/objects.c:2154 firma: v
+llamada 1 paso=3
+  desde Frame_IdleStep
+  gte rot=24630,-6,-134,4,15390,-152,44,82,8193 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  mem g.g_ObjectTable[3]: ram:800ECEA0 -> 0
+  mem g.g_ObjectTable[4]: ram:800EC9B0 -> 0
+  mem g_ObjectGen+0xC (ram:8009DA84): 4 -> 0
+  mem g_ObjectGen+0x10 (ram:8009DA88): 5 -> 0
+  mem g_ObjectDeleteFlags+0xC (ram:8009DE84): 1 -> 0
+  mem g_ObjectDeleteFlags+0x10 (ram:8009DE88): 1 -> 0

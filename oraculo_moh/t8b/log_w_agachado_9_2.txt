@@ -1,0 +1,2 @@
+nativo: pasos hechos; vsync=3612 paso=00000708 semilla=33C0C388 pos=30618300,FEE20000,B6B2C400 salud=00800000; DrawOTag=1798 primitivas=1078305; spu órdenes=6751 voces=480; CD lecturas=71 sectores=1965; lecturas bajas=42980
+w_agachado_9_2\agachado_9_2.traza.txt: 0 pasos con mando aproximado

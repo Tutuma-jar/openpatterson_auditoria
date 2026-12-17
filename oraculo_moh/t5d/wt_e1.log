@@ -1,0 +1,39 @@
+   Compiling thiserror v2.0.21
+   Compiling libgte v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz\crates\libgte)
+   Compiling assets v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz\crates\assets)
+   Compiling cobs v0.3.0
+   Compiling postcard v1.1.3
+   Compiling disc v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz\crates\disc)
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz\crates\sim)
+    Finished `release` profile [optimized] target(s) in 27.23s
+     Running unittests src\lib.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_wt\release\build\sim/5d8629f83260d802\out\sim-5d8629f83260d802.exe)
+
+running 2 tests
+test enemigo::pruebas::el_lado_de_la_caja_va_con_la_matriz ... FAILED
+test enemigo::pruebas::la_velocidad_contra_una_caja_va_con_la_matriz ... FAILED
+
+failures:
+
+---- enemigo::pruebas::el_lado_de_la_caja_va_con_la_matriz stdout ----
+
+thread 'enemigo::pruebas::el_lado_de_la_caja_va_con_la_matriz' (11116) panicked at crates\sim\src\enemigo.rs:3744:9:
+assertion `left == right` failed
+  left: 0
+ right: 2048
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- enemigo::pruebas::la_velocidad_contra_una_caja_va_con_la_matriz stdout ----
+
+thread 'enemigo::pruebas::la_velocidad_contra_una_caja_va_con_la_matriz' (15028) panicked at crates\sim\src\enemigo.rs:3734:9:
+assertion `left == right` failed
+  left: [0, 0, -10]
+ right: [0, 0, 10]
+
+
+failures:
+    enemigo::pruebas::el_lado_de_la_caja_va_con_la_matriz
+    enemigo::pruebas::la_velocidad_contra_una_caja_va_con_la_matriz
+
+test result: FAILED. 0 passed; 2 failed; 0 ignored; 0 measured; 128 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p sim --lib`

@@ -1,0 +1,174 @@
+   Compiling zmij v1.0.23
+   Compiling serde_core v1.0.230
+   Compiling serde_json v1.0.157
+   Compiling hashbrown v0.17.2
+   Compiling equivalent v1.0.3
+   Compiling itoa v1.0.19
+   Compiling memchr v2.8.4
+   Compiling foldhash v0.2.0
+   Compiling indexmap v2.14.2
+   Compiling nativo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T1R_antes\tools\nativo)
+    Finished `release` profile [optimized + debuginfo] target(s) in 23.69s
+     Running tests\gte_cruzado.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_nativo_antes\i686-pc-windows-msvc\release\build\nativo/dd61435b9223d4d7\out\gte_cruzado-dd61435b9223d4d7.exe)
+
+running 15 tests
+test disco::pruebas::posiciones ... ok
+test gte::pruebas::lzcr_cuenta_ceros_y_unos ... 
+thread 'libgte::tests::raiz_de_negativos_lee_la_tabla_de_senos' (30508) panicked at tests\..\..\..\crates\libgte\src\lib.rs:386:9:
+assertion `left == right` failed
+  left: 0
+ right: 1043768
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+ok
+test gte::pruebas::irgb_orgb ... ok
+test gte::pruebas::rtps_identidad ... ok
+test gte::pruebas::sqr_y_banderas ... ok
+test libgte::tests::arcotangente ... ok
+test libgte::tests::simetrias_y_periodo ... ok
+test libgte::tests::raiz_de_libgte ... ok
+test libgte::tests::raiz_en_4_12 ... ok
+test libgte::tests::raiz_por_defecto ... ok
+test libgte::tests::valores_conocidos ... ok
+test libgte::tests::igual_que_el_seno_redondeado ... ok
+test libgte::tests::raiz_de_negativos_lee_la_tabla_de_senos ... FAILED
+test ordenes_del_gte_iguales_que_las_del_port ... ok
+función	diferencias	llamadas
+RotMatrix	47788	50000
+    RotMatrix([2414, 316, 2078]) = [-3621, 166, 1909, 1175, 3416, 1929, -1515, 2252, -3068] (disco) / [-3621, 166, 1909, 1175, 3416, 1929, -1515, 2253, -3068] (port)
+    RotMatrix([1646, 1122, 2026]) = [612, 20, 4050, -2454, 3260, 354, -3224, -2479, 500] (disco) / [612, 20, 4050, -2454, 3261, 354, -3224, -2480, 500] (port)
+    RotMatrix([2330, 360, 3946]) = [3395, 795, 2149, -29, -3827, 1461, 2291, -1227, -3167] (disco) / [3395, 795, 2149, -30, -3827, 1461, 2292, -1227, -3167] (port)
+    RotMatrix([595, 2103, 4071]) = [-4079, -157, -345, -369, 2491, 3229, 85, 3247, -2496] (disco) / [-4079, -157, -345, -369, 2492, 3229, 86, 3246, -2496] (port)
+    RotMatrix([335, 1453, 1350]) = [1201, 2197, 3241, 2366, -3109, 1231, 3119, 1511, -2182] (disco) / [1201, 2197, 3241, 2366, -3108, 1231, 3119, 1510, -2182] (port)
+    RotMatrix([1326, 2500, 1303]) = [1307, 2866, -2618, -693, 2889, 2817, 3818, -456, 1407] (disco) / [1307, 2866, -2618, -694, 2890, 2817, 3819, -458, 1407] (port)
+    RotMatrix([1578, 1286, 2668]) = [930, -1304, 3770, 1059, 3812, 1057, -3846, 734, 1203] (disco) / [930, -1304, 3770, 1059, 3812, 1057, -3847, 735, 1203] (port)
+    RotMatrix([324, 2246, 1239]) = [1266, 3698, -1225, 3595, -615, 1863, 1498, -1650, -3436] (disco) / [1266, 3698, -1225, 3595, -613, 1863, 1498, -1652, -3436] (port)
+    RotMatrix([803, 3077, 125]) = [30, -6, -4096, -3533, 2073, -30, 2073, 3533, 10] (disco) / [30, -6, -4096, -3533, 2073, -30, 2073, 3532, 10] (port)
+    RotMatrix([1867, 453, 1126]) = [-491, -3108, 2623, -4002, -98, -863, 716, -2666, -3026] (disco) / [-491, -3108, 2623, -4003, -97, -863, 716, -2668, -3026] (port)
+    RotMatrix([1862, 168, 3337]) = [1566, 3638, 1044, 3726, -1286, -1115, -663, 1376, -3801] (disco) / [1566, 3638, 1044, 3725, -1286, -1115, -663, 1376, -3801] (port)
+    RotMatrix([225, 3840, 670]) = [1955, -3240, -1567, 3026, 2444, -1281, 1947, -545, 3560] (disco) / [1955, -3240, -1567, 3025, 2446, -1281, 1949, -547, 3560] (port)
+RotMatrix extremo	47847	50000
+    RotMatrix([-30703, 15169, -3721]) = [-993, 643, -3921, -2142, -3493, -31, -3349, 2042, 1182] (disco) / [-993, 643, -3921, -2142, -3492, -31, -3348, 2042, 1182] (port)
+    RotMatrix([28754, 28210, 13422]) = [-523, -3066, -2666, 4063, -354, -391, 61, -2694, 3085] (disco) / [-523, -3066, -2666, 4062, -353, -391, 62, -2695, 3085] (port)
+    RotMatrix([-30374, 3272, -11055]) = [-390, -1174, -3905, -3975, -763, 626, -907, 3848, -1067] (disco) / [-390, -1174, -3905, -3975, -762, 626, -906, 3848, -1067] (port)
+    RotMatrix([24145, 23725, -26284]) = [-932, 535, -3953, -3715, -1594, 659, -1453, 3735, 847] (disco) / [-932, 535, -3953, -3716, -1594, 659, -1453, 3735, 847] (port)
+    RotMatrix([9126, -11167, -18551]) = [596, 110, 4051, -3843, -1284, 601, 1284, -3888, -84] (disco) / [596, 110, 4051, -3843, -1284, 601, 1284, -3889, -84] (port)
+    RotMatrix([10561, -13997, -29183]) = [-2518, -2511, -2035, 3230, -1878, -1681, 96, -2638, 3132] (disco) / [-2518, -2511, -2035, 3228, -1878, -1681, 97, -2638, 3132] (port)
+    RotMatrix([2305, 29523, 6005]) = [-1050, -228, 3953, 683, 4017, 412, -3900, 765, -992] (disco) / [-1050, -228, 3953, 683, 4017, 412, -3901, 764, -992] (port)
+    RotMatrix([9727, -19852, 31760]) = [57, 2337, 3363, 2950, 2309, -1656, -2843, 2445, -1651] (disco) / [57, 2337, 3363, 2950, 2309, -1656, -2842, 2445, -1651] (port)
+    RotMatrix([30831, -29345, -7291]) = [393, -2063, -3516, -3854, -1343, 355, -1332, 3273, -2070] (disco) / [393, -2063, -3516, -3854, -1342, 355, -1332, 3273, -2070] (port)
+    RotMatrix([-14226, 23678, -24762]) = [755, 221, -4020, 1784, -3685, 132, -3610, -1776, -776] (disco) / [755, 221, -4020, 1784, -3685, 132, -3609, -1776, -776] (port)
+    RotMatrix([-23478, -25214, 6713]) = [-1469, 1751, -3399, 2527, -2291, -2272, -2872, -2911, -259] (disco) / [-1469, 1751, -3399, 2526, -2290, -2272, -2871, -2911, -259] (port)
+    RotMatrix([5313, 29352, -31667]) = [-244, -2048, 3539, -1585, -3222, -1973, 3768, -1488, -602] (disco) / [-244, -2048, 3539, -1586, -3221, -1973, 3768, -1488, -602] (port)
+RotMatrixYXZ	46755	50000
+    RotMatrixYXZ([2414, 316, 2078]) = [-3575, 1183, -1616, 159, 3463, 2181, 1996, 1840, -3068] (disco) / [-3574, 1182, -1616, 159, 3463, 2181, 1995, 1840, -3068] (port)
+    RotMatrixYXZ([1646, 1122, 2026]) = [690, -2320, -3305, -113, 3340, -2369, 4037, 490, 500] (disco) / [691, -2321, -3305, -113, 3340, -2369, 4036, 491, 500] (port)
+    RotMatrixYXZ([2330, 360, 3946]) = [3600, -82, -1952, 848, -3621, 1717, -1759, -1915, -3167] (disco) / [3600, -83, -1952, 848, -3621, 1717, -1759, -1914, -3167] (port)
+    RotMatrixYXZ([595, 2103, 4071]) = [-4069, -429, -211, -97, 2503, -3241, 468, -3215, -2496] (disco) / [-4068, -430, -211, -97, 2503, -3241, 468, -3215, -2496] (port)
+    RotMatrixYXZ([335, 1453, 1350]) = [2597, 1434, 2822, 3129, -1711, -2013, 473, 3433, -2182] (disco) / [2598, 1434, 2822, 3129, -1711, -2013, 473, 3434, -2182] (port)
+    RotMatrixYXZ([1326, 2500, 1303]) = [-825, 3839, 1169, -1666, 759, -3664, -3651, -1214, 1407] (disco) / [-824, 3838, 1169, -1666, 759, -3664, -3651, -1213, 1407] (port)
+    RotMatrixYXZ([1578, 1286, 2668]) = [-1096, -2749, -2833, 2504, 1787, -2704, 3051, -2455, 1203] (disco) / [-1095, -2750, -2833, 2504, 1787, -2704, 3050, -2455, 1203] (port)
+    RotMatrixYXZ([324, 2246, 1239]) = [712, 3888, -1077, 3405, -1167, -1953, -2160, -556, -3436] (disco) / [712, 3887, -1077, 3405, -1167, -1953, -2161, -556, -3436] (port)
+    RotMatrixYXZ([803, 3077, 125]) = [-707, -3798, -1362, 259, 1337, -3863, 4026, -753, 10] (disco) / [-707, -3799, -1362, 259, 1337, -3863, 4026, -753, 10] (port)
+    RotMatrixYXZ([1867, 453, 1126]) = [219, -3219, -2523, -3891, 613, -1123, 1260, 2455, -3026] (disco) / [220, -3220, -2523, -3891, 613, -1123, 1260, 2456, -3026] (port)
+    RotMatrixYXZ([1862, 168, 3337]) = [1296, 3754, -1002, 3609, -1555, -1153, -1436, -519, -3801] (disco) / [1297, 3753, -1002, 3609, -1555, -1153, -1437, -519, -3801] (port)
+    RotMatrixYXZ([225, 3840, 670]) = [1500, -3514, -1475, 3299, 1991, -1386, 1905, -681, 3560] (disco) / [1501, -3515, -1475, 3299, 1991, -1386, 1905, -681, 3560] (port)
+RotMatrixYXZ extremo	46728	50000
+    RotMatrixYXZ([-30703, 15169, -3721]) = [-938, 729, 3920, -2228, -3437, 107, 3307, -2108, 1182] (disco) / [-938, 729, 3920, -2228, -3437, 107, 3306, -2108, 1182] (port)
+    RotMatrixYXZ([28754, 28210, 13422]) = [-854, -3009, -2646, 4006, -683, -514, -63, -2695, 3085] (disco) / [-853, -3010, -2646, 4006, -683, -514, -64, -2694, 3085] (port)
+    RotMatrixYXZ([-30374, 3272, -11055]) = [1485, -1796, 3367, -3352, 1113, 2073, -1826, -3509, -1067] (disco) / [1485, -1797, 3367, -3352, 1113, 2073, -1826, -3509, -1067] (port)
+    RotMatrixYXZ([24145, 23725, -26284]) = [-2142, -1569, -3121, -1611, -2803, 2515, -3099, 2541, 847] (disco) / [-2141, -1569, -3121, -1611, -2803, 2515, -3099, 2541, 847] (port)
+    RotMatrixYXZ([9126, -11167, -18551]) = [1324, -3835, 557, 102, -555, -4057, 3874, 1327, -84] (disco) / [1325, -3836, 557, 102, -555, -4057, 3874, 1327, -84] (port)
+    RotMatrixYXZ([10561, -13997, -29183]) = [-3197, -1830, 1793, 2548, -2557, 1936, 255, 2625, 3132] (disco) / [-3197, -1830, 1793, 2548, -2557, 1936, 255, 2626, 3132] (port)
+    RotMatrixYXZ([2305, 29523, 6005]) = [-1372, 1257, -3650, -801, 3696, 1573, 3776, 1239, -992] (disco) / [-1372, 1257, -3650, -801, 3696, 1573, 3775, 1240, -992] (port)
+    RotMatrixYXZ([9727, -19852, 31760]) = [-2324, 2396, -2375, 2891, -72, -2901, -1737, -3323, -1651] (disco) / [-2323, 2396, -2375, 2891, -72, -2901, -1738, -3322, -1651] (port)
+    RotMatrixYXZ([30831, -29345, -7291]) = [977, -1951, 3465, -3966, -757, 694, 310, -3521, -2070] (disco) / [978, -1952, 3465, -3966, -757, 694, 309, -3521, -2070] (port)
+    RotMatrixYXZ([-14226, 23678, -24762]) = [564, 869, 3963, 1136, -3875, 688, 3895, 1003, -776] (disco) / [565, 869, 3963, 1136, -3875, 688, 3894, 1003, -776] (port)
+    RotMatrixYXZ([-23478, -25214, 6713]) = [1118, 3922, 385, 355, 298, -4070, -3924, 1144, -259] (disco) / [1118, 3921, 385, 355, 298, -4070, -3924, 1144, -259] (port)
+    RotMatrixYXZ([5313, 29352, -31667]) = [3117, -2447, -1033, -1187, 140, -3918, 2376, 3280, -602] (disco) / [3117, -2447, -1033, -1187, 140, -3918, 2375, 3281, -602] (port)
+SquareRoot0	0	50000
+SquareRoot0 extremo	24971	50000
+    SquareRoot0(-941328160) = 15980 (disco) / 0 (port raiz0)
+    SquareRoot0(-267245166) = 7946 (disco) / 0 (port raiz0)
+    SquareRoot0(-280906778) = 16300 (disco) / 0 (port raiz0)
+    SquareRoot0(-378743927) = 16268 (disco) / 0 (port raiz0)
+    SquareRoot0(-379437837) = 16268 (disco) / 0 (port raiz0)
+    SquareRoot0(-2140027446) = 1043768 (disco) / 0 (port raiz0)
+    SquareRoot0(-160521591) = 1047212 (disco) / 0 (port raiz0)
+    SquareRoot0(-2102384011) = 1043816 (disco) / 0 (port raiz0)
+    SquareRoot0(-1077432838) = 32608 (disco) / 0 (port raiz0)
+    SquareRoot0(-1061715813) = 1044620 (disco) / 0 (port raiz0)
+    SquareRoot0(-258501650) = 7958 (disco) / 0 (port raiz0)
+    SquareRoot0(-1907657475) = 1044120 (disco) / 0 (port raiz0)
+SquareRoot12	49902	50000
+    SquareRoot12(531607) = 46520 (disco) / 46663 (port raiz12)
+    SquareRoot12(845793) = 58784 (disco) / 58858 (port raiz12)
+    SquareRoot12(620150) = 50328 (disco) / 50399 (port raiz12)
+    SquareRoot12(786031) = 56600 (disco) / 56741 (port raiz12)
+    SquareRoot12(132294) = 23260 (disco) / 23278 (port raiz12)
+    SquareRoot12(974293) = 63056 (disco) / 63172 (port raiz12)
+    SquareRoot12(375455) = 39072 (disco) / 39215 (port raiz12)
+    SquareRoot12(565703) = 48112 (disco) / 48136 (port raiz12)
+    SquareRoot12(435434) = 42168 (disco) / 42231 (port raiz12)
+    SquareRoot12(728369) = 54488 (disco) / 54620 (port raiz12)
+    SquareRoot12(71863) = 17132 (disco) / 17156 (port raiz12)
+    SquareRoot12(569667) = 48288 (disco) / 48304 (port raiz12)
+SquareRoot12 extremo	50000	50000
+    SquareRoot12(-941328160) = 1022720 (disco) / 0 (port raiz12)
+    SquareRoot12(116837966) = 690432 (disco) / 691786 (port raiz12)
+    SquareRoot12(1200212042) = 2208768 (disco) / 2217220 (port raiz12)
+    SquareRoot12(1656620057) = 2594816 (disco) / 2604902 (port raiz12)
+    SquareRoot12(1760953390) = 2673152 (disco) / 2685677 (port raiz12)
+    SquareRoot12(-267245166) = 508544 (disco) / 0 (port raiz12)
+    SquareRoot12(-280906778) = 1043200 (disco) / 0 (port raiz12)
+    SquareRoot12(1934846126) = 2810880 (disco) / 2815160 (port raiz12)
+    SquareRoot12(1031170683) = 2051584 (disco) / 2055158 (port raiz12)
+    SquareRoot12(-378743927) = 1041152 (disco) / 0 (port raiz12)
+    SquareRoot12(-379437837) = 1041152 (disco) / 0 (port raiz12)
+    SquareRoot12(-2140027446) = -307712 (disco) / 0 (port raiz12)
+ratan2	22131	50000
+    ratan2(30101, -297) = 1031 (disco) / 1030 (port)
+    ratan2(-24795, -15309) = -1385 (disco) / -1384 (port)
+    ratan2(-16957, -13052) = -1452 (disco) / -1451 (port)
+    ratan2(-22567, 19641) = -557 (disco) / -558 (port)
+    ratan2(15734, 7977) = 718 (disco) / 719 (port)
+    ratan2(8964, -808) = 1083 (disco) / 1082 (port)
+    ratan2(-11891, 30577) = -242 (disco) / -241 (port)
+    ratan2(-32367, -27981) = -1489 (disco) / -1488 (port)
+    ratan2(29414, -22356) = 1448 (disco) / 1447 (port)
+    ratan2(-11833, 25220) = -286 (disco) / -285 (port)
+    ratan2(-5671, 17104) = -209 (disco) / -208 (port)
+    ratan2(-15439, 13634) = -552 (disco) / -553 (port)
+ratan2 extremo	21865	50000
+    ratan2(-1670740544, 1222451403) = -612 (disco) / -613 (port)
+    ratan2(715851993, 1010256008) = 402 (disco) / 401 (port)
+    ratan2(-1016479218, 1523208714) = -384 (disco) / -383 (port)
+    ratan2(-360463794, -310667702) = -1488 (disco) / -1487 (port)
+    ratan2(-1997687024, 848275582) = -762 (disco) / -763 (port)
+    ratan2(147817865, -2146805566) = 2003 (disco) / 2004 (port)
+    ratan2(1804336569, -1374641150) = 1449 (disco) / 1448 (port)
+    ratan2(-1337522994, -286164665) = -1162 (disco) / -1161 (port)
+    ratan2(-1941526721, -1150155343) = -1373 (disco) / -1372 (port)
+    ratan2(619305615, 141773562) = 877 (disco) / 878 (port)
+    ratan2(-5407455, -1314959461) = -2045 (disco) / -2046 (port)
+    ratan2(1621513178, 1450355197) = 548 (disco) / 549 (port)
+rcos	0	50000
+rcos extremo	0	50000
+rsin	0	50000
+rsin extremo	0	50000
+
+
+thread 'libgte_del_port_frente_al_slus_del_disco' (9116) panicked at tests\gte_cruzado.rs:265:5:
+assertion `left == right` failed: el libgte del port difiere del SLUS (ver C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_nativo_antes\i686-pc-windows-msvc\tmp\gte_cruzado.txt)
+  left: [("RotMatrix", 47788), ("RotMatrix extremo", 47847), ("RotMatrixYXZ", 46755), ("RotMatrixYXZ extremo", 46728), ("SquareRoot0", 0), ("SquareRoot0 extremo", 24971), ("SquareRoot12", 49902), ("SquareRoot12 extremo", 50000), ("ratan2", 22131), ("ratan2 extremo", 21865), ("rcos", 0), ("rcos extremo", 0), ("rsin", 0), ("rsin extremo", 0)]
+ right: [("RotMatrix", 0), ("RotMatrix extremo", 0), ("RotMatrixYXZ", 0), ("RotMatrixYXZ extremo", 0), ("SquareRoot0", 0), ("SquareRoot0 extremo", 0), ("SquareRoot12", 0), ("SquareRoot12 extremo", 0), ("ratan2", 0), ("ratan2 extremo", 0), ("rcos", 0), ("rcos extremo", 0), ("rsin", 0), ("rsin extremo", 0)]
+test libgte_del_port_frente_al_slus_del_disco ... FAILED
+
+failures:
+
+failures:
+    libgte::tests::raiz_de_negativos_lee_la_tabla_de_senos
+    libgte_del_port_frente_al_slus_del_disco
+
+test result: FAILED. 13 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.68s
+
+error: test failed, to rerun pass `--test gte_cruzado`

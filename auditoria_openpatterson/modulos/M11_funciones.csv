@@ -1,0 +1,163 @@
+id,carpeta,archivo,linea,fin,lineas,funcion,tipo,config,modulo,estado,motivo,provisional,equivalente_port,candidatos_port
+src/shell/audio_menu.c:23,src/shell,src/shell/audio_menu.c,23,71,49,AudioMenu_Create,func,-,M11,sin equivalente,,,,
+src/shell/audio_menu.c:76,src/shell,src/shell/audio_menu.c,76,82,7,AudioMenu_OnEnter,func,-,M11,sin equivalente,,,,
+src/shell/audio_menu.c:85,src/shell,src/shell/audio_menu.c,85,87,3,AudioMenu_OnLeave,func,-,M11,sin equivalente,,,,
+src/shell/audio_menu.c:90,src/shell,src/shell/audio_menu.c,90,93,4,AudioMenu_OnDestroy,func,-,M11,sin equivalente,,,,
+src/shell/audio_menu.c:97,src/shell,src/shell/audio_menu.c,97,162,66,AudioMenu_OnCommand,func,-,M11,sin equivalente,,,,
+src/shell/audio_menu.c:165,src/shell,src/shell/audio_menu.c,165,167,3,AudioMenu_OnDraw,func,-,M11,sin equivalente,,,,
+src/shell/audio_menu.c:170,src/shell,src/shell/audio_menu.c,170,198,29,AudioMenu_OnInput,func,-,M11,sin equivalente,,,,
+src/shell/brief_menu.c:21,src/shell,src/shell/brief_menu.c,21,42,22,BriefMenu_Create,func,-,M11,sin equivalente,,,,
+src/shell/brief_menu.c:51,src/shell,src/shell/brief_menu.c,51,64,14,BriefMenu_OnEnter,func,-,M11,sin equivalente,,,,
+src/shell/brief_menu.c:67,src/shell,src/shell/brief_menu.c,67,69,3,BriefMenu_OnLeave,func,-,M11,sin equivalente,,,,
+src/shell/brief_menu.c:72,src/shell,src/shell/brief_menu.c,72,75,4,BriefMenu_OnDestroy,func,-,M11,sin equivalente,,,,
+src/shell/brief_menu.c:102,src/shell,src/shell/brief_menu.c,102,126,25,Brief_SetImages,func,-,M11,sin equivalente,,,,
+src/shell/brief_menu.c:129,src/shell,src/shell/brief_menu.c,129,184,56,BriefMenu_OnCommand,func,-,M11,sin equivalente,,,,
+src/shell/brief_menu.c:187,src/shell,src/shell/brief_menu.c,187,189,3,BriefMenu_OnDraw,func,-,M11,sin equivalente,,,,
+src/shell/brief_menu.c:192,src/shell,src/shell/brief_menu.c,192,227,36,BriefMenu_OnInput,func,-,M11,sin equivalente,,,,
+src/shell/calib_menu.c:26,src/shell,src/shell/calib_menu.c,26,48,23,CalibMenu_Create,func,-,M11,sin equivalente,,,,
+src/shell/calib_menu.c:56,src/shell,src/shell/calib_menu.c,56,68,13,CalibMenu_OnEnter,func,-,M11,sin equivalente,,,,
+src/shell/calib_menu.c:71,src/shell,src/shell/calib_menu.c,71,73,3,CalibMenu_OnLeave,func,-,M11,sin equivalente,,,,
+src/shell/calib_menu.c:76,src/shell,src/shell/calib_menu.c,76,79,4,CalibMenu_OnDestroy,func,-,M11,sin equivalente,,,,
+src/shell/calib_menu.c:83,src/shell,src/shell/calib_menu.c,83,261,179,CalibMenu_OnCommand,func,-,M11,sin equivalente,,,,
+src/shell/calib_menu.c:264,src/shell,src/shell/calib_menu.c,264,294,31,Calib_PlaceMarker,func,-,M11,sin equivalente,,,,
+src/shell/calib_menu.c:297,src/shell,src/shell/calib_menu.c,297,323,27,Calib_ResetRange,func,-,M11,sin equivalente,,,,
+src/shell/calib_menu.c:326,src/shell,src/shell/calib_menu.c,326,340,15,Calib_ShowHint,func,-,M11,sin equivalente,,,,
+src/shell/calib_menu.c:343,src/shell,src/shell/calib_menu.c,343,357,15,Calib_ShowLabels,func,-,M11,sin equivalente,,,,
+src/shell/calib_menu.c:362,src/shell,src/shell/calib_menu.c,362,377,16,Calib_SetStep,func,-,M11,sin equivalente,,,,
+src/shell/calib_menu.c:382,src/shell,src/shell/calib_menu.c,382,402,21,CalibMenu_OnDraw,func,-,M11,sin equivalente,,,,
+src/shell/calib_menu.c:405,src/shell,src/shell/calib_menu.c,405,492,88,CalibMenu_OnInput,func,-,M11,sin equivalente,,,,
+src/shell/commend_menu.c:21,src/shell,src/shell/commend_menu.c,21,47,27,CommendMenu_Create,func,-,M11,sin equivalente,,,,
+src/shell/commend_menu.c:52,src/shell,src/shell/commend_menu.c,52,59,8,CommendMenu_OnEnter,func,-,M11,sin equivalente,,,,
+src/shell/commend_menu.c:62,src/shell,src/shell/commend_menu.c,62,64,3,CommendMenu_OnLeave,func,-,M11,sin equivalente,,,,
+src/shell/commend_menu.c:67,src/shell,src/shell/commend_menu.c,67,70,4,CommendMenu_OnDestroy,func,-,M11,sin equivalente,,,,
+src/shell/commend_menu.c:80,src/shell,src/shell/commend_menu.c,80,86,7,Commend_ShowPage,func,-,M11,sin equivalente,,,,
+src/shell/commend_menu.c:89,src/shell,src/shell/commend_menu.c,89,116,28,Commend_ShowMedals,func,-,M11,sin equivalente,,,,
+src/shell/commend_menu.c:123,src/shell,src/shell/commend_menu.c,123,165,43,CommendMenu_OnCommand,func,-,M11,sin equivalente,,,,
+src/shell/commend_menu.c:168,src/shell,src/shell/commend_menu.c,168,170,3,CommendMenu_OnDraw,func,-,M11,sin equivalente,,,,
+src/shell/commend_menu.c:173,src/shell,src/shell/commend_menu.c,173,195,23,CommendMenu_OnInput,func,-,M11,sin equivalente,,,,
+src/shell/config_menu.c:18,src/shell,src/shell/config_menu.c,18,40,23,ConfigMenu_Create,func,-,M11,sin equivalente,,,,
+src/shell/config_menu.c:49,src/shell,src/shell/config_menu.c,49,68,20,ConfigMenu_OnEnter,func,-,M11,sin equivalente,,,,
+src/shell/config_menu.c:71,src/shell,src/shell/config_menu.c,71,73,3,ConfigMenu_OnLeave,func,-,M11,sin equivalente,,,,
+src/shell/config_menu.c:76,src/shell,src/shell/config_menu.c,76,79,4,ConfigMenu_OnDestroy,func,-,M11,sin equivalente,,,,
+src/shell/config_menu.c:84,src/shell,src/shell/config_menu.c,84,110,27,ConfigMenu_OnCommand,func,-,M11,sin equivalente,,,,
+src/shell/config_menu.c:113,src/shell,src/shell/config_menu.c,113,115,3,ConfigMenu_OnDraw,func,-,M11,sin equivalente,,,,
+src/shell/config_menu.c:118,src/shell,src/shell/config_menu.c,118,161,44,ConfigMenu_OnInput,func,-,M11,sin equivalente,,,,
+src/shell/ctrl_menu.c:21,src/shell,src/shell/ctrl_menu.c,21,47,27,CtrlMenu_Create,func,-,M11,sin equivalente,,,,
+src/shell/ctrl_menu.c:55,src/shell,src/shell/ctrl_menu.c,55,63,9,CtrlMenu_OnEnter,func,-,M11,sin equivalente,,,,
+src/shell/ctrl_menu.c:66,src/shell,src/shell/ctrl_menu.c,66,68,3,CtrlMenu_OnLeave,func,-,M11,sin equivalente,,,,
+src/shell/ctrl_menu.c:71,src/shell,src/shell/ctrl_menu.c,71,74,4,CtrlMenu_OnDestroy,func,-,M11,sin equivalente,,,,
+src/shell/ctrl_menu.c:78,src/shell,src/shell/ctrl_menu.c,78,129,52,CtrlMenu_OnCommand,func,-,M11,sin equivalente,,,,
+src/shell/ctrl_menu.c:138,src/shell,src/shell/ctrl_menu.c,138,172,35,Ctrl_BindItems,func,-,M11,sin equivalente,,,,
+src/shell/ctrl_menu.c:181,src/shell,src/shell/ctrl_menu.c,181,244,64,Ctrl_EnableItems,func,-,M11,sin equivalente,,,,
+src/shell/ctrl_menu.c:247,src/shell,src/shell/ctrl_menu.c,247,249,3,CtrlMenu_OnDraw,func,-,M11,sin equivalente,,,,
+src/shell/ctrl_menu.c:252,src/shell,src/shell/ctrl_menu.c,252,361,110,CtrlMenu_OnInput,func,-,M11,sin equivalente,,,,
+src/shell/dev_menu.c:24,src/shell,src/shell/dev_menu.c,24,46,23,DevMenu_Create,func,-,M11,sin equivalente,,,,
+src/shell/dev_menu.c:55,src/shell,src/shell/dev_menu.c,55,66,12,DevMenu_OnEnter,func,-,M11,sin equivalente,,,,
+src/shell/dev_menu.c:69,src/shell,src/shell/dev_menu.c,69,71,3,DevMenu_OnLeave,func,-,M11,sin equivalente,,,,
+src/shell/dev_menu.c:74,src/shell,src/shell/dev_menu.c,74,77,4,DevMenu_OnDestroy,func,-,M11,sin equivalente,,,,
+src/shell/dev_menu.c:85,src/shell,src/shell/dev_menu.c,85,117,33,DevMenu_OnCommand,func,-,M11,sin equivalente,,,,
+src/shell/dev_menu.c:120,src/shell,src/shell/dev_menu.c,120,128,9,Dev_HideList,func,-,M11,sin equivalente,,,,
+src/shell/dev_menu.c:131,src/shell,src/shell/dev_menu.c,131,139,9,Dev_ShowMissions,func,-,M11,sin equivalente,,,,
+src/shell/dev_menu.c:142,src/shell,src/shell/dev_menu.c,142,155,14,Dev_ShowLevels,func,-,M11,sin equivalente,,,,
+src/shell/dev_menu.c:169,src/shell,src/shell/dev_menu.c,169,204,36,Dev_SetPage,func,-,M11,sin equivalente,,,,
+src/shell/dev_menu.c:207,src/shell,src/shell/dev_menu.c,207,209,3,DevMenu_OnDraw,func,-,M11,sin equivalente,,,,
+src/shell/dev_menu.c:212,src/shell,src/shell/dev_menu.c,212,255,44,DevMenu_OnInput,func,-,M11,sin equivalente,,,,
+src/shell/dwi_emp_menu.c:21,src/shell,src/shell/dwi_emp_menu.c,21,44,24,DwiEmpMenu_Create,func,-,M11,sin equivalente,,,,
+src/shell/dwi_emp_menu.c:61,src/shell,src/shell/dwi_emp_menu.c,61,109,49,DwiEmpMenu_OnEnter,func,-,M11,sin equivalente,,,,
+src/shell/dwi_emp_menu.c:112,src/shell,src/shell/dwi_emp_menu.c,112,114,3,DwiEmpMenu_OnLeave,func,-,M11,sin equivalente,,,,
+src/shell/dwi_emp_menu.c:117,src/shell,src/shell/dwi_emp_menu.c,117,120,4,DwiEmpMenu_OnDestroy,func,-,M11,sin equivalente,,,,
+src/shell/dwi_emp_menu.c:129,src/shell,src/shell/dwi_emp_menu.c,129,152,24,DwiEmpMenu_OnCommand,func,-,M11,sin equivalente,,,,
+src/shell/dwi_emp_menu.c:155,src/shell,src/shell/dwi_emp_menu.c,155,157,3,DwiEmpMenu_OnDraw,func,-,M11,sin equivalente,,,,
+src/shell/dwi_emp_menu.c:160,src/shell,src/shell/dwi_emp_menu.c,160,179,20,DwiEmpMenu_OnInput,func,-,M11,sin equivalente,,,,
+src/shell/enigma_menu.c:39,src/shell,src/shell/enigma_menu.c,39,62,24,EnigmaMenu_Create,func,-,M11,sin equivalente,,,,
+src/shell/enigma_menu.c:71,src/shell,src/shell/enigma_menu.c,71,92,22,EnigmaMenu_OnEnter,func,-,M11,sin equivalente,,,,
+src/shell/enigma_menu.c:98,src/shell,src/shell/enigma_menu.c,98,105,8,EnigmaMenu_OnLeave,func,-,M11,sin equivalente,,,,
+src/shell/enigma_menu.c:108,src/shell,src/shell/enigma_menu.c,108,111,4,EnigmaMenu_OnDestroy,func,-,M11,sin equivalente,,,,
+src/shell/enigma_menu.c:120,src/shell,src/shell/enigma_menu.c,120,224,105,EnigmaMenu_OnCommand,func,-,M11,sin equivalente,,,,
+src/shell/enigma_menu.c:227,src/shell,src/shell/enigma_menu.c,227,294,68,Enigma_PressKey,func,-,M11,sin equivalente,,,,
+src/shell/enigma_menu.c:297,src/shell,src/shell/enigma_menu.c,297,301,5,Enigma_Submit,func,-,M11,sin equivalente,,,,
+src/shell/enigma_menu.c:305,src/shell,src/shell/enigma_menu.c,305,340,36,Enigma_FindCode,func,-,M11,sin equivalente,,,,
+src/shell/enigma_menu.c:343,src/shell,src/shell/enigma_menu.c,343,359,17,Code_SetBonus,func,-,M11,sin equivalente,,,,
+src/shell/enigma_menu.c:362,src/shell,src/shell/enigma_menu.c,362,364,3,Code_SetCheat,func,-,M11,sin equivalente,,,,
+src/shell/enigma_menu.c:368,src/shell,src/shell/enigma_menu.c,368,374,7,Code_CompleteMission,func,-,M11,sin equivalente,,,,
+src/shell/enigma_menu.c:378,src/shell,src/shell/enigma_menu.c,378,386,9,Code_OpenMission,func,-,M11,sin equivalente,,,,
+src/shell/enigma_menu.c:389,src/shell,src/shell/enigma_menu.c,389,392,4,Code_Unlock,func,-,M11,sin equivalente,,,,
+src/shell/enigma_menu.c:395,src/shell,src/shell/enigma_menu.c,395,398,4,Code_OpenMpStage,func,-,M11,sin equivalente,,,,
+src/shell/enigma_menu.c:402,src/shell,src/shell/enigma_menu.c,402,418,17,Code_All,func,-,M11,sin equivalente,,,,
+src/shell/enigma_menu.c:423,src/shell,src/shell/enigma_menu.c,423,425,3,Code_SetMedalCode,func,-,M11,sin equivalente,,,,
+src/shell/enigma_menu.c:428,src/shell,src/shell/enigma_menu.c,428,430,3,EnigmaMenu_OnDraw,func,-,M11,sin equivalente,,,,
+src/shell/enigma_menu.c:433,src/shell,src/shell/enigma_menu.c,433,469,37,EnigmaMenu_OnInput,func,-,M11,sin equivalente,,,,
+src/shell/eval_menu.c:25,src/shell,src/shell/eval_menu.c,25,47,23,EvalMenu_Create,func,-,M11,sin equivalente,,,,
+src/shell/eval_menu.c:56,src/shell,src/shell/eval_menu.c,56,67,12,EvalMenu_OnEnter,func,-,M11,sin equivalente,,,,
+src/shell/eval_menu.c:71,src/shell,src/shell/eval_menu.c,71,80,10,EvalMenu_OnLeave,func,-,M11,sin equivalente,,,,
+src/shell/eval_menu.c:83,src/shell,src/shell/eval_menu.c,83,86,4,EvalMenu_OnDestroy,func,-,M11,sin equivalente,,,,
+src/shell/eval_menu.c:95,src/shell,src/shell/eval_menu.c,95,161,67,Eval_ShowGunEval,func,-,M11,sin equivalente,,,,
+src/shell/eval_menu.c:168,src/shell,src/shell/eval_menu.c,168,188,21,Eval_ShowFavWeapon,func,-,M11,sin equivalente,,,,
+src/shell/eval_menu.c:194,src/shell,src/shell/eval_menu.c,194,200,7,Eval_FormatNumber,func,-,M11,sin equivalente,,,,
+src/shell/eval_menu.c:205,src/shell,src/shell/eval_menu.c,205,244,40,Eval_FormatStats,func,-,M11,sin equivalente,,,,
+src/shell/eval_menu.c:247,src/shell,src/shell/eval_menu.c,247,268,22,Eval_BuildText,func,-,M11,sin equivalente,,,,
+src/shell/eval_menu.c:271,src/shell,src/shell/eval_menu.c,271,279,9,Eval_BuildBuffer,func,-,M11,sin equivalente,,,,
+src/shell/eval_menu.c:288,src/shell,src/shell/eval_menu.c,288,310,23,Eval_BuildNumber,func,-,M11,sin equivalente,,,,
+src/shell/eval_menu.c:318,src/shell,src/shell/eval_menu.c,318,349,32,EvalMenu_OnCommand,func,-,M11,sin equivalente,,,,
+src/shell/eval_menu.c:354,src/shell,src/shell/eval_menu.c,354,359,6,EvalMenu_OnDraw,func,-,M11,sin equivalente,,,,
+src/shell/eval_menu.c:362,src/shell,src/shell/eval_menu.c,362,374,13,Eval_DrawText,func,-,M11,sin equivalente,,,,
+src/shell/eval_menu.c:378,src/shell,src/shell/eval_menu.c,378,398,21,EvalMenu_OnInput,func,-,M11,sin equivalente,,,,
+src/shell/gallery_menu.c:19,src/shell,src/shell/gallery_menu.c,19,42,24,GalleryMenu_Create,func,-,M11,sin equivalente,,,,
+src/shell/gallery_menu.c:49,src/shell,src/shell/gallery_menu.c,49,66,18,Gallery_IsSetLocked,inline,-,M11,sin equivalente,,,,
+src/shell/gallery_menu.c:73,src/shell,src/shell/gallery_menu.c,73,104,32,GalleryMenu_OnEnter,func,-,M11,sin equivalente,,,,
+src/shell/gallery_menu.c:107,src/shell,src/shell/gallery_menu.c,107,109,3,GalleryMenu_OnLeave,func,-,M11,sin equivalente,,,,
+src/shell/gallery_menu.c:112,src/shell,src/shell/gallery_menu.c,112,115,4,GalleryMenu_OnDestroy,func,-,M11,sin equivalente,,,,
+src/shell/gallery_menu.c:127,src/shell,src/shell/gallery_menu.c,127,144,18,Gallery_IsOpen,inline,-,M11,sin equivalente,,,,
+src/shell/gallery_menu.c:154,src/shell,src/shell/gallery_menu.c,154,255,102,GalleryMenu_OnCommand,func,-,M11,sin equivalente,,,,
+src/shell/gallery_menu.c:260,src/shell,src/shell/gallery_menu.c,260,284,25,GalleryMenu_OnDraw,func,-,M11,sin equivalente,,,,
+src/shell/gallery_menu.c:287,src/shell,src/shell/gallery_menu.c,287,334,48,GalleryMenu_OnInput,func,-,M11,sin equivalente,,,,
+src/shell/menu.c:16,src/shell,src/shell/menu.c,16,33,18,Menu_New,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:36,src/shell,src/shell/menu.c,36,55,20,MenuItem_New,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:58,src/shell,src/shell/menu.c,58,77,20,MenuActor_New,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:80,src/shell,src/shell/menu.c,80,97,18,MenuBox_New,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:100,src/shell,src/shell/menu.c,100,119,20,MenuImage_New,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:122,src/shell,src/shell/menu.c,122,141,20,MenuModel_New,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:144,src/shell,src/shell/menu.c,144,163,20,MenuMovie_New,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:166,src/shell,src/shell/menu.c,166,173,8,Menu_FreeAll,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:203,src/shell,src/shell/menu.c,203,235,33,Menu_Free,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:241,src/shell,src/shell/menu.c,241,310,70,MenuItem_Free,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:313,src/shell,src/shell/menu.c,313,348,36,MenuActor_Free,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:351,src/shell,src/shell/menu.c,351,362,12,MenuBox_Free,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:365,src/shell,src/shell/menu.c,365,379,15,MenuImage_Free,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:382,src/shell,src/shell/menu.c,382,405,24,MenuModel_Free,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:408,src/shell,src/shell/menu.c,408,419,12,MenuMovie_Free,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:424,src/shell,src/shell/menu.c,424,717,294,Menu_Parse,func,-,M11,con equivalente,,,crates/assets/src/sst.rs:270 (parse) (+1),crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:726,src/shell,src/shell/menu.c,726,750,25,Menu_ResolveLinks,func,-,M11,con equivalente,,,crates/game/src/shell/menus.rs:233 (enlazar),crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:753,src/shell,src/shell/menu.c,753,784,32,MenuModel_GetPose,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:789,src/shell,src/shell/menu.c,789,855,67,MenuModel_Load,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:859,src/shell,src/shell/menu.c,859,885,27,MenuImage_Load,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:888,src/shell,src/shell/menu.c,888,982,95,Menu_LoadActors,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:986,src/shell,src/shell/menu.c,986,1041,56,Menu_UnloadActors,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:1044,src/shell,src/shell/menu.c,1044,1092,49,Menu_LoadBackdrop,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:1095,src/shell,src/shell/menu.c,1095,1162,68,Menu_UnloadBackdrop,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:1165,src/shell,src/shell/menu.c,1165,1196,32,Menu_SetMovieParams,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:1200,src/shell,src/shell/menu.c,1200,1242,43,Menu_DrawBackdrop,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:1245,src/shell,src/shell/menu.c,1245,1264,20,Menu_DrawOverlay,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:1267,src/shell,src/shell/menu.c,1267,1333,67,Menu_DrawActors,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:1336,src/shell,src/shell/menu.c,1336,1368,33,Menu_LoadItems,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:1371,src/shell,src/shell/menu.c,1371,1445,75,Menu_UnloadItems,func,-,M11,por confirmar (tema),,,,crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu.c:1451,src/shell,src/shell/menu.c,1451,1534,84,Menu_DrawItems,func,-,M11,con equivalente,,,crates/game/src/shell/dibujo.rs:182 (elemento),crates/assets/src/sst.rs; crates/game/src/shell/menus.rs; crates/game/src/shell/dibujo.rs
+src/shell/menu_draw.c:7,src/shell,src/shell/menu_draw.c,7,30,24,MenuItem_DrawStyle1,func,-,M11,con equivalente,,,crates/game/src/shell/dibujo.rs:3 (-),crates/game/src/shell/dibujo.rs; crates/game/src/shell/flujo.rs
+src/shell/menu_draw.c:33,src/shell,src/shell/menu_draw.c,33,54,22,MenuItem_DrawStyle2,func,-,M11,por confirmar (tema),,,,crates/game/src/shell/dibujo.rs; crates/game/src/shell/flujo.rs
+src/shell/menu_draw.c:57,src/shell,src/shell/menu_draw.c,57,78,22,MenuItem_DrawStyle3,func,-,M11,por confirmar (tema),,,,crates/game/src/shell/dibujo.rs; crates/game/src/shell/flujo.rs
+src/shell/menu_draw.c:82,src/shell,src/shell/menu_draw.c,82,109,28,MenuItem_DrawStyle5,func,-,M11,por confirmar (tema),,,,crates/game/src/shell/dibujo.rs; crates/game/src/shell/flujo.rs
+src/shell/menu_draw.c:112,src/shell,src/shell/menu_draw.c,112,145,34,MenuItem_DrawStyle6,func,-,M11,por confirmar (tema),,,,crates/game/src/shell/dibujo.rs; crates/game/src/shell/flujo.rs
+src/shell/menu_draw.c:148,src/shell,src/shell/menu_draw.c,148,168,21,MenuItem_DrawStyle8,func,-,M11,por confirmar (tema),,,,crates/game/src/shell/dibujo.rs; crates/game/src/shell/flujo.rs
+src/shell/menu_draw.c:171,src/shell,src/shell/menu_draw.c,171,199,29,MenuItem_DrawStyle9,func,-,M11,por confirmar (tema),,,,crates/game/src/shell/dibujo.rs; crates/game/src/shell/flujo.rs
+src/shell/menu_draw.c:202,src/shell,src/shell/menu_draw.c,202,226,25,MenuItem_DrawStyle10,func,-,M11,por confirmar (tema),,,,crates/game/src/shell/dibujo.rs; crates/game/src/shell/flujo.rs
+src/shell/menu_draw.c:229,src/shell,src/shell/menu_draw.c,229,246,18,MenuItem_DrawStyle11,func,-,M11,por confirmar (tema),,,,crates/game/src/shell/dibujo.rs; crates/game/src/shell/flujo.rs
+src/shell/menu_draw.c:249,src/shell,src/shell/menu_draw.c,249,264,16,MenuItem_DrawStyle12,func,-,M11,por confirmar (tema),,,,crates/game/src/shell/dibujo.rs; crates/game/src/shell/flujo.rs
+src/shell/menu_draw.c:267,src/shell,src/shell/menu_draw.c,267,278,12,MenuItem_DrawStyle13,func,-,M11,por confirmar (tema),,,,crates/game/src/shell/dibujo.rs; crates/game/src/shell/flujo.rs
+src/shell/menu_draw.c:281,src/shell,src/shell/menu_draw.c,281,298,18,MenuItem_DrawStyle14,func,-,M11,por confirmar (tema),,,,crates/game/src/shell/dibujo.rs; crates/game/src/shell/flujo.rs
+src/shell/menu_draw.c:301,src/shell,src/shell/menu_draw.c,301,325,25,MenuItem_DrawStyle15,func,-,M11,por confirmar (tema),,,,crates/game/src/shell/dibujo.rs; crates/game/src/shell/flujo.rs
+src/shell/menu_draw.c:328,src/shell,src/shell/menu_draw.c,328,380,53,MenuImage_Draw,func,-,M11,con equivalente,,,crates/game/src/shell/dibujo.rs:117 (-),crates/game/src/shell/dibujo.rs; crates/game/src/shell/flujo.rs
+src/shell/menu_draw.c:383,src/shell,src/shell/menu_draw.c,383,415,33,MenuModel_Draw,func,-,M11,por confirmar (tema),,,,crates/game/src/shell/dibujo.rs; crates/game/src/shell/flujo.rs
+src/shell/menu_draw.c:418,src/shell,src/shell/menu_draw.c,418,448,31,ColorPulse_Step,func,-,M11,con equivalente,,,crates/game/src/shell/dibujo.rs:22 (paso),crates/game/src/shell/dibujo.rs; crates/game/src/shell/flujo.rs
+src/shell/menu_draw.c:451,src/shell,src/shell/menu_draw.c,451,460,10,ColorPulse_Setup,func,-,M11,por confirmar (tema),,,,crates/game/src/shell/dibujo.rs; crates/game/src/shell/flujo.rs
+src/shell/menu_draw.c:463,src/shell,src/shell/menu_draw.c,463,525,63,Menu_SyncSelection,func,-,M11,por confirmar (tema),,,,crates/game/src/shell/dibujo.rs; crates/game/src/shell/flujo.rs
+src/shell/menu_draw.c:531,src/shell,src/shell/menu_draw.c,531,596,66,Menu_RunFrame,func,-,M11,con equivalente,,,crates/game/src/shell/flujo.rs:1 (-),crates/game/src/shell/dibujo.rs; crates/game/src/shell/flujo.rs

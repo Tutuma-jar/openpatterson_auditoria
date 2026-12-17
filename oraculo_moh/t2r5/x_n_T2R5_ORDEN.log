@@ -1,0 +1,30 @@
+    Finished `release` profile [optimized] target(s) in 0.66s
+     Running tests\t2_m02.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_antes\release\build\oraculo/71e0a35edd88d530\out\t2_m02-71e0a35edd88d530.exe)
+
+running 6 tests
+objetos que ve la mira: {1770: true, 1771: false, 1772: false, 1774: false, 1775: false, 1776: true, 1777: true, 1778: false, 1779: false}
+test objetos_que_ve_la_mira ... ok
+Projectile_AimAngles: 373 llamadas iguales (369 hacia un blanco)
+test projectile_aim_angles ... ok
+Vec_AnglesTo: 462 llamadas iguales
+test vec_angles_to ... ok
+Vec_AnglesTo al azar: 20000 iguales; 10000 con puntos enteros, 5780 con una diferencia de 0x8000 o más
+test vec_angles_to_al_azar ... ok
+
+thread 'radio_del_otro_jugador_en_la_mira' (33048) panicked at tools\oraculo\tests\t2_m02.rs:2900:17:
+assertion `left == right` failed: 2p_12_1 paso 1553: boundRadius del jugador 0 en la mira del jugador 1 (antes de su paso 200, después 400)
+  left: 400
+ right: 200
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test radio_del_otro_jugador_en_la_mira ... FAILED
+Player_UpdateAim: 15204 llamadas iguales (1860 acercan el blanco, 779 marcan; 44138 objetos mirados: 22569 con caja, 4518 jugadores)
+test mira_del_jugador ... ok
+
+failures:
+
+failures:
+    radio_del_otro_jugador_en_la_mira
+
+test result: FAILED. 5 passed; 1 failed; 0 ignored; 0 measured; 68 filtered out; finished in 5.07s
+
+error: test failed, to rerun pass `-p oraculo --test t2_m02`

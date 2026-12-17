@@ -1,0 +1,2 @@
+nativo: pasos hechos; vsync=810 paso=00000190 semilla=79B5AAE3 pos=CD4A0000,01E40000,42450000 salud=00800000; DrawOTag=398 primitivas=152107; spu órdenes=686 voces=9; CD lecturas=38 sectores=1270; lecturas bajas=8841
+C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t7\w_lanzar_stick_1_1\lanzar_stick_1_1.traza.txt: 0 pasos con mando aproximado

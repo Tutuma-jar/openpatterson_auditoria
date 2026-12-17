@@ -1,0 +1,47 @@
+warning: function `tabla_rsqrt` is never used
+   --> crates\libgte\src\lib.rs:231:10
+    |
+231 | const fn tabla_rsqrt() -> [i32; 192] {
+    |          ^^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: constant `RSQRT` is never used
+   --> crates\libgte\src\lib.rs:252:7
+    |
+252 | const RSQRT: [i32; 192] = tabla_rsqrt();
+    |       ^^^^^
+
+warning: `libgte` (lib) generated 2 warnings
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T1R_2_antes\crates\sim)
+warning: function `ir16` is never used
+  --> crates\sim\src\gte.rs:89:4
+   |
+89 | fn ir16(x: i64) -> i32 {
+   |    ^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T1R_2_antes\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T1R_2_antes\tools\oraculo)
+warning: `sim` (lib) generated 1 warning
+    Finished `release` profile [optimized] target(s) in 20.48s
+     Running tests\t1_m13.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_antes\release\build\oraculo/16cdb6a9469019c9\out\t1_m13-16cdb6a9469019c9.exe)
+
+running 1 test
+
+thread 'inl_rand' (18832) panicked at tools\oraculo\tests\t1_m13.rs:160:13:
+assertion `left == right` failed: 8_1 inl_Rand(262144) llamada 49
+  left: 218664
+ right: -43480
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test inl_rand ... FAILED
+
+failures:
+
+failures:
+    inl_rand
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 20 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p oraculo --test t1_m13`

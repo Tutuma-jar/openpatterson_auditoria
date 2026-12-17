@@ -1,0 +1,21 @@
+   Compiling nativo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T2R5\tools\nativo)
+error: failed to run custom build command for `nativo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T2R5\tools\nativo)`
+
+Caused by:
+  process didn't exit successfully: `C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_nativo\debug\build\nativo/7bb59678e8ba61ef\out\build_script_main` (exit code: 0xc0000409, STATUS_STACK_BUFFER_OVERRUN)
+  --- stdout
+  cargo::rustc-check-cfg=cfg(sin_decomp)
+  cargo::rerun-if-env-changed=OPENPATTERSON_DECOMP
+  cargo::rerun-if-env-changed=NATIVO_CLANG
+  cargo::rerun-if-env-changed=NATIVO_MODO
+  cargo::rustc-check-cfg=cfg(modo_normal, modo_limpio, modo_ubsan)
+  cargo::rerun-if-changed=build
+  cargo::rerun-if-changed=parches
+  cargo::rerun-if-changed=include
+  cargo::rerun-if-changed=c
+  cargo::rustc-cfg=modo_normal
+  cargo::rerun-if-env-changed=NATIVO_CFLAGS
+
+  --- stderr
+  memory allocation of 73728 bytes failed
+  note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

@@ -1,0 +1,8 @@
+thread 'explosion_dano_y_temblor' (26604) panicked at tools\oraculo\tests\t7_m06.rs:196:21:
+assertion `left == right` failed: nivel_4_2 paso 355: el port tiembla al crear la explosión
+  left: (114, 10)
+ right: (0, 0)
+--
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 1 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p oraculo --test t7_m06`

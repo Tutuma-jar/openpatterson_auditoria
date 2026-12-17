@@ -1,0 +1,343 @@
+# psx_memcpy SDK 0x800154EC firma: (SDK: a0-a3 -> v0)
+llamada 1 paso=0
+  arg a0:u32=ram:800C9D90
+  arg a1:u32=ram:80037D90
+  arg a2:u32=x86:00000510
+  arg a3:u32=x86:56454C5C
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=0,0 h=0
+  vuelve=2148310416 (0x800C9D90)
+llamada 2 paso=0
+  arg a0:u32=ram:801FCAA0
+  arg a1:u32=ram:80037D90
+  arg a2:u32=x86:00000530
+  arg a3:u32=x86:5441445C
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2149567136 (0x801FCAA0)
+  mem ram:801FCAA0: 0 -> 4128178229
+  mem ram:801FCAA4: 0 -> 1440801242
+  mem ram:801FCAA8: 0 -> 2937462622
+  mem ram:801FCAAC: 0 -> 507555357
+  mem ram:801FCAB0: 0 -> 4143710261
+  mem ram:801FCAB4: 0 -> 64921934
+  mem ram:801FCAB8: 0 -> 557850433
+  mem ram:801FCABC: 0 -> 348172770
+  mem ram:801FCAC0: 0 -> 3710058517
+  mem ram:801FCAC4: 0 -> 2754687213
+  mem ram:801FCAC8: 0 -> 3759362826
+  mem ram:801FCACC: 0 -> 496898081
+  mem ram:801FCAD0: 0 -> 519110709
+  mem ram:801FCAD4: 0 -> 248517024
+  mem ram:801FCAD8: 0 -> 3507620659
+  mem ram:801FCADC: 0 -> 34734098
+  mem ram:801FCAE0: 0 -> 825163829
+  mem ram:801FCAE4: 0 -> 3825999376
+  mem ram:801FCAE8: 0 -> 818947005
+  mem ram:801FCAEC: 0 -> 469978848
+  mem ram:801FCAF0: 0 -> 3742433301
+  mem ram:801FCAF4: 0 -> 270459458
+  mem ram:801FCAF8: 0 -> 52424175
+  mem ram:801FCAFC: 0 -> 607191010
+  mem ram:801FCB00: 0 -> 1361838134
+  mem ram:801FCB04: 0 -> 133431055
+  mem ram:801FCB08: 0 -> 3765379154
+  mem ram:801FCB0C: 0 -> 48157694
+  mem ram:801FCB10: 0 -> 4277207094
+  mem ram:801FCB14: 0 -> 3959308320
+  mem ram:801FCB18: 0 -> 824501303
+  mem ram:801FCB1C: 0 -> 3757252419
+  mem ram:801FCB20: 0 -> 3995140149
+  mem ram:801FCB24: 0 -> 3795840769
+  mem ram:801FCB28: 0 -> 65081853
+  mem ram:801FCB2C: 0 -> 50475295
+  mem ram:801FCB30: 0 -> 618790966
+  mem ram:801FCB34: 0 -> 469655488
+  mem ram:801FCB38: 0 -> 3222134276
+  mem ram:801FCB3C: 0 -> 1683747345
+  mem ram:801FCB40: 0 -> 1078853686
+  mem ram:801FCB44: 0 -> 3826328082
+  mem ram:801FCB48: 0 -> 437195474
+  mem ram:801FCB4C: 0 -> 3206671371
+  mem ram:801FCB50: 0 -> 3476160550
+  mem ram:801FCB54: 0 -> 105768208
+  mem ram:801FCB58: 0 -> 341577420
+  mem ram:801FCB5C: 0 -> 366212283
+  mem ram:801FCB60: 0 -> 468910102
+  mem ram:801FCB64: 0 -> 2161731
+  mem ram:801FCB68: 0 -> 549516337
+  mem ram:801FCB6C: 0 -> 3993755716
+  mem ram:801FCB70: 0 -> 2985033782
+  mem ram:801FCB74: 0 -> 819061200
+  mem ram:801FCB78: 0 -> 4263451650
+  mem ram:801FCB7C: 0 -> 1156781038
+  mem ram:801FCB80: 0 -> 1040384054
+  mem ram:801FCB84: 0 -> 768609823
+  mem ram:801FCB88: 0 -> 4241625074
+  mem ram:801FCB8C: 0 -> 4263500788
+  mem ram:801FCB90: 0 -> 3790798903
+  mem ram:801FCB94: 0 -> 289544160
+  mem ram:801FCB98: 0 -> 3170047249
+  mem ram:801FCB9C: 0 -> 3707498829
+  mem ram:801FCBA0: 0 -> 3790536758
+  mem ram:801FCBA4: 0 -> 519241167
+  mem ram:801FCBA8: 0 -> 525540879
+  mem ram:801FCBAC: 0 -> 3795845694
+  mem ram:801FCBB0: 0 -> 4123787318
+  mem ram:801FCBB4: 0 -> 804986862
+  mem ram:801FCBB8: 0 -> 4060012013
+  mem ram:801FCBBC: 0 -> 604172752
+  mem ram:801FCBC0: 0 -> 1058013238
+  mem ram:801FCBC4: 0 -> 3473022496
+  mem ram:801FCBC8: 0 -> 3758018323
+  mem ram:801FCBCC: 0 -> 4043104268
+  mem ram:801FCBD0: 0 -> 3752984631
+  mem ram:801FCBD4: 0 -> 1362046974
+  mem ram:801FCBD8: 0 -> 314783041
+  mem ram:801FCBDC: 0 -> 4010790116
+  mem ram:801FCBE0: 0 -> 204406822
+  mem ram:801FCBE4: 0 -> 4057989678
+  mem ram:801FCBE8: 0 -> 236056819
+  mem ram:801FCBEC: 0 -> 4281147184
+  mem ram:801FCBF0: 0 -> 3540058134
+  mem ram:801FCBF4: 0 -> 555545343
+  mem ram:801FCBF8: 0 -> 821956315
+  mem ram:801FCBFC: 0 -> 4027777266
+  mem ram:801FCC00: 0 -> 490471479
+  mem ram:801FCC04: 0 -> 1395724047
+  mem ram:801FCC08: 0 -> 854984455
+  mem ram:801FCC0C: 0 -> 3997949169
+  mem ram:801FCC10: 0 -> 3422093367
+  mem ram:801FCC14: 0 -> 3768554957
+  mem ram:801FCC18: 0 -> 1260199185
+  mem ram:801FCC1C: 0 -> 383914047
+  mem ram:801FCC20: 0 -> 3789750310
+  mem ram:801FCC24: 0 -> 3998167024
+  mem ram:801FCC28: 0 -> 3555656493
+  mem ram:801FCC2C: 0 -> 787481794
+  mem ram:801FCC30: 0 -> 526319639
+  mem ram:801FCC34: 0 -> 4109435454
+  mem ram:801FCC38: 0 -> 540222418
+  mem ram:801FCC3C: 0 -> 3990631263
+  mem ram:801FCC40: 0 -> 2432892983
+  mem ram:801FCC44: 0 -> 3408896197
+  mem ram:801FCC48: 0 -> 3505114651
+  mem ram:801FCC4C: 0 -> 65339600
+  mem ram:801FCC50: 0 -> 537919559
+  mem ram:801FCC54: 0 -> 807223117
+  mem ram:801FCC58: 0 -> 281276865
+  mem ram:801FCC5C: 0 -> 338369601
+  mem ram:801FCC60: 0 -> 294584392
+  mem ram:801FCC64: 0 -> 212025870
+  mem ram:801FCC68: 0 -> 3793538930
+  mem ram:801FCC6C: 0 -> 1073541651
+  mem ram:801FCC70: 0 -> 4046454823
+  mem ram:801FCC74: 0 -> 3491705629
+  mem ram:801FCC78: 0 -> 3523273200
+  mem ram:801FCC7C: 0 -> 1561081056
+  mem ram:801FCC80: 0 -> 267190327
+  mem ram:801FCC84: 0 -> 3588284623
+  mem ram:801FCC88: 0 -> 1061098976
+  mem ram:801FCC8C: 0 -> 318779678
+  mem ram:801FCC90: 0 -> 69140519
+  mem ram:801FCC94: 0 -> 287179472
+  mem ram:801FCC98: 0 -> 35586527
+  mem ram:801FCC9C: 0 -> 1057960668
+  mem ram:801FCCA0: 0 -> 1055784983
+  mem ram:801FCCA4: 0 -> 301990420
+  mem ram:801FCCA8: 0 -> 1073680880
+  mem ram:801FCCAC: 0 -> 318705680
+  mem ram:801FCCB0: 0 -> 3855613992
+  mem ram:801FCCB4: 0 -> 316667620
+  mem ram:801FCCB8: 0 -> 4030406189
+  mem ram:801FCCBC: 0 -> 131846974
+  mem ram:801FCCC0: 0 -> 263258136
+  mem ram:801FCCC4: 0 -> 19091677
+  mem ram:801FCCC8: 0 -> 49235214
+  mem ram:801FCCCC: 0 -> 300893437
+  mem ram:801FCCD0: 0 -> 3828285480
+  mem ram:801FCCD4: 0 -> 52367900
+  mem ram:801FCCD8: 0 -> 4046328844
+  mem ram:801FCCDC: 0 -> 3774612012
+  mem ram:801FCCE0: 0 -> 3526361160
+  mem ram:801FCCE4: 0 -> 4045206587
+  mem ram:801FCCE8: 0 -> 3508405260
+  mem ram:801FCCEC: 0 -> 3242184736
+  mem ram:801FCCF0: 0 -> 605814808
+  mem ram:801FCCF4: 0 -> 321917984
+  mem ram:801FCCF8: 0 -> 53469198
+  mem ram:801FCCFC: 0 -> 4079026991
+  mem ram:801FCD00: 0 -> 3080232
+  mem ram:801FCD04: 0 -> 3525250365
+  mem ram:801FCD08: 0 -> 4025733616
+  mem ram:801FCD0C: 0 -> 474942754
+  mem ram:801FCD10: 0 -> 3512664105
+  mem ram:801FCD14: 0 -> 296936402
+  mem ram:801FCD18: 0 -> 992034278
+  mem ram:801FCD1C: 0 -> 4294004224
+  mem ram:801FCD20: 0 -> 267649049
+  mem ram:801FCD24: 0 -> 4259377139
+  mem ram:801FCD28: 0 -> 4293926141
+  mem ram:801FCD2C: 0 -> 4275044337
+  mem ram:801FCD30: 0 -> 4293984298
+  mem ram:801FCD34: 0 -> 3942476586
+  mem ram:801FCD38: 0 -> 3018122016
+  mem ram:801FCD3C: 0 -> 200148227
+  mem ram:801FCD40: 0 -> 1346175002
+  mem ram:801FCD44: 0 -> 70188369
+  mem ram:801FCD48: 0 -> 3760583090
+  mem ram:801FCD4C: 0 -> 3726643169
+  mem ram:801FCD50: 0 -> 304807978
+  mem ram:801FCD54: 0 -> 1043263506
+  mem ram:801FCD58: 0 -> 2785217869
+  mem ram:801FCD5C: 0 -> 235937939
+  mem ram:801FCD60: 0 -> 772735017
+  mem ram:801FCD64: 0 -> 4058054174
+  mem ram:801FCD68: 0 -> 4044550113
+  mem ram:801FCD6C: 0 -> 525278240
+  mem ram:801FCD70: 0 -> 4026401080
+  mem ram:801FCD74: 0 -> 285343745
+  mem ram:801FCD78: 0 -> 377122
+  mem ram:801FCD80: 0 -> 1848
+  mem ram:801FCDA0: 0 -> 990052379
+  mem ram:801FCDA4: 0 -> 3962911683
+  mem ram:801FCDA8: 0 -> 3511729700
+  mem ram:801FCDAC: 0 -> 636343343
+  mem ram:801FCDB0: 0 -> 1356857356
+  mem ram:801FCDB4: 0 -> 4278533280
+  mem ram:801FCDB8: 0 -> 4011973923
+  mem ram:801FCDBC: 0 -> 3208568882
+  mem ram:801FCDC0: 0 -> 4108976140
+  mem ram:801FCDC4: 0 -> 1572549612
+  mem ram:801FCDC8: 0 -> 483458751
+  mem ram:801FCDCC: 0 -> 3120623040
+  mem ram:801FCDD0: 0 -> 3490709515
+  mem ram:801FCDD4: 0 -> 33419550
+  mem ram:801FCDD8: 0 -> 16777471
+  mem ram:801FCDE0: 0 -> 1803
+  mem ram:801FCE00: 0 -> 990052379
+  mem ram:801FCE04: 0 -> 3962911683
+  mem ram:801FCE08: 0 -> 3511729700
+  mem ram:801FCE0C: 0 -> 636343343
+  mem ram:801FCE10: 0 -> 1356857356
+  mem ram:801FCE14: 0 -> 4278533280
+  mem ram:801FCE18: 0 -> 4011973923
+  mem ram:801FCE1C: 0 -> 3208568882
+  mem ram:801FCE20: 0 -> 4108976140
+  mem ram:801FCE24: 0 -> 1572549612
+  mem ram:801FCE28: 0 -> 483458751
+  mem ram:801FCE2C: 0 -> 3120623040
+  mem ram:801FCE30: 0 -> 3490709515
+  mem ram:801FCE34: 0 -> 33419550
+  mem ram:801FCE38: 0 -> 16777471
+  mem ram:801FCE40: 0 -> 1803
+  mem ram:801FCE60: 0 -> 990052379
+  mem ram:801FCE64: 0 -> 3962911683
+  mem ram:801FCE68: 0 -> 3511729700
+  mem ram:801FCE6C: 0 -> 636343343
+  mem ram:801FCE70: 0 -> 1356857356
+  mem ram:801FCE74: 0 -> 4278533280
+  mem ram:801FCE78: 0 -> 4011973923
+  mem ram:801FCE7C: 0 -> 3208568882
+  mem ram:801FCE80: 0 -> 4108976140
+  mem ram:801FCE84: 0 -> 1572549612
+  mem ram:801FCE88: 0 -> 483458751
+  mem ram:801FCE8C: 0 -> 3120623040
+  mem ram:801FCE90: 0 -> 3490709515
+  mem ram:801FCE94: 0 -> 33419550
+  mem ram:801FCE98: 0 -> 16777471
+  mem ram:801FCEA0: 0 -> 1803
+  mem ram:801FCEC0: 0 -> 990052379
+  mem ram:801FCEC4: 0 -> 3962911683
+  mem ram:801FCEC8: 0 -> 3511729700
+  mem ram:801FCECC: 0 -> 636343343
+  mem ram:801FCED0: 0 -> 1356857356
+  mem ram:801FCED4: 0 -> 4278533280
+  mem ram:801FCED8: 0 -> 4011973923
+  mem ram:801FCEDC: 0 -> 3208568882
+  mem ram:801FCEE0: 0 -> 4108976140
+  mem ram:801FCEE4: 0 -> 1572549612
+  mem ram:801FCEE8: 0 -> 483458751
+  mem ram:801FCEEC: 0 -> 3120623040
+  mem ram:801FCEF0: 0 -> 3490709515
+  mem ram:801FCEF4: 0 -> 33419550
+  mem ram:801FCEF8: 0 -> 16777471
+  mem ram:801FCF00: 0 -> 1803
+  mem ram:801FCF20: 0 -> 990052379
+  mem ram:801FCF24: 0 -> 3962911683
+  mem ram:801FCF28: 0 -> 3511729700
+  mem ram:801FCF2C: 0 -> 636343343
+  mem ram:801FCF30: 0 -> 1356857356
+  mem ram:801FCF34: 0 -> 4278533280
+  mem ram:801FCF38: 0 -> 4011973923
+  mem ram:801FCF3C: 0 -> 3208568882
+  mem ram:801FCF40: 0 -> 4108976140
+  mem ram:801FCF44: 0 -> 1572549612
+  mem ram:801FCF48: 0 -> 483458751
+  mem ram:801FCF4C: 0 -> 3120623040
+  mem ram:801FCF50: 0 -> 3490709515
+  mem ram:801FCF54: 0 -> 33419550
+  mem ram:801FCF58: 0 -> 16777471
+  mem ram:801FCF60: 0 -> 1803
+  mem ram:801FCF80: 0 -> 990052379
+  mem ram:801FCF84: 0 -> 3962911683
+  mem ram:801FCF88: 0 -> 3511729700
+  mem ram:801FCF8C: 0 -> 636343343
+  mem ram:801FCF90: 0 -> 1356857356
+  mem ram:801FCF94: 0 -> 4278533280
+  mem ram:801FCF98: 0 -> 4011973923
+  mem ram:801FCF9C: 0 -> 3208568882
+  mem ram:801FCFA0: 0 -> 4108976140
+  mem ram:801FCFA4: 0 -> 1572549612
+  mem ram:801FCFA8: 0 -> 483458751
+  mem ram:801FCFAC: 0 -> 3120623040
+  mem ram:801FCFB0: 0 -> 3490709515
+  mem ram:801FCFB4: 0 -> 33419550
+  mem ram:801FCFB8: 0 -> 16777471
+  mem ram:801FCFC0: 0 -> 1803
+llamada 3 paso=0
+  arg a0:u32=ram:8009263C
+  arg a1:u32=ram:8018B890
+  arg a2:u32=x86:00000200
+  arg a3:u32=x86:000464E0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=2148083260 (0x8009263C)
+  mem g_SoundVagSizes (ram:8009263C): 0 -> 62128128
+  mem g_SoundVagSizes+0x4 (ram:80092640): 0 -> 60293972
+  mem g_SoundVagSizes+0x8 (ram:80092644): 0 -> 36700786
+  mem g_SoundVagSizes+0xC (ram:80092648): 0 -> 30933534
+  mem g_SoundVagSizes+0x10 (ram:8009264C): 0 -> 786864
+  mem g_SoundVagSizes+0x14 (ram:80092650): 0 -> 166595324
+  mem g_SoundVagSizes+0x18 (ram:80092654): 0 -> 34212722
+  mem g_SoundVagSizes+0x1C (ram:80092658): 0 -> 786922
+  mem g_SoundVagSizes+0x20 (ram:8009265C): 0 -> 57540930
+  mem g_SoundVagSizes+0x24 (ram:80092660): 0 -> 64226018
+  mem g_SoundVagSizes+0x28 (ram:80092664): 0 -> 786554
+  mem g_SoundVagSizes+0x2C (ram:80092668): 0 -> 786444
+  mem g_SoundVagSizes+0x30 (ram:8009266C): 0 -> 28442884
+  mem g_SoundVagSizes+0x34 (ram:80092670): 0 -> 48235284
+  mem g_SoundVagSizes+0x38 (ram:80092674): 0 -> 18219426
+  mem g_SoundVagSizes+0x3C (ram:80092678): 0 -> 70124136
+  mem g_SoundVagSizes+0x40 (ram:8009267C): 0 -> 12321450
+  mem g_SoundVagSizes+0x44 (ram:80092680): 0 -> 22282412
+  mem g_SoundVagSizes+0x48 (ram:80092684): 0 -> 787064
+  mem g_SoundVagSizes+0x4C (ram:80092688): 0 -> 77594980
+  mem g_SoundVagSizes+0x50 (ram:8009268C): 0 -> 38799214
+  mem g_SoundVagSizes+0x54 (ram:80092690): 0 -> 786986
+  mem g_SoundVagSizes+0x58 (ram:80092694): 0 -> 786444
+  mem g_SoundVagSizes+0x5C (ram:80092698): 0 -> 786444
+  mem g_SoundVagSizes+0x60 (ram:8009269C): 0 -> 786444
+  mem g_SoundVagSizes+0x64 (ram:800926A0): 0 -> 22544396
+  mem g_SoundVagSizes+0x68 (ram:800926A4): 0 -> 787056
+  mem g_SoundVagSizes+0x6C (ram:800926A8): 0 -> 786444
+  mem g_SoundVagSizes+0x70 (ram:800926AC): 0 -> 786444
+  mem g_SoundVagSizes+0x74 (ram:800926B0): 0 -> 786444
+  mem g_SoundVagSizes+0x78 (ram:800926B4): 0 -> 786444
+  mem g_SoundVagSizes+0x7C (ram:800926B8): 0 -> 786444
+  mem g_SoundVagSizes+0x80 (ram:800926BC): 0 -> 786444
+  mem g_SoundVagSizes+0x84 (ram:800926C0): 0 -> 786444
+  mem g_SoundVagSizes+0x88 (ram:800926C4): 0 -> 786444
+  mem g_SoundVagSizes+0x8C (ram:800926C8): 0 -> 786444
+  mem g_SoundVagSizes+0x90 (ram:800926CC): 0 -> 786444
+  mem g_SoundVagSizes+0x94 (ram:800926D0): 0 -> 786444
+  mem g_SoundVagSizes+0x98 (ram:800926D4): 0 -> 786444
+  mem g_SoundVagSizes+0x9C (ram:800926D8): 0 -> 786444
+  mem g_SoundVagSizes+0xA0 (ram:800926DC): 0 -> 12

@@ -1,0 +1,29 @@
+
+running 1 test
+test partida_dos_jugadores ... FAILED
+
+failures:
+
+---- partida_dos_jugadores stdout ----
+
+thread 'partida_dos_jugadores' (22508) panicked at tools\oraculo\tests\t9_level2p.rs:535:21:
+assertion `left == right` failed: dig_12_2 paso 166 jugador 0: pos.x
+  left: Some(-143043421)
+ right: Some(-143223645)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    partida_dos_jugadores
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 11 filtered out; finished in 0.13s
+
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\game)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\net)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9\crates\app)
+    Finished `release` profile [optimized] target(s) in 33.97s
+     Running tests\t9_level2p.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t9\target_w\release\build\oraculo/eae88a0f2b205b50\out\t9_level2p-eae88a0f2b205b50.exe)
+error: test failed, to rerun pass `-p oraculo --test t9_level2p`

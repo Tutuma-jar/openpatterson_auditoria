@@ -1,0 +1,69 @@
+    Finished `release` profile [optimized] target(s) in 0.45s
+     Running tests\t5_m03.rs (target\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 29 tests
+test abs ... Abs: 1436 llamadas comparadas (0 sin el azar del tono); saltadas {}
+ok
+test ai_set_scene_point ... Ai_SetScenePoint: 59 llamadas comparadas (0 sin el azar del tono); saltadas {}
+ok
+test angle_wrap ... Angle_Wrap: 1381 llamadas comparadas (0 sin el azar del tono); saltadas {}
+ok
+test attachment_fall ... Attachment_Fall: 197 llamadas comparadas (0 sin el azar del tono); saltadas {}
+ok
+test attachment_launch ... Attachment_Launch: 15 llamadas comparadas (0 sin el azar del tono); saltadas {}
+ok
+test attachment_place ... Attachment_Place: 1440 llamadas comparadas (0 sin el azar del tono); saltadas {"desde Player_Draw (LEVEL2P)": 120}
+ok
+test bullet_pull_back ... Bullet_PullBack: 468 llamadas comparadas (0 sin el azar del tono); saltadas {}
+ok
+test dog_on_damage ... Dog_OnDamage: 103 llamadas comparadas (0 sin el azar del tono); saltadas {}
+Dog_OnDamage: 0 campos de voz sin dato en mem; 0 sonidos sin voz libre en el nativo; 0 cascos con la velocidad en planta del nativo
+ok
+test dust_puff_add ... DustPuff_Add: 6 llamadas comparadas (0 sin el azar del tono); saltadas {"primera nube ocupada": 2}
+ok
+test dust_puffs_update ... DustPuffs_Update: 397 llamadas comparadas (0 sin el azar del tono); saltadas {}
+ok
+test enemy_alert_others ... Enemy_AlertOthers: 974 llamadas comparadas (0 sin el azar del tono); saltadas {"sin la lista ni la cola (vectores sin --vectores-pasos)": 1020}
+ok
+test enemy_alert_step ... Enemy_AlertStep: 420 llamadas comparadas (0 sin el azar del tono); saltadas {"el ojo de la pose dibujada (divergencia declarada «La simulación coloca con la pose sin mezclar»)": 9, "sin la cola (vectores sin --vectores-pasos)": 19}
+ok
+test enemy_fire ... Enemy_Fire: 35346 llamadas comparadas (167 sin el azar del tono); saltadas {"tiro del nativo con algún campo sin cambiar en mem (hueco reciclado con el mismo valor)": 4}
+Enemy_Fire: 353 campos de voz sin dato en mem; 1 sonidos sin voz libre en el nativo
+ok
+test enemy_on_damage ... Enemy_OnDamage: 561 llamadas comparadas (4 sin el azar del tono); saltadas {}
+Enemy_OnDamage: 7 campos de voz sin dato en mem; 0 sonidos sin voz libre en el nativo; 2 cascos con la velocidad en planta del nativo
+ok
+test enemy_place_attachment ... Enemy_PlaceAttachment: 1440 llamadas comparadas (0 sin el azar del tono); saltadas {}
+ok
+test enemy_set_attachments ... Enemy_SetAttachments: 25554 llamadas comparadas (0 sin el azar del tono); saltadas {}
+ok
+test enemy_set_range_vars ... Enemy_SetRangeVars: 0 con el jugador agachado
+Enemy_SetRangeVars: 1440 llamadas comparadas (0 sin el azar del tono); saltadas {}
+ok
+test enemy_update_attachments ... Enemy_UpdateAttachments: 35346 llamadas comparadas (7 sin el azar del tono); saltadas {"acaba de enderezar una suelta (dropKind de su entidad)": 4}
+ok
+test escala_de_los_personajes ... escala_de_los_personajes: 2733 modelos mirados
+ok
+test health_pickup_init ... HealthPickup_Init: 23 llamadas comparadas (0 sin el azar del tono); saltadas {}
+ok
+test inl_enemy_weapon ... inl_EnemyWeapon: 19 llamadas comparadas (0 sin el azar del tono); saltadas {}
+ok
+test inl_jitter ... inl_Jitter: 503 llamadas comparadas (0 sin el azar del tono); saltadas {}
+ok
+test inl_rand_signed ... inl_RandSigned: 3 llamadas comparadas (0 sin el azar del tono); saltadas {}
+ok
+test matrix_to_angles ... Matrix_ToAngles: 13 llamadas comparadas (0 sin el azar del tono); saltadas {}
+ok
+test obj_dist_xz ... Obj_DistXZ: 253 llamadas comparadas (0 sin el azar del tono); saltadas {}
+ok
+test obj_probe_move ... Obj_ProbeMove: 152 llamadas comparadas (0 sin el azar del tono); saltadas {}
+ok
+test obj_quadrant_of ... Obj_QuadrantOf: 59 llamadas comparadas (0 sin el azar del tono); saltadas {}
+ok
+test pickup_find_kind ... Pickup_FindKind: 117 llamadas comparadas (0 sin el azar del tono); saltadas {"sin salidas": 10}
+ok
+test vec_approx_len ... Vec_ApproxLen: 1407 llamadas comparadas (0 sin el azar del tono); saltadas {}
+ok
+
+test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 387.75s
+

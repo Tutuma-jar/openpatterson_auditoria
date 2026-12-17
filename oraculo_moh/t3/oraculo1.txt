@@ -1,0 +1,200 @@
+grabaciones/oraculo\level2p_12_1.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.obj.health: nativo 2097152 port 8388608
+  antes:   jugador.obj.rot.y: desde el paso 31 (1768 pasos): paso 31 jugador.obj.rot.y: nativo 40304640 port 48234496
+grabaciones/oraculo\nivel_1_1.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.ctl.ammo[2]: nativo 0 port -1
+  antes: primera diferencia: paso 1 rand.semilla: nativo 1687282666 port 3692236519
+  antes:   jugador.obj.rot.y: desde el paso 39 (1761 pasos): paso 39 jugador.obj.rot.y: nativo 71565312 port 73465856
+  ahora: primera diferencia: paso 1 jugador.ctl.ammo[2]: nativo 0 port -1
+  ahora:   jugador.ctl.ammo[2]: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.ammo[2]: nativo 0 port -1
+  ahora:   jugador.ctl.ammo[3]: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.ammo[3]: nativo 0 port -1
+  ahora:   jugador.ctl.crossRangeX: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeY: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeY: nativo 30 port 86
+  ahora:   jugador.ctl.knockFrames: desde el paso 254 (32 pasos): paso 254 jugador.ctl.knockFrames: nativo 8 port 0
+  ahora:   jugador.ctl.lastHitBy: desde el paso 254 (973 pasos): paso 254 jugador.ctl.lastHitBy: nativo 5108 port -1
+grabaciones/oraculo\nivel_1_2.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.ctl.ammo[3]: nativo 0 port -1
+  antes: primera diferencia: paso 1 rand.semilla: nativo 699525189 port 4252610049
+  antes:   jugador.obj.rot.y: desde el paso 24 (1776 pasos): paso 24 jugador.obj.rot.y: nativo 16449536 port 22806528
+  ahora: primera diferencia: paso 1 jugador.ctl.ammo[3]: nativo 0 port -1
+  ahora:   jugador.ctl.ammo[3]: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.ammo[3]: nativo 0 port -1
+  ahora:   jugador.ctl.crossRangeX: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeY: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeY: nativo 30 port 86
+  ahora:   jugador.ctl.knockFrames: desde el paso 289 (208 pasos): paso 289 jugador.ctl.knockFrames: nativo 0 port 8
+  ahora:   jugador.ctl.lastHitBy: desde el paso 289 (74 pasos): paso 289 jugador.ctl.lastHitBy: nativo -1 port 5108
+  ahora:   jugador.ctl.yaw: desde el paso 37 (1763 pasos): paso 37 jugador.ctl.yaw: nativo 70221824 port 70909952
+grabaciones/oraculo\nivel_1_3.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  antes: primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+  antes:   jugador.obj.rot.y: desde el paso 24 (1776 pasos): paso 24 jugador.obj.rot.y: nativo 58589184 port 56360960
+  ahora: primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeX: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeY: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeY: nativo 30 port 86
+  ahora:   jugador.ctl.knockFrames: desde el paso 305 (491 pasos): paso 305 jugador.ctl.knockFrames: nativo 8 port 0
+  ahora:   jugador.ctl.lastHitBy: desde el paso 305 (994 pasos): paso 305 jugador.ctl.lastHitBy: nativo 5125 port -1
+  ahora:   jugador.ctl.yaw: desde el paso 1581 (219 pasos): paso 1581 jugador.ctl.yaw: nativo 134217728 port 38404096
+grabaciones/oraculo\nivel_2_1.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.ctl.ammo[2]: nativo 0 port -1
+  antes: primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+  ahora: primera diferencia: paso 1 jugador.ctl.ammo[2]: nativo 0 port -1
+  ahora:   jugador.ctl.ammo[2]: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.ammo[2]: nativo 0 port -1
+  ahora:   jugador.ctl.ammo[3]: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.ammo[3]: nativo 0 port -1
+  ahora:   jugador.ctl.crossRangeX: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeY: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeY: nativo 30 port 86
+grabaciones/oraculo\nivel_2_2.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.ctl.ammo[3]: nativo 0 port -1
+  antes: primera diferencia: paso 1 rand.semilla: nativo 3818017060 port 3692236519
+  ahora: primera diferencia: paso 1 jugador.ctl.ammo[3]: nativo 0 port -1
+  ahora:   jugador.ctl.ammo[3]: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.ammo[3]: nativo 0 port -1
+  ahora:   jugador.ctl.crossRangeX: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeY: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeY: nativo 30 port 86
+grabaciones/oraculo\nivel_2_3.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  antes: primera diferencia: paso 1 rand.semilla: nativo 3895810960 port 4252610049
+  antes:   jugador.obj.rot.y: desde el paso 14 (1786 pasos): paso 14 jugador.obj.rot.y: nativo 98566144 port 100925440
+  ahora: primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeX: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeY: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeY: nativo 30 port 86
+  ahora:   jugador.ctl.knockFrames: desde el paso 1125 (42 pasos): paso 1125 jugador.ctl.knockFrames: nativo 0 port 8
+  ahora:   jugador.ctl.lastHitBy: desde el paso 1125 (675 pasos): paso 1125 jugador.ctl.lastHitBy: nativo -1 port 5108
+grabaciones/oraculo\nivel_2_4.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  antes: primera diferencia: paso 1 rand.semilla: nativo 3216810172 port 104486194
+  antes:   jugador.obj.rot.y: desde el paso 14 (1786 pasos): paso 14 jugador.obj.rot.y: nativo 62455808 port 65208320
+  ahora: primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeX: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeY: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeY: nativo 30 port 86
+  ahora:   jugador.ctl.knockFrames: desde el paso 222 (189 pasos): paso 222 jugador.ctl.knockFrames: nativo 0 port 8
+  ahora:   jugador.ctl.lastHitBy: desde el paso 222 (69 pasos): paso 222 jugador.ctl.lastHitBy: nativo -1 port 5108
+  ahora:   jugador.ctl.yaw: desde el paso 231 (1565 pasos): paso 231 jugador.ctl.yaw: nativo 68288512 port 68354048
+grabaciones/oraculo\nivel_3_1.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.ctl.ammo[3]: nativo 0 port -1
+  antes: primera diferencia: paso 1 rand.semilla: nativo 1608365197 port 4252610049
+  antes:   jugador.obj.rot.y: desde el paso 492 (472 pasos): paso 492 jugador.obj.rot.y: nativo -1507328 port 266928128
+  ahora: primera diferencia: paso 1 jugador.ctl.ammo[3]: nativo 0 port -1
+  ahora:   jugador.ctl.ammo[3]: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.ammo[3]: nativo 0 port -1
+  ahora:   jugador.ctl.crossRangeX: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeY: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeY: nativo 30 port 86
+  ahora:   jugador.ctl.yaw: desde el paso 492 (472 pasos): paso 492 jugador.ctl.yaw: nativo -1507328 port 266928128
+grabaciones/oraculo\nivel_3_2.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  antes: primera diferencia: paso 1 rand.semilla: nativo 785130577 port 4252610049
+  antes:   jugador.obj.rot.y: desde el paso 14 (1786 pasos): paso 14 jugador.obj.rot.y: nativo 166068224 port 164167680
+  ahora: primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeX: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeY: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeY: nativo 30 port 86
+  ahora:   jugador.ctl.knockFrames: desde el paso 836 (16 pasos): paso 836 jugador.ctl.knockFrames: nativo 0 port 8
+  ahora:   jugador.ctl.lastHitBy: desde el paso 836 (889 pasos): paso 836 jugador.ctl.lastHitBy: nativo -1 port 5108
+grabaciones/oraculo\nivel_3_3.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  antes: primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+  antes:   jugador.obj.rot.y: desde el paso 14 (1786 pasos): paso 14 jugador.obj.rot.y: nativo 96796672 port 105578496
+  ahora: primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeX: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeY: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeY: nativo 30 port 86
+grabaciones/oraculo\nivel_3_4.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  antes: primera diferencia: paso 1 jugador.obj.rot.y: nativo -131072 port 268304384
+  antes:   jugador.obj.rot.y: desde el paso 1 (1798 pasos): paso 1 jugador.obj.rot.y: nativo -131072 port 268304384
+  ahora: primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeX: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeY: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeY: nativo 30 port 86
+  ahora:   jugador.ctl.yaw: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.yaw: nativo -131072 port 268304384
+grabaciones/oraculo\nivel_4_1.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  antes: primera diferencia: paso 1 rand.semilla: nativo 3909086526 port 4252610049
+  antes:   jugador.obj.rot.y: desde el paso 39 (1758 pasos): paso 39 jugador.obj.rot.y: nativo 65929216 port 68288512
+  ahora: primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.ammo[0]: desde el paso 1276 (83 pasos): paso 1276 jugador.ctl.ammo[0]: nativo 0 port 8
+  ahora:   jugador.ctl.clip[0]: desde el paso 1277 (510 pasos): paso 1277 jugador.ctl.clip[0]: nativo 0 port 8
+  ahora:   jugador.ctl.crossRangeX: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeY: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeY: nativo 30 port 86
+  ahora:   jugador.ctl.knockFrames: desde el paso 404 (339 pasos): paso 404 jugador.ctl.knockFrames: nativo 8 port 0
+  ahora:   jugador.ctl.lastHitBy: desde el paso 404 (256 pasos): paso 404 jugador.ctl.lastHitBy: nativo 5108 port -1
+  ahora:   jugador.ctl.yaw: desde el paso 74 (1726 pasos): paso 74 jugador.ctl.yaw: nativo 76152832 port 77201408
+grabaciones/oraculo\nivel_4_2.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  antes: primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+  antes:   jugador.obj.rot.y: desde el paso 24 (1776 pasos): paso 24 jugador.obj.rot.y: nativo 228589568 port 235077632
+  ahora: primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.ammo[0]: desde el paso 421 (30 pasos): paso 421 jugador.ctl.ammo[0]: nativo 6 port 0
+  ahora:   jugador.ctl.clip[0]: desde el paso 422 (252 pasos): paso 422 jugador.ctl.clip[0]: nativo 6 port 0
+  ahora:   jugador.ctl.crossRangeX: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeY: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeY: nativo 30 port 86
+  ahora:   jugador.ctl.yaw: desde el paso 282 (614 pasos): paso 282 jugador.ctl.yaw: nativo 269156352 port 720896
+grabaciones/oraculo\nivel_4_3.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  antes: primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+  antes:   jugador.obj.rot.y: desde el paso 24 (1774 pasos): paso 24 jugador.obj.rot.y: nativo 266797056 port 268107776
+  ahora: primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.ammo[0]: desde el paso 1519 (1 pasos): paso 1519 jugador.ctl.ammo[0]: nativo 2 port 0
+  ahora:   jugador.ctl.clip[0]: desde el paso 1520 (60 pasos): paso 1520 jugador.ctl.clip[0]: nativo 2 port 0
+  ahora:   jugador.ctl.crossRangeX: desde el paso 1 (1797 pasos): paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeY: desde el paso 1 (1797 pasos): paso 1 jugador.ctl.crossRangeY: nativo 30 port 86
+  ahora:   jugador.ctl.knockFrames: desde el paso 284 (431 pasos): paso 284 jugador.ctl.knockFrames: nativo 8 port 0
+  ahora:   jugador.ctl.lastHitBy: desde el paso 284 (290 pasos): paso 284 jugador.ctl.lastHitBy: nativo 5108 port -1
+  ahora:   jugador.ctl.yaw: desde el paso 262 (1537 pasos): paso 262 jugador.ctl.yaw: nativo 204931072 port 205127680
+grabaciones/oraculo\nivel_5_1.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.ctl.ammo[3]: nativo 0 port -1
+  antes: primera diferencia: paso 1 rand.semilla: nativo 58176131 port 3692236519
+  antes:   jugador.obj.rot.y: desde el paso 3 (1797 pasos): paso 3 jugador.obj.rot.y: nativo 45613056 port 46399488
+  ahora: primera diferencia: paso 1 jugador.ctl.ammo[3]: nativo 0 port -1
+  ahora:   jugador.ctl.ammo[0]: desde el paso 1063 (169 pasos): paso 1063 jugador.ctl.ammo[0]: nativo 15 port 0
+  ahora:   jugador.ctl.ammo[3]: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.ammo[3]: nativo 0 port -1
+  ahora:   jugador.ctl.clip[0]: desde el paso 1064 (168 pasos): paso 1064 jugador.ctl.clip[0]: nativo 7 port 0
+  ahora:   jugador.ctl.crossRangeX: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeY: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeY: nativo 30 port 86
+  ahora:   jugador.ctl.knockFrames: desde el paso 368 (470 pasos): paso 368 jugador.ctl.knockFrames: nativo 0 port 8
+  ahora:   jugador.ctl.lastHitBy: desde el paso 368 (530 pasos): paso 368 jugador.ctl.lastHitBy: nativo -1 port 5108
+  ahora:   jugador.ctl.yaw: desde el paso 3 (1796 pasos): paso 3 jugador.ctl.yaw: nativo 45613056 port 46399488
+grabaciones/oraculo\nivel_5_3.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.ctl.ammo[3]: nativo 0 port -1
+  antes: primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+  antes:   jugador.obj.rot.y: desde el paso 14 (1784 pasos): paso 14 jugador.obj.rot.y: nativo 63373312 port 67043328
+  ahora: primera diferencia: paso 1 jugador.ctl.ammo[3]: nativo 0 port -1
+  ahora:   jugador.ctl.ammo[0]: desde el paso 324 (3 pasos): paso 324 jugador.ctl.ammo[0]: nativo 7 port 0
+  ahora:   jugador.ctl.ammo[2]: desde el paso 1576 (223 pasos): paso 1576 jugador.ctl.ammo[2]: nativo -1 port 5
+  ahora:   jugador.ctl.ammo[3]: desde el paso 1 (1797 pasos): paso 1 jugador.ctl.ammo[3]: nativo 0 port -1
+  ahora:   jugador.ctl.clip[0]: desde el paso 325 (273 pasos): paso 325 jugador.ctl.clip[0]: nativo 7 port 0
+  ahora:   jugador.ctl.crossRangeX: desde el paso 1 (1797 pasos): paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeY: desde el paso 1 (1797 pasos): paso 1 jugador.ctl.crossRangeY: nativo 30 port 86
+  ahora:   jugador.ctl.knockFrames: desde el paso 80 (706 pasos): paso 80 jugador.ctl.knockFrames: nativo 8 port 0
+  ahora:   jugador.ctl.lastHitBy: desde el paso 80 (1373 pasos): paso 80 jugador.ctl.lastHitBy: nativo 5108 port -1
+  ahora:   jugador.ctl.yaw: desde el paso 146 (1653 pasos): paso 146 jugador.ctl.yaw: nativo 64946176 port 66912256
+grabaciones/oraculo\nivel_5_4.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.ctl.ammo[3]: nativo 0 port -1
+  antes: primera diferencia: paso 1 jugador.obj.rot.y: nativo -131072 port 268304384
+  antes:   jugador.obj.rot.y: desde el paso 1 (1785 pasos): paso 1 jugador.obj.rot.y: nativo -131072 port 268304384
+  ahora: primera diferencia: paso 1 jugador.ctl.ammo[3]: nativo 0 port -1
+  ahora:   jugador.ctl.ammo[3]: desde el paso 1 (1797 pasos): paso 1 jugador.ctl.ammo[3]: nativo 0 port -1
+  ahora:   jugador.ctl.crossRangeX: desde el paso 1 (1797 pasos): paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeY: desde el paso 1 (1797 pasos): paso 1 jugador.ctl.crossRangeY: nativo 30 port 86
+  ahora:   jugador.ctl.knockFrames: desde el paso 108 (798 pasos): paso 108 jugador.ctl.knockFrames: nativo 8 port 0
+  ahora:   jugador.ctl.lastHitBy: desde el paso 108 (350 pasos): paso 108 jugador.ctl.lastHitBy: nativo 5108 port -1
+  ahora:   jugador.ctl.yaw: desde el paso 1 (1532 pasos): paso 1 jugador.ctl.yaw: nativo -131072 port 268304384
+grabaciones/oraculo\nivel_7_1.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  antes: primera diferencia: paso 1 jugador.obj.rot.y: nativo -131072 port 268304384
+  antes:   jugador.obj.rot.y: desde el paso 1 (1798 pasos): paso 1 jugador.obj.rot.y: nativo -131072 port 268304384
+  ahora: primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.ammo[0]: desde el paso 521 (908 pasos): paso 521 jugador.ctl.ammo[0]: nativo 16 port 8
+  ahora:   jugador.ctl.clip[0]: desde el paso 762 (998 pasos): paso 762 jugador.ctl.clip[0]: nativo 8 port 7
+  ahora:   jugador.ctl.crossRangeX: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeY: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeY: nativo 30 port 86
+  ahora:   jugador.ctl.knockFrames: desde el paso 328 (434 pasos): paso 328 jugador.ctl.knockFrames: nativo 8 port 0
+  ahora:   jugador.ctl.lastHitBy: desde el paso 328 (518 pasos): paso 328 jugador.ctl.lastHitBy: nativo 5108 port -1
+  ahora:   jugador.ctl.yaw: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.yaw: nativo -131072 port 268304384
+grabaciones/oraculo\nivel_7_2.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  antes: primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+  antes:   jugador.obj.rot.y: desde el paso 24 (1721 pasos): paso 24 jugador.obj.rot.y: nativo 5439488 port 7864320
+  ahora: primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeX: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeY: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeY: nativo 30 port 86
+  ahora:   jugador.ctl.knockFrames: desde el paso 114 (539 pasos): paso 114 jugador.ctl.knockFrames: nativo 0 port 8
+  ahora:   jugador.ctl.lastHitBy: desde el paso 114 (276 pasos): paso 114 jugador.ctl.lastHitBy: nativo -1 port 5108
+  ahora:   jugador.ctl.yaw: desde el paso 137 (348 pasos): paso 137 jugador.ctl.yaw: nativo -131072 port 268304384
+grabaciones/oraculo\nivel_7_3.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  antes: primera diferencia: paso 1 rand.semilla: nativo 58176131 port 104486194
+  antes:   jugador.obj.rot.y: desde el paso 24 (1776 pasos): paso 24 jugador.obj.rot.y: nativo 225378304 port 227868672
+  ahora: primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeX: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeY: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeY: nativo 30 port 86
+grabaciones/oraculo\nivel_9_2.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  antes: primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+  antes:   jugador.obj.rot.y: desde el paso 16 (1783 pasos): paso 16 jugador.obj.rot.y: nativo 271187968 port 2752512
+  ahora: primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeX: desde el paso 1 (1797 pasos): paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeY: desde el paso 1 (1797 pasos): paso 1 jugador.ctl.crossRangeY: nativo 30 port 86
+  ahora:   jugador.ctl.knockFrames: desde el paso 51 (1040 pasos): paso 51 jugador.ctl.knockFrames: nativo 8 port 0
+  ahora:   jugador.ctl.lastHitBy: desde el paso 51 (998 pasos): paso 51 jugador.ctl.lastHitBy: nativo 5108 port -1
+  ahora:   jugador.ctl.yaw: desde el paso 16 (1519 pasos): paso 16 jugador.ctl.yaw: nativo 271187968 port 2752512
+grabaciones/oraculo\nivel_9_4.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  antes: primera diferencia: paso 1 rand.semilla: nativo 1963836353 port 281540652
+  antes:   jugador.obj.rot.y: desde el paso 24 (1776 pasos): paso 24 jugador.obj.rot.y: nativo 60030976 port 64094208
+  ahora: primera diferencia: paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeX: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeX: nativo 64 port 208
+  ahora:   jugador.ctl.crossRangeY: desde el paso 1 (1798 pasos): paso 1 jugador.ctl.crossRangeY: nativo 30 port 86
+  ahora:   jugador.ctl.yaw: desde el paso 25 (1775 pasos): paso 25 jugador.ctl.yaw: nativo 68026368 port 65077248
+grabaciones/oraculo\shell_1_1.nativo: como estaba; primera diferencia: fotograma 4 campo cursor: nativo #E3976723, port #B547831D
+24 grabaciones frente al nativo: 0 iguales, 23 cambian respecto a su .estado

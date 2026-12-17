@@ -1,0 +1,29 @@
+
+running 1 test
+test debris_actualizar ... FAILED
+
+failures:
+
+---- debris_actualizar stdout ----
+
+thread 'debris_actualizar' (27032) panicked at tools\oraculo\tests\t7_m06.rs:941:17:
+assertion `left == right` failed: apuntar_1_1 paso 403: grupo 800EB190, después, trozo 0, palabra 2: Trozo { pos: [-707461120, 23134208, 1070071808], vel: [-720896, 1376256, 0], ang: [3217, 2447, 2420], vida: 29, espera: 0, muerto: false, gris: 92, tri: true, ancho: 8, alto: 11 }
+  left: 23134208
+ right: 23003136
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    debris_actualizar
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 23 filtered out; finished in 0.18s
+
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\crates\game)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\crates\render)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7_antes\crates\app)
+    Finished `release` profile [optimized] target(s) in 23.17s
+     Running tests\t7_m06.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t7w\release\build\oraculo/030c67ae62df3524\out\t7_m06-030c67ae62df3524.exe)
+error: test failed, to rerun pass `-p oraculo --test t7_m06`

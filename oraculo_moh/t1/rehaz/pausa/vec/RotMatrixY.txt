@@ -1,0 +1,8 @@
+# RotMatrixY SDK 0x80016248 firma: (SDK: a0-a3 -> v0)
+llamada 1 paso=1
+  arg a0:u32=x86:000004E3
+  arg a1:u32=x86:0154EEC8
+  arg a2:u32=0
+  arg a3:u32=0
+  gte rot=-1398,0,3850,0,4096,0,-3850,0,-1398 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=400
+  vuelve=22343368 (0x0154EEC8)

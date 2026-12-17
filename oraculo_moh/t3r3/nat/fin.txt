@@ -1,0 +1,3 @@
+apuntar_stick_1_1: DISTINTO
+lanzar_stick_1_1: DISTINTO
+FIN

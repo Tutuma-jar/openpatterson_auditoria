@@ -1,0 +1,22 @@
+check e7ad0bd 0
+check b522ade 0
+check b06a854 0
+check 64a24c6 0
+e5_sin_cabeceo 101 11
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+e6_sin_rev 101 11
+ 1 file changed, 1 deletion(-)
+e6_el_primero 101 11
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+e6_sin_agachado 101 2
+e7_rapidez 101 6
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+e7_vel_y 101 5
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+traza e7ad0bd piloto_1_3: grabaciones/piloto_1_3.opgrab: igual (5400 pasos)
+traza e7ad0bd piloto_4_1: grabaciones/piloto_4_1.opgrab: igual (5400 pasos)
+traza e7ad0bd piloto_7_1: grabaciones/piloto_7_1.opgrab: igual (5400 pasos)
+traza b522ade piloto_1_3: grabaciones/piloto_1_3.opgrab: distinta desde el paso 834
+traza b522ade piloto_4_1: grabaciones/piloto_4_1.opgrab: distinta desde el paso 942
+traza b522ade piloto_7_1: grabaciones/piloto_7_1.opgrab: distinta desde el paso 777
+FIN

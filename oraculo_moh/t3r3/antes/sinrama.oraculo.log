@@ -1,0 +1,46 @@
+grabaciones/oraculo\apuntar_1_1.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 1687282666 port 3692236519
+grabaciones/oraculo\apuntar_level2p_12_1.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.obj.health: nativo 2097152 port 8388608
+  antes:   obj(13F6).pos.x: desde el paso 79 (43 pasos): paso 79 obj[0021001C].pos.x: nativo -218882048 port -209966896
+  antes:   obj(13F6).pos.y: desde el paso 79 (43 pasos): paso 79 obj[0021001C].pos.y: nativo -876544 port 669072
+  antes:   obj(13F6).pos.z: desde el paso 79 (43 pasos): paso 79 obj[0021001C].pos.z: nativo -66965504 port -64892512
+  antes:   objetos de tipo 13F6: desde el paso 186 (48 pasos): paso 186 objetos de tipo 13F6: nativo 0 port 1
+  antes:   sin pareja nativo obj[00890026]: desde el paso 746 (9 pasos)
+  ahora:   jugador.ctl.crossY: desde el paso 656 (45 pasos): paso 656 jugador.ctl.crossY: nativo 59 port 56
+  ahora:   obj(13F6).pos.x: desde el paso 79 (41 pasos): paso 79 obj[0021001C].pos.x: nativo -218882048 port -209966896
+  ahora:   obj(13F6).pos.y: desde el paso 79 (41 pasos): paso 79 obj[0021001C].pos.y: nativo -876544 port 669072
+  ahora:   obj(13F6).pos.z: desde el paso 79 (41 pasos): paso 79 obj[0021001C].pos.z: nativo -66965504 port -64892512
+  ahora:   objetos de tipo 13F6: desde el paso 186 (50 pasos): paso 186 objetos de tipo 13F6: nativo 0 port 1
+  ahora:   sin pareja nativo obj[00890026]: desde el paso 744 (11 pasos)
+grabaciones/oraculo\apuntar_stick_1_1.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 rand.semilla: nativo 1687282666 port 3692236519
+  ahora:   jugador.ctl.crossY: desde el paso 656 (45 pasos): paso 656 jugador.ctl.crossY: nativo 107 port 101
+  ahora:   jugador.ctl.pitch: desde el paso 631 (59 pasos): paso 631 jugador.ctl.pitch: nativo 3683520 port 2949120
+grabaciones/oraculo\arma_fija_9_4.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 1963836353 port 281540652
+grabaciones/oraculo\lanzar_stick_1_1.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 rand.semilla: nativo 1687282666 port 3692236519
+  ahora:   jugador.ctl.pitch: desde el paso 151 (249 pasos): paso 151 jugador.ctl.pitch: nativo 1958400 port 0
+grabaciones/oraculo\level2p_12_1.opgrab: CAMBIA frente al nativo; primera diferencia: paso 1 jugador.obj.health: nativo 2097152 port 8388608
+  antes:   jugador.ctl.crossY: desde el paso 282 (28 pasos): paso 282 jugador.ctl.crossY: nativo 71 port 69
+  ahora:   jugador.ctl.crossY: desde el paso 308 (2 pasos): paso 308 jugador.ctl.crossY: nativo 69 port 71
+grabaciones/oraculo\nivel_1_1.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 1687282666 port 3692236519
+grabaciones/oraculo\nivel_1_2.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 699525189 port 4252610049
+grabaciones/oraculo\nivel_1_3.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+grabaciones/oraculo\nivel_2_1.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+grabaciones/oraculo\nivel_2_2.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3818017060 port 3692236519
+grabaciones/oraculo\nivel_2_3.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3895810960 port 4252610049
+grabaciones/oraculo\nivel_2_4.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3216810172 port 104486194
+grabaciones/oraculo\nivel_3_1.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 1608365197 port 4252610049
+grabaciones/oraculo\nivel_3_2.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 785130577 port 4252610049
+grabaciones/oraculo\nivel_3_3.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+grabaciones/oraculo\nivel_3_4.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3267959153 port 1694718090
+grabaciones/oraculo\nivel_4_1.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3909086526 port 4252610049
+grabaciones/oraculo\nivel_4_2.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+grabaciones/oraculo\nivel_4_3.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+grabaciones/oraculo\nivel_5_1.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 58176131 port 3692236519
+grabaciones/oraculo\nivel_5_3.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+grabaciones/oraculo\nivel_5_4.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 1962007293 port 104486194
+grabaciones/oraculo\nivel_7_1.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 1963836353 port 4252610049
+grabaciones/oraculo\nivel_7_2.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+grabaciones/oraculo\nivel_7_3.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 58176131 port 104486194
+grabaciones/oraculo\nivel_9_2.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+grabaciones/oraculo\nivel_9_4.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 1963836353 port 281540652
+grabaciones/oraculo\shell_1_1.nativo: como estaba; primera diferencia: fotograma 4 campo cursor: nativo #E3976723, port #B547831D
+29 grabaciones frente al nativo: 0 iguales, 4 cambian respecto a su .estado

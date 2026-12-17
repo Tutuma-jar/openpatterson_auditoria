@@ -1,0 +1,44 @@
+    Finished `release` profile [optimized] target(s) in 0.39s
+     Running tests\t6_carga.rs (target\release\build\oraculo/f02b3946fd943f93\out\t6_carga-f02b3946fd943f93.exe)
+
+running 17 tests
+test align_up ... ok
+test entity_reloc_class6 ... ok
+test entity_reloc_class3 ... ok
+test load_paths ... ok
+test find_player_start ... ok
+test load_property_sets ... ok
+test entity_reloc_class2 ... ok
+test obj_set_bounds_from_box ... ok
+test entity_reloc_base_ ... ok
+test scene_def_reloc_bones ... ok
+test scene_def_reloc_anims ... ok
+test scene_def_reloc_skin_meshes ... ok
+test scene_def_reloc_skin_vert_groups ... ok
+test scene_init_entities_ ... ok
+test scene_def_reloc_skin_vert_sets ... ok
+test scene_def_reloc_anim_keys ... ok
+test obj_def_relocate ... FAILED
+
+failures:
+
+---- obj_def_relocate stdout ----
+ObjDef_Relocate: 0 llamadas comparadas en 28 grabaciones; saltadas {}
+  1_1 llamada 1 (paso 0): falta el campo corners[0].vx
+  1_1 llamada 2 (paso 0): falta el campo corners[0].vx
+  1_1 llamada 3 (paso 0): falta el campo corners[0].vx
+  1_1 llamada 4 (paso 0): falta el campo corners[0].vx
+  1_1 llamada 5 (paso 0): falta el campo corners[0].vx
+  1_1 llamada 6 (paso 0): falta el campo corners[0].vx
+
+thread 'obj_def_relocate' (3328) panicked at tools\oraculo\tests\t6_carga.rs:158:9:
+ObjDef_Relocate: 1018 llamadas distintas del nativo; la primera: 1_1 llamada 1 (paso 0): falta el campo corners[0].vx
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    obj_def_relocate
+
+test result: FAILED. 16 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.10s
+
+error: test failed, to rerun pass `-p oraculo --test t6_carga`

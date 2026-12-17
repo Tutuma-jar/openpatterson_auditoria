@@ -1,0 +1,12 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R3\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R3\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R3\tools\oraculo)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R3\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R3\crates\render)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T4R3\crates\app)
+T4R3 ojo: 2_2 llamada 11 (paso 15) qry 11 vida 8388608 port Some(0) nativo true f ["vars: port [0, 0, 0, 0, 0, 3000, 1500, 1000, 33, 0, 0, 1, 0, 100, 0, 0, 2, 0, 0, 134217728, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1, -2147287038, -2146731256, 0, 1, 0, 10, 1, 30, 0], nativo [0, 0, 0, 0, 0, 3000, 1500, 1000
+T4R3 ojo: 5_1 llamada 47 (paso 243) qry 16 vida 8388608 port Some(1) nativo false f ["vars: port [-1, 0, 0, 0, 1, 3000, 1500, 1000, 67, 0, 0, 2, 0, 100, 65, 1, 2, 0, 0, -55902208, 1, 0, 0, 0, 0, 0, 67108865, 0, 0, -1, -1, -2147287038, -2146720996, 0, 1, 0, 20, 0, 45, 0], nativo [-1, 0, 0, 0, 1, 3000
+T4R3 ojo: 5_1 llamada 48 (paso 243) qry 16 vida 8388608 port Some(1) nativo false f ["vars: port [-1, 0, 0, 0, 1, 3000, 1500, 1000, 67, 0, 0, 2, 0, 100, 65, 1, 2, 0, 0, -55902208, 1, 0, 0, 0, 0, 0, 67108865, 0, 0, -1, -1, -2147287038, -2146720996, 0, 1, 0, 20, 0, 45, 0], nativo [-1, 0, 0, 0, 1, 3000
+T4R3 ojo: 5_1 llamada 52 (paso 245) qry 16 vida 8388608 port Some(1) nativo false f ["vars: port [-1, 0, 0, 0, 1, 3000, 1500, 1000, 67, 0, 0, 2, 0, 100, 65, 1, 2, 0, 0, -89456640, 1, 0, 0, 0, 0, 0, 67108865, 0, 0, -1, -1, -2147287038, -2146720996, 0, 1, 0, 20, 0, 45, 0], nativo [-1, 0, 0, 0, 1, 3000
+T4R3 ojo: 5_3 llamada 43 (paso 37) qry 16 vida 8388608 port Some(0) nativo true f ["vars: port [32, 32766, 0, 7864320, 1, 3000, 1500, 1000, 33, 0, 0, 3, 0, 100, 82, 2, 2, 0, 0, 0, 0, 182, 0, 0, 0, 0, 0, 0, 0, -1, -1, -2147287038, -2146710736, 0, 1, 0, 1000, 0, 30, 0], nativo [32, 32766, 0, 7864320, 
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 73 filtered out; finished in 23.16s

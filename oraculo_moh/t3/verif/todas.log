@@ -1,0 +1,48 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\crates\sim)
+memory allocation of 2097152 bytes failed
+stack backtrace:
+   0:     0x7ffc0b22aa89 - <unknown>
+   1:     0x7ffc0b25435e - <unknown>
+   2:     0x7ffc0b23af34 - <unknown>
+   3:     0x7ffc0b21b9c2 - <unknown>
+   4:     0x7ffc0b1fef7c - <unknown>
+   5:     0x7ffc0b1fb50f - <unknown>
+   6:     0x7ffc0b21ba6b - <unknown>
+   7:     0x7ffc0b1ffd18 - <unknown>
+   8:     0x7ffc0f5705f8 - <unknown>
+   9:     0x7ffc0f570615 - <unknown>
+  10:     0x7ffc0cce6274 - <unknown>
+  11:     0x7ffc0c16a3ea - <unknown>
+  12:     0x7ffc0c166fe6 - <unknown>
+  13:     0x7ffc0c164bd8 - <unknown>
+  14:     0x7ffc0c151c02 - <unknown>
+  15:     0x7ffc0c179dac - <unknown>
+  16:     0x7ffc0c1426c4 - <unknown>
+  17:     0x7ffc0c0f00b4 - <unknown>
+  18:     0x7ffc0c325d93 - <unknown>
+  19:     0x7ffc0c1f932b - <unknown>
+  20:     0x7ffc0c325de7 - <unknown>
+  21:     0x7ffc0b285b1e - <unknown>
+  22:     0x7ffc0c33b313 - <unknown>
+  23:     0x7ffc0c201cdd - <unknown>
+  24:     0x7ffc0c33b367 - <unknown>
+  25:     0x7ffc0cc6a2ce - <unknown>
+  26:     0x7ffc0cc67abf - <unknown>
+  27:     0x7ffc0b049c2d - <unknown>
+  28:     0x7ffc0ad3717b - <unknown>
+  29:     0x7ffc0ac45c89 - <unknown>
+  30:     0x7ffc0ad372e3 - <unknown>
+  31:     0x7ffc0b27dc71 - <unknown>
+  32:     0x7ffc0ad4bcaa - <unknown>
+  33:     0x7ffc0ac3569b - <unknown>
+  34:     0x7ffc0ad4bce6 - <unknown>
+  35:     0x7ffc079ae77e - <unknown>
+  36:     0x7ffc079a88f5 - <unknown>
+  37:     0x7ffc079b3c47 - <unknown>
+  38:     0x7ffc0b227867 - <unknown>
+  39:     0x7ffcf375dda7 - BaseThreadInitThunk
+  40:     0x7ffcf50d9c5c - RtlUserThreadStart
+error: could not compile `sim` (lib)
+
+Caused by:
+  process didn't exit successfully: `C:\Users\Pablo\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin\rustc.exe --crate-name sim --edition=2024 'crates\sim\src\lib.rs' --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --crate-type lib --emit=dep-info,metadata,link -C opt-level=3 -C linker-plugin-lto '--warn=clippy::all' --deny=unsafe_code --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values())' -C metadata=96929f0be5461666 -C extra-filename=-cf629882e9b9fc2a --out-dir 'C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\target\release\build\sim/cf629882e9b9fc2a\out' -C strip=debuginfo -L 'dependency=C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\target\release\build\cobs/1ab1fab898175c86\out' -L 'dependency=C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\target\release\build\serde/2e82f78b7c00813e\out' -L 'dependency=C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\target\release\build\serde_core/ddc6f22ae92018ff\out' -L 'dependency=C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\target\release\build\serde_derive/77b725f876423d18\out' -L 'dependency=C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\target\release\build\thiserror-impl/338ea3e109587f45\out' -L 'dependency=C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\target\release\build\thiserror/0c2782238ccb96d5\out' --extern 'libgte=C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\target\release\build\libgte/e09e391d15cc08f1\out\liblibgte-e09e391d15cc08f1.rmeta' --extern 'postcard=C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\target\release\build\postcard/04dd612a5edea6a4\out\libpostcard-04dd612a5edea6a4.rmeta' --extern 'serde=C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\target\release\build\serde/2e82f78b7c00813e\out\libserde-2e82f78b7c00813e.rmeta' --force-warn=unused_crate_dependencies` (exit code: 0xc0000409, STATUS_STACK_BUFFER_OVERRUN)

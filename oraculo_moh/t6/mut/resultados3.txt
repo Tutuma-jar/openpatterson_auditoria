@@ -1,0 +1,9 @@
+caja_sin_giro PASA
+vida_prop FALLA
+vida_caja FALLA
+vida_anim FALLA
+vida_solido FALLA
+vida_gira FALLA
+vida_arma FALLA
+crear_solido PASA
+HECHO

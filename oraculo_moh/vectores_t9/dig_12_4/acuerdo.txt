@@ -1,0 +1,1 @@
+271 el jugador 1 sale de un borde (el suelo baja de golpe 3350 unidades): en el nativo ese paso aún no cae y en el port baja una unidad (la gravedad del paso en que deja el suelo, Obj_Move, que no es de esta tanda; hallazgo)

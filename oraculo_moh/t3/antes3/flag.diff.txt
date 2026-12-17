@@ -1,0 +1,13 @@
+diff --git a/crates/sim/src/jugador.rs b/crates/sim/src/jugador.rs
+index dbcaae1..40b90c1 100644
+--- a/crates/sim/src/jugador.rs
++++ b/crates/sim/src/jugador.rs
+@@ -844,7 +844,7 @@ impl Jugador {
+         // en el comando es lo de en medio (±127 son botones, [`crate::mando::STICK_MAX`]), leído como
+         // los demás sticks.
+         if p == 0
+-            && (m < modo::APUNTAR_PRECISION || self.armas.apuntando)
++            && m < modo::APUNTAR_PRECISION
+             && c.andar != 0
+             && c.andar.unsigned_abs() < 127
+         {

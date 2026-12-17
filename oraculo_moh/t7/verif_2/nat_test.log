@@ -1,0 +1,100 @@
+    Finished `release` profile [optimized + debuginfo] target(s) in 2.22s
+     Running unittests src\main.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target\i686-pc-windows-msvc\release\build\nativo/802d1d5fc016d704\out\nativo_level-802d1d5fc016d704.exe)
+
+running 7 tests
+test disco::pruebas::posiciones ... ok
+test entrada::pruebas::dos_mandos_y_fotogramas ... ok
+test entrada::pruebas::entrada ... ok
+test gte::pruebas::rtps_identidad ... ok
+test gte::pruebas::sqr_y_banderas ... ok
+test gte::pruebas::irgb_orgb ... ok
+test gte::pruebas::lzcr_cuenta_ceros_y_unos ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.26s
+
+     Running unittests src\main_level2p.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target\i686-pc-windows-msvc\release\build\nativo/673460fe84c6bcc0\out\nativo_level2p-673460fe84c6bcc0.exe)
+
+running 7 tests
+test disco::pruebas::posiciones ... ok
+test entrada::pruebas::dos_mandos_y_fotogramas ... ok
+test gte::pruebas::irgb_orgb ... ok
+test gte::pruebas::sqr_y_banderas ... ok
+test entrada::pruebas::entrada ... ok
+test gte::pruebas::lzcr_cuenta_ceros_y_unos ... ok
+test gte::pruebas::rtps_identidad ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.19s
+
+     Running unittests src\main_shell.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target\i686-pc-windows-msvc\release\build\nativo/01b9c4634a538122\out\nativo_shell-01b9c4634a538122.exe)
+
+running 7 tests
+test entrada::pruebas::entrada ... ok
+test disco::pruebas::posiciones ... ok
+test entrada::pruebas::dos_mandos_y_fotogramas ... ok
+test gte::pruebas::irgb_orgb ... ok
+test gte::pruebas::sqr_y_banderas ... ok
+test gte::pruebas::lzcr_cuenta_ceros_y_unos ... ok
+test gte::pruebas::rtps_identidad ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running tests\arma_fija.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target\i686-pc-windows-msvc\release\build\nativo/282157a26de40d2c\out\arma_fija-282157a26de40d2c.exe)
+
+running 1 test
+test muere_subido_al_arma_fija_sin_caer ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.63s
+
+     Running tests\gte_cruzado.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target\i686-pc-windows-msvc\release\build\nativo/40cdcb0b8d24821a\out\gte_cruzado-40cdcb0b8d24821a.exe)
+
+running 15 tests
+test disco::pruebas::posiciones ... ok
+test gte::pruebas::rtps_identidad ... ok
+test libgte::tests::arcotangente ... ok
+test libgte::tests::igual_que_el_seno_redondeado ... ok
+test libgte::tests::simetrias_y_periodo ... ok
+test gte::pruebas::sqr_y_banderas ... ok
+test libgte::tests::raiz_en_4_12 ... ok
+test libgte::tests::raiz_por_defecto ... ok
+test gte::pruebas::irgb_orgb ... ok
+test gte::pruebas::lzcr_cuenta_ceros_y_unos ... ok
+test libgte::tests::raiz_de_libgte ... ok
+test libgte::tests::raiz_de_negativos_lee_la_tabla_de_senos ... ok
+test libgte::tests::valores_conocidos ... ok
+test ordenes_del_gte_iguales_que_las_del_port ... ok
+test libgte_del_port_frente_al_slus_del_disco ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 15.86s
+
+     Running tests\nivel_1_1.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target\i686-pc-windows-msvc\release\build\nativo/ebac9f5c26cf0d89\out\nivel_1_1-ebac9f5c26cf0d89.exe)
+
+running 2 tests
+test nivel_1_1_diez_mil_pasos_deterministas_y_salida_del_jugador ... ok
+test nivel_1_1_traza_determinista_con_y_sin_registro_de_llamadas ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 37.72s
+
+     Running tests\niveles.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target\i686-pc-windows-msvc\release\build\nativo/368a677d2e94cbf4\out\niveles-368a677d2e94cbf4.exe)
+
+running 1 test
+test los_niveles_del_disco_corren_dos_mil_pasos ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 42.38s
+
+     Running tests\pausa.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target\i686-pc-windows-msvc\release\build\nativo/a31258c0e7c01bc7\out\pausa-a31258c0e7c01bc7.exe)
+
+running 1 test
+test la_pausa_sale_del_nivel_y_cubre_sus_funciones ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.66s
+
+     Running tests\programas.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target\i686-pc-windows-msvc\release\build\nativo/68172a31294d9824\out\programas-68172a31294d9824.exe)
+
+running 4 tests
+test la_shell_llega_al_titulo ... ok
+test la_partida_a_dos_avanza_sin_entrada ... ok
+test shell_diez_mil_fotogramas_y_dos_corridas_iguales ... ok
+test level2p_diez_mil_pasos_y_dos_corridas_iguales ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 40.10s
+

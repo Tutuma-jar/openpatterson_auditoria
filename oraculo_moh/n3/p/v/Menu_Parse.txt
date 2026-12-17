@@ -1,0 +1,469 @@
+# Menu_Parse src/shell/menu.c:424 firma: s32 data:s32 size:s32
+llamada 1 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145891368
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 0 -> 358556
+  mem g.g_pMenuFirst: 0 -> ram:801A57E0
+  mem g_pMenuLast (ram:8007BA70): 0 -> 2149565456
+  mem g_MenuCount (ram:8007BA74): 0 -> 50
+  mem g.g_MenuError: 0 -> -3
+  mem ram:80189E3C: 0 -> 2149097024
+  mem ram:8018D080: 0 -> 2149109892
+  mem ram:801956E4: 0 -> 2149144296
+  mem ram:8019AFD8: 0 -> 2149167068
+  mem ram:8019CEA8: 0 -> 2149174956
+  mem ram:801A57E0: 0 -> 1869438829
+  mem ram:801A57E4: 0 -> 1600481654
+  mem ram:801A57E8: 0 -> 24933
+  mem ram:801A57FC: 0 -> 2149210212
+  mem ram:801A5800: 0 -> 2149210212
+  mem ram:801A5804: 0 -> 2149210212
+  mem ram:801A5808: 0 -> 1
+  mem ram:801A5820: 0 -> 2149210400
+  mem ram:801A5860: 0 -> 2149210684
+  mem ram:801A5864: 0 -> 1634033517
+  mem ram:801A5868: 0 -> 1935632735
+  mem ram:801A586C: 0 -> 29283
+  mem ram:801A5880: 0 -> 1869438829
+  mem ram:801A5884: 0 -> 1600481654
+  mem ram:801A5888: 0 -> 6911844
+  mem ram:801A591C: 0 -> 2149210080
+  mem ram:801A59C0: 0 -> 2149210588
+  mem ram:801A59C4: 0 -> 2149210588
+  mem ram:801A59C8: 0 -> 2149210588
+  mem ram:801A59CC: 0 -> 1
+  mem ram:801A59DC: 0 -> 1769369453
+  mem ram:801A59E0: 0 -> 1852398693
+  mem ram:801A59E4: 0 -> 1550807668
+  mem ram:801A59E8: 0 -> 1818190181
+  mem ram:801A59EC: 0 -> 779052911
+  mem ram:801A59F0: 0 -> 7500915
+  mem ram:801A59F8: 0 -> 57
+  mem ram:801A59FC: 0 -> 1
+  mem ram:801A5A34: 0 -> 2149210400
+  mem ram:801A5A3C: 0 -> 1869438829
+  mem ram:801A5A40: 0 -> 1600481654
+  mem ram:801A5A44: 0 -> 6911844
+  mem ram:801A5A58: 0 -> 2149210816
+  mem ram:801A5A5C: 0 -> 2149210816
+  mem ram:801A5A60: 0 -> 2149210816
+  mem ram:801A5A64: 0 -> 1
+  mem ram:801A5A7C: 0 -> 2149211004
+  mem ram:801A5AB8: 0 -> 2149210080
+  mem ram:801A5ABC: 0 -> 2149211288
+  mem ram:801A5AC0: 0 -> 2003066733
+  mem ram:801A5AC4: 0 -> 1600741225
+  mem ram:801A5AC8: 0 -> 7496563
+  mem ram:801A5ADC: 0 -> 1869438829
+  mem ram:801A5AE0: 0 -> 1600481654
+  mem ram:801A5AE4: 0 -> 6844269
+  mem ram:801A5B78: 0 -> 2149210684
+  mem ram:801A5C1C: 0 -> 2149211192
+  mem ram:801A5C20: 0 -> 2149211192
+  mem ram:801A5C24: 0 -> 2149211192
+  mem ram:801A5C28: 0 -> 1
+  mem ram:801A5C38: 0 -> 1769369453
+  mem ram:801A5C3C: 0 -> 1852398693
+  mem ram:801A5C40: 0 -> 1550807668
+  mem ram:801A5C44: 0 -> 778663780
+  mem ram:801A5C48: 0 -> 7500915
+  mem ram:801A5C54: 0 -> 223
+  mem ram:801A5C58: 0 -> 1
+  mem ram:801A5C90: 0 -> 2149211004
+  mem ram:801A5C98: 0 -> 1869438829
+  mem ram:801A5C9C: 0 -> 1600481654
+  mem ram:801A5CA0: 0 -> 6844269
+  mem ram:801A5CB4: 0 -> 2149211420
+  mem ram:801A5CB8: 0 -> 2149211420
+  mem ram:801A5CBC: 0 -> 2149211420
+  mem ram:801A5CC0: 0 -> 1
+  mem ram:801A5CD8: 0 -> 2149211608
+  mem ram:801A5D14: 0 -> 2149210684
+  mem ram:801A5D18: 0 -> 2149211892
+  mem ram:801A5D1C: 0 -> 1869438829
+  mem ram:801A5D20: 0 -> 1600741224
+  mem ram:801A5D24: 0 -> 7496563
+  mem ram:801A5D38: 0 -> 1769234285
+  mem ram:801A5D3C: 0 -> 6646900
+  mem ram:801A5DD4: 0 -> 2149211288
+  mem ram:801A5E78: 0 -> 2149211796
+  mem ram:801A5E7C: 0 -> 2149211796
+  mem ram:801A5E80: 0 -> 2149211796
+  mem ram:801A5E84: 0 -> 1
+  mem ram:801A5E94: 0 -> 1769369453
+  mem ram:801A5E98: 0 -> 1852398693
+  mem ram:801A5E9C: 0 -> 1550807668
+  mem ram:801A5EA0: 0 -> 1633969517
+  mem ram:801A5EA4: 0 -> 1953705580
+  mem ram:801A5EA8: 0 -> 114
+  mem ram:801A5EB0: 0 -> 1117
+  mem ram:801A5EB4: 0 -> 1
+  mem ram:801A5EEC: 0 -> 2149211608
+  mem ram:801A5EF4: 0 -> 1869438829
+  mem ram:801A5EF8: 0 -> 1600481654
+  mem ram:801A5EFC: 0 -> 1684370019
+  mem ram:801A5F00: 0 -> 29801
+  mem ram:801A5F10: 0 -> 2149212024
+  mem ram:801A5F14: 0 -> 2149212024
+  mem ram:801A5F18: 0 -> 2149212024
+  mem ram:801A5F1C: 0 -> 1
+  mem ram:801A5F34: 0 -> 2149212212
+  mem ram:801A5F70: 0 -> 2149211288
+  mem ram:801A5F74: 0 -> 2149212496
+  mem ram:801A5F78: 0 -> 1919115117
+  mem ram:801A5F7C: 0 -> 1600741220
+  mem ram:801A5F80: 0 -> 7496563
+  mem ram:801A5F94: 0 -> 1886347117
+  mem ram:801A5F98: 0 -> 1852795252
+  mem ram:801A6030: 0 -> 2149211892
+  mem ram:801A60D4: 0 -> 2149212400
+  mem ram:801A60D8: 0 -> 2149212400
+  mem ram:801A60DC: 0 -> 2149212400
+  mem ram:801A60E0: 0 -> 1
+  mem ram:801A60F0: 0 -> 1769369453
+  mem ram:801A60F4: 0 -> 1852398693
+  mem ram:801A60F8: 0 -> 1550807668
+  mem ram:801A60FC: 0 -> 1684370019
+  mem ram:801A6100: 0 -> 779318377
+  mem ram:801A6104: 0 -> 7500915
+  mem ram:801A610C: 0 -> 3718
+  mem ram:801A6110: 0 -> 1
+  mem ram:801A6148: 0 -> 2149212212
+  mem ram:801A6150: 0 -> 1869438829
+  mem ram:801A6154: 0 -> 1600481654
+  mem ram:801A6158: 0 -> 1869440356
+  mem ram:801A616C: 0 -> 2149212628
+  mem ram:801A6170: 0 -> 2149212628
+  mem ram:801A6174: 0 -> 2149212628
+  mem ram:801A6178: 0 -> 1
+  mem ram:801A6190: 0 -> 2149212816
+  mem ram:801A61CC: 0 -> 2149211892
+  mem ram:801A61D0: 0 -> 2149213100
+  mem ram:801A61D4: 0 -> 1701076845
+  mem ram:801A61D8: 0 -> 1767862125
+  mem ram:801A61DC: 0 -> 1919120223
+  mem ram:801A61F0: 0 -> 1769234285
+  mem ram:801A61F4: 0 -> 6646900
+  mem ram:801A628C: 0 -> 2149212496
+  mem ram:801A6330: 0 -> 2149213004
+  mem ram:801A6334: 0 -> 2149213004
+  mem ram:801A6338: 0 -> 2149213004
+  mem ram:801A633C: 0 -> 1
+  mem ram:801A634C: 0 -> 1769369453
+  mem ram:801A6350: 0 -> 1852398693
+  mem ram:801A6354: 0 -> 1550807668
+  mem ram:801A6358: 0 -> 1869440356
+  mem ram:801A635C: 0 -> 1953705521
+  mem ram:801A6360: 0 -> 114
+  mem ram:801A6368: 0 -> 1063
+  mem ram:801A636C: 0 -> 1
+  mem ram:801A63A4: 0 -> 2149212816
+  mem ram:801A63AC: 0 -> 1869438829
+  mem ram:801A63B0: 0 -> 1600481654
+  mem ram:801A63B4: 0 -> 1869440356
+  mem ram:801A63B8: 0 -> 50
+  mem ram:801A63C8: 0 -> 2149213232
+  mem ram:801A63CC: 0 -> 2149213232
+  mem ram:801A63D0: 0 -> 2149213232
+  mem ram:801A63D4: 0 -> 1
+  mem ram:801A63EC: 0 -> 2149213420
+  mem ram:801A6428: 0 -> 2149212496
+  mem ram:801A642C: 0 -> 2149213704
+  mem ram:801A6430: 0 -> 1701076845
+  mem ram:801A6434: 0 -> 1767862125
+  mem ram:801A6438: 0 -> 1919120223
+  mem ram:801A644C: 0 -> 1769234285
+  mem ram:801A6450: 0 -> 6646900
+  mem ram:801A64E8: 0 -> 2149213100
+  mem ram:801A658C: 0 -> 2149213608
+  mem ram:801A6590: 0 -> 2149213608
+  mem ram:801A6594: 0 -> 2149213608
+  mem ram:801A6598: 0 -> 1
+  mem ram:801A65A8: 0 -> 1769369453
+  mem ram:801A65AC: 0 -> 1852398693
+  mem ram:801A65B0: 0 -> 1550807668
+  mem ram:801A65B4: 0 -> 1869440356
+  mem ram:801A65B8: 0 -> 1953705522
+  mem ram:801A65BC: 0 -> 114
+  mem ram:801A65C4: 0 -> 537
+  mem ram:801A65C8: 0 -> 1
+  mem ram:801A6600: 0 -> 2149213420
+  mem ram:801A6608: 0 -> 1869438829
+  mem ram:801A660C: 0 -> 1600481654
+  mem ram:801A6610: 0 -> 1600679789
+  mem ram:801A6614: 0 -> 1633969517
+  mem ram:801A6618: 0 -> 108
+  mem ram:801A6624: 0 -> 2149213836
+  mem ram:801A6628: 0 -> 2149213836
+  mem ram:801A662C: 0 -> 2149213836
+  mem ram:801A6630: 0 -> 1
+  mem ram:801A6648: 0 -> 2149214024
+  mem ram:801A6684: 0 -> 2149213100
+  mem ram:801A6688: 0 -> 2149214308
+  mem ram:801A668C: 0 -> 1869438829
+  mem ram:801A6690: 0 -> 1600741224
+  mem ram:801A6694: 0 -> 7496563
+  mem ram:801A66A8: 0 -> 1634164589
+  mem ram:801A66AC: 0 -> 1919249516
+  mem ram:801A66B0: 0 -> 121
+  mem ram:801A6744: 0 -> 2149213704
+  mem ram:801A67E8: 0 -> 2149214212
+  mem ram:801A67EC: 0 -> 2149214212
+  mem ram:801A67F0: 0 -> 2149214212
+  mem ram:801A67F4: 0 -> 1
+  mem ram:801A6804: 0 -> 1769369453
+  mem ram:801A6808: 0 -> 1852398693
+  mem ram:801A680C: 0 -> 1550807668
+  mem ram:801A6810: 0 -> 1869508456
+  mem ram:801A6814: 0 -> 1953705586
+  mem ram:801A6818: 0 -> 114
+  mem ram:801A6820: 0 -> 428
+  mem ram:801A685C: 0 -> 2149214024
+  mem ram:801A6864: 0 -> 1869438829
+  mem ram:801A6868: 0 -> 1600481654
+  mem ram:801A686C: 0 -> 1601597293
+  mem ram:801A6870: 0 -> 1633969517
+  mem ram:801A6874: 0 -> 108
+  mem ram:801A6880: 0 -> 2149214440
+  mem ram:801A6884: 0 -> 2149214440
+  mem ram:801A6888: 0 -> 2149214440
+  mem ram:801A688C: 0 -> 1
+  mem ram:801A68A4: 0 -> 2149214628
+  mem ram:801A68E0: 0 -> 2149213704
+  mem ram:801A68E4: 0 -> 2149214912
+  mem ram:801A68E8: 0 -> 1869438829
+  mem ram:801A68EC: 0 -> 1600741238
+  mem ram:801A68F0: 0 -> 7496563
+  mem ram:801A6904: 0 -> 1634164589
+  mem ram:801A6908: 0 -> 1919249516
+  mem ram:801A690C: 0 -> 121
+  mem ram:801A69A0: 0 -> 2149214308
+  mem ram:801A6A44: 0 -> 2149214816
+  mem ram:801A6A48: 0 -> 2149214816
+  mem ram:801A6A4C: 0 -> 2149214816
+  mem ram:801A6A50: 0 -> 1
+  mem ram:801A6A60: 0 -> 1769369453
+  mem ram:801A6A64: 0 -> 1852398693
+  mem ram:801A6A68: 0 -> 1550807668
+  mem ram:801A6A6C: 0 -> 1869373814
+  mem ram:801A6A70: 0 -> 1953705586
+  mem ram:801A6A74: 0 -> 114
+  mem ram:801A6A7C: 0 -> 807
+  mem ram:801A6AB8: 0 -> 2149214628
+  mem ram:801A6AC0: 0 -> 1869438829
+  mem ram:801A6AC4: 0 -> 1600481654
+  mem ram:801A6AC8: 0 -> 12642
+  mem ram:801A6ADC: 0 -> 2149215044
+  mem ram:801A6AE0: 0 -> 2149215044
+  mem ram:801A6AE4: 0 -> 2149215044
+  mem ram:801A6AE8: 0 -> 1
+  mem ram:801A6B00: 0 -> 2149215232
+  mem ram:801A6B3C: 0 -> 2149214308
+  mem ram:801A6B40: 0 -> 2149215516
+  mem ram:801A6B44: 0 -> 1600741229
+  mem ram:801A6B48: 0 -> 12642
+  mem ram:801A6B60: 0 -> 1919049581
+  mem ram:801A6B64: 0 -> 6710633
+  mem ram:801A6BFC: 0 -> 2149214912
+  mem ram:801A6CA0: 0 -> 2149215420
+  mem ram:801A6CA4: 0 -> 2149215420
+  mem ram:801A6CA8: 0 -> 2149215420
+  mem ram:801A6CAC: 0 -> 1
+  mem ram:801A6CBC: 0 -> 1769369453
+  mem ram:801A6CC0: 0 -> 1852398693
+  mem ram:801A6CC4: 0 -> 1701667175
+  mem ram:801A6CC8: 0 -> 1769103964
+  mem ram:801A6CCC: 0 -> 1834772069
+  mem ram:801A6CD0: 0 -> 1932419633
+  mem ram:801A6CD4: 0 -> 29300
+  mem ram:801A6CD8: 0 -> 998
+  mem ram:801A6D14: 0 -> 2149215232
+  mem ram:801A6D1C: 0 -> 1869438829
+  mem ram:801A6D20: 0 -> 1600481654
+  mem ram:801A6D24: 0 -> 12898
+  mem ram:801A6D38: 0 -> 2149215648
+  mem ram:801A6D3C: 0 -> 2149215648
+  mem ram:801A6D40: 0 -> 2149215648
+  mem ram:801A6D44: 0 -> 1
+  mem ram:801A6D5C: 0 -> 2149215836
+  mem ram:801A6D98: 0 -> 2149214912
+  mem ram:801A6D9C: 0 -> 2149216120
+  mem ram:801A6DA0: 0 -> 1600741229
+  mem ram:801A6DA4: 0 -> 12898
+  mem ram:801A6DBC: 0 -> 1919049581
+  mem ram:801A6DC0: 0 -> 6710633
+  mem ram:801A6E58: 0 -> 2149215516
+  mem ram:801A6EFC: 0 -> 2149216024
+  mem ram:801A6F00: 0 -> 2149216024
+  mem ram:801A6F04: 0 -> 2149216024
+  mem ram:801A6F08: 0 -> 1
+  mem ram:801A6F18: 0 -> 1769369453
+  mem ram:801A6F1C: 0 -> 1852398693
+  mem ram:801A6F20: 0 -> 1701667175
+  mem ram:801A6F24: 0 -> 1769103964
+  mem ram:801A6F28: 0 -> 1834772069
+  mem ... (24105 cambios más)
+llamada 2 paso=0
+  desde TitleMenu_Create
+  arg data:s32=-2145870216
+  arg size:s32=12868
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 358560 -> 358692
+llamada 3 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145888008
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 358720 -> 358852
+llamada 4 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145856260
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 358872 -> 359004
+llamada 5 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145854520
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 359032 -> 359164
+llamada 6 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145852940
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 359188 -> 359320
+llamada 7 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145851280
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 359372 -> 359504
+llamada 8 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145846724
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 359524 -> 359656
+llamada 9 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145857348
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 359680 -> 359812
+llamada 10 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145845152
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 359840 -> 359972
+llamada 11 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145839516
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 359992 -> 360124
+llamada 12 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145836592
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 360144 -> 360276
+llamada 13 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145834220
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 360304 -> 360436
+llamada 14 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145825080
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 360456 -> 360588
+llamada 15 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145822984
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 360616 -> 360748
+llamada 16 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145820748
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 360772 -> 360904
+llamada 17 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145818432
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 360928 -> 361060
+llamada 18 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145815940
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 361084 -> 361216
+llamada 19 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145813840
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 361240 -> 361372
+llamada 20 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145808708
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 361392 -> 361524
+llamada 21 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145792220
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 361872 -> 362004
+llamada 22 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145779832
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 362028 -> 362160
+llamada 23 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145776148
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 362188 -> 362320
+llamada 24 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145800108
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 362344 -> 362476
+llamada 25 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145788600
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 362812 -> 362944
+llamada 26 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145781980
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 362972 -> 363104
+llamada 27 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145773536
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 363128 -> 363260
+llamada 28 paso=0
+  desde Menu_ParseRsc
+  arg data:s32=-2145773148
+  arg size:s32=477792
+  vuelve=-3
+  mem g_MemPoolUsed (ram:8007A288): 363288 -> 363420

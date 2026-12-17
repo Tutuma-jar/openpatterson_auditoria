@@ -1,0 +1,223 @@
+Ai_InPlayerSights NINGUNA
+AnimCmd_Nop73 NINGUNA
+inl_LadderCheck apuntar_level2p_12_1=2434@584 level2p_12_1=2434@584
+Ladder_Update apuntar_level2p_12_1=1217@584 level2p_12_1=1217@584
+SpawnByType NINGUNA
+Camera_FromTargetAnim NINGUNA
+CtlDigitalSetButtons NINGUNA
+CtlAxisSetStick NINGUNA
+CtlLoadSchemeAltered NINGUNA
+Debris_OnDelete apuntar_level2p_12_1=91@103 level2p_12_1=94@101
+Level_SetState NINGUNA
+CreateCamerasAndPlayers apuntar_level2p_12_1=1@1 level2p_12_1=1@1
+LoadExtraObjDefs apuntar_level2p_12_1=3@1 level2p_12_1=3@1
+Match_CharacterName NINGUNA
+Match_WeaponSet apuntar_level2p_12_1=83@1 level2p_12_1=83@1
+PlayerBodyPose_Stub NINGUNA
+Obj_ClearPartsTouched apuntar_level2p_12_1=40132@1 level2p_12_1=40282@1
+Obj_Hurt NINGUNA
+Obj_UpdateBounds apuntar_level2p_12_1=1456@1 level2p_12_1=2030@1
+Obj_TrackBounds apuntar_level2p_12_1=40132@1 level2p_12_1=40282@1
+Obj_TickOffscreen apuntar_level2p_12_1=48786@1 level2p_12_1=49449@1
+Obj_DefaultDraw apuntar_level2p_12_1=54942@1 level2p_12_1=54942@1
+Player_UpdateBodyMatrix apuntar_level2p_12_1=3602@1 level2p_12_1=3602@1
+FreeRenderObject apuntar_level2p_12_1=28@1 level2p_12_1=28@1
+Obj_InitDefaults apuntar_level2p_12_1=393@1 level2p_12_1=398@1
+ObjList_InsertAfterCamera apuntar_level2p_12_1=270@1 level2p_12_1=275@1
+Obj_CollideAll apuntar_level2p_12_1=1800@1 level2p_12_1=1800@1
+Obj_ApproxDistXZ apuntar_level2p_12_1=3597@1 level2p_12_1=3597@1
+SetPushDir apuntar_level2p_12_1=1@1 level2p_12_1=1@1
+Pose_Blend apuntar_level2p_12_1=3597@1 level2p_12_1=3597@1
+Obj_PoseSkeletonThunk apuntar_level2p_12_1=3597@1 level2p_12_1=3597@1
+Pose_SlerpQuarter apuntar_level2p_12_1=3597@1 level2p_12_1=3597@1
+Projectile_Create apuntar_level2p_12_1=111@66 level2p_12_1=111@64
+Scene_Draw apuntar_level2p_12_1=3597@1 level2p_12_1=3597@1
+SoundQueue_Push apuntar_level2p_12_1=3@1 level2p_12_1=3@1
+SoundQueue_Update apuntar_level2p_12_1=1800@1 level2p_12_1=1800@1
+Sound_CalcVolume apuntar_level2p_12_1=1446@1 level2p_12_1=1472@1
+SpawnEntityPickup apuntar_level2p_12_1=83@1 level2p_12_1=83@1
+Player_PickSpawnPoint NINGUNA
+DrawCtx_SetViewSize apuntar_level2p_12_1=1@1 level2p_12_1=1@1
+DrawCtx_SetEnvs apuntar_level2p_12_1=1@1 level2p_12_1=1@1
+InitDisplay apuntar_level2p_12_1=1@1 level2p_12_1=1@1
+DrawSplitLine apuntar_level2p_12_1=3597@1 level2p_12_1=3597@1
+DrawFrame apuntar_level2p_12_1=1799@1 level2p_12_1=1799@1
+Frame_Wait apuntar_level2p_12_1=1799@1 level2p_12_1=1799@1
+Frame_Flush apuntar_level2p_12_1=1799@1 level2p_12_1=1799@1
+Frame_Begin apuntar_level2p_12_1=3597@1 level2p_12_1=3597@1
+Frame_DrawView2 apuntar_level2p_12_1=1798@3 level2p_12_1=1798@3
+Level_ResetGraph apuntar_level2p_12_1=1@1 level2p_12_1=1@1
+Display_SetHeight apuntar_level2p_12_1=1@1 level2p_12_1=1@1
+Level_InitSystems apuntar_level2p_12_1=1@1 level2p_12_1=1@1
+ShutdownSystem NINGUNA
+MainLoop apuntar_level2p_12_1=1799@1 level2p_12_1=1799@1
+ResetLevelStats apuntar_level2p_12_1=2@1 level2p_12_1=2@1
+Player_Restart apuntar_level2p_12_1=2@1 level2p_12_1=2@1
+Player_NewLife apuntar_level2p_12_1=2@1 level2p_12_1=2@1
+Decals_Reset apuntar_level2p_12_1=1@1 level2p_12_1=1@1
+InitNewLife apuntar_level2p_12_1=1@1 level2p_12_1=1@1
+Player_Respawn NINGUNA
+UpdateLevelStats NINGUNA
+Level_Exit NINGUNA
+SetBackColor apuntar_level2p_12_1=1@1 level2p_12_1=1@1
+Match_ReadLimits apuntar_level2p_12_1=1@1 level2p_12_1=1@1
+InitLevel apuntar_level2p_12_1=1@1 level2p_12_1=1@1
+Level_Respawn NINGUNA
+Pause_StrafeEdge NINGUNA
+Pause_YawEdge NINGUNA
+MuteVoices NINGUNA
+OpenWindows NINGUNA
+DrawMain NINGUNA
+DrawConfirm NINGUNA
+Pause_Update apuntar_level2p_12_1=1799@1 level2p_12_1=1799@1
+Level_Run apuntar_level2p_12_1=1@1 level2p_12_1=1@1
+inl_Cheat apuntar_level2p_12_1=2@1 level2p_12_1=2@1
+level2p_entry apuntar_level2p_12_1=1@1 level2p_12_1=1@1
+PauseSprites_Reset NINGUNA
+PauseSprites_Link apuntar_level2p_12_1=3597@1 level2p_12_1=3597@1
+Level_ShowEndScreen NINGUNA
+Match_ShowResults NINGUNA
+Match_End NINGUNA
+Pickup_FindKind apuntar_level2p_12_1=24@1 level2p_12_1=24@1
+Pickup_Create apuntar_level2p_12_1=24@1 level2p_12_1=24@1
+Pickup_CreateForEntity apuntar_level2p_12_1=83@1 level2p_12_1=83@1
+inl_CopyMatrix apuntar_level2p_12_1=10791@1 level2p_12_1=10791@1
+inl_DistV apuntar_level2p_12_1=7123@31 level2p_12_1=6900@31
+inl_ApproxLen2 apuntar_level2p_12_1=4746@31 level2p_12_1=4596@31
+inl_MinOf NINGUNA
+inl_ToSV apuntar_level2p_12_1=9@798 level2p_12_1=8@1272
+Player_SetStanding apuntar_level2p_12_1=10@1 level2p_12_1=10@1
+Player_SetCrouching apuntar_level2p_12_1=3@759 level2p_12_1=3@759
+Player_UpdateDead NINGUNA
+Player_StartDeath NINGUNA
+PlayerBody_LocalMotion apuntar_level2p_12_1=3303@1 level2p_12_1=3188@1
+PlayerBody_AnimSpeed apuntar_level2p_12_1=3303@1 level2p_12_1=3188@1
+PlayerBody_SetAnim apuntar_level2p_12_1=3303@1 level2p_12_1=3188@1
+PlayerBody_PickHurtAnim NINGUNA
+PlayerBody_Advance apuntar_level2p_12_1=3600@1 level2p_12_1=3600@1
+PlayerBody_StartDeath NINGUNA
+PlayerBody_UpdateDead NINGUNA
+PlayerBody_Update apuntar_level2p_12_1=3600@1 level2p_12_1=3600@1
+PlayerApplyOptions apuntar_level2p_12_1=4@1 level2p_12_1=4@1
+Player_NextSlot apuntar_level2p_12_1=2@744 level2p_12_1=2@744
+Player_UpdateMounted NINGUNA
+inl_PadPressed apuntar_level2p_12_1=3600@1 level2p_12_1=3600@1
+Player_Update apuntar_level2p_12_1=3600@1 level2p_12_1=3600@1
+Player_UseWeapon apuntar_level2p_12_1=3600@1 level2p_12_1=3600@1
+Player_OnCollide apuntar_level2p_12_1=803@20 level2p_12_1=1141@20
+Player_DrawScope NINGUNA
+PrintControlConfig apuntar_level2p_12_1=1@1 level2p_12_1=1@1
+Player_Draw apuntar_level2p_12_1=7194@1 level2p_12_1=7194@1
+Player_OnDelete NINGUNA
+Player_GetCtlMode apuntar_level2p_12_1=3602@1 level2p_12_1=3602@1
+Player_AimCamera apuntar_level2p_12_1=2845@1 level2p_12_1=3313@1
+inl_ResetPlayer apuntar_level2p_12_1=2@1 level2p_12_1=2@1
+Player_Reset apuntar_level2p_12_1=4@1 level2p_12_1=4@1
+Player_SetHandlers apuntar_level2p_12_1=4@1 level2p_12_1=4@1
+Player_InitBodyWeapon apuntar_level2p_12_1=5@1 level2p_12_1=5@1
+PlayerBody_InitHead apuntar_level2p_12_1=2@1 level2p_12_1=2@1
+PlayerBody_InitCam apuntar_level2p_12_1=2@1 level2p_12_1=2@1
+Player_InitBody apuntar_level2p_12_1=2@1 level2p_12_1=2@1
+Player_Create apuntar_level2p_12_1=2@1 level2p_12_1=2@1
+inl_SetupPlayer apuntar_level2p_12_1=2@1 level2p_12_1=2@1
+Player_Init apuntar_level2p_12_1=2@1 level2p_12_1=2@1
+Player_OnTouch apuntar_level2p_12_1=22@811 level2p_12_1=332@786
+Player_OnDamage apuntar_level2p_12_1=87@118 level2p_12_1=85@64
+Player_DrawAimCross apuntar_level2p_12_1=674@61 level2p_12_1=92@284
+Player_DrawCrosshair apuntar_level2p_12_1=3597@1 level2p_12_1=3597@1
+Player_ThrowGrenade NINGUNA
+Player_Fire apuntar_level2p_12_1=3600@1 level2p_12_1=3600@1
+Player_SelectWeapon apuntar_level2p_12_1=3@1 level2p_12_1=3@1
+inl_LenXZ apuntar_level2p_12_1=1804@31 level2p_12_1=1250@31
+Player_UpdateAim apuntar_level2p_12_1=3600@1 level2p_12_1=3600@1
+Player_CenterCrosshair apuntar_level2p_12_1=30@301
+Player_ClimbLadder apuntar_level2p_12_1=9@597 level2p_12_1=9@597
+PlayerAxis apuntar_level2p_12_1=9825@1 level2p_12_1=10473@1
+PlayerAxisWith apuntar_level2p_12_1=906@61 level2p_12_1=318@283
+PlayerAxisWithFlag apuntar_level2p_12_1=2664@1 level2p_12_1=3282@1
+PlayerScaleAim apuntar_level2p_12_1=1812@61 level2p_12_1=636@283
+PlayerScale apuntar_level2p_12_1=5328@1 level2p_12_1=6564@1
+PlayerPitch apuntar_level2p_12_1=2664@1 level2p_12_1=3282@1
+PlayerPitchCenter NINGUNA
+Player_Control apuntar_level2p_12_1=3600@1 level2p_12_1=3600@1
+Player_DrawHud apuntar_level2p_12_1=3597@1 level2p_12_1=3597@1
+Player_PoseBody apuntar_level2p_12_1=3597@1 level2p_12_1=3597@1
+NearestPlayer NINGUNA
+Player_HideScore apuntar_level2p_12_1=4@1 level2p_12_1=4@1
+Player_ShowScore NINGUNA
+Player_AddKills apuntar_level2p_12_1=2@1 level2p_12_1=2@1
+Player_CountHit NINGUNA
+Player_CountMelee level2p_12_1=4@1553
+Player_HolsterWeapon apuntar_level2p_12_1=1@744 level2p_12_1=1@744
+AnnounceMatchStart apuntar_level2p_12_1=1@1 level2p_12_1=1@1
+AnnounceLeader NINGUNA
+Player_Taunt NINGUNA
+Powerup_Update apuntar_level2p_12_1=23896@1 level2p_12_1=23896@1
+Powerup_UpdateFalling apuntar_level2p_12_1=2216@1 level2p_12_1=2216@1
+Powerup_UpdateHidden apuntar_level2p_12_1=1304@812 level2p_12_1=1304@812
+Powerup_ShowRefused NINGUNA
+Powerup_Announce apuntar_level2p_12_1=2@811 level2p_12_1=2@811
+Powerup_Taken apuntar_level2p_12_1=2@811 level2p_12_1=2@811
+Powerup_CanTake apuntar_level2p_12_1=22@811 level2p_12_1=332@786
+Powerup_OnTouchHealth apuntar_level2p_12_1=20@1702 level2p_12_1=330@786
+Powerup_OnTouchAmmo apuntar_level2p_12_1=2@811 level2p_12_1=2@811
+Powerup_OnTouchDrop NINGUNA
+Powerup_OnTouchFireRate NINGUNA
+Powerup_OnTouchAchilles NINGUNA
+Powerup_OnTouchRicochet NINGUNA
+Powerup_OnTouchDamageUp NINGUNA
+Powerup_OnTouchDamageDown NINGUNA
+Powerup_OnTouchAir NINGUNA
+Powerup_OnTouchSwapAmmo NINGUNA
+Powerup_OnTouchFreeze NINGUNA
+Powerup_OnTouchSlow NINGUNA
+Powerup_OnTouchReverse NINGUNA
+Powerup_OnTouchRandom NINGUNA
+Powerup_OnTouchForce NINGUNA
+Powerup_OnTouchBlink NINGUNA
+Powerup_InitHealth apuntar_level2p_12_1=5@1 level2p_12_1=5@1
+Powerup_InitAmmo apuntar_level2p_12_1=9@1 level2p_12_1=9@1
+Powerup_InitDrop NINGUNA
+Powerup_InitFireRate NINGUNA
+Powerup_InitAchilles NINGUNA
+Powerup_InitRicochet NINGUNA
+Powerup_InitDamageUp NINGUNA
+Powerup_InitDamageDown NINGUNA
+Powerup_InitAir NINGUNA
+Powerup_InitSwapAmmo NINGUNA
+Powerup_InitFreeze NINGUNA
+Powerup_InitSlow NINGUNA
+Powerup_InitReverse NINGUNA
+Powerup_InitRandom NINGUNA
+Powerup_InitForce NINGUNA
+Powerup_InitBlink NINGUNA
+Powerup_InitWeaponAmmo apuntar_level2p_12_1=10@1 level2p_12_1=10@1
+Player_DropPowerup NINGUNA
+Powerups_ShowList NINGUNA
+Powerup_Grant NINGUNA
+Powerup_Expire NINGUNA
+Powerups_Pause NINGUNA
+Powerups_Resume apuntar_level2p_12_1=7@1 level2p_12_1=7@1
+Powerups_Update apuntar_level2p_12_1=3604@1 level2p_12_1=3604@1
+SolidProp_Update NINGUNA
+SolidProp_Create NINGUNA
+Radar_InitFrame apuntar_level2p_12_1=2@1 level2p_12_1=2@1
+Radar_InitRing apuntar_level2p_12_1=2@1 level2p_12_1=2@1
+inl_Rival apuntar_level2p_12_1=3597@1 level2p_12_1=3597@1
+Radar_DrawBlip apuntar_level2p_12_1=3597@1 level2p_12_1=3597@1
+Radar_Draw apuntar_level2p_12_1=3597@1 level2p_12_1=3597@1
+inl_NodeInView NINGUNA
+inl_AddNode NINGUNA
+inl_CullNode NINGUNA
+inl_InitCullView NINGUNA
+Compartment_CullTree NINGUNA
+Compartment_Draw apuntar_level2p_12_1=14388@1 level2p_12_1=14388@1
+Decal_InitPrim apuntar_level2p_12_1=216@66 level2p_12_1=218@65
+inl_TriDepth apuntar_level2p_12_1=43104@67 level2p_12_1=45329@65
+inl_TriVisible apuntar_level2p_12_1=163798@66 level2p_12_1=185316@65
+Decals_Draw apuntar_level2p_12_1=3597@1 level2p_12_1=3597@1
+ObjDef_InitFromTSP apuntar_level2p_12_1=4@1 level2p_12_1=4@1
+StartCompartmentStream NINGUNA
+FinishCompartmentLoad NINGUNA
+Compartment_LoadNow apuntar_level2p_12_1=4@1 level2p_12_1=4@1
+DeleteTSPFile NINGUNA

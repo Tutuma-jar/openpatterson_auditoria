@@ -1,0 +1,30 @@
+    Finished `release` profile [optimized] target(s) in 1.16s
+     Running tests\t1_m13.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision\release\build\oraculo/225683b3a64a6fea\out\t1_m13-225683b3a64a6fea.exe)
+
+running 23 tests
+test inl_abs ... ok
+test inl_dist ... ok
+test inl_max ... ok
+test inl_max3 ... ok
+test inl_dot_sv_y_row ... ok
+test inl_min ... ok
+test inl_min3 ... ok
+test inl_rand ... ok
+test inl_quat_to_matrix ... ok
+test inl_scale ... ok
+test libc_abs ... ok
+test libc_labs ... ok
+test obj_rot_matrix ... ok
+test obj_update_matrix ... ok
+test rand ... ok
+test ratan2 ... ok
+test rcos ... ok
+test obj_def_find ... ok
+test rsin ... ok
+test square_root0 ... ok
+test square_root12 ... ok
+test vec_approx_dist_xz ... ok
+test obj_def_find_menos_uno ... ok
+
+test result: ok. 23 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.99s
+

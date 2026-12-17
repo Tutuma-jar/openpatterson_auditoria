@@ -1,0 +1,11 @@
+   Compiling thiserror v2.0.21
+   Compiling cobs v0.3.0
+   Compiling postcard v1.1.3
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R2_wt\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R2_wt\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R2_wt\tools\oraculo)
+   Compiling replay v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T5R2_wt\tools\replay)
+    Finished `release` profile [optimized] target(s) in 30.63s
+     Running `C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt\release\replay.exe 'C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue' grabaciones/piloto_4_1.opgrab --comparar 'C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t5r2/piloto_4_1_1889a0f.traza'`
+grabaciones/piloto_4_1.opgrab: nivel 4_1, 5400 pasos; último:   5400 0A41B922357D6D76 | 04496371 01CE0000 0264E173 31A0000 00000000 620000 0 8 999
+grabaciones/piloto_4_1.opgrab: igual (5400 pasos)

@@ -1,0 +1,30 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz3\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz3\crates\game)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz3\tools\oraculo)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz3\crates\net)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz3\crates\render)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t5_rehaz3\crates\app)
+    Finished `release` profile [optimized] target(s) in 53.96s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 1 test
+test enemy_set_attachments ... Enemy_SetAttachments: 25549 llamadas comparadas (0 sin el azar del tono); saltadas {}
+  5_1 llamada 160 (paso 335): granada 0: velocidad (del rumbo 2731 y la rapidez 105): port Vec3Fx { x: Fx(-6017408), y: Fx(-2293760), z: Fx(-3470016) }, nativo Vec3Fx { x: Fx(-5960640), y: Fx(-2293760), z: Fx(-3437280) }
+  7_2 llamada 831 (paso 570): granada 0: velocidad (del rumbo 2089 y la rapidez 105): port Vec3Fx { x: Fx(-435872), y: Fx(-2293760), z: Fx(-6933248) }, nativo Vec3Fx { x: Fx(-431760), y: Fx(-2293760), z: Fx(-6867840) }
+  7_2 llamada 1195 (paso 752): granada 0: velocidad (del rumbo 2089 y la rapidez 105): port Vec3Fx { x: Fx(-435872), y: Fx(-2293760), z: Fx(-6933248) }, nativo Vec3Fx { x: Fx(-431760), y: Fx(-2293760), z: Fx(-6867840) }
+  arma_fija_9_4 llamada 156 (paso 199): granada 0: velocidad (del rumbo 1581 y la rapidez 72): port Vec3Fx { x: Fx(3141920), y: Fx(-1966080), z: Fx(-3607952) }, nativo Vec3Fx { x: Fx(3098880), y: Fx(-1966080), z: Fx(-3558528) }
+  arma_fija_9_4 llamada 331 (paso 258): granada 0: velocidad (del rumbo 2163 y la rapidez 105): port Vec3Fx { x: Fx(-1219424), y: Fx(-2293760), z: Fx(-6838272) }, nativo Vec3Fx { x: Fx(-1207920), y: Fx(-2293760), z: Fx(-6773760) }
+
+thread 'enemy_set_attachments' (33328) panicked at tools\oraculo\tests\t5_m03.rs:147:9:
+Enemy_SetAttachments: 5 llamadas distintas del nativo; la primera: 5_1 llamada 160 (paso 335): granada 0: velocidad (del rumbo 2731 y la rapidez 105): port Vec3Fx { x: Fx(-6017408), y: Fx(-2293760), z: Fx(-3470016) }, nativo Vec3Fx { x: Fx(-5960640), y: Fx(-2293760), z: Fx(-3437280) }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    enemy_set_attachments
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 28 filtered out; finished in 81.14s
+
+error: test failed, to rerun pass `-p oraculo --test t5_m03`

@@ -1,0 +1,13 @@
+# crates/sim/src/proyectil.rs
+# - 'Sonido::new(0, snd0::CULATAZO, Some(en.entidad), en.c.pos, 0x2_0000)'
+# + 'Sonido::new(0, snd0::CULATAZO + 1, Some(en.entidad), en.c.pos, 0x2_0000)'
+    Finished `release` profile [optimized] target(s) in 0.42s
+     Running tests\t5_m03.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt\release\build\oraculo/f9310c6ce0c1723c\out\t5_m03-f9310c6ce0c1723c.exe)
+
+running 1 test
+test dog_on_damage ... Dog_OnDamage: 103 llamadas comparadas (0 sin el azar del tono); saltadas {}
+Dog_OnDamage: 0 campos de voz sin dato en mem; 0 sonidos sin voz libre en el nativo; 0 cascos con la velocidad en planta del nativo
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 28 filtered out; finished in 0.41s
+

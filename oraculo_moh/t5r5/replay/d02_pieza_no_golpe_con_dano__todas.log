@@ -1,0 +1,37 @@
+    Finished `release` profile [optimized] target(s) in 0.12s
+     Running `C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt\release\replay.exe todas 'C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue' grabaciones`
+grabaciones\combate_1_1.opgrab: igual (1800 pasos)
+grabaciones\combate_1_3.opgrab: igual (1800 pasos)
+grabaciones\combate_dos_jugadores_1_1.opgrab: distinta desde el paso 1143
+  esperada:   1143 26562E979FB670AC | D33EC000 01E40000 3F599000 02D1C00 02740200 800000 0 7 991 | D22497BB 01E40000 441FE16D 7691E00 FE5B6F00 7A0000 0 8 981
+  obtenida:   1143 AC44EF3152F40B89 | D33EC000 01E40000 3F599000 02D1C00 02740200 760000 0 7 991 | D22497BB 01E40000 441FE16D 7691E00 FE5B6F00 7A0000 0 8 981
+grabaciones\dos_jugadores_1_1.opgrab: igual (900 pasos)
+grabaciones\escalera_1_2_0.opgrab: igual (231 pasos)
+grabaciones\escalera_1_2_1.opgrab: igual (231 pasos)
+grabaciones\escalera_1_3_0.opgrab: igual (231 pasos)
+grabaciones\paseo_1_1.opgrab: igual (900 pasos)
+grabaciones\paseo_1_2.opgrab: igual (900 pasos)
+grabaciones\paseo_1_3.opgrab: igual (900 pasos)
+grabaciones\piloto_1_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_1_2.opgrab: igual (5400 pasos)
+grabaciones\piloto_1_3.opgrab: distinta desde el paso 950
+  esperada:    950 32A8D8861CF05E94 | 012A1988 04890000 1711B87E 3870000 00000000 7E0000 0 2 991
+  obtenida:    950 637F3D0E774B685C | 012A1988 04890000 1711B87E 3870000 00000000 740000 0 2 991
+grabaciones\piloto_2_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_3_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_4_1.opgrab: distinta desde el paso 237
+  esperada:    237 0B89D07CC88E8506 | 0C130262 02440000 01B8E259 4430000 00000000 760000 0 2 999
+  obtenida:    237 A0F6D5AAC379866F | 0C130262 02440000 01B8E259 4430000 00000000 6C0000 0 2 999
+grabaciones\piloto_5_1.opgrab: distinta desde el paso 2218
+  esperada:   2218 C3E744156FDCECD7 | F618C9DA 008A0000 F0960EC2 0BA0000 00000000 800000 0 7 999
+  obtenida:   2218 39AA286F52AC87C6 | F618C9DA 008A0000 F0960EC2 0BA0000 00000000 760000 0 7 999
+grabaciones\piloto_7_1.opgrab: igual (5400 pasos)
+grabaciones\piloto_9_1.opgrab: distinta desde el paso 567
+  esperada:    567 6D36E91DAC1CFAC6 | E65509ED 01700000 FD168EC7 B640000 00000000 350000 0 3 91
+  obtenida:    567 8B84B79E032513AA | E65509ED 01700000 FD168EC7 B640000 00000000 2B0000 0 3 91
+grabaciones\piloto_dos_jugadores_1_1.opgrab: distinta desde el paso 916
+  esperada:    916 5AF48A7FCD4F2EEF | E6ADCAB1 00D40000 3134D347 63A0000 00000000 800000 0 4 991 | CC46DAC5 015C0000 4164B4A8 9A6CA00 FE829200 500000 0 7 984
+  obtenida:    916 51FE94C996E51E37 | E6ADCAB1 00D40000 3134D347 63A0000 00000000 760000 0 4 991 | CC46DAC5 015C0000 4164B4A8 9A6CA00 FE829200 500000 0 7 984
+20 grabaciones, 6 distintas
+
+error: process didn't exit successfully: `C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt\release\replay.exe todas 'C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue' grabaciones` (exit code: 1)

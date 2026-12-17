@@ -1,0 +1,10 @@
+warning: unused variable: `esc`
+   --> crates\sim\src\jugador.rs:910:29
+    |
+910 |     fn controlar(&mut self, esc: &Escenario, e: &mut Entidad, c: &Comando, escalera: bool, m: u8) {
+    |                             ^^^ help: if this is intentional, prefix it with an underscore: `_esc`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+20 grabaciones, 0 distintas
+30 grabaciones frente al nativo: 0 iguales, 0 cambian respecto a su .estado

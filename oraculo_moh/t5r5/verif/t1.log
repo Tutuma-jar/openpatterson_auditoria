@@ -1,0 +1,54 @@
+    Finished `release` profile [optimized] target(s) in 0.33s
+     Running tests\t1_m13.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision\release\build\oraculo/225683b3a64a6fea\out\t1_m13-225683b3a64a6fea.exe)
+
+running 23 tests
+inl_Dist: 46 llamadas iguales
+test inl_dist ... ok
+inl_Abs: 41 llamadas iguales
+test inl_abs ... ok
+inl_DotSV: 40 llamadas iguales
+inl_Max: 60 llamadas iguales
+test inl_max ... ok
+inl_Min: 60 llamadas iguales
+test inl_min ... ok
+inl_Max3: 60 llamadas iguales
+test inl_max3 ... ok
+inl_Min3: 60 llamadas iguales
+test inl_min3 ... ok
+inl_DotRow: 40 llamadas iguales
+test inl_dot_sv_y_row ... ok
+libc_abs: 60 llamadas iguales
+test libc_abs ... ok
+inl_QuatToMatrix: 60 llamadas iguales
+test inl_quat_to_matrix ... inl_Rand: ok
+153 llamadas iguales, 2 con el producto desbordado
+test inl_rand ... ok
+inl_Scale: 40 llamadas iguales
+libc_labs: test inl_scale ... 40ok
+ llamadas iguales
+test libc_labs ... ok
+Obj_RotMatrix: 60 llamadas iguales
+test obj_rot_matrix ... ok
+ObjDef_Find: 33 llamadas iguales
+test obj_def_find ... ok
+Obj_UpdateMatrix: 60 llamadas con escala 1 iguales, 0 con otra escala sin comparar
+test obj_update_matrix ... ok
+ratan2: 53 llamadas iguales
+test ratan2 ... ok
+rcos: 60 llamadas iguales
+test rcos ... ok
+rsin: 60 llamadas iguales
+test rsin ... ok
+SquareRoot0: 60 llamadas iguales
+test square_root0 ... ok
+SquareRoot12: 40 llamadas iguales
+test square_root12 ... ok
+rand: 60 llamadas iguales
+Vec_ApproxDistXZ: 29 llamadas iguales
+test rand ... ok
+test vec_approx_dist_xz ... ok
+ObjDef_Find(-1): «no está» en 24 niveles, 24 con relleno de id −1
+test obj_def_find_menos_uno ... ok
+
+test result: ok. 23 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.27s
+

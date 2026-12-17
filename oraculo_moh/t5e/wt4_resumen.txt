@@ -1,0 +1,5 @@
+check 0dd1ac2 0
+empate 101 2
+e5 enemy_set_attachments 0 0
+e5 enemy_on_damage 0 0
+FIN

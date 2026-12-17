@@ -1,0 +1,51 @@
+   Compiling nativo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\tools\nativo)
+error: failed to run custom build command for `nativo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\tools\nativo)`
+
+Caused by:
+  process didn't exit successfully: `C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target\debug\build\nativo/7bb59678e8ba61ef\out\build_script_main` (exit code: 101)
+  --- stdout
+  cargo::rustc-check-cfg=cfg(sin_decomp)
+  cargo::rerun-if-env-changed=OPENPATTERSON_DECOMP
+  cargo::rerun-if-env-changed=NATIVO_CLANG
+  cargo::rerun-if-env-changed=NATIVO_MODO
+  cargo::rustc-check-cfg=cfg(modo_normal, modo_limpio, modo_ubsan)
+  cargo::rerun-if-changed=build
+  cargo::rerun-if-changed=parches
+  cargo::rerun-if-changed=include
+  cargo::rerun-if-changed=c
+  cargo::rustc-cfg=modo_normal
+  cargo::rerun-if-env-changed=NATIVO_CFLAGS
+  cargo::rustc-link-arg-bin=nativo_shell=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target\i686-pc-windows-msvc\debug\build\nativo/dc011a680618e25b\out\shell\nativo_c.lib
+  cargo::rustc-link-arg-bin=nativo_shell=/WHOLEARCHIVE:C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target\i686-pc-windows-msvc\debug\build\nativo/dc011a680618e25b\out\shell\nativo_c.lib
+  cargo::rustc-link-arg-bin=nativo_shell=/LARGEADDRESSAWARE
+  cargo::rustc-link-arg-bin=nativo_shell=/DYNAMICBASE:NO
+  cargo::rustc-link-arg-bin=nativo_shell=/FIXED
+  cargo::rustc-link-arg-bin=nativo_shell=/STACK:16777216
+  cargo::rustc-link-arg-bin=nativo_shell=/MAP:C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target\i686-pc-windows-msvc\debug\build\nativo/dc011a680618e25b\out\shell\nativo_shell.map
+
+  --- stderr
+
+  thread '<unnamed>' (32468) panicked at build\generador.rs:460:9:
+  clang Some("C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target\\i686-pc-windows-msvc\\debug\\build\\nativo/dc011a680618e25b\\out\\level2p\\c\\src/level2p/pickup.c"):
+
+  note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+  thread '<unnamed>' (29144) panicked at build\generador.rs:460:9:
+  clang Some("C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target\\i686-pc-windows-msvc\\debug\\build\\nativo/dc011a680618e25b\\out\\level\\c\\src/level/load_scene.c"):
+
+
+  thread '<unnamed>' (36036) panicked at build\generador.rs:460:9:
+  clang Some("C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target\\i686-pc-windows-msvc\\debug\\build\\nativo/dc011a680618e25b\\out\\level\\c\\src/level/delayed_sound.c"):
+
+
+  thread '<unnamed>' (36016) panicked at build\main.rs:683:5:
+  a scoped thread panicked
+
+  thread '<unnamed>' (32564) panicked at build\main.rs:683:5:
+  a scoped thread panicked
+
+  thread '<unnamed>' (4488) panicked at build\main.rs:161:5:
+  a scoped thread panicked
+
+  thread 'main' (18908) panicked at build\main.rs:132:10:
+  called `Result::unwrap()` on an `Err` value: Any { .. }

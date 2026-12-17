@@ -1,0 +1,4 @@
+# Level_ResetGraph src/level/main_loop.c:41 firma: v
+llamada 1 paso=0
+  desde Level_InitSystems
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=0,0 h=0

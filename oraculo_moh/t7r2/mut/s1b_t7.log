@@ -1,0 +1,57 @@
+
+running 29 tests
+test burst_create ... ok
+test aviso_de_lo_cogido ... ok
+test burst_spawn ... ok
+test chispas_de_los_impactos ... ok
+test debris_crear ... ok
+test delayed_sound_create ... FAILED
+test debris_se_borran ... ok
+test explosion_actualizar_imagenes ... ok
+test debris_empiezan_el_paso_siguiente ... ok
+test explosion_dano_y_temblor ... ok
+test debris_actualizar ... ok
+test fundidos_de_pantalla ... ok
+test explosion_crear ... ok
+test inl_dist_abs ... ok
+test inl_set_hit_normal ... ok
+test explosion_luz_y_estelas ... ok
+test play_sfx0 ... ok
+test hit_indicator_show ... ok
+test smoke_init ... ok
+test smoke_set_pos ... ok
+test smoke_update ... ok
+test sound_bank_tone_pitch ... ok
+test recarga_del_principio ... ok
+test sound_dist_volume ... ok
+test delayed_sound_update ... ok
+test text_update_textos_de_guion ... ok
+test sound_calc_volume ... ok
+test matriz_de_la_vista ... ok
+test sound_to_listener ... ok
+
+failures:
+
+---- delayed_sound_create stdout ----
+
+thread 'delayed_sound_create' (28524) panicked at tools\oraculo\tests\t7_m06.rs:2182:13:
+assertion `left == right` failed: apuntar_1_1 paso 611
+  left: [(20, Vec3Fx { x: Fx(-720654336), y: Fx(29229056), z: Fx(1071439872) }, 81921)]
+ right: [(20, Vec3Fx { x: Fx(-720654336), y: Fx(29229056), z: Fx(1071439872) }, 81920)]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    delayed_sound_create
+
+test result: FAILED. 28 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 25.13s
+
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\game)
+   Compiling render v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\render)
+   Compiling net v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\net)
+   Compiling oraculo v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\tools\oraculo)
+   Compiling app v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check\crates\app)
+    Finished `release` profile [optimized] target(s) in 21.48s
+     Running tests\t7_m06.rs (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision_tmp\release\build\oraculo/030c67ae62df3524\out\t7_m06-030c67ae62df3524.exe)
+error: test failed, to rerun pass `-p oraculo --test t7_m06`

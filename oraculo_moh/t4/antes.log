@@ -1,0 +1,58 @@
+== f1: arreglo 8a86315, base 142ff46
+test soldado_avanza_con_la_matriz_del_paso_anterior ... FAILED
+test soldado_con_la_matriz_de_antes_de_colocarlo ... FAILED
+test obj_angle_to ... FAILED
+test soldado_da_su_primer_paso_en_el_origen ... FAILED
+nivel_3_2: obj(1402).pos.z Some((1, "paso 1 obj[00040003].pos.z: nativo -513015808 port -513671168"))
+thread 'soldado_avanza_con_la_matriz_del_paso_anterior' (30144) panicked at tools\oraculo\tests\t4_m04.rs:1937:5:
+nivel_3_2: Some((1, "paso 1 obj[00040003].pos.z: nativo -513015808 port -513671168"))
+nivel_1_1: obj(1402).rot.y Some((34, "paso 34 obj[00080007].rot.y: nativo 121634816 port -121634816"))
+thread 'soldado_con_la_matriz_de_antes_de_colocarlo' (10692) panicked at tools\oraculo\tests\t4_m04.rs:1921:5:
+nivel_1_1: Some((34, "paso 34 obj[00080007].rot.y: nativo 121634816 port -121634816"))
+Obj_AngleTo: 192 llamadas comparadas; saltadas {}
+  1_3 llamada 2 (paso 376): vuelve: port 1717, nativo Some(1718)
+  1_3 llamada 4 (paso 497): vuelve: port 1881, nativo Some(1883)
+  1_3 llamada 10 (paso 841): vuelve: port 1984, nativo Some(1983)
+  1_3 llamada 13 (paso 1026): vuelve: port -61, nativo Some(-62)
+  1_3 llamada 17 (paso 1291): vuelve: port -53, nativo Some(-55)
+  3_4 llamada 1 (paso 2): vuelve: port -859, nativo Some(-860)
+  3_4 llamada 3 (paso 4): vuelve: port -918, nativo Some(-919)
+  3_4 llamada 4 (paso 5): vuelve: port -937, nativo Some(-939)
+  3_4 llamada 5 (paso 6): vuelve: port -948, nativo Some(-949)
+== f2: arreglo 4172efd, base 8a86315
+test soldado_avanza_con_la_matriz_del_paso_anterior ... FAILED
+test soldado_con_la_matriz_de_antes_de_colocarlo ... FAILED
+test obj_angle_to ... ok
+test soldado_da_su_primer_paso_en_el_origen ... FAILED
+nivel_3_2: obj(1402).pos.z Some((1, "paso 1 obj[00040003].pos.z: nativo -513015808 port -513671168"))
+thread 'soldado_avanza_con_la_matriz_del_paso_anterior' (16060) panicked at tools\oraculo\tests\t4_m04.rs:1937:5:
+nivel_3_2: Some((1, "paso 1 obj[00040003].pos.z: nativo -513015808 port -513671168"))
+nivel_1_1: obj(1402).rot.y Some((34, "paso 34 obj[00080007].rot.y: nativo 121634816 port -121634816"))
+thread 'soldado_con_la_matriz_de_antes_de_colocarlo' (25064) panicked at tools\oraculo\tests\t4_m04.rs:1921:5:
+nivel_1_1: Some((34, "paso 34 obj[00080007].rot.y: nativo 121634816 port -121634816"))
+nivel_3_2: obj(1402).rot.y Some((1, "paso 1 obj[00040003].rot.y: nativo -122617856 port 134217728"))
+thread 'soldado_da_su_primer_paso_en_el_origen' (23756) panicked at tools\oraculo\tests\t4_m04.rs:1951:5:
+nivel_3_2: Some((1, "paso 1 obj[00040003].rot.y: nativo -122617856 port 134217728"))
+test result: FAILED. 1 passed; 3 failed; 0 ignored; 0 measured; 61 filtered out; finished in 1.67s
+== f3: arreglo 595c152, base 4172efd
+test soldado_avanza_con_la_matriz_del_paso_anterior ... FAILED
+test soldado_con_la_matriz_de_antes_de_colocarlo ... ok
+test obj_angle_to ... ok
+test soldado_da_su_primer_paso_en_el_origen ... FAILED
+nivel_3_2: obj(1402).pos.z Some((1, "paso 1 obj[00040003].pos.z: nativo -513015808 port -513671168"))
+thread 'soldado_avanza_con_la_matriz_del_paso_anterior' (33656) panicked at tools\oraculo\tests\t4_m04.rs:1937:5:
+nivel_3_2: Some((1, "paso 1 obj[00040003].pos.z: nativo -513015808 port -513671168"))
+nivel_3_2: obj(1402).rot.y Some((1, "paso 1 obj[00040003].rot.y: nativo -122617856 port 121634816"))
+thread 'soldado_da_su_primer_paso_en_el_origen' (6924) panicked at tools\oraculo\tests\t4_m04.rs:1951:5:
+nivel_3_2: Some((1, "paso 1 obj[00040003].rot.y: nativo -122617856 port 121634816"))
+test result: FAILED. 2 passed; 2 failed; 0 ignored; 0 measured; 61 filtered out; finished in 1.72s
+== f4: arreglo 628a349, base 595c152
+test soldado_avanza_con_la_matriz_del_paso_anterior ... ok
+test soldado_con_la_matriz_de_antes_de_colocarlo ... ok
+test obj_angle_to ... ok
+test soldado_da_su_primer_paso_en_el_origen ... FAILED
+nivel_3_2: obj(1402).rot.y Some((1, "paso 1 obj[00040003].rot.y: nativo -122617856 port 121634816"))
+thread 'soldado_da_su_primer_paso_en_el_origen' (9756) panicked at tools\oraculo\tests\t4_m04.rs:1951:5:
+nivel_3_2: Some((1, "paso 1 obj[00040003].rot.y: nativo -122617856 port 121634816"))
+test result: FAILED. 3 passed; 1 failed; 0 ignored; 0 measured; 61 filtered out; finished in 1.60s
+HECHO

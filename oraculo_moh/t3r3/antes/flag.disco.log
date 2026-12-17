@@ -1,0 +1,11 @@
+   Compiling sim v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T3R3_antes\crates\sim)
+   Compiling game v0.1.0 (C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T3R3_antes\crates\game)
+    Finished `release` profile [optimized] target(s) in 33.29s
+     Running tests\disco.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_antes\release\build\game/5853e8b66720ffe8\out\disco-5853e8b66720ffe8.exe)
+
+running 2 tests
+test el_muerto_no_toca_la_ametralladora_fija ... ok
+test la_ametralladora_fija_de_1_1 ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 24 filtered out; finished in 0.42s
+

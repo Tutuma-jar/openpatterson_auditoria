@@ -1,0 +1,9 @@
+    Finished `release` profile [optimized] target(s) in 0.85s
+     Running tests\t4_m04.rs (C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision\release\build\oraculo/bd77cffa570f5807\out\t4_m04-bd77cffa570f5807.exe)
+
+running 1 test
+T4R consultas: {(31, 1): 107, (31, 3): 12, (31, 19): 229, (46, 8): 1083, (46, 9): 4740, (46, 11): 342, (46, 12): 521, (46, 13): 112, (46, 14): 1, (46, 15): 424, (46, 16): 1795, (46, 17): 134, (46, 18): 108}
+test t4r_consulta_escala ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 69 filtered out; finished in 4.84s
+

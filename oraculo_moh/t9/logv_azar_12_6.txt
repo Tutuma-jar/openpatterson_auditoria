@@ -1,0 +1,6 @@
+error: el nativo salió con Some(101): 
+
+thread 'main' (1616) panicked at src\principal.rs:301:63:
+C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t9${LISTA:-lista_a.txt}: The system cannot find the file specified. (os error 2)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+

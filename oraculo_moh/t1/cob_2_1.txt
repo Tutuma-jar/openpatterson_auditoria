@@ -1,0 +1,1070 @@
+# función	veces	primer_paso	dónde
+Abs	0	-1	src/level/ai_sight.c:90
+AddPrim	0	-1	SDK 0x8001DD10
+AiBlock_Alloc	1	5	src/level/objects.c:1942
+Ai_AvoidWalls	0	-1	src/level/anim.c:397
+Ai_CanSee	0	-1	src/level/anim_cmd.c:894
+Ai_Chase	0	-1	src/level/anim.c:549
+Ai_ClearMoveFlags	0	-1	src/level/anim_cmd.c:1167
+Ai_FindScenePoint	0	-1	src/level/anim.c:742
+Ai_FollowPath	0	-1	src/level/anim.c:625
+Ai_GoToPoint	0	-1	src/level/anim.c:608
+Ai_GoToScenePoint	0	-1	src/level/anim.c:568
+Ai_HasLineOfSight	0	-1	src/level/ai_sight.c:53
+Ai_InPlayerSights	0	-1	src/level/ai_sight.c:117
+Ai_InSightsOf	0	-1	src/level/ai_sight.c:212
+Ai_ReleaseScenePoint	1	6	src/level/anim_cmd.c:1132
+Ai_ResetSize	2	6	src/level/anim_cmd.c:1153
+Ai_SetScenePoint	0	-1	src/level/ai_sight.c:296
+Ai_Step	1	6	src/level/anim.c:703
+Ai_TurnToward	0	-1	src/level/anim.c:459
+Alarm_Create	0	-1	src/level/prop.c:704
+Alarm_OnDelete	0	-1	src/level/prop.c:833
+Alarm_Reset	1	0	src/level/enemy_attach.c:810
+Alarm_Start	0	-1	src/level/prop.c:847
+Alarm_Update	0	-1	src/level/prop.c:788
+AlignUp	6	5	src/level/script.c:1427
+AllocateHandlerRegistration	215	0	src/level/script.c:566
+Angle_Wrap	0	-1	src/level/ai_sight.c:79
+AnimCmd_AddRot	0	-1	src/level/anim_cmd.c:764
+AnimCmd_AddSpeed	0	-1	src/level/anim_cmd.c:265
+AnimCmd_AddSpin	0	-1	src/level/anim_cmd.c:746
+AnimCmd_AddVar	0	-1	src/level/anim_cmd.c:866
+AnimCmd_AimScenePoint	0	-1	src/level/anim_cmd.c:1581
+AnimCmd_Alarm	0	-1	src/level/anim_cmd.c:1774
+AnimCmd_AndVar	0	-1	src/level/anim_cmd.c:852
+AnimCmd_ApplyLights	0	-1	src/level/anim_cmd.c:613
+AnimCmd_Call	7	5	src/level/anim_cmd.c:1544
+AnimCmd_ClearFlags	0	-1	src/level/anim_cmd.c:512
+AnimCmd_ClearTriggers	0	-1	src/level/anim_cmd.c:1756
+AnimCmd_Delete	0	-1	src/level/anim_cmd.c:571
+AnimCmd_FaceObj	0	-1	src/level/anim_cmd.c:1705
+AnimCmd_FindNearest	0	-1	src/level/anim_cmd.c:1299
+AnimCmd_FindScenePoint	0	-1	src/level/anim_cmd.c:1308
+AnimCmd_ForceAnim	1	6	src/level/anim_cmd.c:628
+AnimCmd_Frame	5	0	src/level/anim_cmd.c:20
+AnimCmd_GetAnim1	0	-1	src/level/anim_cmd.c:1624
+AnimCmd_GetQuadrant	0	-1	src/level/anim_cmd.c:1510
+AnimCmd_GetScenePoint	0	-1	src/level/anim_cmd.c:1320
+AnimCmd_Goto	0	-1	src/level/anim_cmd.c:307
+AnimCmd_GotoB	3	6	src/level/anim_cmd.c:773
+AnimCmd_HasAnim	0	-1	src/level/anim_cmd.c:1697
+AnimCmd_If	20	0	src/level/anim_cmd.c:788
+AnimCmd_LeaveGround	0	-1	src/level/anim_cmd.c:524
+AnimCmd_Move	0	-1	src/level/anim_cmd.c:287
+AnimCmd_MulVar	0	-1	src/level/anim_cmd.c:884
+AnimCmd_Nop11	0	-1	src/level/anim_cmd.c:347
+AnimCmd_Nop15	0	-1	src/level/anim_cmd.c:495
+AnimCmd_Nop43	0	-1	src/level/anim_cmd.c:861
+AnimCmd_Nop9	0	-1	src/level/anim_cmd.c:335
+AnimCmd_Null49	0	-1	src/level/anim_cmd.c:1835
+AnimCmd_OrVar	0	-1	src/level/anim_cmd.c:844
+AnimCmd_PlaySound	0	-1	src/level/anim_cmd.c:155
+AnimCmd_ProbeMove	0	-1	src/level/anim_cmd.c:1631
+AnimCmd_Query	2	5	src/level/anim_cmd.c:999
+AnimCmd_RandomVar	1	6	src/level/anim_cmd.c:641
+AnimCmd_RandomVarRare	0	-1	src/level/anim_cmd.c:720
+AnimCmd_RequestTo	0	-1	src/level/anim_cmd.c:1642
+AnimCmd_Return	7	5	src/level/anim_cmd.c:1564
+AnimCmd_SendMsg	0	-1	src/level/anim_cmd.c:1767
+AnimCmd_SendMsgSelf	0	-1	src/level/anim_cmd.c:1673
+AnimCmd_SetAccel	0	-1	src/level/anim_cmd.c:232
+AnimCmd_SetAlpha	0	-1	src/level/anim_cmd.c:1664
+AnimCmd_SetAmbient	0	-1	src/level/anim_cmd.c:604
+AnimCmd_SetAnim	6	0	src/level/anim_cmd.c:322
+AnimCmd_SetAnim1	1	6	src/level/anim_cmd.c:1605
+AnimCmd_SetAnimChance	0	-1	src/level/anim_cmd.c:539
+AnimCmd_SetBehaviour	2	6	src/level/anim_cmd.c:1172
+AnimCmd_SetFlags	2	0	src/level/anim_cmd.c:500
+AnimCmd_SetLightColor	0	-1	src/level/anim_cmd.c:578
+AnimCmd_SetLightDir	0	-1	src/level/anim_cmd.c:591
+AnimCmd_SetMasks	0	-1	src/level/anim_cmd.c:115
+AnimCmd_SetOnObj	0	-1	src/level/anim_cmd.c:665
+AnimCmd_SetPartKinds	0	-1	src/level/anim_cmd.c:352
+AnimCmd_SetRot	0	-1	src/level/anim_cmd.c:755
+AnimCmd_SetScenePoint	0	-1	src/level/anim_cmd.c:1439
+AnimCmd_SetSemiTrans	2	0	src/level/anim_cmd.c:619
+AnimCmd_SetSpeed	4	5	src/level/anim_cmd.c:240
+AnimCmd_SetSpin	3	5	src/level/anim_cmd.c:737
+AnimCmd_SetTrigger	43	0	src/level/anim_cmd.c:387
+AnimCmd_SetTriggerAlt	38	0	src/level/anim_cmd.c:392
+AnimCmd_SetVar	31	0	src/level/anim_cmd.c:530
+AnimCmd_SnapToGoal	0	-1	src/level/anim_cmd.c:1682
+AnimCmd_SnapToScenePoint	0	-1	src/level/anim_cmd.c:1466
+AnimCmd_Spawn	0	-1	src/level/anim_cmd.c:551
+AnimCmd_StateTo	0	-1	src/level/anim_cmd.c:1653
+AnimCmd_StopAnim1	1	5	src/level/anim_cmd.c:1616
+AnimCmd_SubVar	0	-1	src/level/anim_cmd.c:875
+AnimCmd_TurnBack	0	-1	src/level/anim_cmd.c:340
+AnimCmd_Wait	7	0	src/level/anim_cmd.c:561
+AnimCmd_XorVar	0	-1	src/level/anim_cmd.c:835
+AnimProp_Create	0	-1	src/level/prop.c:515
+AnimProp_Update	0	-1	src/level/prop.c:509
+AnimSpinProp_Create	0	-1	src/level/spin_prop.c:23
+AnimSpinProp_Update	0	-1	src/level/spin_prop.c:8
+Anim_EvalArg	156	0	src/level/anim_cmd.c:2077
+Anim_Exec	186	0	src/level/anim_cmd.c:2095
+Anim_SetTrigger	81	0	src/level/anim_cmd.c:397
+ApplyMatrixLV	16	1	SDK 0x800163E8
+ApplyMatrixSV	0	-1	SDK 0x8001DAE0
+ApplyRotMatrix	9	0	SDK 0x8001556C
+Attachment_Draw	3	6	src/level/objects.c:1869
+Attachment_Fall	0	-1	src/level/enemy_attach.c:179
+Attachment_Launch	0	-1	src/level/enemy_attach.c:263
+Attachment_Place	2	6	src/level/enemy_attach.c:88
+Attachment_SetGteMatrix	2	6	src/level/objects.c:1853
+Attachment_VertWorldPos	0	-1	src/level/matrix.c:217
+Attachments_Draw	1	6	src/level/objects.c:1889
+Blood_Add	0	-1	src/level/blood.c:159
+Blood_Draw	0	-1	src/level/blood.c:210
+Blood_Land	0	-1	src/level/blood.c:345
+Blood_Update	1	6	src/level/blood.c:379
+BoxProp_Create	0	-1	src/level/prop.c:618
+BoxProp_Draw	0	-1	src/level/prop.c:608
+Box_InView	3	6	src/level/matrix.c:244
+Bullet_Create	0	-1	src/level/projectile.c:1223
+Bullet_PullBack	0	-1	src/level/enemy_attach.c:321
+Burst_Create	0	-1	src/level/particles.c:1049
+Burst_Draw	0	-1	src/level/particles.c:688
+Burst_Spawn	0	-1	src/level/particles.c:1113
+Burst_Update	0	-1	src/level/particles.c:858
+CDCallback1	6	0	src/main/main_text2.c:345
+CDCallback2	6	0	src/main/main_text2.c:360
+Camera_BuildMatrix	6	1	src/level/camera.c:705
+Camera_Create	1	0	src/level/camera.c:308
+Camera_Follow	6	1	src/level/camera.c:494
+Camera_FromAnim	0	-1	src/level/camera.c:128
+Camera_Init	2	0	src/level/camera.c:251
+Camera_OnDelete	0	-1	src/level/camera.c:208
+Camera_PoseModel	5	1	src/level/camera.c:56
+Camera_ResetOffsets	2	0	src/level/camera.c:218
+Camera_SetEyeExtra	2	0	src/level/camera.c:13
+Camera_SetTarget	1	0	src/level/camera.c:683
+Camera_Shake	0	-1	src/level/camera.c:23
+Camera_StepOffsets	6	1	src/level/camera.c:40
+Camera_Update	6	1	src/level/camera.c:163
+Camera_UpdateLookAt	6	1	src/level/camera.c:368
+Camera_UpdateView	6	1	src/level/camera.c:753
+CdBuildFileName	8	0	src/level/cd.c:73
+CdFindInDir	14	0	src/main/main_text2.c:913
+CdGetRootDir	1	0	src/main/main_text2.c:728
+CdLoadFail_Stub	0	-1	src/level/cd.c:33
+CdLoadFile	2	0	src/main/main_text2.c:226
+CdLoadFileBestFit	1	0	src/level/cd.c:603
+CdMakePath	7	0	src/main/main_text2.c:159
+CdReadSectors	15	0	src/main/main_text2.c:706
+CdSearchFile	10	0	src/main/main_text2.c:763
+CdStream_Init	1	0	src/level/cd.c:53
+CdStream_OnRead	17	0	src/level/cd.c:37
+CdStream_Open	1	0	src/level/cd.c:231
+CdStream_Read	2	0	src/level/cd.c:194
+CdStream_Refill	1	0	src/level/cd.c:217
+Cd_LoadFileRetry	4	0	src/level/cd.c:341
+Cd_WaitRead	2	0	src/level/cd.c:292
+ClearImage	0	-1	SDK 0x80016FBC
+ClearOTag	0	-1	SDK 0x80017164
+ClearOTagR	0	-1	SDK 0x8001722C
+Coll_FindFloor	0	-1	src/level/collide.c:131
+Coll_FindFloorCopy	0	-1	src/level/collide.c:181
+Coll_FindPoly	0	-1	src/level/collide.c:100
+Coll_FloorAt	0	-1	src/level/collide.c:517
+Coll_HeightAt	0	-1	src/level/collide.c:85
+Coll_PointInTri	0	-1	src/level/collide.c:19
+Coll_RayTris	0	-1	src/level/collide.c:251
+Coll_TraceTree	0	-1	src/level/collide.c:342
+Coll_TraceZone	0	-1	src/level/collide.c:557
+Coll_WorldFloorAt	0	-1	src/level/collide.c:675
+CompStream_IsLoaded	0	-1	src/level/scene.c:203
+CompStream_ListMissing	2	3	src/level/scene.c:219
+CompStream_ListSpare	2	3	src/level/scene.c:259
+CompStream_NotWanted	0	-1	src/level/scene.c:245
+CompStream_Reset	1	0	src/level/scene.c:196
+CompStream_SetZone	0	-1	src/level/scene.c:279
+CompStream_Step	2	3	src/level/scene.c:290
+CompTri_Project	0	-1	src/main/game_80010000.c:0
+CompTri_Project2P	0	-1	src/main/game_80010000.c:0
+CompTri_Shade	0	-1	src/main/game_80010000.c:0
+CompTri_Shade2P	0	-1	src/main/game_80010000.c:0
+Comp_BoxOverlap	0	-1	src/main/game_80010000.c:0
+Comp_BoxOverlap2P	0	-1	src/main/game_80010000.c:0
+Compartment_CullTree	20	1	src/level/tsp.c:153
+Compartment_CullTreeAsm	0	-1	src/main/game_80010000.c:0
+Compartment_Draw	20	1	src/level/tsp.c:204
+Compartment_DrawPolys	20	1	src/main/game_80010000.c:0
+Compartment_DrawPolys2P	0	-1	src/main/game_80010000.c:0
+Compartment_DrawWire	0	-1	src/level/free_later.c:82
+Compartment_Free	0	-1	src/level/scene.c:99
+Compartment_LoadNow	4	0	src/level/tsp.c:487
+Compartment_VisAtCamera	20	1	src/level/tsp.c:565
+Compartments_LoadInitial	1	0	src/level/scene.c:123
+CreateCameraAndPlayer	1	0	src/level/load_scene.c:432
+CreateHandlerRegData	2	0	src/level/script.c:530
+CreatePlayer_Stub	0	-1	src/level/load_scene.c:382
+CtlActionHeld	11	1	src/level/control.c:24
+CtlActionPressed	29	1	src/level/control.c:38
+CtlAxisApplyCalibration	8	0	src/level/control.c:329
+CtlAxisDefaultCalibration	8	0	src/level/control.c:308
+CtlAxisDefaultCalibrationAll	2	0	src/level/control.c:320
+CtlAxisRead	17	1	src/level/control.c:245
+CtlAxisSetScale	22	0	src/level/control.c:209
+CtlAxisSetup	8	0	src/level/control.c:192
+CtlAxisValue	17	1	src/level/control.c:275
+CtlAxisValueWith	0	-1	src/level/control.c:282
+CtlDigitalGetMax	0	-1	src/level/control.c:126
+CtlDigitalSetAccel	8	0	src/level/control.c:117
+CtlDigitalSetValue	14	0	src/level/control.c:84
+CtlDigitalSetup	8	0	src/level/control.c:66
+CtlDigitalUpdate	24	1	src/level/control.c:133
+CtlGetAimMode	6	1	src/level/control.c:303
+CtlLoadScheme	2	0	src/level/control.c:351
+CtlSetAction	18	0	src/level/control.c:18
+CtlSetAimMode	2	0	src/level/control.c:298
+Debris_Create	0	-1	src/level/debris.c:233
+Debris_Draw	0	-1	src/level/debris.c:9
+Debris_Update	0	-1	src/level/debris.c:184
+Debris_UpdateParts	0	-1	src/level/debris.c:149
+DebugPrintf	0	-1	src/level/script.c:56
+Decal_Add	0	-1	src/level/decal.c:206
+Decal_FitOnX	0	-1	src/level/decal.c:54
+Decal_FitOnY	0	-1	src/level/decal.c:7
+Decal_FitOnZ	0	-1	src/level/decal.c:99
+Decal_InitPrim	0	-1	src/level/tsp.c:228
+Decal_SetQuad	0	-1	src/level/decal.c:144
+Decals_Draw	5	1	src/level/tsp.c:290
+Decals_Reset	1	0	src/level/main_loop.c:324
+DelayedSound_Create	0	-1	src/level/delayed_sound.c:24
+DelayedSound_Update	0	-1	src/level/delayed_sound.c:8
+DeleteTSPFile	0	-1	src/level/tsp.c:512
+DirCacheAdd	14	0	src/main/main_text2.c:992
+Dog_Create	0	-1	src/level/dog.c:107
+Dog_Draw	0	-1	src/level/dog.c:27
+Dog_OnCollide	0	-1	src/level/dog.c:96
+Dog_OnDamage	0	-1	src/level/dog.c:48
+Dog_OnDelete	0	-1	src/level/dog.c:67
+Dog_Update	0	-1	src/level/dog.c:8
+DrawCtx_SetEnvs	1	0	src/level/display.c:23
+DrawCtx_SetViewSize	1	0	src/level/display.c:17
+DrawFrame	5	1	src/level/display.c:83
+DrawNoModel_Stub	2	6	src/level/matrix.c:121
+DrawOTag	0	-1	SDK 0x800172D8
+DrawSyncCallback	0	-1	SDK 0x80016D40
+DsDataCallback	0	-1	SDK 0x8001D0F0
+DsInit	0	-1	SDK 0x80019E20
+DsIntToPos	0	-1	SDK 0x8001ADD8
+DsPosToInt	0	-1	SDK 0x8001AEE8
+DsRead	0	-1	SDK 0x80019220
+DsReadCallback	0	-1	SDK 0x80019640
+DsReadSync	0	-1	SDK 0x800195D0
+DsReadyCallback	0	-1	SDK 0x8001D1B0
+DsSyncCallback	0	-1	SDK 0x8001D140
+DustPuff_Add	0	-1	src/level/blood.c:6
+DustPuffs_Draw	0	-1	src/level/blood.c:24
+DustPuffs_Update	1	6	src/level/blood.c:135
+EnemyMeshPool_Alloc	1	5	src/level/enemy_pool.c:109
+EnemyMeshPool_FreePtr	0	-1	src/level/enemy_pool.c:68
+EnemyMeshPool_FreeSlot	10	0	src/level/enemy_pool.c:59
+EnemyMeshPool_Release	0	-1	src/level/enemy_pool.c:83
+EnemyObjPool_Alloc	1	5	src/level/enemy_pool.c:177
+EnemyObjPool_FreePtr	0	-1	src/level/enemy_pool.c:136
+EnemyObjPool_FreeSlot	10	0	src/level/enemy_pool.c:130
+EnemyObjPool_Release	0	-1	src/level/enemy_pool.c:151
+EnemyPools_Reset	2	0	src/level/enemy_pool.c:10
+EnemyPools_Update	5	0	src/level/enemy_pool.c:23
+EnemyUpdate_Stub	0	-1	src/level/enemy.c:480
+Enemy_AlertOthers	1	6	src/level/enemy_attach.c:785
+Enemy_AlertStep	6	1	src/level/enemy_attach.c:818
+Enemy_Create	1	5	src/level/enemy.c:484
+Enemy_Draw	1	6	src/level/enemy.c:383
+Enemy_Fire	1	6	src/level/enemy_attach.c:358
+Enemy_FreeAttachments	0	-1	src/level/enemy_attach.c:44
+Enemy_InitAttachments	1	5	src/level/enemy_attach.c:56
+Enemy_OnCollide	0	-1	src/level/enemy.c:433
+Enemy_OnDamage	0	-1	src/level/enemy.c:208
+Enemy_OnDelete	0	-1	src/level/enemy.c:444
+Enemy_OnGoalSet	0	-1	src/level/enemy.c:680
+Enemy_OnTouch	1	6	src/level/enemy_attach.c:730
+Enemy_PlaceAttachment	2	6	src/level/enemy_attach.c:174
+Enemy_SetAttachments	0	-1	src/level/enemy_attach.c:621
+Enemy_SetRangeVars	1	6	src/level/enemy.c:129
+Enemy_SpawnHitFx	0	-1	src/level/enemy_attach.c:537
+Enemy_Update	1	6	src/level/enemy.c:157
+Enemy_UpdateAttachments	1	6	src/level/enemy.c:14
+Entity_HasTag	0	-1	src/level/event.c:209
+Entity_OnLeave	0	-1	src/level/spawn.c:129
+Entity_OnPlayerEnter	0	-1	src/level/spawn.c:147
+Entity_RelocBase	99	0	src/level/spawn.c:263
+Entity_RelocClass2	6	0	src/level/spawn.c:274
+Entity_RelocClass3	10	0	src/level/spawn.c:284
+Entity_RelocClass6	47	0	src/level/spawn.c:279
+Entity_ShareTag	73	5	src/level/event.c:235
+Entity_Spawn	4	0	src/level/spawn.c:231
+Entity_SpawnOnce	4	0	src/level/event.c:12
+Entity_SpawnPosed	3	5	src/level/objects.c:2004
+Explosion_Create	0	-1	src/level/explosion.c:351
+Explosion_Draw	0	-1	src/level/explosion.c:48
+Explosion_OnDelete	0	-1	src/level/explosion.c:318
+Explosion_PlaySound	0	-1	src/level/projectile.c:21
+Explosion_Update	0	-1	src/level/explosion.c:199
+Explosion_UpdateParts	0	-1	src/level/explosion.c:125
+Fatal_ShowCode	0	-1	src/level/sky.c:607
+FileList_Add	7	0	src/level/cd.c:112
+FileList_Find	4	0	src/level/cd.c:531
+FileList_Free	0	-1	src/level/cd.c:164
+FindPlayerStart	3	0	src/level/spawn.c:394
+FinishCompartmentLoad	0	-1	src/level/tsp.c:474
+FixedGun_Create	0	-1	src/level/prop.c:434
+FixedGun_Draw	0	-1	src/level/prop.c:208
+FixedGun_OnTouch	0	-1	src/level/prop.c:424
+FixedGun_Update	0	-1	src/level/prop.c:236
+Flash_Draw	6	1	src/level/particles.c:32
+Flash_Init	2	0	src/level/particles.c:22
+Flash_Trigger	0	-1	src/level/particles.c:15
+Floor_FindPoly	8	1	src/level/floor.c:131
+Floor_HeightAt	8	1	src/level/floor.c:115
+Floor_ListZones	8	0	src/level/floor.c:12
+Floor_PointInTri	238	1	src/level/floor.c:49
+Floor_ZoneAt	32	0	src/level/floor.c:25
+FormatNumber	4	0	src/level/projectile.c:1482
+FrameEnd_Stub	5	0	src/level/objects.c:889
+Frame_Begin	5	1	src/level/display.c:124
+Frame_Flush	5	1	src/level/display.c:110
+Frame_IdleStep	8	1	src/level/idle.c:14
+Frame_IdleWork	0	-1	src/level/idle.c:40
+Frame_Sync	5	1	src/level/idle.c:59
+Frame_VSyncCallback	11	0	src/level/idle.c:117
+Frame_Wait	5	1	src/level/display.c:100
+FreeHandlerRegData	3	0	src/level/script.c:556
+FreeHandlerRegistration	3	5	src/level/script.c:588
+FreeLater_Flush	1	0	src/level/free_later.c:290
+FreeLater_Reset	1	0	src/level/free_later.c:263
+FreeLater_Update	5	0	src/level/free_later.c:273
+FreeLevelData	1	0	src/level/load_scene.c:194
+FreeRenderObject	6	0	src/level/objects.c:595
+Func_AddObjective	3	0	src/level/script.c:1640
+Func_CompleteObjective	0	-1	src/level/script.c:1653
+Func_DeleteObj	0	-1	src/level/script.c:1582
+Func_Effect	0	-1	src/level/script.c:1591
+Func_HasTag	0	-1	src/level/script.c:1686
+Func_IsObjectiveDone	0	-1	src/level/script.c:1658
+Func_PlaySound	0	-1	src/level/script.c:1599
+Func_Query	0	-1	src/level/script.c:1630
+Func_RegisterMsg	215	0	src/level/script.c:1465
+Func_RemoveObjective	0	-1	src/level/script.c:1648
+Func_SendMsg	2	5	src/level/script.c:1542
+Func_SendMsgTo	0	-1	src/level/script.c:1551
+Func_SetGoal	0	-1	src/level/script.c:1710
+Func_SetLevelState	2	0	src/level/script.c:1622
+Func_SetScriptFlags	1	5	src/level/script.c:1567
+Func_SetTexAnimFrame	0	-1	src/level/script.c:1670
+Func_ShareTag	0	-1	src/level/script.c:1696
+Func_ShowText	0	-1	src/level/script.c:1678
+Func_Spawn	4	0	src/level/script.c:1574
+Func_StepTexAnim	0	-1	src/level/script.c:1665
+Func_StopSound	0	-1	src/level/script.c:1616
+Func_UnregisterMsg	3	5	src/level/script.c:1506
+GetClut	7	0	SDK 0x8001BA18
+GetHandlerRec	296	0	src/level/script.c:1446
+GetTPage	7	0	SDK 0x8001B968
+Grenade_Create	0	-1	src/level/projectile.c:1167
+Grenade_HandleRequests	0	-1	src/level/projectile.c:445
+Grenade_OnDamage	0	-1	src/level/projectile.c:416
+Gte_SetObjMatrix	6	1	src/level/matrix.c:69
+Gte_SetPlayerMatrix	5	1	src/level/matrix.c:7
+Gte_SetPosRotScale	0	-1	src/level/matrix.c:99
+Handle_Clear	1210	0	src/level/objects.c:2097
+Handle_DeleteMarked	2	3	src/level/objects.c:2154
+Handle_Index	37	0	src/level/objects.c:2092
+Handle_IsObject	434	0	src/level/objects.c:2057
+Handle_IsStale	458	0	src/level/objects.c:2103
+Handle_Make	8	0	src/level/objects.c:2083
+Handle_MarkForDelete	1	1	src/level/objects.c:2148
+Handle_Register	8	0	src/level/objects.c:2117
+Handle_Set	1279	0	src/level/objects.c:2073
+HealthPickup_Init	0	-1	src/level/pickup.c:79
+HealthPickup_OnTouch	0	-1	src/level/pickup.c:14
+HealthRing_Init	1	0	src/level/hit_indicator.c:56
+HeapAlloc	30	0	src/main/main_text2.c:424
+HeapCalloc	8	0	src/main/main_text2.c:499
+HitIndicator_Draw	5	1	src/level/hit_indicator.c:174
+HitIndicator_InitArrows	1	0	src/level/hit_indicator.c:21
+HitIndicator_InitQuad	2	0	src/level/hit_indicator.c:9
+HitIndicator_SetQuad	5	1	src/level/hit_indicator.c:95
+HitIndicator_Show	0	-1	src/level/hit_indicator.c:231
+InitDisplay	1	0	src/level/display.c:50
+InitGeom	0	-1	SDK 0x8001BAA0
+InitHeap	2	0	src/main/main_text2.c:380
+InitLevel	1	0	src/level/main_loop.c:519
+InitMoon	1	0	src/level/sky.c:218
+InitNewLife	1	0	src/level/main_loop.c:354
+InitRenderObject	13	0	src/level/objects.c:355
+Ladder_Create	0	-1	src/level/builtin.c:78
+Ladder_Update	0	-1	src/level/builtin.c:61
+LevelEntry_Stub	1	0	src/level/cd.c:59
+LevelExit3_Stub	0	-1	src/level/screen.c:175
+LevelExit4_Stub	0	-1	src/level/screen.c:179
+LevelFree_Stub	0	-1	src/level/builtin.c:21
+LevelInit_Stub	0	-1	src/level/main_loop.c:47
+LevelNoRun_Stub	0	-1	src/level/screen.c:188
+LevelRun_Check	1	0	src/level/screen.c:183
+Level_Exit	0	-1	src/level/main_loop.c:467
+Level_InitHud	1	0	src/level/builtin.c:9
+Level_InitSystems	1	0	src/level/main_loop.c:52
+Level_ReadOptions	1	0	src/level/cd.c:719
+Level_ResetGraph	1	0	src/level/main_loop.c:41
+Level_Respawn	0	-1	src/level/main_loop.c:541
+Level_Run	1	0	src/level/main_loop.c:893
+Level_SetState	2	0	src/level/event.c:65
+Level_ShowEndScreen	0	-1	src/level/main_loop.c:1043
+LoadImage	0	-1	SDK 0x8001704C
+LoadOverlayFile	1	0	src/main/main_text2.c:688
+LoadPaths	1	0	src/level/spawn.c:368
+LoadPropertySets	1	0	src/level/load_scene.c:356
+LoadScene	1	0	src/level/load_scene.c:568
+LoadTexture	0	-1	src/level/load_scene.c:59
+MainLoop	5	0	src/level/main_loop.c:98
+Matrix_FromPosRotScale	17	1	src/level/matrix.c:85
+Matrix_ToAngles	0	-1	src/level/enemy_attach.c:303
+Mem_AllocFromSizes	1	0	src/level/cd.c:555
+Mem_FreeLater	2	0	src/level/free_later.c:252
+Moon_Draw	0	-1	src/level/sky.c:48
+Moon_InitPrims	0	-1	src/level/sky.c:31
+MoveImage	0	-1	SDK 0x800170AC
+MsgEvent_HasReceiver	4	5	src/level/script.c:1732
+MsgPickup_Init	0	-1	src/level/pickup.c:139
+MsgPickup_OnTouch	0	-1	src/level/pickup.c:143
+MsgSys_Init	2	0	src/level/script.c:308
+MsgSys_PendingCount	0	-1	src/level/script.c:363
+MsgSys_ProcessNextMessage	10	1	src/level/script.c:373
+MsgSys_ProcessPendingMessages	0	-1	src/level/script.c:396
+MsgSys_Shutdown	1	0	src/level/script.c:348
+Msg_Initialize	105	0	src/level/script.c:459
+Msg_Send	2	5	src/level/script.c:358
+Msg_SendMessageDirectly	106	0	src/level/script.c:417
+MulMatrix2	15	1	SDK 0x8001BD08
+Music_AllocSpu	1	0	src/level/music.c:15
+Music_KeyOn	1	0	src/level/music.c:122
+Music_OnIrq	0	-1	src/level/music.c:50
+Music_OnTransfer	0	-1	src/level/music.c:29
+Music_Rewind	0	-1	src/level/music.c:111
+Music_Start	1	0	src/level/music.c:63
+Music_Stop	1	0	src/level/music.c:143
+MuteVoices	0	-1	src/level/main_loop.c:644 static
+NewLife_Stub	1	0	src/level/builtin.c:17
+ObjDef_Find	23	0	src/level/objects.c:321
+ObjDef_Get	264	0	src/level/objects.c:308
+ObjDef_InitFromTSP	4	0	src/level/tsp.c:359
+ObjDef_RelocAnims	5	0	src/level/anim.c:145
+ObjDef_RelocVerts	0	-1	src/level/load_scene.c:76
+ObjDef_Relocate	33	0	src/level/load_scene.c:388
+ObjFromHandle	0	-1	src/level/level.h:3506 static
+ObjLights_Stub	0	-1	src/level/matrix.c:125
+ObjList_Append	0	-1	src/level/objects.c:878
+ObjList_InsertAfterCamera	7	0	src/level/objects.c:866
+ObjList_Remove	1	1	src/level/objects.c:893
+Obj_AndVar	0	-1	src/level/anim_cmd.c:1898
+Obj_AngleTo	0	-1	src/level/anim.c:174
+Obj_ApplyAnimMotion	10	0	src/level/anim.c:7
+Obj_ApplyLights	0	-1	src/level/objects.c:1901
+Obj_BoundsInView	3	6	src/level/matrix.c:333
+Obj_BoundsTouch	6	1	src/level/obj_collide.c:956
+Obj_CalcHitPoints	13	1	src/level/obj_collide.c:1143
+Obj_CalcPartsBox	0	-1	src/level/obj_collide.c:1052
+Obj_CheckAnimTriggers	10	0	src/level/anim.c:288
+Obj_CheckTriggers	7	1	src/level/trigger.c:435
+Obj_ClearPartsTouched	28	1	src/level/obj_collide.c:16
+Obj_ClearVars	8	0	src/level/anim_cmd.c:2060
+Obj_Collide	2	1	src/level/obj_collide.c:423
+Obj_CollideAll	6	1	src/level/objects.c:1097
+Obj_Create	8	0	src/level/objects.c:754
+Obj_DefaultDraw	8	1	src/level/objects.c:137
+Obj_DefaultOnDamage	0	-1	src/level/obj_collide.c:633
+Obj_Delete	1	1	src/level/objects.c:916
+Obj_DirToLocal	1	6	src/level/obj_collide.c:219
+Obj_DisarmParts	0	-1	src/level/obj_collide.c:41
+Obj_DistXZ	0	-1	src/level/enemy_attach.c:13
+Obj_DrawAll	5	1	src/level/objects.c:1446
+Obj_DrawModel	6	1	src/level/objects.c:1815
+Obj_FacesAlong	0	-1	src/level/obj_collide.c:589
+Obj_FindByType	1	5	src/level/objects.c:1929
+Obj_FindFloor	8	0	src/level/floor.c:304
+Obj_FindNearest	0	-1	src/level/ai_sight.c:420
+Obj_FindNearestOfType	0	-1	src/level/ai_sight.c:387
+Obj_FindTriggers	7	1	src/level/trigger.c:378
+Obj_FloorHeight	8	0	src/level/floor.c:318
+Obj_GetPos	0	-1	src/level/projectile.c:885
+Obj_GetRot	0	-1	src/level/projectile.c:835
+Obj_GetVar	46	0	src/level/anim_cmd.c:1904
+Obj_Hurt	0	-1	src/level/obj_collide.c:117
+Obj_InViewDist	2	6	src/level/objects.c:58
+Obj_InitDefaults	8	0	src/level/objects.c:657
+Obj_IsDying	3	5	src/level/script.c:60
+Obj_JointPos	1	6	src/level/matrix.c:212
+Obj_LeaveGround	0	-1	src/level/spawn.c:258
+Obj_Move	9	1	src/level/objects.c:1488
+Obj_NotifyTriggers	0	-1	src/level/trigger.c:461
+Obj_OnGoalSet	0	-1	src/level/objects.c:2028
+Obj_OrVar	0	-1	src/level/anim_cmd.c:1893
+Obj_PartsTouch	2	1	src/level/obj_collide.c:904
+Obj_PlaceAtEntity	5	0	src/level/spawn.c:20
+Obj_PointsToLocal	1	6	src/level/obj_collide.c:234
+Obj_PoseSkeleton	6	1	src/level/pose.c:389
+Obj_ProbeMove	0	-1	src/level/ai_sight.c:464
+Obj_QuadrantOf	0	-1	src/level/ai_sight.c:12
+Obj_RayParts	0	-1	src/level/obj_collide.c:808
+Obj_RayPartsFromPrev	0	-1	src/level/obj_collide.c:898
+Obj_RotMatrix	3	6	src/level/objects.c:297
+Obj_SavePrevPos	9	1	src/level/objects.c:1480
+Obj_SetAnim	20	0	src/level/anim.c:65
+Obj_SetBoundsFromBox	0	-1	src/level/prop.c:14
+Obj_SetBoxFromPoints	2	5	src/level/obj_collide.c:56
+Obj_SetGoal	0	-1	src/level/event.c:400
+Obj_SetPartKinds	19	0	src/level/obj_collide.c:779
+Obj_SetPos	0	-1	src/level/objects.c:1808
+Obj_SetScriptFlags	1	5	src/level/script.c:301
+Obj_SetVar	68	0	src/level/anim_cmd.c:1850
+Obj_SlideOnWalls	7	1	src/level/walls.c:822
+Obj_StopOnHit	0	-1	src/level/camera.c:240
+Obj_TickOffscreen	2	6	src/level/objects.c:112
+Obj_Touches	0	-1	src/level/camera.c:233
+Obj_TraceFromPrev	0	-1	src/level/obj_collide.c:1047
+Obj_TraceLine	0	-1	src/level/obj_collide.c:286
+Obj_TraceMove	0	-1	src/level/obj_collide.c:404
+Obj_TraceSphere	0	-1	src/level/obj_collide.c:981
+Obj_UpdateAll	6	1	src/level/objects.c:958
+Obj_UpdateAnim	17	0	src/level/anim.c:193
+Obj_UpdateBounds	28	1	src/level/obj_collide.c:1230
+Obj_UpdateMatrix	36	0	src/level/objects.c:258
+Obj_UpdatePose	6	1	src/level/pose.c:483
+Obj_UpdateTriggers	7	1	src/level/trigger.c:244
+Obj_VarPtr	0	-1	src/level/anim_cmd.c:2072
+Obj_XorVar	0	-1	src/level/anim_cmd.c:1888
+ObjectDeleteHandler	1	1	src/level/objects.c:49
+Objective_Add	3	0	src/level/event.c:311
+Objective_Complete	0	-1	src/level/event.c:349
+Objective_IsDone	0	-1	src/level/event.c:371
+Objective_Remove	0	-1	src/level/event.c:333
+OpenTIM	226	0	SDK 0x8001DB80
+Ot_CheckLoop	0	-1	src/main/game_80010000.c:0
+Ot_CheckLoop2P	0	-1	src/main/game_80010000.c:0
+Ot_Splice	15	1	src/main/game_80010000.c:0
+Ot_Splice2P	0	-1	src/main/game_80010000.c:0
+OuterProduct12	12	1	SDK 0x80016578
+PadButtonsPressed	12	1	src/level/pad.c:24
+PadClearPrevious	0	-1	src/level/anim_cmd.c:712
+PadGetState	0	-1	SDK 0x8001B3D8
+PadHistoryPressed	0	-1	src/level/pad.c:59
+PadHistoryPush	12	0	src/level/pad.c:87
+PadInit	1	0	src/level/pad.c:260
+PadInitDirect	0	-1	SDK 0x8001B228
+PadMaskTest	0	-1	src/level/pad.c:50
+PadRead	6	0	src/level/pad.c:140
+PadSetVibration	0	-1	src/level/pad.c:111
+PadStartCom	0	-1	SDK 0x8001B4A8
+PadStop	0	-1	src/level/pad.c:274
+PadStopCom	0	-1	SDK 0x8001B574
+PadUpdate	6	0	src/level/pad.c:280
+Panel_Create	0	-1	src/level/panel.c:10
+Panel_DrawAll	5	1	src/level/panel.c:35
+Panel_Free	0	-1	src/level/panel.c:71
+Panel_SetColor	0	-1	src/level/panel.c:149
+Panel_SetPos	0	-1	src/level/panel.c:76
+Panel_SetSize	0	-1	src/level/panel.c:103
+Path_FindByKey	0	-1	src/level/ai_sight.c:532
+Path_NearestPoint	0	-1	src/level/ai_sight.c:547
+PauseSprites_Link	5	1	src/level/main_loop.c:1027
+PauseSprites_Reset	0	-1	src/level/main_loop.c:1018
+Pause_StrafeEdge	0	-1	src/level/main_loop.c:548
+Pause_Update	5	0	src/level/main_loop.c:724
+Pause_YawEdge	0	-1	src/level/main_loop.c:562
+Pellet_Create	0	-1	src/level/projectile.c:1306
+PendingEntity_Drop	0	-1	src/level/builtin.c:165
+PendingEntity_Set	0	-1	src/level/builtin.c:186
+Pickup_Create	1	0	src/level/pickup.c:195
+Pickup_CreateForEntity	1	0	src/level/pickup.c:321
+Pickup_Drop	0	-1	src/level/pickup.c:264
+Pickup_DropFromProp	0	-1	src/level/pickup.c:301
+Pickup_FindKind	1	0	src/level/pickup.c:176
+Pickup_InitAmount	1	0	src/level/pickup.c:96
+Pickup_OnTouch	1	1	src/level/pickup.c:102
+Pickup_Update	1	1	src/level/pickup.c:10
+Plane_CalcD	12	1	src/level/view.c:164
+Plane_Delete	0	-1	src/level/view.c:37
+Plane_FromPoints	24	1	src/level/view.c:45
+Plane_Init	6	0	src/level/view.c:31
+PlaySfx0	0	-1	src/level/sound.c:346
+PlayerApplyOptions	2	0	src/level/player.c:296
+PlayerAxis	18	1	src/level/player.c:2276 static
+PlayerAxisWith	0	-1	src/level/player.c:2285 static
+PlayerAxisWithFlag	6	1	src/level/player.c:2296 static
+PlayerDead_Stub	0	-1	src/level/player.c:2667
+PlayerPitch	6	1	src/level/player.c:2338 static
+PlayerPitchCenter	0	-1	src/level/player.c:2356 static
+PlayerScale	12	1	src/level/player.c:2323 static
+PlayerScaleAim	0	-1	src/level/player.c:2307 static
+Player_AddAmmo	1	1	src/level/projectile.c:46
+Player_AddKills	1	0	src/level/player.c:2571
+Player_AimCamera	8	0	src/level/player.c:1062
+Player_CenterCrosshair	0	-1	src/level/player.c:2218
+Player_ClimbLadder	0	-1	src/level/player.c:2243
+Player_Control	6	1	src/level/player.c:2365
+Player_CountHit	0	-1	src/level/player.c:2611
+Player_CountHitTaken	0	-1	src/level/player.c:2596
+Player_CountMelee	0	-1	src/level/player.c:2627
+Player_Create	1	0	src/level/player.c:1153
+Player_Crouch	0	-1	src/level/player.c:96
+Player_Die	0	-1	src/level/player.c:210
+Player_Draw	5	1	src/level/player.c:967
+Player_DrawAimCross	0	-1	src/level/player.c:1399
+Player_DrawCrosshair	5	1	src/level/player.c:1436
+Player_DrawHud	5	1	src/level/player.c:2561
+Player_DrawScope	0	-1	src/level/player.c:837
+Player_Fire	0	-1	src/level/player.c:1658
+Player_GetCtlMode	7	0	src/level/player.c:1015
+Player_HolsterWeapon	0	-1	src/level/player.c:2642
+Player_Init	1	0	src/level/player.c:1180
+Player_InitHud	1	0	src/level/projectile.c:1526
+Player_NewLife	1	0	src/level/main_loop.c:295
+Player_NextSlot	0	-1	src/level/player.c:386
+Player_OnCollide	1	1	src/level/player.c:822
+Player_OnDamage	0	-1	src/level/player.c:1281
+Player_OnDelete	0	-1	src/level/player.c:993
+Player_OnTouch	1	1	src/level/player.c:1246
+Player_PlaceAtStart	2	0	src/level/spawn.c:415
+Player_Reload	0	-1	src/level/projectile.c:1344
+Player_Reset	2	0	src/level/player.c:1105
+Player_Restart	1	0	src/level/main_loop.c:229
+Player_SelectWeapon	1	0	src/level/player.c:1823
+Player_SetHandlers	2	0	src/level/player.c:1143
+Player_SetHudIcon	2	0	src/level/projectile.c:1449
+Player_Stand	4	0	src/level/player.c:47
+Player_ThrowGrenade	0	-1	src/level/player.c:1494
+Player_Update	6	1	src/level/player.c:494
+Player_UpdateAim	0	-1	src/level/player.c:1926
+Player_UpdateAmmoText	4	0	src/level/projectile.c:1510
+Player_UpdateDead	0	-1	src/level/player.c:143
+Player_UpdateMounted	0	-1	src/level/player.c:410
+Player_UseWeapon	6	1	src/level/player.c:800
+Pose_Unpack	7	1	src/level/pose.c:52
+Prim_Begin	43	1	src/level/scene.c:46
+Prim_End	38	1	src/level/scene.c:52
+Prim_SelectBuffer	5	1	src/level/scene.c:38
+PrintControlConfig	1	0	src/level/player.c:913
+Projectile_Aim	0	-1	src/level/projectile.c:899
+Projectile_AimAngles	0	-1	src/level/projectile.c:841
+Projectile_AimFromCamera	0	-1	src/level/projectile.c:869
+Projectile_AnglesToTarget	0	-1	src/level/projectile.c:890
+Projectile_Create	0	-1	src/level/projectile.c:933
+Projectile_Draw	0	-1	src/level/projectile.c:730
+Projectile_DrawSmoke	0	-1	src/level/projectile.c:1404
+Projectile_DrawTracer	0	-1	src/level/projectile.c:684
+Projectile_OnCollide	0	-1	src/level/projectile.c:113
+Projectile_OnDamage	0	-1	src/level/projectile.c:377
+Projectile_OnDelete	0	-1	src/level/projectile.c:761
+Projectile_OnTouch	0	-1	src/level/projectile.c:294
+Projectile_SetTracer	0	-1	src/level/projectile.c:1150
+Projectile_Sparks	0	-1	src/level/projectile.c:79
+Projectile_Update	0	-1	src/level/projectile.c:546
+Prop_Create	0	-1	src/level/prop.c:137
+Prop_OnTouch	0	-1	src/level/prop.c:31
+PutDispEnv	0	-1	SDK 0x80017408
+PutDrawEnv	0	-1	SDK 0x80017348
+Quat_ToMatrix	0	-1	src/main/game_80010000.c:0
+Quat_ToMatrix2P	0	-1	src/main/game_80010000.c:0
+Query_IsDead	0	-1	src/level/event.c:388
+Query_IsPlayer	0	-1	src/level/event.c:383
+QueueMessage	7	5	src/level/script.c:852
+ReadTIM	226	0	SDK 0x8001DB90
+RegisterMessage	215	0	src/level/script.c:609
+RenderObj_CalcDepth	0	-1	src/level/render.c:56
+RenderObj_Draw	8	1	src/level/render.c:911
+RenderObj_DrawPartTris	2	6	src/level/render.c:720
+RenderObj_DrawSkinMesh	6	1	src/level/render.c:334
+RenderObj_DrawSkinMeshAlpha	0	-1	src/level/render.c:509
+RenderObj_DrawSkinned	5	1	src/level/render.c:1023
+RenderObj_DrawSkinnedTwoPass	2	6	src/level/render.c:1108
+RenderObj_DrawTris	0	-1	src/level/render.c:164
+RenderObj_InitByType	3	0	src/level/objects.c:579
+RenderObj_JointToWorld	1	6	src/level/matrix.c:136
+RenderObj_SetSemiTrans	2	0	src/level/matrix.c:129
+RenderObj_SkinVerts	6	1	src/level/pose.c:19
+RenderObj_UnpackPose	6	1	src/level/pose.c:341
+ResetGraph	0	-1	SDK 0x80016B60
+ResetHeap	1	0	src/main/main_text2.c:374
+ResetLevelStats	1	0	src/level/main_loop.c:190
+Rocket_Create	0	-1	src/level/projectile.c:1258
+RotMatrix	0	-1	SDK 0x8001676C
+RotMatrixX	0	-1	SDK 0x80015FC8
+RotMatrixY	6	1	SDK 0x80016248
+RotMatrixYXZ	59	0	SDK 0x8001AF98
+RotMatrixZ	5	1	SDK 0x8001C768
+RotTrans	0	-1	SDK 0x80016548
+RotTransSV	12	1	SDK 0x80016B30
+RunQuery	0	-1	src/level/event.c:306
+SaveLayers	0	-1	src/level/main_loop.c:628 static
+ScaleMatrix	53	0	SDK 0x800165D8
+SceneDef_LoadSoundBanks	1	0	src/level/load_scene.c:161
+SceneDef_RelocAnimKeys	1	0	src/level/load_scene.c:256
+SceneDef_RelocAnims	1	0	src/level/load_scene.c:239
+SceneDef_RelocBones	1	0	src/level/load_scene.c:273
+SceneDef_RelocSkinMeshes	1	0	src/level/load_scene.c:293
+SceneDef_RelocSkinVertGroups	1	0	src/level/load_scene.c:327
+SceneDef_RelocSkinVertSets	1	0	src/level/load_scene.c:310
+SceneFree_Stub	0	-1	src/level/load_scene.c:182
+Scene_ClearSpawned	1	0	src/level/spawn.c:515
+Scene_Create	1	0	src/level/scene.c:136
+Scene_Draw	5	1	src/level/scene.c:66
+Scene_InitEntities	1	0	src/level/spawn.c:315
+Scene_InitEntityScripts	1	0	src/level/spawn.c:289
+Scene_OnDelete	0	-1	src/level/scene.c:110
+Scene_Update	6	1	src/level/scene.c:57
+Scene_UpdateAnimColors	6	1	src/level/scene.c:17
+Scene_VisAtCamera	5	1	src/level/tsp.c:580
+ScreenFade_Create	1	0	src/level/fade.c:88
+ScreenFade_Draw	5	1	src/level/fade.c:57
+ScreenFade_Find	5	0	src/level/fade.c:72
+ScreenFade_Update	6	1	src/level/fade.c:12
+ScreenFlash_Create	0	-1	src/level/fade.c:225
+ScreenFlash_Draw	0	-1	src/level/fade.c:215
+ScreenFlash_Update	0	-1	src/level/fade.c:189
+Screen_FadeOut	0	-1	src/level/screen.c:170
+Screen_ShowImage	0	-1	src/level/screen.c:10
+ScriptSound_Play	0	-1	src/level/event.c:180
+ScriptSound_Stop	0	-1	src/level/event.c:189
+ScriptTexAnim_SetFrame	0	-1	src/level/event.c:366
+ScriptTexAnim_Step	0	-1	src/level/event.c:361
+Script_DeleteObj	0	-1	src/level/event.c:20
+Script_FindIndex	188	0	src/level/script.c:278
+Script_FlagAddr	27	0	src/level/script.c:264
+Script_PushVar	0	-1	src/level/script.c:229
+Script_PushVarClass1	0	-1	src/level/script.c:71
+Script_PushVarClass2	0	-1	src/level/script.c:89
+Script_PushVarClass3	0	-1	src/level/script.c:116
+Script_PushVarClass4	0	-1	src/level/script.c:156
+Script_PushVarClass5	0	-1	src/level/script.c:182
+Script_PushVarClass6	0	-1	src/level/script.c:201
+Script_Run	82	0	src/level/script.c:1044
+SendMessage	4	5	src/level/script.c:789
+SetBackColor	1	0	src/level/main_loop.c:500
+SetDefDispEnv	2	0	SDK 0x8001BBE8
+SetDefDrawEnv	2	0	SDK 0x8001BB28
+SetDrawMode	5	1	SDK 0x8001B8C8
+SetDrawTPage	0	-1	SDK 0x8001B9C8
+SetFogNear	1	0	SDK 0x8001C6D8
+SetGeomOffset	1	0	SDK 0x8001BA78
+SetGeomScreen	16	0	SDK 0x8001BA68
+SetLineF2	0	-1	SDK 0x8001DB40
+SetLineG2	0	-1	SDK 0x80016168
+SetPolyF4	0	-1	SDK 0x8001B9A8
+SetPolyFT4	2	0	SDK 0x8001B9F8
+SetSemiTrans	2	0	SDK 0x8001BA38
+SetSp	0	-1	SDK 0x8001535C
+SetSprt	60	1	SDK 0x8001C748
+ShowConfirm	0	-1	src/level/main_loop.c:702 static
+ShowMain	0	-1	src/level/main_loop.c:662 static
+ShowScriptText	0	-1	src/level/event.c:194
+ShutdownSystem	0	-1	src/level/main_loop.c:75
+SimpleObjectDeleteHandler	1	1	src/level/objects.c:37
+Skin_TransformBones	6	1	src/main/game_80010000.c:0
+Skin_TransformBones2P	0	-1	src/main/game_80010000.c:0
+Sky_DrawGradient	0	-1	src/level/sky.c:580
+Sky_DrawStars	0	-1	src/level/sky.c:74
+Sky_FillGradient	0	-1	src/level/sky.c:287
+Sky_FillGradientAlt	0	-1	src/level/sky.c:423
+Sky_InitGradient	1	0	src/level/sky.c:234
+SmokeObj_Create	0	-1	src/level/debris.c:508
+SmokeObj_Draw	0	-1	src/level/debris.c:480
+SmokeObj_DrawPuffs	0	-1	src/level/debris.c:369
+SmokeObj_Update	0	-1	src/level/debris.c:498
+SmokeSource_Create	0	-1	src/level/debris.c:537
+SmokeSource_Update	0	-1	src/level/debris.c:531
+Smoke_Init	0	-1	src/level/particles.c:263
+Smoke_SetPos	0	-1	src/level/particles.c:574
+Smoke_SetTexture	0	-1	src/level/particles.c:972
+Smoke_Update	0	-1	src/level/particles.c:323
+SolidProp_Create	2	5	src/level/prop.c:566
+SolidProp_Update	2	6	src/level/prop.c:560
+SoundBank_TonePitch	1024	0	src/level/sound.c:568
+Sound_CalcVolume	4	1	src/level/sound.c:655
+Sound_DetachObj	1	1	src/level/sound.c:461
+Sound_DistVolume	4	1	src/level/sound.c:628
+Sound_FadeOutObj	1	0	src/level/sound.c:447
+Sound_FindFreeVoice	2	1	src/level/sound.c:233
+Sound_Free	0	-1	src/level/sound.c:601
+Sound_FreeBank	0	-1	src/level/sound.c:186
+Sound_FreeBanks	0	-1	src/level/sound.c:58
+Sound_Init	1	0	src/level/sound.c:30
+Sound_KillVoice	0	-1	src/level/sound.c:488
+Sound_LoadBank	4	0	src/level/sound.c:197
+Sound_Play	2	1	src/level/sound.c:283
+Sound_PlayOnVoice	0	-1	src/level/sound.c:403
+Sound_ResetBanks	1	0	src/level/sound.c:591
+Sound_StartVoice	2	1	src/level/sound.c:250
+Sound_StopAll	1	0	src/level/sound.c:47
+Sound_StopVoice	46	0	src/level/sound.c:474
+Sound_ToListener	4	1	src/level/sound.c:607
+Sound_Update	4	1	src/level/sound.c:82
+Sparks_Create	0	-1	src/level/particles.c:873
+Sparks_Draw	0	-1	src/level/particles.c:580
+Sparks_Spawn	0	-1	src/level/particles.c:952
+Sparks_Update	0	-1	src/level/particles.c:834
+SpawnBuiltin	1	0	src/level/builtin.c:25
+SpawnByType	3	5	src/level/builtin.c:116
+SpawnEffect	0	-1	src/level/event.c:102
+SpawnEntity	1	0	src/level/spawn.c:42
+SpawnEntityByType	1	0	src/level/objects.c:1906
+SpawnEntityDef	3	5	src/level/spawn.c:62
+SpawnEntityPickup	1	0	src/level/spawn.c:84
+SpawnQueue_Flush	0	-1	src/level/spawn.c:226
+SpawnQueue_Push	0	-1	src/level/spawn.c:182
+SpawnQueue_Reset	1	0	src/level/spawn.c:170
+SpawnQueue_Step	3	3	src/level/spawn.c:202
+SpriteDesc_Init	2	0	src/level/particles.c:82
+Sprite_Draw	0	-1	src/level/particles.c:116
+SpuGetAllKeysStatus	0	-1	SDK 0x80015A9C
+SpuGetVoicePitch	0	-1	SDK 0x8001D120
+SpuGetVoiceVolume	0	-1	SDK 0x80015B88
+SpuIsTransferCompleted	0	-1	SDK 0x80015C88
+SpuSetCommonCDMix	0	-1	SDK 0x8001586C
+SpuSetCommonMasterVolume	0	-1	SDK 0x80015B68
+SpuSetIRQ	0	-1	SDK 0x8001DD80
+SpuSetIRQAddr	0	-1	SDK 0x8001DF70
+SpuSetIRQCallback	0	-1	SDK 0x8001C698
+SpuSetKey	0	-1	SDK 0x800158DC
+SpuSetTransferCallback	0	-1	SDK 0x8001DF40
+SpuSetTransferMode	0	-1	SDK 0x8001DD50
+SpuSetTransferStartAddr	0	-1	SDK 0x800156DC
+SpuSetVoiceADSRAttr	0	-1	SDK 0x8001559C
+SpuSetVoiceLoopStartAddr	0	-1	SDK 0x8001DEC0
+SpuSetVoicePitch	0	-1	SDK 0x800157BC
+SpuSetVoiceStartAddr	0	-1	SDK 0x80015D38
+SpuSetVoiceVolume	0	-1	SDK 0x80015C08
+SpuWrite	0	-1	SDK 0x8001575C
+SquareRoot0	255	0	SDK 0x80016188
+SquareRoot12	0	-1	SDK 0x8001BC68
+SsInit	0	-1	SDK 0x8001582C
+Stars_Init	1	0	src/level/sky.c:173
+StartCompartmentStream	0	-1	src/level/tsp.c:462
+StrEqual	69	0	src/main/main_text2.c:965
+TexAnim_ApplyFrame	0	-1	src/level/tex_anim.c:8
+TexAnim_Register	4	0	src/level/tex_anim.c:58
+TexAnim_ResetAll	1	0	src/level/tex_anim.c:41
+TexAnim_ResetSlot	5	0	src/level/tex_anim.c:35
+TexAnim_SetFrame	0	-1	src/level/tex_anim.c:162
+TexAnim_Step	0	-1	src/level/tex_anim.c:98
+Text_Add	3	0	src/level/text.c:21
+Text_AddFading	1	1	src/level/text.c:72
+Text_Clear	1	0	src/level/text.c:9
+Text_Draw	5	1	src/level/text.c:223
+Text_RemoveAt	0	-1	src/level/text.c:159
+Text_RemoveById	1	1	src/level/text.c:164
+Text_Update	6	1	src/level/text.c:177
+Tim_UploadCount	0	-1	src/level/load_scene.c:31
+Tim_UploadList	1	0	src/level/load_scene.c:141
+TransMatrix	62	0	SDK 0x80016218
+TransposeMatrix	0	-1	SDK 0x8001BC28
+Tri_Emit	0	-1	src/main/game_80010000.c:0
+Tri_Emit2P	0	-1	src/main/game_80010000.c:0
+Tri_Subdivide	0	-1	src/main/game_80010000.c:0
+Tri_Subdivide2P	0	-1	src/main/game_80010000.c:0
+Tri_SubdivideMulti	0	-1	src/main/game_80010000.c:0
+Tri_SubdivideMulti2P	0	-1	src/main/game_80010000.c:0
+Trigger_Contains	13	3	src/level/trigger.c:123
+Trigger_InBox	5	3	src/level/trigger.c:61
+Trigger_InCylinder	8	3	src/level/trigger.c:19
+Trigger_InSphere	0	-1	src/level/trigger.c:6
+Trigger_OnEnter	2	5	src/level/trigger.c:178
+Trigger_OnLeave	0	-1	src/level/trigger.c:226
+Trigger_SendAction	0	-1	src/level/trigger.c:442
+Trigger_SendEnterOther	1	6	src/level/trigger.c:162
+Trigger_SendEnterPlayer	1	5	src/level/trigger.c:147
+Trigger_SendLeaveOther	0	-1	src/level/trigger.c:210
+Trigger_SendLeavePlayer	0	-1	src/level/trigger.c:195
+UnregisterMessage	38	0	src/level/script.c:704
+UnregisterObjectMessages	1	1	src/level/script.c:480
+UpdateLevelStats	0	-1	src/level/main_loop.c:439
+V2_Create	0	-1	src/level/v2.c:547
+V2_Draw	0	-1	src/level/v2.c:530
+V2_DrawParticles	0	-1	src/level/v2.c:8
+V2_EmitBlast	0	-1	src/level/v2.c:204
+V2_EmitSmoke	0	-1	src/level/v2.c:172
+V2_OnDelete	0	-1	src/level/v2.c:537
+V2_StartDive	0	-1	src/level/v2.c:647
+V2_Update	0	-1	src/level/v2.c:330
+V2_UpdateEmitter	0	-1	src/level/v2.c:235
+VSync	0	-1	SDK 0x80015DB8
+VSyncCallback	0	-1	SDK 0x8001CB08
+Vec_AnglesTo	0	-1	src/level/projectile.c:797
+Vec_ApproxDistXZ	0	-1	src/level/objects.c:1953
+Vec_ApproxLen	0	-1	src/level/ai_sight.c:95
+Vec_DirToAngles	0	-1	src/level/projectile.c:93
+Vec_Normalize	96	1	src/level/view.c:8
+VectorNormal	108	1	src/main/game_800169FC.c:0
+VectorNormalS	0	-1	src/main/game_800169FC.c:0
+VectorNormalSS	0	-1	src/main/game_800169FC.c:0
+VectorNormal_Core	0	-1	src/main/game_800169FC.c:0
+View_BuildFrustum	6	1	src/level/view.c:101
+View_Delete	0	-1	src/level/view.c:80
+View_Init	1	0	src/level/view.c:63
+VisNode_Contains	170	1	src/level/tsp.c:524
+VisNode_Find	120	1	src/level/tsp.c:536
+VisTree_FindAt	20	1	src/level/tsp.c:557
+Wall_BoxTouchesPlane	17	1	src/level/walls.c:447
+Wall_PickPlane	0	-1	src/level/walls.c:764
+Wall_PlaneDist	0	-1	src/level/walls.c:724
+Wall_PushOut	0	-1	src/level/walls.c:750
+Wall_TestTri	389	1	src/level/walls.c:256
+Wall_TriNear	0	-1	src/level/walls.c:23
+Walls_Collect	7	1	src/level/walls.c:790
+Walls_CollectInZone	8	1	src/level/walls.c:554
+Walls_CollectTris	13	1	src/level/walls.c:481
+Walls_ListZones	7	1	src/level/walls.c:10
+Walls_ZoneAt	28	1	src/level/walls.c:642
+Walls_ZoneNear	28	1	src/level/walls.c:666
+Weapon_GetBarrelPoints	0	-1	src/level/projectile.c:822
+Weapons_SetAmmoText	1	0	src/level/projectile.c:1547
+World_FloorAt	8	0	src/level/floor.c:255
+World_TraceLine	0	-1	src/level/collide.c:709
+Zone_Contains	0	-1	src/level/collide.c:609
+Zone_FindFloor	8	1	src/level/floor.c:184
+Zone_FloorAt	8	1	src/level/floor.c:228
+Zone_Init	4	0	src/level/collide.c:567
+Zone_Register	4	0	src/level/collide.c:747
+Zone_TouchesSegment	0	-1	src/level/collide.c:633
+Zones_Collect	0	-1	src/level/collide.c:596
+asm_CompTri_Project	4206	1	src/main/game_80010000.c:0
+asm_CompTri_Project2P	0	-1	src/main/game_80010000.c:0
+asm_CompTri_Shade	0	-1	src/main/game_80010000.c:0
+asm_CompTri_Shade2P	0	-1	src/main/game_80010000.c:0
+asm_Comp_BoxOverlap	0	-1	src/main/game_80010000.c:0
+asm_Comp_BoxOverlap2P	0	-1	src/main/game_80010000.c:0
+asm_Compartment_CullTreeAsm	0	-1	src/main/game_80010000.c:0
+asm_Compartment_DrawPolys	20	1	src/main/game_80010000.c:0
+asm_Compartment_DrawPolys2P	0	-1	src/main/game_80010000.c:0
+asm_Ot_CheckLoop	0	-1	src/main/game_80010000.c:0
+asm_Ot_CheckLoop2P	0	-1	src/main/game_80010000.c:0
+asm_Ot_Splice	15	1	src/main/game_80010000.c:0
+asm_Ot_Splice2P	0	-1	src/main/game_80010000.c:0
+asm_Quat_ToMatrix	97	1	src/main/game_80010000.c:0
+asm_Quat_ToMatrix2P	0	-1	src/main/game_80010000.c:0
+asm_Skin_TransformBones	97	1	src/main/game_80010000.c:0
+asm_Skin_TransformBones2P	0	-1	src/main/game_80010000.c:0
+asm_Tri_Emit	302	1	src/main/game_80010000.c:0
+asm_Tri_Emit2P	0	-1	src/main/game_80010000.c:0
+asm_Tri_Subdivide	83	1	src/main/game_80010000.c:0
+asm_Tri_Subdivide2P	0	-1	src/main/game_80010000.c:0
+asm_Tri_SubdivideMulti2P_caso	0	-1	src/main/game_80010000.c:0
+asm_Tri_SubdivideMulti_caso	53	1	src/main/game_80010000.c:0
+asm_VectorNormal	108	1	src/main/game_800169FC.c:0
+asm_VectorNormalS	0	-1	src/main/game_800169FC.c:0
+asm_VectorNormalSS	0	-1	src/main/game_800169FC.c:0
+asm_VectorNormal_Core	108	1	src/main/game_800169FC.c:0
+inl_AboveSq	0	-1	src/level/particles.c:315 static
+inl_Abs	5	1	src/level/inlines.h:93 static
+inl_AddTri	0	-1	src/level/render.c:130 static
+inl_Cheat	2	0	src/level/main_loop.c:974 static
+inl_ClearOwner	0	-1	src/level/enemy.c:201 static
+inl_Copy3	20	6	src/level/render.c:119 static
+inl_CopyText	0	-1	src/level/main_loop.c:604 static
+inl_CullNode	0	-1	src/level/tsp.c:88 static
+inl_CullNodeMask	1328	1	src/level/tsp.c:109 static
+inl_Dist	5	1	src/level/inlines.h:141 static
+inl_DistAbs	0	-1	src/level/explosion.c:7 static
+inl_DistVec	0	-1	src/level/player.c:10 static
+inl_DistXZ	0	-1	src/level/player.c:1897 static
+inl_DotPlane	12	6	src/level/obj_collide.c:5 static
+inl_DotRow	0	-1	src/level/inlines.h:130 static
+inl_DotRow0	34	1	src/level/walls.c:436 static
+inl_DotRows	0	-1	src/level/obj_collide.c:261 static
+inl_DotSV	0	-1	src/level/inlines.h:119 static
+inl_EnemyWeapon	0	-1	src/level/enemy_attach.c:350 static
+inl_HandleValid	0	-1	src/level/script.c:1720 static
+inl_HandlerRefersTo	186	1	src/level/script.c:468 static
+inl_InitCullView	20	1	src/level/tsp.c:128 static
+inl_InitScratch	0	-1	src/level/render.c:138 static
+inl_InitScratchPart	2	6	src/level/render.c:694 static
+inl_Jitter	0	-1	src/level/enemy_attach.c:340 static
+inl_JitterHalf	0	-1	src/level/enemy_attach.c:345 static
+inl_LenXZ	0	-1	src/level/player.c:1884 static
+inl_Lerp	0	-1	src/level/collide.c:334 static
+inl_LoadRetry	0	-1	src/level/cd.c:588 static
+inl_LoadTri	62	6	src/level/render.c:114 static
+inl_Mac0	71	1	src/level/walls.c:240 static
+inl_Max	1019	0	src/level/inlines.h:101 static
+inl_Max3	223	0	src/level/inlines.h:109 static
+inl_MaxS16	0	-1	src/level/render.c:868 static
+inl_Min	700	1	src/level/inlines.h:97 static
+inl_Min3	261	1	src/level/inlines.h:105 static
+inl_MinMaxY	0	-1	src/level/collide.c:208 static
+inl_NameDiffers	10	0	src/level/cd.c:495 static
+inl_NodeInView	1295	1	src/level/tsp.c:33 static
+inl_ObjFromHandle	945	0	src/level/inlines.h:167 static
+inl_ObjOfPtr	24	1	src/level/sound.c:74 static
+inl_ObjPart	0	-1	src/level/enemy_attach.c:615 static
+inl_Or	7	1	src/level/render.c:897 static
+inl_OtClamp	0	-1	src/level/render.c:876 static
+inl_OtMax	1	6	src/level/render.c:889 static
+inl_OutsideXZ	389	1	src/level/walls.c:248 static
+inl_OwnOtZ	0	-1	src/level/render.c:147 static
+inl_OwnerRender	0	-1	src/level/render.c:24 static
+inl_PopMatrix	17	1	src/level/inlines.h:66 static
+inl_PoseFrame	0	-1	src/level/pose.c:384 static
+inl_PushMatrix	17	1	src/level/inlines.h:53 static
+inl_QuatToMatrix	7	2	src/level/inlines.h:179 static
+inl_Rand	0	-1	src/level/inlines.h:114 static
+inl_RandSigned	0	-1	src/level/enemy_attach.c:252 static
+inl_RayDots	0	-1	src/level/collide.c:231 static
+inl_RenderOwner	0	-1	src/level/render.c:14 static
+inl_ResetPlayer	2	0	src/level/player.c:1095 static
+inl_RootModel	4	6	src/level/render.c:106 static
+inl_Scale	0	-1	src/level/inlines.h:242 static
+inl_ScaleDamage	0	-1	src/level/obj_collide.c:606 static
+inl_ScaleRow	0	-1	src/level/particles.c:108 static
+inl_ScaleSV	0	-1	src/level/obj_collide.c:276 static
+inl_ScopeEntity	368	0	src/level/script.c:927 static
+inl_ScopeObj	368	0	src/level/script.c:906 static
+inl_ScriptPeek	2049	0	src/level/script.c:901 static
+inl_SetHitNormal	0	-1	src/level/explosion.c:342 static
+inl_SetPrevPos	2	0	src/level/spawn.c:10 static
+inl_SetPrevRot	2	0	src/level/spawn.c:15 static
+inl_SetupPlayer	1	0	src/level/player.c:1170 static
+inl_SetupSprite	0	-1	src/level/explosion.c:32 static
+inl_Slerp3Quarters	0	-1	src/level/pose.c:277 static
+inl_SlerpHalf	1	1	src/level/pose.c:213 static
+inl_SlerpQuarter	0	-1	src/level/pose.c:147 static
+inl_StMac1	0	-1	src/level/obj_collide.c:266 static
+inl_StMac3	0	-1	src/level/obj_collide.c:271 static
+inl_StripVisible	0	-1	src/level/free_later.c:12 static
+inl_SubSV	0	-1	src/level/collide.c:191 static
+inl_ToSV	0	-1	src/level/player.c:36 static
+inl_ToSV16	0	-1	src/level/obj_collide.c:394 static
+inl_TriDepth	0	-1	src/level/tsp.c:249 static
+inl_TriNear	0	-1	src/level/inlines.h:325 static
+inl_TriOnScreen	0	-1	src/level/inlines.h:296 static
+inl_TriVisible	0	-1	src/level/tsp.c:266 static
+inl_YawDiff	0	-1	src/level/camera.c:357 static
+level_entry	1	0	src/level/main_loop.c:979
+libc_abs	3101	0	SDK 0x8001573C
+libc_labs	0	-1	SDK 0x8001DB60
+memset	0	-1	SDK 0x800158AC
+nat_div	0	-1	src/main/game_80010000.c:0 static
+nat_divu	0	-1	src/main/game_80010000.c:0 static
+nat_mult	194	1	src/main/game_80010000.c:0 static
+nat_multu	0	-1	src/main/game_80010000.c:0 static
+psx_builtin_delete	0	-1	SDK 0x8001DFB0
+psx_builtin_new	1	0	SDK 0x80016718
+psx_calloc	8	0	src/main/main_text2.c:494
+psx_free	4	0	src/main/main_text2.c:526
+psx_main	0	-1	src/main/main_text2.c:603
+psx_malloc	22	0	src/main/main_text2.c:413
+psx_memcpy	131	0	SDK 0x800154EC
+psx_memset	51	0	SDK 0x800158AC
+psx_printf	0	-1	SDK 0x80015B28
+psx_rand	518	0	SDK 0x8001552C
+psx_sprintf	13	0	SDK 0x8001BE18
+psx_strcat	28	0	SDK 0x8001ABC8
+psx_strcmp	78	0	SDK 0x8001ACC8
+psx_strcpy	22	0	SDK 0x8001AD48
+psx_strlen	210	0	SDK 0x8001AC88
+ratan2	0	-1	SDK 0x8001536C
+rcos	335	0	SDK 0x8001C908
+rsin	335	0	SDK 0x8001C9A8

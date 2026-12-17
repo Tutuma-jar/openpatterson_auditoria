@@ -1,0 +1,6 @@
+== 3e79537 sim: El jugador toma la altura del modelo del arma al sacarla, se agacha a 150 en la partida, solo gira el cuerpo en los modos de tiro, elige el modo antes de cambiar de arma y apunta con la recta de la vista
+-- t4_m04
+test result: ok. 74 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 774.89s
+-- t5_m03
+test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 377.46s
+== fin
