@@ -1,0 +1,28 @@
+    Finished `release` profile [optimized] target(s) in 0.27s
+     Running tests\t9_jugador.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_c\release\build\oraculo/86b9f600b79d7e24\out\t9_jugador-86b9f600b79d7e24.exe)
+
+running 21 tests
+test match_weapon_set ... ok
+test inl_to_sv ... ok
+test inl_min_of ... ok
+test player_center_crosshair ... ok
+test inl_approx_len2 ... ok
+test inl_dist_v ... ok
+test player_apply_options ... ok
+test match_character_name ... ok
+test pose_blend ... ok
+test player_holster_weapon ... ok
+test player_axis_with ... ok
+test pose_slerp_quarter ... ok
+test set_push_dir ... ok
+test player_axis ... ok
+test player_scale_aim ... ok
+test player_throw_grenade ... ok
+test player_pitch ... ok
+test player_scale ... ok
+test player_axis_with_flag ... ok
+test player_use_weapon ... ok
+test player_on_touch ... ok
+
+test result: ok. 21 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 15.02s
+

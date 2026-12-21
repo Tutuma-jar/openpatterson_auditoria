@@ -1,9 +1,9 @@
 import subprocess, os, sys
-W = r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t6_carga'
+W = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\t6_carga'
 env = dict(os.environ)
-env['CARGO_TARGET_DIR'] = r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t6_carga'
-env['OPENPATTERSON_DISC'] = r'C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)\Medal of Honor (USA).cue'
-env['ORACULO_VECTORES'] = r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\vectores_t6c'
+env['CARGO_TARGET_DIR'] = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t6_carga'
+env['OPENPATTERSON_DISC'] = r'C:\Proyectos\OpenPatterson\MOH\Medal of Honor (USA).cue'
+env['ORACULO_VECTORES'] = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\vectores_t6c'
 env['ORACULO_FALLOS'] = '2'
 S='crates/assets/src/bsd/skel.rs'; O='crates/assets/src/bsd/objdef.rs'; L='crates/assets/src/bsd/level.rs'; E='crates/assets/src/bsd/entity.rs'
 M = [

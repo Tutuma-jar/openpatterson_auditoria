@@ -1,0 +1,9 @@
+# trucos_12_1: el jugador 0 mantiene L1+L2+R1+R2+triángulo+arriba (el truco de salto de LEVEL) y el 1
+# L1+L2+R1+R2+equis+abajo (el de daño); luego el 0 salta dos veces con triángulo. En LEVEL2P no hay esos trucos.
+30*0000 80 80 80 80 | 0000 80 80 80 80
+40*101F 80 80 80 80 | 404F 80 80 80 80
+30*0000 80 80 80 80 | 0000 80 80 80 80
+1*0010 80 80 80 80 | 0000 80 80 80 80
+60*0000 80 80 80 80 | 0000 80 80 80 80
+1*0010 80 80 80 80 | 0000 80 80 80 80
+60*0000 80 80 80 80 | 0000 80 80 80 80

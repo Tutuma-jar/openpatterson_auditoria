@@ -1,0 +1,23 @@
+    Finished `pruebas` profile [optimized] target(s) in 0.29s
+     Running tests\t10_shell.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target\pruebas\build\oraculo/9a6a5c22708c25ae\out\t10_shell-9a6a5c22708c25ae.exe)
+
+running 7 tests
+file_make_path: 103 llamadas comparadas
+test file_make_path ... ok
+format_number: 189 llamadas comparadas
+test format_number ... ok
+find_menu_by_name: el port no monta {}
+find_menu_by_name: 454 llamadas comparadas
+test find_menu_by_name ... ok
+color_pulse_step: 976 llamadas comparadas
+test color_pulse_step ... ok
+vab_tone_pitch: 3840 llamadas comparadas
+test vab_tone_pitch ... ok
+find_item_by_name: 680 llamadas comparadas
+test find_item_by_name ... ok
+str_cmp_no_case: 0 llamadas con cadenas de más de 32 bytes, sin comparar
+str_cmp_no_case: 60000 llamadas comparadas
+test str_cmp_no_case ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.24s
+

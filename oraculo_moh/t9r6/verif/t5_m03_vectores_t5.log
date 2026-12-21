@@ -1,0 +1,70 @@
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R6\tools\oraculo)
+    Finished `pruebas` profile [optimized] target(s) in 4.35s
+     Running tests\t5_m03.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision\pruebas\build\oraculo/7c5faaeb0c6cae0d\out\t5_m03-7c5faaeb0c6cae0d.exe)
+
+running 29 tests
+DustPuff_Add: 6 llamadas comparadas (0 sin el azar del tono); saltadas {"primera nube ocupada": 2}
+test dust_puff_add ... ok
+Attachment_Launch: 15 llamadas comparadas (0 sin el azar del tono); saltadas {}
+DustPuffs_Update: 397 llamadas comparadas (0 sin el azar del tono); saltadas {}
+test attachment_launch ... ok
+test dust_puffs_update ... ok
+Abs: 1436 llamadas comparadas (0 sin el azar del tono); saltadas {}
+Angle_Wrap: 1381 llamadas comparadas (0 sin el azar del tono); saltadas {}
+test abs ... ok
+test angle_wrap ... ok
+Dog_OnDamage: 103 llamadas comparadas (0 sin el azar del tono); saltadas {}
+Dog_OnDamage: 0 campos de voz sin dato en mem; 0 sonidos sin voz libre en el nativo; 0 cascos con la velocidad en planta del nativo
+Ai_SetScenePoint: 59 llamadas comparadas (0 sin el azar del tono); saltadas {}
+test dog_on_damage ... ok
+test ai_set_scene_point ... ok
+Attachment_Fall: 197 llamadas comparadas (0 sin el azar del tono); saltadas {}
+Bullet_PullBack: 468 llamadas comparadas (0 sin el azar del tono); saltadas {}
+test attachment_fall ... ok
+test bullet_pull_back ... ok
+Enemy_AlertStep: 420 llamadas comparadas (0 sin el azar del tono); saltadas {"el ojo de la pose dibujada (divergencia declarada «La simulación coloca con la pose sin mezclar»)": 9, "sin la cola (vectores sin --vectores-pasos)": 19}
+HealthPickup_Init: 23 llamadas comparadas (0 sin el azar del tono); saltadas {}
+test enemy_alert_step ... ok
+test health_pickup_init ... ok
+Enemy_OnDamage: 561 llamadas comparadas (4 sin el azar del tono); saltadas {}
+Enemy_OnDamage: 7 campos de voz sin dato en mem; 0 sonidos sin voz libre en el nativo; 2 cascos con la velocidad en planta del nativo
+inl_RandSigned: 3 llamadas comparadas (0 sin el azar del tono); saltadas {}
+test enemy_on_damage ... ok
+test inl_rand_signed ... ok
+inl_Jitter: 503 llamadas comparadas (0 sin el azar del tono); saltadas {}
+inl_EnemyWeapon: 19 llamadas comparadas (0 sin el azar del tono); saltadas {}
+Attachment_Place: 1440 llamadas comparadas (0 sin el azar del tono); saltadas {"desde Player_Draw (LEVEL2P)": 120}
+test inl_jitter ... ok
+test inl_enemy_weapon ... ok
+test attachment_place ... ok
+Matrix_ToAngles: 13 llamadas comparadas (0 sin el azar del tono); saltadas {}
+Obj_DistXZ: 253 llamadas comparadas (0 sin el azar del tono); saltadas {}
+Enemy_PlaceAttachment: 1440 llamadas comparadas (0 sin el azar del tono); saltadas {}
+test matrix_to_angles ... Enemy_AlertOthers: 974 llamadas comparadas (0 sin el azar del tono); saltadas {"sin la lista ni la cola (vectores sin --vectores-pasos)": 1020}
+ok
+test obj_dist_xz ... ok
+test enemy_place_attachment ... ok
+test enemy_alert_others ... ok
+Obj_QuadrantOf: 59 llamadas comparadas (0 sin el azar del tono); saltadas {}
+test obj_quadrant_of ... ok
+Obj_ProbeMove: 152 llamadas comparadas (0 sin el azar del tono); saltadas {}
+test obj_probe_move ... ok
+Pickup_FindKind: 117 llamadas comparadas (0 sin el azar del tono); saltadas {"sin salidas": 10}
+test pickup_find_kind ... ok
+Vec_ApproxLen: 1407 llamadas comparadas (0 sin el azar del tono); saltadas {}
+test vec_approx_len ... ok
+escala_de_los_personajes: 2733 modelos mirados
+test escala_de_los_personajes ... ok
+Enemy_SetRangeVars: 1767 con el jugador agachado
+Enemy_SetRangeVars: 3207 llamadas comparadas (0 sin el azar del tono); saltadas {}
+test enemy_set_range_vars ... ok
+Enemy_SetAttachments: 25554 llamadas comparadas (0 sin el azar del tono); saltadas {}
+test enemy_set_attachments ... ok
+Enemy_UpdateAttachments: 35346 llamadas comparadas (7 sin el azar del tono); saltadas {"acaba de enderezar una suelta (dropKind de su entidad)": 4}
+test enemy_update_attachments ... ok
+Enemy_Fire: 35346 llamadas comparadas (167 sin el azar del tono); saltadas {"tiro del nativo con algún campo sin cambiar en mem (hueco reciclado con el mismo valor)": 4}
+Enemy_Fire: 353 campos de voz sin dato en mem; 1 sonidos sin voz libre en el nativo
+test enemy_fire ... ok
+
+test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 47.33s
+

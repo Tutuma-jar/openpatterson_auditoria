@@ -1,0 +1,8 @@
+10 (3, None, Some(95), None, Some(91), Some(Jugador(0)))
+10 (3, None, Some(91), None, Some(91), Some(Jugador(0)))
+224 (3, None, Some(89), None, Some(80), Some(Jugador(0)))
+224 (3, None, Some(87), None, Some(80), Some(Jugador(0)))
+224 (3, None, Some(86), None, Some(80), Some(Jugador(0)))
+262 (27, Some(Entidad(89)), None, Some(Entidad(89)), None, None)
+262 (27, Some(Entidad(89)), None, Some(Entidad(89)), None, None)
+530 (27, Some(Entidad(89)), None, Some(Entidad(89)), None, None)

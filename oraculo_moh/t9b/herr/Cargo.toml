@@ -1,0 +1,9 @@
+[package]
+name = "herr_t9b"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+sim = { path = "C:/Proyectos/OpenPatterson/openpatterson_rust/crates/sim" }
+
+[workspace]

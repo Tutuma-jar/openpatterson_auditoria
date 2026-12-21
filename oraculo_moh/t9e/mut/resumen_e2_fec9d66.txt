@@ -1,0 +1,6 @@
+hgj FALLA: E2: danar_jugador pasa g.pos y no g.previo [t9_partida rc 101 player_on_damage_herida]
+hgm FALLA: E2: entre jugadores, previo = pos de ahora [t9_partida rc 101 player_on_damage_herida]
+hgd FALLA: sumar_herida no guarda golpe_desde [t9_partida rc 101 player_on_damage_herida]
+hgp FALLA: el golpe del proyectil viene de su pos [t9_partida rc 101 player_on_damage_herida]
+hgx FALLA: el golpe de la explosión viene del origen [t9_partida rc 101 player_on_damage_herida]
+fin

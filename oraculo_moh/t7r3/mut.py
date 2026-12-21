@@ -1,12 +1,12 @@
 # Mutaciones de T7R (3.ª revisión) sobre 7adf8a5, en el worktree T7R_check. Cada una: t7_m06 y, si se pide, las pruebas de
 # app (lib) y replay todas.
 import os, subprocess
-W = r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check'
+W = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T7R_check'
 O = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'mut')
-D = r'C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)\Medal of Honor (USA).cue'
+D = r'C:\Proyectos\OpenPatterson\MOH\Medal of Honor (USA).cue'
 ENV = dict(os.environ,
-           CARGO_TARGET_DIR=r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision_tmp',
-           ORACULO_VECTORES=r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\vectores_t7',
+           CARGO_TARGET_DIR=r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_tmp',
+           ORACULO_VECTORES=r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\vectores_t7',
            OPENPATTERSON_DISC=D)
 E = 'crates/app/src/estallidos.rs'; P = 'crates/sim/src/proyectil.rs'; C = 'crates/app/src/chispas.rs'
 F = 'crates/app/src/fundido.rs'; EF = 'crates/app/src/efectos.rs'; L = 'crates/app/src/lib.rs'

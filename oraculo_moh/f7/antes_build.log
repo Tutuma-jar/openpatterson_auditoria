@@ -1,0 +1,18 @@
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling serde_core v1.0.230
+   Compiling thiserror v2.0.21
+   Compiling serde v1.0.230
+   Compiling libgte v0.1.0 (C:\Proyectos\Open Patterson\worktrees\f7_antes\crates\libgte)
+   Compiling disc v0.1.0 (C:\Proyectos\Open Patterson\worktrees\f7_antes\crates\disc)
+   Compiling assets v0.1.0 (C:\Proyectos\Open Patterson\worktrees\f7_antes\crates\assets)
+   Compiling syn v3.0.10
+   Compiling thiserror-impl v2.0.21
+   Compiling serde_derive v1.0.230
+   Compiling cobs v0.3.0
+   Compiling postcard v1.1.3
+   Compiling sim v0.1.0 (C:\Proyectos\Open Patterson\worktrees\f7_antes\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\Open Patterson\worktrees\f7_antes\crates\game)
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\worktrees\f7_antes\tools\oraculo)
+    Finished `release` profile [optimized] target(s) in 26.68s

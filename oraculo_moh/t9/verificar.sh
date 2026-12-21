@@ -2,9 +2,9 @@
 # verificar.sh: en el árbol de trabajo (target_t9): pruebas del espacio (vectores_t7), las de cada tanda con sus datos,
 # replay todas y replay oraculo.
 set -u
-R=/c/Users/Pablo/Documents/Proyectos/openpatterson_rust
-V=C:/Users/Pablo/Documents/Proyectos/oraculo_moh
-export OPENPATTERSON_DISC='C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)\Medal of Honor (USA).cue'
+R=/c/Proyectos/OpenPatterson/openpatterson_rust
+V=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh
+export OPENPATTERSON_DISC='C:\Proyectos\OpenPatterson\MOH\Medal of Honor (USA).cue'
 export CARGO_TARGET_DIR="$V/t9/target_t9"
 cd $R
 echo "== $(git log --oneline -1) $(git status --short | wc -l) cambios"

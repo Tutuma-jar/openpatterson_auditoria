@@ -1,0 +1,82 @@
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\tools\oraculo)
+    Finished `release` profile [optimized] target(s) in 14.51s
+     Running tests\t9_recogibles.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9b\target\release\build\oraculo/086f6d33caaf18bc\out\t9_recogibles-086f6d33caaf18bc.exe)
+
+running 37 tests
+ctl_load_scheme_altered: 4 llamadas (1 al azar, 1 al revés)
+ctl_axis_set_stick: 16 llamadas
+ctl_digital_set_buttons: 16 llamadas
+test ctl_axis_set_stick ... ok
+test ctl_load_scheme_altered ... ok
+test ctl_digital_set_buttons ... ok
+Powerup_OnTouchAir: 0 llamadas (0 con el que lo toca muerto, 0 lo cogen, 0 con su anuncio)
+test powerup_on_touch_air ... ok
+Powerup_OnTouchDamageDown: 0 llamadas (0 con el que lo toca muerto, 0 lo cogen, 0 con su anuncio)
+test powerup_on_touch_damage_down ... ok
+Powerup_OnTouchAchilles: 2 llamadas (1 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio)
+test powerup_on_touch_achilles ... ok
+Powerup_OnTouchBlink: 2 llamadas (1 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio)
+test powerup_on_touch_blink ... ok
+pickup_create_for_entity: 1567 llamadas (277 se crean)
+test pickup_create_for_entity ... ok
+powerup_init_weapon_ammo: 460 llamadas (183 municiones)
+test powerup_init_weapon_ammo ... ok
+powerup_init_ammo: 410 llamadas (0 sin el arma en la partida)
+test powerup_init_ammo ... ok
+Powerup_OnTouchFireRate: 111 llamadas (110 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio)
+test powerup_on_touch_fire_rate ... ok
+Powerup_OnTouchForce: 33 llamadas (32 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio)
+test powerup_on_touch_force ... ok
+Powerup_OnTouchDamageUp: 69 llamadas (67 con el que lo toca muerto, 2 lo cogen, 2 con su anuncio)
+test powerup_on_touch_damage_up ... ok
+Powerup_OnTouchDrop: 176 llamadas (175 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio)
+test powerup_on_touch_drop ... ok
+Powerup_OnTouchRicochet: 15 llamadas (14 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio)
+test powerup_on_touch_ricochet ... ok
+powerup_announce: 177 llamadas (157 con el texto, 83 con el tono)
+test powerup_announce ... ok
+Powerup_OnTouchSlow: 11 llamadas (10 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio)
+test powerup_on_touch_slow ... ok
+Powerup_OnTouchReverse: 44 llamadas (43 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio)
+test powerup_on_touch_reverse ... ok
+pickup_create: 1150 llamadas (680 se crean, 633 en el paso 0, 633 cayendo)
+test pickup_create ... ok
+powerup_expire: 10 llamadas
+test powerup_expire ... ok
+Powerup_OnTouchRandom: 63 llamadas (62 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio)
+test powerup_on_touch_random ... ok
+Powerup_OnTouchFreeze: 113 llamadas (112 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio)
+test powerup_on_touch_freeze ... ok
+Powerup_OnTouchSwapAmmo: 45 llamadas (44 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio)
+test powerup_on_touch_swap_ammo ... ok
+powerup_grant: 14 llamadas
+test powerup_grant ... ok
+sound_queue_push: 147 llamadas
+test sound_queue_push ... ok
+powerup_taken: 207 llamadas (46 se borran)
+test powerup_taken ... ok
+spawn_entity_pickup: 2795 llamadas (495 se crean, 495 cayendo)
+test spawn_entity_pickup ... ok
+powerup_on_touch_ammo: 151 llamadas (151 lo cogen; 0 sin clase)
+test powerup_on_touch_ammo ... ok
+powerups_resume: 417 llamadas (11 potenciadores en pausa)
+test powerups_resume ... ok
+powerups_show_list: 37 llamadas, 31 textos (14 grises, 6 apagándose); nombres {3: "FIR", 4: "ACH", 5: "RFL", 6: "DMX", 10: "FRZ", 11: "SLW", 12: "REV", 13: "RND", 14: "FRC", 15: "BLK"}; src − ctl Some(738)
+test powerups_show_list ... ok
+powerup_update_hidden: 3912 llamadas (0 vuelven a verse)
+powerup_update_falling_partida: 5129 llamadas (13 se posan)
+test powerup_update_hidden ... ok
+powerup_update_falling: 5129 llamadas (14 buscan suelo, 13 se posan)
+powerup_update: 6467 llamadas (11 con vida que cuenta, 1 llegan a 0)
+test powerup_update_falling_partida ... ok
+test powerup_update_falling ... ok
+test powerup_update ... ok
+powerup_can_take: 3678 llamadas (616 no pueden)
+test powerup_can_take ... ok
+powerup_on_touch_health: 2953 llamadas (10 lo cogen, 8 llegan al tope, 2943 con la salud llena, 0 muertos; 0 sin clase)
+test powerup_on_touch_health ... ok
+powerups_update: 7868 llamadas (34 con potenciadores, 27 con alguno que corre, 3 en que uno llega a 0, 1 con flag que quitan uno que corre, 7 con dos o más)
+test powerups_update ... ok
+
+test result: ok. 37 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 40.46s
+

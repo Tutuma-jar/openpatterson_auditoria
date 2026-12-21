@@ -3,10 +3,10 @@
 # un commit va en un worktree temporal (target_t8w); «aqui», en el árbol de trabajo (target_t8).
 set -u
 C=$1
-R=/c/Users/Pablo/Documents/Proyectos/openpatterson_rust
-W=/c/Users/Pablo/Documents/Proyectos/oraculo_moh/worktrees/t8_commit
-V=C:/Users/Pablo/Documents/Proyectos/oraculo_moh
-export OPENPATTERSON_DISC='C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)\Medal of Honor (USA).cue'
+R=/c/Proyectos/OpenPatterson/openpatterson_rust
+W=/c/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/worktrees/t8_commit
+V=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh
+export OPENPATTERSON_DISC='C:\Proyectos\OpenPatterson\MOH\Medal of Honor (USA).cue'
 if [ "$C" = aqui ]; then
   export CARGO_TARGET_DIR="$V/target_t8"; cd $R
 else

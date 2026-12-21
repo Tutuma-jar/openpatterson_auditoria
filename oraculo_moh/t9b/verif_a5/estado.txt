@@ -1,0 +1,8 @@
+fmt 0
+clippy 0
+clippy_wasm32 0
+test_workspace 101
+t1_m13_vectores_t1 0
+t2_m02_vectores_t2 0
+t3_m01_vectores_t3 0
+t4_m04_vectores_t4 0

@@ -1,0 +1,9 @@
+    Finished `release` profile [optimized] target(s) in 0.26s
+     Running tests\t9_level2p.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision\release\build\oraculo/50db2d57bd8fabf4\out\t9_level2p-50db2d57bd8fabf4.exe)
+
+running 1 test
+partida_dos_jugadores: 7196 pasos de jugador
+test partida_dos_jugadores ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 11 filtered out; finished in 0.08s
+

@@ -1,8 +1,8 @@
 # Regenera las trazas de grabaciones/oraculo con la traza tras la espera y el volcado ampliado (fase N3).
-cd /c/Users/Pablo/Documents/Proyectos/openpatterson_rust
-export ORACULO_TARGET='C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target'
-D='C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)\Medal of Honor (USA).cue'
-O=/c/Users/Pablo/Documents/Proyectos/oraculo_moh/n3/regen
+cd /c/Proyectos/OpenPatterson/openpatterson_rust
+export ORACULO_TARGET='C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target'
+D='C:\Proyectos\OpenPatterson\MOH\Medal of Honor (USA).cue'
+O=/c/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/n3/regen
 mkdir -p $O
 mkdir -p $O/estado_antes; cp grabaciones/oraculo/*.estado $O/estado_antes/
 OR=target/release/oraculo.exe

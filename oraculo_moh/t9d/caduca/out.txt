@@ -1,0 +1,2 @@
+nativo: pasos hechos; vsync=14410 paso=00001C20 semilla=0E2113DA pos=F1055174,00920000,09EE37FF salud=001D6EAB pos2=F69126C9,009A0000,F992ECAA salud2=00200000; DrawOTag=14396 primitivas=6674873; spu órdenes=21613 voces=1366; CD lecturas=128 sectores=2404; lecturas bajas=1755
+caduca\caduca_12_1_301\caduca_12_1_301.traza.txt: 0 pasos con mando aproximado

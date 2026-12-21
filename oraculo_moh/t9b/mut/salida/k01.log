@@ -1,0 +1,25 @@
+
+running 1 test
+test mundo::tests::en_la_partida_no_hay_trucos ... FAILED
+
+failures:
+
+---- mundo::tests::en_la_partida_no_hay_trucos stdout ----
+
+thread 'mundo::tests::en_la_partida_no_hay_trucos' (17968) panicked at crates\sim\src\mundo.rs:1563:9:
+assertion failed: m.jugadores.iter().all(|j| !j.truco_salto && !j.truco_dano)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    mundo::tests::en_la_partida_no_hay_trucos
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 134 filtered out; finished in 0.00s
+
+   Compiling thiserror v2.0.21
+   Compiling cobs v0.3.0
+   Compiling postcard v1.1.3
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_mut\crates\sim)
+    Finished `release` profile [optimized] target(s) in 11.51s
+     Running unittests src\lib.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9b\target_mut\release\build\sim/95c7a8bb50474b97\out\sim-95c7a8bb50474b97.exe)
+error: test failed, to rerun pass `-p sim --lib`

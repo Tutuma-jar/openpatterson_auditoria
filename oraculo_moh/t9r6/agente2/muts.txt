@@ -1,0 +1,244 @@
+===== agc1 | CtlLoadSchemeAltered efecto 2: lateral con el eje 3 da L1/R1 en vez de arriba/abajo; esperado vive (strafeAxis 3 en 0 de 2 barajados) | crates/sim/src/partida.rs
+OLD: 3 => [boton::ARRIBA, boton::ABAJO],
+NEW: 3 => [boton::L1, boton::R1],
+===== agc2 | CtlLoadSchemeAltered efecto 2: lateral con los ejes 0/1 da izquierda/derecha en vez de L1/R1; esperado vive (strafeAxis 0/1 en 0 de 2) | crates/sim/src/partida.rs
+OLD: _ => [boton::L1, boton::R1],
+NEW: _ => [boton::IZQUIERDA, boton::DERECHA],
+===== bdp7 | DropPowerup B7/B8: las ranuras vacias con 1 de municion | crates/sim/src/partida.rs
+OLD: .chain(std::iter::repeat((0, 0)))
+NEW: .chain(std::iter::repeat((0, 1)))
+===== bex3 | Expire B3: FORCE no mira si el otro tiene FORCE | crates/sim/src/partida.rs
+OLD: k != i && j.partida.tiene(Poder::Empuje)
+NEW: k != i && j.partida.tiene(Poder::Aire)
+===== bgr3 | Grant B3: el de una clase que ya tiene va a una ranura nueva | crates/sim/src/partida.rs
+OLD: Some(k) => k,
+NEW: Some(_) if lista.len() < RANURAS => lista.len(),
+                Some(k) => k,
+===== bia3 | InitAmmo B2: la municion de un arma que no esta tambien se crea | crates/sim/src/recogible.rs
+OLD: Efecto::Municion(t) if !esc.armas.iter().any(|d| d.tipo == t) => return None,
+NEW: Efecto::Municion(t) if !esc.armas.iter().any(|d| d.tipo == t) && false => return None,
+===== ahq2 | Match_ReadLimits: sin opcion (rama del port), 3600 pasos en vez de sin limite | crates/sim/src/partida.rs
+OLD: _ => (-1, -1),
+NEW: _ => (-1, 3600),
+===== aho1 | Match_ShowResults: gana el jugador 1, el locutor dice las voces al reves | crates/sim/src/partida.rs
+OLD: std::cmp::Ordering::Greater => (4, 5),
+NEW: std::cmp::Ordering::Greater => (5, 4),
+===== akt3 | ObjDef_InitFromTSP: una normal menos (numNormals) | crates/assets/src/tsp.rs
+OLD:             unsigned(h.num_normals, 0x1C, "numNormals")?,
+NEW:             unsigned(h.num_normals, 0x1C, "numNormals")?.saturating_sub(1),
+===== agh1 | Obj_Hurt: sin POWER_DAMAGE_UP; esperado vive (0 de 256 llamadas con causante con DAMAGE_UP) | crates/sim/src/proyectil.rs
+OLD: p.tiene(Poder::MasDano)
+NEW: p.tiene(Poder::MasDano) && false
+===== agh2 | Obj_Hurt: POWER_DAMAGE_DOWN un bit de más; esperado vive (0 de 256) | crates/sim/src/proyectil.rs
+OLD: d >>= u32::from(p.menos_dano).min(31);
+NEW: d >>= (u32::from(p.menos_dano) + 1).min(31);
+===== agh3 | Obj_Hurt: invulnFrames > 1 en vez de > 0; esperado vive (invulnFrames > 0 en 0 de 256) | crates/sim/src/objetos.rs
+OLD: if invulnerable > 0 {
+NEW: if invulnerable > 1 {
+===== agh6 | Obj_Hurt: el daño del autor sin sus potenciadores (dano_del_autor); esperado vive (obj_hurt llama a dano_con_potenciadores directamente y no hay potenciadores de daño) | crates/sim/src/proyectil.rs
+OLD: Some(p) => dano_con_potenciadores(p, dano),
+NEW: Some(_p) => dano,
+===== brf1 | OnTouch potenciador B2 (Grant NULL): se da por cogido | crates/sim/src/recogible.rs
+OLD:                 None => {
+                    self.rechazar(i);
+                    return true;
+                }
+            },
+NEW:                 None => {
+                    self.rechazar(i);
+                    return false;
+                }
+            },
+===== bdr1 | OnTouchDrop B1: el truco no cambia a quien se anuncia ni de quien se mira la muerte | crates/sim/src/recogible.rs
+OLD: Efecto::Suelta => {
+                let a = if truco {
+NEW: Efecto::Suelta => {
+                let a = if false && truco {
+===== bdr2 | OnTouchDrop B2: con el dueno muerto tambien se coge | crates/sim/src/recogible.rs
+OLD: if muerto(self, a) {
+                    self.rechazar(i);
+                    return true;
+                }
+                for (ranura, n) in suelta {
+NEW: if muerto(self, a) && false {
+                    self.rechazar(i);
+                    return true;
+                }
+                for (ranura, n) in suelta {
+===== bdr4 | OnTouchDrop B4: se anuncia al que lo toca aunque haya truco | crates/sim/src/recogible.rs
+OLD:                 self.anunciar(esc, a, clase, false);
+            }
+            Efecto::Potenciador(Poder::CambioMunicion, _) => {
+NEW:                 self.anunciar(esc, i, clase, false);
+            }
+            Efecto::Potenciador(Poder::CambioMunicion, _) => {
+===== bsw6 | OnTouchSwapAmmo: se anuncia al que lo toca en vez de a me | crates/sim/src/recogible.rs
+OLD: self.cambiar_municion(esc, a);
+                self.anunciar(esc, a, clase, false);
+NEW: self.cambiar_municion(esc, a);
+                self.anunciar(esc, i, clase, false);
+===== bsw1 | OnTouchSwapAmmo B1: el truco no hace al dueno el que se queda con lo mayor | crates/sim/src/recogible.rs
+OLD: Efecto::Potenciador(Poder::CambioMunicion, _) => {
+                let a = if truco {
+NEW: Efecto::Potenciador(Poder::CambioMunicion, _) => {
+                let a = if false && truco {
+===== bsw2 | OnTouchSwapAmmo B2: con me muerto tambien se coge | crates/sim/src/recogible.rs
+OLD: if muerto(self, a) {
+                    self.rechazar(i);
+                    return true;
+                }
+                self.cambiar_municion(esc, a);
+NEW: if muerto(self, a) && false {
+                    self.rechazar(i);
+                    return true;
+                }
+                self.cambiar_municion(esc, a);
+===== bsw5 | OnTouchSwapAmmo B5/B6: no guarda el arma al quedarse sin municion (-1) | crates/sim/src/recogible.rs
+OLD: Some(&-1)
+NEW: Some(&-2)
+===== ahp3 | Pickup_Create: la municion de un arma que no esta en la partida se crea (life 0 -> NULL) | crates/sim/src/recogible.rs
+OLD: Efecto::Municion(t) if !esc.armas.iter().any(|d| d.tipo == t) => return None,
+NEW: Efecto::Municion(t) if false && !esc.armas.iter().any(|d| d.tipo == t) => return None,
+===== ahk2 | PlayerBody_StartDeath: el impulso del lanzado con tope 999 | crates/sim/src/jugador.rs
+OLD: let d = 1000 - distancia_v(out).min(1000);
+NEW: let d = 1000 - distancia_v(out).min(999);
+===== ahk3 | PlayerBody_StartDeath: con POWER_AIR la velocidad vertical a la mitad y no a la cuarta parte | crates/sim/src/jugador.rs
+OLD:                     ));
+                    self.vel.y = Fx(self.vel.y.0 >> 2);
+NEW:                     ));
+                    self.vel.y = Fx(self.vel.y.0 >> 1);
+===== ahb5 | PlayerBody_UpdateDead: BODY_ENDED con la pose 0x27 no pasa a BANIM_BLOWN_BACK_WALL_END | crates/sim/src/jugador.rs
+OLD: 0x27 => c.anim = banim::LANZADO_ATRAS_PARED_FIN,
+NEW: 0x27 => {}
+===== aks1 | PlayerScale: con PL_SCOPE_MASK el giro a 1/4 en vez de 1/8 | crates/sim/src/jugador.rs
+OLD:         if self.armas.mira {
+            v >> 3
+NEW:         if self.armas.mira {
+            v >> 2
+===== akx3 | Player_CenterCrosshair: crossX en el borde derecho una unidad más | crates/sim/src/jugador.rs
+OLD:         } else if self.desvio[0] > 0 {
+            rx + 0x100
+NEW:         } else if self.desvio[0] > 0 {
+            rx + 0x101
+===== akc1 | Player_Control: POWER_SLOW no frena el andar (sin lento) | crates/sim/src/jugador.rs
+OLD:                 self.avance = Fx(-self.partida.lento(-v));
+NEW:                 self.avance = Fx(v);
+===== akc2 | Player_Control: POWER_FREEZE no para al jugador | crates/sim/src/jugador.rs
+OLD:         if self.partida.tiene(crate::partida::Poder::Parado) {
+NEW:         if false && self.partida.tiene(crate::partida::Poder::Parado) {
+===== ajn1 | Player_Fire: cadencia con espera larga >> (k+1) [sobrevive esperado: 0 disparos con cadencia] | crates/sim/src/armas.rs
+OLD: self.auto = d.espera >> k;
+NEW: self.auto = d.espera >> (k + 1);
+===== ajn2 | Player_Fire: cadencia con espera corta positiva autoFire 2 [sobrevive esperado] | crates/sim/src/armas.rs
+OLD: self.auto = if d.espera > 0 { 1 } else { -1 };
+NEW: self.auto = if d.espera > 0 { 2 } else { -1 };
+===== ajn4 | Player_Fire: dispara con el cargador a 0 [sobrevive esperado: 0 llamadas] | crates/sim/src/armas.rs
+OLD: if fuego == 0 || self.cargador[r] <= 0 {
+NEW: if fuego == 0 || self.cargador[r] < 0 {
+===== aje1 | Player_GetCtlMode: silenciada apuntando no es APUNTAR_TIRO [sobrevive esperado: arma 9 nunca] | crates/sim/src/jugador.rs
+OLD: (true, Some(PISTOLA | ESCOPETA | COLT | SILENCIADA | GARAND)) => modo::APUNTAR_TIRO,
+NEW: (true, Some(PISTOLA | ESCOPETA | COLT | GARAND)) => modo::APUNTAR_TIRO,
+===== aje2 | Player_GetCtlMode: saludo apuntando no es APUNTAR_LANZAR [sobrevive esperado: arma 7 nunca] | crates/sim/src/jugador.rs
+OLD: (true, Some(GRANADA | SALUDO | GRANADA_ALEMANA)) => modo::APUNTAR_LANZAR,
+NEW: (true, Some(GRANADA | GRANADA_ALEMANA)) => modo::APUNTAR_LANZAR,
+===== m3e | Player_Init: crossRangeY de la partida a dos, 0x2C | crates/sim/src/jugador.rs
+OLD: if ZOOM_AIM { [0xD0, 0x2B] } else { [0x40, 0xF] }
+NEW: if ZOOM_AIM { [0xD0, 0x2C] } else { [0x40, 0xF] }
+===== ajb3 | Player_NextSlot: sin ninguna, 0 en vez de -1 [sobrevive esperado: 0 llamadas] | crates/sim/src/armas.rs
+OLD:             .find(|&i| self.municion[i] != -1)
+            .map(|i| i as u8)
+
+NEW:             .find(|&i| self.municion[i] != -1)
+            .map(|i| i as u8)
+            .or(Some(0))
+
+===== ajk1 | Player_OnTouch: tope del empujón 51 en vez de 50 [sobrevive esperado: el tope nunca se alcanza] | crates/sim/src/objetos.rs
+OLD: let empuje = empuje.min(SEPARA_MAX);
+NEW: let empuje = empuje.min(SEPARA_MAX + 0x1_0000);
+===== ajk4 | Player_OnTouch: los muertos siguen chocando (OBJ_DEAD) [sobrevive esperado en player_on_touch: la prueba hace la condición] | crates/sim/src/mundo.rs
+OLD: (!j.vuelo && j.muerte <= 1 && j.camara.is_none())
+NEW: (!j.vuelo && j.camara.is_none())
+===== agk1 | Player_PickSpawnPoint: sin la rama far==0 (ninguno lejos: el primero); esperado vive (far>0 en las 44 llamadas) | crates/sim/src/partida.rs
+OLD: if n == 0 || lejos(s) {
+NEW: if lejos(s) {
+===== ahr2 | Player_Restart: alt == -1, la primera de ultimo recurso queda con 1 bala y no con 0 | crates/sim/src/armas.rs
+OLD: self.municion[j] = 0;
+NEW: self.municion[j] = 1;
+===== ahr3 | Player_Restart: first == -1, la ranura 0 queda con 5 y no con 0 | crates/sim/src/armas.rs
+OLD: *m = 0;
+NEW: *m = 5;
+===== ahr5 | Player_Restart: WEAPON_NO_CLIP, el maximo de un arma sin cargador no se pone a 0 | crates/sim/src/armas.rs
+OLD: .map(|d| if d.sin_cargador() { 0 } else { d.municion_max })
+NEW: .map(|d| d.municion_max)
+===== m3c | Player_Restart: ammoMax 1 para las armas sin cargador | crates/sim/src/armas.rs
+OLD: .map(|d| if d.sin_cargador() { 0 } else { d.municion_max })
+NEW: .map(|d| if d.sin_cargador() { 1 } else { d.municion_max })
+===== ajo1 | Player_SelectWeapon: al salir de la mira, zum a la mitad [sobrevive esperado: zoom no comparado] | crates/sim/src/armas.rs
+OLD: self.zoom = (self.zoom >> 2).max(ZOOM_NORMAL);
+NEW: self.zoom = (self.zoom >> 1).max(ZOOM_NORMAL);
+===== ajo2 | Player_SelectWeapon: PVAR_EMPTY al revés [sobrevive esperado: vars no comparadas] | crates/sim/src/armas.rs
+OLD: let vacio = self.cargador[r] == 0 && !d.sin_cargador();
+NEW: let vacio = self.cargador[r] != 0 && !d.sin_cargador();
+===== ahc1 | Player_SetCrouching: montado en algo (hParent) tambien cambia la altura | crates/sim/src/jugador.rs
+OLD: if !self.sobre {
+NEW: if true {
+===== ajm1 | Player_ThrowGrenade: alemana larga throwDelay 0x10 [sobrevive esperado: 0 lanzamientos con la alemana] | crates/sim/src/armas.rs
+OLD: (true, true) => 0xF,
+NEW: (true, true) => 0x10,
+===== ajm2 | Player_ThrowGrenade: alemana corta throwDelay 0x13 [sobrevive esperado] | crates/sim/src/armas.rs
+OLD: (true, false) => 0x12,
+NEW: (true, false) => 0x13,
+===== ajc1 | Player_Update: caída mortal por debajo de 5000 desactivada [sobrevive esperado en t9] | crates/sim/src/jugador.rs
+OLD: if e.pos.y.0 > FUERA_DEL_MUNDO {
+NEW: if e.pos.y.0 > FUERA_DEL_MUNDO + 0x1000_0000 {
+===== ajc12 | Player_Update: retroceso baja 0x7FF0 [sobrevive esperado: recoil siempre 0] | crates/sim/src/armas.rs
+OLD: self.retroceso -= 0x7FFF;
+NEW: self.retroceso -= 0x7FF0;
+===== ajc14 | Player_Update: Powerups_Update del final no corre | crates/sim/src/partida.rs
+OLD:             self.contar_potenciadores(i, false);
+
+NEW:             let _ = i;
+
+===== ajc3 | Player_Update: salto con POWER_AIR a la mitad y no a la cuarta parte [sobrevive esperado] | crates/sim/src/jugador.rs
+OLD:                 self.vel.y = Fx(self.vel.y.0 >> 2);
+                self.partida.salto_aire = true;
+NEW:                 self.vel.y = Fx(self.vel.y.0 >> 1);
+                self.partida.salto_aire = true;
+===== ajc6 | Player_Update: el empujón no suma knock.x | crates/sim/src/jugador.rs
+OLD: self.mov.x = self.mov.x - Fx(self.vel.x.0 >> 2) + self.empuje.x;
+NEW: self.mov.x = self.mov.x - Fx(self.vel.x.0 >> 2);
+===== ajc7 | Player_Update: agachado no corta el empujón [sobrevive esperado: 0 pasos] | crates/sim/src/jugador.rs
+OLD:             if self.agachado {
+                self.empuje_pasos = 0;
+            } else {
+NEW:             if self.agachado && false {
+                self.empuje_pasos = 0;
+            } else {
+===== ajc8 | Player_Update: la acción con POWER_BLINK no transporta [sobrevive esperado: 0 pasos] | crates/sim/src/partida.rs
+OLD:                         self.sonar(esc, s);
+                        self.elegir_salida(esc, jugador, pos);
+NEW:                         self.sonar(esc, s);
+                        let _ = (jugador, pos);
+===== ajc9 | Player_Update: zum del francotirador distinto [sobrevive esperado: zoom no comparado] | crates/sim/src/armas.rs
+OLD: self.zoom_meta = ZOOM_MIRA;
+NEW: self.zoom_meta = ZOOM_MIRA + 0x100;
+===== aku5 | Player_UpdateAim: con mucho zum (>=0x191) la mira sigue marcando enemigos | crates/sim/src/proyectil.rs
+OLD:                 || (j.armas.zoom > 0x190 && !j.armas.zoom_suave)
+NEW:                 || (j.armas.zoom > 0x190 && j.armas.zoom_suave)
+===== ajd1 | Player_UseWeapon: a Player_ThrowGrenade sin PVAR_FIRE [sobrevive esperado: 0 llamadas con granada] | crates/sim/src/armas.rs
+OLD: self.lanzar(d, (fuego & 0xFF) as u8)
+NEW: self.lanzar(d, 0)
+===== ajd2 | Player_UseWeapon: saludo con la condición al revés [sobrevive esperado: saludo nunca] | crates/sim/src/armas.rs
+OLD:             if fuego != 0 {
+                self.auto = d.espera;
+NEW:             if fuego == 0 {
+                self.auto = d.espera;
+===== ahe1 | ResetLevelStats: no se ponen a cero las estadisticas con dos jugadores | crates/sim/src/mundo.rs
+OLD: self.estadisticas = crate::estadisticas::Estadisticas::default();
+NEW: let _ = crate::estadisticas::Estadisticas::default();
+===== agv1 | SoundQueue_Push: la cola da la vuelta en 16 en vez de 8; esperado vive (cola máxima 6: no puede dar la vuelta en ninguna corrida) | crates/sim/src/partida.rs
+OLD: self.cola = (self.cola + 1) & 7;
+NEW: self.cola = (self.cola + 1) & 15;
+===== ahm1 | inl_MinOf: el empuje de Player_OnTouch sin tope (a > b) | crates/sim/src/objetos.rs
+OLD: let empuje = empuje.min(SEPARA_MAX);
+NEW: let empuje = empuje.min(i32::MAX);

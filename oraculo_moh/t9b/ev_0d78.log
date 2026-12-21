@@ -1,0 +1,214 @@
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling windows-link v0.2.1
+   Compiling cfg-if v1.0.5
+   Compiling cfg_aliases v0.2.2
+   Compiling thiserror v2.0.21
+   Compiling log v0.4.35
+   Compiling foldhash v0.2.0
+   Compiling equivalent v1.0.3
+   Compiling autocfg v1.5.1
+   Compiling libm v0.2.16
+   Compiling windows-result v0.4.1
+   Compiling windows-strings v0.5.1
+   Compiling windows-threading v0.2.1
+   Compiling bitflags v2.13.2
+   Compiling khronos_api v3.1.0
+   Compiling hashbrown v0.17.2
+   Compiling zerocopy v0.8.66
+   Compiling serde_core v1.0.230
+   Compiling parking_lot_core v0.9.12
+   Compiling num-traits v0.2.19
+   Compiling raw-window-handle v0.6.2
+   Compiling rustc-hash v1.1.0
+   Compiling xml-rs v0.8.29
+   Compiling indexmap v2.14.2
+   Compiling serde v1.0.230
+   Compiling naga v31.0.1
+   Compiling libloading v0.8.9
+   Compiling once_cell v1.21.4
+   Compiling unicode-width v0.2.3
+   Compiling libc v0.2.191
+   Compiling pastey v0.2.3
+   Compiling scopeguard v1.2.0
+   Compiling macro_rules_attribute-proc_macro v0.2.3
+   Compiling ash v0.38.0+1.3.281
+   Compiling syn v3.0.10
+   Compiling syn v2.0.119
+   Compiling gl_generator v0.14.0
+   Compiling smallvec v1.16.6
+   Compiling bit-vec v0.10.2
+   Compiling lock_api v0.4.14
+   Compiling bit-set v0.11.1
+   Compiling macro_rules_attribute v0.2.3
+   Compiling codespan-reporting v0.13.1
+   Compiling spirv v0.4.0+sdk-1.4.341.0
+   Compiling glutin_wgl_sys v0.6.1
+   Compiling allocator-api2 v0.2.22
+   Compiling static_assertions v1.1.0
+   Compiling khronos-egl v6.0.0
+   Compiling libgte v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_0d78\crates\libgte)
+   Compiling cpufeatures v0.3.2
+   Compiling arrayvec v0.7.9
+   Compiling typenum v1.20.1
+   Compiling hashbrown v0.16.1
+   Compiling parking_lot v0.12.5
+   Compiling wgpu-hal v31.0.1
+   Compiling windows_x86_64_gnu v0.52.6
+   Compiling presser v0.3.1
+   Compiling memchr v2.8.4
+   Compiling windows-link v0.101.0
+   Compiling hybrid-array v0.4.16
+   Compiling windows-sys v0.101.0
+   Compiling wgpu-sync v31.0.1
+   Compiling ordered-float v5.4.0
+   Compiling crossbeam-utils v0.8.23
+   Compiling renderdoc-sys v1.1.0
+   Compiling simd-adler32 v0.3.10
+   Compiling aho-corasick v1.1.5
+   Compiling regex-syntax v0.8.12
+   Compiling range-alloc v0.1.5
+   Compiling profiling v1.0.18
+   Compiling rand_core v0.10.1
+   Compiling thiserror-impl v2.0.21
+   Compiling bytemuck_derive v1.12.1
+   Compiling serde_derive v1.0.230
+   Compiling glow v0.18.0
+   Compiling getrandom v0.4.4
+   Compiling crypto-common v0.2.2
+   Compiling block-buffer v0.12.2
+   Compiling assets v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_0d78\crates\assets)
+   Compiling wgpu-core v31.0.1
+   Compiling windows-implement v0.60.2
+   Compiling windows-interface v0.59.3
+   Compiling bytemuck v1.25.2
+   Compiling zerocopy-derive v0.8.66
+   Compiling cobs v0.3.0
+   Compiling naga-types v31.0.1
+   Compiling regex-automata v0.4.19
+   Compiling wgpu-types v31.0.1
+   Compiling litrs v1.1.0
+   Compiling windows-core v0.62.2
+   Compiling const-oid v0.10.3
+   Compiling utf8parse v0.2.2
+   Compiling anstyle v1.0.15
+   Compiling once_cell_polyfill v1.70.2
+   Compiling crc32fast v1.5.6
+   Compiling windows-collections v0.3.2
+   Compiling windows-future v0.3.2
+   Compiling windows-numerics v0.3.1
+   Compiling httparse v1.10.1
+   Compiling adler2 v2.0.1
+   Compiling windows v0.62.2
+   Compiling document-features v0.2.12
+   Compiling anstyle-wincon v3.0.12
+   Compiling anstyle-parse v1.0.1
+   Compiling digest v0.11.3
+   Compiling windows-targets v0.52.6
+   Compiling anstyle-query v1.1.6
+   Compiling chacha20 v0.10.2
+   Compiling winit v0.30.13
+   Compiling postcard v1.1.3
+   Compiling wgpu v31.0.1
+   Compiling tracing-core v0.1.36
+   Compiling cpal v0.18.2
+   Compiling disc v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_0d78\crates\disc)
+   Compiling regex v1.13.2
+   Compiling sim v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_0d78\crates\sim)
+   Compiling gilrs v0.11.2
+   Compiling colorchoice v1.0.6
+   Compiling itoa v1.0.19
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling bytes v1.12.2
+   Compiling uuid v1.26.1
+   Compiling pin-project-lite v0.2.19
+   Compiling jiff-core v1.1.1
+   Compiling tracing v0.1.44
+   Compiling anstream v1.0.1
+   Compiling env_filter v2.1.0
+   Compiling http v1.6.0
+   Compiling concurrent-queue v2.5.0
+   Compiling rand v0.10.5
+   Compiling windows-sys v0.52.0
+   Compiling sha1 v0.11.0
+   Compiling jiff v1.1.1
+   Compiling miniz_oxide v0.9.1
+   Compiling cursor-icon v1.2.0
+   Compiling dpi v0.1.2
+   Compiling data-encoding v2.11.1
+   Compiling unicode-segmentation v1.14.0
+   Compiling vec_map v0.8.2
+   Compiling smol_str v0.2.2
+   Compiling dasp_sample v0.11.0
+   Compiling fnv v1.0.7
+   Compiling tungstenite v0.30.0
+   Compiling flate2 v1.1.11
+   Compiling miniz_oxide v0.8.9
+   Compiling fdeflate v0.3.7
+   Compiling half v2.7.1
+   Compiling pollster v1.0.3
+   Compiling web-time v1.1.0
+   Compiling glam v0.34.3
+   Compiling png v0.18.1
+   Compiling env_logger v0.11.13
+   Compiling game v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_0d78\crates\game)
+   Compiling net v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_0d78\crates\net)
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_0d78\tools\oraculo)
+   Compiling wgpu-naga-bridge v31.0.1
+   Compiling gpu-allocator v0.28.0
+   Compiling gilrs-core v0.6.8
+   Compiling platform v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_0d78\crates\platform)
+   Compiling wgpu-core-deps-windows v31.0.1
+   Compiling render v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_0d78\crates\render)
+   Compiling app v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_0d78\crates\app)
+    Finished `release` profile [optimized] target(s) in 1m 29s
+     Running tests\t6_m05.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9b\target_wt\release\build\oraculo/3c56c9411b0d52d5\out\t6_m05-3c56c9411b0d52d5.exe)
+
+running 1 test
+test guiones_eventos ... FAILED
+
+failures:
+
+---- guiones_eventos stdout ----
+1_1: directos 64 de 64 (port 64); cola 2 de 2 (port 2)
+1_2: directos 100 de 100 (port 100); cola 4 de 4 (port 4)
+1_3: directos 82 de 163 (port 82); cola 7 de 8 (port 13)
+2_1: directos 81 de 81 (port 81); cola 13 de 13 (port 13)
+2_2: directos 53 de 53 (port 53); cola 15 de 15 (port 15)
+2_3: directos 100 de 100 (port 100); cola 18 de 18 (port 18)
+2_4: directos 51 de 51 (port 51); cola 0 de 0 (port 0)
+3_1: directos 89 de 89 (port 89); cola 4 de 4 (port 4)
+3_2: directos 115 de 115 (port 115); cola 15 de 15 (port 15)
+3_3: directos 152 de 152 (port 152); cola 3 de 3 (port 3)
+3_4: directos 52 de 52 (port 52); cola 0 de 0 (port 0)
+4_1: directos 123 de 245 (port 123); cola 2 de 2 (port 2)
+4_2: directos 167 de 167 (port 168); cola 10 de 10 (port 10)
+4_3: directos 163 de 174 (port 248); cola 7 de 17 (port 19)
+5_1: directos 207 de 415 (port 208); cola 7 de 14 (port 7)
+5_3: directos 130 de 388 (port 259); cola 3 de 6 (port 6)
+  evento 130: solo en el nativo, paso 1180 (0, Some(Jugador(0)), None, None, None, None)
+5_4: directos 251 de 251 (port 501); cola 0 de 0 (port 0)
+7_1: directos 209 de 209 (port 209); cola 4 de 6 (port 6)
+7_2: directos 86 de 171 (port 86); cola 2 de 4 (port 2)
+7_3: directos 101 de 101 (port 101); cola 0 de 0 (port 0)
+9_2: directos 205 de 308 (port 308); cola 5 de 10 (port 10)
+9_4: directos 70 de 70 (port 70); cola 1 de 1 (port 1)
+apuntar_1_1: directos 64 de 64 (port 64); cola 2 de 2 (port 2)
+apuntar_level2p_12_1: directos 88 de 88 (port 88); cola 0 de 0 (port 0)
+apuntar_stick_1_1: directos 64 de 64 (port 64); cola 2 de 2 (port 2)
+arma_fija_9_4: directos 70 de 73 (port 74); cola 2 de 19 (port 147)
+lanzar_stick_1_1: directos 64 de 64 (port 64); cola 1 de 1 (port 1)
+level2p_12_1: directos 88 de 88 (port 88); cola 0 de 0 (port 0)
+
+thread 'guiones_eventos' (7528) panicked at tools\oraculo\tests\t6_m05.rs:595:5:
+1 diferencias
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    guiones_eventos
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 9 filtered out; finished in 6.10s
+
+error: test failed, to rerun pass `-p oraculo --test t6_m05`

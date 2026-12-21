@@ -2,9 +2,9 @@
 import os, sys
 
 OUT = sys.argv[1]
-AUD = 'C:/Users/Pablo/Documents/Proyectos/auditoria_openpatterson'
-REPO = 'C:/Users/Pablo/Documents/Proyectos/openpatterson_rust'
-DECOMP = 'C:/Users/Pablo/Documents/Proyectos/moh99_decomp'
+AUD = 'C:/Proyectos/OpenPatterson/openpatterson_auditoria/auditoria_openpatterson'
+REPO = 'C:/Proyectos/OpenPatterson/openpatterson_rust'
+DECOMP = 'C:/Proyectos/OpenPatterson/moh99_decomp'
 
 CABECERA = f"""Contexto: openpatterson_rust ({REPO}, esta carpeta) es un port en Rust de Medal of Honor de PS1. Su decomp
 está en local en {DECOMP} (src/level, src/level2p, src/shell, src/main, include, docs/motor): léelo en local, nunca en
@@ -23,8 +23,8 @@ modulos/Mxx_funciones.csv).
 Reglas de la sesión: SOLO LECTURA. No edites el repositorio, no hagas commits ni ramas y no arregles nada: hay otras
 sesiones trabajando en esta carpeta. Si compilas o ejecutas algo, usa
 CARGO_TARGET_DIR={AUD}/v2/target: ya está compilado (release y pruebas) y lo comparte otra sesión; si cargo espera a un
-bloqueo, es normal. Deja las capturas, trazas y grabaciones en tu carpeta temporal, nunca en el repositorio. Imagen del disco: OPENPATTERSON_DISC=C:/Users/Pablo/Documents/Proyectos/Medal of
-Honor (USA)/Medal of Honor (USA).cue. Para ver algo sin jugar a mano: `--background`, `--nivel`, `--vista`, `--pasos` y
+bloqueo, es normal. Deja las capturas, trazas y grabaciones en tu carpeta temporal, nunca en el repositorio. Imagen del disco: OPENPATTERSON_DISC=C:/Proyectos/OpenPatterson/MOH/
+Medal of Honor (USA).cue. Para ver algo sin jugar a mano: `--background`, `--nivel`, `--vista`, `--pasos` y
 `--captura` del visor, y las grabaciones con `--reproducir`/`--traza` y tools/replay (README.md, «Parámetros del
 visor»). docs/divergencias.md lista lo distinto a propósito: si un síntoma sale de un punto declarado, dilo y di si la
 declaración está justificada o si hay que volver al original."""

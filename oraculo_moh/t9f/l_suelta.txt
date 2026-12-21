@@ -1,0 +1,4 @@
+Powerup_OnTouchDrop
+Powerup_CanTake
+Powerup_Announce
+Powerup_Taken

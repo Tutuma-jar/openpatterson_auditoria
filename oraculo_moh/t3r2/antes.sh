@@ -1,11 +1,11 @@
 #!/bin/bash
 # T3R2: cada prueba nueva de la T3 rehecha falla sin su arreglo (worktree T3R2_antes en a04331d).
-W=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/worktrees/T3R2_antes
-L=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t3r2/antes
-export CARGO_TARGET_DIR=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_antes
+W=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/worktrees/T3R2_antes
+L=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t3r2/antes
+export CARGO_TARGET_DIR=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/target_revision_antes
 export CARGO_BUILD_JOBS=2
-export OPENPATTERSON_DISC="C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue"
-export ORACULO_VECTORES=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/vectores_t3
+export OPENPATTERSON_DISC="C:/Proyectos/OpenPatterson/MOH/Medal of Honor (USA).cue"
+export ORACULO_VECTORES=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/vectores_t3
 cd $W
 : > $L/resumen.txt
 for v in ninguna fija montar mira2p sintri stats pie; do

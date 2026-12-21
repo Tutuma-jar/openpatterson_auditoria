@@ -1,0 +1,43 @@
+    Finished `release` profile [optimized] target(s) in 0.27s
+     Running tests\t9_recogibles.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9c\target_commits\release\build\oraculo/086f6d33caaf18bc\out\t9_recogibles-086f6d33caaf18bc.exe)
+
+running 36 tests
+test powerup_on_touch_achilles ... ok
+test powerup_on_touch_air ... ok
+test ctl_digital_set_buttons ... ok
+test ctl_axis_set_stick ... ok
+test ctl_load_scheme_altered ... ok
+test powerup_on_touch_damage_down ... ok
+test pickup_create_for_entity ... ok
+test powerup_init_ammo ... ok
+test powerup_init_weapon_ammo ... ok
+test powerup_expire ... ok
+test powerup_on_touch_fire_rate ... ok
+test powerup_on_touch_force ... ok
+test powerup_on_touch_damage_up ... ok
+test powerup_on_touch_drop ... ok
+test powerup_on_touch_ricochet ... ok
+test powerup_on_touch_slow ... ok
+test powerup_on_touch_reverse ... ok
+test powerup_announce ... ok
+test powerup_on_touch_random ... ok
+test pickup_create ... ok
+test powerup_on_touch_swap_ammo ... ok
+test powerup_on_touch_freeze ... ok
+test powerup_grant ... ok
+test powerup_taken ... ok
+test sound_queue_push ... ok
+test powerup_on_touch_ammo ... ok
+test spawn_entity_pickup ... ok
+test powerups_show_list ... ok
+test powerups_resume ... ok
+test powerup_update_hidden ... ok
+test powerup_update_falling_partida ... ok
+test powerup_update_falling ... ok
+test powerup_update ... ok
+test powerup_can_take ... ok
+test powerup_on_touch_health ... ok
+test powerups_update ... ok
+
+test result: ok. 36 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 24.87s
+

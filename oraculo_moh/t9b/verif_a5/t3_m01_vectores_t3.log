@@ -1,0 +1,26 @@
+    Finished `release` profile [optimized] target(s) in 0.30s
+     Running tests\t3_m01.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9b\target\release\build\oraculo/b1848bc179cc0601\out\t3_m01-b1848bc179cc0601.exe)
+
+running 9 tests
+inl_ToSV: 24 llamadas comparadas
+test inl_to_sv ... ok
+inl_DistXZ: 1051 llamadas comparadas
+test inl_dist_xz ... ok
+inl_DistVec: 1071 llamadas comparadas
+test inl_dist_vec ... ok
+mira_level2p: 1798 pasos con la mira igual
+test mira_level2p ... ok
+Player_Stand: 99 llamadas comparadas
+test player_stand ... ok
+test estadisticas_level2p ... ok
+mira_stick: apuntar_stick_1_1, 1798 pasos con la mira y la vista iguales (49 cabeceando con el stick)
+player_on_damage: 28 con la esfera a 400, 70 con la ametralladora fija
+Player_OnDamage: 483 llamadas comparadas
+test player_on_damage ... ok
+PlayerScale: 1320 llamadas comparadas
+test player_scale ... ok
+mira_stick: lanzar_stick_1_1, 398 pasos con la mira y la vista iguales (62 cabeceando con el stick)
+test mira_stick ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.51s
+

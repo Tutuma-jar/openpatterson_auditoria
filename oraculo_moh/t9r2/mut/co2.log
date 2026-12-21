@@ -1,0 +1,58 @@
+$ cargo test --release -p oraculo --test t9_partida --no-fail-fast
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R2_mut\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R2_mut\crates\game)
+   Compiling render v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R2_mut\crates\render)
+   Compiling net v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R2_mut\crates\net)
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R2_mut\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R2_mut\crates\app)
+    Finished `release` profile [optimized] target(s) in 28.77s
+     Running tests\t9_partida.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_mut\release\build\oraculo/381ffbc8ebe7564c\out\t9_partida-381ffbc8ebe7564c.exe)
+
+running 25 tests
+test compartment_load_now ... ok
+test decals_reset ... ok
+test inl_setup_player ... ok
+test inl_reset_player ... ok
+test load_extra_obj_defs ... ok
+test obj_def_init_from_tsp ... ok
+test match_show_results ... ok
+test player_drop_powerup ... ok
+test player_add_kills ... ok
+test player_aim_camera ... ok
+test powerups_pause ... ok
+test player_start_death ... ok
+test reset_level_stats ... ok
+test sound_queue_update ... ok
+test player_reset ... ok
+test player_update_dead ... ok
+test player_on_damage_explosion ... ok
+test player_pick_spawn_point ... ok
+test player_respawn ... ok
+test player_new_life ... ok
+test obj_hurt ... ok
+test player_on_damage ... ok
+test projectile_create ... FAILED
+test player_fire ... ok
+test inl_ladder_check ... ok
+
+failures:
+
+---- projectile_create stdout ----
+projectile_create: armas {2, 3, 6, 8}
+projectile_create: 2248 llamadas
+projectile_create: arma 2: daño 0x40000 en el nativo, 0x80000 en el port (6 llamadas)
+
+thread 'projectile_create' (4972) panicked at tools\oraculo\tests\t9_partida.rs:1777:5:
+daños distintos: {(2, 262144, 524288): 6}
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    projectile_create
+
+test result: FAILED. 24 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 20.04s
+
+error: test failed, to rerun pass `-p oraculo --test t9_partida`
+error: 1 target failed:
+    `-p oraculo --test t9_partida`
+

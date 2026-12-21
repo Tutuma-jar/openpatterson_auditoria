@@ -1,8 +1,8 @@
 # Rellena equivalente_port (y las notas que ya no valían) de las filas T7 con el código de HEAD: las líneas de cada
 # «ruta:línea (nombre)» pasan a la definición de `nombre`, y las filas arregladas en la segunda vuelta señalan su código.
 import csv, io, os, re
-REPO = r'C:\Users\Pablo\Documents\Proyectos\openpatterson_rust'
-F = r'C:\Users\Pablo\Documents\Proyectos\auditoria_openpatterson\revision\funciones.csv'
+REPO = r'C:\Proyectos\OpenPatterson\openpatterson_rust'
+F = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\auditoria_openpatterson\revision\funciones.csv'
 A, S, G, J, L, E, H = ('crates/app/src/chispas.rs', 'crates/app/src/fundido.rs', 'crates/app/src/efectos.rs',
                        'crates/sim/src/jugador.rs', 'crates/app/src/lib.rs', 'crates/app/src/estallidos.rs',
                        'crates/app/src/hud.rs')

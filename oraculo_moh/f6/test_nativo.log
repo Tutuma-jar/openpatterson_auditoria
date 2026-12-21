@@ -1,0 +1,13 @@
+   Compiling nativo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\tools\nativo)
+    Finished `release` profile [optimized + debuginfo] target(s) in 23.30s
+     Running tests\programas.rs (C:/Proyectos/Open Patterson/openpatterson_auditoria/oraculo_moh/f6/target_nativo\i686-pc-windows-msvc\release\build\nativo/07fedffae91a959e\out\programas-07fedffae91a959e.exe)
+
+running 5 tests
+test la_shell_llega_al_titulo ... ok
+test la_partida_a_dos_avanza_sin_entrada ... ok
+test shell_diez_mil_fotogramas_y_dos_corridas_iguales ... ok
+test level2p_diez_mil_pasos_y_dos_corridas_iguales ... ok
+test las_voces_de_la_shell_acaban ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 14.55s
+

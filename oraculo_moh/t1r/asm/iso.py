@@ -1,5 +1,5 @@
 import struct,sys
-B=open(r"C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).bin",'rb')
+B=open(r"C:/Proyectos/OpenPatterson/MOH/Medal of Honor (USA).bin",'rb')
 def sec(n):
     B.seek(n*2352+24); return B.read(2048)
 pvd=sec(16); root=pvd[156:156+34]

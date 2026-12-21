@@ -2,7 +2,7 @@
 # que cambian (las banderas de cada entidad, los objetivos, el estado del nivel, los textos de los guiones y la
 # alarma), a vectores_t6/<g>/estado_guiones.txt. Formato: "@ paso" y debajo "campo=valor" (como la traza).
 import glob, os, re
-B = 'C:/Users/Pablo/Documents/Proyectos/oraculo_moh/'
+B = 'C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/'
 CAMPOS = re.compile(r'^(ent\[\d+\]\.flags|g\.g_ObjectiveCount|g\.g_ObjectiveDone\[\d+\]|g\.g_LevelFlags|'
                     r'g\.g_bPrimaryObjectivesComplete|g\.g_ScriptTextY|g\.g_TextCount|g\.g_AlarmPoint|'
                     r'g\.g_SpawnQueueCount)=(-?\d+)$')

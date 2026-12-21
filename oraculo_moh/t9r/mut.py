@@ -1,13 +1,13 @@
 # Mutaciones de T9R sobre d8fd4ee, en worktrees/T9R_mut. Una línea por mutación en mut/resumen.txt.
 import os, subprocess, sys
-W = r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T9R_mut'
+W = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R_mut'
 BASE = 'd8fd4ee'
 D = os.path.dirname(os.path.abspath(__file__))
-V = r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh'
+V = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh'
 ENV = dict(os.environ,
            CARGO_TARGET_DIR=V + r'\target_revision_wt',
            ORACULO_VECTORES=V + r'\vectores_t9',
-           OPENPATTERSON_DISC=r'C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)\Medal of Honor (USA).cue')
+           OPENPATTERSON_DISC=r'C:\Proyectos\OpenPatterson\MOH\Medal of Honor (USA).cue')
 J = 'crates/sim/src/jugador.rs'
 R = 'crates/sim/src/recogible.rs'
 P = 'crates/sim/src/proyectil.rs'
@@ -49,6 +49,8 @@ M = [
   [(J, '        self.centro_limites = crate::objetos::CENTRO_DE_PIE as i16;\n        for k', '        self.centro_limites = crate::objetos::CENTRO_DE_PIE as i16 + 1;\n        for k')], [T9]),
  ('s16', 'A5 como el C: girando también en APUNTAR_TIRO/APUNTAR_AUTOMATICA (modos 0 y 1, Player_UpdateAim)',
   [(J, '        if !matches!(m, modo::TIRO | modo::AUTOMATICA) {', '        if !matches!(m, modo::TIRO | modo::AUTOMATICA | modo::APUNTAR_TIRO | modo::APUNTAR_AUTOMATICA) {')], [T9]),
+ ('s13b', 'Player_NextSlot: munición > 0 (con contexto: la de siguiente())',
+  [(A, '.map(|k| (actual + k) % n)\n            .find(|&i| self.municion[i] != -1)', '.map(|k| (actual + k) % n)\n            .find(|&i| self.municion[i] > 0)')], [T9]),
 ]
 solo = set(sys.argv[1:])
 os.makedirs(os.path.join(D, 'mut'), exist_ok=True)

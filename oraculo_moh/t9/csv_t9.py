@@ -1,8 +1,8 @@
 # Rellena las filas T9 de funciones.csv: ejecucion (de recuento.json), resultado, prueba, commit y excepcion, y pone al
 # día equivalente_port en HEAD (la línea de la definición de cada nombre). Copia de antes en funciones_antes_t9.csv.
 import csv, io, json, os, re, shutil
-R = r'C:\Users\Pablo\Documents\Proyectos\auditoria_openpatterson\revision\funciones.csv'
-REPO = r'C:\Users\Pablo\Documents\Proyectos\openpatterson_rust'
+R = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\auditoria_openpatterson\revision\funciones.csv'
+REPO = r'C:\Proyectos\OpenPatterson\openpatterson_rust'
 B = os.path.dirname(os.path.abspath(__file__))
 rec = json.load(open(os.path.join(B, 'recuento.json'), encoding='utf-8'))
 NOTA = {}

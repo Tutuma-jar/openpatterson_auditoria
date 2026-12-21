@@ -1,0 +1,15 @@
+ tools/nativo/src/shell_sdk.rs | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+diff --git a/tools/nativo/src/shell_sdk.rs b/tools/nativo/src/shell_sdk.rs
+index 0ad7d9b..742a89e 100644
+--- a/tools/nativo/src/shell_sdk.rs
++++ b/tools/nativo/src/shell_sdk.rs
+@@ -325,7 +325,7 @@ pub extern "C" fn SsVabOpenHead(h: u32, pedido: u32) -> u32 {
+     let ps = crate::mem::r16(h + 0x12) as u32;
+     let vs = crate::mem::r16(h + 0x16) as u32;
+     let tabla = h + 0x820 + ps * 0x200;
+-    let tam: u32 = (1..=vs.min(255))
++    let tam: u32 = (1..=vs.min(1))
+         .map(|i| crate::mem::r16(tabla + 2 * i) as u32 * 8)
+         .sum();
+     c[n as usize] = (h, (dir + 15) & !15, tam);

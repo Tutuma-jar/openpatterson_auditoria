@@ -1,0 +1,41 @@
+   Compiling libgte v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R3_mut\crates\libgte)
+   Compiling disc v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R3_mut\crates\disc)
+   Compiling platform v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R3_mut\crates\platform)
+   Compiling sim v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R3_mut\crates\sim)
+   Compiling assets v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R3_mut\crates\assets)
+   Compiling game v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R3_mut\crates\game)
+   Compiling net v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R3_mut\crates\net)
+   Compiling render v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R3_mut\crates\render)
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R3_mut\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R3_mut\crates\app)
+    Finished `release` profile [optimized] target(s) in 27.54s
+     Running tests\t9_level2p.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_mut\release\build\oraculo/50db2d57bd8fabf4\out\t9_level2p-50db2d57bd8fabf4.exe)
+
+running 1 test
+PRIMERA cambio_12_2 paso 121 jugador 0: pos.z port 0xffffffffd393e13e nativo Some(ffffffffd393f13e)
+PRIMERA dig_12_1 paso 2508 jugador 0: health port 0x200000 nativo Some(1eeeab)
+PRIMERA dig_12_2 paso 1163 jugador 1: pos.x port 0x30cee95 nativo Some(30afe95)
+PRIMERA dig_12_3 paso 627 jugador 1: pos.y port 0x35b8000 nativo Some(35b9000)
+PRIMERA dig_12_4 paso 271 jugador 1: pos.y port 0x8f20000 nativo Some(8f10000)
+PRIMERA dig_12_5 paso 893 jugador 0: pos.x port 0x2e508f3 nativo Some(2e568f3)
+PRIMERA lento_12_2 paso 121 jugador 0: pos.z port 0xffffffffd393e13e nativo Some(ffffffffd393f13e)
+PRIMERA mata2_12_2 paso 121 jugador 0: pos.z port 0xffffffffd393e13e nativo Some(ffffffffd393f13e)
+PRIMERA mata2_12_3 paso 329 jugador 0: health port 0x200000 nativo Some(1f4000)
+PRIMERA mata2_12_4 paso 323 jugador 1: pos.y port 0x8f20000 nativo Some(8f10000)
+PRIMERA mata2_12_5 paso 584 jugador 0: health port 0x1e8000 nativo Some(1a0000)
+PRIMERA muere1_12_2 paso 121 jugador 0: pos.z port 0xffffffffd393e13e nativo Some(ffffffffd393f13e)
+PRIMERA ojo_12_1 paso 645 jugador 0: height port 0xbc0000 nativo Some(960000)
+PRIMERA ojo_12_2 paso 605 jugador 0: height port 0xf00000 nativo Some(960000)
+PRIMERA parado_12_2 paso 121 jugador 0: pos.z port 0xffffffffd393e13e nativo Some(ffffffffd393f13e)
+PRIMERA rebote_12_2 paso 121 jugador 0: pos.z port 0xffffffffd393e13e nativo Some(ffffffffd393f13e)
+PRIMERA recoger_12_2 paso 121 jugador 0: pos.z port 0xffffffffd393e13e nativo Some(ffffffffd393f13e)
+PRIMERA recoger_12_3 paso 329 jugador 0: health port 0x200000 nativo Some(1f4000)
+PRIMERA suelta_12_2 paso 121 jugador 0: pos.z port 0xffffffffd393e13e nativo Some(ffffffffd393f13e)
+PRIMERA vuelta_12_5a paso 584 jugador 0: health port 0x1e8000 nativo Some(1a0000)
+PRIMERA vuelta_12_5b paso 584 jugador 0: health port 0x1e8000 nativo Some(1a0000)
+PRIMERA vuelta_12_5c paso 584 jugador 0: health port 0x1e8000 nativo Some(1a0000)
+partida_dos_jugadores: 21910 pasos de jugador
+test partida_dos_jugadores ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 17 filtered out; finished in 0.85s
+

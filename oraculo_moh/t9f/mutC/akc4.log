@@ -1,0 +1,64 @@
+$ cargo test --profile pruebas -p oraculo --test t9_level2p --no-fail-fast -- --nocapture
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutC\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutC\crates\game)
+   Compiling net v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutC\crates\net)
+   Compiling render v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutC\crates\render)
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutC\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutC\crates\app)
+    Finished `pruebas` profile [optimized] target(s) in 10.59s
+     Running tests\t9_level2p.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t9f_mutC\pruebas\build\oraculo/3ddffe3c5ddc3edb\out\t9_level2p-3ddffe3c5ddc3edb.exe)
+
+running 18 tests
+player_pitch_center: 263 llamadas (49 lejos)
+test player_pitch_center ... ok
+
+thread 'partida_dos_jugadores' (3160) panicked at tools\oraculo\tests\t9_level2p.rs:754:21:
+assertion `left == right` failed: dig_12_1 paso 730 jugador 0: pos.x
+  left: Some(-217569240)
+ right: Some(-217475032)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test partida_dos_jugadores ... FAILED
+match_read_limits: 34 llamadas
+test match_read_limits ... ok
+pickup_find_kind: 1145 llamadas
+test pickup_find_kind ... ok
+player_next_slot: 307 llamadas
+test player_next_slot ... ok
+powerup_init_health: 205 llamadas
+test powerup_init_health ... ok
+powerup_init_potenciadores: 49 llamadas de {"Powerup_InitAchilles", "Powerup_InitAir", "Powerup_InitBlink", "Powerup_InitDamageDown", "Powerup_InitDamageUp", "Powerup_InitDrop", "Powerup_InitFireRate", "Powerup_InitForce", "Powerup_InitFreeze", "Powerup_InitRandom", "Powerup_InitReverse", "Powerup_InitRicochet", "Powerup_InitSlow", "Powerup_InitSwapAmmo"}
+test powerup_init_potenciadores ... ok
+recogibles_de_la_escena: 495 recogibles (495 con algún ángulo)
+test recogibles_de_la_escena ... ok
+player_restart: 138 llamadas (44 al volver a la vida, 138 con el rand() del tono del arma)
+test player_restart ... ok
+player_set_crouching: 287 llamadas
+test player_set_crouching ... ok
+player_init: 132 llamadas
+test player_init ... ok
+player_select_weapon: 547 llamadas (379 de pie y 168 agachado)
+test player_select_weapon ... ok
+player_set_standing: 582 llamadas (94 sin altura de pie, de Player_Reset)
+test player_set_standing ... ok
+spin_y_por_modo: pasos con spin.y distinto de 0 por modo [3723, 2101, 0, 0, 0, 0, 0, 136217, 43799, 0, 0, 0, 0, 0, 0, 0], de [6482, 3843, 0, 0, 0, 2974, 331, 202990, 52957, 41373, 0, 0, 0, 0, 0, 0]
+test spin_y_por_modo ... ok
+player_get_ctl_mode: 10675 llamadas, 21 armas y apuntar: {(0, false), (1, false), (1, true), (2, false), (2, true), (3, false), (3, true), (4, false), (4, true), (5, false), (5, true), (6, false), (6, true), (8, false), (8, true), (10, false), (10, true), (11, false), (11, true), (12, false), (12, true)}
+test player_get_ctl_mode ... ok
+radar_draw: 8657 llamadas, 1807 colores, 79 negros en 10
+test radar_draw ... ok
+inl_rival: 10684 llamadas
+test inl_rival ... ok
+obj_approx_dist_xz: 10684 llamadas
+test obj_approx_dist_xz ... ok
+
+failures:
+
+failures:
+    partida_dos_jugadores
+
+test result: FAILED. 17 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 52.81s
+
+error: test failed, to rerun pass `-p oraculo --test t9_level2p`
+error: 1 target failed:
+    `-p oraculo --test t9_level2p`
+

@@ -1,0 +1,5 @@
+63ee0eb sim: El cuerpo gira también con lo que se mueve la mira móvil | fmt 0 clippy 0 wasm 0 test 0 t9_jugador 0 t9_level2p 0 t9_partida 0 t9_recogibles 0
+56ce18c oraculo: Compara el giro del modo 1 del port con el spin.y del nativo | fmt 0 clippy 0 wasm 0 test 0 t9_jugador 0 t9_level2p 0 t9_partida 0 t9_recogibles 0
+573da0b oraculo: Prueba la cuenta atrás de Powerup_Update hasta Powerup_Taken | fmt 0 clippy 0 wasm 0 test 0 t9_jugador 0 t9_level2p 0 t9_partida 0 t9_recogibles 0
+d796993 oraculo: Compara las cogidas vivas de Aquiles y de Blink | fmt 0 clippy 0 wasm 0 test 0 t9_jugador 0 t9_level2p 0 t9_partida 0 t9_recogibles 0
+2d14da7 oraculo: Compara con el hitFrom del nativo lo que guarda el port | fmt 0 clippy 0 wasm 0 test 0 t9_jugador 0 t9_level2p 0 t9_partida 0 t9_recogibles 0

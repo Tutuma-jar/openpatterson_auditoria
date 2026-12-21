@@ -1,10 +1,10 @@
 #!/bin/bash
 # T5, 3.ª vuelta: que cada prueba nueva falle sin su arreglo, en un worktree aparte; y de qué commit vienen las trazas.
-W=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/worktrees/t5_rehaz3
-L=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t5e
-export CARGO_TARGET_DIR=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_wt CARGO_BUILD_JOBS=2
-export OPENPATTERSON_DISC="C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue"
-export ORACULO_VECTORES=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/vectores_t5
+W=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/worktrees/t5_rehaz3
+L=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t5e
+export CARGO_TARGET_DIR=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/target_wt CARGO_BUILD_JOBS=2
+export OPENPATTERSON_DISC="C:/Proyectos/OpenPatterson/MOH/Medal of Honor (USA).cue"
+export ORACULO_VECTORES=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/vectores_t5
 R=$L/wt3_resumen.txt
 cd $W
 : > $R

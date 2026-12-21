@@ -1,0 +1,30 @@
+ajk4 FALLA (168 s): Player_OnTouch: los muertos siguen chocando (OBJ_DEAD) → falla player_on_touch
+q1 FALLA (282 s): T9R7: la voz de enfundar con volumen 0x1_0001 → falla player_select_weapon
+q2 FALLA (279 s): T9R7: la voz de enfundar con otra variación de tono (0x3330) → falla player_select_weapon
+h3 FALLA (45 s): T9H: la partida con la tabla de armas de LEVEL → falla powerup_on_touch_ammo,powerup_on_touch_drop
+h4 FALLA (225 s): T9H: el quejido de la partida del banco 4 para los dos → falla player_on_damage_voces
+h5 FALLA (209 s): T9H: el quejido de la partida con variación de tono 0x1998 → falla player_on_damage_voces
+h6 FALLA (227 s): T9H: las voces del locutor se pierden en paso_sonidos → falla sound_queue_update
+r8c12 FALLA (197 s): T9R8: 530cb4c deshecho: el quejido de la campaña también en la partida → falla player_on_damage_voces
+q15 PASA (339 s): T9R7: el que acaba de morir (muerte 1) ya no choca → vive con las cuatro t9 y sim
+h13 FALLA (122 s): T9H: el disparo nunca puede soltar casquillo → falla player_fire
+r8c1 PASA (470 s): T9R8: el casquillo del disparo con tono 0x1_4001 → vive con las cuatro t9 y sim
+r8c2 PASA (291 s): T9R8: el casquillo del disparo una unidad más a la derecha (x + 1) → vive con las cuatro t9 y sim
+r8c3 FALLA (212 s): T9R8: el golpe de bala con variación de tono 0x7FFE → falla player_on_damage_voces
+r8c4 FALLA (215 s): T9R8: el culatazo recibido con variación de tono 0x3332 → falla player_on_damage_voces
+r8c5 FALLA (219 s): T9R8: el quejido el 31 % de las veces (<= 30) → falla player_on_damage_voces
+r8c6 FALLA (233 s): T9R8: el quejido de la partida de las dos primeras muestras → falla player_on_damage_voces
+r8c7 FALLA (242 s): T9R8: el disparo normal con volumen 0x1_8000 → falla player_fire
+r8c9 PASA (279 s): T9R8: las voces del locutor detrás de las del paso → vive con las cuatro t9 y sim
+q3 PASA (342 s): T9R7: la voz de enfundar sin sus banderas → vive con las cuatro t9 y sim
+q4 PASA (342 s): T9R7: cabeceo con andar también en APUNTAR_PRECISION sin apuntar (<=) → vive con las cuatro t9 y sim
+q11 PASA (346 s): T9R7: el empujón frena un octavo de la velocidad y no un cuarto (x) → vive con las cuatro t9 y sim
+q12 PASA (352 s): T9R7: el anuncio dura un paso más (>) → vive con las cuatro t9 y sim
+h9 PASA (355 s): T9H: la recarga del recogible con tono 0x7FFE → vive con las cuatro t9 y sim
+h12 PASA (316 s): T9H: el aire de la muerte con variación de tono 0x1998 → vive con las cuatro t9 y sim
+h14 PASA (270 s): T9H: las armas silenciosas también sueltan casquillo → vive con las cuatro t9 y sim
+q1o FALLA (291 s): T9R8: la voz de ENFUNDAR (sonidos_guardar_recargar) con volumen 0x1_0001 → falla player_holster_weapon
+q2o FALLA (305 s): T9R8: la voz de ENFUNDAR con variación de tono 0x3330 → falla player_holster_weapon
+q3o PASA (363 s): T9R8: la voz de ENFUNDAR sin banderas → vive con las cuatro t9 y sim
+h1o FALLA (329 s): T9R8: la voz de ENFUNDAR con alcance 1 → falla player_holster_weapon
+h2o FALLA (369 s): T9R8: la voz de ENFUNDAR sin emisor → falla player_holster_weapon

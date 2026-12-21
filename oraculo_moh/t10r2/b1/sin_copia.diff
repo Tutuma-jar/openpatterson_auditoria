@@ -1,0 +1,15 @@
+ tools/nativo/src/shell_sdk.rs | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+diff --git a/tools/nativo/src/shell_sdk.rs b/tools/nativo/src/shell_sdk.rs
+index 0ad7d9b..79c8b0d 100644
+--- a/tools/nativo/src/shell_sdk.rs
++++ b/tools/nativo/src/shell_sdk.rs
+@@ -336,7 +336,7 @@ pub extern "C" fn SsVabOpenHead(h: u32, pedido: u32) -> u32 {
+ #[unsafe(no_mangle)]
+ pub extern "C" fn SsVabTransBody(b: u32, vab: u32) -> u32 {
+     let (_, dir, tam) = CUERPOS.lock().unwrap()[(vab & 0xF) as usize];
+-    crate::spu::escribe_cuerpo(dir, b, tam);
++    let _ = (dir, b, tam);
+     vab & 0xFFFF
+ }
+ #[unsafe(no_mangle)]

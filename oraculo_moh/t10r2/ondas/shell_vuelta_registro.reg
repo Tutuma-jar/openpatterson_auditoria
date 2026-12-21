@@ -1,0 +1,183 @@
+[0] \SLUS_009.74;1: 0x2A000 bytes en 0x80010000
+[0] 2 punteros a función corregidos en [(8002D4F8, 800361E0), (80037D90, 80039D90)]
+[0] printf: Custom heap initialization called (addr=0x800D17E8, size=1226768d.
+[0] printf: Returning from InitHeap()...
+[6] cargando SHELL.BIN
+[6] printf: 
+File \SHELL.BIN;1
+[6] printf: Pos 647 Size 351912
+[6] 61 punteros a función corregidos en [(8007A210, 8008FC38)]
+[7] printf: Custom heap initialization called (addr=0x800D17E8, size=1226768d.
+[7] printf: Returning from InitHeap()...
+[11] printf: 
+File \DATA\GLOBAL.RSC;1
+[11] printf: Pos 1304 Size 598872
+[11] printf: 
+File \DATA\GLOBAL2.RSC;1
+[11] printf: Pos 1597 Size 160008
+[11] spu: voz 12 on 0x14320 tono 0x0400
+[25] printf: 
+File \MOVIE\INGAME\GAL\M8G.STR;1
+[25] printf: Pos 225288 Size 10797056
+[30] printf: 
+File \DATA\SCR2\MPMEVAL.RSC;1
+[30] printf: Pos 121775 Size 320696
+[600] spu: voz 13 on 0x1B7B0 tono 0x0800
+[618] printf: 
+File \DATA\SCR3\MFRAME.RSC;1
+[618] printf: Pos 127717 Size 77688
+[618] printf: 
+File \MOVIE\INTRO\HONOR.STR;1
+[618] printf: Pos 281273 Size 6610944
+[623] printf: 
+File \MOVIE\INTRO\VALOR.STR;1
+[623] printf: Pos 295693 Size 12427264
+[628] printf: 
+File \DATA\SCR2\MPOSTMIS.RSC;1
+[628] printf: Pos 122023 Size 146692
+[1088] spu: voz 13 on 0x1AB30 tono 0x0800
+[1176] spu: voz 13 on 0x1AB30 tono 0x0800
+[1264] spu: voz 13 on 0x1B7B0 tono 0x0800
+[1552] spu: voz 13 on 0x1AB30 tono 0x0800
+[1640] spu: voz 13 on 0x1B7B0 tono 0x0800
+[1658] printf: 
+File \DATA\SCR1\MTITLE2.RSC;1
+[1658] printf: Pos 119921 Size 447148
+[2056] spu: voz 13 on 0x0E7C0 tono 0x0800
+[2086] spu: voz 14 on 0x0E7C0 tono 0x0800
+[2200] spu: voz 13 on 0x01010 tono 0x0800
+[2328] spu: voz 14 on 0x1AB30 tono 0x0800
+[2396] spu: voz 13 on 0x279F0 tono 0x07FA
+[2416] spu: voz 14 on 0x4EC10 tono 0x0800
+[2434] printf: 
+File \DATA\SCR1\MWAR.RSC;1
+[2434] printf: Pos 120140 Size 195552
+[2704] spu: voz 13 on 0x1AB30 tono 0x0800
+[2792] spu: voz 13 on 0x53D30 tono 0x0800
+[2810] printf: 
+File \DATA\SCR2\MCOMMEND.RSC;1
+[2810] printf: Pos 120956 Size 228008
+[3080] spu: voz 13 on 0x1AB30 tono 0x0800
+[3168] spu: voz 13 on 0x1B7B0 tono 0x0800
+[3186] printf: 
+File \DATA\SCR2\MMEDALS.RSC;1
+[3186] printf: Pos 121425 Size 283852
+[4424] spu: voz 13 on 0x1AB30 tono 0x0800
+[4512] spu: voz 13 on 0x1AB30 tono 0x0800
+[4600] spu: voz 13 on 0x1AB30 tono 0x0800
+[4688] spu: voz 13 on 0x1F340 tono 0x0800
+[4976] spu: voz 13 on 0x1F340 tono 0x0800
+[5264] spu: voz 13 on 0x1AB30 tono 0x0800
+[5352] spu: voz 13 on 0x562B0 tono 0x0800
+[5370] printf: 
+File \DATA\SCR1\MMISSION.RSC;1
+[5370] printf: Pos 119161 Size 306760
+[5640] spu: voz 13 on 0x1AB30 tono 0x0800
+[5728] spu: voz 13 on 0x1AB30 tono 0x0800
+[5816] spu: voz 13 on 0x1AB30 tono 0x0800
+[5904] spu: voz 13 on 0x1B7B0 tono 0x0800
+[6112] spu: voz 13 on 0x1AB30 tono 0x0800
+[6200] spu: voz 13 on 0x1AB30 tono 0x0800
+[6288] spu: voz 13 on 0x1AB30 tono 0x0800
+[6376] spu: voz 13 on 0x1B7B0 tono 0x0800
+[6394] printf: 
+File \DATA\SCR2\MBRIEF\M4\2.RSC;1
+[6394] printf: Pos 124736 Size 380088
+[7064] spu: voz 13 on 0x1AB30 tono 0x0800
+[7352] spu: voz 13 on 0x1AB30 tono 0x0800
+[7640] spu: voz 13 on 0x1AB30 tono 0x0800
+[7658] printf: 
+File \DATA\SCR1\MSTILL\MSG2.RSC;1
+[7658] printf: Pos 120720 Size 246032
+[7686] printf: 
+
+Shell game settings after shell quits...
+[7686] printf: 
+========================================
+[7686] printf: 
+game_player_mode: 0
+[7686] printf: 
+difficulty: 0
+[7686] printf: 
+music_volume: 4
+[7686] printf: 
+sound_fx_status: 0
+[7686] printf: 
+sound_fx_volume: 4
+[7686] printf: 
+mission: 3
+[7686] printf: 
+level: 1
+[7686] printf: 
+lives: 5
+[7686] printf: 
+player_1_invert_y_axis: 0
+[7686] printf: 
+player_1_auto_aim: 1
+[7686] printf: 
+player_1_vibration: 1
+[7686] printf: 
+player_2_invert_y_axis: 0
+[7686] printf: 
+player_2_auto_aim: 1
+[7686] printf: 
+player_2_vibration: 1
+[7686] printf: 
+current_player: 0
+[7686] printf: 
+player_1_control_config: 1
+[7686] printf: 
+player_2_control_config: 1
+[7686] printf: 
+player_1_dual_shock: 1
+[7686] printf: 
+player_1_pad_1_center_x: 128
+[7686] printf: 
+player_1_pad_1_center_y: 128
+[7686] printf: 
+player_1_pad_1_upper_left_x: 0
+[7686] printf: 
+player_1_pad_1_upper_left_y: 0
+[7686] printf: 
+player_1_pad_1_lower_right_x: 255
+[7686] printf: 
+player_1_pad_1_lower_right_y: 255
+[7686] printf: 
+player_1_pad_2_center_x: 128
+[7686] printf: 
+player_1_pad_2_center_y: 128
+[7686] printf: 
+player_1_pad_2_upper_left_x: 0
+[7686] printf: 
+player_1_pad_2_upper_left_y: 0
+[7686] printf: 
+player_1_pad_2_lower_right_x: 255
+[7686] printf: 
+player_1_pad_2_lower_right_y: 255
+[7686] printf: 
+player_2_dual_shock: 1
+[7686] printf: 
+player_2_pad_1_center_x: 128
+[7686] printf: 
+player_2_pad_1_center_y: 128
+[7686] printf: 
+player_2_pad_1_upper_left_x: 0
+[7686] printf: 
+player_2_pad_1_upper_left_y: 0
+[7686] printf: 
+player_2_pad_1_lower_right_x: 255
+[7686] printf: 
+player_2_pad_1_lower_right_y: 255
+[7686] printf: 
+player_2_pad_2_center_x: 128
+[7686] printf: 
+player_2_pad_2_center_y: 128
+[7686] printf: 
+player_2_pad_2_upper_left_x: 0
+[7686] printf: 
+player_2_pad_2_upper_left_y: 0
+[7686] printf: 
+player_2_pad_2_lower_right_x: 255
+[7686] printf: 
+player_2_pad_2_lower_right_y: 255
+[7686] nativo: shell_entry volvió; vsync=7686 paso=00000EDB semilla=0FF6D5DF menu=m_brief cursor=00000002:m_brief_page3 opcion=00000000 lanzar=00000001 mision=00000003 nivel=00000001 dificultad=00000000 hecho=00000001 opciones=BF4E1C76 mando=00000000 musica=00000004 efectos=00000004 estereo=00000000 fondo=00000000 en_curso=00000003 niveles=00010002 medallas=00000FBF trucos=000000C0 activos=00000000 abiertos=0FF0007F escenarios=0000005F totales=89C4EBB5 misiones=699FBE1D sin_guardar=00000001 razon=00000005 nota=00000002 voz=00000000; DrawOTag=3830 primitivas=113476; spu órdenes=340 voces=35; CD lecturas=45 sectores=2108; lecturas bajas=0

@@ -1,12 +1,12 @@
 # Mutaciones de T8R (2.ª vuelta) sobre 6661073, en worktrees/T8R_mut. Una línea por mutación en mut2/resumen.txt.
 import os, subprocess, sys
-W = r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T8R_mut'
+W = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T8R_mut'
 BASE = '6661073'
 D8 = os.path.dirname(os.path.abspath(__file__))
 ENV = dict(os.environ,
-           CARGO_TARGET_DIR=r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision_tmp',
-           ORACULO_VECTORES=r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\vectores_t8',
-           OPENPATTERSON_DISC=r'C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)\Medal of Honor (USA).cue')
+           CARGO_TARGET_DIR=r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_tmp',
+           ORACULO_VECTORES=r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\vectores_t8',
+           OPENPATTERSON_DISC=r'C:\Proyectos\OpenPatterson\MOH\Medal of Honor (USA).cue')
 C = 'crates/sim/src/camara.rs'
 J = 'crates/sim/src/jugador.rs'
 E = 'crates/sim/src/escenario.rs'

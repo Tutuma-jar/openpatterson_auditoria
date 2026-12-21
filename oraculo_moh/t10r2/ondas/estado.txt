@@ -1,0 +1,16 @@
+shell_1_1 0
+shell_guerra 0
+shell_opciones 0
+shell_titulo 0
+shell_vuelta_1_3 0
+shell_vuelta_8_2 0
+shell_vuelta_abandono 0
+shell_vuelta_campana 0
+shell_vuelta_continuar 0
+shell_vuelta_guardar 0
+shell_vuelta_incompleto 0
+shell_vuelta_medalla 0
+shell_vuelta_pregunta 0
+shell_vuelta_registro 0
+shell_vuelta_repetir 0
+fin

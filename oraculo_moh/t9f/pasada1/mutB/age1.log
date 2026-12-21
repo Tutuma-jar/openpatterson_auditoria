@@ -1,0 +1,159 @@
+$ cargo test --profile pruebas -p oraculo --test t9_partida --no-fail-fast -- --nocapture
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutB\crates\sim)
+   Compiling assets v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutB\crates\assets)
+warning: unused variable: `anims`
+   --> crates\assets\src\bsd\mod.rs:130:14
+    |
+130 |         let (anims, keys, bones, meshes, sets) = (
+    |              ^^^^^ help: if this is intentional, prefix it with an underscore: `_anims`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+   Compiling game v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutB\crates\game)
+   Compiling render v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutB\crates\render)
+   Compiling net v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutB\crates\net)
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutB\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutB\crates\app)
+warning: `assets` (lib) generated 1 warning (run `cargo fix --lib -p assets` to apply 1 suggestion)
+    Finished `pruebas` profile [optimized] target(s) in 8.53s
+     Running tests\t9_partida.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t9f_mutB\pruebas\build\oraculo/4c027f9b2052a4a7\out\t9_partida-4c027f9b2052a4a7.exe)
+
+running 26 tests
+compartment_load_now: 56 llamadas
+test compartment_load_now ... ok
+decals_reset: 14 llamadas
+test decals_reset ... ok
+obj_def_init_from_tsp: 144 llamadas
+test obj_def_init_from_tsp ... ok
+inl_setup_player: 28 llamadas
+load_extra_obj_defs: 108 llamadas
+inl_reset_player: 37 llamadas
+test load_extra_obj_defs ... ok
+test inl_setup_player ... ok
+test inl_reset_player ... ok
+match_show_results: 9 voces
+match_show_results: 27 llamadas
+test match_show_results ... ok
+player_drop_powerup: 40 potenciadores, 34 con el PickupCtl a la vista, 15 palabras de la munición del DropCtl
+player_drop_powerup: 49 llamadas
+test player_drop_powerup ... ok
+player_add_kills: 0 llegan al límite
+player_add_kills: 187 llamadas
+test player_add_kills ... ok
+player_start_death: 49 muertes, 12 de pie (una de tres al azar), 49 con el rand() del tono del grito
+player_start_death: altura del golpe fuerte (out[1]) [-390, -390, -390, -389, -389, -381, -370, -368, -350, -338, -338, -338, -338, -337, -336, -330, -307, -307, -304, -304, -300, -300, -300, -299, -299, -292, -145, -145, -145, -130, -128, -106, -83, -76, -59, -59, 218]
+player_start_death: 49 con la pausa del rival a la vista, 1 en que se pausa alguno suyo
+player_start_death: 49 llamadas
+test player_start_death ... ok
+player_reset: 234 llamadas, 233 con la vuelta de los potenciadores del rival a la vista, 9 en que vuelve a contar alguno suyo
+player_reset: 234 llamadas
+test player_reset ... ok
+powerups_pause: 49 llamadas, 1 potenciadores pausados
+powerups_pause: 49 llamadas
+test powerups_pause ... ok
+player_aim_camera: 1 cabeceos distintos
+player_aim_camera: 4247 llamadas
+player_pick_spawn_point: 44 llamadas
+player_respawn: 39 llamadas
+test player_pick_spawn_point ... ok
+reset_level_stats: 14 llamadas
+test reset_level_stats ... ok
+sound_queue_update: 14 llamadas
+test sound_queue_update ... ok
+test player_aim_camera ... ok
+test player_respawn ... ok
+player_on_damage_explosion: 66 llamadas, 66 iguales, 0 distintas
+test player_on_damage_explosion ... ok
+player_new_life: 44 con respawn
+player_new_life: 138 llamadas
+test player_new_life ... ok
+obj_hurt: 49 muertes, 0 invulnerables
+obj_hurt: 256 llamadas
+test obj_hurt ... ok
+player_update_dead: 1192 llamadas, 17 vueltas, 0 distintas, 2 que vuelven después de la ventana de los vectores
+test player_update_dead ... ok
+player_on_damage: 106 con daño, 1809 de su propio proyectil, 106 empujones (58 de un proyectil con la dirección a unas unidades de 4096 de la del nativo)
+player_on_damage: p. ej. azar_12_5 llamada 53 paso 1329 (tipo 0x13F7): port [-4224, -66336, 387648], nativo [-4224, -66048, 387648]
+player_on_damage: 2258 llamadas
+projectile_create: armas {2, 3, 6, 8}
+projectile_create: 2519 llamadas
+test player_on_damage ... ok
+test projectile_create ... ok
+inl_ladder_check: 264 al alcance
+inl_ladder_check: 2400 llamadas
+test inl_ladder_check has been running for over 60 seconds
+test player_fire has been running for over 60 seconds
+test player_on_damage_herida has been running for over 60 seconds
+test inl_ladder_check ... ok
+player_on_damage_herida: 172 golpes con daño (92 fuertes), 152 veces lo acumulado a medias entre dos golpes, 0 distintas
+player_on_damage_herida: golpes por tipo del causante {1: 48, 49: 66, 5110: 54, 5111: 4}; hitFrom por el camino del juego {1: 48, 49: 66, 5110: 54, 5111: 4} (0 en que el jugador del port no pierde salud), con prevPos distinto de pos {1: 42, 5110: 54, 5111: 4}
+player_on_damage_herida: 2324 llamadas
+test player_on_damage_herida ... ok
+player_fire: 80 disparos
+player_fire: 4264 llamadas
+test player_fire ... ok
+
+test result: ok. 26 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 96.77s
+
+
+$ cargo test --profile pruebas -p oraculo --test t9_jugador --no-fail-fast -- --nocapture
+warning: unused variable: `anims`
+   --> crates\assets\src\bsd\mod.rs:130:14
+    |
+130 |         let (anims, keys, bones, meshes, sets) = (
+    |              ^^^^^ help: if this is intentional, prefix it with an underscore: `_anims`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: `assets` (lib) generated 1 warning (run `cargo fix --lib -p assets` to apply 1 suggestion)
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutB\tools\oraculo)
+    Finished `pruebas` profile [optimized] target(s) in 1.41s
+     Running tests\t9_jugador.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t9f_mutB\pruebas\build\oraculo/13a6e86a8144a347\out\t9_jugador-13a6e86a8144a347.exe)
+
+running 21 tests
+inl_to_sv: 1594 llamadas
+test inl_to_sv ... ok
+match_weapon_set: 34 llamadas
+test match_weapon_set ... ok
+inl_min_of: 4144 llamadas
+test inl_min_of ... ok
+inl_approx_len2: 8810 llamadas
+test inl_approx_len2 ... ok
+inl_dist_v: 9076 llamadas
+test inl_dist_v ... ok
+player_center_crosshair: 86 llamadas
+test player_center_crosshair ... ok
+player_apply_options: 16 llamadas
+test player_apply_options ... ok
+pose_blend: 8868 llamadas (44340 cuaterniones, 360 opuestos en el caso lineal negativo)
+test pose_blend ... ok
+match_character_name: 52 llamadas
+test match_character_name ... ok
+player_holster_weapon: 145 llamadas (145 guardando)
+test player_holster_weapon ... ok
+player_axis_with: 179 llamadas (1 con stick y 42 con el port fuera, sin comparar)
+test player_axis_with ... ok
+pose_slerp_quarter: 8869 llamadas (44345 cuaterniones, 360 opuestos en el caso lineal negativo)
+test pose_slerp_quarter ... ok
+set_push_dir: 34 llamadas
+test set_push_dir ... ok
+player_axis: 645 llamadas (18 con stick y 210 con el port fuera, sin comparar)
+test player_axis ... ok
+player_scale_aim: 3746 llamadas
+test player_scale_aim ... ok
+player_throw_grenade: 2500 llamadas (15 al soltar, 15 granadas)
+test player_throw_grenade ... ok
+player_pitch: 10644 llamadas (186 con el eje)
+test player_pitch ... ok
+player_scale: 10863 llamadas
+test player_scale ... ok
+player_axis_with_flag: 10091 llamadas (26 con stick y 527 con el port fuera, sin comparar)
+test player_axis_with_flag ... ok
+player_on_touch: 4528 llamadas entre jugadores (1433 separándolos), 1473 con otros objetos
+test player_on_touch ... ok
+player_use_weapon: 10691 llamadas (172 disparos), 0 con el jugador muerto
+test player_use_weapon ... ok
+
+test result: ok. 21 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 32.19s
+
+

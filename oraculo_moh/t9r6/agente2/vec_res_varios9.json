@@ -1,0 +1,1111 @@
+{
+"Player_OnTouch": {
+"t9f/vectores_t9_sin_locutor/azar_12_4/vectores/Player_OnTouch.txt": {},
+"t9b/matav/mata2_12_4/vectores/Player_OnTouch.txt": {},
+"t9b/potb/pot_12_1_301/vectores/Player_OnTouch.txt": {
+"contra_jugador": [
+108,
+[
+"t9b/potb/pot_12_1_301@1186",
+"t9b/potb/pot_12_1_301@1186",
+"t9b/potb/pot_12_1_301@1187",
+"t9b/potb/pot_12_1_301@1187",
+"t9b/potb/pot_12_1_301@1188",
+"t9b/potb/pot_12_1_301@1188",
+"t9b/potb/pot_12_1_301@1189",
+"t9b/potb/pot_12_1_301@1189"
+]
+],
+"se_empujan": [
+10,
+[
+"t9b/potb/pot_12_1_301@1190",
+"t9b/potb/pot_12_1_301@1222",
+"t9b/potb/pot_12_1_301@1233",
+"t9b/potb/pot_12_1_301@1268",
+"t9b/potb/pot_12_1_301@1269",
+"t9b/potb/pot_12_1_301@1270",
+"t9b/potb/pot_12_1_301@1271",
+"t9b/potb/pot_12_1_301@1272"
+]
+]
+},
+"t9b/potb/pot_12_5_305/vectores/Player_OnTouch.txt": {
+"contra_jugador": [
+163,
+[
+"t9b/potb/pot_12_5_305@556",
+"t9b/potb/pot_12_5_305@556",
+"t9b/potb/pot_12_5_305@557",
+"t9b/potb/pot_12_5_305@557",
+"t9b/potb/pot_12_5_305@558",
+"t9b/potb/pot_12_5_305@558",
+"t9b/potb/pot_12_5_305@559",
+"t9b/potb/pot_12_5_305@559"
+]
+],
+"se_empujan": [
+24,
+[
+"t9b/potb/pot_12_5_305@560",
+"t9b/potb/pot_12_5_305@561",
+"t9b/potb/pot_12_5_305@562",
+"t9b/potb/pot_12_5_305@563",
+"t9b/potb/pot_12_5_305@564",
+"t9b/potb/pot_12_5_305@565",
+"t9b/potb/pot_12_5_305@566",
+"t9b/potb/pot_12_5_305@567"
+]
+]
+},
+"t9b/partb/partb_pot_12_1/vectores/Player_OnTouch.txt": {
+"contra_jugador": [
+125,
+[
+"t9b/partb/partb_pot_12_1@5454",
+"t9b/partb/partb_pot_12_1@5454",
+"t9b/partb/partb_pot_12_1@5455",
+"t9b/partb/partb_pot_12_1@5455",
+"t9b/partb/partb_pot_12_1@5456",
+"t9b/partb/partb_pot_12_1@5456",
+"t9b/partb/partb_pot_12_1@5457",
+"t9b/partb/partb_pot_12_1@5457"
+]
+],
+"se_empujan": [
+10,
+[
+"t9b/partb/partb_pot_12_1@5471",
+"t9b/partb/partb_pot_12_1@5666",
+"t9b/partb/partb_pot_12_1@5667",
+"t9b/partb/partb_pot_12_1@5669",
+"t9b/partb/partb_pot_12_1@5670",
+"t9b/partb/partb_pot_12_1@5671",
+"t9b/partb/partb_pot_12_1@5672",
+"t9b/partb/partb_pot_12_1@5673"
+]
+]
+},
+"t9b/recoger/recoger_12_3/vectores/Player_OnTouch.txt": {
+"contra_jugador": [
+264,
+[
+"t9b/recoger/recoger_12_3@3638",
+"t9b/recoger/recoger_12_3@3638",
+"t9b/recoger/recoger_12_3@3639",
+"t9b/recoger/recoger_12_3@3639",
+"t9b/recoger/recoger_12_3@3640",
+"t9b/recoger/recoger_12_3@3640",
+"t9b/recoger/recoger_12_3@3641",
+"t9b/recoger/recoger_12_3@3641"
+]
+],
+"se_empujan": [
+111,
+[
+"t9b/recoger/recoger_12_3@3652",
+"t9b/recoger/recoger_12_3@3654",
+"t9b/recoger/recoger_12_3@3655",
+"t9b/recoger/recoger_12_3@3656",
+"t9b/recoger/recoger_12_3@3657",
+"t9b/recoger/recoger_12_3@3658",
+"t9b/recoger/recoger_12_3@3659",
+"t9b/recoger/recoger_12_3@3660"
+]
+]
+},
+"t9b/matav/mata2_12_3/vectores/Player_OnTouch.txt": {
+"contra_jugador": [
+262,
+[
+"t9b/matav/mata2_12_3@5506",
+"t9b/matav/mata2_12_3@5506",
+"t9b/matav/mata2_12_3@5507",
+"t9b/matav/mata2_12_3@5507",
+"t9b/matav/mata2_12_3@5508",
+"t9b/matav/mata2_12_3@5508",
+"t9b/matav/mata2_12_3@5509",
+"t9b/matav/mata2_12_3@5509"
+]
+],
+"se_empujan": [
+104,
+[
+"t9b/matav/mata2_12_3@5516",
+"t9b/matav/mata2_12_3@5517",
+"t9b/matav/mata2_12_3@5518",
+"t9b/matav/mata2_12_3@5519",
+"t9b/matav/mata2_12_3@5520",
+"t9b/matav/mata2_12_3@5537",
+"t9b/matav/mata2_12_3@5538",
+"t9b/matav/mata2_12_3@5539"
+]
+]
+},
+"t9b/matav/mata2_12_5/vectores/Player_OnTouch.txt": {
+"contra_jugador": [
+289,
+[
+"t9b/matav/mata2_12_5@188",
+"t9b/matav/mata2_12_5@188",
+"t9b/matav/mata2_12_5@189",
+"t9b/matav/mata2_12_5@189",
+"t9b/matav/mata2_12_5@190",
+"t9b/matav/mata2_12_5@190",
+"t9b/matav/mata2_12_5@191",
+"t9b/matav/mata2_12_5@191"
+]
+],
+"se_empujan": [
+77,
+[
+"t9b/matav/mata2_12_5@192",
+"t9b/matav/mata2_12_5@193",
+"t9b/matav/mata2_12_5@194",
+"t9b/matav/mata2_12_5@195",
+"t9b/matav/mata2_12_5@196",
+"t9b/matav/mata2_12_5@197",
+"t9b/matav/mata2_12_5@198",
+"t9b/matav/mata2_12_5@199"
+]
+]
+},
+"t9b/matav/mata2_12_2/vectores/Player_OnTouch.txt": {
+"contra_jugador": [
+300,
+[
+"t9b/matav/mata2_12_2@140",
+"t9b/matav/mata2_12_2@140",
+"t9b/matav/mata2_12_2@141",
+"t9b/matav/mata2_12_2@141",
+"t9b/matav/mata2_12_2@142",
+"t9b/matav/mata2_12_2@142",
+"t9b/matav/mata2_12_2@143",
+"t9b/matav/mata2_12_2@143"
+]
+],
+"se_empujan": [
+113,
+[
+"t9b/matav/mata2_12_2@143",
+"t9b/matav/mata2_12_2@144",
+"t9b/matav/mata2_12_2@145",
+"t9b/matav/mata2_12_2@504",
+"t9b/matav/mata2_12_2@505",
+"t9b/matav/mata2_12_2@506",
+"t9b/matav/mata2_12_2@507",
+"t9b/matav/mata2_12_2@508"
+]
+]
+},
+"t9b/partb/partb_recoger_12_2/vectores/Player_OnTouch.txt": {
+"contra_jugador": [
+300,
+[
+"t9b/partb/partb_recoger_12_2@140",
+"t9b/partb/partb_recoger_12_2@140",
+"t9b/partb/partb_recoger_12_2@141",
+"t9b/partb/partb_recoger_12_2@141",
+"t9b/partb/partb_recoger_12_2@142",
+"t9b/partb/partb_recoger_12_2@142",
+"t9b/partb/partb_recoger_12_2@143",
+"t9b/partb/partb_recoger_12_2@143"
+]
+],
+"se_empujan": [
+63,
+[
+"t9b/partb/partb_recoger_12_2@143",
+"t9b/partb/partb_recoger_12_2@144",
+"t9b/partb/partb_recoger_12_2@145",
+"t9b/partb/partb_recoger_12_2@754",
+"t9b/partb/partb_recoger_12_2@755",
+"t9b/partb/partb_recoger_12_2@756",
+"t9b/partb/partb_recoger_12_2@757",
+"t9b/partb/partb_recoger_12_2@823"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/level2p_12_1/vectores/Player_OnTouch.txt": {},
+"t9b/rec/rec_12_1/vectores/Player_OnTouch.txt": {
+"contra_jugador": [
+124,
+[
+"t9b/rec/rec_12_1@637",
+"t9b/rec/rec_12_1@637",
+"t9b/rec/rec_12_1@638",
+"t9b/rec/rec_12_1@638",
+"t9b/rec/rec_12_1@639",
+"t9b/rec/rec_12_1@639",
+"t9b/rec/rec_12_1@640",
+"t9b/rec/rec_12_1@640"
+]
+],
+"se_empujan": [
+14,
+[
+"t9b/rec/rec_12_1@647",
+"t9b/rec/rec_12_1@648",
+"t9b/rec/rec_12_1@649",
+"t9b/rec/rec_12_1@650",
+"t9b/rec/rec_12_1@651",
+"t9b/rec/rec_12_1@652",
+"t9b/rec/rec_12_1@653",
+"t9b/rec/rec_12_1@654"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_7/vectores/Player_OnTouch.txt": {
+"contra_jugador": [
+62,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_7@2708",
+"t9f/vectores_t9_sin_locutor/azar_12_7@2708",
+"t9f/vectores_t9_sin_locutor/azar_12_7@2709",
+"t9f/vectores_t9_sin_locutor/azar_12_7@2709",
+"t9f/vectores_t9_sin_locutor/azar_12_7@2710",
+"t9f/vectores_t9_sin_locutor/azar_12_7@2710",
+"t9f/vectores_t9_sin_locutor/azar_12_7@2711",
+"t9f/vectores_t9_sin_locutor/azar_12_7@2711"
+]
+],
+"se_empujan": [
+8,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_7@2870",
+"t9f/vectores_t9_sin_locutor/azar_12_7@2871",
+"t9f/vectores_t9_sin_locutor/azar_12_7@2872",
+"t9f/vectores_t9_sin_locutor/azar_12_7@2873",
+"t9f/vectores_t9_sin_locutor/azar_12_7@2874",
+"t9f/vectores_t9_sin_locutor/azar_12_7@2875",
+"t9f/vectores_t9_sin_locutor/azar_12_7@2876",
+"t9f/vectores_t9_sin_locutor/azar_12_7@2878"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_5/vectores/Player_OnTouch.txt": {
+"contra_jugador": [
+76,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_5@1078",
+"t9f/vectores_t9_sin_locutor/azar_12_5@1078",
+"t9f/vectores_t9_sin_locutor/azar_12_5@1079",
+"t9f/vectores_t9_sin_locutor/azar_12_5@1079",
+"t9f/vectores_t9_sin_locutor/azar_12_5@1080",
+"t9f/vectores_t9_sin_locutor/azar_12_5@1080",
+"t9f/vectores_t9_sin_locutor/azar_12_5@1081",
+"t9f/vectores_t9_sin_locutor/azar_12_5@1081"
+]
+],
+"se_empujan": [
+4,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_5@1213",
+"t9f/vectores_t9_sin_locutor/azar_12_5@1214",
+"t9f/vectores_t9_sin_locutor/azar_12_5@1216",
+"t9f/vectores_t9_sin_locutor/azar_12_5@1218"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/toma_12_2_633/vectores/Player_OnTouch.txt": {
+"contra_jugador": [
+21,
+[
+"t9f/vectores_t9_sin_locutor/toma_12_2_633@625",
+"t9f/vectores_t9_sin_locutor/toma_12_2_633@625",
+"t9f/vectores_t9_sin_locutor/toma_12_2_633@626",
+"t9f/vectores_t9_sin_locutor/toma_12_2_633@626",
+"t9f/vectores_t9_sin_locutor/toma_12_2_633@627",
+"t9f/vectores_t9_sin_locutor/toma_12_2_633@627",
+"t9f/vectores_t9_sin_locutor/toma_12_2_633@628",
+"t9f/vectores_t9_sin_locutor/toma_12_2_633@628"
+]
+],
+"se_empujan": [
+8,
+[
+"t9f/vectores_t9_sin_locutor/toma_12_2_633@625",
+"t9f/vectores_t9_sin_locutor/toma_12_2_633@626",
+"t9f/vectores_t9_sin_locutor/toma_12_2_633@627",
+"t9f/vectores_t9_sin_locutor/toma_12_2_633@628",
+"t9f/vectores_t9_sin_locutor/toma_12_2_633@629",
+"t9f/vectores_t9_sin_locutor/toma_12_2_633@630",
+"t9f/vectores_t9_sin_locutor/toma_12_2_633@631",
+"t9f/vectores_t9_sin_locutor/toma_12_2_633@632"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075/vectores/Player_OnTouch.txt": {
+"contra_jugador": [
+16,
+[
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075@2071",
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075@2071",
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075@2072",
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075@2072",
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075@2073",
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075@2073",
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075@2074",
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075@2074"
+]
+],
+"se_empujan": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075@2073",
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075@2074"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_2/vectores/Player_OnTouch.txt": {},
+"t9f/vectores_t9_sin_locutor/azar_12_1/vectores/Player_OnTouch.txt": {},
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1/vectores/Player_OnTouch.txt": {},
+"t9b/rec/rec_12_2/vectores/Player_OnTouch.txt": {},
+"t9f/vectores_t9_sin_locutor/azar_12_3/vectores/Player_OnTouch.txt": {}
+},
+"Player_ThrowGrenade": {
+"t9b/partb/partb_pot_12_1/vectores/Player_ThrowGrenade.txt": {
+"lanza_arma=3 larga": [
+1,
+[
+"t9b/partb/partb_pot_12_1@2153 ch=30"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_2/vectores/Player_ThrowGrenade.txt": {
+"lanza_arma=3 corta": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_2@3192 ch=11"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_1/vectores/Player_ThrowGrenade.txt": {
+"lanza_arma=3 larga": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_1@2406 ch=30"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_7/vectores/Player_ThrowGrenade.txt": {
+"lanza_arma=3 larga": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_7@1151 ch=21",
+"t9f/vectores_t9_sin_locutor/azar_12_7@2581 ch=24"
+]
+]
+},
+"t9b/modos/modos_12_1/vectores/Player_ThrowGrenade.txt": {},
+"t9c/centro/centro_12_2/vectores/Player_ThrowGrenade.txt": {},
+"t9b/potb/pot_12_5_305/vectores/Player_ThrowGrenade.txt": {
+"lanza_arma=3 larga": [
+2,
+[
+"t9b/potb/pot_12_5_305@1343 ch=30",
+"t9b/potb/pot_12_5_305@3490 ch=27"
+]
+]
+},
+"t9b/potb/pot_12_1_301/vectores/Player_ThrowGrenade.txt": {
+"lanza_arma=3 corta": [
+1,
+[
+"t9b/potb/pot_12_1_301@808 ch=6"
+]
+],
+"lanza_arma=3 larga": [
+2,
+[
+"t9b/potb/pot_12_1_301@2327 ch=30",
+"t9b/potb/pot_12_1_301@4476 ch=30"
+]
+]
+},
+"t9b/modos/modos_12_4/vectores/Player_ThrowGrenade.txt": {},
+"t9f/vectores_t9_sin_locutor/azar_12_4/vectores/Player_ThrowGrenade.txt": {
+"lanza_arma=3 larga": [
+3,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_4@918 ch=23",
+"t9f/vectores_t9_sin_locutor/azar_12_4@2702 ch=30",
+"t9f/vectores_t9_sin_locutor/azar_12_4@3056 ch=30"
+]
+]
+},
+"t9b/modos/modos_12_3/vectores/Player_ThrowGrenade.txt": {},
+"t9b/modos/modos_12_2/vectores/Player_ThrowGrenade.txt": {
+"alemana_en_mano": [
+118,
+[
+"t9b/modos/modos_12_2@183",
+"t9b/modos/modos_12_2@184",
+"t9b/modos/modos_12_2@185",
+"t9b/modos/modos_12_2@186",
+"t9b/modos/modos_12_2@187",
+"t9b/modos/modos_12_2@188",
+"t9b/modos/modos_12_2@189",
+"t9b/modos/modos_12_2@190"
+]
+]
+},
+"t9b/modos/modos_12_5/vectores/Player_ThrowGrenade.txt": {
+"alemana_en_mano": [
+108,
+[
+"t9b/modos/modos_12_5@188",
+"t9b/modos/modos_12_5@189",
+"t9b/modos/modos_12_5@190",
+"t9b/modos/modos_12_5@191",
+"t9b/modos/modos_12_5@192",
+"t9b/modos/modos_12_5@193",
+"t9b/modos/modos_12_5@194",
+"t9b/modos/modos_12_5@195"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_3/vectores/Player_ThrowGrenade.txt": {
+"lanza_arma=3 corta": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_3@1495 ch=10"
+]
+],
+"lanza_arma=3 larga": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_3@2984 ch=30"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_5/vectores/Player_ThrowGrenade.txt": {
+"lanza_arma=3 larga": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_5@529 ch=21"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/granada_12_2_186/vectores/Player_ThrowGrenade.txt": {}
+},
+"Player_UseWeapon": {
+"t9b/modos/modos_12_4/vectores/Player_UseWeapon.txt": {},
+"t9b/modos/modos_12_5/vectores/Player_UseWeapon.txt": {},
+"t9b/modos/modos_12_3/vectores/Player_UseWeapon.txt": {},
+"t9f/vectores_t9_sin_locutor/azar_12_3/vectores/Player_UseWeapon.txt": {
+"usa_arma_con_fire": [
+15,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_3@43",
+"t9f/vectores_t9_sin_locutor/azar_12_3@56",
+"t9f/vectores_t9_sin_locutor/azar_12_3@81",
+"t9f/vectores_t9_sin_locutor/azar_12_3@84",
+"t9f/vectores_t9_sin_locutor/azar_12_3@87",
+"t9f/vectores_t9_sin_locutor/azar_12_3@90",
+"t9f/vectores_t9_sin_locutor/azar_12_3@93",
+"t9f/vectores_t9_sin_locutor/azar_12_3@96"
+]
+]
+},
+"t9b/potb/pot_12_5_305/vectores/Player_UseWeapon.txt": {},
+"t9f/vectores_t9_sin_locutor/azar_12_7/vectores/Player_UseWeapon.txt": {
+"usa_arma_con_fire": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_7@68",
+"t9f/vectores_t9_sin_locutor/azar_12_7@81"
+]
+]
+},
+"t9b/modos/modos_12_2/vectores/Player_UseWeapon.txt": {},
+"t9c/centro/centro_12_2/vectores/Player_UseWeapon.txt": {},
+"t9b/modos/modos_12_1/vectores/Player_UseWeapon.txt": {},
+"t9f/vectores_t9_sin_locutor/level2p_12_1/vectores/Player_UseWeapon.txt": {
+"usa_arma_con_fire": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/level2p_12_1@64",
+"t9f/vectores_t9_sin_locutor/level2p_12_1@66",
+"t9f/vectores_t9_sin_locutor/level2p_12_1@77",
+"t9f/vectores_t9_sin_locutor/level2p_12_1@79",
+"t9f/vectores_t9_sin_locutor/level2p_12_1@90",
+"t9f/vectores_t9_sin_locutor/level2p_12_1@92",
+"t9f/vectores_t9_sin_locutor/level2p_12_1@105",
+"t9f/vectores_t9_sin_locutor/level2p_12_1@118"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_2/vectores/Player_UseWeapon.txt": {
+"usa_arma_con_fire": [
+8,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_2@92",
+"t9f/vectores_t9_sin_locutor/azar_12_2@105",
+"t9f/vectores_t9_sin_locutor/azar_12_2@111",
+"t9f/vectores_t9_sin_locutor/azar_12_2@118",
+"t9f/vectores_t9_sin_locutor/azar_12_2@124",
+"t9f/vectores_t9_sin_locutor/azar_12_2@131",
+"t9f/vectores_t9_sin_locutor/azar_12_2@137",
+"t9f/vectores_t9_sin_locutor/azar_12_2@144"
+]
+]
+},
+"t9b/rec/rec_12_1/vectores/Player_UseWeapon.txt": {
+"usa_arma_con_fire": [
+7,
+[
+"t9b/rec/rec_12_1@62",
+"t9b/rec/rec_12_1@76",
+"t9b/rec/rec_12_1@90",
+"t9b/rec/rec_12_1@104",
+"t9b/rec/rec_12_1@118",
+"t9b/rec/rec_12_1@132",
+"t9b/rec/rec_12_1@146"
+]
+]
+},
+"t9b/matav/mata2_12_6/vectores/Player_UseWeapon.txt": {
+"usa_arma_con_fire": [
+7,
+[
+"t9b/matav/mata2_12_6@64",
+"t9b/matav/mata2_12_6@78",
+"t9b/matav/mata2_12_6@92",
+"t9b/matav/mata2_12_6@106",
+"t9b/matav/mata2_12_6@120",
+"t9b/matav/mata2_12_6@134",
+"t9b/matav/mata2_12_6@148"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1/vectores/Player_UseWeapon.txt": {
+"usa_arma_con_fire": [
+7,
+[
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@66",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@79",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@92",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@105",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@118",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@131",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@144"
+]
+]
+},
+"t9b/matav/mata2_12_2/vectores/Player_UseWeapon.txt": {
+"usa_arma_con_fire": [
+7,
+[
+"t9b/matav/mata2_12_2@62",
+"t9b/matav/mata2_12_2@76",
+"t9b/matav/mata2_12_2@90",
+"t9b/matav/mata2_12_2@104",
+"t9b/matav/mata2_12_2@118",
+"t9b/matav/mata2_12_2@132",
+"t9b/matav/mata2_12_2@146"
+]
+]
+},
+"t9b/matav/mata2_12_3/vectores/Player_UseWeapon.txt": {
+"usa_arma_con_fire": [
+7,
+[
+"t9b/matav/mata2_12_3@62",
+"t9b/matav/mata2_12_3@76",
+"t9b/matav/mata2_12_3@90",
+"t9b/matav/mata2_12_3@104",
+"t9b/matav/mata2_12_3@118",
+"t9b/matav/mata2_12_3@132",
+"t9b/matav/mata2_12_3@146"
+]
+]
+},
+"t9c/e4/corr/cambio_12_2/vectores/Player_UseWeapon.txt": {
+"usa_arma_con_fire": [
+7,
+[
+"t9c/e4/corr/cambio_12_2@62",
+"t9c/e4/corr/cambio_12_2@76",
+"t9c/e4/corr/cambio_12_2@90",
+"t9c/e4/corr/cambio_12_2@104",
+"t9c/e4/corr/cambio_12_2@118",
+"t9c/e4/corr/cambio_12_2@132",
+"t9c/e4/corr/cambio_12_2@146"
+]
+]
+},
+"t9b/rec/rec_12_2/vectores/Player_UseWeapon.txt": {
+"usa_arma_con_fire": [
+7,
+[
+"t9b/rec/rec_12_2@62",
+"t9b/rec/rec_12_2@76",
+"t9b/rec/rec_12_2@90",
+"t9b/rec/rec_12_2@104",
+"t9b/rec/rec_12_2@118",
+"t9b/rec/rec_12_2@132",
+"t9b/rec/rec_12_2@146"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_1/vectores/Player_UseWeapon.txt": {
+"usa_arma_con_fire": [
+7,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_1@83",
+"t9f/vectores_t9_sin_locutor/azar_12_1@96",
+"t9f/vectores_t9_sin_locutor/azar_12_1@109",
+"t9f/vectores_t9_sin_locutor/azar_12_1@112",
+"t9f/vectores_t9_sin_locutor/azar_12_1@125",
+"t9f/vectores_t9_sin_locutor/azar_12_1@138",
+"t9f/vectores_t9_sin_locutor/azar_12_1@147"
+]
+]
+},
+"t9b/matav/mata2_12_4/vectores/Player_UseWeapon.txt": {
+"usa_arma_con_fire": [
+7,
+[
+"t9b/matav/mata2_12_4@64",
+"t9b/matav/mata2_12_4@78",
+"t9b/matav/mata2_12_4@92",
+"t9b/matav/mata2_12_4@106",
+"t9b/matav/mata2_12_4@120",
+"t9b/matav/mata2_12_4@134",
+"t9b/matav/mata2_12_4@148"
+]
+]
+},
+"t9b/matav/mata2_12_5/vectores/Player_UseWeapon.txt": {
+"usa_arma_con_fire": [
+6,
+[
+"t9b/matav/mata2_12_5@62",
+"t9b/matav/mata2_12_5@76",
+"t9b/matav/mata2_12_5@90",
+"t9b/matav/mata2_12_5@104",
+"t9b/matav/mata2_12_5@118",
+"t9b/matav/mata2_12_5@140"
+]
+]
+},
+"t9b/potb/pot_12_1_301/vectores/Player_UseWeapon.txt": {
+"usa_arma_con_fire": [
+5,
+[
+"t9b/potb/pot_12_1_301@98",
+"t9b/potb/pot_12_1_301@111",
+"t9b/potb/pot_12_1_301@124",
+"t9b/potb/pot_12_1_301@137",
+"t9b/potb/pot_12_1_301@150"
+]
+]
+},
+"t9b/trucos/trucos_12_1/vectores/Player_UseWeapon.txt": {
+"usa_arma_con_fire": [
+4,
+[
+"t9b/trucos/trucos_12_1@31",
+"t9b/trucos/trucos_12_1@44",
+"t9b/trucos/trucos_12_1@57",
+"t9b/trucos/trucos_12_1@70"
+]
+]
+},
+"t9b/partb/partb_pot_12_1/vectores/Player_UseWeapon.txt": {
+"usa_arma_con_fire": [
+3,
+[
+"t9b/partb/partb_pot_12_1@109",
+"t9b/partb/partb_pot_12_1@122",
+"t9b/partb/partb_pot_12_1@135"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_4/vectores/Player_UseWeapon.txt": {
+"usa_arma_con_fire": [
+3,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_4@93",
+"t9f/vectores_t9_sin_locutor/azar_12_4@106",
+"t9f/vectores_t9_sin_locutor/azar_12_4@119"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_5/vectores/Player_UseWeapon.txt": {
+"usa_arma_con_fire": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_5@128",
+"t9f/vectores_t9_sin_locutor/azar_12_5@141"
+]
+]
+},
+"t9b/centro/centro_12_1/vectores/Player_UseWeapon.txt": {},
+"t9f/vectores_t9_sin_locutor/pot_12_1_301/vectores/Player_UseWeapon.txt": {
+"usa_arma_con_fire": [
+3,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_1_301@98",
+"t9f/vectores_t9_sin_locutor/pot_12_1_301@111",
+"t9f/vectores_t9_sin_locutor/pot_12_1_301@124"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_6/vectores/Player_UseWeapon.txt": {
+"usa_arma_con_fire": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_6@57",
+"t9f/vectores_t9_sin_locutor/azar_12_6@70"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/granada_12_2_186/vectores/Player_UseWeapon.txt": {},
+"t9f/vectores_t9_sin_locutor/toma_12_2_633/vectores/Player_UseWeapon.txt": {},
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075/vectores/Player_UseWeapon.txt": {},
+"t9f/vectores_t9_sin_locutor/bazuca_12_3_1432/vectores/Player_UseWeapon.txt": {
+"usa_arma_con_fire": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/bazuca_12_3_1432@1432"
+]
+]
+}
+},
+"Player_UpdateDead": {
+"t9c/vuelta/vuelta_12_5c/vectores/Player_UpdateDead.txt": {},
+"t9b/matav/mata2_12_5/vectores/Player_UpdateDead.txt": {
+"bodyAnim_pared=27": [
+20,
+[
+"t9b/matav/mata2_12_5@2907 sa=32 bf=5",
+"t9b/matav/mata2_12_5@2908 sa=32 bf=5",
+"t9b/matav/mata2_12_5@2909 sa=32 bf=5",
+"t9b/matav/mata2_12_5@2910 sa=32 bf=5",
+"t9b/matav/mata2_12_5@2911 sa=32 bf=5",
+"t9b/matav/mata2_12_5@2912 sa=32 bf=5",
+"t9b/matav/mata2_12_5@2913 sa=32 bf=5",
+"t9b/matav/mata2_12_5@2914 sa=32 bf=5"
+]
+]
+},
+"t9b/potb/pot_12_5_305/vectores/Player_UpdateDead.txt": {
+"bodyAnim_pared=28": [
+7,
+[
+"t9b/potb/pot_12_5_305@1458 sa=33 bf=5",
+"t9b/potb/pot_12_5_305@1459 sa=33 bf=5",
+"t9b/potb/pot_12_5_305@1460 sa=33 bf=5",
+"t9b/potb/pot_12_5_305@1461 sa=33 bf=5",
+"t9b/potb/pot_12_5_305@1462 sa=33 bf=5",
+"t9b/potb/pot_12_5_305@1463 sa=33 bf=5",
+"t9b/potb/pot_12_5_305@1464 sa=33 bf=5"
+]
+],
+"bodyAnim_pared=27": [
+1,
+[
+"t9b/potb/pot_12_5_305@5022 sa=32 bf=5"
+]
+]
+},
+"t9b/partb/partb_pot_12_1/vectores/Player_UpdateDead.txt": {
+"bodyAnim_pared=27": [
+7,
+[
+"t9b/partb/partb_pot_12_1@2266 sa=32 bf=5",
+"t9b/partb/partb_pot_12_1@2267 sa=32 bf=5",
+"t9b/partb/partb_pot_12_1@2268 sa=32 bf=5",
+"t9b/partb/partb_pot_12_1@2269 sa=32 bf=5",
+"t9b/partb/partb_pot_12_1@2270 sa=32 bf=5",
+"t9b/partb/partb_pot_12_1@2271 sa=32 bf=5",
+"t9b/partb/partb_pot_12_1@2272 sa=32 bf=5"
+]
+]
+},
+"t9b/matav/mata2_12_2/vectores/Player_UpdateDead.txt": {},
+"t9b/potb/pot_12_1_301/vectores/Player_UpdateDead.txt": {},
+"t9c/muere1/corr/muere1_12_2/vectores/Player_UpdateDead.txt": {},
+"t9c/vuelta/vuelta_12_5a/vectores/Player_UpdateDead.txt": {},
+"t9c/e4/corr/cambio_12_2/vectores/Player_UpdateDead.txt": {},
+"t9c/e4/corr/suelta_12_2/vectores/Player_UpdateDead.txt": {},
+"t9c/e4/corr/rebote_12_2/vectores/Player_UpdateDead.txt": {},
+"t9c/e4/corr/parado_12_2/vectores/Player_UpdateDead.txt": {},
+"t9b/recoger/recoger_12_3/vectores/Player_UpdateDead.txt": {
+"bodyAnim_pared=27": [
+10,
+[
+"t9b/recoger/recoger_12_3@4954 sa=32 bf=5",
+"t9b/recoger/recoger_12_3@4955 sa=32 bf=5",
+"t9b/recoger/recoger_12_3@4956 sa=32 bf=5",
+"t9b/recoger/recoger_12_3@4957 sa=32 bf=5",
+"t9b/recoger/recoger_12_3@4958 sa=32 bf=5",
+"t9b/recoger/recoger_12_3@4959 sa=32 bf=5",
+"t9b/recoger/recoger_12_3@4960 sa=32 bf=5",
+"t9b/recoger/recoger_12_3@4961 sa=32 bf=5"
+]
+]
+},
+"t9c/e4/corr/lento_12_2/vectores/Player_UpdateDead.txt": {},
+"t9b/partb/partb_recoger_12_2/vectores/Player_UpdateDead.txt": {
+"bodyAnim_pared=28": [
+10,
+[
+"t9b/partb/partb_recoger_12_2@1419 sa=33 bf=5",
+"t9b/partb/partb_recoger_12_2@1420 sa=33 bf=5",
+"t9b/partb/partb_recoger_12_2@1421 sa=33 bf=5",
+"t9b/partb/partb_recoger_12_2@1422 sa=33 bf=5",
+"t9b/partb/partb_recoger_12_2@1423 sa=33 bf=5",
+"t9b/partb/partb_recoger_12_2@1424 sa=33 bf=5",
+"t9b/partb/partb_recoger_12_2@1425 sa=33 bf=5",
+"t9b/partb/partb_recoger_12_2@1426 sa=33 bf=5"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/toma_12_2_633/vectores/Player_UpdateDead.txt": {},
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075/vectores/Player_UpdateDead.txt": {}
+},
+"Player_Fire": {
+"t9c/centro/centro_12_2/vectores/Player_Fire.txt": {},
+"t9e/mira0_v1/mira0_12_2/vectores/Player_Fire.txt": {},
+"t9b/partb/partb_recoger_12_2/vectores/Player_Fire.txt": {
+"fire": [
+7,
+[
+"t9b/partb/partb_recoger_12_2@62",
+"t9b/partb/partb_recoger_12_2@76",
+"t9b/partb/partb_recoger_12_2@90",
+"t9b/partb/partb_recoger_12_2@104",
+"t9b/partb/partb_recoger_12_2@118",
+"t9b/partb/partb_recoger_12_2@132",
+"t9b/partb/partb_recoger_12_2@146"
+]
+]
+},
+"t9b/matav/mata2_12_6/vectores/Player_Fire.txt": {
+"fire": [
+7,
+[
+"t9b/matav/mata2_12_6@64",
+"t9b/matav/mata2_12_6@78",
+"t9b/matav/mata2_12_6@92",
+"t9b/matav/mata2_12_6@106",
+"t9b/matav/mata2_12_6@120",
+"t9b/matav/mata2_12_6@134",
+"t9b/matav/mata2_12_6@148"
+]
+]
+},
+"t9c/e4/corr/cambio_12_2/vectores/Player_Fire.txt": {
+"fire": [
+7,
+[
+"t9c/e4/corr/cambio_12_2@62",
+"t9c/e4/corr/cambio_12_2@76",
+"t9c/e4/corr/cambio_12_2@90",
+"t9c/e4/corr/cambio_12_2@104",
+"t9c/e4/corr/cambio_12_2@118",
+"t9c/e4/corr/cambio_12_2@132",
+"t9c/e4/corr/cambio_12_2@146"
+]
+]
+},
+"t9b/matav/mata2_12_4/vectores/Player_Fire.txt": {
+"fire": [
+7,
+[
+"t9b/matav/mata2_12_4@64",
+"t9b/matav/mata2_12_4@78",
+"t9b/matav/mata2_12_4@92",
+"t9b/matav/mata2_12_4@106",
+"t9b/matav/mata2_12_4@120",
+"t9b/matav/mata2_12_4@134",
+"t9b/matav/mata2_12_4@148"
+]
+]
+},
+"t9b/matav/mata2_12_5/vectores/Player_Fire.txt": {
+"fire": [
+6,
+[
+"t9b/matav/mata2_12_5@62",
+"t9b/matav/mata2_12_5@76",
+"t9b/matav/mata2_12_5@90",
+"t9b/matav/mata2_12_5@104",
+"t9b/matav/mata2_12_5@118",
+"t9b/matav/mata2_12_5@140"
+]
+]
+},
+"t9b/partb/partb_pot_12_1/vectores/Player_Fire.txt": {
+"fire": [
+3,
+[
+"t9b/partb/partb_pot_12_1@109",
+"t9b/partb/partb_pot_12_1@122",
+"t9b/partb/partb_pot_12_1@135"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/toma_12_2_633/vectores/Player_Fire.txt": {},
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075/vectores/Player_Fire.txt": {},
+"t9f/vectores_t9_sin_locutor/bazuca_12_3_1432/vectores/Player_Fire.txt": {
+"fire": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/bazuca_12_3_1432@1432"
+]
+]
+}
+},
+"Player_GetCtlMode": {
+"t9b/centro/centro_12_1/vectores/Player_GetCtlMode.txt": {},
+"t9f/vectores_t9_sin_locutor/azar_12_7/vectores/Player_GetCtlMode.txt": {},
+"t9f/vectores_t9_sin_locutor/azar_12_3/vectores/Player_GetCtlMode.txt": {},
+"t9f/vectores_t9_sin_locutor/azar_12_2/vectores/Player_GetCtlMode.txt": {},
+"t9b/recoger/recoger_12_3/vectores/Player_GetCtlMode.txt": {},
+"t9b/matav/mata2_12_3/vectores/Player_GetCtlMode.txt": {},
+"t9f/vectores_t9_sin_locutor/azar_12_4/vectores/Player_GetCtlMode.txt": {},
+"t9b/rec/rec_12_2/vectores/Player_GetCtlMode.txt": {},
+"t9b/matav/mata2_12_2/vectores/Player_GetCtlMode.txt": {},
+"t9c/e4/corr/cambio_12_2/vectores/Player_GetCtlMode.txt": {},
+"t9b/partb/partb_recoger_12_2/vectores/Player_GetCtlMode.txt": {},
+"t9c/e4/corr/lento_12_2/vectores/Player_GetCtlMode.txt": {},
+"t9b/modos/modos_12_2/vectores/Player_GetCtlMode.txt": {},
+"t9b/modos/modos_12_1/vectores/Player_GetCtlMode.txt": {},
+"t9b/modos/modos_12_3/vectores/Player_GetCtlMode.txt": {},
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1/vectores/Player_GetCtlMode.txt": {},
+"t9b/modos/modos_12_5/vectores/Player_GetCtlMode.txt": {},
+"t9f/vectores_t9_sin_locutor/level2p_12_1/vectores/Player_GetCtlMode.txt": {},
+"t9c/centro/centro_12_2/vectores/Player_GetCtlMode.txt": {},
+"t9e/mira0/mira0_12_2/vectores/Player_GetCtlMode.txt": {},
+"t9f/vectores_t9_sin_locutor/azar_12_1/vectores/Player_GetCtlMode.txt": {},
+"t9b/rec/rec_12_1/vectores/Player_GetCtlMode.txt": {},
+"t9b/partb/partb_pot_12_1/vectores/Player_GetCtlMode.txt": {},
+"t9b/potb/pot_12_1_301/vectores/Player_GetCtlMode.txt": {},
+"t9b/modos/modos_12_4/vectores/Player_GetCtlMode.txt": {},
+"t9f/vectores_t9_sin_locutor/azar_12_5/vectores/Player_GetCtlMode.txt": {},
+"t9b/matav/mata2_12_6/vectores/Player_GetCtlMode.txt": {},
+"t9b/potb/pot_12_5_305/vectores/Player_GetCtlMode.txt": {},
+"t9b/matav/mata2_12_4/vectores/Player_GetCtlMode.txt": {},
+"t9c/vuelta/vuelta_12_5b/vectores/Player_GetCtlMode.txt": {},
+"t9b/matav/mata2_12_5/vectores/Player_GetCtlMode.txt": {},
+"t9f/vectores_t9_sin_locutor/pot_12_1_301/vectores/Player_GetCtlMode.txt": {},
+"t9b/trucos/trucos_12_1/vectores/Player_GetCtlMode.txt": {},
+"t9f/vectores_t9_sin_locutor/azar_12_6/vectores/Player_GetCtlMode.txt": {},
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075/vectores/Player_GetCtlMode.txt": {},
+"t9f/vectores_t9_sin_locutor/toma_12_2_633/vectores/Player_GetCtlMode.txt": {}
+},
+"PlayerScale": {
+"t9b/modos/modos_12_5/vectores/PlayerScale.txt": {},
+"t9b/modos/modos_12_2/vectores/PlayerScale.txt": {
+"scope_mask": [
+28,
+[
+"t9b/modos/modos_12_2@57",
+"t9b/modos/modos_12_2@58",
+"t9b/modos/modos_12_2@59",
+"t9b/modos/modos_12_2@60",
+"t9b/modos/modos_12_2@61",
+"t9b/modos/modos_12_2@62",
+"t9b/modos/modos_12_2@63",
+"t9b/modos/modos_12_2@64"
+]
+]
+},
+"t9b/modos/modos_12_3/vectores/PlayerScale.txt": {
+"scope_mask": [
+25,
+[
+"t9b/modos/modos_12_3@60",
+"t9b/modos/modos_12_3@61",
+"t9b/modos/modos_12_3@62",
+"t9b/modos/modos_12_3@63",
+"t9b/modos/modos_12_3@64",
+"t9b/modos/modos_12_3@65",
+"t9b/modos/modos_12_3@66",
+"t9b/modos/modos_12_3@67"
+]
+]
+},
+"t9b/modos/modos_12_1/vectores/PlayerScale.txt": {},
+"t9c/centro/centro_12_2/vectores/PlayerScale.txt": {},
+"t9b/modos/modos_12_4/vectores/PlayerScale.txt": {},
+"t9b/rec/rec_12_2/vectores/PlayerScale.txt": {},
+"t9b/matav/mata2_12_2/vectores/PlayerScale.txt": {},
+"t9c/e4/corr/cambio_12_2/vectores/PlayerScale.txt": {},
+"t9b/rec/rec_12_1/vectores/PlayerScale.txt": {},
+"t9b/centro/centro_12_1/vectores/PlayerScale.txt": {},
+"t9f/vectores_t9_sin_locutor/azar_12_2/vectores/PlayerScale.txt": {},
+"t9b/matav/mata2_12_6/vectores/PlayerScale.txt": {},
+"t9f/vectores_t9_sin_locutor/azar_12_1/vectores/PlayerScale.txt": {},
+"t9b/matav/mata2_12_3/vectores/PlayerScale.txt": {},
+"t9b/matav/mata2_12_4/vectores/PlayerScale.txt": {},
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1/vectores/PlayerScale.txt": {},
+"t9f/vectores_t9_sin_locutor/level2p_12_1/vectores/PlayerScale.txt": {},
+"t9b/matav/mata2_12_5/vectores/PlayerScale.txt": {},
+"t9b/potb/pot_12_1_301/vectores/PlayerScale.txt": {},
+"t9f/vectores_t9_sin_locutor/pot_12_1_301/vectores/PlayerScale.txt": {},
+"t9f/vectores_t9_sin_locutor/azar_12_4/vectores/PlayerScale.txt": {},
+"t9f/vectores_t9_sin_locutor/azar_12_3/vectores/PlayerScale.txt": {},
+"t9b/partb/partb_pot_12_1/vectores/PlayerScale.txt": {},
+"t9f/vectores_t9_sin_locutor/azar_12_7/vectores/PlayerScale.txt": {},
+"t9b/potb/pot_12_5_305/vectores/PlayerScale.txt": {},
+"t9f/vectores_t9_sin_locutor/azar_12_5/vectores/PlayerScale.txt": {},
+"t9f/vectores_t9_sin_locutor/azar_12_6/vectores/PlayerScale.txt": {},
+"t9b/trucos/trucos_12_1/vectores/PlayerScale.txt": {},
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075/vectores/PlayerScale.txt": {},
+"t9f/vectores_t9_sin_locutor/toma_12_2_633/vectores/PlayerScale.txt": {}
+},
+"Player_Restart": {
+"t9f/vectores_t9_sin_locutor/pot_12_5_205/vectores/Player_Restart.txt": {},
+"t9b/matav/mata2_12_5/vectores/Player_Restart.txt": {},
+"t9f/vectores_t9_sin_locutor/pot_12_4_304/vectores/Player_Restart.txt": {},
+"t9f/vectores_t9_sin_locutor/pot_12_4/vectores/Player_Restart.txt": {},
+"t9f/vectores_t9_sin_locutor/pot_12_1_301/vectores/Player_Restart.txt": {},
+"t9f/vectores_t9_sin_locutor/azar_12_4/vectores/Player_Restart.txt": {},
+"t9b/potb/pot_12_1_301/vectores/Player_Restart.txt": {},
+"t9f/vectores_t9_sin_locutor/pot_12_4_204/vectores/Player_Restart.txt": {},
+"t9b/partb/partb_pot_12_1/vectores/Player_Restart.txt": {},
+"t9f/vectores_t9_sin_locutor/pot_12_1/vectores/Player_Restart.txt": {},
+"t9f/vectores_t9_sin_locutor/pot_12_5/vectores/Player_Restart.txt": {},
+"t9f/vectores_t9_sin_locutor/azar_12_5/vectores/Player_Restart.txt": {},
+"t9f/vectores_t9_sin_locutor/pot_12_2_302/vectores/Player_Restart.txt": {},
+"t9f/vectores_t9_sin_locutor/pot_12_2/vectores/Player_Restart.txt": {},
+"t9f/vectores_t9_sin_locutor/pot_12_2_202/vectores/Player_Restart.txt": {},
+"t9b/matav/mata2_12_2/vectores/Player_Restart.txt": {},
+"t9b/potb/pot_12_5_305/vectores/Player_Restart.txt": {},
+"t9f/vectores_t9_sin_locutor/pot_12_5_305/vectores/Player_Restart.txt": {},
+"t9b/partb/partb_recoger_12_2/vectores/Player_Restart.txt": {},
+"t9f/vectores_t9_sin_locutor/azar_12_1/vectores/Player_Restart.txt": {},
+"t9f/vectores_t9_sin_locutor/pot_12_3_303/vectores/Player_Restart.txt": {},
+"t9c/muere1/corr/muere1_12_2/vectores/Player_Restart.txt": {},
+"t9f/vectores_t9_sin_locutor/azar_12_2/vectores/Player_Restart.txt": {},
+"t9b/recoger/recoger_12_3/vectores/Player_Restart.txt": {},
+"t9c/e4/corr/cambio_12_2/vectores/Player_Restart.txt": {},
+"t9c/vuelta/vuelta_12_5c/vectores/Player_Restart.txt": {},
+"t9c/vuelta/vuelta_12_5a/vectores/Player_Restart.txt": {},
+"t9c/e4/corr/suelta_12_2/vectores/Player_Restart.txt": {},
+"t9b/modos/modos_12_3/vectores/Player_Restart.txt": {},
+"t9b/modos/modos_12_4/vectores/Player_Restart.txt": {},
+"t9b/modos/modos_12_5/vectores/Player_Restart.txt": {},
+"t9f/vectores_t9_sin_locutor/azar_12_7/vectores/Player_Restart.txt": {},
+"t9f/vectores_t9_sin_locutor/azar_12_6/vectores/Player_Restart.txt": {},
+"t9b/modos/modos_12_2/vectores/Player_Restart.txt": {},
+"t9b/matav/mata2_12_6/vectores/Player_Restart.txt": {},
+"t9c/e4/corr/lento_12_2/vectores/Player_Restart.txt": {},
+"t9b/rec/rec_12_2/vectores/Player_Restart.txt": {},
+"t9b/centro/centro_12_1/vectores/Player_Restart.txt": {},
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1/vectores/Player_Restart.txt": {},
+"t9b/rec/rec_12_1/vectores/Player_Restart.txt": {},
+"t9b/matav/mata2_12_4/vectores/Player_Restart.txt": {},
+"t9b/matav/mata2_12_3/vectores/Player_Restart.txt": {},
+"t9f/vectores_t9_sin_locutor/azar_12_3/vectores/Player_Restart.txt": {}
+},
+"PlayerBody_StartDeath": {
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075/vectores/PlayerBody_StartDeath.txt": {},
+"t9f/vectores_t9_sin_locutor/toma_12_2_633/vectores/PlayerBody_StartDeath.txt": {}
+}
+}

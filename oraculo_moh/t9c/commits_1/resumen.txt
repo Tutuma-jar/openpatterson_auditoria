@@ -1,0 +1,3 @@
+c2983d2 nativo: Saca los campos propios del DropCtl en los vectores | fmt 0 clippy 0 wasm 0 test 0 t9_jugador 0 t9_level2p 0 t9_partida 101 t9_recogibles 0 nativo_fmt 0 nativo_clippy 0 nativo_test 0
+13febba sim: El cuerpo del muerto sigue su raíz y vuelve con la máscara 0xF0FF | fmt 0 clippy 0 wasm 0 test 101 t9_jugador 0 t9_level2p 0 t9_partida 0 t9_recogibles 0
+54ef314 oraculo: Prueba los cinco OnTouch cogidos y la munición de los dos | fmt 0 clippy 0 wasm 0 test 101 t9_jugador 0 t9_level2p 0 t9_partida 0 t9_recogibles 0

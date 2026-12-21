@@ -1,0 +1,132 @@
+$ cargo test --profile pruebas -p oraculo --test t9_partida --no-fail-fast -- --nocapture
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9H_mut1\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9H_mut1\crates\game)
+   Compiling net v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9H_mut1\crates\net)
+   Compiling render v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9H_mut1\crates\render)
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9H_mut1\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9H_mut1\crates\app)
+    Finished `pruebas` profile [optimized] target(s) in 6.80s
+     Running tests\t9_partida.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9h\target_mut1\pruebas\build\oraculo/4c027f9b2052a4a7\out\t9_partida-4c027f9b2052a4a7.exe)
+
+running 34 tests
+compartment_load_now: 56 llamadas
+test compartment_load_now ... ok
+decals_reset: 14 llamadas
+inl_setup_player: 28 llamadas
+test decals_reset ... ok
+inl_reset_player: 38 llamadas, 1 con cabeceo
+inl_reset_player: 38 llamadas
+test inl_setup_player ... ok
+test inl_reset_player ... ok
+match_show_results: 9 voces, 9 con banco y muestra comparados
+match_show_results: 27 llamadas
+load_extra_obj_defs: 108 llamadas
+test match_show_results ... ok
+player_body_update_dead_caida: 51 llamadas, muestra → golpes {25: 2, 26: 2}
+player_body_update_dead_caida: 4 voces comparadas, por campo {"bank": 1, "baseVolume": 4, "obj": 4, "pitch": 4, "pitchRand": 4, "snd": 4}, 0 diferencias
+test player_body_update_dead_caida ... ok
+test load_extra_obj_defs ... ok
+obj_def_init_from_tsp: 32461 hijos
+obj_def_init_from_tsp: 144 llamadas
+test obj_def_init_from_tsp ... ok
+player_drop_powerup: 40 potenciadores, 34 con el PickupCtl a la vista, 15 palabras de la munición del DropCtl
+player_drop_powerup: 49 llamadas
+test player_drop_powerup ... ok
+player_add_kills: 0 llegan al límite
+player_add_kills: 188 llamadas
+test player_add_kills ... ok
+
+thread 'player_on_damage_herida' (16360) panicked at tools\oraculo\tests\t9_partida.rs:1055:13:
+assertion `left == right` failed: azar_12_1 llamada 132 paso 2506: PL_HURT_HARD
+  left: false
+ right: true
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test player_on_damage_herida ... FAILED
+player_pick_spawn_point: 44 llamadas
+test player_pick_spawn_point ... ok
+player_new_life: 44 con respawn
+player_new_life: 138 llamadas
+test player_new_life ... ok
+player_aim_camera: 22 cabeceos distintos
+player_aim_camera: 4322 llamadas
+player_on_damage_explosion: 66 llamadas, 66 iguales, 0 distintas
+test player_on_damage_explosion ... ok
+player_respawn: 39 vueltas, 3 que cambian los potenciadores, 10 con la burla del rival a la vista (10 que se la quitan)
+player_respawn: 39 llamadas
+test player_respawn ... ok
+player_start_death: 49 muertes, 12 de pie (una de tres al azar), 49 con el rand() del tono del grito
+player_start_death: altura del golpe fuerte (out[1]) [-390, -390, -390, -389, -389, -381, -370, -368, -350, -338, -338, -338, -338, -337, -336, -330, -307, -307, -304, -304, -300, -300, -300, -299, -299, -292, -145, -145, -145, -130, -128, -106, -83, -76, -59, -59, 218]
+player_start_death: 49 con la pausa del rival a la vista, 1 en que se pausa alguno suyo
+player_start_death: 49 llamadas
+player_start_death: 49 voces comparadas, por campo {"bank": 48, "baseVolume": 44, "obj": 49, "pitch": 47, "pitchRand": 47, "range": 15, "snd": 47}, 0 diferencias
+test player_start_death ... ok
+obj_hurt: 50 muertes, 0 invulnerables, 0 con el daño cambiado por un potenciador
+obj_hurt: 260 llamadas
+test obj_hurt ... ok
+powerups_pause: 49 llamadas, 1 potenciadores pausados
+powerups_pause: 49 llamadas
+test powerups_pause ... ok
+test player_aim_camera ... ok
+player_reset: 235 llamadas, 233 con la vuelta de los potenciadores del rival a la vista, 9 en que vuelve a contar alguno suyo
+player_reset: 235 llamadas
+test player_reset ... ok
+player_update_retroceso_y_carga: 319772 pasos (14513 con retroceso), 3918 con la granada (795 en que sube la carga)
+test player_update_retroceso_y_carga ... ok
+reset_level_stats: 14 llamadas
+test reset_level_stats ... ok
+sound_queue_update: 14 en el paso 0, 200 pasos seguidos, 3 voces tocadas
+sound_queue_update: 214 llamadas
+sound_queue_update: 3 voces comparadas, por campo {"bank": 3, "flags": 1, "pitch": 1, "pitchRand": 1, "snd": 3}, 0 diferencias
+test sound_queue_update ... ok
+player_throw_grenade_colocar: 15 granadas, 2 bajo el suelo
+test player_throw_grenade_colocar ... ok
+player_on_damage_voces: 2324 llamadas, 172 golpes con daño por el camino del juego (0 sin él), 55 con dos voces
+player_on_damage_voces: 227 voces comparadas, por campo {"bank": 105, "baseVolume": 153, "obj": 208, "pitch": 97, "pitchRand": 175, "range": 44, "snd": 158}, 0 diferencias
+test player_on_damage_voces ... ok
+player_update_empujon: 75 pasos con las llamadas (8 con empujón); en la traza, 1973 de pie y 4 agachado
+test player_update_empujon ... ok
+player_update_dead: 1192 llamadas, 17 vueltas, 0 distintas, 2 que vuelven después de la ventana de los vectores
+player_update_dead: 0 llamadas con voz con el cuerpo ya distinto (sin comparar)
+player_update_dead: 20 voces comparadas, por campo {"bank": 6, "baseVolume": 17, "obj": 19, "pitch": 16, "pitchRand": 19, "snd": 20}, 0 diferencias
+test player_update_dead ... ok
+test inl_ladder_check has been running for over 60 seconds
+test player_fire has been running for over 60 seconds
+test player_on_damage has been running for over 60 seconds
+test player_throw_grenade_voz has been running for over 60 seconds
+test projectile_create has been running for over 60 seconds
+test projectile_create_a_la_mira has been running for over 60 seconds
+test projectile_create_retroceso has been running for over 60 seconds
+player_on_damage: 106 con daño, 1809 de su propio proyectil, 106 empujones (58 de un proyectil con la dirección a unas unidades de 4096 de la del nativo)
+player_on_damage: p. ej. azar_12_5 llamada 53 paso 1329 (tipo 0x13F7): port [-4224, -66336, 387648], nativo [-4224, -66048, 387648]
+player_on_damage: 2258 llamadas
+test player_on_damage ... ok
+player_throw_grenade_voz: 2515 llamadas, 15 lanzadas
+player_throw_grenade_voz: 15 voces comparadas, por campo {"bank": 15, "baseVolume": 12, "obj": 15, "pitch": 8, "pitchRand": 11, "range": 1, "snd": 15}, 0 diferencias
+test player_throw_grenade_voz ... ok
+projectile_create: armas {2, 3, 6, 8}
+projectile_create: 2520 llamadas
+projectile_create_retroceso: 7 cohetes
+test projectile_create_retroceso ... ok
+test projectile_create ... ok
+projectile_create_a_la_mira: (modo, a la mira) → llamadas {(0, true): 39, (1, true): 130, (7, true): 1460, (8, true): 869}
+projectile_create_a_la_mira: 2498 llamadas
+inl_ladder_check: 264 al alcance
+inl_ladder_check: 2400 llamadas
+test inl_ladder_check ... ok
+test projectile_create_a_la_mira ... ok
+player_fire: 81 disparos, de las ranuras {0, 2}; casquillos: 44 sueltos, 37 sin soltar pudiendo, 0 con un arma que no puede
+player_fire: 4290 llamadas
+player_fire: 81 voces comparadas, por campo {"bank": 53, "baseVolume": 62, "flags": 3, "obj": 81, "pitch": 26, "pitchRand": 62, "range": 33, "snd": 63}, 0 diferencias
+test player_fire ... ok
+
+failures:
+
+failures:
+    player_on_damage_herida
+
+test result: FAILED. 33 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 216.85s
+
+error: test failed, to rerun pass `-p oraculo --test t9_partida`
+error: 1 target failed:
+    `-p oraculo --test t9_partida`
+

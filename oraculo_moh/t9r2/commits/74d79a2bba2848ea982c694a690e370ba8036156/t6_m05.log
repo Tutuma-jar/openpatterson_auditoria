@@ -1,0 +1,17 @@
+    Finished `release` profile [optimized] target(s) in 0.32s
+     Running tests\t6_m05.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_c\release\build\oraculo/3c56c9411b0d52d5\out\t6_m05-3c56c9411b0d52d5.exe)
+
+running 10 tests
+test objective_add ... ok
+test fixed_gun_update_cabeceo ... ok
+test trigger_in_cylinder ... ok
+test trigger_in_box ... ok
+test trigger_contains ... ok
+test scene_update ... ok
+test scene_update_anim_colors ... ok
+test entity_share_tag ... ok
+test guiones_estado ... ok
+test guiones_eventos ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.49s
+

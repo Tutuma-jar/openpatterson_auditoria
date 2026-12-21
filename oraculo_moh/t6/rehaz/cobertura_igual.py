@@ -1,6 +1,6 @@
 # Cada «igual»/«arreglado» de T6 con las mutaciones del juego que hacen fallar su prueba (T6 y T6R).
 import csv, re
-B='C:/Users/Pablo/Documents/Proyectos/oraculo_moh/'
+B='C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/'
 cub={}
 def pon(fs, m):
     for f in fs: cub.setdefault(f.strip(),[]).append(m)
@@ -25,7 +25,7 @@ CARGA={'SceneDef_RelocAnims':'first_key + 1','SceneDef_RelocAnimKeys':'cuaternio
  'FindPlayerStart':'ángulos y, z cambiados','Obj_SetBoundsFromBox':'limites_caja + 0x1F'}
 for f,m in CARGA.items(): pon([f],'carga: '+m)
 pon(['LoadScene'],'carga_sin_herencia')
-filas=[r for r in csv.DictReader(open('C:/Users/Pablo/Documents/Proyectos/auditoria_openpatterson/revision/funciones.csv',encoding='utf-8')) if r['tanda']=='T6' and r['resultado'] in('igual','arreglado')]
+filas=[r for r in csv.DictReader(open('C:/Proyectos/OpenPatterson/openpatterson_auditoria/auditoria_openpatterson/revision/funciones.csv',encoding='utf-8')) if r['tanda']=='T6' and r['resultado'] in('igual','arreglado')]
 print('| Función | Resultado | Mutaciones que fallan |'); print('|---|---|---|')
 falta=[]
 for r in filas:

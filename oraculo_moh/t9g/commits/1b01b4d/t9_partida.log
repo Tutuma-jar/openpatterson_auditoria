@@ -1,0 +1,46 @@
+    Finished `pruebas` profile [optimized] target(s) in 0.85s
+     Running tests\t9_partida.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t9g_c\pruebas\build\oraculo/4c027f9b2052a4a7\out\t9_partida-4c027f9b2052a4a7.exe)
+
+running 32 tests
+test player_body_update_dead_caida ... ok
+test compartment_load_now ... ok
+test decals_reset ... ok
+test inl_setup_player ... ok
+test inl_reset_player ... ok
+test load_extra_obj_defs ... ok
+test match_show_results ... ok
+test obj_def_init_from_tsp ... ok
+test player_drop_powerup ... ok
+test player_add_kills ... ok
+test player_start_death ... ok
+test player_pick_spawn_point ... ok
+test player_new_life ... ok
+test player_respawn ... ok
+test player_on_damage_explosion ... ok
+test powerups_pause ... ok
+test obj_hurt ... ok
+test player_aim_camera ... ok
+test player_reset ... ok
+test reset_level_stats ... ok
+test sound_queue_update ... ok
+test player_update_retroceso_y_carga ... ok
+test player_throw_grenade_colocar ... ok
+test player_update_empujon ... ok
+test player_update_dead ... ok
+test inl_ladder_check has been running for over 60 seconds
+test player_fire has been running for over 60 seconds
+test player_on_damage has been running for over 60 seconds
+test player_on_damage_herida has been running for over 60 seconds
+test projectile_create has been running for over 60 seconds
+test projectile_create_a_la_mira has been running for over 60 seconds
+test projectile_create_retroceso has been running for over 60 seconds
+test player_on_damage ... ok
+test projectile_create_retroceso ... ok
+test projectile_create ... ok
+test projectile_create_a_la_mira ... ok
+test inl_ladder_check ... ok
+test player_on_damage_herida ... ok
+test player_fire ... ok
+
+test result: ok. 32 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 283.78s
+

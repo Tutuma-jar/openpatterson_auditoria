@@ -2,8 +2,8 @@
 # también el primer paso en que difiere algún objeto del escenario (obj(177x), objetos de tipo 177x, sin pareja del
 # port de tipo 177x o sin pareja del nativo) o el jugador.
 import glob, os, re
-R = 'C:/Users/Pablo/Documents/Proyectos/openpatterson_rust/grabaciones/oraculo/'
-B = 'C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t6/'
+R = 'C:/Proyectos/OpenPatterson/openpatterson_rust/grabaciones/oraculo/'
+B = 'C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t6/'
 FS = ['Prop_OnTouch','Prop_Create','FixedGun_Update','FixedGun_Create','AnimProp_Update','AnimProp_Create','SolidProp_Update','SolidProp_Create','BoxProp_Create','AnimSpinProp_Update','AnimSpinProp_Create','LoadScene']
 lim = {}
 for f in glob.glob(R + '*.estado'):

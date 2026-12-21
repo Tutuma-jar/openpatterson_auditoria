@@ -1,0 +1,15 @@
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T10_c\tools\oraculo)
+    Finished `pruebas` profile [optimized] target(s) in 1.28s
+     Running tests\t10_shell.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t10c\pruebas\build\oraculo/9a6a5c22708c25ae\out\t10_shell-9a6a5c22708c25ae.exe)
+
+running 7 tests
+test file_make_path ... ok
+test format_number ... ok
+test find_menu_by_name ... ok
+test color_pulse_step ... ok
+test vab_tone_pitch ... ok
+test find_item_by_name ... ok
+test str_cmp_no_case ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.23s
+

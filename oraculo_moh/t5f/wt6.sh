@@ -1,11 +1,11 @@
 #!/bin/bash
 # T5, 4.ª vuelta (E8), sobre 53bcc6c: atender_alerta pone también la petición; cada mutación del juego hace fallar
 # enemy_alert_step.
-W=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/worktrees/t5_rehaz4
-L=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t5f
-export CARGO_TARGET_DIR=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_wt CARGO_BUILD_JOBS=2
-export OPENPATTERSON_DISC="C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue"
-export ORACULO_VECTORES=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/vectores_t5
+W=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/worktrees/t5_rehaz4
+L=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t5f
+export CARGO_TARGET_DIR=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/target_wt CARGO_BUILD_JOBS=2
+export OPENPATTERSON_DISC="C:/Proyectos/OpenPatterson/MOH/Medal of Honor (USA).cue"
+export ORACULO_VECTORES=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/vectores_t5
 R=$L/wt6_resumen.txt
 cd $W
 : > $R

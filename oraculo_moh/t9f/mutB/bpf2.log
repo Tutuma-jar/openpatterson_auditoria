@@ -1,0 +1,107 @@
+$ cargo test --profile pruebas -p oraculo --test t9_recogibles --no-fail-fast -- --nocapture
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutB\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutB\crates\game)
+   Compiling render v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutB\crates\render)
+   Compiling net v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutB\crates\net)
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutB\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutB\crates\app)
+    Finished `pruebas` profile [optimized] target(s) in 7.60s
+     Running tests\t9_recogibles.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t9f_mutB\pruebas\build\oraculo/c347a731bd93268f\out\t9_recogibles-c347a731bd93268f.exe)
+
+running 37 tests
+ctl_axis_set_stick: 20 llamadas
+ctl_digital_set_buttons: 20 llamadas
+ctl_load_scheme_altered: 5 llamadas (2 al azar, 1 al revés)
+test ctl_axis_set_stick ... ok
+test ctl_digital_set_buttons ... ok
+test ctl_load_scheme_altered ... ok
+Powerup_OnTouchAchilles: 2 llamadas (1 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro)
+test powerup_on_touch_achilles ... ok
+Powerup_OnTouchBlink: 2 llamadas (1 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro)
+test powerup_on_touch_blink ... ok
+Powerup_OnTouchDamageDown: 2 llamadas (1 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 1 anunciados al otro)
+test powerup_on_touch_damage_down ... ok
+Powerup_OnTouchAir: 2 llamadas (1 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro)
+test powerup_on_touch_air ... ok
+pickup_create_for_entity: 1567 llamadas (277 se crean)
+test pickup_create_for_entity ... ok
+powerup_init_ammo: 410 llamadas (0 sin el arma en la partida)
+test powerup_init_ammo ... ok
+powerup_init_weapon_ammo: 460 llamadas (183 municiones)
+test powerup_init_weapon_ammo ... ok
+Powerup_OnTouchForce: 33 llamadas (32 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 1 anunciados al otro)
+test powerup_on_touch_force ... ok
+Powerup_OnTouchDamageUp: 69 llamadas (67 con el que lo toca muerto, 2 lo cogen, 2 con su anuncio, 1 anunciados al otro)
+test powerup_on_touch_damage_up ... ok
+Powerup_OnTouchFireRate: 111 llamadas (110 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro)
+test powerup_on_touch_fire_rate ... ok
+pickup_create: 1152 llamadas (682 se crean, 633 en el paso 0, 633 cayendo)
+test pickup_create ... ok
+Powerup_OnTouchFreeze: 113 llamadas (112 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 1 anunciados al otro)
+test powerup_on_touch_freeze ... ok
+Powerup_OnTouchRicochet: 15 llamadas (14 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro)
+test powerup_on_touch_ricochet ... ok
+powerup_announce: 181 llamadas (161 con el texto, 1 bajado por la lista, 85 con el tono)
+test powerup_announce ... ok
+Powerup_OnTouchDrop: 178 llamadas (176 con el que lo toca muerto, 2 lo cogen, 2 con su anuncio, 0 anunciados al otro)
+test powerup_on_touch_drop ... ok
+
+thread 'powerup_update_falling' (16192) panicked at tools\oraculo\tests\t9_recogibles.rs:1124:13:
+assertion `left == right` failed: caida_12_1_301 llamada 15 paso 32: cae y altura
+  left: (false, 9306112)
+ right: (false, 9240576)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test powerup_update_falling ... FAILED
+Powerup_OnTouchRandom: 65 llamadas (63 con el que lo toca muerto, 2 lo cogen, 2 con su anuncio, 1 anunciados al otro)
+test powerup_on_touch_random ... ok
+
+thread 'powerup_update_falling_partida' (10632) panicked at tools\oraculo\tests\t9_recogibles.rs:1199:17:
+assertion `left == right` failed: caida_12_1_301 llamada 15 paso 32: después
+  left: (false, 9306112)
+ right: (false, 9240576)
+test powerup_update_falling_partida ... FAILED
+powerup_expire: 10 llamadas
+test powerup_expire ... ok
+Powerup_OnTouchSlow: 11 llamadas (10 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 1 anunciados al otro)
+test powerup_on_touch_slow ... ok
+Powerup_OnTouchReverse: 44 llamadas (43 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro)
+test powerup_on_touch_reverse ... ok
+sound_queue_push: 147 llamadas
+test sound_queue_push ... ok
+Powerup_OnTouchSwapAmmo: 45 llamadas (44 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro)
+test powerup_on_touch_swap_ammo ... ok
+powerup_taken: 211 llamadas (50 se borran)
+test powerup_taken ... ok
+powerup_grant: 17 llamadas (1 con los mandos al revés y 2 al azar comparados)
+test powerup_grant ... ok
+spawn_entity_pickup: 2795 llamadas (495 se crean, 495 cayendo)
+test spawn_entity_pickup ... ok
+powerup_on_touch_ammo: 151 llamadas (151 lo cogen; 0 sin clase)
+test powerup_on_touch_ammo ... ok
+powerups_resume: 419 llamadas (12 potenciadores en pausa)
+test powerups_resume ... ok
+powerups_show_list: 39 llamadas, 33 textos (16 grises, 6 apagándose); nombres {3: "FIR", 4: "ACH", 5: "RFL", 6: "DMX", 7: "DMD", 10: "FRZ", 11: "SLW", 12: "REV", 13: "RND", 14: "FRC", 15: "BLK"}; src − ctl Some(738)
+test powerups_show_list ... ok
+powerup_update_hidden: 4002 llamadas (4 vuelven a verse)
+test powerup_update_hidden ... ok
+powerup_update: 7391 llamadas (11 con vida que cuenta, 1 llegan a 0)
+test powerup_update ... ok
+powerup_can_take: 3686 llamadas (620 no pueden)
+test powerup_can_take ... ok
+powerup_on_touch_health: 2953 llamadas (10 lo cogen, 8 llegan al tope, 2943 con la salud llena, 0 muertos; 0 sin clase)
+test powerup_on_touch_health ... ok
+powerups_update: 7948 llamadas (60 con potenciadores, 35 con alguno que corre, 3 en que uno llega a 0, 1 con flag que quitan uno que corre, 14 con dos o más, 2 en que vuelven los mandos)
+test powerups_update ... ok
+
+failures:
+
+failures:
+    powerup_update_falling
+    powerup_update_falling_partida
+
+test result: FAILED. 35 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 35.12s
+
+error: test failed, to rerun pass `-p oraculo --test t9_recogibles`
+error: 1 target failed:
+    `-p oraculo --test t9_recogibles`
+

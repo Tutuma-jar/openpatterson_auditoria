@@ -1,0 +1,7 @@
+    Finished `release` profile [optimized] target(s) in 0.32s
+     Running unittests src\main.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_c\release\build\app/6ef02f5717495e84\out\openpatterson-6ef02f5717495e84.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

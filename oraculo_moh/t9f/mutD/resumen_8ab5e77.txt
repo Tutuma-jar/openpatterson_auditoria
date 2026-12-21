@@ -1,0 +1,3 @@
+akc6 FALLA: Player_Control modos 0/1: con la mira en el borde de arriba/abajo el cabeceo va al revés [t9_level2p rc 101 partida_dos_jugadores]
+akc8 FALLA: Player_Control modos >=2 con L3: el cabeceo no vuelve al centro (PlayerPitchCenter) [t9_level2p rc 101 partida_dos_jugadores]
+fin

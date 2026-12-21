@@ -1,0 +1,12 @@
+nat_fmt 0
+nat_clippy 0
+nat_test 0
+head 0
+sin_arreglo 101
+mitad 0
+primera 101
+dirfija 0
+sin_copia 101
+tam_x4 0
+sin_cero 0
+fin

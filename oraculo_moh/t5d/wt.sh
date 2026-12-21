@@ -1,11 +1,11 @@
 #!/bin/bash
 # REHAZ T5: cada commit compila y cada prueba nueva falla sin su arreglo (worktree aparte).
-R=C:/Users/Pablo/Documents/Proyectos/openpatterson_rust
-W=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/worktrees/t5_rehaz
-L=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t5d
-export CARGO_TARGET_DIR=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_wt CARGO_BUILD_JOBS=2
-export OPENPATTERSON_DISC="C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue"
-export ORACULO_VECTORES=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/vectores_t5 ORACULO_FALLOS=10
+R=C:/Proyectos/OpenPatterson/openpatterson_rust
+W=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/worktrees/t5_rehaz
+L=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t5d
+export CARGO_TARGET_DIR=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/target_wt CARGO_BUILD_JOBS=2
+export OPENPATTERSON_DISC="C:/Proyectos/OpenPatterson/MOH/Medal of Honor (USA).cue"
+export ORACULO_VECTORES=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/vectores_t5 ORACULO_FALLOS=10
 : > $L/wt_resumen.txt
 git -C $R worktree add --detach $W HEAD > $L/wt_crear.log 2>&1
 cd $W

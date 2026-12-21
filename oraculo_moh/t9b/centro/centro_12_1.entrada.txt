@@ -1,0 +1,11 @@
+# centro_12_1: los dos miran arriba (triángulo y arriba) y luego mantienen L3 (CTL_FREE_AIM en el esquema 1):
+# el cabeceo vuelve al centro (PlayerPitchCenter); luego abajo y L3 otra vez, y con el cabeceo a medias.
+30*0000 80 80 80 80 | 0000 80 80 80 80
+40*1010 80 80 80 80 | 4010 80 80 80 80
+30*0200 80 80 80 80 | 0200 80 80 80 80
+40*4010 80 80 80 80 | 1010 80 80 80 80
+30*0200 80 80 80 80 | 0200 80 80 80 80
+8*1010 80 80 80 80 | 4010 80 80 80 80
+3*0200 80 80 80 80 | 0200 80 80 80 80
+8*4010 80 80 80 80 | 1010 80 80 80 80
+20*0200 80 80 80 80 | 0000 80 80 80 80

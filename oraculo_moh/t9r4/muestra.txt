@@ -1,0 +1,24 @@
+223 filas; 85 igual; 119 con excepción
+== IGUAL
+Player_NewLife | src/level2p/main_loop.c:349 | crates/sim/src/jugador.rs:583 (reaparecer); crates/sim/src/partida.rs:527 (parti | tools/oraculo/tests/t9_partida.rs::player_new_life | 
+Powerups_Resume | src/level2p/powerup.c:1030 | crates/sim/src/partida.rs:606 (reiniciar_potenciadores) | tools/oraculo/tests/t9_recogibles.rs::powerups_resume | 
+inl_Rival | src/level2p/radar.c:78 | crates/sim/src/partida.rs:402 (rival) | tools/oraculo/tests/t9_level2p.rs::inl_rival | 
+SoundQueue_Push | src/level/sound.c:502 | crates/sim/src/partida.rs:336 (meter) | tools/oraculo/tests/t9_recogibles.rs::sound_queue_push | 
+inl_SetupPlayer | src/level2p/player.c:1861 | crates/sim/src/jugador.rs:134 (RANGO_MIRA); crates/sim/src/jugador.rs:432 (new) | tools/oraculo/tests/t9_partida.rs::inl_setup_player | 
+PlayerAxisWith | src/level2p/player.c:3005 | crates/sim/src/jugador.rs:215 (leer) | tools/oraculo/tests/t9_jugador.rs::player_axis_with | 
+Powerups_Update | src/level2p/powerup.c:1052 | crates/sim/src/partida.rs:624 (contar_potenciadores); crates/sim/src/partida.rs: | tools/oraculo/tests/t9_recogibles.rs::powerups_update | 
+Powerup_Grant | src/level2p/powerup.c:833 | crates/sim/src/partida.rs:664 (conceder); crates/sim/src/partida.rs:127 (malo) | tools/oraculo/tests/t9_recogibles.rs::powerup_grant | 
+Match_ReadLimits | src/level2p/main_loop.c:542 | crates/sim/src/partida.rs:390 (configurar_partida) | tools/oraculo/tests/t9_level2p.rs::match_read_limits | 
+== EXCEPCION
+AnnounceMatchStart | src/level2p/player.c:3485 | crates/sim/src/partida.rs:411 (partida_antes) |  | P: pide voces del locutor o sonidos; el comparador P de sonidos (informes/N3.md) es de LEVEL y no tiene corridas de LEVEL2P; su cola (SoundQueue_Push) se compara aparte
+Level_Run | src/level2p/main_loop.c:881 | crates/app/src/lib.rs:905 (avanzar); crates/app/src/lib.rs:1950 (tick) |  | sin prueba por llamada: el bucle del nivel (main_loop.c:881): una llamada es toda la partida; cada paso se compara en t9_level2p.rs::partida_dos_jugadores (tools/oraculo/tests/t9_partida.rs (SIN_PRUEBA))
+PlayerBody_PickHurtAnim | src/level2p/player.c:413 | ninguno |  | sin equivalente en el port: No implementado: sin cuerpo visible animado (divergencia declarada, Red). [K: era V, pasa a P por no tener equivalente]
+AnimCmd_Nop73 | src/level/anim_cmd.c:1829 | ninguno |  | sin ejecutar: ninguna llamada en las 34 corridas de nativo_level2p (ni como asm_); En LEVEL2P la orden 0x49 no hace nada; el port ejecuta siempre la de LEVEL (alarma, crates/sim/src/enemigo.rs:3154) también en mapas de partida
+Sound_CalcVolume | src/level/sound.c:701 | crates/app/src/sonido.rs:635 (volumen_3d) |  | P: pide voces del locutor o sonidos; el comparador P de sonidos (informes/N3.md) es de LEVEL y no tiene corridas de LEVEL2P; su cola (SoundQueue_Push) se compara aparte; Divergencia: un oyente por equipo, no un canal por jugador
+Player_ShowScore | src/level2p/player.c:3375 | crates/app/src/lib.rs:2309 (marcador); crates/app/src/hud.rs:242 (textos_partida |  | P: lo que dibuja no se compara: el port no tiene OT ni pantalla partida (cada jugador ve su vista entera en su equipo, docs/divergencias.md) y el comparador P solo compara los sonidos pedidos (informes/N3.md)
+Ladder_Update | src/level/builtin.c:71 | crates/sim/src/jugador.rs:1265 (alcanza) |  | sin prueba por llamada: el onUpdate de la escalera solo llama a inl_LadderCheck con cada jugador (builtin.c:71), comparado en t9_partida.rs::inl_ladder_check (tools/oraculo/tests/t9_partida.rs (SIN_PRUEBA))
+Radar_InitFrame | src/level2p/radar.c:9 | crates/app/src/hud.rs:311 (radar) |  | P: lo que dibuja no se compara: el port no tiene OT ni pantalla partida (cada jugador ve su vista entera en su equipo, docs/divergencias.md) y el comparador P solo compara los sonidos pedidos (informes/N3.md); La pista (hud.rs:55) eran las constantes
+MuteVoices | src/level2p/main_loop.c:637 | crates/app/src/sonido.rs:259 (pausar) |  | sin ejecutar: ninguna llamada en las 34 corridas de nativo_level2p (ni como asm_)
+ShutdownSystem | src/level2p/main_loop.c:116 | ninguno |  | sin ejecutar: ninguna llamada en las 34 corridas de nativo_level2p (ni como asm_); Apagado del hardware; el port no lo necesita
+Frame_Wait | src/level2p/display.c:187 | ninguno |  | sin equivalente en el port: Sin equivalente en wgpu
+inl_InitCullView | src/level2p/tsp.c:111 | ninguno |  | sin ejecutar: ninguna llamada en las 34 corridas de nativo_level2p (ni como asm_); El port carga y dibuja todos los compartimentos (docs/divergencias.md, Mundo: «Se dibuja el nivel entero»)

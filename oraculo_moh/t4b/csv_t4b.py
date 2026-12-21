@@ -1,7 +1,7 @@
 # Rehechura de T4: rellena de nuevo las filas que cambian (ejecucion, resultado, prueba, commit, excepcion) y
 # deja vacíos revisada_por y revision_excepcion de esas filas. Uso: python csv_t4b.py <t4.log> [csv]
 import csv, re, sys
-P = sys.argv[2] if len(sys.argv) > 2 else 'C:/Users/Pablo/Documents/Proyectos/auditoria_openpatterson/revision/funciones.csv'
+P = sys.argv[2] if len(sys.argv) > 2 else 'C:/Proyectos/OpenPatterson/openpatterson_auditoria/auditoria_openpatterson/revision/funciones.csv'
 log = open(sys.argv[1], encoding='utf-8', errors='replace').read()
 cmp = {m.group(1): int(m.group(2)) for m in re.finditer(r'^(\w+): (\d+) llamadas comparadas', log, re.M)}
 T4 = 'tools/oraculo/tests/t4_m04.rs::'

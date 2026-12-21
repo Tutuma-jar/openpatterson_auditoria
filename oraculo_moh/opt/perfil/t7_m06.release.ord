@@ -1,0 +1,55 @@
+aviso_de_lo_cogido: 18 avisos hasta que se quitan, 0 tapados por otro
+burst_create: 14 llamadas, 980 palabras
+burst_spawn: 14 llamadas
+chispas_de_los_impactos: 808 grupos, 4033 pasos, 4 borrados por la vida nueva
+debris_actualizar: 21487 llamadas, 806318 palabras
+debris_crear: 418 llamadas, 34 sin crear, 40089 palabras
+debris_empiezan_el_paso_siguiente: 754 grupos
+debris_se_borran: 185 restos
+delayed_sound_create: 205 llamadas, 0 con 5
+delayed_sound_update: 2956 descuentan, 204 suenan, 0 sin su DelayedSound_Create
+explosion_luz_y_estelas: 368 pasos de luz, 77 de estelas
+fundidos_de_pantalla: 38 de InitNewLife, 11 de la muerte, 1265 pasos; 2 grabaciones LEVEL2P sin fundidos
+hit_indicator_show: 224 llamadas, 23 con la flecha ya encendida o ninguna, 83 con la guiñada cambiando
+matriz_de_la_vista: 1801 matrices distintas; dirección a 0.0007, largo a 0.75 %; la derecha del nativo encoge hasta 39 %
+nivel_1_1: 9 pasos con los mismos sonidos
+nivel_4_1: 9 pasos con los mismos sonidos
+nivel_5_1: 9 pasos con los mismos sonidos
+nivel_7_1: 9 pasos con los mismos sonidos
+running 29 tests
+smoke_init: 2 llamadas
+smoke_set_pos: 45 pasos, 23 sueltan bocanadas
+smoke_update: 45 llamadas, 23 sueltan bocanadas
+sound_calc_volume: 5004 llamadas, 249 con el volumen de la voz cambiando, 1052 sin su Sound_ToListener
+sound_dist_volume: 11560 llamadas
+sound_to_listener: 23186 llamadas, 1500 de la cámara del jugador 2
+test aviso_de_lo_cogido ... ok
+test burst_create ... ok
+test burst_spawn ... ok
+test chispas_de_los_impactos ... ok
+test debris_actualizar ... ok
+test debris_crear ... ok
+test debris_empiezan_el_paso_siguiente ... ok
+test debris_se_borran ... ok
+test delayed_sound_create ... ok
+test delayed_sound_update ... ok
+test explosion_actualizar_imagenes ... ok
+test explosion_crear ... ok
+test explosion_dano_y_temblor ... ok
+test explosion_luz_y_estelas ... ok
+test fundidos_de_pantalla ... ok
+test hit_indicator_show ... ok
+test inl_dist_abs ... ok
+test inl_set_hit_normal ... ok
+test matriz_de_la_vista ... ok
+test play_sfx0 ... ok
+test recarga_del_principio ... ok
+test smoke_init ... ok
+test smoke_set_pos ... ok
+test smoke_update ... ok
+test sound_bank_tone_pitch ... ok
+test sound_calc_volume ... ok
+test sound_dist_volume ... ok
+test sound_to_listener ... ok
+test text_update_textos_de_guion ... ok
+text_update_textos_de_guion: 1799 pasos, 100 con textos de guion

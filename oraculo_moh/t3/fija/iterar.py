@@ -1,10 +1,10 @@
 import subprocess, sys, os, re
-T = r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t3\fija'
-DISC = r'C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)\Medal of Honor (USA).cue'
-OR = r'C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\target\release\oraculo.exe'
+T = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t3\fija'
+DISC = r'C:\Proyectos\OpenPatterson\MOH\Medal of Honor (USA).cue'
+OR = r'C:\Proyectos\OpenPatterson\openpatterson_rust\target\release\oraculo.exe'
 FIJA = os.path.join(T, r'target\release\fija.exe')
-BASE = r'C:\Users\Pablo\Documents\Proyectos\openpatterson_rust\grabaciones\oraculo\nivel_9_4.opgrab'
-env = dict(os.environ, OPENPATTERSON_DISC=DISC, ORACULO_TARGET=r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target')
+BASE = r'C:\Proyectos\OpenPatterson\openpatterson_rust\grabaciones\oraculo\nivel_9_4.opgrab'
+env = dict(os.environ, OPENPATTERSON_DISC=DISC, ORACULO_TARGET=r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target')
 
 def nativo(opgrab, carpeta, vectores=False):
     args = [OR, 'nativo', DISC, opgrab, carpeta]

@@ -1,0 +1,37 @@
+
+running 29 tests
+test dust_puff_add ... ok
+test dust_puffs_update ... ok
+test angle_wrap ... ok
+test abs ... ok
+test attachment_launch ... ok
+test dog_on_damage ... ok
+test bullet_pull_back ... ok
+test ai_set_scene_point ... ok
+test health_pickup_init ... ok
+test attachment_fall ... ok
+test inl_jitter ... ok
+test inl_rand_signed ... ok
+test matrix_to_angles ... ok
+test enemy_alert_step ... ok
+test obj_dist_xz ... ok
+test obj_quadrant_of ... ok
+test enemy_on_damage ... ok
+test vec_approx_len ... ok
+test inl_enemy_weapon ... ok
+test pickup_find_kind ... ok
+test obj_probe_move ... ok
+test enemy_place_attachment ... ok
+test attachment_place ... ok
+test enemy_alert_others ... ok
+test escala_de_los_personajes ... ok
+test enemy_set_range_vars ... ok
+test enemy_fire has been running for over 60 seconds
+test enemy_set_attachments has been running for over 60 seconds
+test enemy_update_attachments has been running for over 60 seconds
+test enemy_set_attachments ... ok
+test enemy_update_attachments ... ok
+test enemy_fire ... ok
+
+test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 231.41s
+

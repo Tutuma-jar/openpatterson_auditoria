@@ -1,0 +1,71 @@
+$ cargo test --profile pruebas -p oraculo --test t9_level2p --no-fail-fast -- --nocapture
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9H_mut1\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9H_mut1\crates\game)
+   Compiling net v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9H_mut1\crates\net)
+   Compiling render v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9H_mut1\crates\render)
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9H_mut1\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9H_mut1\crates\app)
+    Finished `pruebas` profile [optimized] target(s) in 13.39s
+     Running tests\t9_level2p.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9h\target_mut1\pruebas\build\oraculo/3ddffe3c5ddc3edb\out\t9_level2p-3ddffe3c5ddc3edb.exe)
+
+running 18 tests
+
+thread 'player_restart' (2940) panicked at tools\oraculo\tests\t9_level2p.rs:748:21:
+assertion `left == right` failed: azar_12_1 llamada 3 paso 2524: ranura 0 (ammo, ammoMax, clip)
+  left: [28, 999, 1]
+ right: [28, 999, 0]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test player_restart ... FAILED
+
+thread 'partida_dos_jugadores' (11708) panicked at tools\oraculo\tests\t9_level2p.rs:924:21:
+assertion `left == right` failed: dig_12_1 paso 22 jugador 0: ctl.yaw
+  left: Some(134184960)
+ right: Some(134086656)
+test partida_dos_jugadores ... FAILED
+player_pitch_center: 263 llamadas (49 lejos)
+test player_pitch_center ... ok
+pickup_find_kind: 1145 llamadas
+test pickup_find_kind ... ok
+match_read_limits: 34 llamadas
+test match_read_limits ... ok
+powerup_init_potenciadores: 49 llamadas de {"Powerup_InitAchilles", "Powerup_InitAir", "Powerup_InitBlink", "Powerup_InitDamageDown", "Powerup_InitDamageUp", "Powerup_InitDrop", "Powerup_InitFireRate", "Powerup_InitForce", "Powerup_InitFreeze", "Powerup_InitRandom", "Powerup_InitReverse", "Powerup_InitRicochet", "Powerup_InitSlow", "Powerup_InitSwapAmmo"}
+test powerup_init_potenciadores ... ok
+powerup_init_health: 205 llamadas
+test powerup_init_health ... ok
+player_next_slot: 307 llamadas
+test player_next_slot ... ok
+recogibles_de_la_escena: 495 recogibles (495 con algún ángulo)
+test recogibles_de_la_escena ... ok
+player_set_crouching: 287 llamadas
+test player_set_crouching ... ok
+player_init: 148 llamadas
+test player_init ... ok
+player_set_standing: 582 llamadas (94 sin altura de pie, de Player_Reset)
+test player_set_standing ... ok
+player_select_weapon: 547 llamadas (379 de pie y 168 agachado, 4 con la mira telescópica, 415 con el cargador vacío, 547 con su sonido comparado); campos de la voz escritos y comparados: {"bank": 104, "baseVolume": 405, "obj": 527, "pitch": 403, "pitchRand": 413, "range": 77, "snd": 531}
+test player_select_weapon ... ok
+spin_y_por_modo: pasos con spin.y distinto de 0 por modo [3723, 2101, 0, 0, 0, 0, 0, 144757, 43799, 0, 0, 0, 0, 0, 0, 0], de [6482, 3843, 0, 0, 0, 2974, 331, 214984, 52957, 41373, 0, 0, 0, 0, 0, 0]
+test spin_y_por_modo ... ok
+player_get_ctl_mode: 10675 llamadas, 21 armas y apuntar: {(0, false), (1, false), (1, true), (2, false), (2, true), (3, false), (3, true), (4, false), (4, true), (5, false), (5, true), (6, false), (6, true), (8, false), (8, true), (10, false), (10, true), (11, false), (11, true), (12, false), (12, true)}
+test player_get_ctl_mode ... ok
+radar_draw: 8657 llamadas, 1807 colores, 79 negros en 10
+test radar_draw ... ok
+test inl_rival has been running for over 60 seconds
+test obj_approx_dist_xz has been running for over 60 seconds
+inl_rival: 10684 llamadas
+test inl_rival ... ok
+obj_approx_dist_xz: 10684 llamadas
+test obj_approx_dist_xz ... ok
+
+failures:
+
+failures:
+    partida_dos_jugadores
+    player_restart
+
+test result: FAILED. 16 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 85.62s
+
+error: test failed, to rerun pass `-p oraculo --test t9_level2p`
+error: 1 target failed:
+    `-p oraculo --test t9_level2p`
+

@@ -1,0 +1,43 @@
+    Finished `release` profile [optimized] target(s) in 0.27s
+     Running tests\t9_level2p.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9b\target_verif\release\build\oraculo/50db2d57bd8fabf4\out\t9_level2p-50db2d57bd8fabf4.exe)
+
+running 18 tests
+player_pitch_center: 231 llamadas (49 lejos)
+test player_pitch_center ... ok
+match_read_limits: 33 llamadas
+test match_read_limits ... ok
+pickup_find_kind: 1119 llamadas
+test pickup_find_kind ... ok
+player_next_slot: 291 llamadas
+test player_next_slot ... ok
+player_init: 92 llamadas
+test player_init ... ok
+player_restart: 136 llamadas (44 al volver a la vida, 136 con el rand() del tono del arma)
+test player_restart ... ok
+powerup_init_health: 200 llamadas
+test powerup_init_health ... ok
+powerup_init_potenciadores: 46 llamadas de {"Powerup_InitAchilles", "Powerup_InitBlink", "Powerup_InitDamageUp", "Powerup_InitDrop", "Powerup_InitFireRate", "Powerup_InitForce", "Powerup_InitFreeze", "Powerup_InitRandom", "Powerup_InitReverse", "Powerup_InitRicochet", "Powerup_InitSlow", "Powerup_InitSwapAmmo"}
+test powerup_init_potenciadores ... ok
+player_set_crouching: 287 llamadas
+test player_set_crouching ... ok
+partida_dos_jugadores: 48208 pasos de jugador
+test partida_dos_jugadores ... ok
+recogibles_de_la_escena: 481 recogibles (481 con algún ángulo)
+test recogibles_de_la_escena ... ok
+player_select_weapon: 537 llamadas (369 de pie y 168 agachado)
+test player_select_weapon ... ok
+player_set_standing: 576 llamadas (92 sin altura de pie, de Player_Reset)
+test player_set_standing ... ok
+spin_y_por_modo: pasos con spin.y distinto de 0 por modo [2357, 1741, 0, 0, 0, 0, 0, 83754, 36445, 0, 0, 0, 0, 0, 0, 0], de [3982, 3145, 0, 0, 0, 2488, 198, 115063, 43927, 35690, 0, 0, 0, 0, 0, 0]
+test spin_y_por_modo ... ok
+player_get_ctl_mode: 10328 llamadas, 21 armas y apuntar: {(0, false), (1, false), (1, true), (2, false), (2, true), (3, false), (3, true), (4, false), (4, true), (5, false), (5, true), (6, false), (6, true), (8, false), (8, true), (10, false), (10, true), (11, false), (11, true), (12, false), (12, true)}
+test player_get_ctl_mode ... ok
+radar_draw: 8293 llamadas, 1728 colores, 64 negros en 8
+test radar_draw ... ok
+inl_rival: 10320 llamadas
+test inl_rival ... ok
+obj_approx_dist_xz: 10320 llamadas
+test obj_approx_dist_xz ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 36.65s
+

@@ -1,0 +1,9 @@
+    Checking sim v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_e8\crates\sim)
+    Checking game v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_e8\crates\game)
+    Checking net v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_e8\crates\net)
+    Checking render v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_e8\crates\render)
+    Checking servidor v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_e8\tools\servidor)
+    Checking oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_e8\tools\oraculo)
+    Checking app v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_e8\crates\app)
+    Checking replay v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_e8\tools\replay)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 4.76s

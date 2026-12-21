@@ -1,0 +1,1 @@
+7322275 oraculo: Compara el casquillo de Player_Fire con g_NumDelayedSounds (0 cambios)

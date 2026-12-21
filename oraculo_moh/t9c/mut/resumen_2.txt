@@ -1,0 +1,7 @@
+l3y PASA: L3: con la mira móvil se lee la guiñada [t9_jugador rc 0 ; t9_level2p rc 0 ]
+dde FALLA: StartDeath: derribado solo a más de 150 [t9_partida rc 101 player_start_death]
+fin
+l3y FALLA: L3: con la mira móvil se lee la guiñada [t9_jugador rc 0 ; t9_level2p rc 101 partida_dos_jugadores]
+fin
+dso FALLA: UpdateDead: suena MUERE_1 en 0x30 [t9_partida rc 101 player_update_dead]
+fin

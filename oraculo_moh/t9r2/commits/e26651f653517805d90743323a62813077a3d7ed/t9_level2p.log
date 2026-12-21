@@ -1,0 +1,23 @@
+    Finished `release` profile [optimized] target(s) in 0.29s
+     Running tests\t9_level2p.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_c\release\build\oraculo/50db2d57bd8fabf4\out\t9_level2p-50db2d57bd8fabf4.exe)
+
+running 16 tests
+test player_pitch_center ... ok
+test match_read_limits ... ok
+test pickup_find_kind ... ok
+test player_next_slot ... ok
+test player_init ... ok
+test powerup_init_health ... ok
+test powerup_init_potenciadores ... ok
+test player_restart ... ok
+test partida_dos_jugadores ... ok
+test player_set_crouching ... ok
+test player_select_weapon ... ok
+test player_set_standing ... ok
+test player_get_ctl_mode ... ok
+test radar_draw ... ok
+test inl_rival ... ok
+test obj_approx_dist_xz ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 25.01s
+

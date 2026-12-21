@@ -1,6 +1,6 @@
 # T5, 4.ª vuelta (E8): las filas cuyas pruebas llaman ahora al juego en lo que antes copiaban.
 import csv, io
-P = 'C:/Users/Pablo/Documents/Proyectos/auditoria_openpatterson/revision/funciones.csv'
+P = 'C:/Proyectos/OpenPatterson/openpatterson_auditoria/auditoria_openpatterson/revision/funciones.csv'
 raw = open(P, 'rb').read()
 crlf = b'\r\n' in raw
 filas = list(csv.DictReader(io.StringIO(raw.decode('utf-8'), newline='')))

@@ -1,0 +1,27 @@
+vectores_t9/apuntar_level2p_12_1 llamadas=111 pull_back=0 p1=28 p2=83 {'Bullet_Create': 111} ej None
+vectores_t9/azar_12_1 llamadas=177 pull_back=0 p1=108 p2=69 {'Bullet_Create': 176, 'Grenade_Create': 1} ej None
+vectores_t9/azar_12_2 llamadas=118 pull_back=0 p1=43 p2=75 {'Bullet_Create': 117, 'Grenade_Create': 1} ej None
+vectores_t9/azar_12_3 llamadas=155 pull_back=1 p1=49 p2=106 {'Bullet_Create': 152, 'Rocket_Create': 1, 'Grenade_Create': 2} ej (59, 1432, 2, 2, '-345243648', '128057344')
+vectores_t9/azar_12_4 llamadas=196 pull_back=2 p1=129 p2=67 {'Bullet_Create': 191, 'Grenade_Create': 3, 'Rocket_Create': 2} ej (105, 1466, 2, 2, '207224832', '138739712')
+vectores_t9/azar_12_5 llamadas=164 pull_back=1 p1=69 p2=95 {'Bullet_Create': 162, 'Grenade_Create': 1, 'Rocket_Create': 1} ej (121, 2577, 2, 2, '52953088', '-43450368')
+vectores_t9/azar_12_6 llamadas=2 pull_back=0 p1=0 p2=2 {'Bullet_Create': 2} ej None
+vectores_t9/azar_12_7 llamadas=136 pull_back=0 p1=74 p2=62 {'Bullet_Create': 134, 'Grenade_Create': 2} ej None
+vectores_t9/bazuca_12_3_1432 llamadas=1 pull_back=1 p1=0 p2=1 {'Rocket_Create': 1} ej (1, 1432, 2, 2, '-345243648', '128057344')
+vectores_t9/cambio_12_2 llamadas=32 pull_back=0 p1=4 p2=28 {'Bullet_Create': 32} ej None
+vectores_t9/lento_12_2 llamadas=29 pull_back=0 p1=1 p2=28 {'Bullet_Create': 29} ej None
+vectores_t9/level2p_12_1 llamadas=111 pull_back=0 p1=28 p2=83 {'Bullet_Create': 111} ej None
+vectores_t9/mata2_12_2 llamadas=84 pull_back=0 p1=28 p2=56 {'Bullet_Create': 84} ej None
+vectores_t9/mata2_12_3 llamadas=91 pull_back=0 p1=63 p2=28 {'Bullet_Create': 91} ej None
+vectores_t9/mata2_12_4 llamadas=140 pull_back=0 p1=28 p2=112 {'Bullet_Create': 140} ej None
+vectores_t9/mata2_12_5 llamadas=112 pull_back=0 p1=56 p2=56 {'Bullet_Create': 112} ej None
+vectores_t9/mata2_12_6 llamadas=56 pull_back=0 p1=28 p2=28 {'Bullet_Create': 56} ej None
+vectores_t9/muere1_12_2 llamadas=31 pull_back=0 p1=3 p2=28 {'Bullet_Create': 31} ej None
+vectores_t9/parado_12_2 llamadas=29 pull_back=0 p1=1 p2=28 {'Bullet_Create': 29} ej None
+vectores_t9/pot_12_1_301 llamadas=3 pull_back=0 p1=3 p2=0 {'Bullet_Create': 3} ej None
+vectores_t9/rebote_12_2 llamadas=31 pull_back=0 p1=3 p2=28 {'Bullet_Create': 31} ej None
+vectores_t9/recoger_12_2 llamadas=75 pull_back=0 p1=47 p2=28 {'Bullet_Create': 75} ej None
+vectores_t9/recoger_12_3 llamadas=56 pull_back=0 p1=28 p2=28 {'Bullet_Create': 56} ej None
+vectores_t9/suelta_12_2 llamadas=35 pull_back=0 p1=0 p2=35 {'Bullet_Create': 35} ej None
+vectores_t9/vuelta_12_5a llamadas=28 pull_back=0 p1=0 p2=28 {'Bullet_Create': 28} ej None
+vectores_t9/vuelta_12_5b llamadas=28 pull_back=0 p1=0 p2=28 {'Bullet_Create': 28} ej None
+vectores_t9/vuelta_12_5c llamadas=28 pull_back=0 p1=0 p2=28 {'Bullet_Create': 28} ej None

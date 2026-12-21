@@ -1,0 +1,5 @@
+PlayerAxisWith
+   antes del acuerdo v!=0                        1 level2p_12_1@308 pad=0012 80 80 80 01 v=-3916800
+   antes del acuerdo v=0                        42 
+PlayerAxisWithFlag
+   antes del acuerdo v=0                       674 

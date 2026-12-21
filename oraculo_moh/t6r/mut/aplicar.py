@@ -1,5 +1,5 @@
 import sys
-sys.path.insert(0, r'C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t6r/mut')
+sys.path.insert(0, r'C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t6r/mut')
 from mutaciones import M
 if sys.argv[1]=='lista':
     sel=sys.argv[2:] 

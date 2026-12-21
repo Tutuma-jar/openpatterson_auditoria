@@ -1,0 +1,14 @@
+Diff in \\?\C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R_c\tools\oraculo\tests\t9_level2p.rs:247:
+             for l in &ls {
+                 if l.args.is_empty() {
+                     // `Powerup_InitSwapAmmo` y `Powerup_InitDrop`, vacías.
+[31m-                    assert!(l.mem.is_empty(), "{g} {f} llamada {}: escribe {:?}", l.n, l.mem);
+[0m[32m+                    assert!(
+[0m[32m+                        l.mem.is_empty(),
+[0m[32m+                        "{g} {f} llamada {}: escribe {:?}",
+[0m[32m+                        l.n,
+[0m[32m+                        l.mem
+[0m[32m+                    );
+[0m                     if let Some(p) = poder {
+                         assert_eq!(p.duracion(), 0, "{g} {f}: lo que dura");
+                     }

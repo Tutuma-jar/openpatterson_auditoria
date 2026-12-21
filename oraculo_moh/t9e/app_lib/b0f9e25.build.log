@@ -1,0 +1,10 @@
+   Compiling libgte v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9E_app\crates\libgte)
+   Compiling disc v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9E_app\crates\disc)
+   Compiling platform v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9E_app\crates\platform)
+   Compiling sim v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9E_app\crates\sim)
+   Compiling assets v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9E_app\crates\assets)
+   Compiling net v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9E_app\crates\net)
+   Compiling render v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9E_app\crates\render)
+   Compiling game v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9E_app\crates\game)
+   Compiling app v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9E_app\crates\app)
+    Finished `release` profile [optimized] target(s) in 29.35s

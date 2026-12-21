@@ -1,0 +1,4 @@
+ade72af sim: Los recogibles de la partida nacen y caen como en LEVEL2P | fmt 0 clippy 0 wasm 0
+c5ddc5c sim: Los mandos al azar dan sticks y botones como en el original | fmt 0 clippy 0 wasm 0
+6f070db sim: Los golpes y la muerte de la partida siguen a LEVEL2P | fmt 0 clippy 0 wasm 0
+3800f0a oraculo: Prueba PlayerApplyOptions y corre las pruebas nuevas de T9 | fmt 0 clippy 0 wasm 0

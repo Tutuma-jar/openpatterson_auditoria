@@ -1,6 +1,6 @@
 # Aplica una variante (quita un arreglo de T4) a crates/sim/src/enemigo.rs del worktree T4R.
 import sys, pathlib
-f = pathlib.Path('C:/Users/Pablo/Documents/Proyectos/oraculo_moh/worktrees/T4R/crates/sim/src/enemigo.rs')
+f = pathlib.Path('C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/worktrees/T4R/crates/sim/src/enemigo.rs')
 s = f.read_text(encoding='utf-8')
 v = sys.argv[1]
 def rep(a, b):

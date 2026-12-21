@@ -1,0 +1,47 @@
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\tools\oraculo)
+   Compiling replay v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\tools\replay)
+    Finished `release` profile [optimized] target(s) in 6.29s
+     Running `target\release\replay.exe todas 'C:\Proyectos\Open Patterson\MOH\Medal of Honor (USA).cue' grabaciones/`
+grabaciones/combate_1_1.opgrab: distinta desde el paso 1
+  esperada:      1 20E695295E6000FD | CD35A000 01A50000 422C4000 5C16C00 FFC2ED00 800000 0 8 999
+  obtenida:      1 29EB5640D328CB6B | CD35A000 01A50000 422C4000 5C16C00 FFC2ED00 800000 0 8 999
+grabaciones/combate_1_3.opgrab: distinta desde el paso 1
+  esperada:      1 200A9D02E723CAAF | F440B000 FF760000 0B840000 8069600 0014E500 800000 0 8 999
+  obtenida:      1 B33C42114D351FBD | F440B000 FF760000 0B840000 8069600 0014E500 800000 0 8 999
+grabaciones/combate_dos_jugadores_1_1.opgrab: distinta desde el paso 1
+  esperada:      1 7499D6568A72D604 | CD5E4000 01A50000 42281000 5557E00 FFEBE900 800000 0 8 999 | CD74D000 01A50000 42538000 52BCC00 FFDC1100 800000 0 8 999
+  obtenida:      1 49048F35664DF718 | CD5E4000 01A50000 42281000 5557E00 FFEBE900 800000 0 8 999 | CD74D000 01A50000 42538000 52BCC00 FFDC1100 800000 0 8 999
+grabaciones/dos_jugadores_1_1.opgrab: igual (900 pasos)
+grabaciones/escalera_1_2_0.opgrab: igual (231 pasos)
+grabaciones/escalera_1_2_1.opgrab: igual (231 pasos)
+grabaciones/escalera_1_3_0.opgrab: igual (231 pasos)
+grabaciones/paseo_1_1.opgrab: igual (900 pasos)
+grabaciones/paseo_1_2.opgrab: igual (900 pasos)
+grabaciones/paseo_1_3.opgrab: igual (900 pasos)
+grabaciones/piloto_1_1.opgrab: distinta desde el paso 1
+  esperada:      1 11743939CE329D00 | CD66F000 01A50000 42375000 51F0000 00000000 800000 0 8 999
+  obtenida:      1 295FA1D0CE0F27BA | CD66F000 01A50000 42375000 51F0000 00000000 800000 0 8 999
+grabaciones/piloto_1_2.opgrab: distinta desde el paso 1
+  esperada:      1 7A13409BD0A8200A | C9D7E000 00850000 E01F0000 FFE0000 00000000 800000 0 8 999
+  obtenida:      1 50A0A2596ED8066C | C9D7E000 00850000 E01F0000 FFE0000 00000000 800000 0 8 999
+grabaciones/piloto_1_3.opgrab: distinta desde el paso 1
+  esperada:      1 3607BFD416EB96AB | F445B000 FF760000 0B845000 7A00000 00000000 800000 0 8 999
+  obtenida:      1 C63E52893598E885 | F445B000 FF760000 0B845000 7A00000 00000000 800000 0 8 999
+grabaciones/piloto_2_1.opgrab: igual (5400 pasos)
+grabaciones/piloto_3_1.opgrab: igual (5400 pasos)
+grabaciones/piloto_4_1.opgrab: distinta desde el paso 1
+  esperada:      1 1ABEC083E1494D38 | FF35F000 017E0000 00353000 1EE0000 00000000 800000 0 8 999
+  obtenida:      1 8CBEC55F36553B52 | FF35F000 017E0000 00353000 1EE0000 00000000 800000 0 8 999
+grabaciones/piloto_5_1.opgrab: igual (5400 pasos)
+grabaciones/piloto_7_1.opgrab: distinta desde el paso 1
+  esperada:      1 5F197801350313FF | 0F1A7000 FF3D0000 BEE8C000 FB80000 00000000 800000 0 8 999
+  obtenida:      1 3BD440B989C7F485 | 0F1A7000 FF3D0000 BEE8C000 FB80000 00000000 800000 0 8 999
+grabaciones/piloto_9_1.opgrab: distinta desde el paso 1
+  esperada:      1 59CED0176985E93C | FFEE0000 00770000 FF602000 C180000 00000000 800000 0 8 99
+  obtenida:      1 5C4E09E3D78EEBC6 | FFEE0000 00770000 FF602000 C180000 00000000 800000 0 8 99
+grabaciones/piloto_dos_jugadores_1_1.opgrab: distinta desde el paso 1
+  esperada:      1 A6C52CB03A09B20E | CD66F000 01A50000 42375000 51F0000 00000000 800000 0 8 999 | CD721000 01A50000 425A0000 4C52400 FFF69500 800000 0 8 999
+  obtenida:      1 5E9418AE90EF0F62 | CD66F000 01A50000 42375000 51F0000 00000000 800000 0 8 999 | CD721000 01A50000 425A0000 4C52400 FFF69500 800000 0 8 999
+20 grabaciones, 10 distintas
+
+error: process didn't exit successfully: `target\release\replay.exe todas 'C:\Proyectos\Open Patterson\MOH\Medal of Honor (USA).cue' grabaciones/` (exit code: 1)

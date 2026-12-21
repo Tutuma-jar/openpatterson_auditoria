@@ -1,0 +1,15 @@
+   Compiling sim v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R7_x\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R7_x\crates\game)
+   Compiling net v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R7_x\crates\net)
+   Compiling render v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R7_x\crates\render)
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R7_x\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R7_x\crates\app)
+    Finished `pruebas` profile [optimized] target(s) in 11.22s
+     Running tests\r7_ajk4.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_tmp\pruebas\build\oraculo/6cc2c90c6289efd8\out\r7_ajk4-6cc2c90c6289efd8.exe)
+
+running 1 test
+r7_muerto_pareja: 24 llamadas del jugador 1 con el 0 muerto, 19 cerca, 0 en que el port separa
+test r7_muerto_pareja ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 21 filtered out; finished in 18.56s
+

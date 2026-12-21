@@ -1,0 +1,1321 @@
+diff --git a/crates/game/src/escenario.rs b/crates/game/src/escenario.rs
+index 6c5779a..dc6bd71 100644
+--- a/crates/game/src/escenario.rs
++++ b/crates/game/src/escenario.rs
+@@ -408,8 +408,8 @@ fn partida(nivel: &Nivel) -> sim::partida::DefPartida {
+ /// `g_BodyInitCount`: el primero que se crea, el par).
+ const MODELOS_CUERPO: [u32; 2] = [0xB945_37A4, 0x96FE_167F];
+ 
+-/// Las animaciones del cuerpo (`g_BodyAnims`) con el modelo `modelo`: su animación de pose y su último
+-/// fotograma (`poseAnims[anim]->numFrames − 1`). Sin el modelo, ninguna.
++/// Las animaciones del cuerpo (`g_BodyAnims`) con el modelo `modelo`: su animación de pose, su último
++/// fotograma (`poseAnims[anim]->numFrames − 1`) y la raíz de cada fotograma. Sin el modelo, ninguna.
+ fn cuerpo(nivel: &Nivel, modelo: u32) -> Vec<sim::partida::AnimCuerpo> {
+     let bsd = &nivel.bsd;
+     let Some(def) = bsd.obj_def(modelo) else {
+@@ -420,12 +420,18 @@ fn cuerpo(nivel: &Nivel, modelo: u32) -> Vec<sim::partida::AnimCuerpo> {
+         .body_anims
+         .iter()
+         .map(|b| {
+-            let frames = def
++            let pose = def
+                 .anim
+                 .as_ref()
+                 .and_then(|a| a.get(usize::from(b.anim)).copied().flatten())
+-                .and_then(|i| bsd.anims.get(i))
+-                .map_or(1, |a| i32::from(a.num_frames));
++                .and_then(|i| bsd.anims.get(i));
++            let frames = pose.map_or(1, |a| i32::from(a.num_frames));
++            let raices = pose.map_or_else(Vec::new, |a| {
++                a.frames(&bsd.anim_keys)
++                    .iter()
++                    .map(|f| [f.root.x, f.root.y, f.root.z])
++                    .collect()
++            });
+             sim::partida::AnimCuerpo {
+                 pose: b.anim,
+                 ultimo: frames - 1,
+@@ -436,6 +442,7 @@ fn cuerpo(nivel: &Nivel, modelo: u32) -> Vec<sim::partida::AnimCuerpo> {
+                     0x1_0000
+                 },
+                 banderas: b.flags,
++                raices,
+             }
+         })
+         .collect()
+diff --git a/crates/sim/src/jugador.rs b/crates/sim/src/jugador.rs
+index 7da9450..3ee040e 100644
+--- a/crates/sim/src/jugador.rs
++++ b/crates/sim/src/jugador.rs
+@@ -407,6 +407,18 @@ pub fn cabeceo_al_centro(p: i32) -> i32 {
+     }
+ }
+ 
++/// Si en el modo de control `m` el cuerpo gira con la mira (`spin.y`, que hace el vaivén del ojo
++/// agachado): solo lo mueve `Player_UpdateAim`, que corre en los modos de apuntar de tiro a tiro y
++/// automática (0 y 1, player.c:3150-3226) y en los de tiro a tiro y automática sin apuntar (7 y 8,
++/// :3289-3291); en los demás `Player_Control` lo deja a 0 al cambiar de modo (:3156 y :3235) y el
++/// cuerpo sigue a la vista sin él. Pública para las pruebas del oráculo.
++pub fn gira_con_la_mira(m: u8) -> bool {
++    matches!(
++        m,
++        modo::APUNTAR_TIRO | modo::APUNTAR_AUTOMATICA | modo::TIRO | modo::AUTOMATICA
++    )
++}
++
+ impl Jugador {
+     /// Lo que vale [`Jugador::fundido`] cuando el fundido de la muerte se borra: [`PASOS_MUERTE`]
+     /// con la cámara de la muerte y [`NEGRO_SIN_CAMARA`] más sin ella.
+@@ -419,18 +431,23 @@ impl Jugador {
+         negro_de_la_muerte(self.camara.is_some(), self.fundido)
+     }
+ 
+-    /// Con varios jugadores, el muerto vuelve antes de [`ESPERA_REAPARECER`] si mantiene un botón que
+-    /// no sea de los hombros (`Player_UpdateDead` de LEVEL2P: `g_PadButtons & 0xF0FF`) una vez acabada
+-    /// su muerte (`BODY_ENDED`): la cámara de la muerte o, sin ella, los pasos del fundido. Los botones
+-    /// son los de las acciones; la cruceta y los sticks, que aquí son ejes, no cuentan. En la partida,
+-    /// con su cuerpo: acabada la animación del cuerpo al empezar el paso (`BODY_ENDED`), y también la
+-    /// cruceta (los ejes como botón, ±127).
++    /// Con varios jugadores, el muerto vuelve antes de [`ESPERA_REAPARECER`] si mantiene uno de los
++    /// botones de `g_PadButtons & 0xF0FF` (`Player_UpdateDead` de LEVEL2P, player.c:229-231: todos
++    /// menos SELECT, L3, R3 y START) una vez acabada su muerte (`BODY_ENDED`): la cámara de la muerte
++    /// o, sin ella, los pasos del fundido. `c` es el comando del mando con el esquema 1
++    /// ([`crate::mando::comando`], antes de los mandos cambiados), así que los botones son los de las
++    /// acciones de X, triángulo, círculo, cuadrado, L2 y R2 (L3, que vuelve a centrar la mira, no
++    /// cuenta). Sin cuerpo, la cruceta y los sticks, que aquí son ejes, no cuentan. En la partida, con
++    /// su cuerpo: acabada la animación del cuerpo al empezar el paso (`BODY_ENDED`), y también la
++    /// cruceta y L1 y R1 (los ejes como botón, ±127; los dos de un par a la vez se anulan en el
++    /// comando y no cuentan).
+     pub fn reaparece_antes(&self, c: &Comando) -> bool {
+         const BOTONES: u16 = accion::DISPARAR
+             | accion::SALTAR
+             | accion::ENFUNDAR
+             | accion::USAR
+-            | accion::APUNTAR_LIBRE;
++            | accion::AGACHARSE
++            | accion::APUNTAR;
+         let acciones = c.acciones;
+         if let Some(k) = &self.partida.cuerpo {
+             let cruceta = [c.andar, c.lateral, c.girar, c.mirar]
+@@ -725,8 +742,14 @@ impl Jugador {
+             self.armas.animar(&esc.armas, &s, rand);
+             self.muerte = self.muerte.saturating_add(1);
+             // Con varios jugadores, cada uno reaparece por su cuenta; nunca antes de acabar el fundido,
+-            // que con uno solo lleva a la vida nueva.
+-            if self.muerte > ESPERA_REAPARECER && self.fundido > self.fin_fundido() {
++            // que con uno solo lleva a la vida nueva. En la partida, a los [`ESPERA_REAPARECER`] pasos
++            // del de `Player_StartDeath` (`g_TickCount >= respawnTime`, player.c:230 y 304): el del golpe
++            // que lo mata, o el siguiente si el golpe llega tras su `Player_Update`.
++            let pasados = match &self.partida.cuerpo {
++                Some(c) => self.muerte.saturating_sub(c.inicio),
++                None => self.muerte - 1,
++            };
++            if pasados >= ESPERA_REAPARECER && self.fundido > self.fin_fundido() {
+                 self.reaparecer(e);
+             }
+             return None;
+@@ -1005,13 +1028,7 @@ impl Jugador {
+             self.mira_fija(m, c, g, p)
+         };
+         self.girar(e, c, g, p);
+-        // `spin.y` solo lo mueve `Player_UpdateAim`, que corre en los modos de apuntar de tiro a tiro y automática
+-        // (0 y 1, player.c:3150-3226) y en los de tiro a tiro y automática sin apuntar (7 y 8, :3289-3291); en los
+-        // demás `Player_Control` lo deja a 0 al cambiar de modo (:3156 y :3235) y el cuerpo sigue a la vista sin él.
+-        if !matches!(
+-            m,
+-            modo::APUNTAR_TIRO | modo::APUNTAR_AUTOMATICA | modo::TIRO | modo::AUTOMATICA
+-        ) {
++        if !gira_con_la_mira(m) {
+             self.girando = false;
+         }
+         self.modo_previo = m;
+@@ -1203,6 +1220,34 @@ impl Jugador {
+         }
+     }
+ 
++    /// De dónde venía el golpe fuerte respecto al cuerpo (`PlayerBody_StartDeath`, player.c): el punto del golpe
++    /// (`golpe_desde`) menos la altura del pecho (`altura` y 0x96 por encima de los pies), girado con
++    /// `RotMatrixY(-rot.y >> 16)`. `[1] > 0` (por debajo del pecho) lo derriba; si no, sale lanzado. Pública para las
++    /// pruebas del oráculo.
++    pub fn golpe_relativo(&self, e: &Entidad) -> [i32; 3] {
++        let d = self.partida.golpe_desde;
++        let v = [
++            e.pos.x.0.wrapping_sub(d.x.0) >> 16,
++            e.pos
++                .y
++                .0
++                .wrapping_sub(d.y.0)
++                .wrapping_sub(self.altura << 16)
++                .wrapping_sub(0x96_0000)
++                >> 16,
++            e.pos.z.0.wrapping_sub(d.z.0) >> 16,
++        ]
++        .map(|c| i32::from(c as i16));
++        // `RotMatrixY(-rot.y >> 16)`.
++        let m = crate::gte::rot_yxz([0, e.rot[1].0.wrapping_neg() >> 16, 0]);
++        std::array::from_fn(|f| {
++            ((0..3)
++                .map(|k| i64::from(m[f][k]) * i64::from(v[k]))
++                .sum::<i64>()
++                >> 12) as i32
++        })
++    }
++
+     /// `PlayerBody_StartDeath` de LEVEL2P (player.c:521), el cuerpo del jugador `jugador` que acaba de
+     /// morir: tras un golpe fuerte (`PL_HURT_HARD`), con lo que venía (`hitFrom`) en sus ejes, derribado si
+     /// venía de más de 150 por encima de la cabeza y si no lanzado lejos de él con un impulso que crece
+@@ -1224,27 +1269,7 @@ impl Jugador {
+         self.avance = Fx::CERO;
+         self.gravedad = true;
+         let anim = if self.partida.herida_fuerte {
+-            let d = self.partida.golpe_desde;
+-            let v = [
+-                e.pos.x.0.wrapping_sub(d.x.0) >> 16,
+-                e.pos
+-                    .y
+-                    .0
+-                    .wrapping_sub(d.y.0)
+-                    .wrapping_sub(self.altura << 16)
+-                    .wrapping_sub(0x96_0000)
+-                    >> 16,
+-                e.pos.z.0.wrapping_sub(d.z.0) >> 16,
+-            ]
+-            .map(|c| i32::from(c as i16));
+-            // `RotMatrixY(-rot.y >> 16)`.
+-            let m = crate::gte::rot_yxz([0, e.rot[1].0.wrapping_neg() >> 16, 0]);
+-            let out: [i32; 3] = std::array::from_fn(|f| {
+-                ((0..3)
+-                    .map(|k| i64::from(m[f][k]) * i64::from(v[k]))
+-                    .sum::<i64>()
+-                    >> 12) as i32
+-            });
++            let out = self.golpe_relativo(e);
+             let delante = out[2] > 0;
+             if out[1] > 0 {
+                 if delante {
+@@ -1281,6 +1306,7 @@ impl Jugador {
+         };
+         let mut c = crate::partida::Cuerpo {
+             jugador: jugador as u8,
++            inicio: self.muerte,
+             ..Default::default()
+         };
+         // `PlayerBody_SetAnim` con otra animación y `PlayerBody_Advance` desde su primer fotograma.
+@@ -1293,8 +1319,9 @@ impl Jugador {
+         self.partida.cuerpo = Some(c);
+     }
+ 
+-    /// El movimiento del cuerpo (`Obj_Move`): si choca con una pared (`ST_HIT_WALL`).
+-    pub(crate) fn mover_cuerpo(&mut self, esc: &Escenario, e: &mut Entidad) {
++    /// El movimiento del cuerpo (`Obj_Move`): si choca con una pared (`ST_HIT_WALL`). Pública para las
++    /// pruebas del oráculo.
++    pub fn mover_cuerpo(&mut self, esc: &Escenario, e: &mut Entidad) {
+         let pared = self.mover(esc, e);
+         if let Some(c) = &mut self.partida.cuerpo {
+             c.pared = pared;
+@@ -1306,7 +1333,8 @@ impl Jugador {
+     /// al fotograma en que el cuerpo cae; el lanzado que choca con una pared pasa a la animación de pared.
+     /// Cada golpe suena con una de dos muestras al azar (`inl_Rand(2)`). Luego avanza la animación: con
+     /// otra, desde su primer fotograma; pasado el último, se queda en él (`BODY_ENDED`) o vuelve a
+-    /// empezar.
++    /// empezar. Con la misma, el cuerpo se mueve además lo que la raíz de los fotogramas por los que
++    /// pasa (player.c:676-695).
+     fn paso_cuerpo(&mut self, esc: &Escenario, e: &mut Entidad, rand: &mut Rand) {
+         use crate::partida::{banim, cuerpo_bit};
+         let Some(mut c) = self.partida.cuerpo else {
+@@ -1315,7 +1343,7 @@ impl Jugador {
+         let Some(anims) = esc.partida.cuerpos.get(usize::from(c.jugador)) else {
+             return;
+         };
+-        let def = |k: u8| anims.get(usize::from(k)).copied().unwrap_or_default();
++        let def = |k: u8| anims.get(usize::from(k)).cloned().unwrap_or_default();
+         c.acabada_antes = c.banderas & cuerpo_bit::ACABADA != 0;
+         let k = c.anim;
+         let mut golpe = 0;
+@@ -1375,6 +1403,7 @@ impl Jugador {
+         } else {
+             c.rapidez = def(k).rapidez;
+         }
++        let antes = c.visto;
+         c.cuadro = c.cuadro.wrapping_add(c.rapidez);
+         let f = i32::from((c.cuadro >> 16) as i16);
+         if f < c.ultimo && !nueva {
+@@ -1397,6 +1426,33 @@ impl Jugador {
+                 c.visto = (c.cuadro >> 16).min(c.ultimo);
+             }
+         }
++        // Con la misma animación, la raíz de cada fotograma por el que pasa se suma al movimiento
++        // (`obj->move += root << 11`), dando la vuelta al último si volvió a empezar.
++        if !nueva {
++            let raices = def(k).raices;
++            let mut sumar = |f: i32| {
++                let r = usize::try_from(f)
++                    .ok()
++                    .and_then(|i| raices.get(i))
++                    .copied()
++                    .unwrap_or_default();
++                self.mov.x += Fx(i32::from(r[0]) << 11);
++                self.mov.y += Fx(i32::from(r[1]) << 11);
++                self.mov.z += Fx(i32::from(r[2]) << 11);
++            };
++            let mut frame = antes;
++            while c.visto < frame {
++                frame += 1;
++                if frame > c.ultimo {
++                    frame = 0;
++                }
++                sumar(frame);
++            }
++            while frame < c.visto {
++                frame += 1;
++                sumar(frame);
++            }
++        }
+         self.partida.cuerpo = Some(c);
+         self.mover_cuerpo(esc, e);
+     }
+@@ -1951,10 +2007,10 @@ mod tests {
+             acciones: accion::DISPARAR,
+             ..Default::default()
+         };
+-        // Los botones de los hombros no cuentan; los demás, solo acabada la muerte (sin cámara, los
+-        // pasos del fundido).
+-        let hombros = Comando {
+-            acciones: accion::APUNTAR | accion::AGACHARSE,
++        // L3 no cuenta (`0xF0FF`); los demás, solo acabada la muerte (sin cámara, los pasos del
++        // fundido).
++        let l3 = Comando {
++            acciones: accion::APUNTAR_LIBRE,
+             ..Default::default()
+         };
+         // El fundido empieza en el paso que procesa la muerte y ya cuenta 2 al acabarlo.
+@@ -1962,9 +2018,13 @@ mod tests {
+             m.paso(&esc, &[fuego, Comando::default()]);
+             assert!(m.jugadores[0].muerte > 0);
+         }
+-        m.paso(&esc, &[hombros, Comando::default()]);
++        m.paso(&esc, &[l3, Comando::default()]);
+         assert!(m.jugadores[0].muerte > 0);
+-        m.paso(&esc, &[fuego, Comando::default()]);
++        let r2 = Comando {
++            acciones: accion::APUNTAR,
++            ..Default::default()
++        };
++        m.paso(&esc, &[r2, Comando::default()]);
+         assert_eq!(m.jugadores[0].muerte, 0);
+         assert_eq!(m.jugadores[0].vida, crate::armas::VIDA_MAX);
+         // Solo, espera: el nivel vuelve a empezar al acabar el fundido.
+diff --git a/crates/sim/src/mundo.rs b/crates/sim/src/mundo.rs
+index e6acc67..7b5f706 100644
+--- a/crates/sim/src/mundo.rs
++++ b/crates/sim/src/mundo.rs
+@@ -337,8 +337,9 @@ impl Mundo {
+             } else if let Some(d) = j.paso(esc, e, &c, pulsadas, &mut self.rand) {
+                 disparos.push((i, d));
+             }
+-            // Con varios jugadores, el muerto puede volver antes con un botón (LEVEL2P).
+-            if varios && j.reaparece_antes(&c) {
++            // Con varios jugadores, el muerto puede volver antes con un botón (LEVEL2P): los del mando
++            // (`g_PadButtons`), sin los mandos cambiados.
++            if varios && j.reaparece_antes(&original) {
+                 j.reaparecer(e);
+             }
+             if muerte_antes > 0 && j.muerte == 0 {
+@@ -408,10 +409,7 @@ impl Mundo {
+         if esc.partida.activa {
+             for (j, &v) in self.jugadores.iter_mut().zip(&vivos) {
+                 if v {
+-                    j.partida.herida_fuerte = false;
+-                    if j.partida.herida > 0 {
+-                        j.partida.herida >>= 1;
+-                    }
++                    j.partida.acabar_paso_vivo();
+                 }
+             }
+         }
+diff --git a/crates/sim/src/partida.rs b/crates/sim/src/partida.rs
+index a82675b..49ffb5a 100644
+--- a/crates/sim/src/partida.rs
++++ b/crates/sim/src/partida.rs
+@@ -366,6 +366,27 @@ pub struct DelJugador {
+ }
+ 
+ impl DelJugador {
++    /// `Player_OnDamage` de LEVEL2P con un golpe que le quita `perdida` de salud desde `desde`
++    /// (`src->prevPos`): la salud perdida se acumula (`hurtAccum`) y, por encima de 0x5FFFF, el golpe
++    /// es fuerte (`PL_HURT_HARD`); `hitFrom` es de dónde venía (player.c:2088 y 2115-2120). Pública
++    /// para las pruebas del oráculo.
++    pub fn sumar_herida(&mut self, perdida: i32, desde: Vec3Fx) {
++        self.herida = self.herida.wrapping_add(perdida);
++        if self.herida > crate::proyectil::HERIDA_FUERTE {
++            self.herida_fuerte = true;
++        }
++        self.golpe_desde = desde;
++    }
++
++    /// El final de `Player_Update` de LEVEL2P en un paso vivo (player.c:1342-1345): se olvida el golpe
++    /// fuerte y la salud perdida acumulada se queda en la mitad. Pública para las pruebas del oráculo.
++    pub fn acabar_paso_vivo(&mut self) {
++        self.herida_fuerte = false;
++        if self.herida > 0 {
++            self.herida >>= 1;
++        }
++    }
++
+     /// Tiene el potenciador `p` (`powerFlags`).
+     pub fn tiene(&self, p: Poder) -> bool {
+         self.potenciadores.iter().any(|x| x.poder == p)
+@@ -419,7 +440,7 @@ pub struct DefPartida {
+ 
+ /// Una animación del cuerpo visible de un jugador de la partida (`BodyAnimDef` y su animación de pose
+ /// en el modelo del cuerpo).
+-#[derive(Debug, Clone, Copy, Default, PartialEq, Eq)]
++#[derive(Debug, Clone, Default, PartialEq, Eq)]
+ pub struct AnimCuerpo {
+     /// La animación de pose (`BodyAnimDef.anim`).
+     pub pose: u16,
+@@ -429,6 +450,9 @@ pub struct AnimCuerpo {
+     pub rapidez: i32,
+     /// `BODY_*`.
+     pub banderas: u32,
++    /// La raíz de cada fotograma de su animación de pose (`frames[i].root`), que el cuerpo del muerto
++    /// suma a su movimiento al pasar por él (`PlayerBody_UpdateDead`).
++    pub raices: Vec<[i16; 3]>,
+ }
+ 
+ /// Animaciones del cuerpo visible (`BANIM_*`) del jugador muerto.
+@@ -481,6 +505,9 @@ pub struct Cuerpo {
+     pub sono: bool,
+     /// Chocó con una pared en el último movimiento (`ST_HIT_WALL`).
+     pub pared: bool,
++    /// [`crate::jugador::Jugador::muerte`] en el paso de `Player_StartDeath`, desde el que cuentan los
++    /// pasos hasta la vuelta (`respawnTime = g_TickCount + 300`).
++    pub inicio: u16,
+ }
+ 
+ /// Un punto de salida: dónde y hacia dónde.
+@@ -691,8 +718,8 @@ impl Mundo {
+     }
+ 
+     /// Lo de la partida de cada jugador antes de su paso: los mandos cambiados, la cadencia de tiro
+-    /// y el empujón. Devuelve el comando con el que se mueve.
+-    pub(crate) fn partida_mandos(&mut self, i: usize, c: Comando) -> Comando {
++    /// y el empujón. Devuelve el comando con el que se mueve. Pública para las pruebas del oráculo.
++    pub fn partida_mandos(&mut self, i: usize, c: Comando) -> Comando {
+         let empuje = self.partida.empuje;
+         let j = &mut self.jugadores[i];
+         let p = &mut j.partida;
+diff --git a/crates/sim/src/proyectil.rs b/crates/sim/src/proyectil.rs
+index 87b9563..73b2f82 100644
+--- a/crates/sim/src/proyectil.rs
++++ b/crates/sim/src/proyectil.rs
+@@ -74,7 +74,7 @@ const DANO_EXPLOSION_2P: i32 = 0x64_0000;
+ const BAJA_EXPLOSION_2P: i32 = 0x10_9555;
+ const DANO_MIN_EXPLOSION_2P: i32 = 0x8000;
+ /// Lo acumulado (`hurtAccum`) por encima de lo cual el golpe es fuerte (`PL_HURT_HARD`).
+-const HERIDA_FUERTE: i32 = 0x5_FFFF;
++pub(crate) const HERIDA_FUERTE: i32 = 0x5_FFFF;
+ const FUEGO_2P: u8 = 3 + 5 + 22 + 1;
+ const RADIO_EXPLOSION: i32 = 5;
+ const DISPERSION_ESPOLETA: i32 = 0x55;
+@@ -2712,16 +2712,9 @@ impl Mundo {
+         if !j.perdio_vida(antes, g.tipo) {
+             return;
+         }
+-        // LEVEL2P: la salud perdida se acumula (`hurtAccum`) y, por encima de 0x5FFFF, el golpe es
+-        // fuerte (`PL_HURT_HARD`); de dónde venía (`hitFrom = src->prevPos`), player.c:2088 y 2116.
++        // LEVEL2P: la salud perdida se acumula (`hurtAccum`) y decide si el golpe es fuerte.
+         if esc.partida.activa {
+-            let perdida = antes.wrapping_sub(j.vida);
+-            let p = &mut j.partida;
+-            p.herida = p.herida.wrapping_add(perdida);
+-            if p.herida > HERIDA_FUERTE {
+-                p.herida_fuerte = true;
+-            }
+-            p.golpe_desde = g.previo;
++            j.partida.sumar_herida(antes.wrapping_sub(j.vida), g.previo);
+         }
+         j.empuje = Vec3Fx::new(Fx(g.dir[0] * 96), Fx(g.dir[1] * 96), Fx(g.dir[2] * 96));
+         j.empuje_pasos = PASOS_EMPUJE;
+diff --git a/docs/divergencias.md b/docs/divergencias.md
+index 4e3f93a..5443234 100644
+--- a/docs/divergencias.md
++++ b/docs/divergencias.md
+@@ -602,10 +602,18 @@ nuevo y es un prototipo (fase 5); el multijugador completo es de la fase 9.
+ - **Fuego y golpes entre jugadores con los valores de un jugador.** Solo LEVEL2P (pantalla partida)
+   deja que los jugadores se disparen y se golpeen; fuera de los mapas de partida aquí se usa la vida,
+   las armas y el daño de LEVEL (salud 128, el culatazo quita 0x50000; en los mapas de partida, como en
+-  LEVEL2P, salud 32 y culatazo 0x80000), las piezas de golpe del modelo del arma que llevan y la
+-  regla de que los propios proyectiles no dañan a quien los dispara (sus explosiones, sí). El golpe
+-  cuerpo a cuerpo es el de `Player_OnDamage` de LEVEL2P: gasta las piezas que golpean de quien lo da
+-  y, si quita salud, la que dio vuelve a ser normal y suena el culatazo; los quejidos son los de LEVEL.
++  LEVEL2P, salud 32 y culatazo 0x80000), las piezas de golpe del modelo del arma que llevan (ver «Las
++  balas dan en las piezas del arma») y la regla de que los propios proyectiles no dañan a quien los
++  dispara (sus explosiones, sí). El golpe cuerpo a cuerpo es el de `Player_OnDamage` de LEVEL2P: gasta
++  las piezas que golpean de quien lo da y, si quita salud, la que dio vuelve a ser normal y suena el
++  culatazo; los quejidos son los de LEVEL.
++- **Las balas dan en las piezas del arma.** En LEVEL2P las balas chocan con las piezas del modelo del
++  cuerpo del jugador (`body.def->parts`, colocadas con `bodyMtx` y la pose del cuerpo en
++  `Obj_UpdateBounds`: obj_collide.c:826-835 y 1306-1315), y el daño se escala con esa pieza
++  (obj_collide.c:649-651). Aquí, como en LEVEL, chocan con las piezas del modelo del arma que lleva,
++  porque el port no simula la pose del cuerpo vivo. Cambia si la bala da, en qué pieza y cuánto quita:
++  en las corridas `mata2_12_3` (paso 329, el nativo da y el port no) y `mata2_12_5` (paso 584, 6 de
++  salud frente a 1,5) de T9.
+ - **Cada jugador ve su vista a pantalla entera, con la mira de LEVEL2P.** La simulación lleva la mira
+   de la media pantalla de LEVEL2P (centro 0x47, 60 líneas por el máximo del eje, la vista centrada en
+   la línea 0x3C) y la aplicación la pinta a la misma altura respecto al centro de la pantalla entera.
+@@ -623,11 +631,14 @@ nuevo y es un prototipo (fase 5); el multijugador completo es de la fase 9.
+   hasta que reaparecen, sin la animación de muerte. En los mapas de partida el cuerpo del muerto sigue
+   `PlayerBody_StartDeath` y `PlayerBody_UpdateDead` de LEVEL2P en la simulación: de pie, una de tres
+   caídas al azar; tras un golpe fuerte, derribado o lanzado según de dónde vino, contra la pared y al
+-  suelo, con el golpe de la caída (su muestra al azar de la simulación; el tono, de la aplicación).
+-  Puede volver antes con cualquier botón o la cruceta cuando acaba la animación del cuerpo. El cuerpo
+-  lanzado no sigue el mismo camino que en el original (llega a la pared o al suelo en otro paso, y con
+-  él cambia cuándo puede volver: 5 de 11 vueltas en las corridas de T9), y la aplicación aún lo pinta
+-  tumbado sin esa animación. Fuera de los mapas de partida, como antes.
++  suelo, con el golpe de la caída (su muestra al azar de la simulación; el tono, de la aplicación) y
++  el movimiento de la raíz de cada fotograma. Puede volver antes, cuando acaba la animación del cuerpo,
++  con los botones de `g_PadButtons & 0xF0FF`: todos menos SELECT, START, L3 y R3. El port los mira en
++  el comando del esquema 1 (antes de los mandos cambiados), así que no ve L1 y R1 a la vez, ni arriba
++  y abajo a la vez, que se anulan en él. El cuerpo lanzado sale girado con la vista y no con el cuerpo
++  («El cuerpo del jugador no gira hacia la mira»), y puede ir hacia otro sitio cuando las dos no
++  coinciden. La aplicación aún lo pinta tumbado sin esa animación. Fuera de los mapas de partida, como
++  antes.
+ - **Dos jugadores pueden subirse a la misma ametralladora fija.** `montar` no mira si ya hay alguien,
+   como el original, donde no puede pasar: en LEVEL hay un solo jugador y en LEVEL2P no hay armas
+   fijas. Se quedan los dos en el mismo sitio detrás del arma.
+@@ -642,7 +653,8 @@ nuevo y es un prototipo (fase 5); el multijugador completo es de la fase 9.
+   todos y el radar pone una cruz por cada otro jugador.
+ - **El talón de Aquiles no tiene talón.** Con ese potenciador cada golpe quita 1, salvo en las piezas
+   de la zona 0x200 con lo que no es una explosión, que quitan el doble. Las piezas del jugador son las
+-  del modelo de su arma (no las de su cuerpo, que en red no hay), y ninguna tiene esa zona: siempre 1.
++  del modelo de su arma (no las de su cuerpo: «Las balas dan en las piezas del arma»), y ninguna tiene
++  esa zona: siempre 1.
+ - **Los mandos cambiados salen del comando.** `CtlLoadSchemeAltered` da a cada control (andar, de lado,
+   el cabeceo y el giro) un stick y un par de botones, del revés o no; aquí igual, sobre el mando del
+   esquema 1 que da el comando (el de `sim::mando::pad`, el que recibe el nativo del oráculo). El
+diff --git a/tools/nativo/FORMATO.md b/tools/nativo/FORMATO.md
+index e77c0c6..b29798c 100644
+--- a/tools/nativo/FORMATO.md
++++ b/tools/nativo/FORMATO.md
+@@ -203,7 +203,8 @@ Lo que se añade para las funciones de animación (fase T4):
+ 
+ Con `--vectores-ctl` (fase T5), de cada `Obj` también su `ctl` (`*o.ctl.campo=`), con el tipo de la creadora de su
+ `onUpdate` como en la traza (`Enemy_Update` -> `EnemyCtl`): el disparo, los acoples, el polvo y la sangre de los
+-soldados. Con `--vectores-jugador`, en cada llamada, antes, también los campos del `Obj` del jugador
++soldados; de lo que suelta un jugador en LEVEL2P (`onTouch` `Powerup_OnTouchDrop`), también los campos propios de su
++`DropCtl` (`*o.ctl.drop.campo=`: la munición y la ranura de sus cuatro armas). Con `--vectores-jugador`, en cada llamada, antes, también los campos del `Obj` del jugador
+ (`*g_pPlayerObj.campo=`, sin sus piezas, su animación ni su `ctl`). Con `--vectores-pasos A-B`, solo las llamadas de
+ los pasos A a B: el número de llamada sigue contando desde 1 dentro del tramo.
+ - Las órdenes `AnimCmd_*` que no reciben el objeto llevan el del canal en curso (`g_AnimChan`, `g_AnimChanIdx`) como
+diff --git a/tools/nativo/src/llamadas.rs b/tools/nativo/src/llamadas.rs
+index 3b69546..8113e2b 100644
+--- a/tools/nativo/src/llamadas.rs
++++ b/tools/nativo/src/llamadas.rs
+@@ -357,6 +357,27 @@ pub fn gte_texto() -> String {
+     })
+ }
+ 
++/// Con `--vectores-ctl`, de lo que suelta un jugador al morir en LEVEL2P (el `onTouch` es `Powerup_OnTouchDrop`), además
++/// de su `PickupCtl` los campos propios de su `DropCtl` (`*o.ctl.drop.campo=`, sin el relleno ni `hPlayer`, que ya
++/// salen): la munición y la ranura de cada una de sus cuatro armas, que `Player_DropPowerup` pone desde +0x24 en lugar
++/// del efecto y `Powerup_OnTouchDrop` reparte (level2p/powerup.c:168 y :650).
++fn drop_ctl(cat: &Catalogo, obj: u32, ctl: u32, nombre: &str, fmt: &dyn Fn(u32) -> String, out: &mut String) {
++    let Some(&t) = cat.por_nombre.get("DropCtl") else {
++        return;
++    };
++    let toca = mem::r32(obj + cat.campo("Obj", "onTouch"));
++    if cat.funcion(toca).is_none_or(|f| f.nombre != "Powerup_OnTouchDrop") || !legible(ctl, cat.tipos[t].tam) {
++        return;
++    }
++    for (n, c, off) in hojas_con_offsets(cat, t) {
++        if n.starts_with("pad") || n == "hPlayer" {
++            continue;
++        }
++        let val = tablas::texto(c.0, ctl + off, c.1, c.2, fmt);
++        let _ = writeln!(out, "  *{nombre}.ctl.drop.{n}={val}");
++    }
++}
++
+ /// Las estructuras a las que apunta un argumento, campo a campo; de un puntero sin tipo de estructura, sus primeros
+ /// [`BYTES_SIN_TIPO`] bytes.
+ fn apuntada(cat: &Catalogo, objs: &Objetos, nombre: &str, tipo: &str, v: u32, out: &mut String) {
+@@ -414,6 +435,7 @@ fn apuntada(cat: &Catalogo, objs: &Objetos, nombre: &str, tipo: &str, v: u32, ou
+                         }
+                     }
+                 }
++                drop_ctl(cat, v, ctl, nombre, &fmt, out);
+             }
+         }
+     }
+diff --git a/tools/oraculo/tests/t9_jugador.rs b/tools/oraculo/tests/t9_jugador.rs
+index 320bc0f..7557cbc 100644
+--- a/tools/oraculo/tests/t9_jugador.rs
++++ b/tools/oraculo/tests/t9_jugador.rs
+@@ -447,8 +447,9 @@ struct Ejes {
+ /// - Las llamadas en que el original lee un stick (el eje del comando no es un botón, o está suelto con un stick en el
+ ///   eje de andar, que `PlayerAxisWith*` leen con la configuración del cabeceo): el port no tiene la curva del mando
+ ///   (`g_CtlStickCurve`, [`sim::jugador::EjeDigital::stick`]).
+-/// - Desde el paso de `acuerdo.txt`, si lo hay, o desde la primera llamada con el jugador muerto en el port (el
+-///   nativo lo tiene vivo, leyendo el mando): el port ya no va con el nativo, por otra cosa.
++/// - Desde el paso de `acuerdo.txt`, si lo hay, desde la primera llamada con el jugador muerto en el port (el
++///   nativo lo tiene vivo, leyendo el mando) o desde el primer paso en que el nativo mata a un jugador que el port no
++///   (`Player_StartDeath`; `azar_12_4`, paso 3153): el port ya no va con el nativo, por otra cosa.
+ ///
+ /// None sin disco.
+ fn ejes_jugando(funcion: &str, eje: impl Fn(&Llamada) -> usize) -> Option<Ejes> {
+@@ -467,12 +468,22 @@ fn ejes_jugando(funcion: &str, eje: impl Fn(&Llamada) -> usize) -> Option<Ejes>
+         let hasta = ls.iter().map(|l| l.paso).max().unwrap();
+         let fin = acuerdo(&g);
+         let gr = grabacion(&g);
++        // Las muertes del nativo (paso y jugador): si el port no lo mata en el mismo paso, ya no va con él.
++        let primero = primer_jugador(&g);
++        let muertes: std::collections::BTreeSet<(u32, usize)> = llamadas(&g, "Player_StartDeath")
++            .iter()
++            .map(|l| (l.paso, jugador_de(l, "obj", &primero)))
++            .collect();
+         'pasos: for (i, c) in gr.comandos.iter().enumerate() {
+             let paso = i as u32 + 1;
+             if paso > hasta {
+                 break;
+             }
+             m.paso(&esc, c);
++            if (0..2).any(|k| muertes.contains(&(paso, k)) && m.jugadores[k].muerte == 0) {
++                r.fuera += por_paso.range((paso, 0, 0)..).count();
++                break 'pasos;
++            }
+             let aqui: Vec<_> = por_paso.range((paso, 0, 0)..(paso + 1, 0, 0)).collect();
+             for (n, &(&(_, pad, a), l)) in aqui.iter().enumerate() {
+                 if paso >= fin || m.jugadores[pad].muerte > 0 {
+diff --git a/tools/oraculo/tests/t9_level2p.rs b/tools/oraculo/tests/t9_level2p.rs
+index 71635ab..aa0b1e0 100644
+--- a/tools/oraculo/tests/t9_level2p.rs
++++ b/tools/oraculo/tests/t9_level2p.rs
+@@ -986,3 +986,116 @@ fn player_pitch_center() {
+         assert!(n >= 60 && lejos >= 10, "{n} {lejos}");
+     }
+ }
++
++/// El cuerpo gira con la mira (`spin.y`, lo que hace el vaivén del ojo agachado, A5) en los modos de control de
++/// [`sim::jugador::gira_con_la_mira`]: en las trazas del nativo, el primer jugador con `spin.y` distinto de 0 solo está
++/// en esos modos, y en cada uno de ellos lo está alguna vez (en los demás, como el 9, `Player_Control` lo deja a 0).
++/// Así se ve el modo 1 (`APUNTAR_AUTOMATICA`), que las corridas `ojo_*` no comparan paso a paso (cortan antes). La
++/// traza solo apunta lo que cambia: cada campo vale lo último que apuntó.
++#[test]
++fn spin_y_por_modo() {
++    use std::io::BufRead;
++    let mut con_giro = [0usize; 16];
++    let mut pasos = [0usize; 16];
++    for g in grabaciones() {
++        let Some(t) = std::fs::read_dir(carpeta(&g)).ok().and_then(|d| {
++            d.filter_map(|e| e.ok())
++                .map(|e| e.path())
++                .find(|p| p.to_string_lossy().ends_with(".traza.txt"))
++        }) else {
++            continue;
++        };
++        let (mut modo, mut giro): (Option<usize>, Option<i64>) = (None, None);
++        let f = std::io::BufReader::new(std::fs::File::open(t).unwrap());
++        for l in f.lines() {
++            let l = l.unwrap();
++            if l.starts_with("@ ") {
++                if let (Some(m), Some(s)) = (modo, giro) {
++                    pasos[m] += 1;
++                    con_giro[m] += usize::from(s != 0);
++                }
++                continue;
++            }
++            if let Some(v) = l.strip_prefix("jugador.ctl.ctlMode=") {
++                modo = v.trim().parse().ok().filter(|&m: &usize| m < 16);
++            } else if let Some(v) = l.strip_prefix("jugador.obj.spin.y=") {
++                giro = v.trim().parse().ok();
++            }
++        }
++    }
++    eprintln!(
++        "spin_y_por_modo: pasos con spin.y distinto de 0 por modo {con_giro:?}, de {pasos:?}"
++    );
++    for m in 0..16u8 {
++        let (n, total) = (con_giro[usize::from(m)], pasos[usize::from(m)]);
++        if sim::jugador::gira_con_la_mira(m) {
++            assert!(
++                !con_datos() || n > 0,
++                "modo {m}: el nativo nunca gira con la mira ({total} pasos)"
++            );
++        } else {
++            assert_eq!(
++                n, 0,
++                "modo {m}: el nativo gira con la mira en {n} de {total} pasos"
++            );
++        }
++    }
++}
++
++/// Los recogibles de la escena tal como los crea el juego al cargar un mapa de partida (`game::partida::crear`: el
++/// camino de verdad, sin guiones `Pickup_CreateForEntity` o con ellos `Func_Spawn`), frente a los que crea el nativo
++/// en el paso 0 (`Entity_Spawn` → `SpawnEntityPickup`, level/spawn.c:111-123): la posición de su entidad 10 más arriba
++/// y, con `Obj_PlaceAtEntity` (spawn.c:20-29), sus ángulos. Cada recogible del nativo tiene que estar en el mundo del
++/// port, con su posición y sus tres ángulos.
++#[test]
++fn recogibles_de_la_escena() {
++    let (mut n, mut girados) = (0, 0);
++    for g in grabaciones() {
++        let ls = llamadas(&g, "SpawnEntityPickup");
++        if ls.is_empty() {
++            continue;
++        }
++        let Some((_, _, m)) = partida(&g) else {
++            eprintln!("prueba saltada: falta el disco");
++            return;
++        };
++        for l in &ls {
++            let donde = format!("{g} llamada {} paso {}", l.n, l.paso);
++            // El objeto nuevo: el que pasa a tener esta entidad (si no se crea, no hay nada que buscar).
++            let Some(o) = l.mem.iter().find_map(|x| {
++                let o = x.nombre.strip_suffix(".entity")?;
++                (x.despues == l.arg("entity").unwrap().valor).then(|| o.to_string())
++            }) else {
++                continue;
++            };
++            let campo = |c: &str| {
++                l.mem
++                    .iter()
++                    .find(|x| x.nombre == format!("{o}.{c}"))
++                    .and_then(|x| x.despues.numero())
++                    .unwrap_or(0)
++            };
++            let nativo: Vec<i64> = ["pos.x", "pos.y", "pos.z", "rot.x", "rot.y", "rot.z"]
++                .iter()
++                .map(|c| campo(c))
++                .collect();
++            let port = m.recogibles.iter().find_map(|r| {
++                let v: Vec<i64> = [r.pos.x.0, r.pos.y.0, r.pos.z.0]
++                    .into_iter()
++                    .chain(r.rot.iter().map(|a| a.0))
++                    .map(i64::from)
++                    .collect();
++                (v[0] == nativo[0] && v[2] == nativo[2]).then_some(v)
++            });
++            assert_eq!(
++                port.as_ref(),
++                Some(&nativo),
++                "{donde}: el recogible de {o}, posición y ángulos"
++            );
++            girados += usize::from(nativo[3..].iter().any(|&a| a != 0));
++            n += 1;
++        }
++    }
++    eprintln!("recogibles_de_la_escena: {n} recogibles ({girados} con algún ángulo)");
++    assert!(!con_datos() || (n > 0 && girados > 0), "{n} {girados}");
++}
+diff --git a/tools/oraculo/tests/t9_partida.rs b/tools/oraculo/tests/t9_partida.rs
+index 52e2428..28ef958 100644
+--- a/tools/oraculo/tests/t9_partida.rs
++++ b/tools/oraculo/tests/t9_partida.rs
+@@ -265,7 +265,9 @@ struct Traza {
+     pasos: BTreeMap<u32, [HashMap<String, i64>; 2]>,
+ }
+ 
+-const CAMPOS_TRAZA: [&str; 9] = [
++const CAMPOS_TRAZA: [&str; 11] = [
++    "ctl.yaw",
++    "ctl.flags",
+     "ctl.bodyAnim",
+     "ctl.bodyAnimFlags",
+     "pos.x",
+@@ -370,6 +372,7 @@ const OBJ2_PLAYER2: i64 = 0x2000;
+ const ST_DIED: i64 = 0x4000;
+ const PL_SCOPE: i64 = 0x40;
+ const PL_HURT_HARD: i64 = 0x400;
++const PL_FALL_SOUND: i64 = 0x4000_0000;
+ const PL_SMOOTH_ZOOM: i64 = 0x20_0000;
+ const PL_CAN_TAUNT: i64 = 0x800_0000;
+ const LVL_RESPAWN_P1: i64 = 0x200;
+@@ -400,7 +403,8 @@ fn empujon(dir: [i32; 3]) -> [i64; 3] {
+ /// ([`sim::proyectil::SACUDIDA`]) y, si lo causa el otro jugador, la pieza que le dio pasa a `PART_NORMAL`. La
+ /// dirección es la del port: con el otro jugador, la del eje de su vista (`rot_yxz` del cabeceo y la guiñada, como
+ /// `golpe_entre_jugadores`); con un proyectil, la de su velocidad (`unitario(unidades_vel(vel))`, como `golpe_en`).
+-/// `hurtAccum` y `PL_HURT`/`PL_HURT_HARD` son de la animación del cuerpo (`PlayerBody_*`), que el port no tiene.
++/// `hurtAccum`, `PL_HURT_HARD` y `hitFrom`, en [`player_on_damage_herida`]; `PL_HURT` solo elige la animación del cuerpo
++/// vivo (`PlayerBody_PickHurtAnim`), que el port no tiene.
+ #[test]
+ fn player_on_damage() {
+     let (mut n, mut perdidas, mut propios) = (0, 0, 0);
+@@ -536,6 +540,119 @@ fn player_on_damage() {
+     minimo("player_on_damage", "Player_OnDamage", n);
+ }
+ 
++/// La salud perdida que se acumula (`hurtAccum`) y el golpe fuerte (`PL_HURT_HARD`), que deciden cómo cae el cuerpo al
++/// morir. En cada `Player_OnDamage` (player.c:2029) que le quita salud, explosiones incluidas: se suma lo que pierde
++/// y, por encima de 0x5FFFF, el golpe es fuerte; `hitFrom` pasa a ser `src->prevPos` (player.c:2088 y 2115-2120), en
++/// el port [`sim::partida::DelJugador::sumar_herida`] desde lo de antes de la llamada. Y al acabar cada
++/// `Player_Update` vivo, el golpe fuerte se olvida y lo acumulado se queda en la mitad (player.c:1342-1345,
++/// [`sim::partida::DelJugador::acabar_paso_vivo`]): entre dos llamadas al mismo jugador sin que muera entre medias,
++/// lo de antes de la segunda es lo de después de la primera pasado por un final de paso por cada paso entre ellas
++/// (los golpes llegan tras el `Player_Update` del paso: los proyectiles y el otro jugador van detrás en la lista).
++#[test]
++fn player_on_damage_herida() {
++    let (mut n, mut golpes, mut fuertes, mut mitades) = (0, 0, 0, 0);
++    let mut distintas = Vec::new();
++    for g in grabaciones() {
++        let ls = llamadas(&g, "Player_OnDamage");
++        if ls.is_empty() {
++            continue;
++        }
++        let p0 = primer_jugador(&g);
++        let muertes = llamadas(&g, "Player_StartDeath");
++        let mut ultima: [Option<&Llamada>; 2] = [None; 2];
++        for l in &ls {
++            let k = jugador_de(l, "self", &p0);
++            let donde = format!("{g} llamada {} paso {}", l.n, l.paso);
++            // Lo que quedó de la anterior, pasos después.
++            if let Some(a) = ultima[k]
++                && !muertes
++                    .iter()
++                    .any(|d| jugador_de(d, "obj", &p0) == k && d.paso >= a.paso && d.paso <= l.paso)
++            {
++                let mut p = DelJugador {
++                    herida: despues(a, "self.ctl.hurtAccum") as i32,
++                    herida_fuerte: despues(a, "self.ctl.flags") & PL_HURT_HARD != 0,
++                    ..Default::default()
++                };
++                for _ in a.paso..l.paso {
++                    p.acabar_paso_vivo();
++                }
++                let nativo = (
++                    antes(l, "self.ctl.hurtAccum"),
++                    antes(l, "self.ctl.flags") & PL_HURT_HARD != 0,
++                );
++                if (i64::from(p.herida), p.herida_fuerte) != nativo {
++                    distintas.push(format!(
++                        "{donde}: tras la llamada del paso {}, hurtAccum y PL_HURT_HARD {nativo:?} en el nativo, \
++                         {:?} en el port",
++                        a.paso,
++                        (p.herida, p.herida_fuerte)
++                    ));
++                }
++                if p.herida != despues(a, "self.ctl.hurtAccum") as i32 && p.herida != 0 {
++                    mitades += 1;
++                }
++            }
++            ultima[k] = Some(l);
++            let (hb, ha) = (antes(l, "self.health"), despues(l, "self.health"));
++            n += 1;
++            if ha == hb {
++                // Sin daño no cambia nada.
++                assert_eq!(
++                    despues(l, "self.ctl.hurtAccum"),
++                    antes(l, "self.ctl.hurtAccum"),
++                    "{donde}: hurtAccum sin daño"
++                );
++                continue;
++            }
++            let mut p = DelJugador {
++                herida: antes(l, "self.ctl.hurtAccum") as i32,
++                herida_fuerte: antes(l, "self.ctl.flags") & PL_HURT_HARD != 0,
++                ..Default::default()
++            };
++            let desde = Vec3Fx::new(
++                Fx(antes(l, "src.prevPos.x") as i32),
++                Fx(antes(l, "src.prevPos.y") as i32),
++                Fx(antes(l, "src.prevPos.z") as i32),
++            );
++            p.sumar_herida((hb - ha) as i32, desde);
++            assert_eq!(
++                i64::from(p.herida),
++                despues(l, "self.ctl.hurtAccum"),
++                "{donde}: hurtAccum"
++            );
++            assert_eq!(
++                p.herida_fuerte,
++                despues(l, "self.ctl.flags") & PL_HURT_HARD != 0,
++                "{donde}: PL_HURT_HARD"
++            );
++            for (c, v) in ["x", "y", "z"].iter().zip([desde.x, desde.y, desde.z]) {
++                assert_eq!(
++                    i64::from(v.0),
++                    despues(l, &format!("self.ctl.hitFrom.{c}")),
++                    "{donde}: hitFrom.{c}"
++                );
++            }
++            fuertes += usize::from(p.herida_fuerte);
++            golpes += 1;
++        }
++    }
++    eprintln!(
++        "player_on_damage_herida: {golpes} golpes con daño ({fuertes} fuertes), {mitades} veces lo acumulado a medias \
++         entre dos golpes, {} distintas",
++        distintas.len()
++    );
++    for x in &distintas {
++        eprintln!("  {x}");
++    }
++    assert!(distintas.is_empty(), "{}", distintas[0]);
++    assert!(
++        fuertes > 0 && mitades > 0,
++        "sin golpes fuertes o sin restos a medias"
++    );
++    minimo("player_on_damage_herida", "Player_OnDamage", n);
++}
++
+ /// `Player_OnDamage` (player.c:2029) con una explosión (`TYPE_EXPLOSION`, player.c:2073-2083): en LEVEL2P el daño de la
+ /// pieza de la explosión se divide por 2 cada 128 de distancia en planta (`src->parts[part].damage >> (Obj_DistXZ >>
+ /// 7)`) y luego va por `Obj_DefaultOnDamage` (la escala de la pieza golpeada, `inl_ScaleDamage`; con Aquiles, 1). El
+@@ -954,6 +1071,7 @@ fn palabra(l: &Llamada, dir: u32) -> Option<i64> {
+ #[test]
+ fn player_start_death() {
+     let (mut n, mut muertes, mut de_pie, mut tono) = (0, 0, 0, 0);
++    let mut alturas = Vec::new();
+     for g in grabaciones() {
+         let ls = llamadas(&g, "Player_StartDeath");
+         if ls.is_empty() {
+@@ -986,6 +1104,26 @@ fn player_start_death() {
+                 // velocidad del lanzado.
+                 let mut jj = j.clone();
+                 let e = m.entidades.get(h).unwrap();
++                if fuerte {
++                    let alto = jj.golpe_relativo(e)[1];
++                    alturas.push(alto);
++                    // El borde de `PlayerBody_StartDeath` (player.c:558, `out.vy > 0`): en los datos solo hay un golpe
++                    // fuerte por debajo del pecho (218), así que en cada muerte de verdad se sube o se baja el punto
++                    // del golpe hasta 1 (derribado) y 0 (lanzado). Girar sobre Y no cambia `out[1]`.
++                    use sim::partida::banim;
++                    for (t, derribado) in [(1, true), (0, false)] {
++                        let mut jb = jj.clone();
++                        jb.partida.golpe_desde.y.0 -= (t - alto) << 16;
++                        assert_eq!(jb.golpe_relativo(e)[1], t, "{donde}");
++                        jb.empezar_cuerpo(&p.0, e, k, &mut m.rand.clone());
++                        let a = jb.partida.cuerpo.expect("sin cuerpo").anim;
++                        assert_eq!(
++                            matches!(a, banim::DERRIBADO_ATRAS | banim::DERRIBADO_DELANTE),
++                            derribado,
++                            "{donde}: con el golpe a {t} del pecho, la animación {a:#X}"
++                        );
++                    }
++                }
+                 jj.empezar_cuerpo(&p.0, e, k, &mut m.rand.clone());
+                 let c = jj.partida.cuerpo.expect("sin cuerpo");
+                 assert_eq!(
+@@ -1048,6 +1186,8 @@ fn player_start_death() {
+         "player_start_death: {muertes} muertes, {de_pie} de pie (una de tres al azar), {tono} con el rand() del \
+          tono del grito"
+     );
++    alturas.sort_unstable();
++    eprintln!("player_start_death: altura del golpe fuerte (out[1]) {alturas:?}");
+     minimo("player_start_death", "Player_StartDeath", n);
+ }
+ 
+@@ -1171,7 +1311,7 @@ fn powerups_pause() {
+ #[test]
+ fn player_update_dead() {
+     let (mut n, mut vueltas) = (0, 0);
+-    let (mut distintas, mut vuelo) = (Vec::new(), Vec::new());
++    let mut distintas = Vec::new();
+     for g in grabaciones() {
+         let ls = llamadas(&g, "Player_UpdateDead");
+         if ls.is_empty() {
+@@ -1193,7 +1333,6 @@ fn player_update_dead() {
+             m.jugadores[k].muerte = 1;
+             let traza = Traza::de(&g);
+             let mut primera_dif: Option<String> = None;
+-            let mut primer_cuerpo: Option<(i64, i64)> = None;
+             // Las llamadas de este muerto hasta su vida nueva (o la muerte siguiente).
+             let siguiente = muertes
+                 .iter()
+@@ -1214,6 +1353,12 @@ fn player_update_dead() {
+                     .unwrap_or_default()
+             };
+             let mut vuelve_port = None;
++            // El empujón del potenciador de fuerza (`g_PushDir`), el de la última `SetPushDir` de antes del
++            // paso.
++            let empujes: Vec<(u32, i64)> = llamadas(&g, "SetPushDir")
++                .iter()
++                .map(|l| (l.paso, l.arg("dir").unwrap().valor.numero().unwrap()))
++                .collect();
+             // Hasta la muerte siguiente o el final de la grabación, para ver cuándo vuelve el port.
+             let hasta = (d.paso + sim::jugador::ESPERA_REAPARECER as u32 + 100)
+                 .min(siguiente - 1)
+@@ -1223,19 +1368,47 @@ fn player_update_dead() {
+                 let c = comando(paso);
+                 let pulsadas = c.acciones & !comando(paso - 1).acciones;
+                 m.paso = paso;
++                m.partida.empuje = empujes
++                    .iter()
++                    .filter(|x| x.0 < paso)
++                    .last()
++                    .map_or(0, |x| x.1 as u8);
++                // Sus potenciadores, los del nativo en el paso (el cuerpo aún puede coger uno en el paso en
++                // que muere), y lo de la partida antes del paso del jugador (el empujón), como en
++                // `Mundo::paso`.
++                if let Some(l) = suyas.iter().find(|l| l.paso == paso) {
++                    m.jugadores[k].partida.potenciadores = potenciadores(l, "obj", false);
++                }
++                let cm = m.partida_mandos(k, c);
+                 {
+                     let j = &mut m.jugadores[k];
+                     let e = m.entidades.get_mut(h).unwrap();
+-                    j.previo = c;
+-                    j.paso(esc, e, &c, pulsadas, &mut m.rand);
++                    j.previo = cm;
++                    j.paso(esc, e, &cm, pulsadas, &mut m.rand);
+                     if j.reaparece_antes(&c) {
+                         j.reaparecer(e);
+                     }
+                 }
+-                // En el paso en que muere, tras los jugadores, la partida (`Player_StartDeath`).
++                // En el paso en que muere, tras los jugadores, `Player_StartDeath`: cómo cae el cuerpo
++                // (`PlayerBody_StartDeath`) y su primer `Obj_Move`. El original los gira distinto: la caída,
++                // con el cuerpo (`obj->rot.y`), y el movimiento del jugador, con la vista (`ctl->yaw`,
++                // objects.c:1607-1611). El port solo tiene la vista («El cuerpo del jugador no gira hacia la
++                // mira», en docs/divergencias.md), así que cada parte recibe aquí el giro del nativo. El
++                // movimiento suma lo que el objeto ya llevaba en ese paso (`obj->move`: el empujón de la
++                // explosión que lo mata, de antes de `Player_Update`).
+                 if paso == d.paso {
+-                    let pos = m.entidades.get(h).unwrap().pos;
+-                    m.empezar_muerte(esc, k, pos);
++                    let j = &mut m.jugadores[k];
++                    let e = m.entidades.get_mut(h).unwrap();
++                    j.empezar_cuerpo(esc, e, k, &mut m.rand);
++                    if let Some(y) = traza.as_ref().and_then(|t| t.campo(paso, k, "ctl.yaw")) {
++                        e.rot[1] = Angulo(y as i32);
++                    }
++                    j.mov = Vec3Fx::new(
++                        Fx(antes(d, "obj.move.x") as i32),
++                        Fx(antes(d, "obj.move.y") as i32),
++                        Fx(antes(d, "obj.move.z") as i32),
++                    );
++                    j.mover_cuerpo(esc, e);
+                 }
+                 if m.jugadores[k].muerte == 0 {
+                     vuelve_port = Some(paso);
+@@ -1252,11 +1425,38 @@ fn player_update_dead() {
+                         cu.banderas & sim::partida::cuerpo_bit::ACABADA != 0,
+                     );
+                     if anim.zip(acabada).is_some_and(|n| n != port) {
+-                        primer_cuerpo = anim.map(|a| (a, port.0));
+                         primera_dif = Some(format!(
+                             "paso {paso}: cuerpo nativo {anim:?} (acabada {acabada:?}), port {port:?}"
+                         ));
+                     }
++                    // Si ya sonó la caída (`PL_FALL_SOUND`).
++                    let sono = t
++                        .campo(paso, k, "ctl.flags")
++                        .map(|f| f & PL_FALL_SOUND != 0);
++                    if primera_dif.is_none() && sono.is_some_and(|s| s != cu.sono) {
++                        primera_dif = Some(format!(
++                            "paso {paso}: la caída {} sonado en el nativo y no en el port",
++                            if cu.sono { "no ha" } else { "ha" }
++                        ));
++                    }
++                    // Y dónde está: el camino del cuerpo (su velocidad, la raíz de sus fotogramas, el suelo y
++                    // las paredes), a menos de una unidad. En recoger_12_2 (muerto en el 1417) el cuerpo
++                    // lanzado choca con una pared en el paso en que muere y el port acaba 0,75 más allá en z:
++                    // es el deslizamiento por la pared de `Obj_Move` (objects.c, de T2), y desde ahí el
++                    // camino sigue igual con esa diferencia.
++                    let e = m.entidades.get(h).unwrap();
++                    let nat = ["pos.x", "pos.y", "pos.z"].map(|c| t.campo(paso, k, c));
++                    let port = [e.pos.x.0, e.pos.y.0, e.pos.z.0].map(i64::from);
++                    if primera_dif.is_none()
++                        && nat
++                            .iter()
++                            .zip(port)
++                            .any(|(n, p)| n.is_some_and(|n| (n - p).abs() >= 0x1_0000))
++                    {
++                        primera_dif = Some(format!(
++                            "paso {paso}: el cuerpo en {nat:?} en el nativo, {port:?} en el port"
++                        ));
++                    }
+                 }
+             }
+             let bit = LVL_RESPAWN_P1 << k;
+@@ -1276,16 +1476,7 @@ fn player_update_dead() {
+             if vuelve_nativo.is_some() {
+                 vueltas += 1;
+             }
+-            let lanzado = |a: i64| (0x25..=0x2A).contains(&a);
+-            if vuelve_port != vuelve_nativo
+-                && primer_cuerpo.is_some_and(|(nat, port)| lanzado(nat) || lanzado(port))
+-            {
+-                vuelo.push(format!(
+-                    "{g} jugador {k}, muerto en el paso {}: nativo {vuelve_nativo:?}, port {vuelve_port:?} ({})",
+-                    d.paso,
+-                    primera_dif.as_deref().unwrap_or("")
+-                ));
+-            } else if vuelve_port != vuelve_nativo {
++            if vuelve_port != vuelve_nativo || primera_dif.is_some() {
+                 distintas.push(format!(
+                     "{g} jugador {k}, muerto en el paso {}: el nativo pide la vida nueva en el paso {vuelve_nativo:?}, \
+                      el port vuelve en el {vuelve_port:?} ({})",
+@@ -1296,11 +1487,10 @@ fn player_update_dead() {
+         }
+     }
+     eprintln!(
+-        "player_update_dead: {n} llamadas, {vueltas} vueltas, {} distintas por el vuelo del cuerpo lanzado, {} distintas",
+-        vuelo.len(),
++        "player_update_dead: {n} llamadas, {vueltas} vueltas, {} distintas",
+         distintas.len()
+     );
+-    for x in vuelo.iter().chain(&distintas) {
++    for x in &distintas {
+         eprintln!("  {x}");
+     }
+     assert!(distintas.is_empty(), "{}", distintas[0]);
+diff --git a/tools/oraculo/tests/t9_recogibles.rs b/tools/oraculo/tests/t9_recogibles.rs
+index 76cfe3e..e0a2818 100644
+--- a/tools/oraculo/tests/t9_recogibles.rs
++++ b/tools/oraculo/tests/t9_recogibles.rs
+@@ -1435,6 +1435,17 @@ const CAMPOS_CTL: [&str; 7] = [
+     "damageDownShift",
+     "slowShift",
+ ];
++/// Los campos de las armas del `PlayerCtl` que cambian lo que se suelta y el cambio de munición
++/// (`Powerup_OnTouchDrop`, `Powerup_OnTouchSwapAmmo`): la ranura en la mano, la reserva, su máximo, el cargador, las
++/// banderas (`PL_HOLSTERING`) y el cambio de arma en marcha (`Player_HolsterWeapon`).
++const CAMPOS_MUNICION: [&str; 6] = [
++    "slot=",
++    "ammo[",
++    "ammoMax[",
++    "clip[",
++    "flags=",
++    "switching=",
++];
+ 
+ /// Los dos jugadores en la traza y en la memoria: el 0 es `jugador` (`g_pPlayerObj`) y el 1 su objeto `obj[H]`.
+ struct Jugadores {
+@@ -1480,6 +1491,7 @@ impl Jugadores {
+                 let c = self.ctl(k);
+                 CAMPOS_CTL
+                     .iter()
++                    .chain(CAMPOS_MUNICION.iter())
+                     .map(move |x| format!("{c}{x}"))
+                     .chain([self.flags(k)])
+             })
+@@ -1647,6 +1659,74 @@ fn comparar_jugadores(m: &sim::Mundo, js: &Jugadores, c: &HashMap<String, i64>,
+     }
+ }
+ 
++/// `PL_HOLSTERING` (`PlayerCtl.flags`): guardando el arma (`Player_HolsterWeapon`).
++const GUARDANDO: i64 = 0x800;
++
++/// Pone en las armas de los dos jugadores del port las del estado `c` del nativo que trae: la ranura en la mano
++/// (`slot`), la reserva y su máximo (`ammo`, `ammoMax`), el cargador (`clip`) y si está cambiando de arma
++/// (`switching`).
++fn poner_municion(m: &mut sim::Mundo, js: &Jugadores, c: &HashMap<String, i64>) {
++    for (k, j) in m.jugadores.iter_mut().enumerate().take(2) {
++        let pfx = js.ctl(k);
++        let a = &mut j.armas;
++        if let Some(&s) = c.get(&format!("{pfx}slot")) {
++            a.ranura = s as u8;
++        }
++        for (campo, v) in [
++            ("ammo", &mut a.municion),
++            ("ammoMax", &mut a.municion_max),
++            ("clip", &mut a.cargador),
++        ] {
++            for (r, x) in v.iter_mut().enumerate() {
++                if let Some(&n) = c.get(&format!("{pfx}{campo}[{r}]")) {
++                    *x = n as i16;
++                }
++            }
++        }
++        if let Some(&s) = c.get(&format!("{pfx}switching")) {
++            a.cambiando = s != 0;
++        }
++    }
++}
++
++/// Las armas de los dos jugadores del port frente al estado `c` del nativo después: la reserva y el cargador de cada
++/// ranura, la ranura en la mano y, si alguno guarda el arma (`Player_HolsterWeapon`: `PL_HOLSTERING` y `switching`),
++/// que el port también la guarda. Devuelve cuántas ranuras compara.
++fn comparar_municion(
++    m: &sim::Mundo,
++    js: &Jugadores,
++    c: &HashMap<String, i64>,
++    donde: &str,
++) -> usize {
++    let mut n = 0;
++    for (k, j) in m.jugadores.iter().enumerate().take(2) {
++        let pfx = js.ctl(k);
++        let a = &j.armas;
++        for (campo, v) in [("ammo", &a.municion), ("clip", &a.cargador)] {
++            for (r, &x) in v.iter().enumerate() {
++                if let Some(&y) = c.get(&format!("{pfx}{campo}[{r}]")) {
++                    assert_eq!(i64::from(x), y, "{donde}: {campo}[{r}] del jugador {k}");
++                    n += 1;
++                }
++            }
++        }
++        if let Some(&s) = c.get(&format!("{pfx}slot")) {
++            assert_eq!(i64::from(a.ranura), s, "{donde}: slot del jugador {k}");
++        }
++        if let (Some(&f), Some(&s)) = (
++            c.get(&format!("{pfx}flags")),
++            c.get(&format!("{pfx}switching")),
++        ) {
++            assert_eq!(
++                a.cambiando,
++                f & GUARDANDO != 0 && s != 0,
++                "{donde}: guarda el arma el jugador {k}"
++            );
++        }
++    }
++    n
++}
++
+ /// La semilla de `rand` del nativo: la palabra tras `g_CrtSavedRa` (la `seed` de la libc de PSY-Q), si la llamada la
+ /// cambia. Se ha comprobado que la de después es la de antes tras las llamadas a `rand` (7 en el `Powerup_Grant` del
+ /// azar de `recoger_12_2`).
+@@ -1804,15 +1884,20 @@ fn powerup_expire() {
+     }
+ }
+ 
+-/// Los `Powerup_OnTouch*` de los potenciadores (powerup.c:190-470): con el que lo toca muerto (`Powerup_CanTake`), no
+-/// lo coge (vuelve 0) y no cambia nada; vivo, `Powerup_Grant` (o, lo que se suelta y el cambio de munición, con el
+-/// dueño muerto y el truco de soltar, el rechazo) y, si se lo queda, `Powerup_Announce` y `Powerup_Taken`. El port:
+-/// [`sim::recogible::puede_coger`] con el muerto y, vivo, [`sim::Mundo::tocar_partida`] con un recogible de la clase
+-/// del de la llamada y su dueño (`hPlayer`), los dos jugadores del nativo (el que lo toca, de la llamada; el otro,
+-/// de la traza), la semilla de `rand` y el truco de la grabación; se comparan si lo coge, los potenciadores y los
+-/// parámetros de los dos después, `g_PushDir` y la semilla. Devuelve las llamadas, las del muerto y las que lo cogen.
++/// Los `Powerup_OnTouch*` de los potenciadores y de lo que se suelta (powerup.c:168-490): con el que lo toca muerto
++/// (`Powerup_CanTake`), no lo coge (vuelve 0) y no cambia nada; vivo, `Powerup_Grant` (lo que se suelta: la munición
++/// de sus cuatro armas con `Player_AddAmmo` al que lo toca; el cambio de munición: el cargador y la reserva mayores de
++/// cada ranura para el que lo coge y los menores para el otro, y guarda el arma quien se queda sin la de la mano; en
++/// los dos, con el dueño muerto y el truco de soltar, el rechazo) y, si se lo queda, `Powerup_Announce` y
++/// `Powerup_Taken`. El port: [`sim::recogible::puede_coger`] con el muerto y, vivo, [`sim::Mundo::tocar_partida`] con
++/// un recogible de la clase del de la llamada, su dueño (`hPlayer`) y, lo que se suelta, la munición de su `DropCtl`
++/// (`*obj.ctl.drop.*`), los dos jugadores del nativo (el que lo toca, de la llamada; el otro, de la traza) con sus
++/// potenciadores y sus armas, la semilla de `rand` y el truco de la grabación; se comparan si lo coge, los
++/// potenciadores y los parámetros de los dos después, la reserva, el cargador, la ranura y el guardar el arma de los
++/// dos, a quién se anuncia (el `obj` de su `Powerup_Announce`), `g_PushDir` y la semilla. Devuelve las llamadas, las
++/// del muerto y las que lo cogen.
+ fn on_touch_potenciador(funcion: &str, otro: &str, efecto: Efecto) -> (usize, usize, usize) {
+-    let (mut n, mut muertos, mut cogidos) = (0, 0, 0);
++    let (mut n, mut muertos, mut cogidos, mut anunciados) = (0, 0, 0, 0);
+     for g in grabaciones() {
+         let ls = llamadas(&g, funcion);
+         if ls.is_empty() {
+@@ -1823,6 +1908,7 @@ fn on_touch_potenciador(funcion: &str, otro: &str, efecto: Efecto) -> (usize, us
+             return (0, 0, 0);
+         };
+         let js = Jugadores::de(&g);
++        let anuncios = llamadas(&g, "Powerup_Announce");
+         let vivos: Vec<u32> = ls
+             .iter()
+             .filter(|l| antes(l, &format!("{otro}.flags")) & NO_COGE == 0)
+@@ -1862,15 +1948,55 @@ fn on_touch_potenciador(funcion: &str, otro: &str, efecto: Efecto) -> (usize, us
+             let antes_ = con_mem(con_arg(traza[&l.paso].clone(), l, otro, &js, k), l, false);
+             let mut mm = m.clone();
+             poner_jugadores(&mut mm, &js, &antes_);
++            poner_municion(&mut mm, &js, &antes_);
+             poner_globales(&mut mm, l);
+             let mut r = recogible(l, "obj", clase);
+             r.reaparece = opcion(antes(l, "obj.ctl.respawn"));
+             r.dueno = Some(js.de_handle(antes(l, "obj.ctl.hPlayer")) as u8);
++            // Lo que se suelta lleva, en su `DropCtl` (el nativo lo saca aparte: `*obj.ctl.drop.*`), la ranura y la
++            // munición de las cuatro armas del que murió, que `Powerup_OnTouchDrop` da con `Player_AddAmmo`.
++            if efecto == Efecto::Suelta {
++                r.suelta = (0..4)
++                    .map(|i| {
++                        (
++                            antes(l, &format!("obj.ctl.drop.slots[{i}]")) as u8,
++                            antes(l, &format!("obj.ctl.drop.ammo[{i}]")) as i16,
++                        )
++                    })
++                    .collect();
++            }
+             mm.recogibles = vec![r];
+             let sigue = mm.tocar_partida(&esc, k, 0);
+             let cogido = !sigue || mm.recogibles.first().is_some_and(|r| r.oculto > 0);
+             assert_eq!(i64::from(cogido), vuelve, "{donde}: lo coge");
+-            comparar_jugadores(&mm, &js, &con_mem(antes_, l, true), &donde);
++            let despues_ = con_mem(antes_, l, true);
++            comparar_jugadores(&mm, &js, &despues_, &donde);
++            let ranuras = comparar_municion(&mm, &js, &despues_, &donde);
++            assert!(
++                ranuras >= 8,
++                "{donde}: las armas de los dos ({ranuras} ranuras)"
++            );
++            // A quién se anuncia (el que lo toca o, con el truco de soltar, en lo que se suelta y el cambio de munición,
++            // el dueño; en los demás, al que `Powerup_Grant` da el potenciador): el `obj` de la llamada a
++            // `Powerup_Announce` que hace esta en el mismo paso.
++            if cogido
++                && let Some(a) = anuncios
++                    .iter()
++                    .find(|a| a.paso == l.paso && a.desde.as_deref() == Some(funcion))
++            {
++                let port = mm.jugadores.iter().take(2).position(|j| {
++                    j.partida
++                        .anuncio
++                        .as_ref()
++                        .is_some_and(|x| x.clase == Some(clase))
++                });
++                assert_eq!(
++                    port,
++                    Some(js.de_arg(a, "obj")),
++                    "{donde}: a quién se anuncia"
++                );
++                anunciados += 1;
++            }
+             // Divergencia que se descuenta (docs/divergencias.md, «Dos generadores aleatorios»): al cogerlo, la voz
+             // del anuncio (`Powerup_Announce` → `Sound_Play`) gasta un `rand` del nativo para el tono
+             // (sound.c:268-269), y el port no gasta el de la partida en el tono.
+@@ -1891,7 +2017,15 @@ fn on_touch_potenciador(funcion: &str, otro: &str, efecto: Efecto) -> (usize, us
+             n += 1;
+         }
+     }
+-    eprintln!("{funcion}: {n} llamadas ({muertos} con el que lo toca muerto, {cogidos} lo cogen)");
++    eprintln!(
++        "{funcion}: {n} llamadas ({muertos} con el que lo toca muerto, {cogidos} lo cogen, {anunciados} con su anuncio)"
++    );
++    // Los vectores de `Powerup_Announce` llegan hasta 300 llamadas por corrida (`--vectores-max`): en las largas, las
++    // cogidas del final pueden quedarse sin la suya.
++    assert!(
++        cogidos == 0 || anunciados >= 1,
++        "{funcion}: ninguna cogida con su Powerup_Announce"
++    );
+     (n, muertos, cogidos)
+ }
+ 
+@@ -1921,7 +2055,7 @@ on_touch!(
+     "Powerup_OnTouchDrop",
+     "other",
+     Efecto::Suelta,
+-    None
++    Some("suelta_12_2")
+ );
+ on_touch!(
+     powerup_on_touch_fire_rate,
+@@ -1942,7 +2076,7 @@ on_touch!(
+     "Powerup_OnTouchRicochet",
+     "other",
+     Efecto::Potenciador(Poder::Rebote, 0),
+-    None
++    Some("rebote_12_2")
+ );
+ on_touch!(
+     powerup_on_touch_damage_up,
+@@ -1970,21 +2104,21 @@ on_touch!(
+     "Powerup_OnTouchSwapAmmo",
+     "player",
+     Efecto::Potenciador(Poder::CambioMunicion, 0),
+-    None
++    Some("cambio_12_2")
+ );
+ on_touch!(
+     powerup_on_touch_freeze,
+     "Powerup_OnTouchFreeze",
+     "other",
+     Efecto::Potenciador(Poder::Parado, 0),
+-    None
++    Some("parado_12_2")
+ );
+ on_touch!(
+     powerup_on_touch_slow,
+     "Powerup_OnTouchSlow",
+     "other",
+     Efecto::Potenciador(Poder::Lento, 0),
+-    None
++    Some("lento_12_2")
+ );
+ on_touch!(
+     powerup_on_touch_reverse,

@@ -1,0 +1,66 @@
+$ cargo test --release -p oraculo --test t9_partida --no-fail-fast
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R3_mut\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R3_mut\crates\game)
+   Compiling render v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R3_mut\crates\render)
+   Compiling net v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R3_mut\crates\net)
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R3_mut\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R3_mut\crates\app)
+    Finished `release` profile [optimized] target(s) in 20.79s
+     Running tests\t9_partida.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_mut\release\build\oraculo/381ffbc8ebe7564c\out\t9_partida-381ffbc8ebe7564c.exe)
+
+running 26 tests
+test compartment_load_now ... ok
+test decals_reset ... ok
+test inl_setup_player ... ok
+test inl_reset_player ... ok
+test match_show_results ... ok
+test obj_def_init_from_tsp ... ok
+test load_extra_obj_defs ... ok
+test player_drop_powerup ... ok
+test player_add_kills ... ok
+test player_start_death ... FAILED
+test player_reset ... ok
+test powerups_pause ... ok
+test player_pick_spawn_point ... ok
+test reset_level_stats ... ok
+test sound_queue_update ... ok
+test player_respawn ... ok
+test player_new_life ... ok
+test player_on_damage_explosion ... ok
+test obj_hurt ... ok
+test player_aim_camera ... ok
+test player_update_dead ... FAILED
+test player_on_damage ... ok
+test projectile_create ... ok
+test inl_ladder_check ... ok
+test player_on_damage_herida ... ok
+test player_fire ... ok
+
+failures:
+
+---- player_start_death stdout ----
+
+thread 'player_start_death' (15120) panicked at tools\oraculo\tests\t9_partida.rs:1129:17:
+assertion `left == right` failed: muere1_12_2 llamada 1 paso 1597: la animación del cuerpo
+  left: (33, 71)
+ right: (32, 84)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- player_update_dead stdout ----
+player_update_dead: 1164 llamadas, 17 vueltas, 1 distintas
+  muere1_12_2 jugador 0, muerto en el paso 1597: el nativo pide la vida nueva en el paso Some(1682), el port vuelve en el Some(1669) (paso 1597: cuerpo nativo Some(32) (acabada Some(false)), port (33, false))
+
+thread 'player_update_dead' (19052) panicked at tools\oraculo\tests\t9_partida.rs:1495:5:
+muere1_12_2 jugador 0, muerto en el paso 1597: el nativo pide la vida nueva en el paso Some(1682), el port vuelve en el Some(1669) (paso 1597: cuerpo nativo Some(32) (acabada Some(false)), port (33, false))
+
+
+failures:
+    player_start_death
+    player_update_dead
+
+test result: FAILED. 24 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 54.26s
+
+error: test failed, to rerun pass `-p oraculo --test t9_partida`
+error: 1 target failed:
+    `-p oraculo --test t9_partida`
+

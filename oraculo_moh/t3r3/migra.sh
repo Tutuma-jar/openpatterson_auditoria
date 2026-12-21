@@ -1,9 +1,9 @@
 #!/bin/bash
-W=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/worktrees/T3R3
-L=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t3r3/migra
-export ORACULO_TARGET=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_nativo
-D="C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue"
-O=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision/release/oraculo.exe
+W=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/worktrees/T3R3
+L=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t3r3/migra
+export ORACULO_TARGET=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/target_revision_nativo
+D="C:/Proyectos/OpenPatterson/MOH/Medal of Honor (USA).cue"
+O=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/target_revision/release/oraculo.exe
 cd $W
 : > $L/fin.txt
 for g in level2p_12_1 apuntar_level2p_12_1; do

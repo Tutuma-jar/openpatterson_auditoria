@@ -1,0 +1,9 @@
+m1_rotos salida=1 44 grabaciones frente al nativo: 4 iguales, 9 cambian respecto a su .estado
+m2_nota salida=1 44 grabaciones frente al nativo: 9 iguales, 4 cambian respecto a su .estado
+m3_plata salida=0 44 grabaciones frente al nativo: 12 iguales, 0 cambian respecto a su .estado
+m4_voz salida=1 44 grabaciones frente al nativo: 11 iguales, 1 cambian respecto a su .estado
+m5_fundido salida=1 44 grabaciones frente al nativo: 0 iguales, 15 cambian respecto a su .estado
+m6_salud salida=1 44 grabaciones frente al nativo: 8 iguales, 5 cambian respecto a su .estado
+m7_abierto salida=0 44 grabaciones frente al nativo: 12 iguales, 0 cambian respecto a su .estado
+fin
+m8_mision_abierta salida=0 44 grabaciones frente al nativo: 12 iguales, 0 cambian respecto a su .estado

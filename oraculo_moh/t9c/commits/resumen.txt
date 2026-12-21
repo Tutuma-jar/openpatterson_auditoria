@@ -1,0 +1,1 @@
+4f79cff oraculo: Compara también los recogibles de la escena sin guiones | fmt 0 clippy 0 wasm 0 test 0 t9_jugador 0 t9_level2p 0 t9_partida 0 t9_recogibles 0

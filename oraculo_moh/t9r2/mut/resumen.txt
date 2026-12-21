@@ -1,0 +1,38 @@
+e1a PASA: A5: girando sin el modo 1 (APUNTAR_AUTOMATICA) [t9_level2p rc 0 ]
+e1b FALLA: A5: girando sin el modo 0 (APUNTAR_TIRO) [t9_level2p rc 101 partida_dos_jugadores]
+rad FALLA: Radar: quedan con vida_max+1 [t9_level2p rc 101 radar_draw]
+gcm FALLA: GetCtlMode: el Garand apuntando, a APUNTAR_AUTOMATICA [t9_level2p rc 101 player_get_ctl_mode]
+l3y PASA: L3: con la mira móvil se lee la guiñada [t9_jugador rc 0 ; t9_level2p rc 0 ]
+l3p NO APLICADA (0 veces): L3: en los modos fijos se lee el cabeceo
+kdn NO APLICADA (0 veces): Trucos: el de daño sigue en la partida
+rga NO APLICADA (2 veces): Recogibles de entidad (game): sin ángulos
+rgb PASA: Recogibles de entidad (guion): sin ángulos [t9_recogibles rc 0 ; t9_level2p rc 0 ]
+rps NO APLICADA (0 veces): Recogibles de entidad: se quedan a 6 del suelo (sin Obj_PlaceAtEntity)
+azl FALLA: Azar: los botones del cabeceo según su stick [t9_recogibles rc 101 ctl_digital_set_buttons; sim rc 101 partida::tests::los_mandos_al_azar_del_nativo]
+az1 PASA: Azar: de lado con el stick 1, la cruceta [t9_recogibles rc 0 ; sim rc 0 ]
+azo NO APLICADA (0 veces): Azar: inv antes que flip
+xsh FALLA: Explosión: mitad cada 64 [t9_partida rc 101 player_on_damage_explosion]
+xbj PASA: Explosión: baja 0x100000 [t9_partida rc 0 ]
+gr2 FALLA: Granada 2P: 0x8000 [t9_partida rc 101 projectile_create]
+co2 FALLA: Cohete 2P: 0x80000 [t9_partida rc 101 projectile_create]
+hfu PASA: Golpe fuerte: umbral 0x6FFFF [t9_partida rc 0 ]
+dfr FALLA: StartDeath: delante al revés [t9_partida rc 101 player_start_death]
+dde PASA: StartDeath: derribado solo a más de 150 [t9_partida rc 0 ]
+dim FALLA: StartDeath: impulso 800 [t9_partida rc 101 player_start_death]
+dwa PASA: UpdateDead: sin la pared [t9_partida rc 0 ]
+dso PASA: UpdateDead: suena MUERE_1 en 0x30 [t9_partida rc 0 ]
+hha PASA: Fin de Player_Update: herida a 0 en vez de la mitad [t9_partida rc 0 ]
+msk NO APLICADA (0 veces): Vuelta antes: la máscara 0xF0FF del C (L2 y R2 sí, L3 no)
+fin
+l3p FALLA: L3: en los modos fijos se lee el cabeceo [t9_jugador rc 101 player_axis_with_flag; t9_level2p rc 0 ]
+kdn FALLA: Trucos: el de daño sigue en la partida [t9_jugador rc 0 ; sim rc 101 mundo::tests::en_la_partida_no_hay_trucos]
+rga PASA: Recogibles de entidad (game): sin ángulos [t9_recogibles rc 0 ; t9_level2p rc 0 ]
+rps FALLA: Recogibles de entidad: se quedan a 6 del suelo (sin Obj_PlaceAtEntity) [t9_recogibles rc 101 powerup_update_falling_partida,spawn_entity_pickup; t9_level2p rc 0 ]
+azo FALLA: Azar: inv antes que flip [t9_recogibles rc 101 ctl_digital_set_buttons,ctl_axis_set_stick; sim rc 101 partida::tests::los_mandos_al_azar_del_nativo]
+msk PASA: Vuelta antes: la máscara 0xF0FF del C (L2 y R2 sí, L3 no) [t9_partida rc 0 ; t9_level2p rc 0 ]
+fin
+o01 FALLA: E2/s01: tope de OnTouchHealth una unidad por debajo de vida_max [t9_recogibles rc 101 powerup_on_touch_health]
+o02 FALLA: E2/s02: al reaparecer, el culatazo una unidad más [t9_level2p rc 101 player_restart]
+o03 FALLA: E2/s03: al reaparecer, la altura del arma más 1 [t9_level2p rc 101 player_restart]
+o05 FALLA: E2/s05: agachado, al cambiar de arma, la altura agachado más 1 [t9_level2p rc 101 player_select_weapon]
+fin

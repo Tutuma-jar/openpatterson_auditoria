@@ -1,0 +1,6 @@
+PlayerAxisWith
+   andar=0 cabeceo=0 aim=0 v=0              42 apuntar_level2p_12_1@283 pad=3042 BE 80 80 80 v=0 | apuntar_level2p_12_1@1772 pad=3002 B8 80 80 80 v=0 | azar_12_3@141 pad=9002 55 80 80 80 v=0
+   andar=1 cabeceo=0 aim=0 v!=0              1 level2p_12_1@308 pad=0012 80 80 80 01 v=-3916800
+PlayerAxisWithFlag
+   andar=0 cabeceo=0 aim=0 v=0             648 apuntar_level2p_12_1@104 pad=3040 9F 80 80 80 v=0 | apuntar_level2p_12_1@105 pad=3040 9F 80 80 80 v=0 | apuntar_level2p_12_1@106 pad=3040 9F 80 80 80 v=0
+   andar=1 cabeceo=0 aim=0 v=0              26 apuntar_level2p_12_1@215 pad=2094 80 80 80 01 v=0 | apuntar_level2p_12_1@216 pad=2094 80 80 80 01 v=0 | apuntar_level2p_12_1@217 pad=2094 80 80 80 01 v=0

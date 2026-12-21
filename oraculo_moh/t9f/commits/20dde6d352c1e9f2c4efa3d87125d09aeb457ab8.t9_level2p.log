@@ -1,0 +1,25 @@
+    Finished `pruebas` profile [optimized] target(s) in 0.27s
+     Running tests\t9_level2p.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9c\target_commits\pruebas\build\oraculo/3ddffe3c5ddc3edb\out\t9_level2p-3ddffe3c5ddc3edb.exe)
+
+running 18 tests
+test player_pitch_center ... ok
+test match_read_limits ... ok
+test pickup_find_kind ... ok
+test player_next_slot ... ok
+test powerup_init_health ... ok
+test powerup_init_potenciadores ... ok
+test player_restart ... ok
+test recogibles_de_la_escena ... ok
+test player_set_crouching ... ok
+test player_init ... ok
+test player_select_weapon ... ok
+test partida_dos_jugadores ... ok
+test player_set_standing ... ok
+test spin_y_por_modo ... ok
+test player_get_ctl_mode ... ok
+test radar_draw ... ok
+test inl_rival ... ok
+test obj_approx_dist_xz ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 41.47s
+

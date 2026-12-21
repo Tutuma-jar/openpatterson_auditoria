@@ -1,0 +1,2 @@
+x03b FALLA (bien): Volver antes sin esperar a que acabe la animación del cuerpo — --release -p oraculo --test t9_partida player_update_dead
+x04 PASA (mal): Muerte de pie: otra caída por el azar — --release -p oraculo --test t9_partida player_start_death

@@ -1,0 +1,13 @@
+diff --git a/crates/sim/src/jugador.rs b/crates/sim/src/jugador.rs
+index cefd6a1..cbd7437 100644
+--- a/crates/sim/src/jugador.rs
++++ b/crates/sim/src/jugador.rs
+@@ -1289,7 +1289,7 @@ impl Jugador {
+         let anim = if self.partida.herida_fuerte {
+             let out = self.golpe_relativo(e);
+             let delante = out[2] > 0;
+-            if out[1] > 0 {
++            if out[1] > 1 {
+                 if delante {
+                     banim::DERRIBADO_DELANTE
+                 } else {

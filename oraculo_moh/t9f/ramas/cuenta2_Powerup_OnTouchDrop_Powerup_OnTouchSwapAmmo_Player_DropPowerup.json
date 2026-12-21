@@ -1,0 +1,458 @@
+{
+ "Powerup_OnTouchDrop": {
+  "total_vectores": 176,
+  "ramas": {
+   "llamadas": 176,
+   "CanTake falla (trivial)": 175,
+   "vivas comparadas": 1,
+   "B3 AddAmmo x4 + Announce + Taken (vuelve 1)": 1,
+   "B3 ranuras de municion que cambian=3": 1
+  },
+  "donde": {
+   "llamadas": [
+    "azar_12_1:2507",
+    "azar_12_1:2508",
+    "azar_12_1:2509",
+    "azar_12_1:2510",
+    "azar_12_1:2511",
+    "azar_12_1:2512",
+    "azar_12_1:2513",
+    "azar_12_1:2514",
+    "azar_12_1:2515",
+    "azar_12_1:2516",
+    "azar_12_1:2517",
+    "azar_12_1:2518"
+   ],
+   "CanTake falla (trivial)": [
+    "azar_12_1:2507",
+    "azar_12_1:2508",
+    "azar_12_1:2509",
+    "azar_12_1:2510",
+    "azar_12_1:2511",
+    "azar_12_1:2512",
+    "azar_12_1:2513",
+    "azar_12_1:2514",
+    "azar_12_1:2515",
+    "azar_12_1:2516",
+    "azar_12_1:2517",
+    "azar_12_1:2518"
+   ],
+   "vivas comparadas": [
+    "suelta_12_2:1660"
+   ],
+   "B3 AddAmmo x4 + Announce + Taken (vuelve 1)": [
+    "suelta_12_2:1660"
+   ],
+   "B3 ranuras de municion que cambian=3": [
+    "suelta_12_2:1660"
+   ]
+  },
+  "cobertura": {
+   "apuntar_level2p_12_1": 0,
+   "azar_12_1": 18,
+   "azar_12_2": 12,
+   "azar_12_3": 0,
+   "azar_12_4": 58,
+   "azar_12_5": 17,
+   "azar_12_7": 0,
+   "caduca_12_1_301": 0,
+   "caida_12_1_301": 0,
+   "cambio_12_2": 0,
+   "centro_12_1": 0,
+   "centro_12_2": 0,
+   "expira_12_2_1292": 0,
+   "expira_12_2_1891": 0,
+   "expira_12_5_2729": 2,
+   "expira_12_5_3167": 2,
+   "lento_12_2": 0,
+   "level2p_12_1": 0,
+   "mata2_12_2": 0,
+   "mata2_12_3": 0,
+   "mata2_12_4": 0,
+   "mata2_12_5": 0,
+   "mata2_12_6": 0,
+   "mira0_12_2": 0,
+   "muere1_12_2": 0,
+   "parado_12_2": 0,
+   "pausa_12_5_2075": 2,
+   "pot_12_1": 0,
+   "pot_12_1_301": 0,
+   "pot_12_2": 0,
+   "pot_12_2_202": 0,
+   "pot_12_2_302": 0,
+   "pot_12_3_303": 55,
+   "pot_12_4": 0,
+   "pot_12_4_204": 0,
+   "pot_12_4_304": 0,
+   "pot_12_5": 0,
+   "pot_12_5_205": 0,
+   "pot_12_5_305": 7,
+   "radar_12_2": 0,
+   "radar_12_3": 0,
+   "radar_12_3b": 0,
+   "rebote_12_2": 0,
+   "recoger_12_2": 0,
+   "recoger_12_3": 0,
+   "suelta_12_2": 2,
+   "toma_12_2_633": 0,
+   "vuelta_12_5a": 0,
+   "vuelta_12_5b": 0,
+   "vuelta_12_5c": 0
+  }
+ },
+ "Powerup_OnTouchSwapAmmo": {
+  "total_vectores": 45,
+  "ramas": {
+   "llamadas": 45,
+   "vivas comparadas": 1,
+   "B1 truco (me = dueno)": 1,
+   "aceptada (vuelve 1)": 1,
+   "B3 cargador cambiado (ranuras de player)=1": 1,
+   "B3 cargador cambiado": 1,
+   "B4 reserva cambiada (ranuras de player)=1": 1,
+   "B4 reserva cambiada": 1,
+   "CanTake falla (trivial)": 44
+  },
+  "donde": {
+   "llamadas": [
+    "cambio_12_2:1608",
+    "cambio_12_2:1608",
+    "pot_12_4_204:2174",
+    "pot_12_4_204:2175",
+    "pot_12_4_204:2176",
+    "pot_12_4_204:2177",
+    "pot_12_4_204:2178",
+    "pot_12_4_204:2179",
+    "pot_12_4_204:2180",
+    "pot_12_4_204:2181",
+    "pot_12_4_204:2182",
+    "pot_12_4_204:2183"
+   ],
+   "vivas comparadas": [
+    "cambio_12_2:1608"
+   ],
+   "B1 truco (me = dueno)": [
+    "cambio_12_2:1608"
+   ],
+   "aceptada (vuelve 1)": [
+    "cambio_12_2:1608"
+   ],
+   "B3 cargador cambiado (ranuras de player)=1": [
+    "cambio_12_2:1608"
+   ],
+   "B3 cargador cambiado": [
+    "cambio_12_2:1608"
+   ],
+   "B4 reserva cambiada (ranuras de player)=1": [
+    "cambio_12_2:1608"
+   ],
+   "B4 reserva cambiada": [
+    "cambio_12_2:1608"
+   ],
+   "CanTake falla (trivial)": [
+    "cambio_12_2:1608",
+    "pot_12_4_204:2174",
+    "pot_12_4_204:2175",
+    "pot_12_4_204:2176",
+    "pot_12_4_204:2177",
+    "pot_12_4_204:2178",
+    "pot_12_4_204:2179",
+    "pot_12_4_204:2180",
+    "pot_12_4_204:2181",
+    "pot_12_4_204:2182",
+    "pot_12_4_204:2183",
+    "pot_12_5_205:671"
+   ]
+  },
+  "cobertura": {
+   "apuntar_level2p_12_1": 0,
+   "azar_12_1": 0,
+   "azar_12_2": 0,
+   "azar_12_3": 0,
+   "azar_12_4": 0,
+   "azar_12_5": 0,
+   "azar_12_7": 0,
+   "caduca_12_1_301": 0,
+   "caida_12_1_301": 0,
+   "cambio_12_2": 2,
+   "centro_12_1": 0,
+   "centro_12_2": 0,
+   "expira_12_2_1292": 0,
+   "expira_12_2_1891": 0,
+   "expira_12_5_2729": 0,
+   "expira_12_5_3167": 0,
+   "lento_12_2": 0,
+   "level2p_12_1": 0,
+   "mata2_12_2": 0,
+   "mata2_12_3": 0,
+   "mata2_12_4": 0,
+   "mata2_12_5": 0,
+   "mata2_12_6": 0,
+   "mira0_12_2": 0,
+   "muere1_12_2": 0,
+   "parado_12_2": 0,
+   "pausa_12_5_2075": 0,
+   "pot_12_1": 0,
+   "pot_12_1_301": 0,
+   "pot_12_2": 0,
+   "pot_12_2_202": 0,
+   "pot_12_2_302": 0,
+   "pot_12_3_303": 0,
+   "pot_12_4": 0,
+   "pot_12_4_204": 10,
+   "pot_12_4_304": 0,
+   "pot_12_5": 0,
+   "pot_12_5_205": 33,
+   "pot_12_5_305": 0,
+   "radar_12_2": 0,
+   "radar_12_3": 0,
+   "radar_12_3b": 0,
+   "rebote_12_2": 0,
+   "recoger_12_2": 0,
+   "recoger_12_3": 0,
+   "suelta_12_2": 0,
+   "toma_12_2_633": 0,
+   "vuelta_12_5a": 0,
+   "vuelta_12_5b": 0,
+   "vuelta_12_5c": 0
+  }
+ },
+ "Player_DropPowerup": {
+  "total_vectores": 49,
+  "ramas": {
+   "comparadas": 49,
+   "B2 sin truco: PICKUP_DROP": 6,
+   "B4 primer dueno (g_pDropOwner NULL -> rival)": 32,
+   "index=16": 6,
+   "B5 model escrito (comparado si el port lo tiene)": 20,
+   "PickupCtl visible": 34,
+   "B3 dueno alterna": 17,
+   "PickupCtl no visible (index/model/hPlayer/timer no se comparan)": 15,
+   "B1 truco: potenciador al azar": 43,
+   "index=?": 14,
+   "index=25": 1,
+   "index=26": 1,
+   "index=27": 2,
+   "index=17": 2,
+   "index=19": 1,
+   "index=28": 1,
+   "index=23": 1,
+   "index=20": 3,
+   "index=24": 2
+  },
+  "donde": {
+   "comparadas": [
+    "azar_12_1:2507",
+    "azar_12_2:3292",
+    "azar_12_4:1651",
+    "azar_12_4:3154",
+    "azar_12_5:2579",
+    "cambio_12_2:1608",
+    "lento_12_2:1673",
+    "mata2_12_2:1660",
+    "mata2_12_2:4658",
+    "mata2_12_5:1546",
+    "mata2_12_5:2905",
+    "mata2_12_5:4594"
+   ],
+   "B2 sin truco: PICKUP_DROP": [
+    "azar_12_1:2507",
+    "azar_12_2:3292",
+    "azar_12_4:1651",
+    "azar_12_4:3154",
+    "azar_12_5:2579",
+    "suelta_12_2:1660"
+   ],
+   "B4 primer dueno (g_pDropOwner NULL -> rival)": [
+    "azar_12_1:2507",
+    "azar_12_2:3292",
+    "azar_12_4:1651",
+    "azar_12_5:2579",
+    "cambio_12_2:1608",
+    "lento_12_2:1673",
+    "mata2_12_2:1660",
+    "mata2_12_5:1546",
+    "muere1_12_2:1597",
+    "parado_12_2:1659",
+    "pot_12_1:2253",
+    "pot_12_1_301:905"
+   ],
+   "index=16": [
+    "azar_12_1:2507",
+    "azar_12_2:3292",
+    "azar_12_4:1651",
+    "azar_12_5:2579",
+    "pot_12_3_303:1147",
+    "pot_12_5_305:1442"
+   ],
+   "B5 model escrito (comparado si el port lo tiene)": [
+    "azar_12_1:2507",
+    "azar_12_2:3292",
+    "azar_12_4:1651",
+    "azar_12_5:2579",
+    "pot_12_1:2253",
+    "pot_12_1:3731",
+    "pot_12_1_301:905",
+    "pot_12_1_301:3437",
+    "pot_12_2:2819",
+    "pot_12_3_303:1147",
+    "pot_12_4:2167",
+    "pot_12_4_204:2174"
+   ],
+   "PickupCtl visible": [
+    "azar_12_1:2507",
+    "azar_12_2:3292",
+    "azar_12_4:1651",
+    "azar_12_5:2579",
+    "cambio_12_2:1608",
+    "mata2_12_2:1660",
+    "mata2_12_5:1546",
+    "mata2_12_5:2905",
+    "pausa_12_5_2075:2075",
+    "pot_12_1:2253",
+    "pot_12_1:3731",
+    "pot_12_1_301:905"
+   ],
+   "B3 dueno alterna": [
+    "azar_12_4:3154",
+    "mata2_12_2:4658",
+    "mata2_12_5:2905",
+    "mata2_12_5:4594",
+    "pausa_12_5_2075:2075",
+    "pot_12_1:3731",
+    "pot_12_1_301:3437",
+    "pot_12_4:2167",
+    "pot_12_4_204:6292",
+    "pot_12_4_304:2308",
+    "pot_12_4_304:3235",
+    "pot_12_5_205:3076"
+   ],
+   "PickupCtl no visible (index/model/hPlayer/timer no se comparan)": [
+    "azar_12_4:3154",
+    "lento_12_2:1673",
+    "mata2_12_2:4658",
+    "mata2_12_5:4594",
+    "muere1_12_2:1597",
+    "parado_12_2:1659",
+    "pot_12_2_202:1587",
+    "pot_12_2_302:5215",
+    "pot_12_4:795",
+    "pot_12_4_204:6292",
+    "pot_12_5:4431",
+    "pot_12_5_205:671"
+   ],
+   "B1 truco: potenciador al azar": [
+    "cambio_12_2:1608",
+    "lento_12_2:1673",
+    "mata2_12_2:1660",
+    "mata2_12_2:4658",
+    "mata2_12_5:1546",
+    "mata2_12_5:2905",
+    "mata2_12_5:4594",
+    "muere1_12_2:1597",
+    "parado_12_2:1659",
+    "pausa_12_5_2075:2075",
+    "pot_12_1:2253",
+    "pot_12_1:3731"
+   ],
+   "index=?": [
+    "cambio_12_2:1608",
+    "mata2_12_2:1660",
+    "mata2_12_5:1546",
+    "mata2_12_5:2905",
+    "pausa_12_5_2075:2075",
+    "suelta_12_2:1660",
+    "tipo_12_1_301:905",
+    "tipo_12_1_301:3437",
+    "tipo_12_5_305:1442",
+    "tipo_12_5_305:5006",
+    "toma_12_2_633:633",
+    "vuelta_12_5a:1546"
+   ],
+   "index=25": [
+    "pot_12_1:2253"
+   ],
+   "index=26": [
+    "pot_12_1:3731"
+   ],
+   "index=27": [
+    "pot_12_1_301:905",
+    "pot_12_5_205:3774"
+   ],
+   "index=17": [
+    "pot_12_1_301:3437",
+    "pot_12_4_304:3235"
+   ],
+   "index=19": [
+    "pot_12_2:2819"
+   ],
+   "index=28": [
+    "pot_12_4:2167"
+   ],
+   "index=23": [
+    "pot_12_4_204:2174"
+   ],
+   "index=20": [
+    "pot_12_4_304:1842",
+    "pot_12_4_304:2308",
+    "pot_12_5_205:4346"
+   ],
+   "index=24": [
+    "pot_12_5_205:3076",
+    "pot_12_5_305:5006"
+   ]
+  },
+  "cobertura": {
+   "apuntar_level2p_12_1": 0,
+   "azar_12_1": 1,
+   "azar_12_2": 1,
+   "azar_12_3": 0,
+   "azar_12_4": 2,
+   "azar_12_5": 1,
+   "azar_12_7": 0,
+   "caduca_12_1_301": 2,
+   "caida_12_1_301": 2,
+   "cambio_12_2": 1,
+   "centro_12_1": 0,
+   "centro_12_2": 0,
+   "expira_12_2_1292": 2,
+   "expira_12_2_1891": 2,
+   "expira_12_5_2729": 4,
+   "expira_12_5_3167": 4,
+   "lento_12_2": 1,
+   "level2p_12_1": 0,
+   "mata2_12_2": 2,
+   "mata2_12_3": 0,
+   "mata2_12_4": 0,
+   "mata2_12_5": 3,
+   "mata2_12_6": 0,
+   "mira0_12_2": 0,
+   "muere1_12_2": 1,
+   "parado_12_2": 1,
+   "pausa_12_5_2075": 4,
+   "pot_12_1": 2,
+   "pot_12_1_301": 2,
+   "pot_12_2": 1,
+   "pot_12_2_202": 1,
+   "pot_12_2_302": 1,
+   "pot_12_3_303": 1,
+   "pot_12_4": 2,
+   "pot_12_4_204": 2,
+   "pot_12_4_304": 3,
+   "pot_12_5": 1,
+   "pot_12_5_205": 4,
+   "pot_12_5_305": 2,
+   "radar_12_2": 1,
+   "radar_12_3": 1,
+   "radar_12_3b": 1,
+   "rebote_12_2": 1,
+   "recoger_12_2": 1,
+   "recoger_12_3": 1,
+   "suelta_12_2": 1,
+   "toma_12_2_633": 2,
+   "vuelta_12_5a": 1,
+   "vuelta_12_5b": 1,
+   "vuelta_12_5c": 1
+  }
+ }
+}

@@ -1,0 +1,2 @@
+Sfx_AllocVoice
+PlaySfx_AllocVoice

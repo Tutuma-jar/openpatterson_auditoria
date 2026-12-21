@@ -618,14 +618,14 @@ def prompt(out, m, nom, inv, docs, fns):
     return t.format(**base).replace('@OUT@', out)
 
 
-PROMPT_COMUN = '''Contexto: openpatterson_rust (C:/Users/Pablo/Documents/Proyectos/openpatterson_rust, esta carpeta) es un port en Rust de
-Medal of Honor de PS1. Su decomp está en local en C:/Users/Pablo/Documents/Proyectos/moh99_decomp (src/level, src/level2p,
+PROMPT_COMUN = '''Contexto: openpatterson_rust (C:/Proyectos/OpenPatterson/openpatterson_rust, esta carpeta) es un port en Rust de
+Medal of Honor de PS1. Su decomp está en local en C:/Proyectos/OpenPatterson/moh99_decomp (src/level, src/level2p,
 src/shell, src/main, include, docs/motor): léelo en local, nunca en la web. Esta sesión es uno de {total} módulos de una
 auditoría que corre en paralelo; cada función del decomp y cada sección de docs/motor tiene un solo dueño.
 
 Reglas de la sesión: SOLO LECTURA. No edites el repositorio, no hagas commits ni ramas y no arregles nada: otras sesiones
 trabajan en esta carpeta. Si compilas o ejecutas algo, usa CARGO_TARGET_DIR en tu carpeta temporal. Imagen del disco para
-pruebas: OPENPATTERSON_DISC=C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue.
+pruebas: OPENPATTERSON_DISC=C:/Proyectos/OpenPatterson/MOH/Medal of Honor (USA).cue.
 docs/divergencias.md lista lo distinto a propósito: no lo cuentes como fallo, pero comprueba que el port hace lo que dice;
 lo de su sección «Provisional» sí se audita como diferencia. Lo ya arreglado: git log y
 C:/Users/Pablo/.claude/plans/1-primero-auditar-comparar-whimsical-wand-of-0ffd36ca-58ee-4904-8a20-4e8b3ca2a656.md.

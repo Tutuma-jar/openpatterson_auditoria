@@ -1,0 +1,105 @@
+grabaciones/oraculo\apuntar_1_1.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 1687282666 port 3692236519
+grabaciones/oraculo\apuntar_level2p_12_1.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 1559050216
+grabaciones/oraculo\apuntar_stick_1_1.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 1687282666 port 3692236519
+grabaciones/oraculo\arma_cabeceo_9_4.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 1963836353 port 281540652
+grabaciones/oraculo\arma_fija_9_4.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 1963836353 port 281540652
+grabaciones/oraculo\lanzar_stick_1_1.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 1687282666 port 3692236519
+grabaciones/oraculo\level2p_12_1.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 1559050216
+grabaciones/oraculo\nivel_1_1.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 1687282666 port 3692236519
+grabaciones/oraculo\nivel_1_2.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 699525189 port 4252610049
+grabaciones/oraculo\nivel_1_3.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+grabaciones/oraculo\nivel_2_1.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+grabaciones/oraculo\nivel_2_2.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3818017060 port 3692236519
+grabaciones/oraculo\nivel_2_3.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3895810960 port 4252610049
+grabaciones/oraculo\nivel_2_4.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3216810172 port 104486194
+grabaciones/oraculo\nivel_3_1.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 1608365197 port 4252610049
+grabaciones/oraculo\nivel_3_2.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 785130577 port 4252610049
+grabaciones/oraculo\nivel_3_3.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+grabaciones/oraculo\nivel_3_4.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3267959153 port 1694718090
+grabaciones/oraculo\nivel_4_1.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3909086526 port 4252610049
+grabaciones/oraculo\nivel_4_2.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+grabaciones/oraculo\nivel_4_3.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+grabaciones/oraculo\nivel_5_1.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 58176131 port 3692236519
+grabaciones/oraculo\nivel_5_3.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+grabaciones/oraculo\nivel_5_4.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 1962007293 port 104486194
+grabaciones/oraculo\nivel_7_1.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 1963836353 port 4252610049
+grabaciones/oraculo\nivel_7_2.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+grabaciones/oraculo\nivel_7_3.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 58176131 port 104486194
+grabaciones/oraculo\nivel_9_2.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 3583612070 port 4252610049
+grabaciones/oraculo\nivel_9_4.opgrab: como estaba; primera diferencia: paso 1 rand.semilla: nativo 1963836353 port 281540652
+grabaciones/oraculo\shell_1_1.nativo: CAMBIA frente al nativo; primera diferencia: fotograma 375 campo menu: nativo #58C4B4C5, port #BF262729
+  antes: fotogramas comparados: 565, distintos: 0
+  antes: primera diferencia: ninguna
+  ahora: fotogramas comparados: 566, distintos: 3
+  ahora: primera diferencia: fotograma 375 campo menu: nativo #58C4B4C5, port #BF262729
+grabaciones/oraculo\shell_guerra.nativo: CAMBIA frente al nativo; primera diferencia: fotograma 419 campo menu: nativo #060547A5, port #BF262729
+  antes: fotogramas comparados: 2600, distintos: 286
+  antes: primera diferencia: fotograma 2169 campo cursor: nativo #B32483C3, port #4A4AC0F6
+  ahora: fotogramas comparados: 2600, distintos: 297
+  ahora: primera diferencia: fotograma 419 campo menu: nativo #060547A5, port #BF262729
+grabaciones/oraculo\shell_opciones.nativo: CAMBIA frente al nativo; primera diferencia: fotograma 419 campo menu: nativo #85C51534, port #BF262729
+  antes: fotogramas comparados: 2300, distintos: 135
+  antes: primera diferencia: fotograma 420 campo cursor: nativo #E77C7868, port #C76AEE95
+  ahora: fotogramas comparados: 2300, distintos: 144
+  ahora: primera diferencia: fotograma 419 campo menu: nativo #85C51534, port #BF262729
+grabaciones/oraculo\shell_titulo.nativo: CAMBIA frente al nativo; primera diferencia: fotograma 986 campo menu: nativo #00E68A37, port #BF262729
+  antes: fotogramas comparados: 4200, distintos: 0
+  antes: primera diferencia: ninguna
+  ahora: fotogramas comparados: 4200, distintos: 12
+  ahora: primera diferencia: fotograma 986 campo menu: nativo #00E68A37, port #BF262729
+grabaciones/oraculo\shell_vuelta_1_3.nativo: CAMBIA frente al nativo; primera diferencia: fotograma 294 campo menu: nativo #BE1D32F2, port #2FF64828
+  antes: fotogramas comparados: 912, distintos: 0
+  antes: primera diferencia: ninguna
+  ahora: fotogramas comparados: 913, distintos: 3
+  ahora: primera diferencia: fotograma 294 campo menu: nativo #BE1D32F2, port #2FF64828
+grabaciones/oraculo\shell_vuelta_8_2.nativo: CAMBIA frente al nativo; primera diferencia: fotograma 294 campo menu: nativo #BE1D32F2, port #2FF64828
+  antes: fotogramas comparados: 1200, distintos: 0
+  antes: primera diferencia: ninguna
+  ahora: fotogramas comparados: 1200, distintos: 2
+  ahora: primera diferencia: fotograma 294 campo menu: nativo #BE1D32F2, port #2FF64828
+grabaciones/oraculo\shell_vuelta_abandono.nativo: CAMBIA frente al nativo; primera diferencia: fotograma 340 campo menu: nativo #060547A5, port #BF262729
+  antes: fotogramas comparados: 1200, distintos: 0
+  antes: primera diferencia: ninguna
+  ahora: fotogramas comparados: 1200, distintos: 1
+  ahora: primera diferencia: fotograma 340 campo menu: nativo #060547A5, port #BF262729
+grabaciones/oraculo\shell_vuelta_campana.nativo: CAMBIA frente al nativo; primera diferencia: fotograma 294 campo menu: nativo #FC95C0D4, port #2FF64828
+  antes: fotogramas comparados: 3200, distintos: 0
+  antes: primera diferencia: ninguna
+  ahora: fotogramas comparados: 3200, distintos: 11
+  ahora: primera diferencia: fotograma 294 campo menu: nativo #FC95C0D4, port #2FF64828
+grabaciones/oraculo\shell_vuelta_continuar.nativo: CAMBIA frente al nativo; primera diferencia: fotograma 196 campo menu: nativo #BE1D32F2, port #2FF64828
+  antes: fotogramas comparados: 800, distintos: 0
+  antes: primera diferencia: ninguna
+  ahora: fotogramas comparados: 800, distintos: 2
+  ahora: primera diferencia: fotograma 196 campo menu: nativo #BE1D32F2, port #2FF64828
+grabaciones/oraculo\shell_vuelta_guardar.nativo: CAMBIA frente al nativo; primera diferencia: fotograma 196 campo menu: nativo #BE1D32F2, port #2FF64828
+  antes: fotogramas comparados: 1500, distintos: 773
+  antes: primera diferencia: fotograma 340 campo cursor: nativo #E228B414, port #585E790F
+  ahora: fotogramas comparados: 1500, distintos: 776
+  ahora: primera diferencia: fotograma 196 campo menu: nativo #BE1D32F2, port #2FF64828
+grabaciones/oraculo\shell_vuelta_incompleto.nativo: CAMBIA frente al nativo; primera diferencia: fotograma 196 campo menu: nativo #BE1D32F2, port #2FF64828
+  antes: fotogramas comparados: 1200, distintos: 0
+  antes: primera diferencia: ninguna
+  ahora: fotogramas comparados: 1200, distintos: 5
+  ahora: primera diferencia: fotograma 196 campo menu: nativo #BE1D32F2, port #2FF64828
+grabaciones/oraculo\shell_vuelta_medalla.nativo: CAMBIA frente al nativo; primera diferencia: fotograma 294 campo menu: nativo #BE1D32F2, port #2FF64828
+  antes: fotogramas comparados: 2400, distintos: 0
+  antes: primera diferencia: ninguna
+  ahora: fotogramas comparados: 2400, distintos: 11
+  ahora: primera diferencia: fotograma 294 campo menu: nativo #BE1D32F2, port #2FF64828
+grabaciones/oraculo\shell_vuelta_pregunta.nativo: CAMBIA frente al nativo; primera diferencia: fotograma 196 campo menu: nativo #BE1D32F2, port #2FF64828
+  antes: fotogramas comparados: 1200, distintos: 0
+  antes: primera diferencia: ninguna
+  ahora: fotogramas comparados: 1200, distintos: 3
+  ahora: primera diferencia: fotograma 196 campo menu: nativo #BE1D32F2, port #2FF64828
+grabaciones/oraculo\shell_vuelta_registro.nativo: CAMBIA frente al nativo; primera diferencia: fotograma 294 campo menu: nativo #FC95C0D4, port #2FF64828
+  antes: fotogramas comparados: 3600, distintos: 0
+  antes: primera diferencia: ninguna
+  ahora: fotogramas comparados: 3600, distintos: 11
+  ahora: primera diferencia: fotograma 294 campo menu: nativo #FC95C0D4, port #2FF64828
+grabaciones/oraculo\shell_vuelta_repetir.nativo: CAMBIA frente al nativo; primera diferencia: fotograma 196 campo menu: nativo #BE1D32F2, port #2FF64828
+  antes: fotogramas comparados: 1200, distintos: 0
+  antes: primera diferencia: ninguna
+  ahora: fotogramas comparados: 1200, distintos: 3
+  ahora: primera diferencia: fotograma 196 campo menu: nativo #BE1D32F2, port #2FF64828
+44 grabaciones frente al nativo: 0 iguales, 15 cambian respecto a su .estado

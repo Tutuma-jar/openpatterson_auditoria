@@ -1,0 +1,271 @@
+$ cargo test --profile pruebas -p oraculo --test t9_partida --no-fail-fast -- --nocapture
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9G_mutc\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9G_mutc\crates\game)
+   Compiling net v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9G_mutc\crates\net)
+   Compiling render v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9G_mutc\crates\render)
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9G_mutc\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9G_mutc\crates\app)
+    Finished `pruebas` profile [optimized] target(s) in 10.03s
+     Running tests\t9_partida.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t9g_mutc\pruebas\build\oraculo/4c027f9b2052a4a7\out\t9_partida-4c027f9b2052a4a7.exe)
+
+running 32 tests
+player_body_update_dead_caida: muestra → golpes {25: 2, 26: 2}
+test player_body_update_dead_caida ... ok
+compartment_load_now: 56 llamadas
+test compartment_load_now ... ok
+decals_reset: 14 llamadas
+test decals_reset ... ok
+inl_setup_player: 28 llamadas
+inl_reset_player: 38 llamadas, 1 con cabeceo
+inl_reset_player: 38 llamadas
+test inl_setup_player ... ok
+test inl_reset_player ... ok
+load_extra_obj_defs: 108 llamadas
+match_show_results: 9 voces, 9 con banco y muestra comparados
+match_show_results: 27 llamadas
+test match_show_results ... ok
+test load_extra_obj_defs ... ok
+obj_def_init_from_tsp: 32461 hijos
+obj_def_init_from_tsp: 144 llamadas
+test obj_def_init_from_tsp ... ok
+player_drop_powerup: 40 potenciadores, 34 con el PickupCtl a la vista, 15 palabras de la munición del DropCtl
+player_drop_powerup: 49 llamadas
+test player_drop_powerup ... ok
+player_add_kills: 0 llegan al límite
+player_add_kills: 188 llamadas
+test player_add_kills ... ok
+player_start_death: 49 muertes, 12 de pie (una de tres al azar), 49 con el rand() del tono del grito
+player_start_death: altura del golpe fuerte (out[1]) [-390, -390, -390, -389, -389, -381, -370, -368, -350, -338, -338, -338, -338, -337, -336, -330, -307, -307, -304, -304, -300, -300, -300, -299, -299, -292, -145, -145, -145, -130, -128, -106, -83, -76, -59, -59, 218]
+player_start_death: 49 con la pausa del rival a la vista, 1 en que se pausa alguno suyo
+player_start_death: 49 llamadas
+test player_start_death ... ok
+player_pick_spawn_point: 44 llamadas
+test player_pick_spawn_point ... ok
+player_aim_camera: 22 cabeceos distintos
+player_aim_camera: 4322 llamadas
+player_new_life: 44 con respawn
+player_new_life: 138 llamadas
+test player_new_life ... ok
+player_on_damage_explosion: 66 llamadas, 66 iguales, 0 distintas
+test player_on_damage_explosion ... ok
+player_respawn: 39 vueltas, 3 que cambian los potenciadores, 10 con la burla del rival a la vista (10 que se la quitan)
+player_respawn: 39 llamadas
+player_reset: 235 llamadas, 233 con la vuelta de los potenciadores del rival a la vista, 9 en que vuelve a contar alguno suyo
+player_reset: 235 llamadas
+test player_respawn ... ok
+test player_reset ... ok
+obj_hurt: 50 muertes, 0 invulnerables, 0 con el daño cambiado por un potenciador
+obj_hurt: 260 llamadas
+powerups_pause: 49 llamadas, 1 potenciadores pausados
+powerups_pause: 49 llamadas
+test powerups_pause ... ok
+test obj_hurt ... ok
+test player_aim_camera ... ok
+reset_level_stats: 14 llamadas
+test reset_level_stats ... ok
+sound_queue_update: 14 en el paso 0, 200 pasos seguidos, 3 voces tocadas
+sound_queue_update: 214 llamadas
+test sound_queue_update ... ok
+player_throw_grenade_colocar: 15 granadas, 2 bajo el suelo
+test player_throw_grenade_colocar ... ok
+player_update_retroceso_y_carga: 307888 pasos (14513 con retroceso), 3918 con la granada (795 en que sube la carga)
+test player_update_retroceso_y_carga ... ok
+player_update_empujon: 75 pasos con las llamadas (8 con empujón); en la traza, 1847 de pie y 4 agachado
+test player_update_empujon ... ok
+player_update_dead: 1192 llamadas, 17 vueltas, 0 distintas, 2 que vuelven después de la ventana de los vectores
+test player_update_dead ... ok
+test inl_ladder_check has been running for over 60 seconds
+test player_fire has been running for over 60 seconds
+test player_on_damage has been running for over 60 seconds
+test player_on_damage_herida has been running for over 60 seconds
+player_on_damage: 106 con daño, 1809 de su propio proyectil, 106 empujones (58 de un proyectil con la dirección a unas unidades de 4096 de la del nativo)
+player_on_damage: p. ej. azar_12_5 llamada 53 paso 1329 (tipo 0x13F7): port [-4224, -66336, 387648], nativo [-4224, -66048, 387648]
+player_on_damage: 2258 llamadas
+test projectile_create has been running for over 60 seconds
+test projectile_create_a_la_mira has been running for over 60 seconds
+test projectile_create_retroceso has been running for over 60 seconds
+test player_on_damage ... ok
+projectile_create: armas {2, 3, 6, 8}
+projectile_create: 2520 llamadas
+projectile_create_retroceso: 7 cohetes
+test projectile_create_retroceso ... ok
+test projectile_create ... ok
+inl_ladder_check: 264 al alcance
+inl_ladder_check: 2400 llamadas
+projectile_create_a_la_mira: (modo, a la mira) → llamadas {(0, true): 39, (1, true): 130, (7, true): 1460, (8, true): 869}
+projectile_create_a_la_mira: 2498 llamadas
+test inl_ladder_check ... ok
+test projectile_create_a_la_mira ... ok
+player_on_damage_herida: 172 golpes con daño (92 fuertes), 121 veces lo acumulado a medias entre dos golpes, 152 distintas
+  azar_12_1 llamada 130 paso 2504: tras la llamada del paso 2503, hurtAccum y PL_HURT_HARD (409600, false) en el nativo, (204800, false) en el port
+  azar_12_1 llamada 131 paso 2505: tras la llamada del paso 2504, hurtAccum y PL_HURT_HARD (546474, false) en el nativo, (273237, false) en el port
+  azar_12_1 llamada 132 paso 2506: tras la llamada del paso 2505, hurtAccum y PL_HURT_HARD (546986, false) en el nativo, (273493, false) en el port
+  azar_12_2 llamada 69 paso 3289: tras la llamada del paso 3288, hurtAccum y PL_HURT_HARD (409600, false) en el nativo, (204800, false) en el port
+  azar_12_2 llamada 70 paso 3290: tras la llamada del paso 3289, hurtAccum y PL_HURT_HARD (546474, false) en el nativo, (273237, false) en el port
+  azar_12_2 llamada 71 paso 3291: tras la llamada del paso 3290, hurtAccum y PL_HURT_HARD (546986, false) en el nativo, (273493, false) en el port
+  azar_12_4 llamada 50 paso 1015: tras la llamada del paso 1014, hurtAccum y PL_HURT_HARD (204800, false) en el nativo, (102400, false) en el port
+  azar_12_4 llamada 51 paso 1016: tras la llamada del paso 1015, hurtAccum y PL_HURT_HARD (273237, false) en el nativo, (136618, false) en el port
+  azar_12_4 llamada 52 paso 1017: tras la llamada del paso 1016, hurtAccum y PL_HURT_HARD (273493, false) en el nativo, (136746, false) en el port
+  azar_12_4 llamada 53 paso 1018: tras la llamada del paso 1017, hurtAccum y PL_HURT_HARD (239658, false) en el nativo, (119829, false) en el port
+  azar_12_4 llamada 54 paso 1019: tras la llamada del paso 1018, hurtAccum y PL_HURT_HARD (188778, false) en el nativo, (94389, false) en el port
+  azar_12_4 llamada 55 paso 1020: tras la llamada del paso 1019, hurtAccum y PL_HURT_HARD (129375, false) en el nativo, (64687, false) en el port
+  azar_12_4 llamada 56 paso 1021: tras la llamada del paso 1020, hurtAccum y PL_HURT_HARD (65711, false) en el nativo, (32855, false) en el port
+  azar_12_4 llamada 57 paso 1022: tras la llamada del paso 1021, hurtAccum y PL_HURT_HARD (33879, false) en el nativo, (16939, false) en el port
+  azar_12_4 llamada 58 paso 1023: tras la llamada del paso 1022, hurtAccum y PL_HURT_HARD (17963, false) en el nativo, (8981, false) en el port
+  azar_12_4 llamada 59 paso 1024: tras la llamada del paso 1023, hurtAccum y PL_HURT_HARD (10005, false) en el nativo, (5002, false) en el port
+  azar_12_4 llamada 60 paso 1025: tras la llamada del paso 1024, hurtAccum y PL_HURT_HARD (6026, false) en el nativo, (3013, false) en el port
+  azar_12_4 llamada 61 paso 1026: tras la llamada del paso 1025, hurtAccum y PL_HURT_HARD (4037, false) en el nativo, (2018, false) en el port
+  azar_12_4 llamada 62 paso 1027: tras la llamada del paso 1026, hurtAccum y PL_HURT_HARD (3042, false) en el nativo, (1521, false) en el port
+  azar_12_4 llamada 63 paso 1028: tras la llamada del paso 1027, hurtAccum y PL_HURT_HARD (2545, false) en el nativo, (1272, false) en el port
+  azar_12_4 llamada 64 paso 1029: tras la llamada del paso 1028, hurtAccum y PL_HURT_HARD (2296, false) en el nativo, (1148, false) en el port
+  azar_12_4 llamada 65 paso 1030: tras la llamada del paso 1029, hurtAccum y PL_HURT_HARD (3196, false) en el nativo, (1598, false) en el port
+  azar_12_4 llamada 66 paso 1031: tras la llamada del paso 1030, hurtAccum y PL_HURT_HARD (3646, false) en el nativo, (1823, false) en el port
+  azar_12_4 llamada 67 paso 1032: tras la llamada del paso 1031, hurtAccum y PL_HURT_HARD (3871, false) en el nativo, (1935, false) en el port
+  azar_12_4 llamada 68 paso 1033: tras la llamada del paso 1032, hurtAccum y PL_HURT_HARD (3983, false) en el nativo, (1991, false) en el port
+  azar_12_4 llamada 69 paso 1034: tras la llamada del paso 1033, hurtAccum y PL_HURT_HARD (4039, false) en el nativo, (2019, false) en el port
+  azar_12_4 llamada 70 paso 1035: tras la llamada del paso 1034, hurtAccum y PL_HURT_HARD (3043, false) en el nativo, (1521, false) en el port
+  azar_12_4 llamada 196 paso 3153: tras la llamada del paso 3152, hurtAccum y PL_HURT_HARD (819200, false) en el nativo, (409600, false) en el port
+  cambio_12_2 llamada 6 paso 568: tras la llamada del paso 554, hurtAccum y PL_HURT_HARD (3, false) en el nativo, (0, false) en el port
+  cambio_12_2 llamada 8 paso 582: tras la llamada del paso 568, hurtAccum y PL_HURT_HARD (24, false) en el nativo, (0, false) en el port
+  cambio_12_2 llamada 10 paso 596: tras la llamada del paso 582, hurtAccum y PL_HURT_HARD (24, false) en el nativo, (0, false) en el port
+  cambio_12_2 llamada 14 paso 1424: tras la llamada del paso 1421, hurtAccum y PL_HURT_HARD (65536, false) en el nativo, (8192, false) en el port
+  cambio_12_2 llamada 16 paso 1425: tras la llamada del paso 1424, hurtAccum y PL_HURT_HARD (32768, false) en el nativo, (16384, false) en el port
+  cambio_12_2 llamada 18 paso 1426: tras la llamada del paso 1425, hurtAccum y PL_HURT_HARD (16384, false) en el nativo, (8192, false) en el port
+  lento_12_2 llamada 6 paso 568: tras la llamada del paso 554, hurtAccum y PL_HURT_HARD (3, false) en el nativo, (0, false) en el port
+  lento_12_2 llamada 8 paso 582: tras la llamada del paso 568, hurtAccum y PL_HURT_HARD (24, false) en el nativo, (0, false) en el port
+  lento_12_2 llamada 10 paso 596: tras la llamada del paso 582, hurtAccum y PL_HURT_HARD (24, false) en el nativo, (0, false) en el port
+  lento_12_2 llamada 14 paso 1424: tras la llamada del paso 1421, hurtAccum y PL_HURT_HARD (65536, false) en el nativo, (8192, false) en el port
+  lento_12_2 llamada 16 paso 1425: tras la llamada del paso 1424, hurtAccum y PL_HURT_HARD (32768, false) en el nativo, (16384, false) en el port
+  lento_12_2 llamada 18 paso 1426: tras la llamada del paso 1425, hurtAccum y PL_HURT_HARD (16384, false) en el nativo, (8192, false) en el port
+  lento_12_2 llamada 21 paso 1672: tras la llamada del paso 1659, hurtAccum y PL_HURT_HARD (48, false) en el nativo, (0, false) en el port
+  lento_12_2 llamada 23 paso 1674: tras la llamada del paso 1672, hurtAccum y PL_HURT_HARD (12, false) en el nativo, (3, false) en el port
+  lento_12_2 llamada 24 paso 1675: tras la llamada del paso 1674, hurtAccum y PL_HURT_HARD (6, false) en el nativo, (3, false) en el port
+  lento_12_2 llamada 25 paso 1676: tras la llamada del paso 1675, hurtAccum y PL_HURT_HARD (3, false) en el nativo, (1, false) en el port
+  lento_12_2 llamada 26 paso 1677: tras la llamada del paso 1676, hurtAccum y PL_HURT_HARD (1, false) en el nativo, (0, false) en el port
+  mata2_12_2 llamada 6 paso 568: tras la llamada del paso 554, hurtAccum y PL_HURT_HARD (3, false) en el nativo, (0, false) en el port
+  mata2_12_2 llamada 8 paso 582: tras la llamada del paso 568, hurtAccum y PL_HURT_HARD (24, false) en el nativo, (0, false) en el port
+  mata2_12_2 llamada 10 paso 596: tras la llamada del paso 582, hurtAccum y PL_HURT_HARD (24, false) en el nativo, (0, false) en el port
+  mata2_12_2 llamada 14 paso 1424: tras la llamada del paso 1421, hurtAccum y PL_HURT_HARD (65536, false) en el nativo, (8192, false) en el port
+  mata2_12_2 llamada 16 paso 1425: tras la llamada del paso 1424, hurtAccum y PL_HURT_HARD (32768, false) en el nativo, (16384, false) en el port
+  mata2_12_2 llamada 18 paso 1426: tras la llamada del paso 1425, hurtAccum y PL_HURT_HARD (16384, false) en el nativo, (8192, false) en el port
+  mata2_12_2 llamada 69 paso 3098: tras la llamada del paso 3097, hurtAccum y PL_HURT_HARD (262144, false) en el nativo, (131072, false) en el port
+  mata2_12_2 llamada 71 paso 3099: tras la llamada del paso 3098, hurtAccum y PL_HURT_HARD (131072, false) en el nativo, (65536, false) en el port
+  mata2_12_2 llamada 73 paso 3102: tras la llamada del paso 3099, hurtAccum y PL_HURT_HARD (16384, false) en el nativo, (2048, false) en el port
+  mata2_12_2 llamada 75 paso 3103: tras la llamada del paso 3102, hurtAccum y PL_HURT_HARD (8192, false) en el nativo, (4096, false) en el port
+  mata2_12_2 llamada 77 paso 3104: tras la llamada del paso 3103, hurtAccum y PL_HURT_HARD (4096, false) en el nativo, (2048, false) en el port
+  mata2_12_2 llamada 79 paso 3105: tras la llamada del paso 3104, hurtAccum y PL_HURT_HARD (2048, false) en el nativo, (1024, false) en el port
+  mata2_12_2 llamada 81 paso 3106: tras la llamada del paso 3105, hurtAccum y PL_HURT_HARD (1024, false) en el nativo, (512, false) en el port
+  mata2_12_2 llamada 83 paso 3107: tras la llamada del paso 3106, hurtAccum y PL_HURT_HARD (512, false) en el nativo, (256, false) en el port
+  mata2_12_2 llamada 102 paso 5038: tras la llamada del paso 5024, hurtAccum y PL_HURT_HARD (3, false) en el nativo, (0, false) en el port
+  mata2_12_3 llamada 2 paso 343: tras la llamada del paso 329, hurtAccum y PL_HURT_HARD (3, false) en el nativo, (0, false) en el port
+  mata2_12_3 llamada 5 paso 4627: tras la llamada del paso 4613, hurtAccum y PL_HURT_HARD (3, false) en el nativo, (0, false) en el port
+  mata2_12_3 llamada 30 paso 5606: tras la llamada del paso 5592, hurtAccum y PL_HURT_HARD (3, false) en el nativo, (0, false) en el port
+  mata2_12_5 llamada 75 paso 2572: tras la llamada del paso 2570, hurtAccum y PL_HURT_HARD (131072, false) en el nativo, (32768, false) en el port
+  mata2_12_5 llamada 77 paso 2575: tras la llamada del paso 2572, hurtAccum y PL_HURT_HARD (16384, false) en el nativo, (2048, false) en el port
+  mata2_12_5 llamada 79 paso 2577: tras la llamada del paso 2575, hurtAccum y PL_HURT_HARD (4096, false) en el nativo, (1024, false) en el port
+  mata2_12_5 llamada 81 paso 2580: tras la llamada del paso 2577, hurtAccum y PL_HURT_HARD (512, false) en el nativo, (64, false) en el port
+  mata2_12_5 llamada 87 paso 2884: tras la llamada del paso 2883, hurtAccum y PL_HURT_HARD (262144, false) en el nativo, (131072, false) en el port
+  mata2_12_5 llamada 89 paso 2885: tras la llamada del paso 2884, hurtAccum y PL_HURT_HARD (131072, false) en el nativo, (65536, false) en el port
+  mata2_12_5 llamada 91 paso 2886: tras la llamada del paso 2885, hurtAccum y PL_HURT_HARD (65536, false) en el nativo, (32768, false) en el port
+  mata2_12_5 llamada 93 paso 2887: tras la llamada del paso 2886, hurtAccum y PL_HURT_HARD (32768, false) en el nativo, (16384, false) en el port
+  mata2_12_5 llamada 95 paso 2888: tras la llamada del paso 2887, hurtAccum y PL_HURT_HARD (16384, false) en el nativo, (8192, false) en el port
+  mata2_12_5 llamada 97 paso 2889: tras la llamada del paso 2888, hurtAccum y PL_HURT_HARD (8192, false) en el nativo, (4096, false) en el port
+  mata2_12_5 llamada 99 paso 2890: tras la llamada del paso 2889, hurtAccum y PL_HURT_HARD (4096, false) en el nativo, (2048, false) en el port
+  mata2_12_5 llamada 101 paso 2891: tras la llamada del paso 2890, hurtAccum y PL_HURT_HARD (2048, false) en el nativo, (1024, false) en el port
+  mata2_12_5 llamada 103 paso 2892: tras la llamada del paso 2891, hurtAccum y PL_HURT_HARD (1024, false) en el nativo, (512, false) en el port
+  mata2_12_5 llamada 105 paso 2893: tras la llamada del paso 2892, hurtAccum y PL_HURT_HARD (512, false) en el nativo, (256, false) en el port
+  muere1_12_2 llamada 6 paso 568: tras la llamada del paso 554, hurtAccum y PL_HURT_HARD (3, false) en el nativo, (0, false) en el port
+  muere1_12_2 llamada 8 paso 582: tras la llamada del paso 568, hurtAccum y PL_HURT_HARD (24, false) en el nativo, (0, false) en el port
+  muere1_12_2 llamada 10 paso 596: tras la llamada del paso 582, hurtAccum y PL_HURT_HARD (24, false) en el nativo, (0, false) en el port
+  muere1_12_2 llamada 14 paso 1424: tras la llamada del paso 1421, hurtAccum y PL_HURT_HARD (65536, false) en el nativo, (8192, false) en el port
+  muere1_12_2 llamada 16 paso 1425: tras la llamada del paso 1424, hurtAccum y PL_HURT_HARD (32768, false) en el nativo, (16384, false) en el port
+  muere1_12_2 llamada 18 paso 1426: tras la llamada del paso 1425, hurtAccum y PL_HURT_HARD (16384, false) en el nativo, (8192, false) en el port
+  parado_12_2 llamada 6 paso 568: tras la llamada del paso 554, hurtAccum y PL_HURT_HARD (3, false) en el nativo, (0, false) en el port
+  parado_12_2 llamada 8 paso 582: tras la llamada del paso 568, hurtAccum y PL_HURT_HARD (24, false) en el nativo, (0, false) en el port
+  parado_12_2 llamada 10 paso 596: tras la llamada del paso 582, hurtAccum y PL_HURT_HARD (24, false) en el nativo, (0, false) en el port
+  parado_12_2 llamada 14 paso 1424: tras la llamada del paso 1421, hurtAccum y PL_HURT_HARD (65536, false) en el nativo, (8192, false) en el port
+  parado_12_2 llamada 16 paso 1425: tras la llamada del paso 1424, hurtAccum y PL_HURT_HARD (32768, false) en el nativo, (16384, false) en el port
+  parado_12_2 llamada 18 paso 1426: tras la llamada del paso 1425, hurtAccum y PL_HURT_HARD (16384, false) en el nativo, (8192, false) en el port
+  rebote_12_2 llamada 6 paso 568: tras la llamada del paso 554, hurtAccum y PL_HURT_HARD (3, false) en el nativo, (0, false) en el port
+  rebote_12_2 llamada 8 paso 582: tras la llamada del paso 568, hurtAccum y PL_HURT_HARD (24, false) en el nativo, (0, false) en el port
+  rebote_12_2 llamada 10 paso 596: tras la llamada del paso 582, hurtAccum y PL_HURT_HARD (24, false) en el nativo, (0, false) en el port
+  rebote_12_2 llamada 14 paso 1424: tras la llamada del paso 1421, hurtAccum y PL_HURT_HARD (65536, false) en el nativo, (8192, false) en el port
+  rebote_12_2 llamada 16 paso 1425: tras la llamada del paso 1424, hurtAccum y PL_HURT_HARD (32768, false) en el nativo, (16384, false) en el port
+  rebote_12_2 llamada 18 paso 1426: tras la llamada del paso 1425, hurtAccum y PL_HURT_HARD (16384, false) en el nativo, (8192, false) en el port
+  recoger_12_2 llamada 23 paso 1368: tras la llamada del paso 1367, hurtAccum y PL_HURT_HARD (262144, false) en el nativo, (131072, false) en el port
+  recoger_12_2 llamada 25 paso 1369: tras la llamada del paso 1368, hurtAccum y PL_HURT_HARD (131072, false) en el nativo, (65536, false) en el port
+  recoger_12_2 llamada 27 paso 1370: tras la llamada del paso 1369, hurtAccum y PL_HURT_HARD (65536, false) en el nativo, (32768, false) en el port
+  recoger_12_2 llamada 29 paso 1371: tras la llamada del paso 1370, hurtAccum y PL_HURT_HARD (32768, false) en el nativo, (16384, false) en el port
+  recoger_12_2 llamada 33 paso 1397: tras la llamada del paso 1396, hurtAccum y PL_HURT_HARD (262144, false) en el nativo, (131072, false) en el port
+  recoger_12_2 llamada 35 paso 1398: tras la llamada del paso 1397, hurtAccum y PL_HURT_HARD (131072, false) en el nativo, (65536, false) en el port
+  recoger_12_2 llamada 37 paso 1399: tras la llamada del paso 1398, hurtAccum y PL_HURT_HARD (65536, false) en el nativo, (32768, false) en el port
+  recoger_12_2 llamada 39 paso 1400: tras la llamada del paso 1399, hurtAccum y PL_HURT_HARD (32768, false) en el nativo, (16384, false) en el port
+  recoger_12_2 llamada 41 paso 1401: tras la llamada del paso 1400, hurtAccum y PL_HURT_HARD (16384, false) en el nativo, (8192, false) en el port
+  recoger_12_2 llamada 43 paso 1402: tras la llamada del paso 1401, hurtAccum y PL_HURT_HARD (8192, false) en el nativo, (4096, false) en el port
+  recoger_12_2 llamada 45 paso 1403: tras la llamada del paso 1402, hurtAccum y PL_HURT_HARD (4096, false) en el nativo, (2048, false) en el port
+  recoger_12_2 llamada 47 paso 1404: tras la llamada del paso 1403, hurtAccum y PL_HURT_HARD (2048, false) en el nativo, (1024, false) en el port
+  recoger_12_2 llamada 49 paso 1405: tras la llamada del paso 1404, hurtAccum y PL_HURT_HARD (1024, false) en el nativo, (512, false) en el port
+  recoger_12_3 llamada 2 paso 343: tras la llamada del paso 329, hurtAccum y PL_HURT_HARD (3, false) en el nativo, (0, false) en el port
+  recoger_12_3 llamada 7 paso 4160: tras la llamada del paso 4159, hurtAccum y PL_HURT_HARD (262144, false) en el nativo, (131072, false) en el port
+  recoger_12_3 llamada 9 paso 4161: tras la llamada del paso 4160, hurtAccum y PL_HURT_HARD (131072, false) en el nativo, (65536, false) en el port
+  recoger_12_3 llamada 11 paso 4162: tras la llamada del paso 4161, hurtAccum y PL_HURT_HARD (65536, false) en el nativo, (32768, false) en el port
+  recoger_12_3 llamada 13 paso 4163: tras la llamada del paso 4162, hurtAccum y PL_HURT_HARD (32768, false) en el nativo, (16384, false) en el port
+  recoger_12_3 llamada 15 paso 4174: tras la llamada del paso 4163, hurtAccum y PL_HURT_HARD (16, false) en el nativo, (0, false) en el port
+  recoger_12_3 llamada 17 paso 4175: tras la llamada del paso 4174, hurtAccum y PL_HURT_HARD (262152, false) en el nativo, (131076, false) en el port
+  recoger_12_3 llamada 19 paso 4190: tras la llamada del paso 4175, hurtAccum y PL_HURT_HARD (8, false) en el nativo, (0, false) en el port
+  recoger_12_3 llamada 21 paso 4191: tras la llamada del paso 4190, hurtAccum y PL_HURT_HARD (4, false) en el nativo, (2, false) en el port
+  suelta_12_2 llamada 6 paso 568: tras la llamada del paso 554, hurtAccum y PL_HURT_HARD (3, false) en el nativo, (0, false) en el port
+  suelta_12_2 llamada 8 paso 582: tras la llamada del paso 568, hurtAccum y PL_HURT_HARD (24, false) en el nativo, (0, false) en el port
+  suelta_12_2 llamada 10 paso 596: tras la llamada del paso 582, hurtAccum y PL_HURT_HARD (24, false) en el nativo, (0, false) en el port
+  suelta_12_2 llamada 14 paso 1424: tras la llamada del paso 1421, hurtAccum y PL_HURT_HARD (65536, false) en el nativo, (8192, false) en el port
+  suelta_12_2 llamada 16 paso 1425: tras la llamada del paso 1424, hurtAccum y PL_HURT_HARD (32768, false) en el nativo, (16384, false) en el port
+  suelta_12_2 llamada 18 paso 1426: tras la llamada del paso 1425, hurtAccum y PL_HURT_HARD (16384, false) en el nativo, (8192, false) en el port
+  tipo_12_1_301 llamada 41 paso 1267: tras la llamada del paso 1256, hurtAccum y PL_HURT_HARD (76, false) en el nativo, (0, false) en el port
+  tipo_12_1_301 llamada 69 paso 2430: tras la llamada del paso 2429, hurtAccum y PL_HURT_HARD (34986, false) en el nativo, (17493, false) en el port
+  tipo_12_1_301 llamada 70 paso 2431: tras la llamada del paso 2430, hurtAccum y PL_HURT_HARD (18517, false) en el nativo, (9258, false) en el port
+  tipo_12_1_301 llamada 71 paso 2432: tras la llamada del paso 2431, hurtAccum y PL_HURT_HARD (10282, false) en el nativo, (5141, false) en el port
+  tipo_12_1_301 llamada 72 paso 2433: tras la llamada del paso 2432, hurtAccum y PL_HURT_HARD (7189, false) en el nativo, (3594, false) en el port
+  tipo_12_1_301 llamada 73 paso 2434: tras la llamada del paso 2433, hurtAccum y PL_HURT_HARD (5642, false) en el nativo, (2821, false) en el port
+  tipo_12_1_301 llamada 74 paso 2435: tras la llamada del paso 2434, hurtAccum y PL_HURT_HARD (4869, false) en el nativo, (2434, false) en el port
+  tipo_12_1_301 llamada 75 paso 2436: tras la llamada del paso 2435, hurtAccum y PL_HURT_HARD (4482, false) en el nativo, (2241, false) en el port
+  tipo_12_1_301 llamada 76 paso 2437: tras la llamada del paso 2436, hurtAccum y PL_HURT_HARD (4289, false) en el nativo, (2144, false) en el port
+  tipo_12_1_301 llamada 77 paso 2438: tras la llamada del paso 2437, hurtAccum y PL_HURT_HARD (4192, false) en el nativo, (2096, false) en el port
+  tipo_12_1_301 llamada 78 paso 2439: tras la llamada del paso 2438, hurtAccum y PL_HURT_HARD (4144, false) en el nativo, (2072, false) en el port
+  tipo_12_1_301 llamada 79 paso 2440: tras la llamada del paso 2439, hurtAccum y PL_HURT_HARD (4120, false) en el nativo, (2060, false) en el port
+  tipo_12_1_301 llamada 80 paso 2441: tras la llamada del paso 2440, hurtAccum y PL_HURT_HARD (4108, false) en el nativo, (2054, false) en el port
+  tipo_12_1_301 llamada 81 paso 2442: tras la llamada del paso 2441, hurtAccum y PL_HURT_HARD (4102, false) en el nativo, (2051, false) en el port
+  tipo_12_1_301 llamada 82 paso 2443: tras la llamada del paso 2442, hurtAccum y PL_HURT_HARD (4099, false) en el nativo, (2049, false) en el port
+  tipo_12_1_301 llamada 83 paso 2444: tras la llamada del paso 2443, hurtAccum y PL_HURT_HARD (4097, false) en el nativo, (2048, false) en el port
+  tipo_12_1_301 llamada 84 paso 2445: tras la llamada del paso 2444, hurtAccum y PL_HURT_HARD (4096, false) en el nativo, (2048, false) en el port
+  tipo_12_1_301 llamada 85 paso 2446: tras la llamada del paso 2445, hurtAccum y PL_HURT_HARD (4096, false) en el nativo, (2048, false) en el port
+  tipo_12_1_301 llamada 86 paso 2447: tras la llamada del paso 2446, hurtAccum y PL_HURT_HARD (4096, false) en el nativo, (2048, false) en el port
+  tipo_12_1_301 llamada 87 paso 2448: tras la llamada del paso 2447, hurtAccum y PL_HURT_HARD (4096, false) en el nativo, (2048, false) en el port
+  tipo_12_1_301 llamada 88 paso 2449: tras la llamada del paso 2448, hurtAccum y PL_HURT_HARD (4096, false) en el nativo, (2048, false) en el port
+  tipo_12_1_301 llamada 89 paso 2450: tras la llamada del paso 2449, hurtAccum y PL_HURT_HARD (4096, false) en el nativo, (2048, false) en el port
+  tipo_12_1_301 llamada 90 paso 2451: tras la llamada del paso 2450, hurtAccum y PL_HURT_HARD (4096, false) en el nativo, (2048, false) en el port
+  tipo_12_1_301 llamada 91 paso 2452: tras la llamada del paso 2451, hurtAccum y PL_HURT_HARD (4096, false) en el nativo, (2048, false) en el port
+  tipo_12_1_301 llamada 92 paso 2453: tras la llamada del paso 2452, hurtAccum y PL_HURT_HARD (4096, false) en el nativo, (2048, false) en el port
+  tipo_12_1_301 llamada 93 paso 2454: tras la llamada del paso 2453, hurtAccum y PL_HURT_HARD (4096, false) en el nativo, (2048, false) en el port
+  tipo_12_5_305 llamada 12 paso 657: tras la llamada del paso 653, hurtAccum y PL_HURT_HARD (2457, false) en el nativo, (153, false) en el port
+  tipo_12_5_305 llamada 28 paso 1440: tras la llamada del paso 1439, hurtAccum y PL_HURT_HARD (409600, false) en el nativo, (204800, false) en el port
+  tipo_12_5_305 llamada 29 paso 1441: tras la llamada del paso 1440, hurtAccum y PL_HURT_HARD (546474, false) en el nativo, (273237, false) en el port
+
+thread 'player_on_damage_herida' (6944) panicked at tools\oraculo\tests\t9_partida.rs:915:5:
+azar_12_1 llamada 130 paso 2504: tras la llamada del paso 2503, hurtAccum y PL_HURT_HARD (409600, false) en el nativo, (204800, false) en el port
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test player_on_damage_herida ... FAILED
+player_fire: 81 disparos, de las ranuras {0, 2}
+player_fire: 4290 llamadas
+test player_fire ... ok
+
+failures:
+
+failures:
+    player_on_damage_herida
+
+test result: FAILED. 31 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 220.73s
+
+error: test failed, to rerun pass `-p oraculo --test t9_partida`
+error: 1 target failed:
+    `-p oraculo --test t9_partida`
+

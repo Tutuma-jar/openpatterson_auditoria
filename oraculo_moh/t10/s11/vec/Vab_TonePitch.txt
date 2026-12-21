@@ -1,0 +1,2049 @@
+# Vab_TonePitch src/shell/sound.c:282 firma: u16 vag:s32 ps:s32 hdr:p
+llamada 1 paso=0
+  desde Vab_Open
+  arg vag:s32=0
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 2 paso=0
+  desde Vab_Open
+  arg vag:s32=1
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 3 paso=0
+  desde Vab_Open
+  arg vag:s32=2
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 4 paso=0
+  desde Vab_Open
+  arg vag:s32=3
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 5 paso=0
+  desde Vab_Open
+  arg vag:s32=4
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 6 paso=0
+  desde Vab_Open
+  arg vag:s32=5
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 7 paso=0
+  desde Vab_Open
+  arg vag:s32=6
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 8 paso=0
+  desde Vab_Open
+  arg vag:s32=7
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 9 paso=0
+  desde Vab_Open
+  arg vag:s32=8
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 10 paso=0
+  desde Vab_Open
+  arg vag:s32=9
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 11 paso=0
+  desde Vab_Open
+  arg vag:s32=10
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 12 paso=0
+  desde Vab_Open
+  arg vag:s32=11
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 13 paso=0
+  desde Vab_Open
+  arg vag:s32=12
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 14 paso=0
+  desde Vab_Open
+  arg vag:s32=13
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 15 paso=0
+  desde Vab_Open
+  arg vag:s32=14
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 16 paso=0
+  desde Vab_Open
+  arg vag:s32=15
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 17 paso=0
+  desde Vab_Open
+  arg vag:s32=16
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 18 paso=0
+  desde Vab_Open
+  arg vag:s32=17
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 19 paso=0
+  desde Vab_Open
+  arg vag:s32=18
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 20 paso=0
+  desde Vab_Open
+  arg vag:s32=19
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 21 paso=0
+  desde Vab_Open
+  arg vag:s32=20
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 22 paso=0
+  desde Vab_Open
+  arg vag:s32=21
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 23 paso=0
+  desde Vab_Open
+  arg vag:s32=22
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 24 paso=0
+  desde Vab_Open
+  arg vag:s32=23
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 25 paso=0
+  desde Vab_Open
+  arg vag:s32=24
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 26 paso=0
+  desde Vab_Open
+  arg vag:s32=25
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 27 paso=0
+  desde Vab_Open
+  arg vag:s32=26
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 28 paso=0
+  desde Vab_Open
+  arg vag:s32=27
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 29 paso=0
+  desde Vab_Open
+  arg vag:s32=28
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 30 paso=0
+  desde Vab_Open
+  arg vag:s32=29
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 31 paso=0
+  desde Vab_Open
+  arg vag:s32=30
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 32 paso=0
+  desde Vab_Open
+  arg vag:s32=31
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 33 paso=0
+  desde Vab_Open
+  arg vag:s32=32
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 34 paso=0
+  desde Vab_Open
+  arg vag:s32=33
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 35 paso=0
+  desde Vab_Open
+  arg vag:s32=34
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 36 paso=0
+  desde Vab_Open
+  arg vag:s32=35
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 37 paso=0
+  desde Vab_Open
+  arg vag:s32=36
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 38 paso=0
+  desde Vab_Open
+  arg vag:s32=37
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 39 paso=0
+  desde Vab_Open
+  arg vag:s32=38
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 40 paso=0
+  desde Vab_Open
+  arg vag:s32=39
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 41 paso=0
+  desde Vab_Open
+  arg vag:s32=40
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 42 paso=0
+  desde Vab_Open
+  arg vag:s32=41
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 43 paso=0
+  desde Vab_Open
+  arg vag:s32=42
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 44 paso=0
+  desde Vab_Open
+  arg vag:s32=43
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 45 paso=0
+  desde Vab_Open
+  arg vag:s32=44
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 46 paso=0
+  desde Vab_Open
+  arg vag:s32=45
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 47 paso=0
+  desde Vab_Open
+  arg vag:s32=46
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 48 paso=0
+  desde Vab_Open
+  arg vag:s32=47
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 49 paso=0
+  desde Vab_Open
+  arg vag:s32=48
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 50 paso=0
+  desde Vab_Open
+  arg vag:s32=49
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 51 paso=0
+  desde Vab_Open
+  arg vag:s32=50
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 52 paso=0
+  desde Vab_Open
+  arg vag:s32=51
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 53 paso=0
+  desde Vab_Open
+  arg vag:s32=52
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 54 paso=0
+  desde Vab_Open
+  arg vag:s32=53
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 55 paso=0
+  desde Vab_Open
+  arg vag:s32=54
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 56 paso=0
+  desde Vab_Open
+  arg vag:s32=55
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 57 paso=0
+  desde Vab_Open
+  arg vag:s32=56
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 58 paso=0
+  desde Vab_Open
+  arg vag:s32=57
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 59 paso=0
+  desde Vab_Open
+  arg vag:s32=58
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 60 paso=0
+  desde Vab_Open
+  arg vag:s32=59
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 61 paso=0
+  desde Vab_Open
+  arg vag:s32=60
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 62 paso=0
+  desde Vab_Open
+  arg vag:s32=61
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 63 paso=0
+  desde Vab_Open
+  arg vag:s32=62
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 64 paso=0
+  desde Vab_Open
+  arg vag:s32=63
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 65 paso=0
+  desde Vab_Open
+  arg vag:s32=64
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 66 paso=0
+  desde Vab_Open
+  arg vag:s32=65
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 67 paso=0
+  desde Vab_Open
+  arg vag:s32=66
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 68 paso=0
+  desde Vab_Open
+  arg vag:s32=67
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 69 paso=0
+  desde Vab_Open
+  arg vag:s32=68
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 70 paso=0
+  desde Vab_Open
+  arg vag:s32=69
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 71 paso=0
+  desde Vab_Open
+  arg vag:s32=70
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 72 paso=0
+  desde Vab_Open
+  arg vag:s32=71
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 73 paso=0
+  desde Vab_Open
+  arg vag:s32=72
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 74 paso=0
+  desde Vab_Open
+  arg vag:s32=73
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 75 paso=0
+  desde Vab_Open
+  arg vag:s32=74
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 76 paso=0
+  desde Vab_Open
+  arg vag:s32=75
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 77 paso=0
+  desde Vab_Open
+  arg vag:s32=76
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 78 paso=0
+  desde Vab_Open
+  arg vag:s32=77
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 79 paso=0
+  desde Vab_Open
+  arg vag:s32=78
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 80 paso=0
+  desde Vab_Open
+  arg vag:s32=79
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 81 paso=0
+  desde Vab_Open
+  arg vag:s32=80
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 82 paso=0
+  desde Vab_Open
+  arg vag:s32=81
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 83 paso=0
+  desde Vab_Open
+  arg vag:s32=82
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 84 paso=0
+  desde Vab_Open
+  arg vag:s32=83
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 85 paso=0
+  desde Vab_Open
+  arg vag:s32=84
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 86 paso=0
+  desde Vab_Open
+  arg vag:s32=85
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 87 paso=0
+  desde Vab_Open
+  arg vag:s32=86
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 88 paso=0
+  desde Vab_Open
+  arg vag:s32=87
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 89 paso=0
+  desde Vab_Open
+  arg vag:s32=88
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 90 paso=0
+  desde Vab_Open
+  arg vag:s32=89
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 91 paso=0
+  desde Vab_Open
+  arg vag:s32=90
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 92 paso=0
+  desde Vab_Open
+  arg vag:s32=91
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 93 paso=0
+  desde Vab_Open
+  arg vag:s32=92
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 94 paso=0
+  desde Vab_Open
+  arg vag:s32=93
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 95 paso=0
+  desde Vab_Open
+  arg vag:s32=94
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 96 paso=0
+  desde Vab_Open
+  arg vag:s32=95
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 97 paso=0
+  desde Vab_Open
+  arg vag:s32=96
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 98 paso=0
+  desde Vab_Open
+  arg vag:s32=97
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 99 paso=0
+  desde Vab_Open
+  arg vag:s32=98
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 100 paso=0
+  desde Vab_Open
+  arg vag:s32=99
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 101 paso=0
+  desde Vab_Open
+  arg vag:s32=100
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 102 paso=0
+  desde Vab_Open
+  arg vag:s32=101
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 103 paso=0
+  desde Vab_Open
+  arg vag:s32=102
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 104 paso=0
+  desde Vab_Open
+  arg vag:s32=103
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 105 paso=0
+  desde Vab_Open
+  arg vag:s32=104
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 106 paso=0
+  desde Vab_Open
+  arg vag:s32=105
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 107 paso=0
+  desde Vab_Open
+  arg vag:s32=106
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 108 paso=0
+  desde Vab_Open
+  arg vag:s32=107
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 109 paso=0
+  desde Vab_Open
+  arg vag:s32=108
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 110 paso=0
+  desde Vab_Open
+  arg vag:s32=109
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 111 paso=0
+  desde Vab_Open
+  arg vag:s32=110
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 112 paso=0
+  desde Vab_Open
+  arg vag:s32=111
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 113 paso=0
+  desde Vab_Open
+  arg vag:s32=112
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 114 paso=0
+  desde Vab_Open
+  arg vag:s32=113
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 115 paso=0
+  desde Vab_Open
+  arg vag:s32=114
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 116 paso=0
+  desde Vab_Open
+  arg vag:s32=115
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 117 paso=0
+  desde Vab_Open
+  arg vag:s32=116
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 118 paso=0
+  desde Vab_Open
+  arg vag:s32=117
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 119 paso=0
+  desde Vab_Open
+  arg vag:s32=118
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 120 paso=0
+  desde Vab_Open
+  arg vag:s32=119
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 121 paso=0
+  desde Vab_Open
+  arg vag:s32=120
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 122 paso=0
+  desde Vab_Open
+  arg vag:s32=121
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 123 paso=0
+  desde Vab_Open
+  arg vag:s32=122
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 124 paso=0
+  desde Vab_Open
+  arg vag:s32=123
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 125 paso=0
+  desde Vab_Open
+  arg vag:s32=124
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 126 paso=0
+  desde Vab_Open
+  arg vag:s32=125
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 127 paso=0
+  desde Vab_Open
+  arg vag:s32=126
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 128 paso=0
+  desde Vab_Open
+  arg vag:s32=127
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 129 paso=0
+  desde Vab_Open
+  arg vag:s32=128
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 130 paso=0
+  desde Vab_Open
+  arg vag:s32=129
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 131 paso=0
+  desde Vab_Open
+  arg vag:s32=130
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 132 paso=0
+  desde Vab_Open
+  arg vag:s32=131
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 133 paso=0
+  desde Vab_Open
+  arg vag:s32=132
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 134 paso=0
+  desde Vab_Open
+  arg vag:s32=133
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 135 paso=0
+  desde Vab_Open
+  arg vag:s32=134
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 136 paso=0
+  desde Vab_Open
+  arg vag:s32=135
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 137 paso=0
+  desde Vab_Open
+  arg vag:s32=136
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 138 paso=0
+  desde Vab_Open
+  arg vag:s32=137
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 139 paso=0
+  desde Vab_Open
+  arg vag:s32=138
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 140 paso=0
+  desde Vab_Open
+  arg vag:s32=139
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 141 paso=0
+  desde Vab_Open
+  arg vag:s32=140
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 142 paso=0
+  desde Vab_Open
+  arg vag:s32=141
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 143 paso=0
+  desde Vab_Open
+  arg vag:s32=142
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 144 paso=0
+  desde Vab_Open
+  arg vag:s32=143
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 145 paso=0
+  desde Vab_Open
+  arg vag:s32=144
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 146 paso=0
+  desde Vab_Open
+  arg vag:s32=145
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 147 paso=0
+  desde Vab_Open
+  arg vag:s32=146
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 148 paso=0
+  desde Vab_Open
+  arg vag:s32=147
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 149 paso=0
+  desde Vab_Open
+  arg vag:s32=148
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 150 paso=0
+  desde Vab_Open
+  arg vag:s32=149
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 151 paso=0
+  desde Vab_Open
+  arg vag:s32=150
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 152 paso=0
+  desde Vab_Open
+  arg vag:s32=151
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 153 paso=0
+  desde Vab_Open
+  arg vag:s32=152
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 154 paso=0
+  desde Vab_Open
+  arg vag:s32=153
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 155 paso=0
+  desde Vab_Open
+  arg vag:s32=154
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 156 paso=0
+  desde Vab_Open
+  arg vag:s32=155
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 157 paso=0
+  desde Vab_Open
+  arg vag:s32=156
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 158 paso=0
+  desde Vab_Open
+  arg vag:s32=157
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 159 paso=0
+  desde Vab_Open
+  arg vag:s32=158
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 160 paso=0
+  desde Vab_Open
+  arg vag:s32=159
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 161 paso=0
+  desde Vab_Open
+  arg vag:s32=160
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 162 paso=0
+  desde Vab_Open
+  arg vag:s32=161
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 163 paso=0
+  desde Vab_Open
+  arg vag:s32=162
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 164 paso=0
+  desde Vab_Open
+  arg vag:s32=163
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 165 paso=0
+  desde Vab_Open
+  arg vag:s32=164
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 166 paso=0
+  desde Vab_Open
+  arg vag:s32=165
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 167 paso=0
+  desde Vab_Open
+  arg vag:s32=166
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 168 paso=0
+  desde Vab_Open
+  arg vag:s32=167
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 169 paso=0
+  desde Vab_Open
+  arg vag:s32=168
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 170 paso=0
+  desde Vab_Open
+  arg vag:s32=169
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 171 paso=0
+  desde Vab_Open
+  arg vag:s32=170
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 172 paso=0
+  desde Vab_Open
+  arg vag:s32=171
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 173 paso=0
+  desde Vab_Open
+  arg vag:s32=172
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 174 paso=0
+  desde Vab_Open
+  arg vag:s32=173
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 175 paso=0
+  desde Vab_Open
+  arg vag:s32=174
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 176 paso=0
+  desde Vab_Open
+  arg vag:s32=175
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 177 paso=0
+  desde Vab_Open
+  arg vag:s32=176
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 178 paso=0
+  desde Vab_Open
+  arg vag:s32=177
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 179 paso=0
+  desde Vab_Open
+  arg vag:s32=178
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 180 paso=0
+  desde Vab_Open
+  arg vag:s32=179
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 181 paso=0
+  desde Vab_Open
+  arg vag:s32=180
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 182 paso=0
+  desde Vab_Open
+  arg vag:s32=181
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 183 paso=0
+  desde Vab_Open
+  arg vag:s32=182
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 184 paso=0
+  desde Vab_Open
+  arg vag:s32=183
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 185 paso=0
+  desde Vab_Open
+  arg vag:s32=184
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 186 paso=0
+  desde Vab_Open
+  arg vag:s32=185
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 187 paso=0
+  desde Vab_Open
+  arg vag:s32=186
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 188 paso=0
+  desde Vab_Open
+  arg vag:s32=187
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 189 paso=0
+  desde Vab_Open
+  arg vag:s32=188
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 190 paso=0
+  desde Vab_Open
+  arg vag:s32=189
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 191 paso=0
+  desde Vab_Open
+  arg vag:s32=190
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 192 paso=0
+  desde Vab_Open
+  arg vag:s32=191
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 193 paso=0
+  desde Vab_Open
+  arg vag:s32=192
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 194 paso=0
+  desde Vab_Open
+  arg vag:s32=193
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 195 paso=0
+  desde Vab_Open
+  arg vag:s32=194
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 196 paso=0
+  desde Vab_Open
+  arg vag:s32=195
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 197 paso=0
+  desde Vab_Open
+  arg vag:s32=196
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 198 paso=0
+  desde Vab_Open
+  arg vag:s32=197
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 199 paso=0
+  desde Vab_Open
+  arg vag:s32=198
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 200 paso=0
+  desde Vab_Open
+  arg vag:s32=199
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 201 paso=0
+  desde Vab_Open
+  arg vag:s32=200
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 202 paso=0
+  desde Vab_Open
+  arg vag:s32=201
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 203 paso=0
+  desde Vab_Open
+  arg vag:s32=202
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 204 paso=0
+  desde Vab_Open
+  arg vag:s32=203
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 205 paso=0
+  desde Vab_Open
+  arg vag:s32=204
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 206 paso=0
+  desde Vab_Open
+  arg vag:s32=205
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 207 paso=0
+  desde Vab_Open
+  arg vag:s32=206
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 208 paso=0
+  desde Vab_Open
+  arg vag:s32=207
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 209 paso=0
+  desde Vab_Open
+  arg vag:s32=208
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 210 paso=0
+  desde Vab_Open
+  arg vag:s32=209
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 211 paso=0
+  desde Vab_Open
+  arg vag:s32=210
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 212 paso=0
+  desde Vab_Open
+  arg vag:s32=211
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 213 paso=0
+  desde Vab_Open
+  arg vag:s32=212
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 214 paso=0
+  desde Vab_Open
+  arg vag:s32=213
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 215 paso=0
+  desde Vab_Open
+  arg vag:s32=214
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 216 paso=0
+  desde Vab_Open
+  arg vag:s32=215
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 217 paso=0
+  desde Vab_Open
+  arg vag:s32=216
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 218 paso=0
+  desde Vab_Open
+  arg vag:s32=217
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 219 paso=0
+  desde Vab_Open
+  arg vag:s32=218
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 220 paso=0
+  desde Vab_Open
+  arg vag:s32=219
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 221 paso=0
+  desde Vab_Open
+  arg vag:s32=220
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 222 paso=0
+  desde Vab_Open
+  arg vag:s32=221
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 223 paso=0
+  desde Vab_Open
+  arg vag:s32=222
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 224 paso=0
+  desde Vab_Open
+  arg vag:s32=223
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 225 paso=0
+  desde Vab_Open
+  arg vag:s32=224
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 226 paso=0
+  desde Vab_Open
+  arg vag:s32=225
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 227 paso=0
+  desde Vab_Open
+  arg vag:s32=226
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 228 paso=0
+  desde Vab_Open
+  arg vag:s32=227
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 229 paso=0
+  desde Vab_Open
+  arg vag:s32=228
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 230 paso=0
+  desde Vab_Open
+  arg vag:s32=229
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 231 paso=0
+  desde Vab_Open
+  arg vag:s32=230
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 232 paso=0
+  desde Vab_Open
+  arg vag:s32=231
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 233 paso=0
+  desde Vab_Open
+  arg vag:s32=232
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 234 paso=0
+  desde Vab_Open
+  arg vag:s32=233
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 235 paso=0
+  desde Vab_Open
+  arg vag:s32=234
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 236 paso=0
+  desde Vab_Open
+  arg vag:s32=235
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 237 paso=0
+  desde Vab_Open
+  arg vag:s32=236
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 238 paso=0
+  desde Vab_Open
+  arg vag:s32=237
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 239 paso=0
+  desde Vab_Open
+  arg vag:s32=238
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 240 paso=0
+  desde Vab_Open
+  arg vag:s32=239
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 241 paso=0
+  desde Vab_Open
+  arg vag:s32=240
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 242 paso=0
+  desde Vab_Open
+  arg vag:s32=241
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 243 paso=0
+  desde Vab_Open
+  arg vag:s32=242
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 244 paso=0
+  desde Vab_Open
+  arg vag:s32=243
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 245 paso=0
+  desde Vab_Open
+  arg vag:s32=244
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 246 paso=0
+  desde Vab_Open
+  arg vag:s32=245
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 247 paso=0
+  desde Vab_Open
+  arg vag:s32=246
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 248 paso=0
+  desde Vab_Open
+  arg vag:s32=247
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 249 paso=0
+  desde Vab_Open
+  arg vag:s32=248
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 250 paso=0
+  desde Vab_Open
+  arg vag:s32=249
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 251 paso=0
+  desde Vab_Open
+  arg vag:s32=250
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 252 paso=0
+  desde Vab_Open
+  arg vag:s32=251
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 253 paso=0
+  desde Vab_Open
+  arg vag:s32=252
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 254 paso=0
+  desde Vab_Open
+  arg vag:s32=253
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 255 paso=0
+  desde Vab_Open
+  arg vag:s32=254
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048
+llamada 256 paso=0
+  desde Vab_Open
+  arg vag:s32=255
+  arg ps:s32=0
+  arg hdr:p=ram:800E4360
+  *hdr[0..32]=70 42 41 56 05 00 00 00 00 00 00 00 60 4A 07 00 EE EE 00 00 00 00 35 00 00 00 00 00 FF FF FF FF
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=2048

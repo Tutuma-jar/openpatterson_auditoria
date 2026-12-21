@@ -1,0 +1,5 @@
+﻿13:09:56 nuevo t4_m04: 35 s, pico 1.0 GB, mÃ­nimo libre 9.0 GB, salida 
+13:18:55 base t4_m04: 539 s, pico 0.0 GB, mÃ­nimo libre 0.0 GB, salida 
+13:19:33 nuevo t5_m03: 38 s, pico 1.7 GB, mÃ­nimo libre 9.0 GB, salida 
+13:23:26 base t5_m03: 233 s, pico 0.0 GB, mÃ­nimo libre 5.0 GB, salida 
+fin

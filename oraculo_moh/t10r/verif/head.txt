@@ -1,0 +1,1 @@
+8036f68 oraculo: Compara con el nativo las cuentas sueltas de la shell (T10) (0 cambios)

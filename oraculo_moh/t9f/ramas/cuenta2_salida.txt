@@ -1,0 +1,295 @@
+== Powerup_Update: 6834 llamadas en vectores; nativas totales 2903467
+   B1 timer!=-1 descuenta: 11   e.g. caduca_12_1_301:1795, caduca_12_1_301:1796, caduca_12_1_301:1797, caduca_12_1_301:1798
+   B2 llega a 0 -> Taken: 1   e.g. caduca_12_1_301:1805
+   B2a Taken borra (respawn -1): 1   e.g. caduca_12_1_301:1805
+   comparadas: 6834   e.g. caduca_12_1_301:1795, caduca_12_1_301:1795, caduca_12_1_301:1795, caduca_12_1_301:1795
+   timer==-1 (trivial): 6823   e.g. caduca_12_1_301:1795, caduca_12_1_301:1795, caduca_12_1_301:1795, caduca_12_1_301:1795
+== Powerup_UpdateFalling: 5146 llamadas en vectores; nativas totales 143004
+   B1 encuentra suelo y se posa: 13   e.g. caida_12_1_301:32, caida_12_1_301:32, caida_12_1_301:32, caida_12_1_301:32
+   busca suelo (paso%32==0): 15   e.g. caida_12_1_301:32, caida_12_1_301:32, caida_12_1_301:32, caida_12_1_301:32
+   comparadas: 5146   e.g. caida_12_1_301:31, caida_12_1_301:31, caida_12_1_301:31, caida_12_1_301:31
+   no encuentra suelo (sigue cayendo): 2   e.g. caida_12_1_301:32, toma_12_2_633:640
+   tipadas(timer comparado): 4846   e.g. caida_12_1_301:31, caida_12_1_301:31, caida_12_1_301:31, caida_12_1_301:31
+== Powerup_UpdateHidden: 3912 llamadas en vectores; nativas totales 269909
+   B1 descuenta: 3912   e.g. caduca_12_1_301:1795, caduca_12_1_301:1796, caduca_12_1_301:1797, caduca_12_1_301:1798
+   comparadas: 3912   e.g. caduca_12_1_301:1795, caduca_12_1_301:1796, caduca_12_1_301:1797, caduca_12_1_301:1798
+== Powerup_Announce: 179 llamadas en vectores; nativas totales 237
+   B1 inList con numPowerups=1: 15   e.g. lento_12_2:1673, mata2_12_2:1660, mata2_12_2:4658, mata2_12_5:1546
+   B1 inList con numPowerups=2: 1   e.g. pausa_12_5_2075:2075
+   B1 inList con texto comparado: 16   e.g. lento_12_2:1673, mata2_12_2:1660, mata2_12_2:4658, mata2_12_5:1546
+   B1 inList!=0: 16   e.g. lento_12_2:1673, mata2_12_2:1660, mata2_12_2:4658, mata2_12_5:1546
+   B1' inList, numPowerups!=1 y texto comparado (desplaza): 1   e.g. pausa_12_5_2075:2075
+   B2 con texto comparado: 143   e.g. apuntar_level2p_12_1:811, apuntar_level2p_12_1:1485, azar_12_1:995, azar_12_1:1001
+   B2 inList==0: 163   e.g. apuntar_level2p_12_1:811, apuntar_level2p_12_1:1485, azar_12_1:995, azar_12_1:1001
+   B3 announceSnd>=0 (voz, comparada siempre): 179   e.g. apuntar_level2p_12_1:811, apuntar_level2p_12_1:1485, azar_12_1:995, azar_12_1:1001
+   B4 kind<3 tono 0x10000: 162   e.g. apuntar_level2p_12_1:811, apuntar_level2p_12_1:1485, azar_12_1:995, azar_12_1:1001
+   B5 kind>=3 tono 0x8000: 17   e.g. cambio_12_2:1608, lento_12_2:1673, mata2_12_2:1660, mata2_12_2:4658
+   comparadas: 179   e.g. apuntar_level2p_12_1:811, apuntar_level2p_12_1:1485, azar_12_1:995, azar_12_1:1001
+== Powerup_Taken: 209 llamadas en vectores; nativas totales 266
+   B1 respawn -1 borra: 48   e.g. azar_12_1:3407, azar_12_4:2551, azar_12_5:3479, caduca_12_1_301:1805
+   B2 esconde, timer=respawn: 161   e.g. apuntar_level2p_12_1:811, apuntar_level2p_12_1:1485, azar_12_1:995, azar_12_1:1001
+   comparadas: 209   e.g. apuntar_level2p_12_1:811, apuntar_level2p_12_1:1485, azar_12_1:995, azar_12_1:1001
+   desde Powerup_OnTouchAchilles: 4   e.g. mata2_12_5:1546, vuelta_12_5a:1546, vuelta_12_5b:1546, vuelta_12_5c:1546
+   desde Powerup_OnTouchAmmo: 151   e.g. apuntar_level2p_12_1:811, apuntar_level2p_12_1:1485, azar_12_1:995, azar_12_1:1001
+   desde Powerup_OnTouchBlink: 1   e.g. muere1_12_2:1597
+   desde Powerup_OnTouchDamageDown: 1   e.g. toma_12_2_633:633
+   desde Powerup_OnTouchDamageUp: 2   e.g. mata2_12_5:4594, recoger_12_3:4937
+   desde Powerup_OnTouchDrop: 1   e.g. suelta_12_2:1660
+   desde Powerup_OnTouchFireRate: 1   e.g. mata2_12_2:4658
+   desde Powerup_OnTouchForce: 1   e.g. mata2_12_2:1660
+   desde Powerup_OnTouchFreeze: 1   e.g. parado_12_2:1659
+   desde Powerup_OnTouchHealth: 10   e.g. mata2_12_3:338, mata2_12_3:4227, mata2_12_3:5301, pot_12_1_301:1848
+   desde Powerup_OnTouchRandom: 2   e.g. pausa_12_5_2075:2075, recoger_12_2:1417
+   desde Powerup_OnTouchReverse: 1   e.g. mata2_12_5:2905
+   desde Powerup_OnTouchRicochet: 1   e.g. rebote_12_2:1661
+   desde Powerup_OnTouchSlow: 1   e.g. lento_12_2:1673
+   desde Powerup_OnTouchSwapAmmo: 1   e.g. cambio_12_2:1608
+   desde Powerup_Update: 30   e.g. azar_12_1:3407, azar_12_4:2551, azar_12_5:3479, caduca_12_1_301:1805
+== Powerup_CanTake: 3682 llamadas en vectores; nativas totales 7556
+   B1 vuelve 1: 3064   e.g. apuntar_level2p_12_1:811, apuntar_level2p_12_1:1485, apuntar_level2p_12_1:1702, apuntar_level2p_12_1:1703
+   B2 vuelve 0 (rechazo): 618   e.g. azar_12_1:2507, azar_12_1:2508, azar_12_1:2509, azar_12_1:2510
+   comparadas: 3682   e.g. apuntar_level2p_12_1:811, apuntar_level2p_12_1:1485, apuntar_level2p_12_1:1702, apuntar_level2p_12_1:1703
+== Powerup_OnTouchHealth: 2953 llamadas en vectores; nativas totales 6651
+   B1 con Taken comparado (respawn tipado): 8   e.g. mata2_12_3:338, mata2_12_3:4227, mata2_12_3:5301, recoger_12_3:338
+   B1 sin tope (tipada): 1   e.g. tipo_12_5_305:688
+   B1 suma salud y Taken: 10   e.g. mata2_12_3:338, mata2_12_3:4227, mata2_12_3:5301, pot_12_1_301:1848
+   B2 tope 0x200000 (tipada): 7   e.g. mata2_12_3:338, mata2_12_3:4227, mata2_12_3:5301, recoger_12_3:338
+   B2? acaba en 0x200000 (sin tipar): 1   e.g. pot_12_1_301:1848
+   llamadas: 2953   e.g. apuntar_level2p_12_1:1702, apuntar_level2p_12_1:1703, apuntar_level2p_12_1:1704, apuntar_level2p_12_1:1705
+   salud llena -> 0 (rechazo): 2943   e.g. apuntar_level2p_12_1:1702, apuntar_level2p_12_1:1703, apuntar_level2p_12_1:1704, apuntar_level2p_12_1:1705
+   vivo sin tipar (clase por esfera, puede saltarse): 2357   e.g. apuntar_level2p_12_1:1702, apuntar_level2p_12_1:1703, apuntar_level2p_12_1:1704, apuntar_level2p_12_1:1705
+   vivo tipada (clase segura): 596   e.g. mata2_12_3:260, mata2_12_3:261, mata2_12_3:262, mata2_12_3:263
+== Powerup_OnTouchAmmo: 151 llamadas en vectores; nativas totales 184
+   B1 da municion (AddAmmo) y Taken: 151   e.g. apuntar_level2p_12_1:811, apuntar_level2p_12_1:1485, azar_12_1:995, azar_12_1:1001
+   B1 la municion cambia: 151   e.g. apuntar_level2p_12_1:811, apuntar_level2p_12_1:1485, azar_12_1:995, azar_12_1:1001
+   llamadas: 151   e.g. apuntar_level2p_12_1:811, apuntar_level2p_12_1:1485, azar_12_1:995, azar_12_1:1001
+   vivo sin tipar: 108   e.g. apuntar_level2p_12_1:811, apuntar_level2p_12_1:1485, azar_12_1:995, azar_12_1:1001
+   vivo tipada: 43   e.g. cambio_12_2:885, lento_12_2:885, mata2_12_2:885, mata2_12_2:3809
+== Powerup_InitHealth: 205 llamadas en vectores; nativas totales 225
+   B1 u.health escrita (comparada): 205   e.g. apuntar_level2p_12_1:0, apuntar_level2p_12_1:0, apuntar_level2p_12_1:0, apuntar_level2p_12_1:0
+   B2 life=-1 escrita (no se compara en esta prueba): 205   e.g. apuntar_level2p_12_1:0, apuntar_level2p_12_1:0, apuntar_level2p_12_1:0, apuntar_level2p_12_1:0
+   comparadas: 205   e.g. apuntar_level2p_12_1:0, apuntar_level2p_12_1:0, apuntar_level2p_12_1:0, apuntar_level2p_12_1:0
+   u.fx.param=16: 37   e.g. apuntar_level2p_12_1:0, azar_12_1:0, azar_12_2:0, azar_12_3:0
+   u.fx.param=4: 126   e.g. apuntar_level2p_12_1:0, apuntar_level2p_12_1:0, apuntar_level2p_12_1:0, azar_12_1:0
+   u.fx.param=8: 42   e.g. apuntar_level2p_12_1:0, azar_12_1:0, azar_12_2:0, azar_12_3:0
+== Powerup_InitAmmo: 410 llamadas en vectores; nativas totales 443
+   B1 arma en ranuras: u.ammo, life -1: 410   e.g. apuntar_level2p_12_1:0, apuntar_level2p_12_1:0, apuntar_level2p_12_1:0, apuntar_level2p_12_1:0
+   comparadas: 410   e.g. apuntar_level2p_12_1:0, apuntar_level2p_12_1:0, apuntar_level2p_12_1:0, apuntar_level2p_12_1:0
+== Powerup_InitWeaponAmmo: 460 llamadas en vectores; nativas totales 500
+   B1 arma en ranuras y g_Weapons[].ammo cambia (comparada): 183   e.g. apuntar_level2p_12_1:0, apuntar_level2p_12_1:0, apuntar_level2p_12_1:0, apuntar_level2p_12_1:0
+   B1/B2 sin cambio de g_Weapons (arma ausente o mismo valor: no se compara): 277   e.g. apuntar_level2p_12_1:0, apuntar_level2p_12_1:0, apuntar_level2p_12_1:0, apuntar_level2p_12_1:0
+   comparadas: 460   e.g. apuntar_level2p_12_1:0, apuntar_level2p_12_1:0, apuntar_level2p_12_1:0, apuntar_level2p_12_1:0
+== Powerups_ShowList: 39 llamadas en vectores; nativas totales 99
+   B1 gris (time<0): 16   e.g. lento_12_2:1673, mata2_12_2:1660, mata2_12_2:4658, mata2_12_5:1546
+   B2 apagandose (0<=time<=200): 6   e.g. mata2_12_2:2713, mata2_12_2:5713, mata2_12_5:2618, mata2_12_5:3316
+   B3 claro (time>200): 11   e.g. mata2_12_2:1713, mata2_12_2:4713, mata2_12_5:1618, mata2_12_5:2916
+   comparadas: 39   e.g. lento_12_2:1673, mata2_12_2:1660, mata2_12_2:1713, mata2_12_2:2713
+   lista vacia: 6   e.g. mata2_12_2:2913, mata2_12_2:5913, mata2_12_5:2818, mata2_12_5:3516
+== Powerup_Grant: 16 llamadas en vectores; nativas totales 32
+   B1 bueno -> dueno (hPlayer): 9   e.g. mata2_12_2:4658, mata2_12_5:1546, mata2_12_5:4594, muere1_12_2:1597
+   B2 malo -> rival: 7   e.g. lento_12_2:1673, mata2_12_2:1660, mata2_12_5:2905, parado_12_2:1659
+   B4 nuevo (numPowerups 0->1): 15   e.g. lento_12_2:1673, mata2_12_2:1660, mata2_12_2:4658, mata2_12_5:1546
+   B4 nuevo (numPowerups 1->2): 1   e.g. pausa_12_5_2075:2075
+   B4 nuevo con lista no vacia: 1   e.g. pausa_12_5_2075:2075
+   B6 alguno muerto: tiempo negativo: 16   e.g. lento_12_2:1673, mata2_12_2:1660, mata2_12_2:4658, mata2_12_5:1546
+   FORCE g_PushDir cambia: 1   e.g. mata2_12_2:1660
+   REVERSE/RANDOM mandos cambian: 3   e.g. mata2_12_5:2905, pausa_12_5_2075:2075, recoger_12_2:1417
+   comparadas: 16   e.g. lento_12_2:1673, mata2_12_2:1660, mata2_12_2:4658, mata2_12_5:1546
+   kind=10: 1   e.g. parado_12_2:1659
+   kind=11: 1   e.g. lento_12_2:1673
+   kind=12: 1   e.g. mata2_12_5:2905
+   kind=13: 2   e.g. pausa_12_5_2075:2075, recoger_12_2:1417
+   kind=14: 1   e.g. mata2_12_2:1660
+   kind=15: 1   e.g. muere1_12_2:1597
+   kind=3: 1   e.g. mata2_12_2:4658
+   kind=4: 4   e.g. mata2_12_5:1546, vuelta_12_5a:1546, vuelta_12_5b:1546, vuelta_12_5c:1546
+   kind=5: 1   e.g. rebote_12_2:1661
+   kind=6: 2   e.g. mata2_12_5:4594, recoger_12_3:4937
+   kind=7: 1   e.g. toma_12_2_633:633
+   param damageDownShift: 1   e.g. toma_12_2_633:633
+   param damageUpShift: 2   e.g. mata2_12_5:4594, recoger_12_3:4937
+   param fireShift: 1   e.g. mata2_12_2:4658
+   param slowShift: 1   e.g. lento_12_2:1673
+== Powerups_Pause: 49 llamadas en vectores; nativas totales 68
+   B1 alguno time>0 -> negativo: 1   e.g. pausa_12_5_2075:2075
+   comparadas: 49   e.g. azar_12_1:2507, azar_12_2:3292, azar_12_4:1651, azar_12_4:3154
+   lista vacia (trivial): 48   e.g. azar_12_1:2507, azar_12_2:3292, azar_12_4:1651, azar_12_4:3154
+   numPowerups>0: 1   e.g. pausa_12_5_2075:2075
+== Powerups_Resume: 417 llamadas en vectores; nativas totales 480
+   B1 alguno time<0 -> positivo: 11   e.g. mata2_12_2:1713, mata2_12_2:4713, mata2_12_5:1618, mata2_12_5:2916
+   comparadas: 417   e.g. apuntar_level2p_12_1:0, apuntar_level2p_12_1:0, apuntar_level2p_12_1:0, apuntar_level2p_12_1:0
+   lista vacia (trivial): 406   e.g. apuntar_level2p_12_1:0, apuntar_level2p_12_1:0, apuntar_level2p_12_1:0, apuntar_level2p_12_1:0
+   numPowerups>0: 11   e.g. mata2_12_2:1713, mata2_12_2:4713, mata2_12_5:1618, mata2_12_5:2916
+== Powerups_Update: 7917 llamadas en vectores; nativas totales 464818
+   B1 alguno corre: descuenta: 35   e.g. expira_12_2_1292:1291, expira_12_2_1292:1292, expira_12_2_1292:1293, expira_12_2_1292:1294
+   B2a Expire kind=[12]: 1   e.g. expira_12_2_1891:1891
+   B2a Expire kind=[13]: 1   e.g. expira_12_5_2729:2729
+   B2a Expire kind=[15]: 1   e.g. expira_12_5_3167:3167
+   B2a con dos o mas (el ultimo ocupa el hueco): 1   e.g. expira_12_5_2729:2729
+   B2a llega a 0 -> Expire + hueco: 3   e.g. expira_12_2_1891:1891, expira_12_5_2729:2729, expira_12_5_3167:3167
+   B2b Expire kinds=[7]: 1   e.g. expira_12_2_1292:1291
+   B2b flag quita los que corren -> Expire: 1   e.g. expira_12_2_1292:1291
+   comparadas: 7917   e.g. cambio_12_2:0, cambio_12_2:0, cambio_12_2:0, cambio_12_2:0
+   con lista: 49   e.g. expira_12_2_1292:1285, expira_12_2_1292:1286, expira_12_2_1292:1287, expira_12_2_1292:1288
+   dos o mas: 14   e.g. expira_12_5_2729:2723, expira_12_5_2729:2724, expira_12_5_2729:2725, expira_12_5_2729:2726
+   lista vacia (trivial): 7868   e.g. cambio_12_2:0, cambio_12_2:0, cambio_12_2:0, cambio_12_2:0
+== Powerup_OnTouchFireRate: 111 llamadas en vectores; nativas totales 144
+   B1 Grant!=NULL: Announce(inList)+Taken, vuelve 1: 1   e.g. mata2_12_2:4658
+   B1 con tiempo negativo (pausa: uno muerto): 1   e.g. mata2_12_2:4658
+   CanTake falla (trivial): 110   e.g. mata2_12_2:4658, pot_12_1_301:3437, pot_12_1_301:3438, pot_12_1_301:3439
+   llamadas: 111   e.g. mata2_12_2:4658, mata2_12_2:4658, pot_12_1_301:3437, pot_12_1_301:3438
+   vivas comparadas: 1   e.g. mata2_12_2:4658
+== Powerup_OnTouchAchilles: 2 llamadas en vectores; nativas totales 8
+   B1 Grant!=NULL: Announce(inList)+Taken, vuelve 1: 1   e.g. mata2_12_5:1546
+   B1 con tiempo negativo (pausa: uno muerto): 1   e.g. mata2_12_5:1546
+   CanTake falla (trivial): 1   e.g. mata2_12_5:1546
+   llamadas: 2   e.g. mata2_12_5:1546, mata2_12_5:1546
+   vivas comparadas: 1   e.g. mata2_12_5:1546
+== Powerup_OnTouchRicochet: 15 llamadas en vectores; nativas totales 21
+   B1 Grant!=NULL: Announce(inList)+Taken, vuelve 1: 1   e.g. rebote_12_2:1661
+   B1 con tiempo negativo (pausa: uno muerto): 1   e.g. rebote_12_2:1661
+   CanTake falla (trivial): 14   e.g. pot_12_2:2819, pot_12_2:2820, pot_12_2:2821, pot_12_2:2822
+   llamadas: 15   e.g. pot_12_2:2819, pot_12_2:2820, pot_12_2:2821, pot_12_2:2822
+   vivas comparadas: 1   e.g. rebote_12_2:1661
+== Powerup_OnTouchDamageUp: 69 llamadas en vectores; nativas totales 73
+   B1 Grant!=NULL: Announce(inList)+Taken, vuelve 1: 2   e.g. mata2_12_5:4594, recoger_12_3:4937
+   B1 con tiempo negativo (pausa: uno muerto): 2   e.g. mata2_12_5:4594, recoger_12_3:4937
+   CanTake falla (trivial): 67   e.g. mata2_12_5:4594, pot_12_4_304:1842, pot_12_4_304:1843, pot_12_4_304:1844
+   llamadas: 69   e.g. mata2_12_5:4594, mata2_12_5:4594, pot_12_4_304:1842, pot_12_4_304:1843
+   vivas comparadas: 2   e.g. mata2_12_5:4594, recoger_12_3:4937
+== Powerup_OnTouchFreeze: 113 llamadas en vectores; nativas totales 68
+   B1 Grant!=NULL: Announce(inList)+Taken, vuelve 1: 1   e.g. parado_12_2:1659
+   B1 con tiempo negativo (pausa: uno muerto): 1   e.g. parado_12_2:1659
+   CanTake falla (trivial): 112   e.g. parado_12_2:1659, pot_12_2_202:1587, pot_12_2_202:1588, pot_12_2_202:1589
+   llamadas: 113   e.g. parado_12_2:1659, parado_12_2:1659, pot_12_2_202:1587, pot_12_2_202:1588
+   vivas comparadas: 1   e.g. parado_12_2:1659
+== Powerup_OnTouchSlow: 11 llamadas en vectores; nativas totales 11
+   B1 Grant!=NULL: Announce(inList)+Taken, vuelve 1: 1   e.g. lento_12_2:1673
+   B1 con tiempo negativo (pausa: uno muerto): 1   e.g. lento_12_2:1673
+   CanTake falla (trivial): 10   e.g. lento_12_2:1673, pot_12_1:2253, pot_12_1:2254, pot_12_1:2255
+   llamadas: 11   e.g. lento_12_2:1673, lento_12_2:1673, pot_12_1:2253, pot_12_1:2254
+   vivas comparadas: 1   e.g. lento_12_2:1673
+== Powerup_OnTouchReverse: 44 llamadas en vectores; nativas totales 50
+   B1 Grant!=NULL: Announce(inList)+Taken, vuelve 1: 1   e.g. mata2_12_5:2905
+   B1 con tiempo negativo (pausa: uno muerto): 1   e.g. mata2_12_5:2905
+   CanTake falla (trivial): 43   e.g. mata2_12_5:2905, pot_12_1:3731, pot_12_1:3732, pot_12_1:3733
+   llamadas: 44   e.g. mata2_12_5:2905, mata2_12_5:2905, pot_12_1:3731, pot_12_1:3732
+   vivas comparadas: 1   e.g. mata2_12_5:2905
+== Powerup_OnTouchRandom: 65 llamadas en vectores; nativas totales 79
+   B1 Grant!=NULL: Announce(inList)+Taken, vuelve 1: 2   e.g. pausa_12_5_2075:2075, recoger_12_2:1417
+   B1 con tiempo negativo (pausa: uno muerto): 2   e.g. pausa_12_5_2075:2075, recoger_12_2:1417
+   CanTake falla (trivial): 63   e.g. pausa_12_5_2075:2075, pot_12_1_301:905, pot_12_1_301:906, pot_12_1_301:907
+   llamadas: 65   e.g. pausa_12_5_2075:2075, pausa_12_5_2075:2075, pot_12_1_301:905, pot_12_1_301:906
+   vivas comparadas: 2   e.g. pausa_12_5_2075:2075, recoger_12_2:1417
+== Powerup_OnTouchForce: 33 llamadas en vectores; nativas totales 33
+   B1 Grant!=NULL: Announce(inList)+Taken, vuelve 1: 1   e.g. mata2_12_2:1660
+   B1 con tiempo negativo (pausa: uno muerto): 1   e.g. mata2_12_2:1660
+   CanTake falla (trivial): 32   e.g. mata2_12_2:1660, pot_12_4:2167, pot_12_4:2168, pot_12_4:2169
+   llamadas: 33   e.g. mata2_12_2:1660, mata2_12_2:1660, pot_12_4:2167, pot_12_4:2168
+   vivas comparadas: 1   e.g. mata2_12_2:1660
+== Powerup_OnTouchBlink: 2 llamadas en vectores; nativas totales 8
+   B1 Grant!=NULL: Announce(inList)+Taken, vuelve 1: 1   e.g. muere1_12_2:1597
+   B1 con tiempo negativo (pausa: uno muerto): 1   e.g. muere1_12_2:1597
+   CanTake falla (trivial): 1   e.g. muere1_12_2:1597
+   llamadas: 2   e.g. muere1_12_2:1597, muere1_12_2:1597
+   vivas comparadas: 1   e.g. muere1_12_2:1597
+== Powerup_OnTouchDamageDown: 2 llamadas en vectores; nativas totales 6
+   B1 Grant!=NULL: Announce(inList)+Taken, vuelve 1: 1   e.g. toma_12_2_633:633
+   B1 con tiempo negativo (pausa: uno muerto): 1   e.g. toma_12_2_633:633
+   CanTake falla (trivial): 1   e.g. toma_12_2_633:633
+   llamadas: 2   e.g. toma_12_2_633:633, toma_12_2_633:633
+   vivas comparadas: 1   e.g. toma_12_2_633:633
+== Powerup_OnTouchAir: 0 llamadas en vectores; nativas totales 0
+== Powerup_InitFireRate: 4 llamadas en vectores; nativas totales 5
+   B1 time (y param) escritos: 4   e.g. mata2_12_2:4658, pot_12_1_301:3437, pot_12_4_304:3235, tipo_12_1_301:3437
+   comparadas: 4   e.g. mata2_12_2:4658, pot_12_1_301:3437, pot_12_4_304:3235, tipo_12_1_301:3437
+   time=1200 param=2: 4   e.g. mata2_12_2:4658, pot_12_1_301:3437, pot_12_4_304:3235, tipo_12_1_301:3437
+== Powerup_InitAchilles: 4 llamadas en vectores; nativas totales 4
+   B1 time (y param) escritos: 4   e.g. mata2_12_5:1546, vuelta_12_5a:1546, vuelta_12_5b:1546, vuelta_12_5c:1546
+   comparadas: 4   e.g. mata2_12_5:1546, vuelta_12_5a:1546, vuelta_12_5b:1546, vuelta_12_5c:1546
+   time=1200 param=0: 4   e.g. mata2_12_5:1546, vuelta_12_5a:1546, vuelta_12_5b:1546, vuelta_12_5c:1546
+== Powerup_InitRicochet: 2 llamadas en vectores; nativas totales 5
+   B1 time (y param) escritos: 2   e.g. pot_12_2:2819, rebote_12_2:1661
+   comparadas: 2   e.g. pot_12_2:2819, rebote_12_2:1661
+   time=1800 param=0: 2   e.g. pot_12_2:2819, rebote_12_2:1661
+== Powerup_InitDamageUp: 5 llamadas en vectores; nativas totales 7
+   B1 time (y param) escritos: 5   e.g. mata2_12_5:4594, pot_12_4_304:1842, pot_12_4_304:2308, pot_12_5_205:4346
+   comparadas: 5   e.g. mata2_12_5:4594, pot_12_4_304:1842, pot_12_4_304:2308, pot_12_5_205:4346
+   time=1200 param=2: 5   e.g. mata2_12_5:4594, pot_12_4_304:1842, pot_12_4_304:2308, pot_12_5_205:4346
+== Powerup_InitSwapAmmo: 3 llamadas en vectores; nativas totales 3
+   comparadas: 3   e.g. cambio_12_2:1608, pot_12_4_204:2174, pot_12_5_205:671
+   sin argumentos (vacia): 3   e.g. cambio_12_2:1608, pot_12_4_204:2174, pot_12_5_205:671
+== Powerup_InitFreeze: 5 llamadas en vectores; nativas totales 4
+   B1 time (y param) escritos: 5   e.g. parado_12_2:1659, pot_12_2_202:1587, pot_12_5_205:3076, pot_12_5_305:5006
+   comparadas: 5   e.g. parado_12_2:1659, pot_12_2_202:1587, pot_12_5_205:3076, pot_12_5_305:5006
+   time=600 param=0: 5   e.g. parado_12_2:1659, pot_12_2_202:1587, pot_12_5_205:3076, pot_12_5_305:5006
+== Powerup_InitSlow: 2 llamadas en vectores; nativas totales 2
+   B1 time (y param) escritos: 2   e.g. lento_12_2:1673, pot_12_1:2253
+   comparadas: 2   e.g. lento_12_2:1673, pot_12_1:2253
+   time=1200 param=2: 2   e.g. lento_12_2:1673, pot_12_1:2253
+== Powerup_InitReverse: 3 llamadas en vectores; nativas totales 6
+   B1 time (y param) escritos: 3   e.g. mata2_12_5:2905, pot_12_1:3731, pot_12_4:795
+   comparadas: 3   e.g. mata2_12_5:2905, pot_12_1:3731, pot_12_4:795
+   time=600 param=0: 3   e.g. mata2_12_5:2905, pot_12_1:3731, pot_12_4:795
+== Powerup_InitRandom: 6 llamadas en vectores; nativas totales 10
+   B1 time (y param) escritos: 6   e.g. pausa_12_5_2075:2075, pot_12_1_301:905, pot_12_2_302:5215, pot_12_5_205:3774
+   comparadas: 6   e.g. pausa_12_5_2075:2075, pot_12_1_301:905, pot_12_2_302:5215, pot_12_5_205:3774
+   time=600 param=0: 6   e.g. pausa_12_5_2075:2075, pot_12_1_301:905, pot_12_2_302:5215, pot_12_5_205:3774
+== Powerup_InitForce: 4 llamadas en vectores; nativas totales 4
+   B1 time (y param) escritos: 4   e.g. mata2_12_2:1660, pot_12_4:2167, pot_12_4_204:6292, pot_12_5:4431
+   comparadas: 4   e.g. mata2_12_2:1660, pot_12_4:2167, pot_12_4_204:6292, pot_12_5:4431
+   time=1200 param=0: 4   e.g. mata2_12_2:1660, pot_12_4:2167, pot_12_4_204:6292, pot_12_5:4431
+== Powerup_InitBlink: 1 llamadas en vectores; nativas totales 4
+   B1 time (y param) escritos: 1   e.g. muere1_12_2:1597
+   comparadas: 1   e.g. muere1_12_2:1597
+   time=1800 param=0: 1   e.g. muere1_12_2:1597
+== Powerup_OnTouchDrop: 176 llamadas en vectores; nativas totales 175
+   B3 AddAmmo x4 + Announce + Taken (vuelve 1): 1   e.g. suelta_12_2:1660
+   B3 ranuras de municion que cambian=3: 1   e.g. suelta_12_2:1660
+   CanTake falla (trivial): 175   e.g. azar_12_1:2507, azar_12_1:2508, azar_12_1:2509, azar_12_1:2510
+   llamadas: 176   e.g. azar_12_1:2507, azar_12_1:2508, azar_12_1:2509, azar_12_1:2510
+   vivas comparadas: 1   e.g. suelta_12_2:1660
+== Powerup_OnTouchSwapAmmo: 45 llamadas en vectores; nativas totales 45
+   B1 truco (me = dueno): 1   e.g. cambio_12_2:1608
+   B3 cargador cambiado: 1   e.g. cambio_12_2:1608
+   B3 cargador cambiado (ranuras de player)=1: 1   e.g. cambio_12_2:1608
+   B4 reserva cambiada: 1   e.g. cambio_12_2:1608
+   B4 reserva cambiada (ranuras de player)=1: 1   e.g. cambio_12_2:1608
+   CanTake falla (trivial): 44   e.g. cambio_12_2:1608, pot_12_4_204:2174, pot_12_4_204:2175, pot_12_4_204:2176
+   aceptada (vuelve 1): 1   e.g. cambio_12_2:1608
+   llamadas: 45   e.g. cambio_12_2:1608, cambio_12_2:1608, pot_12_4_204:2174, pot_12_4_204:2175
+   vivas comparadas: 1   e.g. cambio_12_2:1608
+== Player_DropPowerup: 49 llamadas en vectores; nativas totales 68
+   B1 truco: potenciador al azar: 39   e.g. cambio_12_2:1608, lento_12_2:1673, mata2_12_2:1660, mata2_12_2:4658
+   B2 sin truco: PICKUP_DROP: 10   e.g. azar_12_1:2507, azar_12_2:3292, azar_12_4:1651, azar_12_4:3154
+   B3 dueno alterna: 17   e.g. azar_12_4:3154, mata2_12_2:4658, mata2_12_5:2905, mata2_12_5:4594
+   B4 primer dueno (g_pDropOwner NULL -> rival): 32   e.g. azar_12_1:2507, azar_12_2:3292, azar_12_4:1651, azar_12_5:2579
+   B5 model escrito (comparado si el port lo tiene): 20   e.g. azar_12_1:2507, azar_12_2:3292, azar_12_4:1651, azar_12_5:2579
+   PickupCtl no visible (index/model/hPlayer/timer no se comparan): 15   e.g. azar_12_4:3154, lento_12_2:1673, mata2_12_2:4658, mata2_12_5:4594
+   PickupCtl visible: 34   e.g. azar_12_1:2507, azar_12_2:3292, azar_12_4:1651, azar_12_5:2579
+   comparadas: 49   e.g. azar_12_1:2507, azar_12_2:3292, azar_12_4:1651, azar_12_4:3154
+   index=16: 6   e.g. azar_12_1:2507, azar_12_2:3292, azar_12_4:1651, azar_12_5:2579
+   index=17: 2   e.g. pot_12_1_301:3437, pot_12_4_304:3235
+   index=19: 1   e.g. pot_12_2:2819
+   index=20: 3   e.g. pot_12_4_304:1842, pot_12_4_304:2308, pot_12_5_205:4346
+   index=23: 1   e.g. pot_12_4_204:2174
+   index=24: 2   e.g. pot_12_5_205:3076, pot_12_5_305:5006
+   index=25: 1   e.g. pot_12_1:2253
+   index=26: 1   e.g. pot_12_1:3731
+   index=27: 2   e.g. pot_12_1_301:905, pot_12_5_205:3774
+   index=28: 1   e.g. pot_12_4:2167
+   index=?: 14   e.g. cambio_12_2:1608, mata2_12_2:1660, mata2_12_5:1546, mata2_12_5:2905
+== Powerup_Expire: 10 llamadas en vectores; nativas totales 19
+   B1 REVERSE/RANDOM -> mandos del jugador: 4   e.g. expira_12_2_1891:1891, expira_12_5_2729:2729, mata2_12_5:3516, recoger_12_2:2028
+   B2 FORCE solo: SetPushDir(0): 1   e.g. mata2_12_2:2913
+   FORCE g_PushDir mem=('4', '0'): 1   e.g. mata2_12_2:2913
+   comparadas: 10   e.g. expira_12_2_1292:1291, expira_12_2_1891:1891, expira_12_5_2729:2729, expira_12_5_3167:3167
+   kind=12: 2   e.g. expira_12_2_1891:1891, mata2_12_5:3516
+   kind=13: 2   e.g. expira_12_5_2729:2729, recoger_12_2:2028
+   kind=14: 1   e.g. mata2_12_2:2913
+   kind=15: 1   e.g. expira_12_5_3167:3167
+   kind=3: 1   e.g. mata2_12_2:5913
+   kind=4: 1   e.g. mata2_12_5:2818
+   kind=6: 1   e.g. mata2_12_5:5816
+   kind=7: 1   e.g. expira_12_2_1292:1291
+   solo powerFlags (el port no las tiene): 5   e.g. expira_12_2_1292:1291, expira_12_5_3167:3167, mata2_12_2:5913, mata2_12_5:2818

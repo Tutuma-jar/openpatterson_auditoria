@@ -1,6 +1,6 @@
 # Rellena las filas T7 de funciones.csv: ejecucion, resultado, prueba, commit, excepcion. No toca nada más.
 import csv, json, os, io
-R = r'C:\Users\Pablo\Documents\Proyectos\auditoria_openpatterson\revision\funciones.csv'
+R = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\auditoria_openpatterson\revision\funciones.csv'
 B = os.path.dirname(os.path.abspath(__file__))
 ej = json.load(open(os.path.join(B, 'ejecucion.json'), encoding='utf-8'))
 T = 'tools/oraculo/tests/t7_m06.rs::'

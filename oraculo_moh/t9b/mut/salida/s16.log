@@ -1,0 +1,29 @@
+
+running 1 test
+test partida_dos_jugadores ... FAILED
+
+failures:
+
+---- partida_dos_jugadores stdout ----
+
+thread 'partida_dos_jugadores' (2696) panicked at tools\oraculo\tests\t9_level2p.rs:639:21:
+assertion `left == right` failed: ojo_12_1 paso 125 jugador 0: height
+  left: Some(9830400)
+ right: Some(15728640)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    partida_dos_jugadores
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 15 filtered out; finished in 0.69s
+
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_mut\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_mut\crates\game)
+   Compiling net v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_mut\crates\net)
+   Compiling render v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_mut\crates\render)
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_mut\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_mut\crates\app)
+    Finished `release` profile [optimized] target(s) in 18.15s
+     Running tests\t9_level2p.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9b\target_mut\release\build\oraculo/50db2d57bd8fabf4\out\t9_level2p-50db2d57bd8fabf4.exe)
+error: test failed, to rerun pass `-p oraculo --test t9_level2p`

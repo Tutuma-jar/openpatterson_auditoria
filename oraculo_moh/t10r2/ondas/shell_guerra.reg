@@ -1,0 +1,640 @@
+[0] \SLUS_009.74;1: 0x2A000 bytes en 0x80010000
+[0] 2 punteros a función corregidos en [(8002D4F8, 800361E0), (80037D90, 80039D90)]
+[0] printf: Custom heap initialization called (addr=0x800D17E8, size=1226768d.
+[0] printf: Returning from InitHeap()...
+[6] cargando SHELL.BIN
+[6] printf: 
+File \SHELL.BIN;1
+[6] printf: Pos 647 Size 351912
+[6] 61 punteros a función corregidos en [(8007A210, 8008FC38)]
+[7] printf: Custom heap initialization called (addr=0x800D17E8, size=1226768d.
+[7] printf: Returning from InitHeap()...
+[11] printf: 
+File \DATA\SCR1\MSTILL\MLEGAL.RSC;1
+[11] printf: Pos 120358 Size 246032
+[43] printf: 
+File \DATA\GLOBAL.RSC;1
+[43] printf: Pos 1304 Size 598872
+[43] printf: 
+File \DATA\GLOBAL2.RSC;1
+[43] printf: Pos 1597 Size 160008
+[43] spu: voz 12 on 0x14320 tono 0x0400
+[57] printf: 
+File \MOVIE\INTRO\EA_LOGO.STR;1
+[57] printf: Pos 280673 Size 1228800
+[62] printf: 
+File \MOVIE\INTRO\DWI.STR;1
+[62] printf: Pos 278417 Size 4620288
+[67] printf: 
+File \MOVIE\INTRO\MEDAL.STR;1
+[67] printf: Pos 284501 Size 22921216
+[72] printf: 
+File \DATA\SCR1\MTITLE2.RSC;1
+[72] printf: Pos 119921 Size 447148
+[460] spu: voz 13 on 0x0E7C0 tono 0x0800
+[470] spu: voz 14 on 0x0E7C0 tono 0x0800
+[500] spu: voz 15 on 0x279F0 tono 0x08CF
+[800] spu: voz 13 on 0x1AB30 tono 0x0800
+[810] spu: voz 14 on 0x01010 tono 0x0800
+[888] spu: voz 13 on 0x4EC10 tono 0x0800
+[906] printf: 
+File \DATA\SCR1\MWAR.RSC;1
+[906] printf: Pos 120140 Size 195552
+[1176] spu: voz 13 on 0x1AB30 tono 0x0800
+[1264] spu: voz 13 on 0x1AB30 tono 0x0800
+[1352] spu: voz 13 on 0x1AB30 tono 0x0800
+[1440] spu: voz 13 on 0x1AB30 tono 0x0800
+[1528] spu: voz 13 on 0x1AB30 tono 0x0800
+[1616] spu: voz 13 on 0x1AB30 tono 0x0800
+[1704] spu: voz 13 on 0x1AB30 tono 0x0800
+[1792] spu: voz 13 on 0x1AB30 tono 0x0800
+[1880] spu: voz 13 on 0x1AB30 tono 0x0800
+[1968] spu: voz 13 on 0x53D30 tono 0x0800
+[1986] printf: 
+File \DATA\SCR2\MCOMMEND.RSC;1
+[1986] printf: Pos 120956 Size 228008
+[2256] spu: voz 13 on 0x1AB30 tono 0x0800
+[2344] spu: voz 13 on 0x1B7B0 tono 0x0800
+[2362] printf: 
+File \DATA\SCR2\MMEDALS.RSC;1
+[2362] printf: Pos 121425 Size 283852
+[2632] spu: voz 13 on 0x1AB30 tono 0x0800
+[2720] spu: voz 13 on 0x1AB30 tono 0x0800
+[2808] spu: voz 13 on 0x1AB30 tono 0x0800
+[2896] spu: voz 13 on 0x1F340 tono 0x0800
+[3184] spu: voz 13 on 0x1AB30 tono 0x0800
+[3272] spu: voz 13 on 0x502C0 tono 0x0800
+[3290] printf: 
+File \DATA\SCR2\MEVAL.RSC;1
+[3290] printf: Pos 121325 Size 203152
+[3736] spu: voz 13 on 0x1F340 tono 0x0800
+[4024] spu: voz 13 on 0x1F340 tono 0x0800
+[4312] spu: voz 13 on 0x1AB30 tono 0x0800
+[4400] spu: voz 13 on 0x502C0 tono 0x0800
+[4418] printf: 
+File \DATA\SCR1\MLOAD.RSC;1
+[4418] printf: Pos 119066 Size 193132
+[4430] printf: 
+no card in slot 1
+[4432] printf: 
+no card in slot 1
+[4434] printf: 
+no card in slot 1
+[4436] printf: 
+no card in slot 1
+[4438] printf: 
+no card in slot 1
+[4440] printf: 
+no card in slot 1
+[4442] printf: 
+no card in slot 1
+[4444] printf: 
+no card in slot 1
+[4446] printf: 
+no card in slot 1
+[4448] printf: 
+no card in slot 1
+[4450] printf: 
+no card in slot 1
+[4452] printf: 
+no card in slot 1
+[4454] printf: 
+no card in slot 1
+[4456] printf: 
+no card in slot 1
+[4458] printf: 
+no card in slot 1
+[4460] printf: 
+no card in slot 1
+[4462] printf: 
+no card in slot 1
+[4464] printf: 
+no card in slot 1
+[4466] printf: 
+no card in slot 1
+[4468] printf: 
+no card in slot 1
+[4470] printf: 
+no card in slot 1
+[4472] printf: 
+no card in slot 1
+[4474] printf: 
+no card in slot 1
+[4476] printf: 
+no card in slot 1
+[4478] printf: 
+no card in slot 1
+[4480] printf: 
+no card in slot 1
+[4482] printf: 
+no card in slot 1
+[4484] printf: 
+no card in slot 1
+[4486] printf: 
+no card in slot 1
+[4488] printf: 
+no card in slot 1
+[4490] printf: 
+no card in slot 1
+[4492] printf: 
+no card in slot 1
+[4494] printf: 
+no card in slot 1
+[4496] printf: 
+no card in slot 1
+[4498] printf: 
+no card in slot 1
+[4500] printf: 
+no card in slot 1
+[4502] printf: 
+no card in slot 1
+[4504] printf: 
+no card in slot 1
+[4506] printf: 
+no card in slot 1
+[4508] printf: 
+no card in slot 1
+[4510] printf: 
+no card in slot 1
+[4512] printf: 
+no card in slot 1
+[4514] printf: 
+no card in slot 1
+[4516] printf: 
+no card in slot 1
+[4518] printf: 
+no card in slot 1
+[4520] printf: 
+no card in slot 1
+[4522] printf: 
+no card in slot 1
+[4524] printf: 
+no card in slot 1
+[4526] printf: 
+no card in slot 1
+[4528] printf: 
+no card in slot 1
+[4530] printf: 
+no card in slot 1
+[4532] printf: 
+no card in slot 1
+[4534] printf: 
+no card in slot 1
+[4536] printf: 
+no card in slot 1
+[4538] printf: 
+no card in slot 1
+[4540] printf: 
+no card in slot 1
+[4542] printf: 
+no card in slot 1
+[4544] printf: 
+no card in slot 1
+[4546] printf: 
+no card in slot 1
+[4548] printf: 
+no card in slot 1
+[4550] printf: 
+no card in slot 1
+[4552] printf: 
+no card in slot 1
+[4554] printf: 
+no card in slot 1
+[4556] printf: 
+no card in slot 1
+[4558] printf: 
+no card in slot 1
+[4560] printf: 
+no card in slot 1
+[4562] printf: 
+no card in slot 1
+[4564] printf: 
+no card in slot 1
+[4566] printf: 
+no card in slot 1
+[4568] printf: 
+no card in slot 1
+[4570] printf: 
+no card in slot 1
+[4572] printf: 
+no card in slot 1
+[4574] printf: 
+no card in slot 1
+[4576] printf: 
+no card in slot 1
+[4578] printf: 
+no card in slot 1
+[4580] printf: 
+no card in slot 1
+[4582] printf: 
+no card in slot 1
+[4584] printf: 
+no card in slot 1
+[4586] printf: 
+no card in slot 1
+[4588] printf: 
+no card in slot 1
+[4590] printf: 
+no card in slot 1
+[4592] printf: 
+no card in slot 1
+[4594] printf: 
+no card in slot 1
+[4596] printf: 
+no card in slot 1
+[4598] printf: 
+no card in slot 1
+[4600] printf: 
+no card in slot 1
+[4602] printf: 
+no card in slot 1
+[4604] printf: 
+no card in slot 1
+[4606] printf: 
+no card in slot 1
+[4608] printf: 
+no card in slot 1
+[4610] printf: 
+no card in slot 1
+[4612] printf: 
+no card in slot 1
+[4614] printf: 
+no card in slot 1
+[4616] printf: 
+no card in slot 1
+[4618] printf: 
+no card in slot 1
+[4620] printf: 
+no card in slot 1
+[4622] printf: 
+no card in slot 1
+[4624] printf: 
+no card in slot 1
+[4626] printf: 
+no card in slot 1
+[4628] printf: 
+no card in slot 1
+[4630] printf: 
+no card in slot 1
+[4632] printf: 
+no card in slot 1
+[4634] printf: 
+no card in slot 1
+[4636] printf: 
+no card in slot 1
+[4638] printf: 
+no card in slot 1
+[4640] printf: 
+no card in slot 1
+[4642] printf: 
+no card in slot 1
+[4644] printf: 
+no card in slot 1
+[4646] printf: 
+no card in slot 1
+[4648] printf: 
+no card in slot 1
+[4650] printf: 
+no card in slot 1
+[4652] printf: 
+no card in slot 1
+[4654] printf: 
+no card in slot 1
+[4656] printf: 
+no card in slot 1
+[4658] printf: 
+no card in slot 1
+[4660] printf: 
+no card in slot 1
+[4662] printf: 
+no card in slot 1
+[4664] printf: 
+no card in slot 1
+[4666] printf: 
+no card in slot 1
+[4668] printf: 
+no card in slot 1
+[4670] printf: 
+no card in slot 1
+[4672] printf: 
+no card in slot 1
+[4674] printf: 
+no card in slot 1
+[4676] printf: 
+no card in slot 1
+[4678] printf: 
+no card in slot 1
+[4680] printf: 
+no card in slot 1
+[4682] printf: 
+no card in slot 1
+[4684] printf: 
+no card in slot 1
+[4686] printf: 
+no card in slot 1
+[4688] printf: 
+no card in slot 1
+[4690] printf: 
+no card in slot 1
+[4692] printf: 
+no card in slot 1
+[4694] printf: 
+no card in slot 1
+[4696] printf: 
+no card in slot 1
+[4698] printf: 
+no card in slot 1
+[4700] printf: 
+no card in slot 1
+[4702] printf: 
+no card in slot 1
+[4704] printf: 
+no card in slot 1
+[4706] printf: 
+no card in slot 1
+[4708] printf: 
+no card in slot 1
+[4710] printf: 
+no card in slot 1
+[4712] printf: 
+no card in slot 1
+[4714] printf: 
+no card in slot 1
+[4716] printf: 
+no card in slot 1
+[4718] printf: 
+no card in slot 1
+[4720] printf: 
+no card in slot 1
+[4722] printf: 
+no card in slot 1
+[4724] printf: 
+no card in slot 1
+[4726] printf: 
+no card in slot 1
+[4728] printf: 
+no card in slot 1
+[4730] printf: 
+no card in slot 1
+[4732] printf: 
+no card in slot 1
+[4734] printf: 
+no card in slot 1
+[4736] printf: 
+no card in slot 1
+[4738] printf: 
+no card in slot 1
+[4740] printf: 
+no card in slot 1
+[4742] printf: 
+no card in slot 1
+[4744] printf: 
+no card in slot 1
+[4746] printf: 
+no card in slot 1
+[4748] printf: 
+no card in slot 1
+[4750] printf: 
+no card in slot 1
+[4752] printf: 
+no card in slot 1
+[4754] printf: 
+no card in slot 1
+[4756] printf: 
+no card in slot 1
+[4758] printf: 
+no card in slot 1
+[4760] printf: 
+no card in slot 1
+[4762] printf: 
+no card in slot 1
+[4764] printf: 
+no card in slot 1
+[4766] printf: 
+no card in slot 1
+[4768] printf: 
+no card in slot 1
+[4770] printf: 
+no card in slot 1
+[4772] printf: 
+no card in slot 1
+[4774] printf: 
+no card in slot 1
+[4776] printf: 
+no card in slot 1
+[4778] printf: 
+no card in slot 1
+[4780] printf: 
+no card in slot 1
+[4782] printf: 
+no card in slot 1
+[4784] printf: 
+no card in slot 1
+[4786] printf: 
+no card in slot 1
+[4788] printf: 
+no card in slot 1
+[4790] printf: 
+no card in slot 1
+[4792] printf: 
+no card in slot 1
+[4794] printf: 
+no card in slot 1
+[4796] printf: 
+no card in slot 1
+[4798] printf: 
+no card in slot 1
+[4800] printf: 
+no card in slot 1
+[4802] printf: 
+no card in slot 1
+[4804] printf: 
+no card in slot 1
+[4806] printf: 
+no card in slot 1
+[4808] printf: 
+no card in slot 1
+[4810] printf: 
+no card in slot 1
+[4812] printf: 
+no card in slot 1
+[4814] printf: 
+no card in slot 1
+[4816] printf: 
+no card in slot 1
+[4818] printf: 
+no card in slot 1
+[4820] printf: 
+no card in slot 1
+[4822] printf: 
+no card in slot 1
+[4824] printf: 
+no card in slot 1
+[4826] printf: 
+no card in slot 1
+[4828] printf: 
+no card in slot 1
+[4830] printf: 
+no card in slot 1
+[4832] printf: 
+no card in slot 1
+[4834] printf: 
+no card in slot 1
+[4836] printf: 
+no card in slot 1
+[4838] printf: 
+no card in slot 1
+[4840] printf: 
+no card in slot 1
+[4842] printf: 
+no card in slot 1
+[4844] printf: 
+no card in slot 1
+[4846] printf: 
+no card in slot 1
+[4848] printf: 
+no card in slot 1
+[4850] printf: 
+no card in slot 1
+[4852] printf: 
+no card in slot 1
+[4854] printf: 
+no card in slot 1
+[4856] printf: 
+no card in slot 1
+[4858] printf: 
+no card in slot 1
+[4860] printf: 
+no card in slot 1
+[4862] printf: 
+no card in slot 1
+[4864] printf: 
+no card in slot 1
+[4866] printf: 
+no card in slot 1
+[4868] printf: 
+no card in slot 1
+[4870] printf: 
+no card in slot 1
+[4872] printf: 
+no card in slot 1
+[4874] printf: 
+no card in slot 1
+[4876] printf: 
+no card in slot 1
+[4878] printf: 
+no card in slot 1
+[4880] printf: 
+no card in slot 1
+[4882] printf: 
+no card in slot 1
+[4884] printf: 
+no card in slot 1
+[4886] printf: 
+no card in slot 1
+[4888] printf: 
+no card in slot 1
+[4890] printf: 
+no card in slot 1
+[4892] printf: 
+no card in slot 1
+[4894] printf: 
+no card in slot 1
+[4896] printf: 
+no card in slot 1
+[4898] printf: 
+no card in slot 1
+[4900] printf: 
+no card in slot 1
+[4902] printf: 
+no card in slot 1
+[4904] printf: 
+no card in slot 1
+[4906] printf: 
+no card in slot 1
+[4908] printf: 
+no card in slot 1
+[4910] printf: 
+no card in slot 1
+[4912] printf: 
+no card in slot 1
+[4914] printf: 
+no card in slot 1
+[4916] printf: 
+no card in slot 1
+[4918] printf: 
+no card in slot 1
+[4920] printf: 
+no card in slot 1
+[4922] printf: 
+no card in slot 1
+[4924] printf: 
+no card in slot 1
+[4926] printf: 
+no card in slot 1
+[4928] printf: 
+no card in slot 1
+[4930] printf: 
+no card in slot 1
+[4932] printf: 
+no card in slot 1
+[4934] printf: 
+no card in slot 1
+[4936] printf: 
+no card in slot 1
+[4938] printf: 
+no card in slot 1
+[4940] printf: 
+no card in slot 1
+[4942] printf: 
+no card in slot 1
+[4944] printf: 
+no card in slot 1
+[4946] printf: 
+no card in slot 1
+[4948] printf: 
+no card in slot 1
+[4950] printf: 
+no card in slot 1
+[4952] printf: 
+no card in slot 1
+[4954] printf: 
+no card in slot 1
+[4956] printf: 
+no card in slot 1
+[4958] printf: 
+no card in slot 1
+[4960] printf: 
+no card in slot 1
+[4962] printf: 
+no card in slot 1
+[4964] printf: 
+no card in slot 1
+[4966] printf: 
+no card in slot 1
+[4968] printf: 
+no card in slot 1
+[4970] printf: 
+no card in slot 1
+[4972] printf: 
+no card in slot 1
+[4974] printf: 
+no card in slot 1
+[4976] spu: voz 13 on 0x1F340 tono 0x0800
+[4976] printf: 
+no card in slot 1
+[5264] spu: voz 13 on 0x1F340 tono 0x0800
+[5552] spu: voz 13 on 0x1AB30 tono 0x0800
+[5580] spu: voz 13 on 0x09030 tono 0x0800
+[5640] spu: voz 14 on 0x1AB30 tono 0x0800
+[5692] spu: voz 13 on 0x21530 tono 0x0778
+[5728] spu: voz 14 on 0x70E10 tono 0x0800
+[5830] printf: 
+File \DATA\SCR3\MFRAME.RSC;1
+[5830] printf: Pos 127717 Size 77688
+[5830] printf: 
+File \MOVIE\INGAME\BRIEF\M1B.STR;1
+[5830] printf: Pos 139799 Size 15360000
+[6513] spu: voz 13 on 0x21530 tono 0x094A
+[6525] spu: voz 14 on 0x0E7C0 tono 0x0800
+[6594] nativo: pasos hechos; vsync=6594 paso=00000CB4 semilla=284797A9 menu=m_title cursor=00000001:m_title_i_n_game opcion=00000000 lanzar=00000000 mision=00000000 nivel=00000000 dificultad=00000000 hecho=00000000 opciones=AF35FC3B mando=00000000 musica=00000004 efectos=00000004 estereo=00000000 fondo=00000000 en_curso=00000000 niveles=00000000 medallas=00000000 trucos=00000000 activos=00000000 abiertos=0000007F escenarios=0000001F totales=397A9E35 misiones=2EAECFE4 sin_guardar=00000000 razon=00000004 nota=00000000 voz=00000001; DrawOTag=3281 primitivas=199059; spu órdenes=363 voces=38; CD lecturas=43 sectores=2343; lecturas bajas=0

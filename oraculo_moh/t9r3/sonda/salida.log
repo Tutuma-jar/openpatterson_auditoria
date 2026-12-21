@@ -1,0 +1,280 @@
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R3_mut\tools\oraculo)
+    Finished `release` profile [optimized] target(s) in 9.90s
+     Running tests\t9_partida.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_mut\release\build\oraculo/381ffbc8ebe7564c\out\t9_partida-381ffbc8ebe7564c.exe)
+
+running 1 test
+SONDA x03 cambio_12_2 k0 paso 1661
+SONDA pulsa cambio_12_2 k0 paso 1661: acciones 0x0 cruceta true mandos false vuelve true
+SONDA vuelta-boton cambio_12_2 k0 paso 1661 (muerto 1608)
+SONDA pulsa mata2_12_2 k0 paso 1713: acciones 0x1 cruceta false mandos false vuelve true
+SONDA vuelta-boton mata2_12_2 k0 paso 1713 (muerto 1660)
+SONDA pulsa mata2_12_2 k1 paso 4713: acciones 0x1 cruceta false mandos false vuelve true
+SONDA vuelta-boton mata2_12_2 k1 paso 4713 (muerto 4658)
+SONDA pulsa mata2_12_5 k0 paso 1618: acciones 0x1 cruceta false mandos false vuelve true
+SONDA vuelta-boton mata2_12_5 k0 paso 1618 (muerto 1546)
+SONDA x03 mata2_12_5 k0 paso 2916
+SONDA pulsa mata2_12_5 k0 paso 2916: acciones 0x0 cruceta true mandos false vuelve true
+SONDA vuelta-boton mata2_12_5 k0 paso 2916 (muerto 2905)
+SONDA x03 mata2_12_5 k1 paso 4616
+SONDA pulsa mata2_12_5 k1 paso 4616: acciones 0x0 cruceta true mandos false vuelve true
+SONDA vuelta-boton mata2_12_5 k1 paso 4616 (muerto 4594)
+SONDA pulsa muere1_12_2 k0 paso 1682: acciones 0x1 cruceta false mandos false vuelve true
+SONDA vuelta-boton muere1_12_2 k0 paso 1682 (muerto 1597)
+SONDA x03 recoger_12_2 k0 paso 1428
+SONDA pulsa recoger_12_2 k0 paso 1428: acciones 0x0 cruceta true mandos false vuelve true
+SONDA vuelta-boton recoger_12_2 k0 paso 1428 (muerto 1417)
+SONDA rzv recoger_12_3 k0 paso 4950: anim 37 visto 12 -> 1
+SONDA x03 recoger_12_3 k0 paso 4963
+SONDA pulsa recoger_12_3 k0 paso 4963: acciones 0x0 cruceta true mandos false vuelve true
+SONDA vuelta-boton recoger_12_3 k0 paso 4963 (muerto 4937)
+SONDA pulsa suelta_12_2 k0 paso 1713: acciones 0x1 cruceta false mandos false vuelve true
+SONDA vuelta-boton suelta_12_2 k0 paso 1713 (muerto 1660)
+SONDA rzv tipo_12_1_301 k1 paso 918: anim 37 visto 12 -> 1
+SONDA rzv tipo_12_1_301 k1 paso 930: anim 37 visto 12 -> 1
+SONDA pulsa tipo_12_1_301 k1 paso 963: acciones 0x1 cruceta true mandos false vuelve true
+SONDA vuelta-boton tipo_12_1_301 k1 paso 963 (muerto 905)
+SONDA pulsa tipo_12_1_301 k1 paso 3469: acciones 0x9 cruceta true mandos false vuelve true
+SONDA vuelta-boton tipo_12_1_301 k1 paso 3469 (muerto 3437)
+SONDA rzv tipo_12_5_305 k1 paso 1456: anim 38 visto 13 -> 1
+SONDA pulsa tipo_12_5_305 k1 paso 1492: acciones 0x1 cruceta true mandos false vuelve true
+SONDA vuelta-boton tipo_12_5_305 k1 paso 1492 (muerto 1442)
+SONDA rzv tipo_12_5_305 k0 paso 5019: anim 37 visto 12 -> 1
+SONDA x03 tipo_12_5_305 k0 paso 5050
+SONDA pulsa tipo_12_5_305 k0 paso 5050: acciones 0x0 cruceta true mandos false vuelve true
+SONDA vuelta-boton tipo_12_5_305 k0 paso 5050 (muerto 5006)
+SONDA pulsa vuelta_12_5a k0 paso 1620: acciones 0x8 cruceta false mandos false vuelve true
+SONDA vuelta-boton vuelta_12_5a k0 paso 1620 (muerto 1546)
+SONDA pulsa vuelta_12_5b k0 paso 1620: acciones 0x100 cruceta false mandos false vuelve true
+SONDA vuelta-boton vuelta_12_5b k0 paso 1620 (muerto 1546)
+SONDA pulsa vuelta_12_5c k0 paso 1620: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1621: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1622: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1623: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1624: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1625: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1626: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1627: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1628: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1629: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1630: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1631: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1632: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1633: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1634: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1635: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1636: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1637: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1638: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1639: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1640: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1641: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1642: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1643: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1644: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1645: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1646: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1647: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1648: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1649: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1650: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1651: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1652: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1653: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1654: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1655: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1656: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1657: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1658: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1659: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1660: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1661: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1662: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1663: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1664: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1665: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1666: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1667: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1668: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1669: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1670: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1671: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1672: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1673: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1674: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1675: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1676: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1677: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1678: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1679: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1680: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1681: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1682: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1683: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1684: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1685: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1686: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1687: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1688: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1689: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1690: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1691: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1692: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1693: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1694: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1695: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1696: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1697: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1698: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1699: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1700: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1701: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1702: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1703: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1704: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1705: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1706: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1707: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1708: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1709: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1710: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1711: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1712: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1713: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1714: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1715: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1716: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1717: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1718: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1719: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1720: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1721: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1722: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1723: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1724: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1725: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1726: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1727: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1728: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1729: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1730: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1731: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1732: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1733: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1734: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1735: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1736: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1737: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1738: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1739: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1740: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1741: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1742: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1743: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1744: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1745: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1746: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1747: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1748: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1749: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1750: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1751: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1752: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1753: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1754: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1755: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1756: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1757: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1758: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1759: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1760: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1761: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1762: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1763: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1764: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1765: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1766: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1767: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1768: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1769: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1770: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1771: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1772: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1773: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1774: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1775: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1776: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1777: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1778: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1779: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1780: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1781: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1782: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1783: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1784: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1785: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1786: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1787: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1788: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1789: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1790: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1791: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1792: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1793: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1794: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1795: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1796: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1797: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1798: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1799: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1800: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1801: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1802: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1803: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1804: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1805: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1806: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1807: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1808: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1809: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1810: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1811: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1812: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1813: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1814: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1815: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1816: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1817: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1818: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1819: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1820: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1821: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1822: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1823: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1824: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1825: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1826: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1827: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1828: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1829: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1830: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1831: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1832: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1833: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1834: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1835: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1836: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1837: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1838: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1839: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1840: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1841: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1842: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1843: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1844: acciones 0x80 cruceta false mandos false vuelve false
+SONDA pulsa vuelta_12_5c k0 paso 1845: acciones 0x80 cruceta false mandos false vuelve false
+SONDA vuelta-espera vuelta_12_5c k0 paso 1846 (muerto 1546)
+player_update_dead: 1177 llamadas, 17 vueltas, 0 distintas
+test player_update_dead ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 25 filtered out; finished in 4.03s
+

@@ -1,0 +1,1615 @@
+# Model_Create src/shell/model.c:22 firma: p.Model hdr:p.ModelHdr xform:s32 flags:s16 color:p otBias:s32
+llamada 1 paso=4
+  desde Menu_LoadActors
+  arg hdr:p.ModelHdr=ram:800E4F78
+  arg xform:s32=0
+  arg flags:s16=3
+  arg color:p=0
+  arg otBias:s32=0
+  *hdr.vertCount=101
+  *hdr.normCount=101
+  *hdr.faceCount=198
+  *hdr.padC[0]=40
+  *hdr.padC[1]=0
+  *hdr.padC[2]=0
+  *hdr.padC[3]=0
+  *hdr.animCount=4
+  *hdr.animFrameCounts=0
+  *hdr.verts=x86:0065266C
+  *hdr.norms=x86:00652994
+  *hdr.faces=x86:00653300
+  *hdr.animVerts=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=ram:80121200
+  *vuelve.firstAnim=ram:8011A570
+  *vuelve.lastAnim=ram:80118E60
+  *vuelve.curAnim=ram:8011A570
+  *vuelve.animCount=4
+  *vuelve.looped=0
+  *vuelve.sharedData=1
+  *vuelve.pad12[0]=0
+  *vuelve.pad12[1]=0
+  *vuelve.type=3
+  *vuelve.col.r=128
+  *vuelve.col.g=128
+  *vuelve.col.b=128
+  *vuelve.col.cd=0
+  *vuelve.gouraud=1
+  *vuelve.pad1D[0]=0
+  *vuelve.pad1D[1]=0
+  *vuelve.pad1D[2]=0
+  *vuelve.unused20=5
+  *vuelve.flatFaces=0
+  *vuelve.flatCount=0
+  *vuelve.gouraudFaces=0
+  *vuelve.gouraudCount=0
+  *vuelve.texFaces=0
+  *vuelve.texCount=0
+  *vuelve.gtFaces=ram:8011A5A0
+  *vuelve.gtCount=198
+  *vuelve.gt4Faces=0
+  *vuelve.gt4Count=0
+  *vuelve.scrollU=0
+  *vuelve.scrollV=0
+  *vuelve.scrollDU=0
+  *vuelve.scrollDV=0
+  *vuelve.scrollMaskU=0
+  *vuelve.scrollMaskV=0
+  *vuelve.texWin.x=0
+  *vuelve.texWin.y=0
+  *vuelve.texWin.w=0
+  *vuelve.texWin.h=0
+  *vuelve.pad66[0]=0
+  *vuelve.pad66[1]=0
+  *vuelve.animVerts=ram:800E71D8
+  *vuelve.srcNorms=ram:800E52D8
+  *vuelve.vertCount=101
+  *vuelve.envUV=0
+  *vuelve.norms=0
+  *vuelve.normCount=0
+  *vuelve.texList=0
+  *vuelve.envPrims=0
+  *vuelve.bounds[0][0].tag=0
+  *vuelve.bounds[0][0].r0=0
+  *vuelve.bounds[0][0].g0=0
+  *vuelve.bounds[0][0].b0=0
+  *vuelve.bounds[0][0].code=0
+  *vuelve.bounds[0][0].x0=0
+  *vuelve.bounds[0][0].y0=0
+  *vuelve.bounds[0][0].x1=0
+  *vuelve.bounds[0][0].y1=0
+  *vuelve.bounds[0][1].tag=0
+  *vuelve.bounds[0][1].r0=0
+  *vuelve.bounds[0][1].g0=0
+  *vuelve.bounds[0][1].b0=0
+  *vuelve.bounds[0][1].code=0
+  *vuelve.bounds[0][1].x0=0
+  *vuelve.bounds[0][1].y0=0
+  *vuelve.bounds[0][1].x1=0
+  *vuelve.bounds[0][1].y1=0
+  *vuelve.bounds[0][2].tag=0
+  *vuelve.bounds[0][2].r0=0
+  *vuelve.bounds[0][2].g0=0
+  *vuelve.bounds[0][2].b0=0
+  *vuelve.bounds[0][2].code=0
+  *vuelve.bounds[0][2].x0=0
+  *vuelve.bounds[0][2].y0=0
+  *vuelve.bounds[0][2].x1=0
+  *vuelve.bounds[0][2].y1=0
+  *vuelve.bounds[0][3].tag=0
+  *vuelve.bounds[0][3].r0=0
+  *vuelve.bounds[0][3].g0=0
+  *vuelve.bounds[0][3].b0=0
+  *vuelve.bounds[0][3].code=0
+  *vuelve.bounds[0][3].x0=0
+  *vuelve.bounds[0][3].y0=0
+  *vuelve.bounds[0][3].x1=0
+  *vuelve.bounds[0][3].y1=0
+  *vuelve.bounds[0][4].tag=0
+  *vuelve.bounds[0][4].r0=0
+  *vuelve.bounds[0][4].g0=0
+  *vuelve.bounds[0][4].b0=0
+  *vuelve.bounds[0][4].code=0
+  *vuelve.bounds[0][4].x0=0
+  *vuelve.bounds[0][4].y0=0
+  *vuelve.bounds[0][4].x1=0
+  *vuelve.bounds[0][4].y1=0
+  *vuelve.bounds[0][5].tag=0
+  *vuelve.bounds[0][5].r0=0
+  *vuelve.bounds[0][5].g0=0
+  *vuelve.bounds[0][5].b0=0
+  *vuelve.bounds[0][5].code=0
+  *vuelve.bounds[0][5].x0=0
+  *vuelve.bounds[0][5].y0=0
+  *vuelve.bounds[0][5].x1=0
+  *vuelve.bounds[0][5].y1=0
+  *vuelve.bounds[0][6].tag=0
+  *vuelve.bounds[0][6].r0=0
+  *vuelve.bounds[0][6].g0=0
+  *vuelve.bounds[0][6].b0=0
+  *vuelve.bounds[0][6].code=0
+  *vuelve.bounds[0][6].x0=0
+  *vuelve.bounds[0][6].y0=0
+  *vuelve.bounds[0][6].x1=0
+  *vuelve.bounds[0][6].y1=0
+  *vuelve.bounds[0][7].tag=0
+  *vuelve.bounds[0][7].r0=0
+  *vuelve.bounds[0][7].g0=0
+  *vuelve.bounds[0][7].b0=0
+  *vuelve.bounds[0][7].code=0
+  *vuelve.bounds[0][7].x0=0
+  *vuelve.bounds[0][7].y0=0
+  *vuelve.bounds[0][7].x1=0
+  *vuelve.bounds[0][7].y1=0
+  *vuelve.bounds[0][8].tag=0
+  *vuelve.bounds[0][8].r0=0
+  *vuelve.bounds[0][8].g0=0
+  *vuelve.bounds[0][8].b0=0
+  *vuelve.bounds[0][8].code=0
+  *vuelve.bounds[0][8].x0=0
+  *vuelve.bounds[0][8].y0=0
+  *vuelve.bounds[0][8].x1=0
+  *vuelve.bounds[0][8].y1=0
+  *vuelve.bounds[0][9].tag=0
+  *vuelve.bounds[0][9].r0=0
+  *vuelve.bounds[0][9].g0=0
+  *vuelve.bounds[0][9].b0=0
+  *vuelve.bounds[0][9].code=0
+  *vuelve.bounds[0][9].x0=0
+  *vuelve.bounds[0][9].y0=0
+  *vuelve.bounds[0][9].x1=0
+  *vuelve.bounds[0][9].y1=0
+  *vuelve.bounds[0][10].tag=0
+  *vuelve.bounds[0][10].r0=0
+  *vuelve.bounds[0][10].g0=0
+  *vuelve.bounds[0][10].b0=0
+  *vuelve.bounds[0][10].code=0
+  *vuelve.bounds[0][10].x0=0
+  *vuelve.bounds[0][10].y0=0
+  *vuelve.bounds[0][10].x1=0
+  *vuelve.bounds[0][10].y1=0
+  *vuelve.bounds[0][11].tag=0
+  *vuelve.bounds[0][11].r0=0
+  *vuelve.bounds[0][11].g0=0
+  *vuelve.bounds[0][11].b0=0
+  *vuelve.bounds[0][11].code=0
+  *vuelve.bounds[0][11].x0=0
+  *vuelve.bounds[0][11].y0=0
+  *vuelve.bounds[0][11].x1=0
+  *vuelve.bounds[0][11].y1=0
+  *vuelve.bounds[1][0].tag=0
+  *vuelve.bounds[1][0].r0=0
+  *vuelve.bounds[1][0].g0=0
+  *vuelve.bounds[1][0].b0=0
+  *vuelve.bounds[1][0].code=0
+  *vuelve.bounds[1][0].x0=0
+  *vuelve.bounds[1][0].y0=0
+  *vuelve.bounds[1][0].x1=0
+  *vuelve.bounds[1][0].y1=0
+  *vuelve.bounds[1][1].tag=0
+  *vuelve.bounds[1][1].r0=0
+  *vuelve.bounds[1][1].g0=0
+  *vuelve.bounds[1][1].b0=0
+  *vuelve.bounds[1][1].code=0
+  *vuelve.bounds[1][1].x0=0
+  *vuelve.bounds[1][1].y0=0
+  *vuelve.bounds[1][1].x1=0
+  *vuelve.bounds[1][1].y1=0
+  *vuelve.bounds[1][2].tag=0
+  *vuelve.bounds[1][2].r0=0
+  *vuelve.bounds[1][2].g0=0
+  *vuelve.bounds[1][2].b0=0
+  *vuelve.bounds[1][2].code=0
+  *vuelve.bounds[1][2].x0=0
+  *vuelve.bounds[1][2].y0=0
+  *vuelve.bounds[1][2].x1=0
+  *vuelve.bounds[1][2].y1=0
+  *vuelve.bounds[1][3].tag=0
+  *vuelve.bounds[1][3].r0=0
+  *vuelve.bounds[1][3].g0=0
+  *vuelve.bounds[1][3].b0=0
+  *vuelve.bounds[1][3].code=0
+  *vuelve.bounds[1][3].x0=0
+  *vuelve.bounds[1][3].y0=0
+  *vuelve.bounds[1][3].x1=0
+  *vuelve.bounds[1][3].y1=0
+  *vuelve.bounds[1][4].tag=0
+  *vuelve.bounds[1][4].r0=0
+  *vuelve.bounds[1][4].g0=0
+  *vuelve.bounds[1][4].b0=0
+  *vuelve.bounds[1][4].code=0
+  *vuelve.bounds[1][4].x0=0
+  *vuelve.bounds[1][4].y0=0
+  *vuelve.bounds[1][4].x1=0
+  *vuelve.bounds[1][4].y1=0
+  *vuelve.bounds[1][5].tag=0
+  *vuelve.bounds[1][5].r0=0
+  *vuelve.bounds[1][5].g0=0
+  *vuelve.bounds[1][5].b0=0
+  *vuelve.bounds[1][5].code=0
+  *vuelve.bounds[1][5].x0=0
+  *vuelve.bounds[1][5].y0=0
+  *vuelve.bounds[1][5].x1=0
+  *vuelve.bounds[1][5].y1=0
+  *vuelve.bounds[1][6].tag=0
+  *vuelve.bounds[1][6].r0=0
+  *vuelve.bounds[1][6].g0=0
+  *vuelve.bounds[1][6].b0=0
+  *vuelve.bounds[1][6].code=0
+  *vuelve.bounds[1][6].x0=0
+  *vuelve.bounds[1][6].y0=0
+  *vuelve.bounds[1][6].x1=0
+  *vuelve.bounds[1][6].y1=0
+  *vuelve.bounds[1][7].tag=0
+  *vuelve.bounds[1][7].r0=0
+  *vuelve.bounds[1][7].g0=0
+  *vuelve.bounds[1][7].b0=0
+  *vuelve.bounds[1][7].code=0
+  *vuelve.bounds[1][7].x0=0
+  *vuelve.bounds[1][7].y0=0
+  *vuelve.bounds[1][7].x1=0
+  *vuelve.bounds[1][7].y1=0
+  *vuelve.bounds[1][8].tag=0
+  *vuelve.bounds[1][8].r0=0
+  *vuelve.bounds[1][8].g0=0
+  *vuelve.bounds[1][8].b0=0
+  *vuelve.bounds[1][8].code=0
+  *vuelve.bounds[1][8].x0=0
+  *vuelve.bounds[1][8].y0=0
+  *vuelve.bounds[1][8].x1=0
+  *vuelve.bounds[1][8].y1=0
+  *vuelve.bounds[1][9].tag=0
+  *vuelve.bounds[1][9].r0=0
+  *vuelve.bounds[1][9].g0=0
+  *vuelve.bounds[1][9].b0=0
+  *vuelve.bounds[1][9].code=0
+  *vuelve.bounds[1][9].x0=0
+  *vuelve.bounds[1][9].y0=0
+  *vuelve.bounds[1][9].x1=0
+  *vuelve.bounds[1][9].y1=0
+  *vuelve.bounds[1][10].tag=0
+  *vuelve.bounds[1][10].r0=0
+  *vuelve.bounds[1][10].g0=0
+  *vuelve.bounds[1][10].b0=0
+  *vuelve.bounds[1][10].code=0
+  *vuelve.bounds[1][10].x0=0
+  *vuelve.bounds[1][10].y0=0
+  *vuelve.bounds[1][10].x1=0
+  *vuelve.bounds[1][10].y1=0
+  *vuelve.bounds[1][11].tag=0
+  *vuelve.bounds[1][11].r0=0
+  *vuelve.bounds[1][11].g0=0
+  *vuelve.bounds[1][11].b0=0
+  *vuelve.bounds[1][11].code=0
+  *vuelve.bounds[1][11].x0=0
+  *vuelve.bounds[1][11].y0=0
+  *vuelve.bounds[1][11].x1=0
+  *vuelve.bounds[1][11].y1=0
+  *vuelve.xform.mat.m[0][0]=0
+  *vuelve.xform.mat.m[0][1]=0
+  *vuelve.xform.mat.m[0][2]=0
+  *vuelve.xform.mat.m[1][0]=0
+  *vuelve.xform.mat.m[1][1]=0
+  *vuelve.xform.mat.m[1][2]=0
+  *vuelve.xform.mat.m[2][0]=0
+  *vuelve.xform.mat.m[2][1]=0
+  *vuelve.xform.mat.m[2][2]=0
+  *vuelve.xform.mat.t[0]=0
+  *vuelve.xform.mat.t[1]=0
+  *vuelve.xform.mat.t[2]=0
+  *vuelve.xform.pad20[0]=0
+  *vuelve.xform.pad20[1]=0
+  *vuelve.xform.pad20[2]=0
+  *vuelve.xform.pad20[3]=0
+  *vuelve.xform.pad20[4]=0
+  *vuelve.xform.pad20[5]=0
+  *vuelve.xform.pad20[6]=0
+  *vuelve.xform.pad20[7]=0
+  *vuelve.xform.pad20[8]=0
+  *vuelve.xform.pad20[9]=0
+  *vuelve.xform.pad20[10]=0
+  *vuelve.xform.pad20[11]=0
+  *vuelve.xform.pad20[12]=0
+  *vuelve.xform.pad20[13]=0
+  *vuelve.xform.pad20[14]=0
+  *vuelve.xform.pad20[15]=0
+  *vuelve.xform.pos.vx=0
+  *vuelve.xform.pos.vy=0
+  *vuelve.xform.pos.vz=0
+  *vuelve.xform.pos.pad=0
+  *vuelve.xform.rot.vx=0
+  *vuelve.xform.rot.vy=0
+  *vuelve.xform.rot.vz=0
+  *vuelve.xform.rot.pad=0
+  *vuelve.xform.scaled=0
+  *vuelve.xform.pad49[0]=0
+  *vuelve.xform.pad49[1]=0
+  *vuelve.xform.pad49[2]=0
+  *vuelve.xform.scale.vx=0
+  *vuelve.xform.scale.vy=0
+  *vuelve.xform.scale.vz=0
+  *vuelve.xform.scale.pad=0
+  *vuelve.xform.light.m[0][0]=0
+  *vuelve.xform.light.m[0][1]=0
+  *vuelve.xform.light.m[0][2]=-4096
+  *vuelve.xform.light.m[1][0]=0
+  *vuelve.xform.light.m[1][1]=0
+  *vuelve.xform.light.m[1][2]=0
+  *vuelve.xform.light.m[2][0]=0
+  *vuelve.xform.light.m[2][1]=0
+  *vuelve.xform.light.m[2][2]=0
+  *vuelve.xform.light.t[0]=0
+  *vuelve.xform.light.t[1]=0
+  *vuelve.xform.light.t[2]=0
+  *vuelve.xform.color.m[0][0]=4096
+  *vuelve.xform.color.m[0][1]=0
+  *vuelve.xform.color.m[0][2]=0
+  *vuelve.xform.color.m[1][0]=4096
+  *vuelve.xform.color.m[1][1]=0
+  *vuelve.xform.color.m[1][2]=0
+  *vuelve.xform.color.m[2][0]=4096
+  *vuelve.xform.color.m[2][1]=0
+  *vuelve.xform.color.m[2][2]=0
+  *vuelve.xform.color.t[0]=0
+  *vuelve.xform.color.t[1]=0
+  *vuelve.xform.color.t[2]=0
+  *vuelve.xform.back.r=128
+  *vuelve.xform.back.g=128
+  *vuelve.xform.back.b=128
+  *vuelve.xform.back.cd=0
+  *vuelve.lightBlend.on=0
+  *vuelve.lightBlend.pad1[0]=0
+  *vuelve.lightBlend.pad1[1]=0
+  *vuelve.lightBlend.pad1[2]=0
+  *vuelve.lightBlend.mode=0
+  *vuelve.lightBlend.a.light.m[0][0]=0
+  *vuelve.lightBlend.a.light.m[0][1]=0
+  *vuelve.lightBlend.a.light.m[0][2]=0
+  *vuelve.lightBlend.a.light.m[1][0]=0
+  *vuelve.lightBlend.a.light.m[1][1]=0
+  *vuelve.lightBlend.a.light.m[1][2]=0
+  *vuelve.lightBlend.a.light.m[2][0]=0
+  *vuelve.lightBlend.a.light.m[2][1]=0
+  *vuelve.lightBlend.a.light.m[2][2]=0
+  *vuelve.lightBlend.a.light.t[0]=0
+  *vuelve.lightBlend.a.light.t[1]=0
+  *vuelve.lightBlend.a.light.t[2]=0
+  *vuelve.lightBlend.a.color.m[0][0]=0
+  *vuelve.lightBlend.a.color.m[0][1]=0
+  *vuelve.lightBlend.a.color.m[0][2]=0
+  *vuelve.lightBlend.a.color.m[1][0]=0
+  *vuelve.lightBlend.a.color.m[1][1]=0
+  *vuelve.lightBlend.a.color.m[1][2]=0
+  *vuelve.lightBlend.a.color.m[2][0]=0
+  *vuelve.lightBlend.a.color.m[2][1]=0
+  *vuelve.lightBlend.a.color.m[2][2]=0
+  *vuelve.lightBlend.a.color.t[0]=0
+  *vuelve.lightBlend.a.color.t[1]=0
+  *vuelve.lightBlend.a.color.t[2]=0
+  *vuelve.lightBlend.a.back[0]=0
+  *vuelve.lightBlend.a.back[1]=0
+  *vuelve.lightBlend.a.back[2]=0
+  *vuelve.lightBlend.a.back[3]=0
+  *vuelve.lightBlend.a.col[0]=0
+  *vuelve.lightBlend.a.col[1]=0
+  *vuelve.lightBlend.a.col[2]=0
+  *vuelve.lightBlend.a.col[3]=0
+  *vuelve.lightBlend.b.light.m[0][0]=0
+  *vuelve.lightBlend.b.light.m[0][1]=0
+  *vuelve.lightBlend.b.light.m[0][2]=0
+  *vuelve.lightBlend.b.light.m[1][0]=0
+  *vuelve.lightBlend.b.light.m[1][1]=0
+  *vuelve.lightBlend.b.light.m[1][2]=0
+  *vuelve.lightBlend.b.light.m[2][0]=0
+  *vuelve.lightBlend.b.light.m[2][1]=0
+  *vuelve.lightBlend.b.light.m[2][2]=0
+  *vuelve.lightBlend.b.light.t[0]=0
+  *vuelve.lightBlend.b.light.t[1]=0
+  *vuelve.lightBlend.b.light.t[2]=0
+  *vuelve.lightBlend.b.color.m[0][0]=0
+  *vuelve.lightBlend.b.color.m[0][1]=0
+  *vuelve.lightBlend.b.color.m[0][2]=0
+  *vuelve.lightBlend.b.color.m[1][0]=0
+  *vuelve.lightBlend.b.color.m[1][1]=0
+  *vuelve.lightBlend.b.color.m[1][2]=0
+  *vuelve.lightBlend.b.color.m[2][0]=0
+  *vuelve.lightBlend.b.color.m[2][1]=0
+  *vuelve.lightBlend.b.color.m[2][2]=0
+  *vuelve.lightBlend.b.color.t[0]=0
+  *vuelve.lightBlend.b.color.t[1]=0
+  *vuelve.lightBlend.b.color.t[2]=0
+  *vuelve.lightBlend.b.back[0]=0
+  *vuelve.lightBlend.b.back[1]=0
+  *vuelve.lightBlend.b.back[2]=0
+  *vuelve.lightBlend.b.back[3]=0
+  *vuelve.lightBlend.b.col[0]=0
+  *vuelve.lightBlend.b.col[1]=0
+  *vuelve.lightBlend.b.col[2]=0
+  *vuelve.lightBlend.b.col[3]=0
+  *vuelve.lightBlend.steps=0
+  *vuelve.lightBlend.cur.light.m[0][0]=0
+  *vuelve.lightBlend.cur.light.m[0][1]=0
+  *vuelve.lightBlend.cur.light.m[0][2]=0
+  *vuelve.lightBlend.cur.light.m[1][0]=0
+  *vuelve.lightBlend.cur.light.m[1][1]=0
+  *vuelve.lightBlend.cur.light.m[1][2]=0
+  *vuelve.lightBlend.cur.light.m[2][0]=0
+  *vuelve.lightBlend.cur.light.m[2][1]=0
+  *vuelve.lightBlend.cur.light.m[2][2]=0
+  *vuelve.lightBlend.cur.light.t[0]=0
+  *vuelve.lightBlend.cur.light.t[1]=0
+  *vuelve.lightBlend.cur.light.t[2]=0
+  *vuelve.lightBlend.cur.color.m[0][0]=0
+  *vuelve.lightBlend.cur.color.m[0][1]=0
+  *vuelve.lightBlend.cur.color.m[0][2]=0
+  *vuelve.lightBlend.cur.color.m[1][0]=0
+  *vuelve.lightBlend.cur.color.m[1][1]=0
+  *vuelve.lightBlend.cur.color.m[1][2]=0
+  *vuelve.lightBlend.cur.color.m[2][0]=0
+  *vuelve.lightBlend.cur.color.m[2][1]=0
+  *vuelve.lightBlend.cur.color.m[2][2]=0
+  *vuelve.lightBlend.cur.color.t[0]=0
+  *vuelve.lightBlend.cur.color.t[1]=0
+  *vuelve.lightBlend.cur.color.t[2]=0
+  *vuelve.lightBlend.cur.back[0]=0
+  *vuelve.lightBlend.cur.back[1]=0
+  *vuelve.lightBlend.cur.back[2]=0
+  *vuelve.lightBlend.cur.back[3]=0
+  *vuelve.lightBlend.cur.col[0]=0
+  *vuelve.lightBlend.cur.col[1]=0
+  *vuelve.lightBlend.cur.col[2]=0
+  *vuelve.lightBlend.cur.col[3]=0
+  *vuelve.lightBlend.fix.back.vx=0
+  *vuelve.lightBlend.fix.back.vy=0
+  *vuelve.lightBlend.fix.back.vz=0
+  *vuelve.lightBlend.fix.back.pad=0
+  *vuelve.lightBlend.fix.col.vx=0
+  *vuelve.lightBlend.fix.col.vy=0
+  *vuelve.lightBlend.fix.col.vz=0
+  *vuelve.lightBlend.fix.col.pad=0
+  *vuelve.lightBlend.delta.back.vx=0
+  *vuelve.lightBlend.delta.back.vy=0
+  *vuelve.lightBlend.delta.back.vz=0
+  *vuelve.lightBlend.delta.back.pad=0
+  *vuelve.lightBlend.delta.col.vx=0
+  *vuelve.lightBlend.delta.col.vy=0
+  *vuelve.lightBlend.delta.col.vz=0
+  *vuelve.lightBlend.delta.col.pad=0
+  *vuelve.lightBlend.step=0
+  *vuelve.lightBlend.flip=0
+  *vuelve.lightBlend.pad1E9[0]=0
+  *vuelve.lightBlend.pad1E9[1]=0
+  *vuelve.lightBlend.pad1E9[2]=0
+  *vuelve.otBias=0
+  *vuelve.backLayer=0
+  *vuelve.pad4D9[0]=0
+  *vuelve.pad4D9[1]=0
+  *vuelve.pad4D9[2]=0
+  *vuelve.tickMax=1
+  *vuelve.tickStart=0
+  *vuelve.tick=0
+  *vuelve.tickStep=2
+  *vuelve.skipBoxTest=0
+  *vuelve.pad4ED[0]=0
+  *vuelve.pad4ED[1]=0
+  *vuelve.pad4ED[2]=0
+  *vuelve.trackVertCount=101
+  *vuelve.drawnVerts=ram:800E4FB0
+  *vuelve.blendOn=0
+  *vuelve.pad4F9[0]=0
+  *vuelve.pad4F9[1]=0
+  *vuelve.pad4F9[2]=0
+  *vuelve.blendVerts=0
+  despues *hdr.animFrameCounts=ram:800E4FA0
+  despues *hdr.verts=ram:800E4FB0
+  despues *hdr.norms=ram:800E52D8
+  despues *hdr.faces=ram:800E5600
+  despues *hdr.animVerts=ram:800E71D8
+  mem g_HeapSerial (ram:80039D70): 4849664 -> 15728640
+  mem g_HeapUsed (ram:80039D78): 67285 -> 69592
+  mem g_HeapFree (ram:80039D88): 9386 -> 7079
+  mem ram:800E4F8C: 0 -> 2148421536
+  mem ram:800E4F90: 6628972 -> 2148421552
+  mem ram:800E4F94: 6629780 -> 2148422360
+  mem ram:800E4F98: 6632192 -> 2148423168
+  mem ram:800E4F9C: 0 -> 2148430296
+  mem ram:8010F7C0: 4596 -> 2289
+  mem ram:8010F7CC: 894769595 -> 894771902
+  mem ram:801186D0: 537910276 -> 3
+  mem ram:801186D4: 301937648 -> 0
+  mem ram:801186D8: 1153237017 -> 2163146752
+  mem ram:801186DC: 3041719068 -> 879969180
+  mem ram:801186E0: 3507346257 -> 2148632336
+  mem ram:801186E4: 859628304 -> 0
+  mem ram:801186E8: 485687321 -> 39
+  mem ram:801186EC: 2901499090 -> 2148558768
+  mem ram:801186F0: 4064566261 -> 2148634208
+  mem ram:80118700: 4009755184 -> 3
+  mem ram:80118704: 269627118 -> 0
+  mem ram:80118708: 3806265369 -> 2163081216
+  mem ram:8011870C: 49605953 -> 880034716
+  mem ram:80118710: 1422611454 -> 2148632384
+  mem ram:80118714: 1344261566 -> 2148632288
+  mem ram:80118718: 283181063 -> 38
+  mem ram:8011871C: 268570912 -> 2148557960
+  mem ram:80118720: 2098156 -> 2148634208
+  mem ram:80118730: 231743268 -> 3
+  mem ram:80118734: 772866643 -> 0
+  mem ram:80118738: 564527128 -> 2163015680
+  mem ram:8011873C: 3572185034 -> 880100252
+  mem ram:80118740: 821099871 -> 2148632432
+  mem ram:80118744: 3839697092 -> 2148632336
+  mem ram:80118748: 17563656 -> 37
+  mem ram:8011874C: 841150223 -> 2148557152
+  mem ram:80118750: 285278515 -> 2148634208
+  mem ram:80118760: 249769474 -> 3
+  mem ram:80118764: 4043174125 -> 0
+  mem ram:80118768: 517079048 -> 2162950144
+  mem ram:8011876C: 3709849853 -> 880165788
+  mem ram:80118770: 3775786990 -> 2148632480
+  mem ram:80118774: 604123423 -> 2148632384
+  mem ram:80118778: 69206024 -> 36
+  mem ram:8011877C: 4263637568 -> 2148556344
+  mem ram:80118780: 70131696 -> 2148634208
+  mem ram:80118790: 267456767 -> 3
+  mem ram:80118794: 4042268895 -> 0
+  mem ram:80118798: 502530073 -> 2162884608
+  mem ram:8011879C: 1408187395 -> 880231324
+  mem ram:801187A0: 1574248159 -> 2148632528
+  mem ram:801187A4: 648745170 -> 2148632432
+  mem ram:801187A8: 3762159640 -> 35
+  mem ram:801187AC: 19841886 -> 2148555536
+  mem ram:801187B0: 4014990334 -> 2148634208
+  mem ram:801187C0: 3287182260 -> 3
+  mem ram:801187C4: 1038363921 -> 0
+  mem ram:801187C8: 249561097 -> 2162819072
+  mem ram:801187CC: 1120808724 -> 880296860
+  mem ram:801187D0: 1090458114 -> 2148632576
+  mem ram:801187D4: 1356792067 -> 2148632480
+  mem ram:801187D8: 1052770329 -> 34
+  mem ram:801187DC: 66072544 -> 2148554728
+  mem ram:801187E0: 1093923579 -> 2148634208
+  mem ram:801187F0: 237244146 -> 3
+  mem ram:801187F4: 3760328144 -> 0
+  mem ram:801187F8: 809500697 -> 2162753536
+  mem ram:801187FC: 1156452545 -> 880362396
+  mem ram:80118800: 3810398429 -> 2148632624
+  mem ram:80118804: 803335950 -> 2148632528
+  mem ram:80118808: 3760128056 -> 33
+  mem ram:8011880C: 502595120 -> 2148553920
+  mem ram:80118810: 786455523 -> 2148634208
+  mem ram:80118820: 51311548 -> 3
+  mem ram:80118824: 19870701 -> 0
+  mem ram:80118828: 318439449 -> 2162688000
+  mem ram:8011882C: 3759019023 -> 880427932
+  mem ram:80118830: 252784368 -> 2148632672
+  mem ram:80118834: 4211221981 -> 2148632576
+  mem ram:80118838: 500170761 -> 32
+  mem ram:8011883C: 214096675 -> 2148553112
+  mem ram:80118840: 1392516915 -> 2148634208
+  mem ram:80118850: 3277714170 -> 3
+  mem ram:80118854: 4251180785 -> 0
+  mem ram:80118858: 235012105 -> 2162622464
+  mem ram:8011885C: 3224509954 -> 880493468
+  mem ram:80118860: 15668050 -> 2148632720
+  mem ram:80118864: 635440435 -> 2148632624
+  mem ram:80118868: 301793288 -> 31
+  mem ram:8011886C: 268370193 -> 2148552304
+  mem ram:80118870: 856691199 -> 2148634208
+  mem ram:80118880: 3726753808 -> 3
+  mem ram:80118884: 3160665090 -> 0
+  mem ram:80118888: 1309016089 -> 2162556928
+  mem ram:8011888C: 4027583206 -> 880559004
+  mem ram:80118890: 4262649887 -> 2148632768
+  mem ram:80118894: 64893154 -> 2148632672
+  mem ram:80118898: 4098687001 -> 30
+  mem ram:8011889C: 252902944 -> 2148551496
+  mem ram:801188A0: 4026600945 -> 2148634208
+  mem ram:801188B0: 3723424304 -> 3
+  mem ram:801188B4: 821108238 -> 0
+  mem ram:801188B8: 2968649753 -> 2162491392
+  mem ram:801188BC: 3691380335 -> 880624540
+  mem ram:801188C0: 4229181423 -> 2148632816
+  mem ram:801188C4: 134178 -> 2148632720
+  mem ram:801188C8: 3758358553 -> 29
+  mem ram:801188CC: 3478117966 -> 2148550688
+  mem ram:801188D0: 238235440 -> 2148634208
+  mem ram:801188E0: 2853101931 -> 3
+  mem ram:801188E4: 4267024482 -> 0
+  mem ram:801188E8: 4010803209 -> 2162425856
+  mem ram:801188EC: 3973058594 -> 880690076
+  mem ram:801188F0: 820204065 -> 2148632864
+  mem ram:801188F4: 1591739476 -> 2148632768
+  mem ram:801188F8: 617545753 -> 28
+  mem ram:801188FC: 804266461 -> 2148549880
+  mem ram:80118900: 17818110 -> 2148634208
+  mem ram:80118910: 4062301764 -> 3
+  mem ram:80118914: 4067426062 -> 0
+  mem ram:80118918: 35782665 -> 2162360320
+  mem ram:8011891C: 2988647200 -> 880755612
+  mem ram:80118920: 268222270 -> 2148632912
+  mem ram:80118924: 606142209 -> 2148632816
+  mem ram:80118928: 3472752665 -> 27
+  mem ram:8011892C: 1057095251 -> 2148549072
+  mem ram:80118930: 3743278320 -> 2148634208
+  mem ram:80118940: 2031535120 -> 3
+  mem ram:80118944: 2953969363 -> 0
+  mem ram:80118948: 738197529 -> 2162294784
+  mem ram:8011894C: 318644962 -> 880821148
+  mem ram:80118950: 3525067517 -> 2148632960
+  mem ram:80118954: 4280540705 -> 2148632864
+  mem ram:80118958: 603914265 -> 26
+  mem ram:8011895C: 286199549 -> 2148548264
+  mem ram:80118960: 3792822272 -> 2148634208
+  mem ram:80118970: 49229761 -> 3
+  mem ram:80118974: 368963614 -> 0
+  mem ram:80118978: 4076601369 -> 2162229248
+  mem ram:8011897C: 3774886128 -> 880886684
+  mem ram:80118980: 3443777852 -> 2148633008
+  mem ram:80118984: 4048813840 -> 2148632912
+  mem ram:80118988: 1305477145 -> 25
+  mem ram:8011898C: 482553810 -> 2148547456
+  mem ram:80118990: 217121537 -> 2148634208
+  mem ram:801189A0: 35455516 -> 3
+  mem ram:801189A4: 552718368 -> 0
+  mem ram:801189A8: 282918970 -> 2162163712
+  mem ram:801189AC: 4246809630 -> 880952220
+  mem ram:801189B0: 788921653 -> 2148633056
+  mem ram:801189B4: 2691507442 -> 2148632960
+  mem ram:801189B8: 3998220298 -> 24
+  mem ram:801189BC: 3254854260 -> 2148546648
+  mem ram:801189C0: 3705707310 -> 2148634208
+  mem ram:801189D0: 3258839551 -> 3
+  mem ram:801189D4: 3477270320 -> 0
+  mem ram:801189D8: 3995074585 -> 2162098176
+  mem ram:801189DC: 3774931011 -> 881017756
+  mem ram:801189E0: 219478801 -> 2148633104
+  mem ram:801189E4: 236974066 -> 2148633008
+  mem ram:801189E8: 3979411481 -> 23
+  mem ram:801189EC: 819064613 -> 2148545840
+  mem ram:801189F0: 789761313 -> 2148634208
+  mem ram:80118A00: 31472866 -> 3
+  mem ram:80118A04: 3442791164 -> 0
+  mem ram:80118A08: 1293942794 -> 2162032640
+  mem ram:80118A0C: 835736374 -> 881083292
+  mem ram:80118A10: 1360973587 -> 2148633152
+  mem ram:80118A14: 3737985879 -> 2148633056
+  mem ram:80118A18: 70057994 -> 22
+  mem ram:80118A1C: 4247977522 -> 2148545032
+  mem ram:80118A20: 3596545812 -> 2148634208
+  mem ram:80118A30: 284220961 -> 3
+  mem ram:80118A34: 250482434 -> 0
+  mem ram:80118A38: 1109590025 -> 2161967104
+  mem ram:80118A3C: 3792712690 -> 881148828
+  mem ram:80118A40: 1141964560 -> 2148633200
+  mem ram:80118A44: 53482511 -> 2148633104
+  mem ram:80118A48: 534773785 -> 21
+  mem ram:80118A4C: 3773906913 -> 2148544224
+  mem ram:80118A50: 3992981281 -> 2148634208
+  mem ram:80118A60: 220454109 -> 3
+  mem ram:80118A64: 2906714828 -> 0
+  mem ram:80118A68: 3726704650 -> 2161901568
+  mem ram:80118A6C: 593624781 -> 881214364
+  mem ram:80118A70: 1409024530 -> 2148633248
+  mem ram:80118A74: 300884770 -> 2148633152
+  mem ram:80118A78: 3257008154 -> 20
+  mem ram:80118A7C: 3410239020 -> 2148543416
+  mem ram:80118A80: 3524060449 -> 2148634208
+  mem ram:80118A90: 234946342 -> 3
+  mem ram:80118A94: 202637090 -> 0
+  mem ram:80118A98: 1288044602 -> 2161836032
+  mem ram:80118A9C: 2504717522 -> 881279900
+  mem ram:80118AA0: 1059053391 -> 2148633296
+  mem ram:80118AA4: 112992735 -> 2148633200
+  mem ram:80118AA8: 4043309065 -> 19
+  mem ram:80118AAC: 1126310669 -> 2148542608
+  mem ram:80118AB0: 3792707842 -> 2148634208
+  mem ram:80118AC0: 2885742334 -> 3
+  mem ram:80118AC4: 18948945 -> 0
+  mem ram:80118AC8: 3255828522 -> 2161770496
+  mem ram:80118ACC: 3288529954 -> 881345436
+  mem ram:80118AD0: 240373070 -> 2148633344
+  mem ram:80118AD4: 3240145246 -> 2148633248
+  mem ram:80118AD8: 4246863898 -> 18
+  mem ram:80118ADC: 792907248 -> 2148541800
+  mem ram:80118AE0: 251854338 -> 2148634208
+  mem ram:80118AF0: 486798318 -> 3
+  mem ram:80118AF4: 1114606 -> 0
+  mem ram:80118AF8: 917530 -> 2161704960
+  mem ram:80118AFC: 283123458 -> 881410972
+  mem ram:80118B00: 3726652366 -> 2148633392
+  mem ram:80118B04: 4279496783 -> 2148633296
+  mem ram:80118B08: 590217242 -> 17
+  mem ram:80118B0C: 64815323 -> 2148540992
+  mem ram:80118B10: 486612702 -> 2148634208
+  mem ram:80118B20: 240148150 -> 3
+  mem ram:80118B24: 2221076 -> 0
+  mem ram:80118B28: 553648153 -> 2161639424
+  mem ram:80118B2C: 318709713 -> 881476508
+  mem ram:80118B30: 53468688 -> 2148633440
+  mem ram:80118B34: 3510501630 -> 2148633344
+  mem ram:80118B38: 19857433 -> 16
+  mem ram:80118B3C: 4012170767 -> 2148540184
+  mem ram:80118B40: 4030661150 -> 2148634208
+  mem ram:80118B50: 903684303 -> 3
+  mem ram:80118B54: 4028710894 -> 0
+  mem ram:80118B58: 32440345 -> 2161573888
+  mem ram:80118B5C: 3810464270 -> 881542044
+  mem ram:80118B60: 4294844974 -> 2148633488
+  mem ram:80118B64: 500440577 -> 2148633392
+  mem ram:80118B68: 801964042 -> 15
+  mem ram:80118B6C: 1174351874 -> 2148539376
+  mem ram:80118B70: 4007522544 -> 2148634208
+  mem ram:80118B80: 769858562 -> 3
+  mem ram:80118B84: 1138900179 -> 0
+  mem ram:80118B88: 1948450826 -> 2161508352
+  mem ram:80118B8C: 624816866 -> 881607580
+  mem ram:80118B90: 4063435525 -> 2148633536
+  mem ram:80118B94: 3742171953 -> 2148633440
+  mem ram:80118B98: 301924634 -> 14
+  mem ram:80118B9C: 1135681536 -> 2148538568
+  mem ram:80118BA0: 3505458463 -> 2148634208
+  mem ram:80118BB0: 0 -> 3
+  mem ram:80118BB8: 0 -> 2161442816
+  mem ram:80118BBC: 0 -> 881673116
+  mem ram:80118BC0: 0 -> 2148633584
+  mem ram:80118BC4: 0 -> 2148633488
+  mem ram:80118BC8: 3741384760 -> 13
+  mem ram:80118BCC: 856617233 -> 2148537760
+  mem ram:80118BD0: 3187875823 -> 2148634208
+  mem ram:80118BE0: 4208095452 -> 3
+  mem ram:80118BE4: 894287972 -> 0
+  mem ram:80118BE8: 834469944 -> 2161377280
+  mem ram:80118BEC: 4048813556 -> 881738652
+  mem ram:80118BF0: 570364703 -> 2148633632
+  mem ram:80118BF4: 3758174209 -> 2148633536
+  mem ram:80118BF8: 4280352823 -> 12
+  mem ram:80118BFC: 837689647 -> 2148536952
+  mem ram:80118C00: 3242393073 -> 2148634208
+  mem ram:80118C10: 3206884559 -> 3
+  mem ram:80118C14: 1356657712 -> 0
+  mem ram:80118C18: 213975096 -> 2161311744
+  mem ram:80118C1C: 4063022965 -> 881804188
+  mem ram:80118C20: 820133853 -> 2148633680
+  mem ram:80118C24: 2919357696 -> 2148633584
+  mem ram:80118C28: 556728375 -> 11
+  mem ram:80118C2C: 3703652589 -> 2148536144
+  mem ram:80118C30: 639483714 -> 2148634208
+  mem ram:80118C40: 53468691 -> 3
+  mem ram:80118C44: 231870956 -> 0
+  mem ram:80118C48: 2956066871 -> 2161246208
+  mem ram:80118C4C: 266269229 -> 881869724
+  mem ram:80118C50: 3757174769 -> 2148633728
+  mem ram:80118C54: 269287183 -> 2148633632
+  mem ram:80118C58: 250609685 -> 10
+  mem ram:80118C5C: 4262657299 -> 2148535336
+  mem ram:80118C60: 3124035090 -> 2148634208
+  mem ram:80118C70: 804132110 -> 3
+  mem ram:80118C74: 837950468 -> 0
+  mem ram:80118C78: 785448980 -> 2161180672
+  mem ram:80118C7C: 285270034 -> 881935260
+  mem ram:80118C80: 854458609 -> 2148633776
+  mem ram:80118C84: 484585967 -> 2148633680
+  mem ram:80118C88: 1808072757 -> 9
+  mem ram:80118C8C: 54722323 -> 2148534528
+  mem ram:80118C90: 4091691490 -> 2148634208
+  mem ram:80118CA0: 303034638 -> 3
+  mem ram:80118CA4: 551437038 -> 0
+  mem ram:80118CA8: 3243442180 -> 2161115136
+  mem ram:80118CAC: 856748911 -> 882000796
+  mem ram:80118CB0: 621683696 -> 2148633824
+  mem ram:80118CB4: 790831919 -> 2148633728
+  mem ram:80118CB8: 1338114068 -> 8
+  mem ram:80118CBC: 2422268400 -> 2148533720
+  mem ram:80118CC0: 1456210752 -> 2148634208
+  mem ram:80118CD0: 773960797 -> 3
+  mem ram:80118CD4: 1703955622 -> 0
+  mem ram:80118CD8: 820969476 -> 2161049600
+  mem ... (4891 cambios más)
+llamada 2 paso=4
+  desde Menu_LoadActors
+  arg hdr:p.ModelHdr=ram:80123900
+  arg xform:s32=0
+  arg flags:s16=3
+  arg color:p=0
+  arg otBias:s32=0
+  *hdr.vertCount=81
+  *hdr.normCount=81
+  *hdr.faceCount=150
+  *hdr.padC[0]=40
+  *hdr.padC[1]=0
+  *hdr.padC[2]=0
+  *hdr.padC[3]=0
+  *hdr.animCount=5
+  *hdr.animFrameCounts=0
+  *hdr.verts=x86:0065212C
+  *hdr.norms=x86:006523B4
+  *hdr.faces=x86:00652B00
+  *hdr.animVerts=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+  vuelve=ram:80117EB0
+  *vuelve.firstAnim=ram:80112C60
+  *vuelve.lastAnim=ram:80110DA0
+  *vuelve.curAnim=ram:80112C60
+  *vuelve.animCount=5
+  *vuelve.looped=0
+  *vuelve.sharedData=1
+  *vuelve.pad12[0]=0
+  *vuelve.pad12[1]=0
+  *vuelve.type=3
+  *vuelve.col.r=128
+  *vuelve.col.g=128
+  *vuelve.col.b=128
+  *vuelve.col.cd=0
+  *vuelve.gouraud=1
+  *vuelve.pad1D[0]=0
+  *vuelve.pad1D[1]=0
+  *vuelve.pad1D[2]=0
+  *vuelve.unused20=5
+  *vuelve.flatFaces=0
+  *vuelve.flatCount=0
+  *vuelve.gouraudFaces=0
+  *vuelve.gouraudCount=0
+  *vuelve.texFaces=0
+  *vuelve.texCount=0
+  *vuelve.gtFaces=ram:80112C90
+  *vuelve.gtCount=150
+  *vuelve.gt4Faces=0
+  *vuelve.gt4Count=0
+  *vuelve.scrollU=0
+  *vuelve.scrollV=0
+  *vuelve.scrollDU=0
+  *vuelve.scrollDV=0
+  *vuelve.scrollMaskU=0
+  *vuelve.scrollMaskV=0
+  *vuelve.texWin.x=0
+  *vuelve.texWin.y=0
+  *vuelve.texWin.w=0
+  *vuelve.texWin.h=0
+  *vuelve.pad66[0]=0
+  *vuelve.pad66[1]=0
+  *vuelve.animVerts=ram:80125364
+  *vuelve.srcNorms=ram:80123BC4
+  *vuelve.vertCount=81
+  *vuelve.envUV=0
+  *vuelve.norms=0
+  *vuelve.normCount=0
+  *vuelve.texList=0
+  *vuelve.envPrims=0
+  *vuelve.bounds[0][0].tag=0
+  *vuelve.bounds[0][0].r0=0
+  *vuelve.bounds[0][0].g0=0
+  *vuelve.bounds[0][0].b0=0
+  *vuelve.bounds[0][0].code=0
+  *vuelve.bounds[0][0].x0=0
+  *vuelve.bounds[0][0].y0=0
+  *vuelve.bounds[0][0].x1=0
+  *vuelve.bounds[0][0].y1=0
+  *vuelve.bounds[0][1].tag=0
+  *vuelve.bounds[0][1].r0=0
+  *vuelve.bounds[0][1].g0=0
+  *vuelve.bounds[0][1].b0=0
+  *vuelve.bounds[0][1].code=0
+  *vuelve.bounds[0][1].x0=0
+  *vuelve.bounds[0][1].y0=0
+  *vuelve.bounds[0][1].x1=0
+  *vuelve.bounds[0][1].y1=0
+  *vuelve.bounds[0][2].tag=0
+  *vuelve.bounds[0][2].r0=0
+  *vuelve.bounds[0][2].g0=0
+  *vuelve.bounds[0][2].b0=0
+  *vuelve.bounds[0][2].code=0
+  *vuelve.bounds[0][2].x0=0
+  *vuelve.bounds[0][2].y0=0
+  *vuelve.bounds[0][2].x1=0
+  *vuelve.bounds[0][2].y1=0
+  *vuelve.bounds[0][3].tag=0
+  *vuelve.bounds[0][3].r0=0
+  *vuelve.bounds[0][3].g0=0
+  *vuelve.bounds[0][3].b0=0
+  *vuelve.bounds[0][3].code=0
+  *vuelve.bounds[0][3].x0=0
+  *vuelve.bounds[0][3].y0=0
+  *vuelve.bounds[0][3].x1=0
+  *vuelve.bounds[0][3].y1=0
+  *vuelve.bounds[0][4].tag=0
+  *vuelve.bounds[0][4].r0=0
+  *vuelve.bounds[0][4].g0=0
+  *vuelve.bounds[0][4].b0=0
+  *vuelve.bounds[0][4].code=0
+  *vuelve.bounds[0][4].x0=0
+  *vuelve.bounds[0][4].y0=0
+  *vuelve.bounds[0][4].x1=0
+  *vuelve.bounds[0][4].y1=0
+  *vuelve.bounds[0][5].tag=0
+  *vuelve.bounds[0][5].r0=0
+  *vuelve.bounds[0][5].g0=0
+  *vuelve.bounds[0][5].b0=0
+  *vuelve.bounds[0][5].code=0
+  *vuelve.bounds[0][5].x0=0
+  *vuelve.bounds[0][5].y0=0
+  *vuelve.bounds[0][5].x1=0
+  *vuelve.bounds[0][5].y1=0
+  *vuelve.bounds[0][6].tag=0
+  *vuelve.bounds[0][6].r0=0
+  *vuelve.bounds[0][6].g0=0
+  *vuelve.bounds[0][6].b0=0
+  *vuelve.bounds[0][6].code=0
+  *vuelve.bounds[0][6].x0=0
+  *vuelve.bounds[0][6].y0=0
+  *vuelve.bounds[0][6].x1=0
+  *vuelve.bounds[0][6].y1=0
+  *vuelve.bounds[0][7].tag=0
+  *vuelve.bounds[0][7].r0=0
+  *vuelve.bounds[0][7].g0=0
+  *vuelve.bounds[0][7].b0=0
+  *vuelve.bounds[0][7].code=0
+  *vuelve.bounds[0][7].x0=0
+  *vuelve.bounds[0][7].y0=0
+  *vuelve.bounds[0][7].x1=0
+  *vuelve.bounds[0][7].y1=0
+  *vuelve.bounds[0][8].tag=0
+  *vuelve.bounds[0][8].r0=0
+  *vuelve.bounds[0][8].g0=0
+  *vuelve.bounds[0][8].b0=0
+  *vuelve.bounds[0][8].code=0
+  *vuelve.bounds[0][8].x0=0
+  *vuelve.bounds[0][8].y0=0
+  *vuelve.bounds[0][8].x1=0
+  *vuelve.bounds[0][8].y1=0
+  *vuelve.bounds[0][9].tag=0
+  *vuelve.bounds[0][9].r0=0
+  *vuelve.bounds[0][9].g0=0
+  *vuelve.bounds[0][9].b0=0
+  *vuelve.bounds[0][9].code=0
+  *vuelve.bounds[0][9].x0=0
+  *vuelve.bounds[0][9].y0=0
+  *vuelve.bounds[0][9].x1=0
+  *vuelve.bounds[0][9].y1=0
+  *vuelve.bounds[0][10].tag=0
+  *vuelve.bounds[0][10].r0=0
+  *vuelve.bounds[0][10].g0=0
+  *vuelve.bounds[0][10].b0=0
+  *vuelve.bounds[0][10].code=0
+  *vuelve.bounds[0][10].x0=0
+  *vuelve.bounds[0][10].y0=0
+  *vuelve.bounds[0][10].x1=0
+  *vuelve.bounds[0][10].y1=0
+  *vuelve.bounds[0][11].tag=0
+  *vuelve.bounds[0][11].r0=0
+  *vuelve.bounds[0][11].g0=0
+  *vuelve.bounds[0][11].b0=0
+  *vuelve.bounds[0][11].code=0
+  *vuelve.bounds[0][11].x0=0
+  *vuelve.bounds[0][11].y0=0
+  *vuelve.bounds[0][11].x1=0
+  *vuelve.bounds[0][11].y1=0
+  *vuelve.bounds[1][0].tag=0
+  *vuelve.bounds[1][0].r0=0
+  *vuelve.bounds[1][0].g0=0
+  *vuelve.bounds[1][0].b0=0
+  *vuelve.bounds[1][0].code=0
+  *vuelve.bounds[1][0].x0=0
+  *vuelve.bounds[1][0].y0=0
+  *vuelve.bounds[1][0].x1=0
+  *vuelve.bounds[1][0].y1=0
+  *vuelve.bounds[1][1].tag=0
+  *vuelve.bounds[1][1].r0=0
+  *vuelve.bounds[1][1].g0=0
+  *vuelve.bounds[1][1].b0=0
+  *vuelve.bounds[1][1].code=0
+  *vuelve.bounds[1][1].x0=0
+  *vuelve.bounds[1][1].y0=0
+  *vuelve.bounds[1][1].x1=0
+  *vuelve.bounds[1][1].y1=0
+  *vuelve.bounds[1][2].tag=0
+  *vuelve.bounds[1][2].r0=0
+  *vuelve.bounds[1][2].g0=0
+  *vuelve.bounds[1][2].b0=0
+  *vuelve.bounds[1][2].code=0
+  *vuelve.bounds[1][2].x0=0
+  *vuelve.bounds[1][2].y0=0
+  *vuelve.bounds[1][2].x1=0
+  *vuelve.bounds[1][2].y1=0
+  *vuelve.bounds[1][3].tag=0
+  *vuelve.bounds[1][3].r0=0
+  *vuelve.bounds[1][3].g0=0
+  *vuelve.bounds[1][3].b0=0
+  *vuelve.bounds[1][3].code=0
+  *vuelve.bounds[1][3].x0=0
+  *vuelve.bounds[1][3].y0=0
+  *vuelve.bounds[1][3].x1=0
+  *vuelve.bounds[1][3].y1=0
+  *vuelve.bounds[1][4].tag=0
+  *vuelve.bounds[1][4].r0=0
+  *vuelve.bounds[1][4].g0=0
+  *vuelve.bounds[1][4].b0=0
+  *vuelve.bounds[1][4].code=0
+  *vuelve.bounds[1][4].x0=0
+  *vuelve.bounds[1][4].y0=0
+  *vuelve.bounds[1][4].x1=0
+  *vuelve.bounds[1][4].y1=0
+  *vuelve.bounds[1][5].tag=0
+  *vuelve.bounds[1][5].r0=0
+  *vuelve.bounds[1][5].g0=0
+  *vuelve.bounds[1][5].b0=0
+  *vuelve.bounds[1][5].code=0
+  *vuelve.bounds[1][5].x0=0
+  *vuelve.bounds[1][5].y0=0
+  *vuelve.bounds[1][5].x1=0
+  *vuelve.bounds[1][5].y1=0
+  *vuelve.bounds[1][6].tag=0
+  *vuelve.bounds[1][6].r0=0
+  *vuelve.bounds[1][6].g0=0
+  *vuelve.bounds[1][6].b0=0
+  *vuelve.bounds[1][6].code=0
+  *vuelve.bounds[1][6].x0=0
+  *vuelve.bounds[1][6].y0=0
+  *vuelve.bounds[1][6].x1=0
+  *vuelve.bounds[1][6].y1=0
+  *vuelve.bounds[1][7].tag=0
+  *vuelve.bounds[1][7].r0=0
+  *vuelve.bounds[1][7].g0=0
+  *vuelve.bounds[1][7].b0=0
+  *vuelve.bounds[1][7].code=0
+  *vuelve.bounds[1][7].x0=0
+  *vuelve.bounds[1][7].y0=0
+  *vuelve.bounds[1][7].x1=0
+  *vuelve.bounds[1][7].y1=0
+  *vuelve.bounds[1][8].tag=0
+  *vuelve.bounds[1][8].r0=0
+  *vuelve.bounds[1][8].g0=0
+  *vuelve.bounds[1][8].b0=0
+  *vuelve.bounds[1][8].code=0
+  *vuelve.bounds[1][8].x0=0
+  *vuelve.bounds[1][8].y0=0
+  *vuelve.bounds[1][8].x1=0
+  *vuelve.bounds[1][8].y1=0
+  *vuelve.bounds[1][9].tag=0
+  *vuelve.bounds[1][9].r0=0
+  *vuelve.bounds[1][9].g0=0
+  *vuelve.bounds[1][9].b0=0
+  *vuelve.bounds[1][9].code=0
+  *vuelve.bounds[1][9].x0=0
+  *vuelve.bounds[1][9].y0=0
+  *vuelve.bounds[1][9].x1=0
+  *vuelve.bounds[1][9].y1=0
+  *vuelve.bounds[1][10].tag=0
+  *vuelve.bounds[1][10].r0=0
+  *vuelve.bounds[1][10].g0=0
+  *vuelve.bounds[1][10].b0=0
+  *vuelve.bounds[1][10].code=0
+  *vuelve.bounds[1][10].x0=0
+  *vuelve.bounds[1][10].y0=0
+  *vuelve.bounds[1][10].x1=0
+  *vuelve.bounds[1][10].y1=0
+  *vuelve.bounds[1][11].tag=0
+  *vuelve.bounds[1][11].r0=0
+  *vuelve.bounds[1][11].g0=0
+  *vuelve.bounds[1][11].b0=0
+  *vuelve.bounds[1][11].code=0
+  *vuelve.bounds[1][11].x0=0
+  *vuelve.bounds[1][11].y0=0
+  *vuelve.bounds[1][11].x1=0
+  *vuelve.bounds[1][11].y1=0
+  *vuelve.xform.mat.m[0][0]=0
+  *vuelve.xform.mat.m[0][1]=0
+  *vuelve.xform.mat.m[0][2]=0
+  *vuelve.xform.mat.m[1][0]=0
+  *vuelve.xform.mat.m[1][1]=0
+  *vuelve.xform.mat.m[1][2]=0
+  *vuelve.xform.mat.m[2][0]=0
+  *vuelve.xform.mat.m[2][1]=0
+  *vuelve.xform.mat.m[2][2]=0
+  *vuelve.xform.mat.t[0]=0
+  *vuelve.xform.mat.t[1]=0
+  *vuelve.xform.mat.t[2]=0
+  *vuelve.xform.pad20[0]=0
+  *vuelve.xform.pad20[1]=0
+  *vuelve.xform.pad20[2]=0
+  *vuelve.xform.pad20[3]=0
+  *vuelve.xform.pad20[4]=0
+  *vuelve.xform.pad20[5]=0
+  *vuelve.xform.pad20[6]=0
+  *vuelve.xform.pad20[7]=0
+  *vuelve.xform.pad20[8]=0
+  *vuelve.xform.pad20[9]=0
+  *vuelve.xform.pad20[10]=0
+  *vuelve.xform.pad20[11]=0
+  *vuelve.xform.pad20[12]=0
+  *vuelve.xform.pad20[13]=0
+  *vuelve.xform.pad20[14]=0
+  *vuelve.xform.pad20[15]=0
+  *vuelve.xform.pos.vx=0
+  *vuelve.xform.pos.vy=0
+  *vuelve.xform.pos.vz=0
+  *vuelve.xform.pos.pad=0
+  *vuelve.xform.rot.vx=0
+  *vuelve.xform.rot.vy=0
+  *vuelve.xform.rot.vz=0
+  *vuelve.xform.rot.pad=0
+  *vuelve.xform.scaled=0
+  *vuelve.xform.pad49[0]=0
+  *vuelve.xform.pad49[1]=0
+  *vuelve.xform.pad49[2]=0
+  *vuelve.xform.scale.vx=0
+  *vuelve.xform.scale.vy=0
+  *vuelve.xform.scale.vz=0
+  *vuelve.xform.scale.pad=0
+  *vuelve.xform.light.m[0][0]=0
+  *vuelve.xform.light.m[0][1]=0
+  *vuelve.xform.light.m[0][2]=-4096
+  *vuelve.xform.light.m[1][0]=0
+  *vuelve.xform.light.m[1][1]=0
+  *vuelve.xform.light.m[1][2]=0
+  *vuelve.xform.light.m[2][0]=0
+  *vuelve.xform.light.m[2][1]=0
+  *vuelve.xform.light.m[2][2]=0
+  *vuelve.xform.light.t[0]=0
+  *vuelve.xform.light.t[1]=0
+  *vuelve.xform.light.t[2]=0
+  *vuelve.xform.color.m[0][0]=4096
+  *vuelve.xform.color.m[0][1]=0
+  *vuelve.xform.color.m[0][2]=0
+  *vuelve.xform.color.m[1][0]=4096
+  *vuelve.xform.color.m[1][1]=0
+  *vuelve.xform.color.m[1][2]=0
+  *vuelve.xform.color.m[2][0]=4096
+  *vuelve.xform.color.m[2][1]=0
+  *vuelve.xform.color.m[2][2]=0
+  *vuelve.xform.color.t[0]=0
+  *vuelve.xform.color.t[1]=0
+  *vuelve.xform.color.t[2]=0
+  *vuelve.xform.back.r=128
+  *vuelve.xform.back.g=128
+  *vuelve.xform.back.b=128
+  *vuelve.xform.back.cd=0
+  *vuelve.lightBlend.on=0
+  *vuelve.lightBlend.pad1[0]=0
+  *vuelve.lightBlend.pad1[1]=0
+  *vuelve.lightBlend.pad1[2]=0
+  *vuelve.lightBlend.mode=0
+  *vuelve.lightBlend.a.light.m[0][0]=0
+  *vuelve.lightBlend.a.light.m[0][1]=0
+  *vuelve.lightBlend.a.light.m[0][2]=0
+  *vuelve.lightBlend.a.light.m[1][0]=0
+  *vuelve.lightBlend.a.light.m[1][1]=0
+  *vuelve.lightBlend.a.light.m[1][2]=0
+  *vuelve.lightBlend.a.light.m[2][0]=0
+  *vuelve.lightBlend.a.light.m[2][1]=0
+  *vuelve.lightBlend.a.light.m[2][2]=0
+  *vuelve.lightBlend.a.light.t[0]=0
+  *vuelve.lightBlend.a.light.t[1]=0
+  *vuelve.lightBlend.a.light.t[2]=0
+  *vuelve.lightBlend.a.color.m[0][0]=0
+  *vuelve.lightBlend.a.color.m[0][1]=0
+  *vuelve.lightBlend.a.color.m[0][2]=0
+  *vuelve.lightBlend.a.color.m[1][0]=0
+  *vuelve.lightBlend.a.color.m[1][1]=0
+  *vuelve.lightBlend.a.color.m[1][2]=0
+  *vuelve.lightBlend.a.color.m[2][0]=0
+  *vuelve.lightBlend.a.color.m[2][1]=0
+  *vuelve.lightBlend.a.color.m[2][2]=0
+  *vuelve.lightBlend.a.color.t[0]=0
+  *vuelve.lightBlend.a.color.t[1]=0
+  *vuelve.lightBlend.a.color.t[2]=0
+  *vuelve.lightBlend.a.back[0]=0
+  *vuelve.lightBlend.a.back[1]=0
+  *vuelve.lightBlend.a.back[2]=0
+  *vuelve.lightBlend.a.back[3]=0
+  *vuelve.lightBlend.a.col[0]=0
+  *vuelve.lightBlend.a.col[1]=0
+  *vuelve.lightBlend.a.col[2]=0
+  *vuelve.lightBlend.a.col[3]=0
+  *vuelve.lightBlend.b.light.m[0][0]=0
+  *vuelve.lightBlend.b.light.m[0][1]=0
+  *vuelve.lightBlend.b.light.m[0][2]=0
+  *vuelve.lightBlend.b.light.m[1][0]=0
+  *vuelve.lightBlend.b.light.m[1][1]=0
+  *vuelve.lightBlend.b.light.m[1][2]=0
+  *vuelve.lightBlend.b.light.m[2][0]=0
+  *vuelve.lightBlend.b.light.m[2][1]=0
+  *vuelve.lightBlend.b.light.m[2][2]=0
+  *vuelve.lightBlend.b.light.t[0]=0
+  *vuelve.lightBlend.b.light.t[1]=0
+  *vuelve.lightBlend.b.light.t[2]=0
+  *vuelve.lightBlend.b.color.m[0][0]=0
+  *vuelve.lightBlend.b.color.m[0][1]=0
+  *vuelve.lightBlend.b.color.m[0][2]=0
+  *vuelve.lightBlend.b.color.m[1][0]=0
+  *vuelve.lightBlend.b.color.m[1][1]=0
+  *vuelve.lightBlend.b.color.m[1][2]=0
+  *vuelve.lightBlend.b.color.m[2][0]=0
+  *vuelve.lightBlend.b.color.m[2][1]=0
+  *vuelve.lightBlend.b.color.m[2][2]=0
+  *vuelve.lightBlend.b.color.t[0]=0
+  *vuelve.lightBlend.b.color.t[1]=0
+  *vuelve.lightBlend.b.color.t[2]=0
+  *vuelve.lightBlend.b.back[0]=0
+  *vuelve.lightBlend.b.back[1]=0
+  *vuelve.lightBlend.b.back[2]=0
+  *vuelve.lightBlend.b.back[3]=0
+  *vuelve.lightBlend.b.col[0]=0
+  *vuelve.lightBlend.b.col[1]=0
+  *vuelve.lightBlend.b.col[2]=0
+  *vuelve.lightBlend.b.col[3]=0
+  *vuelve.lightBlend.steps=0
+  *vuelve.lightBlend.cur.light.m[0][0]=0
+  *vuelve.lightBlend.cur.light.m[0][1]=0
+  *vuelve.lightBlend.cur.light.m[0][2]=0
+  *vuelve.lightBlend.cur.light.m[1][0]=0
+  *vuelve.lightBlend.cur.light.m[1][1]=0
+  *vuelve.lightBlend.cur.light.m[1][2]=0
+  *vuelve.lightBlend.cur.light.m[2][0]=0
+  *vuelve.lightBlend.cur.light.m[2][1]=0
+  *vuelve.lightBlend.cur.light.m[2][2]=0
+  *vuelve.lightBlend.cur.light.t[0]=0
+  *vuelve.lightBlend.cur.light.t[1]=0
+  *vuelve.lightBlend.cur.light.t[2]=0
+  *vuelve.lightBlend.cur.color.m[0][0]=0
+  *vuelve.lightBlend.cur.color.m[0][1]=0
+  *vuelve.lightBlend.cur.color.m[0][2]=0
+  *vuelve.lightBlend.cur.color.m[1][0]=0
+  *vuelve.lightBlend.cur.color.m[1][1]=0
+  *vuelve.lightBlend.cur.color.m[1][2]=0
+  *vuelve.lightBlend.cur.color.m[2][0]=0
+  *vuelve.lightBlend.cur.color.m[2][1]=0
+  *vuelve.lightBlend.cur.color.m[2][2]=0
+  *vuelve.lightBlend.cur.color.t[0]=0
+  *vuelve.lightBlend.cur.color.t[1]=0
+  *vuelve.lightBlend.cur.color.t[2]=0
+  *vuelve.lightBlend.cur.back[0]=0
+  *vuelve.lightBlend.cur.back[1]=0
+  *vuelve.lightBlend.cur.back[2]=0
+  *vuelve.lightBlend.cur.back[3]=0
+  *vuelve.lightBlend.cur.col[0]=0
+  *vuelve.lightBlend.cur.col[1]=0
+  *vuelve.lightBlend.cur.col[2]=0
+  *vuelve.lightBlend.cur.col[3]=0
+  *vuelve.lightBlend.fix.back.vx=0
+  *vuelve.lightBlend.fix.back.vy=0
+  *vuelve.lightBlend.fix.back.vz=0
+  *vuelve.lightBlend.fix.back.pad=0
+  *vuelve.lightBlend.fix.col.vx=0
+  *vuelve.lightBlend.fix.col.vy=0
+  *vuelve.lightBlend.fix.col.vz=0
+  *vuelve.lightBlend.fix.col.pad=0
+  *vuelve.lightBlend.delta.back.vx=0
+  *vuelve.lightBlend.delta.back.vy=0
+  *vuelve.lightBlend.delta.back.vz=0
+  *vuelve.lightBlend.delta.back.pad=0
+  *vuelve.lightBlend.delta.col.vx=0
+  *vuelve.lightBlend.delta.col.vy=0
+  *vuelve.lightBlend.delta.col.vz=0
+  *vuelve.lightBlend.delta.col.pad=0
+  *vuelve.lightBlend.step=0
+  *vuelve.lightBlend.flip=0
+  *vuelve.lightBlend.pad1E9[0]=0
+  *vuelve.lightBlend.pad1E9[1]=0
+  *vuelve.lightBlend.pad1E9[2]=0
+  *vuelve.otBias=0
+  *vuelve.backLayer=0
+  *vuelve.pad4D9[0]=0
+  *vuelve.pad4D9[1]=0
+  *vuelve.pad4D9[2]=0
+  *vuelve.tickMax=1
+  *vuelve.tickStart=0
+  *vuelve.tick=0
+  *vuelve.tickStep=2
+  *vuelve.skipBoxTest=0
+  *vuelve.pad4ED[0]=0
+  *vuelve.pad4ED[1]=0
+  *vuelve.pad4ED[2]=0
+  *vuelve.trackVertCount=81
+  *vuelve.drawnVerts=ram:8012393C
+  *vuelve.blendOn=0
+  *vuelve.pad4F9[0]=0
+  *vuelve.pad4F9[1]=0
+  *vuelve.pad4F9[2]=0
+  *vuelve.blendVerts=0
+  despues *hdr.animFrameCounts=ram:80123928
+  despues *hdr.verts=ram:8012393C
+  despues *hdr.norms=ram:80123BC4
+  despues *hdr.faces=ram:80123E4C
+  despues *hdr.animVerts=ram:80125364
+  mem g_HeapSerial (ram:80039D70): 16318464 -> 29884416
+  mem g_HeapUsed (ram:80039D78): 69642 -> 71652
+  mem g_HeapFree (ram:80039D88): 7029 -> 5019
+  mem ram:8010F7C0: 2239 -> 229
+  mem ram:8010F7CC: 894771952 -> 894773962
+  mem ram:80110610: 4294967295 -> 3
+  mem ram:80110614: 4294967295 -> 0
+  mem ram:80110618: 3758096384 -> 2177302528
+  mem ram:8011061C: 0 -> 865813404
+  mem ram:80110620: 4294967295 -> 2148599376
+  mem ram:80110624: 4294967295 -> 0
+  mem ram:80110628: 3758096384 -> 39
+  mem ram:8011062C: 0 -> 2148813596
+  mem ram:80110630: 4294967295 -> 2148601248
+  mem ram:80110640: 4294967295 -> 3
+  mem ram:80110644: 4294967295 -> 0
+  mem ram:80110648: 3758096384 -> 2177236992
+  mem ram:8011064C: 0 -> 865878940
+  mem ram:80110650: 4294967295 -> 2148599424
+  mem ram:80110654: 4294967295 -> 2148599328
+  mem ram:80110658: 3758096384 -> 38
+  mem ram:8011065C: 0 -> 2148812948
+  mem ram:80110660: 4294967295 -> 2148601248
+  mem ram:80110670: 4294967295 -> 3
+  mem ram:80110674: 4294967295 -> 0
+  mem ram:80110678: 3758096384 -> 2177171456
+  mem ram:8011067C: 0 -> 865944476
+  mem ram:80110680: 4294967295 -> 2148599472
+  mem ram:80110684: 4294967295 -> 2148599376
+  mem ram:80110688: 3758096384 -> 37
+  mem ram:8011068C: 0 -> 2148812300
+  mem ram:80110690: 4294967295 -> 2148601248
+  mem ram:801106A0: 4294967295 -> 3
+  mem ram:801106A4: 4294967295 -> 0
+  mem ram:801106A8: 3758096384 -> 2177105920
+  mem ram:801106AC: 0 -> 866010012
+  mem ram:801106B0: 4294967295 -> 2148599520
+  mem ram:801106B4: 4294967295 -> 2148599424
+  mem ram:801106B8: 3758096384 -> 36
+  mem ram:801106BC: 0 -> 2148811652
+  mem ram:801106C0: 4294967295 -> 2148601248
+  mem ram:801106D0: 4294967295 -> 3
+  mem ram:801106D4: 4294967295 -> 0
+  mem ram:801106D8: 3758096384 -> 2177040384
+  mem ram:801106DC: 0 -> 866075548
+  mem ram:801106E0: 4294967295 -> 2148599568
+  mem ram:801106E4: 4294967295 -> 2148599472
+  mem ram:801106E8: 3758096384 -> 35
+  mem ram:801106EC: 0 -> 2148811004
+  mem ram:801106F0: 4294967295 -> 2148601248
+  mem ram:80110700: 4294967295 -> 3
+  mem ram:80110704: 4294967295 -> 0
+  mem ram:80110708: 3758096384 -> 2176974848
+  mem ram:8011070C: 0 -> 866141084
+  mem ram:80110710: 4294967295 -> 2148599616
+  mem ram:80110714: 4294967295 -> 2148599520
+  mem ram:80110718: 3758096384 -> 34
+  mem ram:8011071C: 0 -> 2148810356
+  mem ram:80110720: 4294967295 -> 2148601248
+  mem ram:80110730: 4294967295 -> 3
+  mem ram:80110734: 4294967295 -> 0
+  mem ram:80110738: 3758096384 -> 2176909312
+  mem ram:8011073C: 0 -> 866206620
+  mem ram:80110740: 4294967295 -> 2148599664
+  mem ram:80110744: 4294967295 -> 2148599568
+  mem ram:80110748: 3758096384 -> 33
+  mem ram:8011074C: 0 -> 2148809708
+  mem ram:80110750: 4294967295 -> 2148601248
+  mem ram:80110760: 4294967295 -> 3
+  mem ram:80110764: 4294967295 -> 0
+  mem ram:80110768: 3758096384 -> 2176843776
+  mem ram:8011076C: 0 -> 866272156
+  mem ram:80110770: 4294967295 -> 2148599712
+  mem ram:80110774: 4294967295 -> 2148599616
+  mem ram:80110778: 3758096384 -> 32
+  mem ram:8011077C: 0 -> 2148809060
+  mem ram:80110780: 4294967295 -> 2148601248
+  mem ram:80110790: 4294967295 -> 3
+  mem ram:80110794: 4294967295 -> 0
+  mem ram:80110798: 3758096384 -> 2176778240
+  mem ram:8011079C: 0 -> 866337692
+  mem ram:801107A0: 4294967295 -> 2148599760
+  mem ram:801107A4: 4294967295 -> 2148599664
+  mem ram:801107A8: 3758096384 -> 31
+  mem ram:801107AC: 0 -> 2148808412
+  mem ram:801107B0: 4294967295 -> 2148601248
+  mem ram:801107C0: 4294967295 -> 3
+  mem ram:801107C4: 4294967295 -> 0
+  mem ram:801107C8: 3758096384 -> 2176712704
+  mem ram:801107CC: 0 -> 866403228
+  mem ram:801107D0: 4294967295 -> 2148599808
+  mem ram:801107D4: 4294967295 -> 2148599712
+  mem ram:801107D8: 3758096384 -> 30
+  mem ram:801107DC: 0 -> 2148807764
+  mem ram:801107E0: 4294967295 -> 2148601248
+  mem ram:801107F0: 4294967295 -> 3
+  mem ram:801107F4: 4294967295 -> 0
+  mem ram:801107F8: 3758096384 -> 2176647168
+  mem ram:801107FC: 0 -> 866468764
+  mem ram:80110800: 4294967295 -> 2148599856
+  mem ram:80110804: 4294967295 -> 2148599760
+  mem ram:80110808: 3758096384 -> 29
+  mem ram:8011080C: 0 -> 2148807116
+  mem ram:80110810: 4294967295 -> 2148601248
+  mem ram:80110820: 4294967295 -> 3
+  mem ram:80110824: 4294967295 -> 0
+  mem ram:80110828: 3758096384 -> 2176581632
+  mem ram:8011082C: 0 -> 866534300
+  mem ram:80110830: 4294967295 -> 2148599904
+  mem ram:80110834: 4294967295 -> 2148599808
+  mem ram:80110838: 3758096384 -> 28
+  mem ram:8011083C: 0 -> 2148806468
+  mem ram:80110840: 4294967295 -> 2148601248
+  mem ram:80110850: 4294967295 -> 3
+  mem ram:80110854: 4294967295 -> 0
+  mem ram:80110858: 3758096384 -> 2176516096
+  mem ram:8011085C: 0 -> 866599836
+  mem ram:80110860: 4294967295 -> 2148599952
+  mem ram:80110864: 4294967295 -> 2148599856
+  mem ram:80110868: 3758096384 -> 27
+  mem ram:8011086C: 0 -> 2148805820
+  mem ram:80110870: 4294967295 -> 2148601248
+  mem ram:80110880: 4294967295 -> 3
+  mem ram:80110884: 4294967295 -> 0
+  mem ram:80110888: 3758096384 -> 2176450560
+  mem ram:8011088C: 0 -> 866665372
+  mem ram:80110890: 4294967295 -> 2148600000
+  mem ram:80110894: 4294967295 -> 2148599904
+  mem ram:80110898: 3758096384 -> 26
+  mem ram:8011089C: 0 -> 2148805172
+  mem ram:801108A0: 4294967295 -> 2148601248
+  mem ram:801108B0: 4294967295 -> 3
+  mem ram:801108B4: 4294967295 -> 0
+  mem ram:801108B8: 3758096384 -> 2176385024
+  mem ram:801108BC: 0 -> 866730908
+  mem ram:801108C0: 4294967295 -> 2148600048
+  mem ram:801108C4: 4294967295 -> 2148599952
+  mem ram:801108C8: 3758096384 -> 25
+  mem ram:801108CC: 0 -> 2148804524
+  mem ram:801108D0: 4294967295 -> 2148601248
+  mem ram:801108E0: 4294967295 -> 3
+  mem ram:801108E4: 4294967295 -> 0
+  mem ram:801108E8: 3758096384 -> 2176319488
+  mem ram:801108EC: 0 -> 866796444
+  mem ram:801108F0: 4294967295 -> 2148600096
+  mem ram:801108F4: 4294967295 -> 2148600000
+  mem ram:801108F8: 3758096384 -> 24
+  mem ram:801108FC: 0 -> 2148803876
+  mem ram:80110900: 4294967295 -> 2148601248
+  mem ram:80110910: 4294967295 -> 3
+  mem ram:80110914: 4294967295 -> 0
+  mem ram:80110918: 3758096384 -> 2176253952
+  mem ram:8011091C: 0 -> 866861980
+  mem ram:80110920: 4294967295 -> 2148600144
+  mem ram:80110924: 4294967295 -> 2148600048
+  mem ram:80110928: 3758096384 -> 23
+  mem ram:8011092C: 0 -> 2148803228
+  mem ram:80110930: 4294967295 -> 2148601248
+  mem ram:80110940: 4294967295 -> 3
+  mem ram:80110944: 4294967295 -> 0
+  mem ram:80110948: 3758096384 -> 2176188416
+  mem ram:8011094C: 0 -> 866927516
+  mem ram:80110950: 4294967295 -> 2148600192
+  mem ram:80110954: 4294967295 -> 2148600096
+  mem ram:80110958: 3758096384 -> 22
+  mem ram:8011095C: 0 -> 2148802580
+  mem ram:80110960: 4294967295 -> 2148601248
+  mem ram:80110970: 4294967295 -> 3
+  mem ram:80110974: 4294967295 -> 0
+  mem ram:80110978: 3758096384 -> 2176122880
+  mem ram:8011097C: 0 -> 866993052
+  mem ram:80110980: 4294967295 -> 2148600240
+  mem ram:80110984: 4294967295 -> 2148600144
+  mem ram:80110988: 3758096384 -> 21
+  mem ram:8011098C: 0 -> 2148801932
+  mem ram:80110990: 4294967295 -> 2148601248
+  mem ram:801109A0: 218234892 -> 3
+  mem ram:801109A4: 124912016 -> 0
+  mem ram:801109A8: 211289150 -> 2176057344
+  mem ram:801109AC: 159779442 -> 867058588
+  mem ram:801109B0: 11272330 -> 2148600288
+  mem ram:801109B4: 25559270 -> 2148600192
+  mem ram:801109B8: 99352920 -> 20
+  mem ram:801109BC: 62522132 -> 2148801284
+  mem ram:801109C0: 89260948 -> 2148601248
+  mem ram:801109D0: 786444 -> 3
+  mem ram:801109D4: 47579148 -> 0
+  mem ram:801109D8: 60163000 -> 2175991808
+  mem ram:801109DC: 47973552 -> 867124124
+  mem ram:801109E0: 786444 -> 2148600336
+  mem ram:801109E4: 786444 -> 2148600240
+  mem ram:801109E8: 72876044 -> 19
+  mem ram:801109EC: 67764884 -> 2148800636
+  mem ram:801109F0: 89260946 -> 2148601248
+  mem ram:80110A00: 138938498 -> 3
+  mem ram:80110A08: 0 -> 2175926272
+  mem ram:80110A0C: 0 -> 867189660
+  mem ram:80110A10: 0 -> 2148600384
+  mem ram:80110A14: 0 -> 2148600288
+  mem ram:80110A18: 0 -> 18
+  mem ram:80110A1C: 0 -> 2148799988
+  mem ram:80110A20: 0 -> 2148601248
+  mem ram:80110A30: 0 -> 3
+  mem ram:80110A38: 0 -> 2175860736
+  mem ram:80110A3C: 0 -> 867255196
+  mem ram:80110A40: 0 -> 2148600432
+  mem ram:80110A44: 0 -> 2148600336
+  mem ram:80110A48: 0 -> 17
+  mem ram:80110A4C: 0 -> 2148799340
+  mem ram:80110A50: 0 -> 2148601248
+  mem ram:80110A60: 0 -> 3
+  mem ram:80110A68: 0 -> 2175795200
+  mem ram:80110A6C: 0 -> 867320732
+  mem ram:80110A70: 0 -> 2148600480
+  mem ram:80110A74: 0 -> 2148600384
+  mem ram:80110A78: 0 -> 16
+  mem ram:80110A7C: 0 -> 2148798692
+  mem ram:80110A80: 0 -> 2148601248
+  mem ram:80110A90: 0 -> 3
+  mem ram:80110A98: 0 -> 2175729664
+  mem ram:80110A9C: 0 -> 867386268
+  mem ram:80110AA0: 0 -> 2148600528
+  mem ram:80110AA4: 0 -> 2148600432
+  mem ram:80110AA8: 0 -> 15
+  mem ram:80110AAC: 0 -> 2148798044
+  mem ram:80110AB0: 0 -> 2148601248
+  mem ram:80110AC0: 0 -> 3
+  mem ram:80110AC8: 0 -> 2175664128
+  mem ram:80110ACC: 0 -> 867451804
+  mem ram:80110AD0: 0 -> 2148600576
+  mem ram:80110AD4: 0 -> 2148600480
+  mem ram:80110AD8: 0 -> 14
+  mem ram:80110ADC: 0 -> 2148797396
+  mem ram:80110AE0: 0 -> 2148601248
+  mem ram:80110AF0: 0 -> 3
+  mem ram:80110AF8: 0 -> 2175598592
+  mem ram:80110AFC: 0 -> 867517340
+  mem ram:80110B00: 0 -> 2148600624
+  mem ram:80110B04: 0 -> 2148600528
+  mem ram:80110B08: 0 -> 13
+  mem ram:80110B0C: 0 -> 2148796748
+  mem ram:80110B10: 0 -> 2148601248
+  mem ram:80110B20: 0 -> 3
+  mem ram:80110B28: 0 -> 2175533056
+  mem ram:80110B2C: 0 -> 867582876
+  mem ram:80110B30: 0 -> 2148600672
+  mem ram:80110B34: 0 -> 2148600576
+  mem ram:80110B38: 0 -> 12
+  mem ram:80110B3C: 0 -> 2148796100
+  mem ram:80110B40: 0 -> 2148601248
+  mem ram:80110B50: 0 -> 3
+  mem ram:80110B58: 0 -> 2175467520
+  mem ram:80110B5C: 0 -> 867648412
+  mem ram:80110B60: 0 -> 2148600720
+  mem ram:80110B64: 0 -> 2148600624
+  mem ram:80110B68: 0 -> 11
+  mem ram:80110B6C: 0 -> 2148795452
+  mem ram:80110B70: 0 -> 2148601248
+  mem ram:80110B80: 0 -> 3
+  mem ram:80110B88: 0 -> 2175401984
+  mem ram:80110B8C: 0 -> 867713948
+  mem ram:80110B90: 0 -> 2148600768
+  mem ram:80110B94: 0 -> 2148600672
+  mem ram:80110B98: 0 -> 10
+  mem ram:80110B9C: 0 -> 2148794804
+  mem ram:80110BA0: 0 -> 2148601248
+  mem ram:80110BB0: 556016418 -> 3
+  mem ram:80110BB4: 303178016 -> 0
+  mem ram:80110BB8: 303169548 -> 2175336448
+  mem ram:80110BBC: 286344241 -> 867779484
+  mem ram:80110BC0: 4042195265 -> 2148600816
+  mem ram:80110BC4: 554852864 -> 2148600720
+  mem ram:80110BC8: 4027580442 -> 9
+  mem ram:80110BCC: 33550337 -> 2148794156
+  mem ram:80110BD0: 4059111184 -> 2148601248
+  mem ram:80110BE0: 4262780718 -> 3
+  mem ram:80110BE4: 1571501326 -> 0
+  mem ram:80110BE8: 3809345592 -> 2175270912
+  mem ram:80110BEC: 2941244956 -> 867845020
+  mem ram:80110BF0: 2033361969 -> 2148600864
+  mem ram:80110BF4: 330371582 -> 2148600768
+  mem ram:80110BFC: 571726114 -> 2148793508
+  mem ram:80110C00: 3290631360 -> 2148601248
+  mem ram:80110C10: 523123475 -> 3
+  mem ram:80110C14: 4023518176 -> 0
+  mem ram:80110C18: 490930200 -> 2175205376
+  mem ram:80110C1C: 857931021 -> 867910556
+  mem ram:80110C20: 3589397998 -> 2148600912
+  mem ram:80110C24: 269431055 -> 2148600816
+  mem ram:80110C28: 301727753 -> 7
+  mem ram:80110C2C: 34668480 -> 2148792860
+  mem ram:80110C30: 1409141521 -> 2148601248
+  mem ram:80110C40: 1040913 -> 3
+  mem ram:80110C44: 3456229725 -> 0
+  mem ram:80110C48: 4265803800 -> 2175139840
+  mem ram:80110C4C: 4056961488 -> 867976092
+  mem ram:80110C50: 3758822924 -> 2148600960
+  mem ram:80110C54: 822209124 -> 2148600864
+  mem ram:80110C58: 4278190102 -> 6
+  mem ram:80110C5C: 823124481 -> 2148792212
+  mem ... (4438 cambios más)

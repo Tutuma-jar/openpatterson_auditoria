@@ -1,0 +1,50 @@
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T10R\tools\oraculo)
+    Finished `pruebas` profile [optimized] target(s) in 3.57s
+     Running tests\t9_jugador.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision\pruebas\build\oraculo/13a6e86a8144a347\out\t9_jugador-13a6e86a8144a347.exe)
+
+running 21 tests
+match_weapon_set: 34 llamadas
+test match_weapon_set ... ok
+inl_to_sv: 1594 llamadas
+test inl_to_sv ... ok
+inl_min_of: 4174 llamadas
+test inl_min_of ... ok
+player_center_crosshair: 86 llamadas
+test player_center_crosshair ... ok
+inl_approx_len2: 8810 llamadas
+test inl_approx_len2 ... ok
+inl_dist_v: 9076 llamadas
+test inl_dist_v ... ok
+player_apply_options: 16 llamadas
+test player_apply_options ... ok
+pose_blend: 8868 llamadas (44340 cuaterniones, 360 opuestos en el caso lineal negativo)
+test pose_blend ... ok
+match_character_name: 52 llamadas
+test match_character_name ... ok
+player_holster_weapon: 145 llamadas (145 guardando, 145 con su sonido comparado); campos de la voz escritos y comparados: {"bank": 32, "baseVolume": 75, "flags": 8, "obj": 142, "pitch": 85, "pitchRand": 85, "range": 10, "snd": 126}
+test player_holster_weapon ... ok
+pose_slerp_quarter: 8869 llamadas (44345 cuaterniones, 360 opuestos en el caso lineal negativo)
+test pose_slerp_quarter ... ok
+player_axis_with: 213 llamadas, 39 distintas de 0, 0 con el stick de andar sin leer, 1 con el stick de andar leído (1 con stick, 0 de ellas con su signo; 49 con el port fuera, sin comparar)
+test player_axis_with ... ok
+set_push_dir: 34 llamadas
+test set_push_dir ... ok
+player_axis: 659 llamadas, 335 distintas de 0, 0 con el stick de andar sin leer, 0 con el stick de andar leído (19 con stick, 4 de ellas con su signo; 204 con el port fuera, sin comparar)
+test player_axis ... ok
+player_scale_aim: 3778 llamadas, 18 con un enemigo lejos bajo la mira
+test player_scale_aim ... ok
+player_throw_grenade: 2515 llamadas (15 al soltar, 15 granadas)
+test player_throw_grenade ... ok
+player_pitch: 10695 llamadas (186 con el eje)
+test player_pitch ... ok
+player_scale: 10863 llamadas
+test player_scale ... ok
+player_axis_with_flag: 10091 llamadas, 186 distintas de 0, 26 con el stick de andar sin leer, 0 con el stick de andar leído (0 con stick, 0 de ellas con su signo; 527 con el port fuera, sin comparar)
+test player_axis_with_flag ... ok
+player_use_weapon: 10759 llamadas (173 disparos, 15 con granada), 0 con el jugador muerto
+test player_use_weapon ... ok
+player_on_touch: 4627 llamadas entre jugadores (1448 separándolos, 80 con un muerto; 24 del jugador 1 con el 0 muerto, 19 de ellas a menos de 300), 1475 con otros objetos
+test player_on_touch ... ok
+
+test result: ok. 21 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 17.23s
+

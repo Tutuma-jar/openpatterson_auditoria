@@ -1,8 +1,8 @@
 # Las filas de T6 de funciones.csv: ejecucion, resultado, prueba, commit, excepcion. Solo esas columnas y solo
 # las filas con tanda T6.
 import csv, io, json, re, sys
-B = r'C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t6/'
-CSV = r'C:/Users/Pablo/Documents/Proyectos/auditoria_openpatterson/revision/funciones.csv'
+B = r'C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t6/'
+CSV = r'C:/Proyectos/OpenPatterson/openpatterson_auditoria/auditoria_openpatterson/revision/funciones.csv'
 COMP = json.load(open(B + 'comparadas.json'))           # f -> [total, antes del corte de los guiones, corridas]
 ANTES = {}
 for l in open(B + 'antes_de_diferir.txt', encoding='utf-8'):

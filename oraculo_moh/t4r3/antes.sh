@@ -1,10 +1,10 @@
 #!/bin/bash
 # T4R3: repite que anim_cmd_query falla sin b1bc38b, y mira qué cambia 883256e. Un solo worktree, variantes en serie.
-W=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/worktrees/T4R3
-L=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t4r3/antes
-export CARGO_BUILD_JOBS=2 CARGO_TARGET_DIR=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision
-export OPENPATTERSON_DISC="C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue"
-export ORACULO_VECTORES=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/vectores_t4
+W=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/worktrees/T4R3
+L=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t4r3/antes
+export CARGO_BUILD_JOBS=2 CARGO_TARGET_DIR=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/target_revision
+export OPENPATTERSON_DISC="C:/Proyectos/OpenPatterson/MOH/Medal of Honor (USA).cue"
+export ORACULO_VECTORES=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/vectores_t4
 cd $W
 E=crates/sim/src/enemigo.rs
 T=tools/oraculo/tests/t4_m04.rs

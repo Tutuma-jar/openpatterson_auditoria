@@ -2,12 +2,12 @@
 # la traza final de replay oraculo (oraculo_act.log), sin floorY; y, por función de T4, las llamadas del nativo en los
 # pasos anteriores (llamadas.txt de cada corrida).
 import glob, json, os, re, sys
-B = 'C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t4/'
+B = 'C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t4/'
 log = sys.argv[1] if len(sys.argv) > 1 else B + 'oraculo_act.log'
 lista = [l.strip() for l in open(B + 'lista.txt') if l.strip()]
 primera = {}
 sonido = {}
-R = 'C:/Users/Pablo/Documents/Proyectos/openpatterson_rust/grabaciones/oraculo/'
+R = 'C:/Proyectos/OpenPatterson/openpatterson_rust/grabaciones/oraculo/'
 for f in glob.glob(R + '*.estado'):
     cur = os.path.basename(f)[:-len('.estado')]
     if cur.startswith('shell_'):

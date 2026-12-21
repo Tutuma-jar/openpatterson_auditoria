@@ -1,0 +1,68 @@
+# Estado de las tandas F (funciones del original que faltan en el port)
+
+Plan: `C:\Users\Pablo\.claude\plans\existen-funciones-faltantes-qu-deep-pine-of-26304573-8501-4c2b-8bd0-f135dd37eb8d.md`
+Repo: `C:\Proyectos\Open Patterson\openpatterson_rust`, base `83fd4bf` (2026-12-20).
+Briefs: `prompts_f/` (COMUN.md, COMUN_R.md, F1.md … F9.md). Informes: `informes/Fn.md`, `informes/FnR.md`.
+
+Fuera, por decisión del usuario: multijugador, motor y el límite de 5 soldados vivos (sigue como divergencia).
+
+## Orden
+
+F1 → F1R → F2 → F2R → … → F9 → F9R. Como mucho dos sesiones a la vez; solo la Fn escribe en el repo.
+Las sesiones esperan «ADELANTE <id>» (las Fn aceptan además «REHAZ <id>»).
+
+## Sesiones
+
+| id | tanda | sesión | estado | commits | veredicto | jugado_usuario |
+|----|-------|--------|--------|---------|-----------|----------------|
+| F1 | Trucos en el nivel y m_secret | local_557de0e9-62c9-4f74-9c2b-d4e323c93426 | cerrada 2026-12-20 | d1e45e6..e63ea46 (8) | OK (2.ª revisión) | |
+| F1R | revisión F1 | local_254c9a89-11bb-449c-bcd3-362b358d9a96 | hecha (F1R.md, F1R_1.md) | | | |
+| F2 | Efectos de guion y V2 | local_1037422b-a10e-4d42-af14-f5516cf76eb8 | cerrada 2026-12-20 | a06b865..70f5126 (5) | OK (2.ª revisión) | |
+| F2R | revisión F2 | local_8d6e90be-be6e-409b-bce4-4e8ca7515cf9 | hecha (F2R.md, F2R_1.md) | | | |
+| F3 | Sonido del nivel | local_826e32ca-1e40-4e1f-bfa1-9a0099ddab05 | cerrada 2026-12-20 | 3dbf099..88ff8e6 (3) | OK | |
+| F3R | revisión F3 | local_6935cf62-a059-4ce7-938e-0694d619e501 | hecha (F3R.md) | | | |
+| F4 | m_enigma y m_dwiemp | local_8ef47344-565e-4339-9a18-dc2ed00e2ef3 | cerrada 2026-12-20 | 39fa401..9993b3f (4) | OK (2.ª revisión) | |
+| F4R | revisión F4 | local_f8b7b7f3-5408-410a-9feb-d88946266788 | hecha (F4R.md, F4R_1.md) | | | |
+| F5 | m_gallery y m_slide | local_ef9d9d09-f544-4e20-8df2-637bbe9532ea | cerrada 2026-12-20 | e04d879..8c310e9 (2) | OK | |
+| F5R | revisión F5 | local_683ce92d-6183-4cec-867a-260bb60f1e8a | hecha (F5R.md) | | | |
+| F6 | m_pname | local_1d86a006-72c4-44a3-8844-6a1c2a661589 | cerrada 2026-12-20 | 44a8fe8..c9ff18e (2) | OK | |
+| F6R | revisión F6 | local_0f03ef6a-741d-4687-88ca-3f04c97450e1 | hecha (F6R.md) | | | |
+| F7 | Mando configurable | local_181e84b1-4a20-4b54-935f-b587560dc22a | cerrada 2026-12-21 | 92c1ff9..29c6d6f (5) | OK | |
+| F7R | revisión F7 | local_4dacefcf-6e94-42a2-ab77-42c5feedfe08 | hecha (F7R.md) | | | |
+| F8 | Modelos y actores 3D de la shell | local_088af96d-c571-43a0-9183-703b367c8cde | cerrada 2026-12-21 | bfac574..e822c31 (4) | OK | |
+| F8R | revisión F8 | local_ad645068-8675-456d-b010-f122bdc1add7 | hecha (F8R.md) | | | |
+| F9 | Arreglos menores de la shell | local_4b3d3ddc-4502-4009-afe1-7f6ebfc04c8b | cerrada 2026-12-21 | c61255d (1) | OK | |
+| F9R | revisión F9 | local_445b3ac4-8041-4165-8097-fe92fbcd6e5b | hecha (F9R.md) | | | |
+
+## Bitácora
+
+- 2026-12-20: plan aprobado por el usuario (todas las tandas, cada una en su sesión, esta sesión orquesta). Briefs
+  escritos en `prompts_f/`.
+- 2026-12-20: el usuario manda arrancar. Creadas las 18 sesiones (F2–F9 y F1R–F9R en espera); F1 arranca con ADELANTE.
+- 2026-12-20: F1 entregada (d1e45e6..ece0930, 6 commits): 5 trucos en sim, TAF y alambre, m_secret, oráculo f1_trucos; 20 trazas regeneradas; grabación v6. Comprobado: árbol limpio, sin Co-Authored-By, fmt ok. ADELANTE F1R.
+- 2026-12-20: F1R: SE REHACE solo por texto (E1 informe/commit de trazas: piloto_2_1/3_1 y arma inicial con CHEAT_AMMO; E2 divergencias del fuego rápido; E3 citas cruzadas). Código fiel, pruebas fallan sin el cambio, verificación 0. REHAZ F1 enviado; la segunda revisión la hace la misma F1R.
+- 2026-12-20: F1 rehecha (63195c4, e63ea46 + F1_1.md: tabla de trazas, divergencia del fuego rápido, citas, comentarios). Comprobado árbol limpio, fmt, sin atribución. ADELANTE F1R (2.ª revisión).
+- 2026-12-20: F1R_1: VEREDICTO OK (E1–E3 corregidos, verificación 0 en e63ea46). F1 cerrada; falta jugado_usuario. ADELANTE F2.
+- 2026-12-20: F2 entregada (a06b865..bcd3635): daño de explosiones de guion, V2 en espiral, fuentes de humo, peticiones al arma fija; trazas por serialización; sin pruebas del nativo. Comprobado árbol limpio, fmt, sin atribución. ADELANTE F2R.
+- 2026-12-20: F2R: SE REHACE (E1 granadas sin esfera de límites ante explosiones de guion 0/5, objects.c:1142; E2 frase falsa del informe sobre el oráculo). Lo demás fiel, verificación 0. Aviso: target_revision compartido pisa ejecutables → COMUN_R.md pasa a uno por revisora. REHAZ F2.
+- 2026-12-20: F2 rehecha (70f5126 + F2_1.md: esfera de límites de la granada, texto del oráculo, O1/O2 con pruebas, O3 a divergencias). Comprobado árbol limpio, fmt, sin atribución. ADELANTE F2R (2.ª revisión).
+- 2026-12-20: F2R_1: VEREDICTO OK. F2 cerrada; falta jugado_usuario. ADELANTE F3.
+- 2026-12-20: F3 entregada (3dbf099..88ff8e6): Sound_FadeOutObj, opciones de sonido en el nivel, sonidos de la pausa; oráculo f3_sonido y volcado de pausa v2; 10 trazas (solo huella). Comprobado árbol limpio, fmt, sin atribución. ADELANTE F3R.
+- 2026-12-20: orden del usuario: parar al terminar la revisión de F3 (F3R); no mandar más ADELANTE/REHAZ hasta nueva orden.
+- 2026-12-20: F3R: VEREDICTO OK a la primera (observaciones O1–O4: silencio en el nivel casi seguro mono, recorte de los soldados sin dato del nativo, conexión de la app sin prueba, oyente de la pausa). F3 cerrada; falta jugado_usuario. Parada por orden del usuario; F4 en espera.
+- 2026-12-20: orden del usuario: «Adelante F4». ADELANTE F4 sobre 88ff8e6. Parar tras el veredicto de F4R.
+- 2026-12-20: F4 entregada (39fa401..937dcbf): salud del código de medalla (grabación v7, 20 trazas solo huella), m_enigma y m_dwiemp, oráculo shell_enigma. Comprobado árbol limpio, fmt, sin atribución. ADELANTE F4R.
+- 2026-12-20: F4R: SE REHACE solo por E1 (frase falsa del informe: con salud 0 el jugador no muere al entrar, muere al primer golpe; obj_collide.c:184-185). Código, pruebas, trazas, red y verificación bien; 0 textos del disco en el repo. Observaciones: frase de 0x3B/0x3A, aviso si no se lee la tabla. Parada por orden del usuario; REHAZ F4 pendiente de su permiso.
+- 2026-12-20: orden del usuario: «trabaja continuamente sin preguntar, si hay que rehacer rehaz». REHAZ F4 enviado (E1 texto).
+- 2026-12-20: F4 rehecha (9993b3f solo README + F4_1.md). Comprobado árbol limpio, sin atribución. ADELANTE F4R (2.ª revisión).
+- 2026-12-20: F4R_1: VEREDICTO OK. F4 cerrada; falta jugado_usuario. ADELANTE F5.
+- 2026-12-20: F5 entregada (e04d879..8c310e9): m_gallery y m_slide, entrada 5 del título, escenario shell_vuelta_galeria (0 de 3000 distintos; antes 319). Sin trazas cambiadas. Comprobado árbol limpio, fmt, sin atribución. ADELANTE F5R.
+- 2026-12-20: F5R: VEREDICTO OK a la primera (7 mutaciones detectadas; M8 = M7 confirmado). F5 cerrada; falta jugado_usuario. ADELANTE F6.
+- 2026-12-20: F6 entregada (44a8fe8..c9ff18e): m_pname, guardado v2 (lee v1), escenarios shell_nombre y shell_vuelta_nombre. Sin trazas cambiadas. Comprobado árbol limpio, fmt, sin atribución. ADELANTE F6R.
+- 2026-12-20: F6R: VEREDICTO OK a la primera (6 mutaciones detectadas; O1 guardar desde fin de misión sin comparar con el nativo). F6 cerrada; falta jugado_usuario. ADELANTE F7.
+- 2026-12-21: F7 entregada (92c1ff9..29c6d6f): esquemas 0–5 y opciones del mando (grabación v8, 20 trazas solo huella), escalera de lado en LEVEL2P (duda de T9R, dig_12_3), guardado v3, m_ctrl/m_config/m_calib, oráculo shell_mando* y mando_*. Una corrupción de memoria no reproducida en pruebas de app. Comprobado árbol limpio, fmt, sin atribución. ADELANTE F7R.
+- 2026-12-21: F7R: VEREDICTO OK a la primera (corrupción de memoria de app no viene de F7: ya salía en T9/T10R; O1 mira_2p se pierde al reaparecer en LEVEL2P, anterior). F7 cerrada; falta jugado_usuario. ADELANTE F8.
+- 2026-12-21: F8 entregada (bfac574..e822c31): Gt3 en render, actores del título (empleado y oficial), alternancia mtitle1/2, sonido de las claves; oráculo f8_modelos (0 triángulos distintos en 16 grabaciones). No porta mallas/luces/modelos de menú sin uso en el disco. 1adee43 sin pasada propia. Comprobado árbol limpio, fmt, sin atribución. ADELANTE F8R.
+- 2026-12-21: F8R: VEREDICTO OK a la primera (recuento propio: solo mtitle1/2 tienen actores; 13 de 14 mutaciones detectadas; O1 huella sin puesto en la OT). F8 cerrada; falta jugado_usuario. ADELANTE F9.
+- 2026-12-21: F9 entregada (c61255d): cifra suelta de m_pmeval visible (escenario shell_pmeval), frase de la mezcla de luces; los otros 5 puntos ya estaban arreglados. Comprobado árbol limpio, fmt, sin atribución. ADELANTE F9R.
+- 2026-12-21: F9R: VEREDICTO OK a la primera. **F1–F9 cerradas** (83fd4bf..c61255d, 32 commits locales, sin push). Falta jugado_usuario en todas. Pendientes no bloqueantes: O1 de F7R (mira_2p se pierde al reaparecer en LEVEL2P, anterior a F7), huecos de prueba de la conexión con la app (F3R O3, F9R O1/O2).

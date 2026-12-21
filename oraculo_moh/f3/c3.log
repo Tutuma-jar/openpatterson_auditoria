@@ -1,0 +1,16 @@
+    Checking libgte v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\libgte)
+    Checking disc v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\disc)
+    Checking platform v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\platform)
+    Checking sim v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\sim)
+    Checking assets v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\assets)
+    Checking extract v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\tools\extract)
+    Checking game v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\game)
+    Checking net v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\net)
+    Checking render v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\render)
+    Checking servidor v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\tools\servidor)
+    Checking app v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\app)
+    Checking oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\tools\oraculo)
+    Checking replay v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\tools\replay)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 9.24s
+    Checking app v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\app)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.17s

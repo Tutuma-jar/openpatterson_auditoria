@@ -1,0 +1,8 @@
+   Compiling thiserror v2.0.21
+   Compiling cobs v0.3.0
+   Compiling postcard v1.1.3
+   Compiling sim v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R2_c\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R2_c\crates\game)
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R2_c\tools\oraculo)
+   Compiling replay v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R2_c\tools\replay)
+    Finished `release` profile [optimized] target(s) in 24.11s

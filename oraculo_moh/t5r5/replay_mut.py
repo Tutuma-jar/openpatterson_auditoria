@@ -4,7 +4,7 @@ import os, subprocess, sys
 sys.path.insert(0, os.path.dirname(__file__))
 import mut
 
-L = "C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t5r5/replay"
+L = "C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t5r5/replay"
 os.makedirs(L, exist_ok=True)
 QUE = sys.argv[1:]
 r = open(os.path.join(L, "resumen.txt"), "a", encoding="utf-8")

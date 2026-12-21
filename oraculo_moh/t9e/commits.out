@@ -1,0 +1,4 @@
+fec9d66 oraculo: Prueba el hitFrom por el camino del daño del port | fmt 0 clippy 0 wasm 0 test 0 t6_m05 0 t9_jugador 0 t9_level2p 0 t9_partida 0 t9_recogibles 0 todas 0 oraculo 0
+b0f9e25 oraculo: Compara Powerups_Update con potenciadores que corren y acaban | fmt 0 clippy 0 wasm 0 test 101 t6_m05 0 t9_jugador 0 t9_level2p 0 t9_partida 0 t9_recogibles 0 todas 0 oraculo 0
+77ec0ca oraculo: Compara el giro del modo 0 mientras se levanta el arma | fmt 0 clippy 0 wasm 0 test 101 t6_m05 0 t9_jugador 0 t9_level2p 0 t9_partida 0 t9_recogibles 0 todas 0 oraculo 0
+db6df94 sim: Prueba que el último potenciador ocupa el hueco del que se acaba | fmt 0 clippy 0 wasm 0 test 0 t6_m05 0 t9_jugador 0 t9_level2p 0 t9_partida 0 t9_recogibles 0 todas 0 oraculo 0

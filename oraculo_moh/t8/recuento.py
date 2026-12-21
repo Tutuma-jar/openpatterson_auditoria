@@ -2,9 +2,9 @@
 # cohete (va_cohete_7_1). recuento.json: función -> grabación -> [llamadas, primer paso]; ejecucion.json: el texto de
 # la columna ejecucion del CSV.
 import csv, glob, os, json
-R = r'C:\Users\Pablo\Documents\Proyectos\auditoria_openpatterson\revision\funciones.csv'
+R = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\auditoria_openpatterson\revision\funciones.csv'
 fs = list(dict.fromkeys(x['funcion'] for x in csv.DictReader(open(R, encoding='utf-8')) if x['tanda'] == 'T8'))
-B = r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t7'
+B = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t7'
 res = {f: {} for f in fs}
 asm = {}
 dirs = sorted(glob.glob(os.path.join(B, 'w_*'))) + [os.path.join(B, 'va_cohete_7_1')]
@@ -28,8 +28,8 @@ for d in dirs:
                 if fa in res:
                     e = asm.setdefault(fa, {}).setdefault(g, [0, paso])
                     e[0] += int(n)
-json.dump(asm, open(os.path.join(r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t8', 'recuento_asm.json'), 'w'), indent=0)
-json.dump(res, open(os.path.join(r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t8', 'recuento.json'), 'w'), indent=0)
+json.dump(asm, open(os.path.join(r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t8', 'recuento_asm.json'), 'w'), indent=0)
+json.dump(res, open(os.path.join(r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t8', 'recuento.json'), 'w'), indent=0)
 niveles = sum(1 for d in dirs if os.path.basename(d).startswith('w_nivel_'))
 extra = len(dirs) - niveles
 ej = {}
@@ -60,6 +60,6 @@ for f in fs:
         else:
             partes.append('%s: %d llamadas, primera en el paso %d' % (g, v[0], v[1]))
     ej[f] = '; '.join(partes)
-json.dump(ej, open(os.path.join(r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t8', 'ejecucion.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+json.dump(ej, open(os.path.join(r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t8', 'ejecucion.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 for f in fs:
     print(f, '|', ej[f][:150])

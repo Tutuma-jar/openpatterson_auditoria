@@ -1,6 +1,6 @@
 # La tabla por función del informe T7, desde las filas de T7 de funciones.csv.
 import csv
-F = r'C:\Users\Pablo\Documents\Proyectos\auditoria_openpatterson\revision\funciones.csv'
+F = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\auditoria_openpatterson\revision\funciones.csv'
 T = 'tools/oraculo/tests/t7_m06.rs::'
 def corta(x, n=110):
     x = x.replace(T, '').replace('|', '\\|')

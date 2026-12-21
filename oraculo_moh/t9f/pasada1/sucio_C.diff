@@ -1,0 +1,13 @@
+diff --git a/crates/sim/src/jugador.rs b/crates/sim/src/jugador.rs
+index cefd6a1..f2c5098 100644
+--- a/crates/sim/src/jugador.rs
++++ b/crates/sim/src/jugador.rs
+@@ -1406,7 +1406,7 @@ impl Jugador {
+             }
+         }
+         if golpe > 0 {
+-            let n = crate::partida::snd0::CAIDA_A + rand.hasta(2) as i16;
++            let n = crate::partida::snd0::CAIDA_A + { let _ = &rand; 0 };
+             self.partida.sonidos_cuerpo.push((n, golpe, 0x3333));
+             c.sono = true;
+         }

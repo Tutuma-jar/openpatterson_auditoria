@@ -1,0 +1,13 @@
+diff --git a/crates/sim/src/partida.rs b/crates/sim/src/partida.rs
+index 74345d9..3643e7c 100644
+--- a/crates/sim/src/partida.rs
++++ b/crates/sim/src/partida.rs
+@@ -801,7 +801,7 @@ impl Mundo {
+         {
+             self.jugadores[i].empezar_cuerpo(esc, e, i, &mut self.rand);
+         }
+-        if esc.partida.activa {
++        if !esc.partida.activa {
+             self.soltar_al_morir(esc, i, pos);
+         }
+         self.jugadores[i].partida.marcador = true;

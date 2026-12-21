@@ -1,0 +1,27 @@
+   Compiling sim v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R6\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R6\crates\game)
+   Compiling net v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R6\crates\net)
+   Compiling render v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R6\crates\render)
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R6\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R6\crates\app)
+    Finished `pruebas` profile [optimized] target(s) in 23.14s
+     Running tests\t9_partida.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision\pruebas\build\oraculo/4c027f9b2052a4a7\out\t9_partida-4c027f9b2052a4a7.exe)
+
+running 1 test
+
+thread 'sound_queue_update' (12832) panicked at tools\oraculo\tests\t9_partida.rs:2740:13:
+assertion `left == right` failed: locutor_12_2_25 paso 51: cabeza, esperando, cuándo
+  left: (1, 1, 51)
+ right: (1, 0, 25)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test sound_queue_update ... FAILED
+
+failures:
+
+failures:
+    sound_queue_update
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 25 filtered out; finished in 0.08s
+
+error: test failed, to rerun pass `-p oraculo --test t9_partida`
+rc 101

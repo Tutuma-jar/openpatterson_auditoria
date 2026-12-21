@@ -1,0 +1,78 @@
+   Compiling sim v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\game)
+   Compiling net v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\net)
+   Compiling render v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\render)
+   Compiling app v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\app)
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\tools\oraculo)
+   Compiling servidor v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\tools\servidor)
+   Compiling replay v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\tools\replay)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 21.86s
+     Running unittests src\lib.rs (target\debug\build\app/e3c55b110610583f\out\app-e3c55b110610583f.exe)
+
+running 38 tests
+test fija::tests::hacia_un_nivel_la_barra_crece_hasta_llenarse ... ok
+test estallidos::tests::con_dos_jugadores_como_mucho_cinco_restos ... ok
+test fija::tests::al_volver_se_apaga_hasta_el_negro ... ok
+test fija::tests::el_aviso_legal_entra_espera_y_sale ... ok
+test estallidos::tests::la_explosion_grande_destella ... ok
+test estallidos::tests::la_misma_explosion_dos_veces_se_ve_dos_veces ... ok
+test estallidos::tests::la_explosion_ilumina_y_se_apaga ... ok
+test estallidos::tests::el_fuego_crece_se_apaga_y_luego_el_humo ... ok
+test estallidos::tests::el_estallido_echa_diez_estelas_por_tres_pasos ... ok
+test fija::tests::saltar_acaba_la_carga ... ok
+test estallidos::tests::los_restos_saltan_caen_y_se_acaban ... ok
+test hud::tests::anillo_lleno_y_vacio ... ok
+test hud::tests::cifras_como_format_number ... ok
+test hud::tests::fundidos_de_la_reaparicion ... ok
+test pausa::tests::cambiar_de_opcion_suena ... ok
+test pausa::tests::la_x_actua_al_soltarla ... ok
+test pausa::tests::salir_pide_confirmacion ... ok
+test pausa::tests::start_espera_diez_pasos ... ok
+test personajes::tests::entre_pasos_los_extremos_son_las_poses ... ok
+test sonido::tests::distancia ... ok
+test personajes::tests::la_mezcla_va_por_cuartos_y_la_raiz_en_enteros ... ok
+test sonido::tests::distancia_aproximada ... ok
+test sonido::tests::el_cd_en_mono_suma_los_dos_lados_con_tope ... ok
+test sonido::tests::el_fundido_baja_y_mata_la_voz ... ok
+test sonido::tests::en_la_pausa_solo_suenan_las_suyas ... ok
+test sonido::tests::mezcla ... ok
+test sonido::tests::opciones_del_nivel ... ok
+test sonido::tests::paneo ... ok
+test sonido::tests::sin_estereo_la_media_en_los_dos_lados ... ok
+test tests::vista_en_unidades ... ok
+test vibracion::tests::el_disparo_dura_sus_pasos ... ok
+test vibracion::tests::la_explosion_baja_a_la_mitad_cada_dos_pasos ... ok
+test tests::video_por_sectores ... FAILED
+test pausa::tests::igual_que_la_del_nativo ... ok
+test tests::pantallas_de_fin ... FAILED
+test efectos::tests::la_trazadora_se_ve ... ok
+test tests::mision_1_se_dibuja ... FAILED
+test efectos::tests::las_chispas_se_ven_y_se_apagan ... ok
+
+failures:
+
+---- tests::video_por_sectores stdout ----
+
+thread 'tests::video_por_sectores' (3740) panicked at crates\app\src\lib.rs:2429:69:
+abrir la imagen: Io(Os { code: 3, kind: NotFound, message: "The system cannot find the path specified." })
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- tests::pantallas_de_fin stdout ----
+
+thread 'tests::pantallas_de_fin' (21664) panicked at crates\app\src\lib.rs:2488:69:
+abrir la imagen: Io(Os { code: 3, kind: NotFound, message: "The system cannot find the path specified." })
+
+---- tests::mision_1_se_dibuja stdout ----
+
+thread 'tests::mision_1_se_dibuja' (21588) panicked at crates\app\src\lib.rs:2539:69:
+abrir la imagen: Io(Os { code: 3, kind: NotFound, message: "The system cannot find the path specified." })
+
+
+failures:
+    tests::mision_1_se_dibuja
+    tests::pantallas_de_fin
+    tests::video_por_sectores
+
+test result: FAILED. 35 passed; 3 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.74s
+
+error: test failed, to rerun pass `-p app --lib`

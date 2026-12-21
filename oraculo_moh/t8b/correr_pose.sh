@@ -1,10 +1,10 @@
 # Los vectores de Camera_PoseModel sin límite de llamadas (en lista_b se cortan a 300) en las corridas con muerte.
-export ORACULO_TARGET='C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target'
-D='C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)\Medal of Honor (USA).cue'
+export ORACULO_TARGET='C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target'
+D='C:\Proyectos\OpenPatterson\MOH\Medal of Honor (USA).cue'
 O=../target_t8/release/oraculo.exe
-B='C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t8b'
+B='C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t8b'
 R=../../openpatterson_rust/grabaciones/oraculo
-cd /c/Users/Pablo/Documents/Proyectos/oraculo_moh/t8b
+cd /c/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t8b
 uno() {
   f=$R/$1.opgrab; [ -f $1.opgrab ] && f=$1.opgrab
   $O nativo "$D" $f "$B\\vp_$1" --vectores "$B\\lista_pose.txt" --vectores-max 30000 --vectores-repetidas 1 --vectores-mem 3000 > log_vp_$1.txt 2>&1

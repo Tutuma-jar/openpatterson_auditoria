@@ -1,0 +1,104 @@
+
+running 74 tests
+test anim_cmd_clear_flags ... ok
+test ai_clear_move_flags ... ok
+test anim_cmd_clear_triggers ... ok
+test anim_cmd_and_var ... ok
+test anim_cmd_has_anim ... ok
+test ai_reset_size ... ok
+test anim_cmd_mul_var ... ok
+test anim_cmd_nop11 ... ok
+test anim_cmd_nop15 ... ok
+test anim_cmd_nop43 ... ok
+test anim_cmd_nop9 ... ok
+test anim_cmd_null49 ... ok
+test anim_cmd_add_var ... ok
+test anim_cmd_get_quadrant ... ok
+test ai_find_scene_point ... ok
+test anim_cmd_random_var_rare ... ok
+test anim_cmd_or_var ... ok
+test anim_cmd_get_anim1 ... ok
+test anim_cmd_goto ... ok
+test anim_cmd_send_msg_self ... ok
+test anim_cmd_set_alpha ... ok
+test anim_cmd_set_anim_chance ... ok
+test anim_cmd_force_anim ... ok
+test anim_cmd_set_masks ... ok
+test anim_cmd_set_flags ... ok
+test ai_can_see has been running for over 60 seconds
+test anim_cmd_call has been running for over 60 seconds
+test anim_cmd_find_scene_point has been running for over 60 seconds
+test anim_cmd_goto_b has been running for over 60 seconds
+test anim_cmd_if has been running for over 60 seconds
+test anim_cmd_query has been running for over 60 seconds
+test anim_cmd_random_var has been running for over 60 seconds
+test anim_cmd_return has been running for over 60 seconds
+test anim_cmd_set_semi_trans ... ok
+test anim_cmd_set_anim has been running for over 60 seconds
+test anim_cmd_set_anim1 has been running for over 60 seconds
+test anim_cmd_set_trigger has been running for over 60 seconds
+test anim_cmd_set_trigger_alt has been running for over 60 seconds
+test anim_cmd_set_anim1 ... ok
+test anim_cmd_find_scene_point ... ok
+test anim_cmd_if ... ok
+test anim_cmd_goto_b ... ok
+test anim_cmd_call ... ok
+test anim_cmd_xor_var ... ok
+test anim_cmd_set_anim ... ok
+test anim_cmd_set_var has been running for over 60 seconds
+test anim_cmd_stop_anim1 has been running for over 60 seconds
+test anim_cmd_sub_var has been running for over 60 seconds
+test ai_can_see ... ok
+test anim_cmd_wait has been running for over 60 seconds
+test attachment_vert_world_pos ... ok
+test inl_pose_frame ... ok
+test inl_slerp_3_quarters ... ok
+test inl_slerp_half ... ok
+test inl_slerp_quarter ... ok
+test matrix_from_pos_rot_scale ... ok
+test anim_eval_arg has been running for over 60 seconds
+test anim_exec has been running for over 60 seconds
+test obj_and_var ... ok
+test obj_angle_to ... ok
+test anim_cmd_random_var ... ok
+test anim_cmd_return ... ok
+test obj_def_reloc_anims ... ok
+test anim_cmd_set_trigger_alt ... ok
+test anim_cmd_stop_anim1 ... ok
+test obj_clear_vars ... ok
+test obj_pose_skeleton ... ok
+test obj_joint_pos ... ok
+test obj_check_anim_triggers has been running for over 60 seconds
+test obj_get_var has been running for over 60 seconds
+test obj_or_var has been running for over 60 seconds
+test anim_cmd_set_trigger ... ok
+test obj_or_var ... ok
+test anim_cmd_sub_var ... ok
+test obj_xor_var ... ok
+test ordenes_sin_uso ... ok
+test obj_set_anim has been running for over 60 seconds
+test obj_set_var has been running for over 60 seconds
+test personaje_al_nacer ... ok
+test pose_unpack ... ok
+test anim_eval_arg ... ok
+test render_obj_joint_to_world ... ok
+test render_obj_unpack_pose ... ok
+test obj_update_anim has been running for over 60 seconds
+test soldado_avanza_con_la_matriz_del_paso_anterior ... ok
+test soldado_con_la_matriz_de_antes_de_colocarlo ... ok
+test soldado_da_su_primer_paso_en_el_origen ... ok
+test obj_var_ptr has been running for over 60 seconds
+test render_obj_skin_verts ... ok
+test anim_exec ... ok
+test anim_cmd_set_var ... ok
+test anim_cmd_wait ... ok
+test anim_cmd_query ... ok
+test obj_get_var ... ok
+test obj_check_anim_triggers ... ok
+test obj_set_anim ... ok
+test obj_set_var ... ok
+test obj_var_ptr ... ok
+test obj_update_anim ... ok
+
+test result: ok. 74 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 537.98s
+

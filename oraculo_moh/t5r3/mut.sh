@@ -1,12 +1,12 @@
 #!/bin/bash
-W=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/worktrees/T5R3_wt
-L=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t5r3/mut
-M="python C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t5r3/mutar.py"
+W=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/worktrees/T5R3_wt
+L=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t5r3/mut
+M="python C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t5r3/mutar.py"
 cd $W
 export CARGO_BUILD_JOBS=2
-export CARGO_TARGET_DIR=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt
-export OPENPATTERSON_DISC="C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue"
-export ORACULO_VECTORES=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/vectores_t5
+export CARGO_TARGET_DIR=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/target_revision_wt
+export OPENPATTERSON_DISC="C:/Proyectos/OpenPatterson/MOH/Medal of Honor (USA).cue"
+export ORACULO_VECTORES=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/vectores_t5
 E=crates/sim/src/enemigo.rs
 MU=crates/sim/src/mundo.rs
 t5() { cargo test --release -p oraculo --test t5_m03 -- --nocapture --test-threads=1 "$@"; }

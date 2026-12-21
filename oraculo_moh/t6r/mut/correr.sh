@@ -1,7 +1,7 @@
-W=/c/Users/Pablo/Documents/Proyectos/oraculo_moh/worktrees/T6R_wt
-B=/c/Users/Pablo/Documents/Proyectos/oraculo_moh/t6r/mut
-V='C:\Users\Pablo\Documents\Proyectos\oraculo_moh'
-export CARGO_TARGET_DIR='C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision_wt' OPENPATTERSON_DISC='C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)\Medal of Honor (USA).cue'
+W=/c/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/worktrees/T6R_wt
+B=/c/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t6r/mut
+V='C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh'
+export CARGO_TARGET_DIR='C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_wt' OPENPATTERSON_DISC='C:\Proyectos\OpenPatterson\MOH\Medal of Honor (USA).cue'
 cd $W
 python $B/aplicar.py lista "$@" | tr -d "\r" > $B/lista.txt
 while read nombre que; do

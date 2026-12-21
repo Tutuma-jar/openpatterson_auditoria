@@ -1,0 +1,4 @@
+pwt FALLA: E1: Powerups_Update sin flag [t9_recogibles rc 101 powerups_update; t9_level2p rc 0 ; t9_partida rc 101 player_reset; t9_jugador rc 0 ; sim rc 0 ]
+pwd FALLA: E1: Powerups_Update descuenta 2 [t9_recogibles rc 101 powerups_update; t9_level2p rc 0 ; t9_partida rc 0 ; t9_jugador rc 0 ; sim rc 101 partida::tests::al_acabarse_uno_el_ultimo_ocupa_su_hueco,partida::tests::los_potenciadores_van_al_dueno_o_al_rival_y_caben_cuatro]
+pwr FALLA: E1: Powerups_Update con remove [t9_recogibles rc 0 ; t9_level2p rc 0 ; t9_partida rc 0 ; t9_jugador rc 0 ; sim rc 101 partida::tests::al_acabarse_uno_el_ultimo_ocupa_su_hueco]
+fin

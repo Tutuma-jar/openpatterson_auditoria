@@ -1,5 +1,5 @@
 import glob, json, os
-B = 'C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t7/'
+B = 'C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t7/'
 lista = [l.strip() for l in open(B + 'lista.txt') if l.strip()]
 niv = {}
 for f in glob.glob(B + 'w_*/*.cobertura.txt'):

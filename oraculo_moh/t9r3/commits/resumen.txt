@@ -1,0 +1,5 @@
+9c27c6b sim: El cuerpo del muerto sigue su raíz y vuelve con la máscara 0xF0FF | fmt 0 clippy 0 wasm 0 test 0 t9_level2p 0 t9_jugador 0 t9_recogibles 0 t9_partida 0 t6_m05 0 todas 0 oraculo 0
+bfa5f3c nativo: Saca los campos propios del DropCtl en los vectores | fmt 0 clippy 0 wasm 0 test 0 t9_level2p 0 t9_jugador 0 t9_recogibles 0 t9_partida 0 t6_m05 0 todas 0 oraculo 0 nativo 0/0/0
+9eb9117 oraculo: Prueba los cinco OnTouch cogidos y la munición de los dos | fmt 0 clippy 0 wasm 0 test 0 t9_level2p 0 t9_jugador 0 t9_recogibles 0 t9_partida 0 t6_m05 0 todas 0 oraculo 0
+4f79cff oraculo: Compara también los recogibles de la escena sin guiones | fmt 0 clippy 0 wasm 0 test 0 t9_level2p 0 t9_jugador 0 t9_recogibles 0 t9_partida 0 t6_m05 0 todas 0 oraculo 0
+fin

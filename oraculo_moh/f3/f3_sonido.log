@@ -1,0 +1,26 @@
+   Compiling sim v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\game)
+   Compiling render v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\render)
+   Compiling net v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\net)
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\app)
+    Finished `release` profile [optimized] target(s) in 16.44s
+     Running tests\f3_sonido.rs (target\release\build\oraculo/d1cb44d08c2eac7b\out\f3_sonido-d1cb44d08c2eac7b.exe)
+
+running 1 test
+
+thread 'fundido_al_sacar_el_arma' (18564) panicked at tools\oraculo\tests\f3_sonido.rs:122:13:
+assertion `left == right` failed: aire_12_5_2849 paso 2906: fundidos de voces
+  left: 0
+ right: 1
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test fundido_al_sacar_el_arma ... FAILED
+
+failures:
+
+failures:
+    fundido_al_sacar_el_arma
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.21s
+
+error: test failed, to rerun pass `-p oraculo --test f3_sonido`

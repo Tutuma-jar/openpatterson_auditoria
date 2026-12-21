@@ -3,8 +3,8 @@
 import csv, json, re, sys
 from collections import Counter
 
-P = sys.argv[2] if len(sys.argv) > 2 else 'C:/Users/Pablo/Documents/Proyectos/auditoria_openpatterson/revision/funciones.csv'
-B = 'C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t4/'
+P = sys.argv[2] if len(sys.argv) > 2 else 'C:/Proyectos/OpenPatterson/openpatterson_auditoria/auditoria_openpatterson/revision/funciones.csv'
+B = 'C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t4/'
 cob = json.load(open(B + 'cobertura_t4.json'))
 dif = json.load(open(B + 'antes_de_diferir.json'))
 log = open(sys.argv[1], encoding='utf-8', errors='replace').read()

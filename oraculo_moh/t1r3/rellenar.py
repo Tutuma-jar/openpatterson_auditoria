@@ -1,6 +1,6 @@
 import csv, io, shutil
-P='C:/Users/Pablo/Documents/Proyectos/auditoria_openpatterson/revision/funciones.csv'
-shutil.copy(P,'C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t1r3/funciones.antes_t1r3.csv')
+P='C:/Proyectos/OpenPatterson/openpatterson_auditoria/auditoria_openpatterson/revision/funciones.csv'
+shutil.copy(P,'C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t1r3/funciones.antes_t1r3.csv')
 A='aceptada: '
 R={
  'ScaleMatrix': A+'divergencia declarada «Sin escala de objetos» (16029f5): obj->scale entra en obj->m (objects.c:271) y, por la misma escala, en Matrix_FromPosRotScale (obj_collide.c:1241 y 1283, objects.c:1612) y en los acoples sin esqueleto (enemy_attach.c:75 y 166-167); el port no guarda la escala (T1R_3)',

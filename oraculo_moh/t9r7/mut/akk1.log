@@ -1,0 +1,274 @@
+$ cargo test --profile pruebas -p oraculo --test t9_partida --no-fail-fast -- --nocapture
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R7_mut\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R7_mut\crates\game)
+   Compiling net v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R7_mut\crates\net)
+   Compiling render v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R7_mut\crates\render)
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R7_mut\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R7_mut\crates\app)
+    Finished `pruebas` profile [optimized] target(s) in 10.66s
+     Running tests\t9_partida.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_mut\pruebas\build\oraculo/4c027f9b2052a4a7\out\t9_partida-4c027f9b2052a4a7.exe)
+
+running 32 tests
+player_body_update_dead_caida: muestra → golpes {25: 2, 26: 2}
+test player_body_update_dead_caida ... ok
+compartment_load_now: 56 llamadas
+test compartment_load_now ... ok
+inl_setup_player: 28 llamadas
+decals_reset: 14 llamadas
+test decals_reset ... ok
+inl_reset_player: 38 llamadas, 1 con cabeceo
+inl_reset_player: 38 llamadas
+test inl_setup_player ... ok
+load_extra_obj_defs: 108 llamadas
+test inl_reset_player ... ok
+test load_extra_obj_defs ... ok
+match_show_results: 9 voces, 9 con banco y muestra comparados
+match_show_results: 27 llamadas
+test match_show_results ... ok
+player_drop_powerup: 40 potenciadores, 34 con el PickupCtl a la vista, 15 palabras de la munición del DropCtl
+player_drop_powerup: 49 llamadas
+test player_drop_powerup ... ok
+obj_def_init_from_tsp: 32461 hijos
+obj_def_init_from_tsp: 144 llamadas
+test obj_def_init_from_tsp ... ok
+player_add_kills: 0 llegan al límite
+player_add_kills: 188 llamadas
+test player_add_kills ... ok
+player_start_death: 49 muertes, 12 de pie (una de tres al azar), 49 con el rand() del tono del grito
+player_start_death: altura del golpe fuerte (out[1]) [-390, -390, -390, -389, -389, -381, -370, -368, -350, -338, -338, -338, -338, -337, -336, -330, -307, -307, -304, -304, -300, -300, -300, -299, -299, -292, -145, -145, -145, -130, -128, -106, -83, -76, -59, -59, 218]
+player_start_death: 49 con la pausa del rival a la vista, 1 en que se pausa alguno suyo
+player_start_death: 49 llamadas
+test player_start_death ... ok
+player_pick_spawn_point: 44 llamadas
+player_new_life: 44 con respawn
+player_new_life: 138 llamadas
+test player_pick_spawn_point ... ok
+test player_new_life ... ok
+player_respawn: 39 vueltas, 3 que cambian los potenciadores, 10 con la burla del rival a la vista (10 que se la quitan)
+player_respawn: 39 llamadas
+test player_respawn ... ok
+player_on_damage_explosion: 66 llamadas, 66 iguales, 0 distintas
+test player_on_damage_explosion ... ok
+player_aim_camera: 22 cabeceos distintos
+player_aim_camera: 4322 llamadas
+powerups_pause: 49 llamadas, 1 potenciadores pausados
+powerups_pause: 49 llamadas
+obj_hurt: 50 muertes, 0 invulnerables, 0 con el daño cambiado por un potenciador
+obj_hurt: 260 llamadas
+test powerups_pause ... ok
+test obj_hurt ... ok
+test player_aim_camera ... ok
+player_reset: 235 llamadas, 233 con la vuelta de los potenciadores del rival a la vista, 9 en que vuelve a contar alguno suyo
+player_reset: 235 llamadas
+test player_reset ... ok
+reset_level_stats: 14 llamadas
+test reset_level_stats ... ok
+sound_queue_update: 14 en el paso 0, 200 pasos seguidos, 3 voces tocadas
+sound_queue_update: 214 llamadas
+test sound_queue_update ... ok
+player_update_retroceso_y_carga: 319772 pasos (14513 con retroceso), 3918 con la granada (795 en que sube la carga)
+test player_update_retroceso_y_carga ... ok
+player_throw_grenade_colocar: 15 granadas, 2 bajo el suelo
+test player_throw_grenade_colocar ... ok
+player_update_empujon: 75 pasos con las llamadas (8 con empujón); en la traza, 1973 de pie y 4 agachado
+test player_update_empujon ... ok
+player_update_dead: 1192 llamadas, 17 vueltas, 0 distintas, 2 que vuelven después de la ventana de los vectores
+test player_update_dead ... ok
+test inl_ladder_check has been running for over 60 seconds
+test player_fire has been running for over 60 seconds
+test player_on_damage has been running for over 60 seconds
+test player_on_damage_herida has been running for over 60 seconds
+player_on_damage: 106 con daño, 1809 de su propio proyectil, 106 empujones (58 de un proyectil con la dirección a unas unidades de 4096 de la del nativo)
+player_on_damage: p. ej. azar_12_5 llamada 53 paso 1329 (tipo 0x13F7): port [-4224, -66336, 387648], nativo [-4224, -66048, 387648]
+player_on_damage: 2258 llamadas
+test projectile_create has been running for over 60 seconds
+test projectile_create_a_la_mira has been running for over 60 seconds
+test projectile_create_retroceso has been running for over 60 seconds
+test player_on_damage ... ok
+projectile_create: armas {2, 3, 6, 8}
+projectile_create: 2520 llamadas
+projectile_create_retroceso: 7 cohetes
+test projectile_create_retroceso ... ok
+test projectile_create ... ok
+projectile_create_a_la_mira: (modo, a la mira) → llamadas {(0, true): 39, (1, true): 130, (7, true): 1460, (8, true): 869}
+projectile_create_a_la_mira: 2498 llamadas
+inl_ladder_check: 264 al alcance
+inl_ladder_check: 2400 llamadas
+test projectile_create_a_la_mira ... ok
+test inl_ladder_check ... ok
+player_on_damage_herida: 172 golpes con daño (92 fuertes), 152 veces lo acumulado a medias entre dos golpes, 0 distintas
+player_on_damage_herida: golpes por tipo del causante {1: 48, 49: 66, 5110: 54, 5111: 4}; hitFrom por el camino del juego {1: 48, 49: 66, 5110: 54, 5111: 4} (0 en que el jugador del port no pierde salud), con prevPos distinto de pos {1: 42, 5110: 54, 5111: 4}
+player_on_damage_herida: 48 empujones del otro jugador por el camino del juego
+player_on_damage_herida: 27 bajas comparadas, 9 propias (0 en que el golpe del port no mata)
+player_on_damage_herida: 2324 llamadas
+test player_on_damage_herida ... ok
+player_fire: 81 disparos, de las ranuras {0, 2}
+player_fire: 4290 llamadas
+test player_fire ... ok
+
+test result: ok. 32 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 169.19s
+
+
+$ cargo test --profile pruebas -p sim --lib --no-fail-fast
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R7_mut\crates\sim)
+    Finished `pruebas` profile [optimized] target(s) in 6.79s
+     Running unittests src\lib.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_mut\pruebas\build\sim/928472aa2fa0102d\out\sim-928472aa2fa0102d.exe)
+
+running 136 tests
+test acople::tests::la_matriz_identidad_da_angulos_nulos ... ok
+test anim::pruebas::xor_or_y_and_escriben_tambien_las_de_sistema ... ok
+test armas::pruebas::enfundar_cambia_a_la_siguiente_ranura ... ok
+test armas::pruebas::recarga_lo_que_falta_o_lo_que_queda ... ok
+test alarma::tests::otra_alarma_de_guion_la_acaba ... ok
+test arma_fija::pruebas::la_diferencia_da_la_vuelta_en_16_bits ... ok
+test armas::pruebas::mantener_dispara_cada_espera ... ok
+test armas::pruebas::partida_nueva_con_el_garand_vacio ... ok
+test acople::tests::reposa_poco_a_poco ... ok
+test armas::pruebas::sin_balas_no_dispara ... ok
+test armas::pruebas::la_granada_sale_al_soltar_con_su_carga ... ok
+test armas::pruebas::sin_ultimo_recurso_empieza_en_la_primera_con_municion ... ok
+test armas::pruebas::suma_municion_hasta_el_maximo ... ok
+test bot::tests::mantiene_y_cambia ... ok
+test alarma::tests::la_sirena_se_repite_y_calla_a_los_0x708_pasos ... ok
+test cielo::tests::gasta_511_numeros ... ok
+test cielo::tests::sobre_la_esfera ... ok
+test colores::tests::cada_color_dura_sus_pasos ... ok
+test enemigo::pruebas::el_lado_de_la_caja_va_con_la_matriz ... ok
+test enemigo::pruebas::en_un_empate_gana_el_mas_nuevo ... ok
+test enemigo::pruebas::la_velocidad_contra_una_caja_va_con_la_matriz ... ok
+test enemigo::pruebas::la_voz_de_uno_agachado_se_oye_a_su_altura ... ok
+test entidad::tests::animacion_en_bucle ... ok
+test entidad::tests::identificadores_con_generacion ... ok
+test fijo::tests::angulos_envueltos ... ok
+test fijo::tests::producto_hacia_menos_infinito ... ok
+test grabacion::tests::archivo_ida_y_vuelta ... ok
+test guion::tests::el_mensaje_0_acaba_el_nivel ... ok
+test guion::tests::etiquetas_compartidas ... ok
+test guion::tests::las_explosiones_de_guion_sacuden_la_camara ... ok
+test guion::tests::las_texturas_animadas_avanzan_segun_su_modo ... ok
+test guion::tests::registra_y_atiende_un_mensaje ... ok
+test guion::tests::volumenes ... ok
+test hash::tests::valores_de_referencia ... ok
+test jugador::tests::agacharse_tarda_8_pasos ... ok
+test jugador::tests::anda_a_32_y_luego_a_35 ... ok
+test jugador::tests::baja_por_la_escalera_hasta_el_suelo ... ok
+test jugador::tests::cae_desde_un_borde_y_no_sale_del_mapa ... ok
+test jugador::tests::apuntando_solo_se_asoma_de_lado ... ok
+test jugador::tests::apuntando_la_mira_se_mueve_y_la_vista_gira_en_el_borde ... ok
+test jugador::tests::con_varios_reaparece_antes_con_un_boton ... ok
+test jugador::tests::el_giro_acelera_en_8_pasos ... ok
+test jugador::tests::el_salto_sube_156_en_12_pasos ... ok
+test jugador::tests::el_truco_del_salto_sube_y_cae_despacio ... ok
+test jugador::tests::la_pared_lo_para ... ok
+test jugador::tests::un_enemigo_bajo_la_mira_frena_el_giro ... ok
+test jugador::tests::sube_por_la_escalera ... ok
+test mando::tests::botones_del_esquema_1 ... ok
+test jugador::tests::muere_al_caer_del_mundo_y_reaparece ... ok
+test mando::tests::lo_que_no_cabe ... ok
+test mundo::tests::en_la_partida_no_hay_trucos ... ok
+test mundo::tests::entra_un_jugador_con_su_comando ... ok
+test mundo::tests::siguiente_animacion_al_pulsar ... ok
+test mundo::tests::vuelo_como_la_camara_libre ... ok
+test grabacion::tests::la_misma_traza_cada_vez ... ok
+test objetos::tests::dos_jugadores_de_frente_no_se_atraviesan ... ok
+test objetos::tests::contra_un_jugador_quieto_se_queda_a_unos_285 ... ok
+test objetos::tests::la_caja_de_un_objeto_que_se_mueve_le_sigue ... ok
+test objetos::tests::cae_encima_y_se_queda ... ok
+test objetos::tests::la_caja_girada_para_en_su_lado ... ok
+test objetos::tests::la_caja_lo_para ... ok
+test objetos::tests::la_separacion_entre_jugadores ... ok
+test objetos::tests::sube_a_una_caja_baja_y_la_cruza ... ok
+test objetos::tests::un_jugador_muerto_no_aparta ... ok
+test objetos::tests::un_soldado_no_atraviesa_la_caja ... ok
+test paredes::pruebas::esquina ... ok
+test mando::tests::todos_los_ejes_vuelven ... ok
+test paredes::pruebas::la_sonda_ve_la_pared_de_delante ... ok
+test paredes::pruebas::por_encima_de_la_pared_no_choca ... ok
+test paredes::pruebas::quieto_o_alejandose_no_choca ... ok
+test paredes::pruebas::se_desliza_en_diagonal ... ok
+test paredes::pruebas::se_para_a_104_de_la_pared ... ok
+test partida::tests::al_acabarse_uno_el_ultimo_ocupa_su_hueco ... ok
+test partida::tests::al_volver_sale_lejos_de_los_demas ... ok
+test mundo::tests::huella_dorada ... ok
+test mundo::tests::guardar_y_seguir ... ok
+test partida::tests::con_el_rival_muerto_se_pausan ... ok
+test partida::tests::el_recogible_se_esconde_y_reaparece ... ok
+test partida::tests::los_mandos_al_azar_del_nativo ... ok
+test partida::tests::los_mandos_al_reves ... ok
+test partida::tests::las_bajas_y_el_limite ... FAILED
+test partida::tests::los_potenciadores_van_al_dueno_o_al_rival_y_caben_cuatro ... ok
+test proyectil::tests::direccion_de_los_angulos ... ok
+test proyectil::tests::el_humo_del_cohete_se_acaba ... ok
+test proyectil::tests::el_rebote_refleja_en_planta_con_la_misma_rapidez ... ok
+test proyectil::tests::disparar_y_recibir_vibran ... ok
+test proyectil::tests::escala_por_pieza ... ok
+test proyectil::tests::el_jugador_invulnerable_no_pierde_salud ... ok
+test proyectil::tests::el_truco_del_dano_cuadruplica_las_balas ... ok
+test proyectil::tests::la_bala_deja_marca_en_el_suelo ... ok
+test proyectil::tests::la_bala_retrasada_nace_con_el_previo_en_su_sitio ... ok
+test proyectil::tests::la_bala_atraviesa_la_caja_invisible ... ok
+test proyectil::tests::la_bala_se_para_en_un_objeto_con_chispas ... ok
+test proyectil::tests::la_granada_cae_con_la_gravedad_del_original ... ok
+test proyectil::tests::la_granada_estalla_contra_un_objeto ... ok
+test proyectil::tests::la_granada_cae_rueda_y_estalla ... ok
+test proyectil::tests::la_explosion_cercana_mata ... ok
+test proyectil::tests::la_granada_gira_en_el_aire_y_se_tumba_al_rodar ... ok
+test proyectil::tests::la_marca_queda_en_el_plano_y_dentro_del_triangulo ... ok
+test proyectil::tests::la_mira_no_ve_el_v2 ... ok
+test proyectil::tests::la_mira_se_acerca_al_objeto_que_tapa_el_blanco ... ok
+test proyectil::tests::la_mira_usa_el_radio_del_otro_jugador ... ok
+test proyectil::tests::la_mira_ve_al_otro_jugador ... ok
+test proyectil::tests::la_mira_ve_la_caja2 ... ok
+test proyectil::tests::marcas_en_anillo ... ok
+test proyectil::tests::un_jugador_golpea_a_otro_cuerpo_a_cuerpo ... ok
+test proyectil::tests::matar_a_otro_jugador_suma_una_baja ... ok
+test proyectil::tests::los_potenciadores_de_dano_y_aquiles ... ok
+test rand::tests::como_la_ps1 ... ok
+test proyectil::tests::una_explosion_hace_estallar_las_granadas_del_jugador ... ok
+test proyectil::tests::un_jugador_hiere_a_otro ... ok
+test rand::tests::con_signo_sin_alcance_no_gasta ... ok
+test rand::tests::el_producto_se_desborda_en_32_bits ... ok
+test proyectil::tests::un_tiro_en_la_cabeza_mata ... ok
+test rand::tests::rangos ... ok
+test rayo::tests::caja_por_arriba_y_por_un_lado ... ok
+test rayo::tests::el_mas_cercano_de_varias_zonas ... ok
+test rayo::tests::el_suelo_corta_por_delante ... ok
+test rayo::tests::esfera_delante_y_detras ... ok
+test rayo::tests::la_pared_de_la_sala ... ok
+test rayo::tests::la_rejilla_parte_el_segmento ... ok
+test rayo::tests::piezas_en_orden_de_pieza ... ok
+test recogible::tests::el_de_mensaje_desaparece ... ok
+test recogible::tests::la_municion_se_suma_hasta_el_tope ... ok
+test recogible::tests::la_salud_no_se_coge_llena ... ok
+test suelo::pruebas::dos_pisos ... ok
+test suelo::pruebas::rampa ... ok
+test suelo::pruebas::rejilla_y_zonas ... ok
+test suelo::pruebas::suelo_de_colision ... ok
+test suelo::pruebas::suelo_empinado ... ok
+test suelo::pruebas::suelo_plano_y_fuera ... ok
+test v2::tests::el_estallido_acaba_y_sacude_la_camara ... ok
+test v2::tests::el_humo_del_encendido_sale_y_se_apaga ... ok
+test mundo::tests::mismas_entradas_mismo_resultado ... ok
+test partida::tests::los_mandos_cambiados_leen_el_mando_del_comando ... ok
+test mando::tests::todos_los_mandos_vuelven ... ok
+
+failures:
+
+---- partida::tests::las_bajas_y_el_limite stdout ----
+
+thread 'partida::tests::las_bajas_y_el_limite' (11216) panicked at crates\sim\src\partida.rs:1244:9:
+assertion `left == right` failed
+  left: 0
+ right: 1
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    partida::tests::las_bajas_y_el_limite
+
+test result: FAILED. 135 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+error: test failed, to rerun pass `-p sim --lib`
+error: 1 target failed:
+    `-p sim --lib`
+

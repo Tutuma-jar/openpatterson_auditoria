@@ -1,0 +1,20 @@
+    Finished `release` profile [optimized] target(s) in 0.26s
+     Running tests\t9_level2p.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision\release\build\oraculo/50db2d57bd8fabf4\out\t9_level2p-50db2d57bd8fabf4.exe)
+
+running 1 test
+
+thread 'partida_dos_jugadores' (7564) panicked at tools\oraculo\tests\t9_level2p.rs:549:21:
+assertion `left == right` failed: dig_12_2 paso 1163 jugador 1: pos.x
+  left: Some(51179157)
+ right: Some(51052181)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test partida_dos_jugadores ... FAILED
+
+failures:
+
+failures:
+    partida_dos_jugadores
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 11 filtered out; finished in 0.06s
+
+error: test failed, to rerun pass `-p oraculo --test t9_level2p`

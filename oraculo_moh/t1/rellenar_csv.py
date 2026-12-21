@@ -1,8 +1,8 @@
 # Rellena las filas T1 de revision/funciones.csv (solo ejecucion, resultado, prueba, commit, excepcion).
 import csv, glob, os, sys
 
-REV = r'C:/Users/Pablo/Documents/Proyectos/auditoria_openpatterson/revision/funciones.csv'
-COB = r'C:/Users/Pablo/Documents/Proyectos/oraculo_moh/o2/nat/*.cobertura.txt'
+REV = r'C:/Proyectos/OpenPatterson/openpatterson_auditoria/auditoria_openpatterson/revision/funciones.csv'
+COB = r'C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/o2/nat/*.cobertura.txt'
 
 cov = {}
 for f in glob.glob(COB):

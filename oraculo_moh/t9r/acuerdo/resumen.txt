@@ -1,0 +1,7 @@
+dig_12_1 101 assertion `left == right` failed: dig_12_1 paso 2508 jugador 0: health
+dig_12_2 101 assertion `left == right` failed: dig_12_2 paso 1163 jugador 1: pos.x
+dig_12_3 101 assertion `left == right` failed: dig_12_3 paso 627 jugador 1: pos.y
+dig_12_4 101 assertion `left == right` failed: dig_12_4 paso 271 jugador 1: pos.y
+dig_12_5 101 assertion `left == right` failed: dig_12_5 paso 893 jugador 0: pos.x
+dig_12_6 0 
+fin

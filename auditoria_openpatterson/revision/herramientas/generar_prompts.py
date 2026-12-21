@@ -8,10 +8,10 @@ REV = pathlib.Path(__file__).resolve().parent.parent
 AUD = REV.parent
 INV = AUD / "v2" / "inventario_HEAD"
 PLAN = r"C:\Users\Pablo\.claude\plans\realiza-las-auditorias-todas-whimsical-popcorn-of-31e3b3d2-66a0-4884-ac44-81dfaa45f157.md"
-REPO = r"C:\Users\Pablo\Documents\Proyectos\openpatterson_rust"
-DECOMP = r"C:\Users\Pablo\Documents\Proyectos\moh99_decomp"
-DISC = r"C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)"
-ORACULO = r"C:\Users\Pablo\Documents\Proyectos\oraculo_moh"
+REPO = r"C:\Proyectos\OpenPatterson\openpatterson_rust"
+DECOMP = r"C:\Proyectos\OpenPatterson\moh99_decomp"
+DISC = r"C:\Proyectos\OpenPatterson\MOH"
+ORACULO = r"C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh"
 REVW = str(REV)
 
 COMUN = f"""

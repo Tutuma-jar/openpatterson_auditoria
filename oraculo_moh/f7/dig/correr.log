@@ -1,0 +1,11 @@
++ export 'ORACULO_TARGET=C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\f6\target_nativo'
++ ORACULO_TARGET='C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\f6\target_nativo'
++ D='C:\Proyectos\Open Patterson\MOH\Medal of Honor (USA).cue'
++ O='C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\f7\dig'
++ X='/c/Proyectos/Open Patterson/worktrees/f7_dig_target/release/oraculo.exe'
++ '/c/Proyectos/Open Patterson/worktrees/f7_dig_target/release/oraculo.exe' nativo 'C:\Proyectos\Open Patterson\MOH\Medal of Honor (USA).cue' 'C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\f7\dig\dig_12_3.opgrab' 'C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\f7\dig\n' --vectores 'C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\f7\dig\lista.txt' --vectores-repetidas 1 --vectores-max 400 --vectores-pasos 600-640 --vectores-jugador 1
++ echo nativo 0
+nativo 0
++ '/c/Proyectos/Open Patterson/worktrees/f7_dig_target/release/oraculo.exe' comparar 'C:\Proyectos\Open Patterson\MOH\Medal of Honor (USA).cue' 'C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\f7\dig\dig_12_3.opgrab' 'C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\f7\dig\n\dig_12_3.traza.txt' --llamadas 'C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\f7\dig\n\dig_12_3.llamadas.txt'
++ echo comparar 1
+comparar 1

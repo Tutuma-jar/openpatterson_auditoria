@@ -1,0 +1,1 @@
+d8acdfc oraculo: player_throw_grenade_colocar exige la posición del nativo (0 cambios)

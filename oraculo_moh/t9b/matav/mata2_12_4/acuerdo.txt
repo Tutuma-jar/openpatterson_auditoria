@@ -1,0 +1,1 @@
+323 el jugador 1 anda por una subida: en el port sube una unidad (pos.y) un paso antes que en el nativo, que sube en el 324 (el suelo y el movimiento, Obj_Move/Floor_HeightAt, no de esta tanda; hallazgo como el de dig_12_4 en el 271); lo primero que difiere es pos.y del jugador 1 en el 323

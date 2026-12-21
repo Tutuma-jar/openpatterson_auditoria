@@ -1,0 +1,661 @@
+# función	veces	primer_paso	dónde
+ActorKey_Free	0	-1	src/shell/actor_track.c:79
+ActorTrack_AddKey	35	0	src/shell/actor_track.c:38
+ActorTrack_Free	0	-1	src/shell/actor_track.c:24
+ActorTrack_New	2	0	src/shell/actor_track.c:11
+ActorTrack_NextKey	0	-1	src/shell/actor_track.c:345
+ActorTrack_Prepare	0	-1	src/shell/actor_track.c:119
+ActorTrack_Step	0	-1	src/shell/actor_track.c:233
+Any	758	212	src/shell/inlines.h:40 static
+Any4	768	212	src/shell/inlines.h:51 static
+Any6	0	-1	src/shell/mult_opt_menu.c:15 static
+ApplyMatrixLV	0	-1	SDK 0x800163E8
+Ascii_ToSjis	0	-1	src/shell/card.c:684
+AudioMenu_Create	1	0	src/shell/audio_menu.c:23
+AudioMenu_OnCommand	0	-1	src/shell/audio_menu.c:97
+AudioMenu_OnDestroy	0	-1	src/shell/audio_menu.c:90
+AudioMenu_OnDraw	0	-1	src/shell/audio_menu.c:165
+AudioMenu_OnEnter	0	-1	src/shell/audio_menu.c:76
+AudioMenu_OnInput	0	-1	src/shell/audio_menu.c:170
+AudioMenu_OnLeave	0	-1	src/shell/audio_menu.c:85
+BriefMenu_Create	1	0	src/shell/brief_menu.c:21
+BriefMenu_OnCommand	387	1114	src/shell/brief_menu.c:129
+BriefMenu_OnDestroy	0	-1	src/shell/brief_menu.c:72
+BriefMenu_OnDraw	387	1114	src/shell/brief_menu.c:187
+BriefMenu_OnEnter	1	1114	src/shell/brief_menu.c:51
+BriefMenu_OnInput	387	1114	src/shell/brief_menu.c:192
+BriefMenu_OnLeave	0	-1	src/shell/brief_menu.c:67
+Brief_SetImages	1	1114	src/shell/brief_menu.c:102
+CDCallback1	1	0	src/main/main_text2.c:345
+CDCallback2	1	0	src/main/main_text2.c:360
+CalibMenu_Create	1	0	src/shell/calib_menu.c:26
+CalibMenu_OnCommand	0	-1	src/shell/calib_menu.c:83
+CalibMenu_OnDestroy	0	-1	src/shell/calib_menu.c:76
+CalibMenu_OnDraw	0	-1	src/shell/calib_menu.c:382
+CalibMenu_OnEnter	0	-1	src/shell/calib_menu.c:56
+CalibMenu_OnInput	0	-1	src/shell/calib_menu.c:405
+CalibMenu_OnLeave	0	-1	src/shell/calib_menu.c:71
+Calib_PlaceMarker	0	-1	src/shell/calib_menu.c:264
+Calib_ResetRange	4	0	src/shell/calib_menu.c:297
+Calib_SetStep	0	-1	src/shell/calib_menu.c:362
+Calib_ShowHint	0	-1	src/shell/calib_menu.c:326
+Calib_ShowLabels	0	-1	src/shell/calib_menu.c:343
+Card_Close	0	-1	src/shell/card.c:316
+Card_Command	474	346	src/shell/card.c:324
+Card_DeleteFile	0	-1	src/shell/card.c:272
+Card_Detect	474	346	src/shell/card.c:98
+Card_Format	0	-1	src/shell/card.c:305
+Card_FreeDir	474	346	src/shell/card.c:54
+Card_Init	1	0	src/shell/card.c:36
+Card_LoadFile	0	-1	src/shell/card.c:113
+Card_LoadNextHeader	0	-1	src/shell/card.c:515
+Card_MapResult	0	-1	src/shell/card.c:449
+Card_Poll	0	-1	src/shell/card.c:85
+Card_ReadDir	0	-1	src/shell/card.c:489
+Card_Reset	2	340	src/shell/card.c:68
+Card_SaveFile	0	-1	src/shell/card.c:178
+Card_Shutdown	0	-1	src/shell/card.c:46
+Card_TitleFromSjis	0	-1	src/shell/card.c:608
+Card_TitleToSjis	0	-1	src/shell/card.c:583
+CdFindInDir	12	0	src/main/main_text2.c:913
+CdGetRootDir	1	0	src/main/main_text2.c:728
+CdLoadFile	1	0	src/main/main_text2.c:226
+CdMakePath	1	0	src/main/main_text2.c:159
+CdReadSectors	13	0	src/main/main_text2.c:706
+CdSearchFile	8	0	src/main/main_text2.c:763
+Cheat_SetFromOption	0	-1	src/shell/secret_menu.c:108 static
+ClearImage	0	-1	SDK 0x80016FBC
+ClearOTagR	0	-1	SDK 0x8001722C
+Code_All	0	-1	src/shell/enigma_menu.c:402
+Code_CompleteMission	0	-1	src/shell/enigma_menu.c:368
+Code_OpenMission	0	-1	src/shell/enigma_menu.c:378
+Code_OpenMpStage	0	-1	src/shell/enigma_menu.c:395
+Code_SetBonus	0	-1	src/shell/enigma_menu.c:343
+Code_SetCheat	0	-1	src/shell/enigma_menu.c:362
+Code_SetMedalCode	0	-1	src/shell/enigma_menu.c:423
+Code_Unlock	0	-1	src/shell/enigma_menu.c:389
+ColorPulse_Setup	18	1	src/shell/menu_draw.c:451
+ColorPulse_Step	11848	1	src/shell/menu_draw.c:418
+CommendMenu_Create	1	0	src/shell/commend_menu.c:21
+CommendMenu_OnCommand	0	-1	src/shell/commend_menu.c:123
+CommendMenu_OnDestroy	0	-1	src/shell/commend_menu.c:67
+CommendMenu_OnDraw	0	-1	src/shell/commend_menu.c:168
+CommendMenu_OnEnter	0	-1	src/shell/commend_menu.c:52
+CommendMenu_OnInput	0	-1	src/shell/commend_menu.c:173
+CommendMenu_OnLeave	0	-1	src/shell/commend_menu.c:62
+Commend_ShowMedals	0	-1	src/shell/commend_menu.c:89
+Commend_ShowPage	0	-1	src/shell/commend_menu.c:80
+CompTri_Project	0	-1	src/main/game_80010000.c:0
+CompTri_Project2P	0	-1	src/main/game_80010000.c:0
+CompTri_Shade	0	-1	src/main/game_80010000.c:0
+CompTri_Shade2P	0	-1	src/main/game_80010000.c:0
+Comp_BoxOverlap	0	-1	src/main/game_80010000.c:0
+Comp_BoxOverlap2P	0	-1	src/main/game_80010000.c:0
+Compartment_CullTreeAsm	0	-1	src/main/game_80010000.c:0
+Compartment_DrawPolys	0	-1	src/main/game_80010000.c:0
+Compartment_DrawPolys2P	0	-1	src/main/game_80010000.c:0
+ConfigMenu_Create	1	0	src/shell/config_menu.c:18
+ConfigMenu_OnCommand	0	-1	src/shell/config_menu.c:84
+ConfigMenu_OnDestroy	0	-1	src/shell/config_menu.c:76
+ConfigMenu_OnDraw	0	-1	src/shell/config_menu.c:113
+ConfigMenu_OnEnter	0	-1	src/shell/config_menu.c:49
+ConfigMenu_OnInput	0	-1	src/shell/config_menu.c:118
+ConfigMenu_OnLeave	0	-1	src/shell/config_menu.c:71
+CtrlMenu_Create	1	0	src/shell/ctrl_menu.c:21
+CtrlMenu_OnCommand	0	-1	src/shell/ctrl_menu.c:78
+CtrlMenu_OnDestroy	0	-1	src/shell/ctrl_menu.c:71
+CtrlMenu_OnDraw	0	-1	src/shell/ctrl_menu.c:247
+CtrlMenu_OnEnter	0	-1	src/shell/ctrl_menu.c:55
+CtrlMenu_OnInput	0	-1	src/shell/ctrl_menu.c:252
+CtrlMenu_OnLeave	0	-1	src/shell/ctrl_menu.c:66
+Ctrl_BindItems	1	0	src/shell/ctrl_menu.c:138
+Ctrl_EnableItems	0	-1	src/shell/ctrl_menu.c:181
+DecDCTvlcSize	0	-1	SDK 0x80078378
+DevMenu_Create	1	0	src/shell/dev_menu.c:24
+DevMenu_OnCommand	0	-1	src/shell/dev_menu.c:85
+DevMenu_OnDestroy	0	-1	src/shell/dev_menu.c:74
+DevMenu_OnDraw	0	-1	src/shell/dev_menu.c:207
+DevMenu_OnEnter	0	-1	src/shell/dev_menu.c:55
+DevMenu_OnInput	0	-1	src/shell/dev_menu.c:212
+DevMenu_OnLeave	0	-1	src/shell/dev_menu.c:69
+Dev_HideList	0	-1	src/shell/dev_menu.c:120
+Dev_SetPage	0	-1	src/shell/dev_menu.c:169
+Dev_ShowLevels	0	-1	src/shell/dev_menu.c:142
+Dev_ShowMissions	0	-1	src/shell/dev_menu.c:131
+DirCacheAdd	12	0	src/main/main_text2.c:992
+DrawOTag	0	-1	SDK 0x800172D8
+DrawSyncCallback	0	-1	SDK 0x80016D40
+DsDataCallback	0	-1	SDK 0x8001D0F0
+DsInit	0	-1	SDK 0x80019E20
+DsIntToPos	0	-1	SDK 0x8001ADD8
+DsMix	0	-1	SDK 0x8001F6EC
+DsRead	0	-1	SDK 0x80019220
+DsReadCallback	0	-1	SDK 0x80019640
+DsReadSync	0	-1	SDK 0x800195D0
+DsReadyCallback	0	-1	SDK 0x8001D1B0
+DsSyncCallback	0	-1	SDK 0x8001D140
+DwiEmpMenu_Create	1	0	src/shell/dwi_emp_menu.c:21
+DwiEmpMenu_OnCommand	0	-1	src/shell/dwi_emp_menu.c:129
+DwiEmpMenu_OnDestroy	0	-1	src/shell/dwi_emp_menu.c:117
+DwiEmpMenu_OnDraw	0	-1	src/shell/dwi_emp_menu.c:155
+DwiEmpMenu_OnEnter	0	-1	src/shell/dwi_emp_menu.c:61
+DwiEmpMenu_OnInput	0	-1	src/shell/dwi_emp_menu.c:160
+DwiEmpMenu_OnLeave	0	-1	src/shell/dwi_emp_menu.c:112
+EnigmaMenu_Create	1	0	src/shell/enigma_menu.c:39
+EnigmaMenu_OnCommand	0	-1	src/shell/enigma_menu.c:120
+EnigmaMenu_OnDestroy	0	-1	src/shell/enigma_menu.c:108
+EnigmaMenu_OnDraw	0	-1	src/shell/enigma_menu.c:428
+EnigmaMenu_OnEnter	0	-1	src/shell/enigma_menu.c:71
+EnigmaMenu_OnInput	0	-1	src/shell/enigma_menu.c:433
+EnigmaMenu_OnLeave	0	-1	src/shell/enigma_menu.c:98
+Enigma_FindCode	0	-1	src/shell/enigma_menu.c:305
+Enigma_PressKey	0	-1	src/shell/enigma_menu.c:227
+Enigma_Submit	0	-1	src/shell/enigma_menu.c:297
+EvalMenu_Create	1	0	src/shell/eval_menu.c:25
+EvalMenu_OnCommand	0	-1	src/shell/eval_menu.c:318
+EvalMenu_OnDestroy	0	-1	src/shell/eval_menu.c:83
+EvalMenu_OnDraw	0	-1	src/shell/eval_menu.c:354
+EvalMenu_OnEnter	0	-1	src/shell/eval_menu.c:56
+EvalMenu_OnInput	0	-1	src/shell/eval_menu.c:378
+EvalMenu_OnLeave	0	-1	src/shell/eval_menu.c:71
+Eval_BuildBuffer	0	-1	src/shell/eval_menu.c:271
+Eval_BuildNumber	0	-1	src/shell/eval_menu.c:288
+Eval_BuildText	0	-1	src/shell/eval_menu.c:247
+Eval_DrawText	0	-1	src/shell/eval_menu.c:362
+Eval_FormatNumber	0	-1	src/shell/eval_menu.c:194
+Eval_FormatStats	0	-1	src/shell/eval_menu.c:205
+Eval_ShowFavWeapon	0	-1	src/shell/eval_menu.c:168
+Eval_ShowGunEval	0	-1	src/shell/eval_menu.c:95
+Fade_Draw	63	1	src/shell/screen.c:84
+Fade_StartIn	5	1	src/shell/screen.c:55
+Fade_StartOut	4	189	src/shell/screen.c:70
+File_AllocBuffer	2	0	src/shell/file.c:12
+File_FreeBuffer	1	0	src/shell/file.c:29
+File_Load	7	0	src/shell/file.c:38
+File_MakePath	7	0	src/shell/file.c:151
+File_Read	7	0	src/shell/file.c:61
+FindAnim	0	-1	src/shell/actor_track.c:201 static
+FindItemById	10	0	src/shell/inlines.h:143 static
+FindItemByName	55	0	src/shell/inlines.h:126 static
+FindMenuByName	30	0	src/shell/inlines.h:101 static
+FindOption	565	0	src/shell/inlines.h:161 static
+FindOptionByTag	1950	340	src/shell/inlines.h:179 static
+FindOptionU	0	-1	src/shell/mission_menu.c:21 static
+GalleryMenu_Create	1	0	src/shell/gallery_menu.c:19
+GalleryMenu_OnCommand	0	-1	src/shell/gallery_menu.c:154
+GalleryMenu_OnDestroy	0	-1	src/shell/gallery_menu.c:112
+GalleryMenu_OnDraw	0	-1	src/shell/gallery_menu.c:260
+GalleryMenu_OnEnter	0	-1	src/shell/gallery_menu.c:73
+GalleryMenu_OnInput	0	-1	src/shell/gallery_menu.c:287
+GalleryMenu_OnLeave	0	-1	src/shell/gallery_menu.c:107
+Gallery_IsOpen	0	-1	src/shell/gallery_menu.c:127 static
+Gallery_IsSetLocked	0	-1	src/shell/gallery_menu.c:49 static
+GameOpts_HasCheat	0	-1	src/shell/progress.c:227 static
+Game_SetLaunch	1	1113	src/shell/shell_main.c:882
+GetTPage	303	0	SDK 0x8001B968
+Gfx_BeginFrame	1507	0	src/shell/shell_main.c:40 static
+Gfx_EndFrame	1507	0	src/shell/shell_main.c:54 static
+Gfx_Init	1	0	src/shell/gfx.c:12
+Gfx_SetMode	1	0	src/shell/gfx.c:51
+Gfx_Shutdown	0	-1	src/shell/gfx.c:138
+GsGetTimInfo	239	1	SDK 0x800767E0
+HeapAlloc	488	0	src/main/main_text2.c:424
+HeapCalloc	0	-1	src/main/main_text2.c:499
+InitGeom	0	-1	SDK 0x8001BAA0
+InitHeap	2	0	src/main/main_text2.c:380
+Int_StepDelta	0	-1	src/shell/actor_track.c:192
+Left	0	-1	src/shell/inlines.h:285 static
+LightBlend_Setup	0	-1	src/shell/model.c:675
+Lights_FromFixed	0	-1	src/shell/model.c:647
+Lights_ToFixed	0	-1	src/shell/model.c:625
+LoadClut	233	1	SDK 0x8001E1CC
+LoadClut2	4	340	SDK 0x8001E23C
+LoadImage	0	-1	SDK 0x8001704C
+LoadMenu_Create	1	0	src/shell/load_menu.c:32
+LoadMenu_OnCommand	0	-1	src/shell/load_menu.c:137
+LoadMenu_OnDestroy	0	-1	src/shell/load_menu.c:126
+LoadMenu_OnDraw	0	-1	src/shell/load_menu.c:489
+LoadMenu_OnEnter	0	-1	src/shell/load_menu.c:58
+LoadMenu_OnInput	0	-1	src/shell/load_menu.c:603
+LoadMenu_OnLeave	0	-1	src/shell/load_menu.c:111
+LoadOverlayFile	1	0	src/main/main_text2.c:688
+Load_ApplyGame	0	-1	src/shell/load_menu.c:375
+Load_BuildList	0	-1	src/shell/load_menu.c:393
+Load_DrawList	0	-1	src/shell/load_menu.c:558
+Load_OnCardDone	0	-1	src/shell/load_menu.c:639
+Load_ShowPrompt	0	-1	src/shell/load_menu.c:431
+Load_Step	0	-1	src/shell/load_menu.c:230
+MedalsMenu_Create	1	0	src/shell/medals_menu.c:18
+MedalsMenu_OnCommand	0	-1	src/shell/medals_menu.c:121
+MedalsMenu_OnDestroy	0	-1	src/shell/medals_menu.c:111
+MedalsMenu_OnDraw	0	-1	src/shell/medals_menu.c:155
+MedalsMenu_OnEnter	0	-1	src/shell/medals_menu.c:51
+MedalsMenu_OnInput	0	-1	src/shell/medals_menu.c:160
+MedalsMenu_OnLeave	0	-1	src/shell/medals_menu.c:106
+MemCardAccept	0	-1	SDK 0x80076D60
+MemCardGetDirentry	0	-1	SDK 0x800779C0
+MemCardReadFile	0	-1	SDK 0x80077580
+MemCardSync	0	-1	SDK 0x80077C30
+MemCardWriteFile	0	-1	SDK 0x800777A0
+Mem_Alloc	0	-1	src/shell/card.c:173 static
+Mem_AllocZero	2053	0	src/shell/memory.c:35
+Mem_Free	939	0	src/shell/memory.c:65
+Mem_FreePool	0	-1	src/shell/memory.c:28
+Mem_InitPool	1	0	src/shell/memory.c:11
+MenuActor_Free	0	-1	src/shell/menu.c:313
+MenuActor_New	2	0	src/shell/menu.c:58
+MenuBox_Free	0	-1	src/shell/menu.c:351
+MenuBox_New	0	-1	src/shell/menu.c:80
+MenuImage_Draw	64639	1	src/shell/menu_draw.c:328
+MenuImage_Free	0	-1	src/shell/menu.c:365
+MenuImage_Load	249	1	src/shell/menu.c:859
+MenuImage_New	1023	0	src/shell/menu.c:100
+MenuItem_DrawStyle1	0	-1	src/shell/menu_draw.c:7
+MenuItem_DrawStyle10	0	-1	src/shell/menu_draw.c:202
+MenuItem_DrawStyle11	0	-1	src/shell/menu_draw.c:229
+MenuItem_DrawStyle12	1648	340	src/shell/menu_draw.c:249
+MenuItem_DrawStyle13	7893	1	src/shell/menu_draw.c:267
+MenuItem_DrawStyle14	0	-1	src/shell/menu_draw.c:281
+MenuItem_DrawStyle15	0	-1	src/shell/menu_draw.c:301
+MenuItem_DrawStyle2	0	-1	src/shell/menu_draw.c:33
+MenuItem_DrawStyle3	0	-1	src/shell/menu_draw.c:57
+MenuItem_DrawStyle5	0	-1	src/shell/menu_draw.c:82
+MenuItem_DrawStyle6	196	1	src/shell/menu_draw.c:112
+MenuItem_DrawStyle8	2403	1	src/shell/menu_draw.c:148
+MenuItem_DrawStyle9	0	-1	src/shell/menu_draw.c:171
+MenuItem_Free	0	-1	src/shell/menu.c:241
+MenuItem_New	175	0	src/shell/menu.c:36
+MenuModel_Draw	0	-1	src/shell/menu_draw.c:383
+MenuModel_Free	0	-1	src/shell/menu.c:382
+MenuModel_GetPose	0	-1	src/shell/menu.c:753
+MenuModel_Load	0	-1	src/shell/menu.c:789
+MenuModel_New	1	0	src/shell/menu.c:122
+MenuMovie_Free	0	-1	src/shell/menu.c:408
+MenuMovie_New	24	0	src/shell/menu.c:144
+Menu_DrawActors	1500	1	src/shell/menu.c:1267
+Menu_DrawBackdrop	1500	1	src/shell/menu.c:1200
+Menu_DrawItems	1500	1	src/shell/menu.c:1451
+Menu_DrawOverlay	0	-1	src/shell/menu.c:1245
+Menu_EnableHandlers	51	0	src/shell/inlines.h:215 static
+Menu_Free	0	-1	src/shell/menu.c:203
+Menu_FreeAll	0	-1	src/shell/menu.c:166
+Menu_LoadActors	5	1	src/shell/menu.c:888
+Menu_LoadBackdrop	5	1	src/shell/menu.c:1044
+Menu_LoadItems	5	1	src/shell/menu.c:1336
+Menu_New	51	0	src/shell/menu.c:16
+Menu_Parse	28	0	src/shell/menu.c:424
+Menu_ParseRsc	27	0	src/shell/inlines.h:195 static
+Menu_ResolveLinks	1	0	src/shell/menu.c:726
+Menu_RunFrame	1500	1	src/shell/menu_draw.c:531
+Menu_SetMovieParams	0	-1	src/shell/menu.c:1165
+Menu_SetSoundFn	24	0	src/shell/inlines.h:204 static
+Menu_SyncSelection	6	0	src/shell/menu_draw.c:463
+Menu_UnloadActors	4	196	src/shell/menu.c:986
+Menu_UnloadBackdrop	4	196	src/shell/menu.c:1095
+Menu_UnloadItems	4	196	src/shell/menu.c:1371
+MisTbl_Init	1	0	src/shell/shell_main.c:383
+MissionMenu_Create	1	0	src/shell/mission_menu.c:48
+MissionMenu_OnCommand	0	-1	src/shell/mission_menu.c:117
+MissionMenu_OnDestroy	0	-1	src/shell/mission_menu.c:102
+MissionMenu_OnDraw	0	-1	src/shell/mission_menu.c:422
+MissionMenu_OnEnter	0	-1	src/shell/mission_menu.c:80
+MissionMenu_OnInput	0	-1	src/shell/mission_menu.c:427
+MissionMenu_OnLeave	0	-1	src/shell/mission_menu.c:97
+Mission_HideAll	0	-1	src/shell/mission_menu.c:186
+Mission_LevelStars	0	-1	src/shell/mission_menu.c:228
+Mission_LevelState	0	-1	src/shell/mission_menu.c:217
+Mission_Refresh	0	-1	src/shell/mission_menu.c:412
+Mission_ShowLevels	0	-1	src/shell/mission_menu.c:248
+Mission_ShowMissions	0	-1	src/shell/mission_menu.c:346
+ModelAnim_AddFrame	0	-1	src/shell/model.c:427
+ModelAnim_Free	0	-1	src/shell/model.c:467
+ModelAnim_FreeFrames	0	-1	src/shell/model.c:478
+ModelFrame_Free	0	-1	src/shell/model.c:441
+Model_AddAnim	0	-1	src/shell/model.c:451
+Model_ApplyPose	0	-1	src/shell/actor_track.c:388
+Model_Create	0	-1	src/shell/model.c:22
+Model_Draw	0	-1	src/shell/model.c:767
+Model_DrawBounds	0	-1	src/shell/model.c:1137
+Model_Free	0	-1	src/shell/model.c:500
+Model_FreeAnims	0	-1	src/shell/model.c:488
+Model_InitEnvMap	0	-1	src/shell/model.c:1176
+Model_Load	0	-1	src/shell/model.c:29
+Model_Nop	0	-1	src/shell/model.c:1129
+Model_StepLightBlend	0	-1	src/shell/model.c:528
+Model_UpdateEnvMap	0	-1	src/shell/model.c:1227
+MoveImage	0	-1	SDK 0x800170AC
+MovieMenu_Create	1	0	src/shell/movie_menu.c:24
+MovieMenu_OnCommand	0	-1	src/shell/movie_menu.c:194
+MovieMenu_OnDestroy	0	-1	src/shell/movie_menu.c:169
+MovieMenu_OnDraw	0	-1	src/shell/movie_menu.c:284
+MovieMenu_OnEnter	0	-1	src/shell/movie_menu.c:107
+MovieMenu_OnLeave	0	-1	src/shell/movie_menu.c:161
+Movie_ClearScreen	0	-1	src/shell/movie.c:304
+Movie_DctMode	0	-1	src/shell/movie.c:443
+Movie_DecodeFrame	0	-1	src/shell/movie.c:389
+Movie_DrawBorder	0	-1	src/shell/movie_menu.c:318
+Movie_FadeVolume	0	-1	src/shell/movie.c:414
+Movie_HasBriefItem	0	-1	src/shell/movie_menu.c:250
+Movie_HasGalleryItem	0	-1	src/shell/movie_menu.c:269
+Movie_Init	0	-1	src/shell/movie.c:209
+Movie_NextFrame	0	-1	src/shell/movie.c:357
+Movie_OnDecoded	0	-1	src/shell/movie.c:189
+Movie_Play	0	-1	src/shell/movie.c:113
+Movie_PlayFile	0	-1	src/shell/movie.c:65
+Movie_PollSkip	0	-1	src/shell/movie_menu.c:338
+Movie_ResetAudio	1	0	src/shell/movie.c:39
+Movie_SetBuffers	0	-1	src/shell/movie.c:55
+Movie_Shutdown	0	-1	src/shell/movie.c:293
+Movie_SliceSize	0	-1	src/shell/movie.c:424
+Movie_StartStream	0	-1	src/shell/movie.c:314
+Movie_WaitFrame	0	-1	src/shell/movie.c:398
+Movie_Width	0	-1	src/shell/movie.c:434
+MulMatrix	0	-1	SDK 0x80020AA8
+MulMatrix0	0	-1	SDK 0x80020BD8
+MultOptMenu_Create	1	0	src/shell/mult_opt_menu.c:37
+MultOptMenu_OnCommand	0	-1	src/shell/mult_opt_menu.c:134
+MultOptMenu_OnDestroy	0	-1	src/shell/mult_opt_menu.c:121
+MultOptMenu_OnDraw	0	-1	src/shell/mult_opt_menu.c:189
+MultOptMenu_OnEnter	0	-1	src/shell/mult_opt_menu.c:74
+MultOptMenu_OnInput	0	-1	src/shell/mult_opt_menu.c:194
+MultOptMenu_OnLeave	0	-1	src/shell/mult_opt_menu.c:116
+MultOpt_EnableStages	0	-1	src/shell/mult_opt_menu.c:90
+Next	1	1062	src/shell/inlines.h:237 static
+OptionMenu_Create	1	0	src/shell/option_menu.c:18
+OptionMenu_OnCommand	0	-1	src/shell/option_menu.c:79
+OptionMenu_OnDestroy	0	-1	src/shell/option_menu.c:67
+OptionMenu_OnDraw	0	-1	src/shell/option_menu.c:119
+OptionMenu_OnEnter	0	-1	src/shell/option_menu.c:49
+OptionMenu_OnInput	0	-1	src/shell/option_menu.c:124
+OptionMenu_OnLeave	0	-1	src/shell/option_menu.c:62
+Opts_NewGame	1	0	src/shell/shell_main.c:810
+Opts_SetDefaults	1	0	src/shell/shell_main.c:327
+Ot_CheckLoop	0	-1	src/main/game_80010000.c:0
+Ot_CheckLoop2P	0	-1	src/main/game_80010000.c:0
+Ot_Splice	0	-1	src/main/game_80010000.c:0
+Ot_Splice2P	0	-1	src/main/game_80010000.c:0
+PNameMenu_Create	1	0	src/shell/pname_menu.c:22
+PNameMenu_OnCommand	0	-1	src/shell/pname_menu.c:98
+PNameMenu_OnDestroy	0	-1	src/shell/pname_menu.c:83
+PNameMenu_OnDraw	0	-1	src/shell/pname_menu.c:232
+PNameMenu_OnEnter	0	-1	src/shell/pname_menu.c:52
+PNameMenu_OnInput	0	-1	src/shell/pname_menu.c:237
+PNameMenu_OnLeave	0	-1	src/shell/pname_menu.c:71
+PName_PressKey	0	-1	src/shell/pname_menu.c:179
+PadGetState	0	-1	SDK 0x8001B3D8
+PadInitDirect	0	-1	SDK 0x8001B228
+PadStartCom	0	-1	SDK 0x8001B4A8
+PadStopCom	0	-1	SDK 0x8001B574
+Pad_CheckMode	1500	0	src/shell/pad.c:193
+Pad_Pressed	7817	16	src/shell/pad.c:158
+Pad_Update	1500	0	src/shell/pad.c:80
+PlayMenu_Create	1	0	src/shell/play_menu.c:18
+PlayMenu_OnCommand	0	-1	src/shell/play_menu.c:82
+PlayMenu_OnDestroy	0	-1	src/shell/play_menu.c:75
+PlayMenu_OnDraw	0	-1	src/shell/play_menu.c:159
+PlayMenu_OnEnter	0	-1	src/shell/play_menu.c:48
+PlayMenu_OnInput	0	-1	src/shell/play_menu.c:177
+PlayMenu_OnLeave	0	-1	src/shell/play_menu.c:70
+PlaySfx	6	0	src/shell/inlines.h:380 static
+PlaySfxP_A430	0	-1	src/shell/title_menu.c:377 static
+PlaySfxV	0	-1	src/shell/screen.c:178 static
+PlaySfx_AllocVoice	0	-1	src/shell/screen.c:172 static
+PmEvalMenu_Create	1	0	src/shell/pm_eval_menu.c:32
+PmEvalMenu_OnCommand	196	1	src/shell/pm_eval_menu.c:431
+PmEvalMenu_OnDestroy	0	-1	src/shell/pm_eval_menu.c:106
+PmEvalMenu_OnDraw	196	1	src/shell/pm_eval_menu.c:479
+PmEvalMenu_OnEnter	1	1	src/shell/pm_eval_menu.c:68
+PmEvalMenu_OnInput	196	1	src/shell/pm_eval_menu.c:502
+PmEvalMenu_OnLeave	1	196	src/shell/pm_eval_menu.c:94
+PmEval_BuildBuffer	2	1	src/shell/pm_eval_menu.c:380
+PmEval_BuildNumber	30	1	src/shell/pm_eval_menu.c:397
+PmEval_BuildText	1	1	src/shell/pm_eval_menu.c:356
+PmEval_DrawText	196	1	src/shell/pm_eval_menu.c:487
+PmEval_FormatNumber	15	1	src/shell/pm_eval_menu.c:309
+PmEval_FormatStats	1	1	src/shell/pm_eval_menu.c:322
+PmEval_PickMedal	1	1	src/shell/pm_eval_menu.c:113
+PmEval_ShowComplete	1	1	src/shell/pm_eval_menu.c:153
+PmEval_ShowFavWeapon	1	1	src/shell/pm_eval_menu.c:282
+PmEval_ShowGunEval	1	1	src/shell/pm_eval_menu.c:204
+PmEval_ShowMission	1	1	src/shell/pm_eval_menu.c:263
+PmEval_ShowOverall	1	1	src/shell/pm_eval_menu.c:175
+PmEval_ShowResult	1	1	src/shell/pm_eval_menu.c:137
+PoseFx_AddView	0	-1	src/shell/actor_track.c:225 static
+Pose_SetLight	0	-1	src/shell/view.c:34
+Pose_SetMatrix	0	-1	src/shell/view.c:46
+PostMisMenu_Create	1	0	src/shell/post_mis_menu.c:21
+PostMisMenu_OnCommand	430	197	src/shell/post_mis_menu.c:198
+PostMisMenu_OnDestroy	0	-1	src/shell/post_mis_menu.c:70
+PostMisMenu_OnDraw	430	197	src/shell/post_mis_menu.c:289
+PostMisMenu_OnEnter	2	197	src/shell/post_mis_menu.c:53
+PostMisMenu_OnInput	430	197	src/shell/post_mis_menu.c:294
+PostMisMenu_OnLeave	2	339	src/shell/post_mis_menu.c:65
+PostMis_EnableItem	12	197	src/shell/post_mis_menu.c:76
+PostMis_Setup	2	197	src/shell/post_mis_menu.c:98
+Prev	0	-1	src/shell/inlines.h:261 static
+Progress_AddStats	1	1113	src/shell/progress.c:110
+Progress_AwardMedals	1	1113	src/shell/progress.c:137
+Progress_CompleteMission	1	1113	src/shell/progress.c:160
+Progress_MedalMask	3	1	src/shell/progress.c:262
+Progress_MissionCheatEarned	2	1	src/shell/progress.c:233
+Progress_NextLevel	1	1113	src/shell/progress.c:64
+Progress_SaveWeapons	1	1113	src/shell/progress.c:92
+Progress_Update	1	1113	src/shell/progress.c:11
+PutDispEnv	0	-1	SDK 0x80017408
+PutDrawEnv	0	-1	SDK 0x80017348
+Quat_ToMatrix	0	-1	src/main/game_80010000.c:0
+Quat_ToMatrix2P	0	-1	src/main/game_80010000.c:0
+ResetGraph	0	-1	SDK 0x80016B60
+ResetHeap	1	0	src/main/main_text2.c:374
+Right	0	-1	src/shell/inlines.h:331 static
+RotMatrix	0	-1	SDK 0x8001676C
+RotTransPers	0	-1	SDK 0x8001E61C
+Rsc_Find	268	0	src/shell/resource.c:35
+Rsc_Free	0	-1	src/shell/resource.c:25
+Rsc_Load	7	0	src/shell/resource.c:7
+SaveMenu_Create	1	0	src/shell/save_menu.c:30
+SaveMenu_OnCommand	487	340	src/shell/save_menu.c:142
+SaveMenu_OnDestroy	0	-1	src/shell/save_menu.c:131
+SaveMenu_OnDraw	487	340	src/shell/save_menu.c:635
+SaveMenu_OnEnter	1	340	src/shell/save_menu.c:56
+SaveMenu_OnInput	487	340	src/shell/save_menu.c:749
+SaveMenu_OnLeave	1	826	src/shell/save_menu.c:116
+Save_BuildList	0	-1	src/shell/save_menu.c:437
+Save_DrawList	0	-1	src/shell/save_menu.c:704
+Save_MakeTitle	0	-1	src/shell/save_menu.c:547
+Save_OnCardDone	0	-1	src/shell/save_menu.c:798
+Save_ShowPrompt	475	340	src/shell/save_menu.c:472
+Save_Step	474	346	src/shell/save_menu.c:267
+ScaleMatrix	0	-1	SDK 0x800165D8
+Screen_Draw	1500	1	src/shell/screen.c:151
+Screen_Enter	5	1	src/shell/screen.c:117
+Screen_Leave	4	196	src/shell/screen.c:138
+Screen_PlaySfx	0	-1	src/shell/screen.c:191
+SecretMenu_Create	1	0	src/shell/secret_menu.c:19
+SecretMenu_OnCommand	0	-1	src/shell/secret_menu.c:140
+SecretMenu_OnDestroy	0	-1	src/shell/secret_menu.c:61
+SecretMenu_OnDraw	0	-1	src/shell/secret_menu.c:182
+SecretMenu_OnEnter	0	-1	src/shell/secret_menu.c:46
+SecretMenu_OnInput	0	-1	src/shell/secret_menu.c:187
+SecretMenu_OnLeave	0	-1	src/shell/secret_menu.c:56
+Secret_ShowUnlocked	0	-1	src/shell/secret_menu.c:68
+SetAnim	0	-1	src/shell/actor_track.c:93 static
+SetBackColor	0	-1	SDK 0x80020A58
+SetColorMatrix	0	-1	SDK 0x80020A78
+SetCurMenu	3	0	src/shell/inlines.h:121 static
+SetDefDispEnv	2	0	SDK 0x8001BBE8
+SetDefDrawEnv	2	0	SDK 0x8001BB28
+SetGeomOffset	1	0	SDK 0x8001BA78
+SetGeomScreen	1	0	SDK 0x8001BA68
+SetLightMatrix	0	-1	SDK 0x80020A28
+SetRotMatrix	0	-1	SDK 0x8001E5EC
+SetTexWindow	0	-1	SDK 0x8001E57C
+SetTransMatrix	0	-1	SDK 0x80020BB8
+Sfx_AllocVoice	6	0	src/shell/sound.c:207
+Sfx_CloseBank	0	-1	src/shell/sound.c:80
+Sfx_KeyOn	6	0	src/shell/sound.c:222
+Sfx_LoadBank	1	0	src/shell/sound.c:36
+Sfx_MuteVoice	0	-1	src/shell/screen.c:213
+Sfx_OpenBank	1	0	src/shell/sound.c:43
+Shell_Exit	0	-1	src/shell/shell_main.c:500
+Shell_Init	1	0	src/shell/shell_main.c:140
+Shell_ShowStill	10	0	src/shell/shell_main.c:633
+Shell_StepBar	9	0	src/shell/shell_main.c:132 static
+Sjis_ToAscii	0	-1	src/shell/card.c:637
+Skin_TransformBones	0	-1	src/main/game_80010000.c:0
+Skin_TransformBones2P	0	-1	src/main/game_80010000.c:0
+SlideMenu_Create	1	0	src/shell/slide_menu.c:20
+SlideMenu_OnCommand	0	-1	src/shell/slide_menu.c:93
+SlideMenu_OnDestroy	0	-1	src/shell/slide_menu.c:83
+SlideMenu_OnDraw	0	-1	src/shell/slide_menu.c:122
+SlideMenu_OnEnter	0	-1	src/shell/slide_menu.c:57
+SlideMenu_OnInput	0	-1	src/shell/slide_menu.c:127
+SlideMenu_OnLeave	0	-1	src/shell/slide_menu.c:78
+Snd_ApplyOptions	2	0	src/shell/screen.c:11
+Snd_ClearSlots	1	0	src/shell/sound.c:301
+Snd_FreeBuffers	0	-1	src/shell/sound.c:92
+Snd_Init	1	0	src/shell/sound.c:135
+Snd_SetCdMix	0	-1	src/shell/sound.c:117
+Snd_SetCdVolume	1	0	src/shell/sound.c:313
+Snd_Shutdown	0	-1	src/shell/sound.c:105
+SpuGetAllKeysStatus	0	-1	SDK 0x80015A9C
+SpuGetVoiceAttr	0	-1	SDK 0x80020578
+SpuInit	0	-1	SDK 0x800203F8
+SpuSetKey	0	-1	SDK 0x800158DC
+SpuSetKeyOnWithAttr	0	-1	SDK 0x800203C8
+SpuSetTransferStartAddr	0	-1	SDK 0x800156DC
+SpuWrite0	0	-1	SDK 0x80020268
+SsGetSerialVol	0	-1	SDK 0x8001F38C
+SsInit	0	-1	SDK 0x8001582C
+SsSetMVol	0	-1	SDK 0x8001E4DC
+SsSetMono	0	-1	SDK 0x8001E4BC
+SsSetMute	0	-1	SDK 0x8001E52C
+SsSetSerialAttr	0	-1	SDK 0x80020968
+SsSetSerialVol	0	-1	SDK 0x8001E2EC
+SsSetStereo	0	-1	SDK 0x8001E4CC
+SsUtGetVBaddrInSB	0	-1	SDK 0x80020218
+SsUtReverbOff	0	-1	SDK 0x800201F8
+SsUtReverbOn	0	-1	SDK 0x8001FC58
+SsUtSetReverbDepth	0	-1	SDK 0x8001F70C
+SsUtSetReverbType	0	-1	SDK 0x8001FC78
+SsUtSetVVol	0	-1	SDK 0x8001E42C
+SsVabClose	0	-1	SDK 0x80020418
+SsVabOpenHead	0	-1	SDK 0x8001FD18
+SsVabTransBody	0	-1	SDK 0x8001FB68
+StGetNext	0	-1	SDK 0x8001F49C
+Still_DrawFrame	7	0	src/shell/shell_main.c:793
+StrCmpNoCase	17793	0	src/shell/inlines.h:64 static
+StrEqual	33	0	src/main/main_text2.c:965
+Str_IsAscii	0	-1	src/shell/card.c:716
+TexList_Add	239	1	src/shell/texture.c:71
+TexList_Create	239	1	src/shell/texture.c:24
+TexList_Free	232	0	src/shell/texture.c:207
+TexList_Load	239	1	src/shell/texture.c:15
+Tex_Free	230	196	src/shell/texture.c:221
+Tex_SetStp	0	-1	src/shell/texture.c:90 static
+Tex_Upload	239	1	src/shell/texture.c:105
+TitleMenu_Create	1	0	src/shell/title_menu.c:37
+TitleMenu_OnCommand	0	-1	src/shell/title_menu.c:190
+TitleMenu_OnDestroy	0	-1	src/shell/title_menu.c:154
+TitleMenu_OnDraw	0	-1	src/shell/title_menu.c:333
+TitleMenu_OnEnter	0	-1	src/shell/title_menu.c:104
+TitleMenu_OnInput	0	-1	src/shell/title_menu.c:391
+TitleMenu_OnLeave	0	-1	src/shell/title_menu.c:149
+Title_EnableItems	0	-1	src/shell/title_menu.c:160
+TransMatrix	0	-1	SDK 0x80016218
+Tri_Emit	0	-1	src/main/game_80010000.c:0
+Tri_Emit2P	0	-1	src/main/game_80010000.c:0
+Tri_Subdivide	0	-1	src/main/game_80010000.c:0
+Tri_Subdivide2P	0	-1	src/main/game_80010000.c:0
+Tri_SubdivideMulti	0	-1	src/main/game_80010000.c:0
+Tri_SubdivideMulti2P	0	-1	src/main/game_80010000.c:0
+UniformMenu_Create	1	0	src/shell/uniform_menu.c:23
+UniformMenu_OnCommand	0	-1	src/shell/uniform_menu.c:122
+UniformMenu_OnDestroy	0	-1	src/shell/uniform_menu.c:114
+UniformMenu_OnDraw	0	-1	src/shell/uniform_menu.c:210
+UniformMenu_OnEnter	0	-1	src/shell/uniform_menu.c:58
+UniformMenu_OnInput	0	-1	src/shell/uniform_menu.c:215
+UniformMenu_OnLeave	0	-1	src/shell/uniform_menu.c:109
+Uniform_ShowUnlocked	0	-1	src/shell/uniform_menu.c:79
+VSync	0	-1	SDK 0x80015DB8
+VSyncCallback	0	-1	SDK 0x8001CB08
+Vab_Load	1	0	src/shell/sound.c:338
+Vab_Open	1	0	src/shell/sound.c:170
+Vab_TonePitch	256	0	src/shell/sound.c:282
+Vec3_Delta	18	1	src/shell/view.c:88
+Vec3_StepDelta	0	-1	src/shell/actor_track.c:176
+VectorNormal	0	-1	src/main/game_800169FC.c:0
+VectorNormalS	0	-1	src/main/game_800169FC.c:0
+VectorNormalSS	0	-1	src/main/game_800169FC.c:0
+VectorNormal_Core	0	-1	src/main/game_800169FC.c:0
+VertsDelta	0	-1	src/shell/actor_track.c:213 static
+VideoMenu_Create	1	0	src/shell/video_menu.c:34
+VideoMenu_OnCommand	0	-1	src/shell/video_menu.c:135
+VideoMenu_OnDestroy	0	-1	src/shell/video_menu.c:122
+VideoMenu_OnDraw	0	-1	src/shell/video_menu.c:183
+VideoMenu_OnEnter	0	-1	src/shell/video_menu.c:100
+VideoMenu_OnInput	0	-1	src/shell/video_menu.c:215
+VideoMenu_OnLeave	0	-1	src/shell/video_menu.c:117
+View_Set	1	0	src/shell/view.c:16
+WarMenu_Create	1	0	src/shell/war_menu.c:21
+WarMenu_OnCommand	0	-1	src/shell/war_menu.c:108
+WarMenu_OnDestroy	0	-1	src/shell/war_menu.c:66
+WarMenu_OnDraw	0	-1	src/shell/war_menu.c:190
+WarMenu_OnEnter	0	-1	src/shell/war_menu.c:49
+WarMenu_OnInput	0	-1	src/shell/war_menu.c:195
+WarMenu_OnLeave	0	-1	src/shell/war_menu.c:61
+War_ShowPrompt	0	-1	src/shell/war_menu.c:73
+asm_CompTri_Project	0	-1	src/main/game_80010000.c:0
+asm_CompTri_Project2P	0	-1	src/main/game_80010000.c:0
+asm_CompTri_Shade	0	-1	src/main/game_80010000.c:0
+asm_CompTri_Shade2P	0	-1	src/main/game_80010000.c:0
+asm_Comp_BoxOverlap	0	-1	src/main/game_80010000.c:0
+asm_Comp_BoxOverlap2P	0	-1	src/main/game_80010000.c:0
+asm_Compartment_CullTreeAsm	0	-1	src/main/game_80010000.c:0
+asm_Compartment_DrawPolys	0	-1	src/main/game_80010000.c:0
+asm_Compartment_DrawPolys2P	0	-1	src/main/game_80010000.c:0
+asm_Ot_CheckLoop	0	-1	src/main/game_80010000.c:0
+asm_Ot_CheckLoop2P	0	-1	src/main/game_80010000.c:0
+asm_Ot_Splice	0	-1	src/main/game_80010000.c:0
+asm_Ot_Splice2P	0	-1	src/main/game_80010000.c:0
+asm_Quat_ToMatrix	0	-1	src/main/game_80010000.c:0
+asm_Quat_ToMatrix2P	0	-1	src/main/game_80010000.c:0
+asm_Skin_TransformBones	0	-1	src/main/game_80010000.c:0
+asm_Skin_TransformBones2P	0	-1	src/main/game_80010000.c:0
+asm_Tri_Emit	0	-1	src/main/game_80010000.c:0
+asm_Tri_Emit2P	0	-1	src/main/game_80010000.c:0
+asm_Tri_Subdivide	0	-1	src/main/game_80010000.c:0
+asm_Tri_Subdivide2P	0	-1	src/main/game_80010000.c:0
+asm_Tri_SubdivideMulti2P_caso	0	-1	src/main/game_80010000.c:0
+asm_Tri_SubdivideMulti_caso	0	-1	src/main/game_80010000.c:0
+asm_VectorNormal	0	-1	src/main/game_800169FC.c:0
+asm_VectorNormalS	0	-1	src/main/game_800169FC.c:0
+asm_VectorNormalSS	0	-1	src/main/game_800169FC.c:0
+asm_VectorNormal_Core	0	-1	src/main/game_800169FC.c:0
+memcpy	0	-1	SDK 0x800154EC
+memmove	0	-1	SDK 0x800265FC
+memset	0	-1	SDK 0x800158AC
+nat_carga_tex	0	-1	src/shell/shell_main.c:620 static
+nat_div	0	-1	src/main/game_80010000.c:0 static
+nat_divu	0	-1	src/main/game_80010000.c:0 static
+nat_mult	0	-1	src/main/game_80010000.c:0 static
+nat_multu	0	-1	src/main/game_80010000.c:0 static
+psx_atol	0	-1	SDK 0x80020CE8
+psx_bzero	0	-1	SDK 0x8001E3FC
+psx_calloc	0	-1	src/main/main_text2.c:494
+psx_free	463	0	src/main/main_text2.c:526
+psx_main	0	-1	src/main/main_text2.c:603
+psx_malloc	488	0	src/main/main_text2.c:413
+psx_memcpy	76	0	SDK 0x800154EC
+psx_memset	2581	0	SDK 0x800158AC
+psx_printf	0	-1	SDK 0x80015B28
+psx_rand	1	1	SDK 0x8001552C
+psx_sprintf	263	0	SDK 0x8001BE18
+psx_srand	1	0	SDK 0x8001555C
+psx_strcat	16	0	SDK 0x8001ABC8
+psx_strcmp	94	0	SDK 0x8001ACC8
+psx_strcpy	1592	0	SDK 0x8001AD48
+psx_strlen	101	0	SDK 0x8001AC88
+psx_tolower	197838	0	SDK 0x8001E2AC
+psx_toupper	0	-1	SDK 0x8001E64C
+shell_entry	1	0	src/shell/shell_main.c:80

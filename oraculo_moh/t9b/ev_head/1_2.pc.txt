@@ -1,0 +1,4 @@
+14 (3, None, Some(148), None, Some(22), Some(Jugador(0)))
+14 (3, None, Some(80), None, Some(22), Some(Jugador(0)))
+14 (3, None, Some(72), None, Some(22), Some(Jugador(0)))
+14 (3, None, Some(59), None, Some(22), Some(Jugador(0)))

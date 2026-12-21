@@ -1,0 +1,19 @@
+   Compiling sim v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\sim)
+   Compiling assets v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\assets)
+   Compiling game v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\game)
+   Compiling net v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\net)
+   Compiling render v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\render)
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\app)
+    Finished `pruebas` profile [optimized] target(s) in 12.02s
+     Running tests\t9_partida.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9h\target\pruebas\build\oraculo/4c027f9b2052a4a7\out\t9_partida-4c027f9b2052a4a7.exe)
+
+running 1 test
+sound_queue_update: 14 en el paso 0, 200 pasos seguidos, 3 voces tocadas
+sound_queue_update: 214 llamadas
+sound_queue_update: 3 voces comparadas, por campo {"bank": 3, "flags": 1, "pitch": 1, "pitchRand": 1, "snd": 3}, 0 diferencias
+test sound_queue_update ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 33 filtered out; finished in 0.23s
+
+rc 0

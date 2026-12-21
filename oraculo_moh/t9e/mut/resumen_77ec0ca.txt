@@ -1,0 +1,12 @@
+hgj FALLA: E2: danar_jugador pasa g.pos y no g.previo [t9_partida rc 101 player_on_damage_herida]
+hgm FALLA: E2: entre jugadores, previo = pos de ahora [t9_partida rc 101 player_on_damage_herida]
+hgd FALLA: sumar_herida no guarda golpe_desde [t9_partida rc 101 player_on_damage_herida]
+hgp FALLA: el golpe del proyectil viene de su pos [t9_partida rc 101 player_on_damage_herida]
+hgx FALLA: el golpe de la explosión viene del origen [t9_partida rc 101 player_on_damage_herida]
+pwt FALLA: E1: Powerups_Update sin flag [t9_recogibles rc 101 powerups_update; t9_level2p rc 0 ; t9_partida rc 101 player_reset; t9_jugador rc 0 ; sim rc 0 ]
+pwd FALLA: E1: Powerups_Update descuenta 2 [t9_recogibles rc 101 powerups_update; t9_level2p rc 0 ; t9_partida rc 0 ; t9_jugador rc 0 ; sim rc 101 partida::tests::los_potenciadores_van_al_dueno_o_al_rival_y_caben_cuatro]
+pwr PASA: E1: Powerups_Update con remove [t9_recogibles rc 0 ; t9_level2p rc 0 ; t9_partida rc 0 ; t9_jugador rc 0 ; sim rc 0 ]
+e0m FALLA: 63ee0eb solo en el modo 1 [t9_level2p rc 101 partida_dos_jugadores; t9_jugador rc 0 ]
+e1c FALLA: girando sin el modo 1 [t9_level2p rc 101 partida_dos_jugadores]
+e1g FALLA: 63ee0eb sin el giro de la vista [t9_level2p rc 101 partida_dos_jugadores; t9_jugador rc 0 ]
+fin

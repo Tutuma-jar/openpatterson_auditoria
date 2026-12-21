@@ -1,0 +1,1 @@
+44 casquillos creados; ctl.pitch: {'81920': 37}; posición = la del tirador en 37, distinta en 0, sin los tres campos en 7

@@ -1,5 +1,5 @@
 import csv, re
-P='C:/Users/Pablo/Documents/Proyectos/auditoria_openpatterson/revision/funciones.csv'
+P='C:/Proyectos/OpenPatterson/openpatterson_auditoria/auditoria_openpatterson/revision/funciones.csv'
 out=['## Tabla por función','','La prueba, abreviada: el nombre es de `tools/oraculo/tests/t4_m04.rs`, y el texto entero está en la columna `prueba` o `excepcion` del CSV.','','| Función | Método | Resultado | Prueba o motivo | Commit |','|---|---|---|---|---|']
 for r in csv.DictReader(open(P,encoding='utf-8')):
     if r['tanda']!='T4': continue

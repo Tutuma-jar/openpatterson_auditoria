@@ -1,0 +1,40 @@
+    Finished `release` profile [optimized] target(s) in 0.62s
+     Running unittests src\lib.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision\release\build\app/05696854df4fd901\out\app-05696854df4fd901.exe)
+
+running 33 tests
+test estallidos::tests::el_estallido_echa_diez_estelas_por_tres_pasos ... ok
+test estallidos::tests::con_dos_jugadores_como_mucho_cinco_restos ... ok
+test estallidos::tests::la_misma_explosion_dos_veces_se_ve_dos_veces ... ok
+test estallidos::tests::los_restos_saltan_caen_y_se_acaban ... ok
+test estallidos::tests::el_fuego_crece_se_apaga_y_luego_el_humo ... ok
+test fija::tests::al_volver_se_apaga_hasta_el_negro ... ok
+test fija::tests::el_aviso_legal_entra_espera_y_sale ... ok
+test hud::tests::fundidos_de_la_reaparicion ... ok
+test estallidos::tests::la_explosion_ilumina_y_se_apaga ... ok
+test fija::tests::hacia_un_nivel_la_barra_crece_hasta_llenarse ... ok
+test fija::tests::saltar_acaba_la_carga ... ok
+test estallidos::tests::la_explosion_grande_destella ... ok
+test pausa::tests::la_x_actua_al_soltarla ... ok
+test pausa::tests::salir_pide_confirmacion ... ok
+test pausa::tests::igual_que_la_del_nativo ... ok
+test personajes::tests::la_mezcla_va_por_cuartos_y_la_raiz_en_enteros ... ok
+test sonido::tests::distancia ... ok
+test sonido::tests::distancia_aproximada ... ok
+test sonido::tests::el_cd_en_mono_suma_los_dos_lados_con_tope ... ok
+test hud::tests::anillo_lleno_y_vacio ... ok
+test hud::tests::cifras_como_format_number ... ok
+test pausa::tests::start_espera_diez_pasos ... ok
+test personajes::tests::entre_pasos_los_extremos_son_las_poses ... ok
+test sonido::tests::mezcla ... ok
+test sonido::tests::paneo ... ok
+test vibracion::tests::el_disparo_dura_sus_pasos ... ok
+test vibracion::tests::la_explosion_baja_a_la_mitad_cada_dos_pasos ... ok
+test tests::vista_en_unidades ... ok
+test tests::video_por_sectores ... ok
+test efectos::tests::la_trazadora_se_ve ... ok
+test tests::pantallas_de_fin ... ok
+test efectos::tests::las_chispas_se_ven_y_se_apagan ... ok
+test tests::mision_1_se_dibuja ... ok
+
+test result: ok. 33 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.95s
+

@@ -1,9 +1,9 @@
 #!/bin/bash
-cd C:/Users/Pablo/Documents/Proyectos/oraculo_moh/worktrees/T4R
-export CARGO_BUILD_JOBS=2 CARGO_TARGET_DIR=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision
-export OPENPATTERSON_DISC="C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue"
-L=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t4r/verif; mkdir -p $L; : > $L/resumen.txt
-V=C:/Users/Pablo/Documents/Proyectos/oraculo_moh
+cd C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/worktrees/T4R
+export CARGO_BUILD_JOBS=2 CARGO_TARGET_DIR=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/target_revision
+export OPENPATTERSON_DISC="C:/Proyectos/OpenPatterson/MOH/Medal of Honor (USA).cue"
+L=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t4r/verif; mkdir -p $L; : > $L/resumen.txt
+V=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh
 cargo fmt --all -- --check > $L/fmt.log 2>&1; echo "fmt $?" >> $L/resumen.txt
 cargo clippy --workspace --all-targets -- -D warnings > $L/clippy.log 2>&1; echo "clippy $?" >> $L/resumen.txt
 cargo clippy --workspace --target wasm32-unknown-unknown -- -D warnings > $L/wasm.log 2>&1; echo "wasm $?" >> $L/resumen.txt

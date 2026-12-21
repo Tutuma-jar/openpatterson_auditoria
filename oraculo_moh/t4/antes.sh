@@ -1,11 +1,11 @@
 # Cada arreglo de T4 sin él: worktree en el commit anterior con la prueba final, que debe fallar.
-export ORACULO_VECTORES=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/vectores_t4
-export OPENPATTERSON_DISC="C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue"
-export CARGO_TARGET_DIR=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/worktrees/target_t4
+export ORACULO_VECTORES=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/vectores_t4
+export OPENPATTERSON_DISC="C:/Proyectos/OpenPatterson/MOH/Medal of Honor (USA).cue"
+export CARGO_TARGET_DIR=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/worktrees/target_t4
 export CARGO_BUILD_JOBS=4
-R=/c/Users/Pablo/Documents/Proyectos/openpatterson_rust
-W=/c/Users/Pablo/Documents/Proyectos/oraculo_moh/worktrees
-T=/c/Users/Pablo/Documents/Proyectos/oraculo_moh/t4/t4_m04_final.rs
+R=/c/Proyectos/OpenPatterson/openpatterson_rust
+W=/c/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/worktrees
+T=/c/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t4/t4_m04_final.rs
 for par in "f1 8a86315" "f2 4172efd" "f3 595c152" "f4 628a349"; do
   set -- $par
   n=$1; c=$2

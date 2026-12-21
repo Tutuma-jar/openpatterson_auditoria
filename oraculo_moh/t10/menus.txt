@@ -1,0 +1,276 @@
+0 m_movie_ea tabla=[] actores=0
+   0 m_ea_i_scr -> m_movie_dwi (Some("m_movie_dwi")) est=0 opc=0 pel=[] mod=0
+   fondo opc=0 pel=["movie\\intro\\ea_logo.str"]
+1 m_movie_dwi tabla=[] actores=0
+   0 m_dwi_i_scr -> m_movie_moh (Some("m_movie_moh")) est=0 opc=0 pel=[] mod=0
+   fondo opc=0 pel=["movie\\intro\\dwi.str"]
+2 m_movie_moh tabla=[] actores=0
+   0 m_moh_i_scr -> m_title (Some("m_title")) est=0 opc=0 pel=[] mod=0
+   fondo opc=0 pel=["movie\\intro\\medal.str"]
+3 m_movie_credit tabla=[] actores=0
+   0 m_crd_i_scr -> m_option (Some("m_option")) est=0 opc=0 pel=[] mod=0
+   fondo opc=0 pel=["movie\\intro\\credits.str"]
+4 m_movie_demo tabla=[] actores=0
+   0 m_demo_i_scr -> m_title (Some("m_title")) est=0 opc=0 pel=[] mod=0
+   fondo opc=0 pel=["movie\\intro\\demo1.str"]
+5 m_movie_demo2 tabla=[] actores=0
+   0 m_demo_i_scr -> m_title (Some("m_title")) est=0 opc=0 pel=[] mod=0
+   fondo opc=0 pel=["movie\\intro\\demo2.str"]
+6 m_movie_moh_medal tabla=[] actores=0
+   0 m_moh_i_scr -> m_gallery (Some("m_gallery")) est=0 opc=0 pel=[] mod=0
+   fondo opc=0 pel=["movie\\intro\\honor.str"]
+7 m_movie_mov_medal tabla=[] actores=0
+   0 m_mov_i_scr -> m_gallery (Some("m_gallery")) est=0 opc=0 pel=[] mod=0
+   fondo opc=0 pel=["movie\\intro\\valor.str"]
+8 m_movie_b1 tabla=[] actores=0
+   0 m_i_b1 -> m_brief (Some("m_brief")) est=0 opc=0 pel=[] mod=0
+   fondo opc=0 pel=["movie\\ingame\\brief\\m1b.str"]
+9 m_movie_b2 tabla=[] actores=0
+   0 m_i_b2 -> m_brief (Some("m_brief")) est=0 opc=0 pel=[] mod=0
+   fondo opc=0 pel=["movie\\ingame\\brief\\m2b.str"]
+10 m_movie_b3 tabla=[] actores=0
+   0 m_i_b3 -> m_brief (Some("m_brief")) est=0 opc=0 pel=[] mod=0
+   fondo opc=0 pel=["movie\\ingame\\brief\\m3b.str"]
+11 m_movie_b4 tabla=[] actores=0
+   0 m_i_b4 -> m_brief (Some("m_brief")) est=0 opc=0 pel=[] mod=0
+   fondo opc=0 pel=["movie\\ingame\\brief\\m4b.str"]
+12 m_movie_b5 tabla=[] actores=0
+   0 m_i_b5 -> m_brief (Some("m_brief")) est=0 opc=0 pel=[] mod=0
+   fondo opc=0 pel=["movie\\ingame\\brief\\m5b.str"]
+13 m_movie_b6 tabla=[] actores=0
+   0 m_i_b6 -> m_brief (Some("m_brief")) est=0 opc=0 pel=[] mod=0
+   fondo opc=0 pel=["movie\\ingame\\brief\\m6b.str"]
+14 m_movie_b7 tabla=[] actores=0
+   0 m_i_b7 -> m_brief (Some("m_brief")) est=0 opc=0 pel=[] mod=0
+   fondo opc=0 pel=["movie\\ingame\\brief\\m7b.str"]
+15 m_movie_b8 tabla=[] actores=0
+   0 m_i_b8 -> m_brief (Some("m_brief")) est=0 opc=0 pel=[] mod=0
+   fondo opc=0 pel=["movie\\ingame\\brief\\m7b.str"]
+16 m_movie_g1 tabla=[] actores=0
+   0 m_i_g1 -> m_gallery (Some("m_gallery")) est=0 opc=0 pel=[] mod=0
+   fondo opc=0 pel=["movie\\ingame\\gal\\m1g.str"]
+17 m_movie_g2 tabla=[] actores=0
+   0 m_i_g2 -> m_gallery (Some("m_gallery")) est=0 opc=0 pel=[] mod=0
+   fondo opc=0 pel=["movie\\ingame\\gal\\m2g.str"]
+18 m_movie_g3 tabla=[] actores=0
+   0 m_i_g3 -> m_gallery (Some("m_gallery")) est=0 opc=0 pel=[] mod=0
+   fondo opc=0 pel=["movie\\ingame\\gal\\m3g.str"]
+19 m_movie_g4 tabla=[] actores=0
+   0 m_i_g4 -> m_gallery (Some("m_gallery")) est=0 opc=0 pel=[] mod=0
+   fondo opc=0 pel=["movie\\ingame\\gal\\m4g.str"]
+20 m_movie_g5 tabla=[] actores=0
+   0 m_i_g5 -> m_gallery (Some("m_gallery")) est=0 opc=0 pel=[] mod=0
+   fondo opc=0 pel=["movie\\ingame\\gal\\m5g.str"]
+21 m_movie_g6 tabla=[] actores=0
+   0 m_i_g6 -> m_gallery (Some("m_gallery")) est=0 opc=0 pel=[] mod=0
+   fondo opc=0 pel=["movie\\ingame\\gal\\m6g.str"]
+22 m_movie_g7 tabla=[] actores=0
+   0 m_i_g7 -> m_gallery (Some("m_gallery")) est=0 opc=0 pel=[] mod=0
+   fondo opc=0 pel=["movie\\ingame\\gal\\m7g.str"]
+23 m_movie_g8 tabla=[] actores=0
+   0 m_i_g8 -> m_gallery (Some("m_gallery")) est=0 opc=0 pel=[] mod=0
+   fondo opc=0 pel=["movie\\ingame\\gal\\m8g.str"]
+24 m_dev tabla=[] actores=0
+   0 m_dev_i_m0 -> m_title (Some("m_title")) est=8 opc=0 pel=[] mod=0
+   1 m_dev_i_m1 -> m_title (Some("m_title")) est=8 opc=0 pel=[] mod=0
+   2 m_dev_i_m2 -> m_title (Some("m_title")) est=8 opc=0 pel=[] mod=0
+   3 m_dev_i_m3 -> m_title (Some("m_title")) est=8 opc=0 pel=[] mod=0
+   4 m_dev_i_m4 -> m_title (Some("m_title")) est=8 opc=0 pel=[] mod=0
+   5 m_dev_i_m5 -> m_title (Some("m_title")) est=8 opc=0 pel=[] mod=0
+   6 m_dev_i_m6 -> m_title (Some("m_title")) est=8 opc=0 pel=[] mod=0
+   7 m_dev_i_m7 -> m_title (Some("m_title")) est=8 opc=0 pel=[] mod=0
+   8 m_dev_i_sm0 -> m_title (Some("m_title")) est=8 opc=0 pel=[] mod=0
+   9 m_dev_i_sm1 -> m_title (Some("m_title")) est=8 opc=0 pel=[] mod=0
+   10 m_dev_i_sm2 -> m_title (Some("m_title")) est=8 opc=0 pel=[] mod=0
+   11 m_dev_i_sm3 -> m_title (Some("m_title")) est=8 opc=0 pel=[] mod=0
+   fondo opc=99 pel=[]
+25 m_gallery tabla=[] actores=0
+   0 m_gallery_i_mission -> m_title (Some("m_title")) est=8 opc=1 pel=[] mod=0
+   1 m_gallery_i_history -> m_title (Some("m_title")) est=8 opc=1 pel=[] mod=0
+   2 m_gallery_i_making_of -> m_slide (Some("m_slide")) est=8 opc=1 pel=[] mod=0
+   fondo opc=15 pel=[]
+26 m_war tabla=[] actores=0
+   0 m_war_i_log -> m_mission (Some("m_mission")) est=8 opc=1 pel=[] mod=0
+   1 m_war_i_case_game -> m_commend (Some("m_commend")) est=8 opc=1 pel=[] mod=0
+   2 m_war_i_load_game -> m_load (Some("m_load")) est=8 opc=1 pel=[] mod=0
+   3 m_war_i_save_game -> m_save (Some("m_save")) est=8 opc=1 pel=[] mod=0
+   4 m_war_i_new_game -> m_pname (Some("m_pname")) est=8 opc=1 pel=[] mod=0
+   fondo opc=7 pel=[]
+27 m_play tabla=[] actores=0
+   0 m_play_i_sgame -> m_title (Some("m_title")) est=8 opc=1 pel=[] mod=0
+   1 m_play_i_game_type -> m_multopt (Some("m_multopt")) est=8 opc=1 pel=[] mod=0
+   2 m_play_i_map_room -> m_title (Some("m_title")) est=8 opc=1 pel=[] mod=0
+   3 m_play_i_uniform -> m_uniform (Some("m_uniform")) est=8 opc=1 pel=[] mod=0
+   fondo opc=11 pel=[]
+28 m_uniform tabla=[] actores=0
+   0 m_uniform_player1 -> m_play (Some("m_play")) est=4 opc=28 pel=[] mod=0
+   1 m_uniform_player2 -> m_play (Some("m_play")) est=4 opc=28 pel=[] mod=0
+   fondo opc=3 pel=[]
+29 m_option tabla=[] actores=0
+   0 m_option_i_password -> m_enigma (Some("m_enigma")) est=8 opc=1 pel=[] mod=0
+   1 m_option_i_secret_code -> m_secret (Some("m_secret")) est=8 opc=1 pel=[] mod=0
+   2 m_option_controller -> m_ctrl (Some("m_ctrl")) est=8 opc=1 pel=[] mod=0
+   3 m_option_audio -> m_audio (Some("m_audio")) est=8 opc=1 pel=[] mod=0
+   4 m_option_video -> m_video (Some("m_video")) est=8 opc=1 pel=[] mod=0
+   5 m_option_credits -> m_movie_credit (Some("m_movie_credit")) est=8 opc=1 pel=[] mod=0
+   fondo opc=4 pel=[]
+30 m_brief tabla=[] actores=0
+   0 m_brief_page1 -> m_title (Some("m_title")) est=12 opc=3 pel=[] mod=0
+   1 m_brief_page2 -> m_title (Some("m_title")) est=12 opc=3 pel=[] mod=0
+   2 m_brief_page3 -> m_title (Some("m_title")) est=12 opc=3 pel=[] mod=0
+31 m_enigma tabla=[] actores=0
+   0 m_enigma_i_keys -> m_option (Some("m_option")) est=4 opc=28 pel=[] mod=0
+   1 m_letters_dummy -> m_option (Some("m_option")) est=5 opc=10 pel=[] mod=0
+   fondo opc=36 pel=[]
+32 m_ctrl tabla=[] actores=0
+   0 m_ctrl_i_player_sel -> m_option (Some("m_option")) est=11 opc=2 pel=[] mod=0
+   1 m_ctrl_i_player_config -> m_config (Some("m_config")) est=11 opc=5 pel=[] mod=0
+   2 m_ctrl_i_inv_y_x -> m_option (Some("m_option")) est=11 opc=2 pel=[] mod=0
+   3 m_ctrl_i_aaim_x -> m_option (Some("m_option")) est=11 opc=2 pel=[] mod=0
+   4 m_ctrl_zoom -> m_option (Some("m_option")) est=11 opc=2 pel=[] mod=0
+   5 m_ctrl_i_autoc -> m_option (Some("m_option")) est=11 opc=2 pel=[] mod=0
+   6 m_ctrl_i_calb -> m_calib (Some("m_calib")) est=11 opc=0 pel=[] mod=0
+   7 m_ctrl_vibration -> m_option (Some("m_option")) est=8 opc=2 pel=[] mod=0
+   fondo opc=8 pel=[]
+33 m_config tabla=[] actores=0
+   0 m_config_i_1 -> m_ctrl (Some("m_ctrl")) est=12 opc=4 pel=[] mod=0
+   1 m_config_i_2 -> m_ctrl (Some("m_ctrl")) est=12 opc=4 pel=[] mod=0
+   2 m_config_i_3 -> m_ctrl (Some("m_ctrl")) est=12 opc=4 pel=[] mod=0
+   3 m_config_i_4 -> m_ctrl (Some("m_ctrl")) est=12 opc=4 pel=[] mod=0
+   4 m_config_i_5 -> m_ctrl (Some("m_ctrl")) est=12 opc=4 pel=[] mod=0
+   fondo opc=3 pel=[]
+34 m_mission tabla=[] actores=0
+   0 m_mission_mission_boxes -> m_war (Some("m_war")) est=8 opc=7 pel=[] mod=0
+   1 m_mission_level_boxes -> m_war (Some("m_war")) est=8 opc=4 pel=[] mod=0
+   2 m_mission_mission_heading -> m_war (Some("m_war")) est=5 opc=14 pel=[] mod=0
+   3 m_mission_level_text -> m_war (Some("m_war")) est=5 opc=56 pel=[] mod=0
+   4 m_mission_mission_text -> m_war (Some("m_war")) est=5 opc=14 pel=[] mod=0
+   fondo opc=22 pel=[]
+35 m_calib tabla=[78, 73, 186, 135] actores=0
+   0 m_calib_i_left -> m_ctrl (Some("m_ctrl")) est=12 opc=3 pel=[] mod=0
+   1 m_calib_i_right -> m_ctrl (Some("m_ctrl")) est=12 opc=3 pel=[] mod=0
+   2 m_calib_i_center -> m_calib (Some("m_calib")) est=12 opc=0 pel=[] mod=0
+   3 m_calib_i_upl -> m_calib (Some("m_calib")) est=12 opc=0 pel=[] mod=0
+   4 m_calib_i_upr -> m_calib (Some("m_calib")) est=12 opc=0 pel=[] mod=0
+   5 m_calib_i_lwr -> m_calib (Some("m_calib")) est=12 opc=0 pel=[] mod=0
+   6 m_calib_i_lwl -> m_calib (Some("m_calib")) est=12 opc=0 pel=[] mod=0
+   fondo opc=9 pel=[]
+36 m_audio tabla=[] actores=0
+   0 m_audio_i_sfx -> m_option (Some("m_option")) est=13 opc=7 pel=[] mod=0
+   1 m_audio_i_music -> m_option (Some("m_option")) est=13 opc=7 pel=[] mod=0
+   2 m_audio_i_stereo -> m_option (Some("m_option")) est=13 opc=2 pel=[] mod=0
+   3 m_audio_i_dialogue -> m_option (Some("m_option")) est=13 opc=2 pel=[] mod=0
+   fondo opc=5 pel=[]
+37 m_video tabla=[] actores=0
+   0 m_video_shake -> m_option (Some("m_option")) est=13 opc=2 pel=[] mod=0
+   1 m_video_flash -> m_option (Some("m_option")) est=13 opc=2 pel=[] mod=0
+   2 m_video_camera -> m_option (Some("m_option")) est=13 opc=2 pel=[] mod=0
+   fondo opc=20 pel=[]
+38 m_secret tabla=[] actores=0
+   0 m_secret_code_1 -> m_option (Some("m_option")) est=15 opc=2 pel=[] mod=0
+   1 m_secret_code_2 -> m_option (Some("m_option")) est=15 opc=2 pel=[] mod=0
+   2 m_secret_code_3 -> m_option (Some("m_option")) est=15 opc=2 pel=[] mod=0
+   3 m_secret_code_4 -> m_option (Some("m_option")) est=15 opc=2 pel=[] mod=0
+   4 m_secret_code_5 -> m_option (Some("m_option")) est=15 opc=2 pel=[] mod=0
+   5 m_secret_code_6 -> m_option (Some("m_option")) est=15 opc=2 pel=[] mod=0
+   6 m_secret_code_7 -> m_option (Some("m_option")) est=15 opc=2 pel=[] mod=0
+   7 m_secret_code_8 -> m_option (Some("m_option")) est=15 opc=2 pel=[] mod=0
+   fondo opc=3 pel=[]
+39 m_multopt tabla=[] actores=0
+   0 m_multopt_gametype -> m_play (Some("m_play")) est=13 opc=8 pel=[] mod=0
+   1 m_multopt_weapons -> m_play (Some("m_play")) est=13 opc=5 pel=[] mod=0
+   2 m_multopt_level -> m_play (Some("m_play")) est=13 opc=7 pel=[] mod=0
+   fondo opc=3 pel=[]
+40 m_pname tabla=[] actores=0
+   0 m_pname_i_keys -> m_save (Some("m_save")) est=4 opc=28 pel=[] mod=0
+   1 m_letters_dummy -> m_save (Some("m_save")) est=5 opc=10 pel=[] mod=0
+   fondo opc=29 pel=[]
+41 m_save tabla=[141, 88, 141, 99, 141, 111, 141, 122, 141, 134, 141, 145, 141, 157, 316, 88, 316, 99, 316, 111, 316, 122, 316, 134, 316, 145, 316, 157, 316, 169] actores=0
+   0 m_save_i_chkbox1 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   1 m_save_i_chkbox2 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   2 m_save_i_chkbox3 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   3 m_save_i_chkbox4 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   4 m_save_i_chkbox5 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   5 m_save_i_chkbox6 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   6 m_save_i_chkbox7 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   7 m_save_i_chkbox8 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   8 m_save_i_chkbox9 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   9 m_save_i_chkbox10 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   10 m_save_i_chkbox11 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   11 m_save_i_chkbox12 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   12 m_save_i_chkbox13 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   13 m_save_i_chkbox14 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   14 m_save_i_chkbox15 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   15 m_save_i_yesno -> m_war (Some("m_war")) est=8 opc=2 pel=[] mod=0
+   16 m_save_null -> m_war (Some("m_war")) est=12 opc=0 pel=[] mod=0
+   fondo opc=83 pel=[]
+42 m_medals tabla=[] actores=0
+   0 m_medals_1 -> m_commend (Some("m_commend")) est=14 opc=3 pel=[] mod=0
+   1 m_medals_2 -> m_commend (Some("m_commend")) est=14 opc=3 pel=[] mod=0
+   2 m_medals_3 -> m_commend (Some("m_commend")) est=14 opc=3 pel=[] mod=0
+   3 m_medals_4 -> m_commend (Some("m_commend")) est=14 opc=2 pel=[] mod=0
+   4 m_medals_5 -> m_commend (Some("m_commend")) est=14 opc=3 pel=[] mod=0
+   5 m_medals_6 -> m_commend (Some("m_commend")) est=14 opc=2 pel=[] mod=0
+   6 m_medals_7 -> m_commend (Some("m_commend")) est=14 opc=2 pel=[] mod=0
+   7 m_medals_dwi -> m_commend (Some("m_commend")) est=14 opc=2 pel=[] mod=0
+   8 m_medals_brz -> m_commend (Some("m_commend")) est=14 opc=2 pel=[] mod=0
+   9 m_medals_sil -> m_commend (Some("m_commend")) est=14 opc=2 pel=[] mod=0
+   10 m_medals_moh -> m_commend (Some("m_commend")) est=14 opc=2 pel=[] mod=0
+   fondo opc=3 pel=[]
+43 m_eval tabla=[] actores=0
+   0 m_eval_dummy_numbers -> m_commend (Some("m_commend")) est=8 opc=10 pel=[] mod=0
+   1 m_eval_fav_weapon -> m_commend (Some("m_commend")) est=13 opc=13 pel=[] mod=0
+   2 m_eval_gun_eval -> m_commend (Some("m_commend")) est=13 opc=18 pel=[] mod=0
+   fondo opc=4 pel=[]
+44 m_commend tabla=[] actores=0
+   0 m_commend_medals -> m_medals (Some("m_medals")) est=12 opc=14 pel=[] mod=0
+   1 m_commend_eval -> m_eval (Some("m_eval")) est=12 opc=15 pel=[] mod=0
+   fondo opc=3 pel=[]
+45 m_load tabla=[141, 88, 141, 99, 141, 111, 141, 122, 141, 134, 141, 145, 141, 157, 316, 88, 316, 99, 316, 111, 316, 122, 316, 134, 316, 145, 316, 157, 316, 169] actores=0
+   0 m_load_i_chkbox1 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   1 m_load_i_chkbox2 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   2 m_load_i_chkbox3 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   3 m_load_i_chkbox4 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   4 m_load_i_chkbox5 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   5 m_load_i_chkbox6 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   6 m_load_i_chkbox7 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   7 m_load_i_chkbox8 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   8 m_load_i_chkbox9 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   9 m_load_i_chkbox10 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   10 m_load_i_chkbox11 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   11 m_load_i_chkbox12 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   12 m_load_i_chkbox13 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   13 m_load_i_chkbox14 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   14 m_load_i_chkbox15 -> m_war (Some("m_war")) est=13 opc=0 pel=[] mod=0
+   15 m_load_null -> m_war (Some("m_war")) est=12 opc=0 pel=[] mod=0
+   fondo opc=77 pel=[]
+46 m_pmeval tabla=[] actores=0
+   0 m_pmeval_dummy_numbers -> m_postmis (Some("m_postmis")) est=8 opc=10 pel=[] mod=0
+   1 m_pmeval_mission -> m_postmis (Some("m_postmis")) est=6 opc=30 pel=[] mod=0
+   2 m_pmeval_fav_weapon -> m_postmis (Some("m_postmis")) est=13 opc=13 pel=[] mod=0
+   3 m_pmeval_gun_pmeval -> m_postmis (Some("m_postmis")) est=13 opc=18 pel=[] mod=0
+   4 m_pmeval_overall -> m_postmis (Some("m_postmis")) est=13 opc=3 pel=[] mod=0
+   fondo opc=8 pel=[]
+47 m_postmis tabla=[] actores=0
+   0 m_postmis_save -> m_save (Some("m_save")) est=8 opc=0 pel=[] mod=0
+   1 m_postmis_continue -> m_title (Some("m_title")) est=8 opc=0 pel=[] mod=0
+   2 m_postmis_replay -> m_title (Some("m_title")) est=8 opc=0 pel=[] mod=0
+   3 m_postmis_warroom -> m_title (Some("m_title")) est=8 opc=0 pel=[] mod=0
+   4 m_postmis_contyesno -> m_title (Some("m_title")) est=8 opc=2 pel=[] mod=0
+   5 m_postmis_exityesno -> m_title (Some("m_title")) est=8 opc=2 pel=[] mod=0
+   fondo opc=14 pel=[]
+48 m_slide tabla=[] actores=0
+   0 m_dummy -> m_slide (Some("m_slide")) est=12 opc=0 pel=[] mod=0
+   fondo opc=3 pel=[]
+49 m_dwiemp tabla=[] actores=0
+   0 m_dummy -> m_dwiemp (Some("m_dwiemp")) est=12 opc=0 pel=[] mod=0
+   fondo opc=3 pel=[]
+50 m_title tabla=[1, 0, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1] actores=2
+   0 m_title_i_n_mission -> m_mission (Some("m_mission")) est=8 opc=1 pel=[] mod=0
+   1 m_title_i_n_game -> m_pname (Some("m_pname")) est=8 opc=1 pel=[] mod=0
+   2 m_title_i_m_wrec -> m_war (Some("m_war")) est=8 opc=1 pel=[] mod=0
+   3 m_title_i_brief -> _no_link (None) est=8 opc=1 pel=[] mod=0
+   4 m_title_i_m_player -> m_play (Some("m_play")) est=8 opc=1 pel=[] mod=0
+   5 m_title_i_m_gallery -> m_gallery (Some("m_gallery")) est=8 opc=1 pel=[] mod=0
+   6 m_title_i_m_option -> m_option (Some("m_option")) est=8 opc=1 pel=[] mod=0
+   fondo opc=11 pel=[]

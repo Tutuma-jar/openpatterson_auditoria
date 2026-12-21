@@ -1,0 +1,4905 @@
+# traza del nativo v1 programa=shell semilla=0
+@ 1
+rand.semilla=1
+g.g_Still.first=0
+g.g_Still.pad1[0]=0
+g.g_Still.pad1[1]=0
+g.g_Still.pad1[2]=0
+g.g_Still.step=2
+g.g_Still.texLeft=0
+g.g_Still.texRight=0
+g.g_Still.barW=0
+g.g_Still.fadeR=126
+g.g_Still.fadeG=126
+g.g_Still.fadeB=126
+g.g_Still.pad17[0]=0
+g.g_Still.pad17[1]=0
+g.g_Still.pad17[2]=0
+g.g_Still.pad17[3]=0
+g.g_Still.pad17[4]=0
+g.g_Still.poly[0][0].tag=152100808
+g.g_Still.poly[0][0].r0=128
+g.g_Still.poly[0][0].g0=128
+g.g_Still.poly[0][0].b0=128
+g.g_Still.poly[0][0].code=44
+g.g_Still.poly[0][0].x0=0
+g.g_Still.poly[0][0].y0=0
+g.g_Still.poly[0][0].u0=0
+g.g_Still.poly[0][0].v0=0
+g.g_Still.poly[0][0].clut=0
+g.g_Still.poly[0][0].x1=256
+g.g_Still.poly[0][0].y1=0
+g.g_Still.poly[0][0].u1=255
+g.g_Still.poly[0][0].v1=0
+g.g_Still.poly[0][0].tpage=264
+g.g_Still.poly[0][0].x2=0
+g.g_Still.poly[0][0].y2=239
+g.g_Still.poly[0][0].u2=0
+g.g_Still.poly[0][0].v2=239
+g.g_Still.poly[0][0].pad1=0
+g.g_Still.poly[0][0].x3=256
+g.g_Still.poly[0][0].y3=239
+g.g_Still.poly[0][0].u3=255
+g.g_Still.poly[0][0].v3=239
+g.g_Still.poly[0][0].pad2=0
+g.g_Still.poly[0][1].tag=152094648
+g.g_Still.poly[0][1].r0=128
+g.g_Still.poly[0][1].g0=128
+g.g_Still.poly[0][1].b0=128
+g.g_Still.poly[0][1].code=44
+g.g_Still.poly[0][1].x0=0
+g.g_Still.poly[0][1].y0=0
+g.g_Still.poly[0][1].u0=0
+g.g_Still.poly[0][1].v0=0
+g.g_Still.poly[0][1].clut=0
+g.g_Still.poly[0][1].x1=256
+g.g_Still.poly[0][1].y1=0
+g.g_Still.poly[0][1].u1=255
+g.g_Still.poly[0][1].v1=0
+g.g_Still.poly[0][1].tpage=264
+g.g_Still.poly[0][1].x2=0
+g.g_Still.poly[0][1].y2=239
+g.g_Still.poly[0][1].u2=0
+g.g_Still.poly[0][1].v2=239
+g.g_Still.poly[0][1].pad1=0
+g.g_Still.poly[0][1].x3=256
+g.g_Still.poly[0][1].y3=239
+g.g_Still.poly[0][1].u3=255
+g.g_Still.poly[0][1].v3=239
+g.g_Still.poly[0][1].pad2=0
+g.g_Still.poly[1][0].tag=151502892
+g.g_Still.poly[1][0].r0=128
+g.g_Still.poly[1][0].g0=128
+g.g_Still.poly[1][0].b0=128
+g.g_Still.poly[1][0].code=44
+g.g_Still.poly[1][0].x0=256
+g.g_Still.poly[1][0].y0=0
+g.g_Still.poly[1][0].u0=0
+g.g_Still.poly[1][0].v0=0
+g.g_Still.poly[1][0].clut=0
+g.g_Still.poly[1][0].x1=511
+g.g_Still.poly[1][0].y1=0
+g.g_Still.poly[1][0].u1=255
+g.g_Still.poly[1][0].v1=0
+g.g_Still.poly[1][0].tpage=268
+g.g_Still.poly[1][0].x2=256
+g.g_Still.poly[1][0].y2=239
+g.g_Still.poly[1][0].u2=0
+g.g_Still.poly[1][0].v2=239
+g.g_Still.poly[1][0].pad1=0
+g.g_Still.poly[1][0].x3=511
+g.g_Still.poly[1][0].y3=239
+g.g_Still.poly[1][0].u3=255
+g.g_Still.poly[1][0].v3=239
+g.g_Still.poly[1][0].pad2=0
+g.g_Still.poly[1][1].tag=151502932
+g.g_Still.poly[1][1].r0=128
+g.g_Still.poly[1][1].g0=128
+g.g_Still.poly[1][1].b0=128
+g.g_Still.poly[1][1].code=44
+g.g_Still.poly[1][1].x0=256
+g.g_Still.poly[1][1].y0=0
+g.g_Still.poly[1][1].u0=0
+g.g_Still.poly[1][1].v0=0
+g.g_Still.poly[1][1].clut=0
+g.g_Still.poly[1][1].x1=511
+g.g_Still.poly[1][1].y1=0
+g.g_Still.poly[1][1].u1=255
+g.g_Still.poly[1][1].v1=0
+g.g_Still.poly[1][1].tpage=268
+g.g_Still.poly[1][1].x2=256
+g.g_Still.poly[1][1].y2=239
+g.g_Still.poly[1][1].u2=0
+g.g_Still.poly[1][1].v2=239
+g.g_Still.poly[1][1].pad1=0
+g.g_Still.poly[1][1].x3=511
+g.g_Still.poly[1][1].y3=239
+g.g_Still.poly[1][1].u3=255
+g.g_Still.poly[1][1].v3=239
+g.g_Still.poly[1][1].pad2=0
+g.g_Still.mode[0].tag=17883072
+g.g_Still.mode[0].code=3774875200
+g.g_Still.mode[1].tag=17876912
+g.g_Still.mode[1].code=3774875200
+g.g_Still.fade[0].tag=100663295
+g.g_Still.fade[0].r0=105
+g.g_Still.fade[0].g0=105
+g.g_Still.fade[0].b0=105
+g.g_Still.fade[0].code=42
+g.g_Still.fade[0].x0=0
+g.g_Still.fade[0].y0=0
+g.g_Still.fade[0].x1=512
+g.g_Still.fade[0].y1=0
+g.g_Still.fade[0].x2=0
+g.g_Still.fade[0].y2=240
+g.g_Still.fade[0].x3=512
+g.g_Still.fade[0].y3=240
+g.g_Still.fade[1].tag=100663295
+g.g_Still.fade[1].r0=126
+g.g_Still.fade[1].g0=126
+g.g_Still.fade[1].b0=126
+g.g_Still.fade[1].code=42
+g.g_Still.fade[1].x0=0
+g.g_Still.fade[1].y0=0
+g.g_Still.fade[1].x1=512
+g.g_Still.fade[1].y1=0
+g.g_Still.fade[1].x2=0
+g.g_Still.fade[1].y2=240
+g.g_Still.fade[1].x3=512
+g.g_Still.fade[1].y3=240
+g.g_Still.tpage=64
+g.g_GameOpts.magic[0]=77
+g.g_GameOpts.magic[1]=79
+g.g_GameOpts.magic[2]=72
+g.g_GameOpts.magic[3]=0
+g.g_GameOpts.name[0]=110
+g.g_GameOpts.name[1]=111
+g.g_GameOpts.name[2]=110
+g.g_GameOpts.name[3]=97
+g.g_GameOpts.name[4]=109
+g.g_GameOpts.name[5]=101
+g.g_GameOpts.name[6]=0
+g.g_GameOpts.name[7]=0
+g.g_GameOpts.name[8]=0
+g.g_GameOpts.name[9]=0
+g.g_GameOpts.name[10]=0
+g.g_GameOpts.playerMode=0
+g.g_GameOpts.shots=0
+g.g_GameOpts.hits=0
+g.g_GameOpts.hitsTaken=0
+g.g_GameOpts.propsBroken=0
+g.g_GameOpts.kills=0
+g.g_GameOpts.hitsHead=0
+g.g_GameOpts.hitsTorso=0
+g.g_GameOpts.hitsPart8=0
+g.g_GameOpts.hitsLegA=0
+g.g_GameOpts.hitsArmA=0
+g.g_GameOpts.hitsLegB=0
+g.g_GameOpts.hitsArmB=0
+g.g_GameOpts.weaponKills[0]=0
+g.g_GameOpts.weaponKills[1]=0
+g.g_GameOpts.weaponKills[2]=0
+g.g_GameOpts.weaponKills[3]=0
+g.g_GameOpts.weaponKills[4]=0
+g.g_GameOpts.weaponKills[5]=0
+g.g_GameOpts.weaponKills[6]=0
+g.g_GameOpts.weaponKills[7]=0
+g.g_GameOpts.weaponKills[8]=0
+g.g_GameOpts.weaponKills[9]=0
+g.g_GameOpts.weaponKills[10]=0
+g.g_GameOpts.weaponKills[11]=0
+g.g_GameOpts.weaponKills[12]=0
+g.g_GameOpts.medalCode=0
+g.g_GameOpts.unlocked=127
+g.g_GameOpts.mpStages=31
+g.g_GameOpts.musicVolume=4
+g.g_GameOpts.sfxStatus=0
+g.g_GameOpts.sfxVolume=4
+g.g_GameOpts.ambienceOnly=0
+g.g_GameOpts.pad90[0]=0
+g.g_GameOpts.pad90[1]=0
+g.g_GameOpts.pad90[2]=0
+g.g_GameOpts.pad90[3]=0
+g.g_GameOpts.mission=0
+g.g_GameOpts.level=0
+g.g_GameOpts.lives=5
+g.g_GameOpts.evalPicNew=0
+g.g_GameOpts.evalPic=0
+g.g_GameOpts.curMission=0
+g.g_GameOpts.curLevel=0
+g.g_GameOpts.videoCamera=0
+g.g_GameOpts.videoShake=0
+g.g_GameOpts.videoFlash=0
+g.g_GameOpts.padBC[0]=0
+g.g_GameOpts.padBC[1]=0
+g.g_GameOpts.padBC[2]=0
+g.g_GameOpts.padBC[3]=0
+g.g_GameOpts.padBC[4]=0
+g.g_GameOpts.padBC[5]=0
+g.g_GameOpts.padBC[6]=0
+g.g_GameOpts.padBC[7]=0
+g.g_GameOpts.padBC[8]=0
+g.g_GameOpts.padBC[9]=0
+g.g_GameOpts.padBC[10]=0
+g.g_GameOpts.padBC[11]=0
+g.g_GameOpts.padBC[12]=0
+g.g_GameOpts.padBC[13]=0
+g.g_GameOpts.padBC[14]=0
+g.g_GameOpts.padBC[15]=0
+g.g_GameOpts.padBC[16]=0
+g.g_GameOpts.padBC[17]=0
+g.g_GameOpts.padBC[18]=0
+g.g_GameOpts.padBC[19]=0
+g.g_GameOpts.medals=0
+g.g_GameOpts.cheats=0
+g.g_GameOpts.cheatsOn=0
+g.g_GameOpts.p1InvertY=0
+g.g_GameOpts.p1AutoAim=1
+g.g_GameOpts.p1Vibration=1
+g.g_GameOpts.p1FastAim=0
+g.g_GameOpts.p1ZoomAim=0
+g.g_GameOpts.p2InvertY=0
+g.g_GameOpts.p2AutoAim=1
+g.g_GameOpts.p2Vibration=1
+g.g_GameOpts.p2FastAim=0
+g.g_GameOpts.p2ZoomAim=0
+g.g_GameOpts.curPlayer=0
+g.g_GameOpts.p1Config=1
+g.g_GameOpts.p2Config=1
+g.g_GameOpts.difficulty=0
+g.g_GameOpts.pad111[0]=0
+g.g_GameOpts.pad111[1]=0
+g.g_GameOpts.p1DualShock=1
+g.g_GameOpts.p1Pad1CenterX=128
+g.g_GameOpts.p1Pad1CenterY=128
+g.g_GameOpts.p1Pad1MinX=0
+g.g_GameOpts.p1Pad1MinY=0
+g.g_GameOpts.p1Pad1UpRightX=255
+g.g_GameOpts.p1Pad1UpRightY=0
+g.g_GameOpts.p1Pad1MaxX=255
+g.g_GameOpts.p1Pad1MaxY=255
+g.g_GameOpts.p1Pad1LowLeftX=0
+g.g_GameOpts.p1Pad1LowLeftY=255
+g.g_GameOpts.p1Pad2CenterX=128
+g.g_GameOpts.p1Pad2CenterY=128
+g.g_GameOpts.p1Pad2MinX=0
+g.g_GameOpts.p1Pad2MinY=0
+g.g_GameOpts.p1Pad2UpRightX=255
+g.g_GameOpts.p1Pad2UpRightY=0
+g.g_GameOpts.p1Pad2MaxX=255
+g.g_GameOpts.p1Pad2MaxY=255
+g.g_GameOpts.p1Pad2LowLeftX=0
+g.g_GameOpts.p1Pad2LowLeftY=255
+g.g_GameOpts.p2DualShock=1
+g.g_GameOpts.p2Pad1CenterX=128
+g.g_GameOpts.p2Pad1CenterY=128
+g.g_GameOpts.p2Pad1MinX=0
+g.g_GameOpts.p2Pad1MinY=0
+g.g_GameOpts.p2Pad1UpRightX=255
+g.g_GameOpts.p2Pad1UpRightY=0
+g.g_GameOpts.p2Pad1MaxX=255
+g.g_GameOpts.p2Pad1MaxY=255
+g.g_GameOpts.p2Pad1LowLeftX=0
+g.g_GameOpts.p2Pad1LowLeftY=255
+g.g_GameOpts.p2Pad2CenterX=128
+g.g_GameOpts.p2Pad2CenterY=128
+g.g_GameOpts.p2Pad2MinX=0
+g.g_GameOpts.p2Pad2MinY=0
+g.g_GameOpts.p2Pad2UpRightX=255
+g.g_GameOpts.p2Pad2UpRightY=0
+g.g_GameOpts.p2Pad2MaxX=255
+g.g_GameOpts.p2Pad2MaxY=255
+g.g_GameOpts.p2Pad2LowLeftX=0
+g.g_GameOpts.p2Pad2LowLeftY=255
+g.g_GameOpts.pad13D[0]=0
+g.g_GameOpts.pad13D[1]=0
+g.g_GameOpts.pad13D[2]=0
+g.g_GameOpts.pad13D[3]=0
+g.g_GameOpts.pad13D[4]=0
+g.g_GameOpts.pad13D[5]=0
+g.g_GameOpts.pad13D[6]=0
+g.g_GameOpts.pad13D[7]=0
+g.g_GameOpts.pad13D[8]=0
+g.g_GameOpts.pad13D[9]=0
+g.g_GameOpts.pad13D[10]=0
+g.g_GameOpts.pad13D[11]=0
+g.g_GameOpts.pad13D[12]=0
+g.g_GameOpts.pad13D[13]=0
+g.g_GameOpts.pad13D[14]=0
+g.g_GameOpts.pad13D[15]=0
+g.g_GameOpts.pad13D[16]=0
+g.g_GameOpts.pad13D[17]=0
+g.g_GameOpts.pad13D[18]=0
+g.g_GameOpts.pad13D[19]=0
+g.g_GameOpts.pad13D[20]=0
+g.g_GameOpts.pad13D[21]=0
+g.g_GameOpts.pad13D[22]=0
+g.g_GameOpts.pad13D[23]=0
+g.g_GameOpts.pad13D[24]=0
+g.g_GameOpts.pad13D[25]=0
+g.g_GameOpts.pad13D[26]=0
+g.g_GameOpts.pad13D[27]=0
+g.g_GameOpts.pad13D[28]=0
+g.g_GameOpts.pad13D[29]=0
+g.g_GameOpts.pad13D[30]=0
+g.g_GameOpts.pad13D[31]=0
+g.g_GameOpts.pad13D[32]=0
+g.g_GameOpts.pad13D[33]=0
+g.g_GameOpts.pad13D[34]=0
+g.g_GameOpts.pad13D[35]=0
+g.g_GameOpts.pad13D[36]=0
+g.g_GameOpts.pad13D[37]=0
+g.g_GameOpts.pad13D[38]=0
+g.g_GameOpts.pad13D[39]=0
+g.g_GameOpts.pad13D[40]=0
+g.g_GameOpts.pad13D[41]=0
+g.g_GameOpts.pad13D[42]=0
+g.g_GameOpts.pad13D[43]=0
+g.g_GameOpts.pad13D[44]=0
+g.g_GameOpts.pad13D[45]=0
+g.g_GameOpts.pad13D[46]=0
+g.g_GameOpts.pad13D[47]=0
+g.g_GameOpts.pad13D[48]=0
+g.g_GameOpts.pad13D[49]=0
+g.g_GameOpts.pad13D[50]=0
+g.g_GameOpts.pad13D[51]=0
+g.g_GameOpts.pad13D[52]=0
+g.g_GameOpts.pad13D[53]=0
+g.g_GameOpts.pad13D[54]=0
+g.g_GameOpts.pad13D[55]=0
+g.g_GameOpts.pad13D[56]=0
+g.g_GameOpts.pad13D[57]=0
+g.g_GameOpts.pad13D[58]=0
+g.g_GameOpts.pad13D[59]=0
+g.g_GameOpts.pad13D[60]=0
+g.g_GameOpts.pad13D[61]=0
+g.g_GameOpts.pad13D[62]=0
+g.g_GameOpts.pad13D[63]=0
+g.g_GameOpts.pad13D[64]=0
+g.g_GameOpts.pad13D[65]=0
+g.g_GameOpts.pad13D[66]=0
+g.g_GameOpts.pad13D[67]=0
+g.g_GameOpts.pad13D[68]=0
+g.g_GameOpts.pad13D[69]=0
+g.g_GameOpts.pad13D[70]=0
+g.g_GameOpts.pad13D[71]=0
+g.g_GameOpts.pad13D[72]=0
+g.g_GameOpts.pad13D[73]=0
+g.g_GameOpts.pad13D[74]=0
+g.g_GameOpts.pad13D[75]=0
+g.g_GameOpts.pad13D[76]=0
+g.g_GameOpts.pad13D[77]=0
+g.g_GameOpts.pad13D[78]=0
+g.g_GameOpts.mis[0].lv[0].ammo[0]=-1
+g.g_GameOpts.mis[0].lv[0].ammo[1]=-1
+g.g_GameOpts.mis[0].lv[0].ammo[2]=-1
+g.g_GameOpts.mis[0].lv[0].ammo[3]=-1
+g.g_GameOpts.mis[0].lv[0].ammo[4]=-1
+g.g_GameOpts.mis[0].lv[0].ammo[5]=-1
+g.g_GameOpts.mis[0].lv[0].ammo[6]=-1
+g.g_GameOpts.mis[0].lv[0].ammo[7]=-1
+g.g_GameOpts.mis[0].lv[0].ammo[8]=-1
+g.g_GameOpts.mis[0].lv[0].ammo[9]=-1
+g.g_GameOpts.mis[0].lv[0].ammo[10]=-1
+g.g_GameOpts.mis[0].lv[0].ammo[11]=-1
+g.g_GameOpts.mis[0].lv[0].ammo[12]=-1
+g.g_GameOpts.mis[0].lv[0].rating=-1
+g.g_GameOpts.mis[0].lv[0].health=8388608
+g.g_GameOpts.mis[0].lv[0].open=1
+g.g_GameOpts.mis[0].lv[1].ammo[0]=-1
+g.g_GameOpts.mis[0].lv[1].ammo[1]=-1
+g.g_GameOpts.mis[0].lv[1].ammo[2]=-1
+g.g_GameOpts.mis[0].lv[1].ammo[3]=-1
+g.g_GameOpts.mis[0].lv[1].ammo[4]=-1
+g.g_GameOpts.mis[0].lv[1].ammo[5]=-1
+g.g_GameOpts.mis[0].lv[1].ammo[6]=-1
+g.g_GameOpts.mis[0].lv[1].ammo[7]=-1
+g.g_GameOpts.mis[0].lv[1].ammo[8]=-1
+g.g_GameOpts.mis[0].lv[1].ammo[9]=-1
+g.g_GameOpts.mis[0].lv[1].ammo[10]=-1
+g.g_GameOpts.mis[0].lv[1].ammo[11]=-1
+g.g_GameOpts.mis[0].lv[1].ammo[12]=-1
+g.g_GameOpts.mis[0].lv[1].rating=-1
+g.g_GameOpts.mis[0].lv[1].health=0
+g.g_GameOpts.mis[0].lv[1].open=0
+g.g_GameOpts.mis[0].lv[2].ammo[0]=-1
+g.g_GameOpts.mis[0].lv[2].ammo[1]=-1
+g.g_GameOpts.mis[0].lv[2].ammo[2]=-1
+g.g_GameOpts.mis[0].lv[2].ammo[3]=-1
+g.g_GameOpts.mis[0].lv[2].ammo[4]=-1
+g.g_GameOpts.mis[0].lv[2].ammo[5]=-1
+g.g_GameOpts.mis[0].lv[2].ammo[6]=-1
+g.g_GameOpts.mis[0].lv[2].ammo[7]=-1
+g.g_GameOpts.mis[0].lv[2].ammo[8]=-1
+g.g_GameOpts.mis[0].lv[2].ammo[9]=-1
+g.g_GameOpts.mis[0].lv[2].ammo[10]=-1
+g.g_GameOpts.mis[0].lv[2].ammo[11]=-1
+g.g_GameOpts.mis[0].lv[2].ammo[12]=-1
+g.g_GameOpts.mis[0].lv[2].rating=-1
+g.g_GameOpts.mis[0].lv[2].health=0
+g.g_GameOpts.mis[0].lv[2].open=0
+g.g_GameOpts.mis[0].lv[3].ammo[0]=-1
+g.g_GameOpts.mis[0].lv[3].ammo[1]=-1
+g.g_GameOpts.mis[0].lv[3].ammo[2]=-1
+g.g_GameOpts.mis[0].lv[3].ammo[3]=-1
+g.g_GameOpts.mis[0].lv[3].ammo[4]=-1
+g.g_GameOpts.mis[0].lv[3].ammo[5]=-1
+g.g_GameOpts.mis[0].lv[3].ammo[6]=-1
+g.g_GameOpts.mis[0].lv[3].ammo[7]=-1
+g.g_GameOpts.mis[0].lv[3].ammo[8]=-1
+g.g_GameOpts.mis[0].lv[3].ammo[9]=-1
+g.g_GameOpts.mis[0].lv[3].ammo[10]=-1
+g.g_GameOpts.mis[0].lv[3].ammo[11]=-1
+g.g_GameOpts.mis[0].lv[3].ammo[12]=-1
+g.g_GameOpts.mis[0].lv[3].rating=-1
+g.g_GameOpts.mis[0].lv[3].health=0
+g.g_GameOpts.mis[0].lv[3].open=0
+g.g_GameOpts.mis[0].done=0
+g.g_GameOpts.mis[0].played=0
+g.g_GameOpts.mis[1].lv[0].ammo[0]=-1
+g.g_GameOpts.mis[1].lv[0].ammo[1]=-1
+g.g_GameOpts.mis[1].lv[0].ammo[2]=-1
+g.g_GameOpts.mis[1].lv[0].ammo[3]=-1
+g.g_GameOpts.mis[1].lv[0].ammo[4]=-1
+g.g_GameOpts.mis[1].lv[0].ammo[5]=-1
+g.g_GameOpts.mis[1].lv[0].ammo[6]=-1
+g.g_GameOpts.mis[1].lv[0].ammo[7]=-1
+g.g_GameOpts.mis[1].lv[0].ammo[8]=-1
+g.g_GameOpts.mis[1].lv[0].ammo[9]=-1
+g.g_GameOpts.mis[1].lv[0].ammo[10]=-1
+g.g_GameOpts.mis[1].lv[0].ammo[11]=-1
+g.g_GameOpts.mis[1].lv[0].ammo[12]=-1
+g.g_GameOpts.mis[1].lv[0].rating=-1
+g.g_GameOpts.mis[1].lv[0].health=8388608
+g.g_GameOpts.mis[1].lv[0].open=0
+g.g_GameOpts.mis[1].lv[1].ammo[0]=-1
+g.g_GameOpts.mis[1].lv[1].ammo[1]=-1
+g.g_GameOpts.mis[1].lv[1].ammo[2]=-1
+g.g_GameOpts.mis[1].lv[1].ammo[3]=-1
+g.g_GameOpts.mis[1].lv[1].ammo[4]=-1
+g.g_GameOpts.mis[1].lv[1].ammo[5]=-1
+g.g_GameOpts.mis[1].lv[1].ammo[6]=-1
+g.g_GameOpts.mis[1].lv[1].ammo[7]=-1
+g.g_GameOpts.mis[1].lv[1].ammo[8]=-1
+g.g_GameOpts.mis[1].lv[1].ammo[9]=-1
+g.g_GameOpts.mis[1].lv[1].ammo[10]=-1
+g.g_GameOpts.mis[1].lv[1].ammo[11]=-1
+g.g_GameOpts.mis[1].lv[1].ammo[12]=-1
+g.g_GameOpts.mis[1].lv[1].rating=-1
+g.g_GameOpts.mis[1].lv[1].health=0
+g.g_GameOpts.mis[1].lv[1].open=0
+g.g_GameOpts.mis[1].lv[2].ammo[0]=-1
+g.g_GameOpts.mis[1].lv[2].ammo[1]=-1
+g.g_GameOpts.mis[1].lv[2].ammo[2]=-1
+g.g_GameOpts.mis[1].lv[2].ammo[3]=-1
+g.g_GameOpts.mis[1].lv[2].ammo[4]=-1
+g.g_GameOpts.mis[1].lv[2].ammo[5]=-1
+g.g_GameOpts.mis[1].lv[2].ammo[6]=-1
+g.g_GameOpts.mis[1].lv[2].ammo[7]=-1
+g.g_GameOpts.mis[1].lv[2].ammo[8]=-1
+g.g_GameOpts.mis[1].lv[2].ammo[9]=-1
+g.g_GameOpts.mis[1].lv[2].ammo[10]=-1
+g.g_GameOpts.mis[1].lv[2].ammo[11]=-1
+g.g_GameOpts.mis[1].lv[2].ammo[12]=-1
+g.g_GameOpts.mis[1].lv[2].rating=-1
+g.g_GameOpts.mis[1].lv[2].health=0
+g.g_GameOpts.mis[1].lv[2].open=0
+g.g_GameOpts.mis[1].lv[3].ammo[0]=-1
+g.g_GameOpts.mis[1].lv[3].ammo[1]=-1
+g.g_GameOpts.mis[1].lv[3].ammo[2]=-1
+g.g_GameOpts.mis[1].lv[3].ammo[3]=-1
+g.g_GameOpts.mis[1].lv[3].ammo[4]=-1
+g.g_GameOpts.mis[1].lv[3].ammo[5]=-1
+g.g_GameOpts.mis[1].lv[3].ammo[6]=-1
+g.g_GameOpts.mis[1].lv[3].ammo[7]=-1
+g.g_GameOpts.mis[1].lv[3].ammo[8]=-1
+g.g_GameOpts.mis[1].lv[3].ammo[9]=-1
+g.g_GameOpts.mis[1].lv[3].ammo[10]=-1
+g.g_GameOpts.mis[1].lv[3].ammo[11]=-1
+g.g_GameOpts.mis[1].lv[3].ammo[12]=-1
+g.g_GameOpts.mis[1].lv[3].rating=-1
+g.g_GameOpts.mis[1].lv[3].health=0
+g.g_GameOpts.mis[1].lv[3].open=0
+g.g_GameOpts.mis[1].done=0
+g.g_GameOpts.mis[1].played=0
+g.g_GameOpts.mis[2].lv[0].ammo[0]=-1
+g.g_GameOpts.mis[2].lv[0].ammo[1]=-1
+g.g_GameOpts.mis[2].lv[0].ammo[2]=-1
+g.g_GameOpts.mis[2].lv[0].ammo[3]=-1
+g.g_GameOpts.mis[2].lv[0].ammo[4]=-1
+g.g_GameOpts.mis[2].lv[0].ammo[5]=-1
+g.g_GameOpts.mis[2].lv[0].ammo[6]=-1
+g.g_GameOpts.mis[2].lv[0].ammo[7]=-1
+g.g_GameOpts.mis[2].lv[0].ammo[8]=-1
+g.g_GameOpts.mis[2].lv[0].ammo[9]=-1
+g.g_GameOpts.mis[2].lv[0].ammo[10]=-1
+g.g_GameOpts.mis[2].lv[0].ammo[11]=-1
+g.g_GameOpts.mis[2].lv[0].ammo[12]=-1
+g.g_GameOpts.mis[2].lv[0].rating=-1
+g.g_GameOpts.mis[2].lv[0].health=8388608
+g.g_GameOpts.mis[2].lv[0].open=0
+g.g_GameOpts.mis[2].lv[1].ammo[0]=-1
+g.g_GameOpts.mis[2].lv[1].ammo[1]=-1
+g.g_GameOpts.mis[2].lv[1].ammo[2]=-1
+g.g_GameOpts.mis[2].lv[1].ammo[3]=-1
+g.g_GameOpts.mis[2].lv[1].ammo[4]=-1
+g.g_GameOpts.mis[2].lv[1].ammo[5]=-1
+g.g_GameOpts.mis[2].lv[1].ammo[6]=-1
+g.g_GameOpts.mis[2].lv[1].ammo[7]=-1
+g.g_GameOpts.mis[2].lv[1].ammo[8]=-1
+g.g_GameOpts.mis[2].lv[1].ammo[9]=-1
+g.g_GameOpts.mis[2].lv[1].ammo[10]=-1
+g.g_GameOpts.mis[2].lv[1].ammo[11]=-1
+g.g_GameOpts.mis[2].lv[1].ammo[12]=-1
+g.g_GameOpts.mis[2].lv[1].rating=-1
+g.g_GameOpts.mis[2].lv[1].health=0
+g.g_GameOpts.mis[2].lv[1].open=0
+g.g_GameOpts.mis[2].lv[2].ammo[0]=-1
+g.g_GameOpts.mis[2].lv[2].ammo[1]=-1
+g.g_GameOpts.mis[2].lv[2].ammo[2]=-1
+g.g_GameOpts.mis[2].lv[2].ammo[3]=-1
+g.g_GameOpts.mis[2].lv[2].ammo[4]=-1
+g.g_GameOpts.mis[2].lv[2].ammo[5]=-1
+g.g_GameOpts.mis[2].lv[2].ammo[6]=-1
+g.g_GameOpts.mis[2].lv[2].ammo[7]=-1
+g.g_GameOpts.mis[2].lv[2].ammo[8]=-1
+g.g_GameOpts.mis[2].lv[2].ammo[9]=-1
+g.g_GameOpts.mis[2].lv[2].ammo[10]=-1
+g.g_GameOpts.mis[2].lv[2].ammo[11]=-1
+g.g_GameOpts.mis[2].lv[2].ammo[12]=-1
+g.g_GameOpts.mis[2].lv[2].rating=-1
+g.g_GameOpts.mis[2].lv[2].health=0
+g.g_GameOpts.mis[2].lv[2].open=0
+g.g_GameOpts.mis[2].lv[3].ammo[0]=-1
+g.g_GameOpts.mis[2].lv[3].ammo[1]=-1
+g.g_GameOpts.mis[2].lv[3].ammo[2]=-1
+g.g_GameOpts.mis[2].lv[3].ammo[3]=-1
+g.g_GameOpts.mis[2].lv[3].ammo[4]=-1
+g.g_GameOpts.mis[2].lv[3].ammo[5]=-1
+g.g_GameOpts.mis[2].lv[3].ammo[6]=-1
+g.g_GameOpts.mis[2].lv[3].ammo[7]=-1
+g.g_GameOpts.mis[2].lv[3].ammo[8]=-1
+g.g_GameOpts.mis[2].lv[3].ammo[9]=-1
+g.g_GameOpts.mis[2].lv[3].ammo[10]=-1
+g.g_GameOpts.mis[2].lv[3].ammo[11]=-1
+g.g_GameOpts.mis[2].lv[3].ammo[12]=-1
+g.g_GameOpts.mis[2].lv[3].rating=-1
+g.g_GameOpts.mis[2].lv[3].health=0
+g.g_GameOpts.mis[2].lv[3].open=0
+g.g_GameOpts.mis[2].done=0
+g.g_GameOpts.mis[2].played=0
+g.g_GameOpts.mis[3].lv[0].ammo[0]=-1
+g.g_GameOpts.mis[3].lv[0].ammo[1]=-1
+g.g_GameOpts.mis[3].lv[0].ammo[2]=-1
+g.g_GameOpts.mis[3].lv[0].ammo[3]=-1
+g.g_GameOpts.mis[3].lv[0].ammo[4]=-1
+g.g_GameOpts.mis[3].lv[0].ammo[5]=-1
+g.g_GameOpts.mis[3].lv[0].ammo[6]=-1
+g.g_GameOpts.mis[3].lv[0].ammo[7]=-1
+g.g_GameOpts.mis[3].lv[0].ammo[8]=-1
+g.g_GameOpts.mis[3].lv[0].ammo[9]=-1
+g.g_GameOpts.mis[3].lv[0].ammo[10]=-1
+g.g_GameOpts.mis[3].lv[0].ammo[11]=-1
+g.g_GameOpts.mis[3].lv[0].ammo[12]=-1
+g.g_GameOpts.mis[3].lv[0].rating=-1
+g.g_GameOpts.mis[3].lv[0].health=8388608
+g.g_GameOpts.mis[3].lv[0].open=0
+g.g_GameOpts.mis[3].lv[1].ammo[0]=-1
+g.g_GameOpts.mis[3].lv[1].ammo[1]=-1
+g.g_GameOpts.mis[3].lv[1].ammo[2]=-1
+g.g_GameOpts.mis[3].lv[1].ammo[3]=-1
+g.g_GameOpts.mis[3].lv[1].ammo[4]=-1
+g.g_GameOpts.mis[3].lv[1].ammo[5]=-1
+g.g_GameOpts.mis[3].lv[1].ammo[6]=-1
+g.g_GameOpts.mis[3].lv[1].ammo[7]=-1
+g.g_GameOpts.mis[3].lv[1].ammo[8]=-1
+g.g_GameOpts.mis[3].lv[1].ammo[9]=-1
+g.g_GameOpts.mis[3].lv[1].ammo[10]=-1
+g.g_GameOpts.mis[3].lv[1].ammo[11]=-1
+g.g_GameOpts.mis[3].lv[1].ammo[12]=-1
+g.g_GameOpts.mis[3].lv[1].rating=-1
+g.g_GameOpts.mis[3].lv[1].health=0
+g.g_GameOpts.mis[3].lv[1].open=0
+g.g_GameOpts.mis[3].lv[2].ammo[0]=-1
+g.g_GameOpts.mis[3].lv[2].ammo[1]=-1
+g.g_GameOpts.mis[3].lv[2].ammo[2]=-1
+g.g_GameOpts.mis[3].lv[2].ammo[3]=-1
+g.g_GameOpts.mis[3].lv[2].ammo[4]=-1
+g.g_GameOpts.mis[3].lv[2].ammo[5]=-1
+g.g_GameOpts.mis[3].lv[2].ammo[6]=-1
+g.g_GameOpts.mis[3].lv[2].ammo[7]=-1
+g.g_GameOpts.mis[3].lv[2].ammo[8]=-1
+g.g_GameOpts.mis[3].lv[2].ammo[9]=-1
+g.g_GameOpts.mis[3].lv[2].ammo[10]=-1
+g.g_GameOpts.mis[3].lv[2].ammo[11]=-1
+g.g_GameOpts.mis[3].lv[2].ammo[12]=-1
+g.g_GameOpts.mis[3].lv[2].rating=-1
+g.g_GameOpts.mis[3].lv[2].health=0
+g.g_GameOpts.mis[3].lv[2].open=0
+g.g_GameOpts.mis[3].lv[3].ammo[0]=-1
+g.g_GameOpts.mis[3].lv[3].ammo[1]=-1
+g.g_GameOpts.mis[3].lv[3].ammo[2]=-1
+g.g_GameOpts.mis[3].lv[3].ammo[3]=-1
+g.g_GameOpts.mis[3].lv[3].ammo[4]=-1
+g.g_GameOpts.mis[3].lv[3].ammo[5]=-1
+g.g_GameOpts.mis[3].lv[3].ammo[6]=-1
+g.g_GameOpts.mis[3].lv[3].ammo[7]=-1
+g.g_GameOpts.mis[3].lv[3].ammo[8]=-1
+g.g_GameOpts.mis[3].lv[3].ammo[9]=-1
+g.g_GameOpts.mis[3].lv[3].ammo[10]=-1
+g.g_GameOpts.mis[3].lv[3].ammo[11]=-1
+g.g_GameOpts.mis[3].lv[3].ammo[12]=-1
+g.g_GameOpts.mis[3].lv[3].rating=-1
+g.g_GameOpts.mis[3].lv[3].health=0
+g.g_GameOpts.mis[3].lv[3].open=0
+g.g_GameOpts.mis[3].done=0
+g.g_GameOpts.mis[3].played=0
+g.g_GameOpts.mis[4].lv[0].ammo[0]=-1
+g.g_GameOpts.mis[4].lv[0].ammo[1]=-1
+g.g_GameOpts.mis[4].lv[0].ammo[2]=-1
+g.g_GameOpts.mis[4].lv[0].ammo[3]=-1
+g.g_GameOpts.mis[4].lv[0].ammo[4]=-1
+g.g_GameOpts.mis[4].lv[0].ammo[5]=-1
+g.g_GameOpts.mis[4].lv[0].ammo[6]=-1
+g.g_GameOpts.mis[4].lv[0].ammo[7]=-1
+g.g_GameOpts.mis[4].lv[0].ammo[8]=-1
+g.g_GameOpts.mis[4].lv[0].ammo[9]=-1
+g.g_GameOpts.mis[4].lv[0].ammo[10]=-1
+g.g_GameOpts.mis[4].lv[0].ammo[11]=-1
+g.g_GameOpts.mis[4].lv[0].ammo[12]=-1
+g.g_GameOpts.mis[4].lv[0].rating=-1
+g.g_GameOpts.mis[4].lv[0].health=8388608
+g.g_GameOpts.mis[4].lv[0].open=0
+g.g_GameOpts.mis[4].lv[1].ammo[0]=-1
+g.g_GameOpts.mis[4].lv[1].ammo[1]=-1
+g.g_GameOpts.mis[4].lv[1].ammo[2]=-1
+g.g_GameOpts.mis[4].lv[1].ammo[3]=-1
+g.g_GameOpts.mis[4].lv[1].ammo[4]=-1
+g.g_GameOpts.mis[4].lv[1].ammo[5]=-1
+g.g_GameOpts.mis[4].lv[1].ammo[6]=-1
+g.g_GameOpts.mis[4].lv[1].ammo[7]=-1
+g.g_GameOpts.mis[4].lv[1].ammo[8]=-1
+g.g_GameOpts.mis[4].lv[1].ammo[9]=-1
+g.g_GameOpts.mis[4].lv[1].ammo[10]=-1
+g.g_GameOpts.mis[4].lv[1].ammo[11]=-1
+g.g_GameOpts.mis[4].lv[1].ammo[12]=-1
+g.g_GameOpts.mis[4].lv[1].rating=-1
+g.g_GameOpts.mis[4].lv[1].health=0
+g.g_GameOpts.mis[4].lv[1].open=0
+g.g_GameOpts.mis[4].lv[2].ammo[0]=-1
+g.g_GameOpts.mis[4].lv[2].ammo[1]=-1
+g.g_GameOpts.mis[4].lv[2].ammo[2]=-1
+g.g_GameOpts.mis[4].lv[2].ammo[3]=-1
+g.g_GameOpts.mis[4].lv[2].ammo[4]=-1
+g.g_GameOpts.mis[4].lv[2].ammo[5]=-1
+g.g_GameOpts.mis[4].lv[2].ammo[6]=-1
+g.g_GameOpts.mis[4].lv[2].ammo[7]=-1
+g.g_GameOpts.mis[4].lv[2].ammo[8]=-1
+g.g_GameOpts.mis[4].lv[2].ammo[9]=-1
+g.g_GameOpts.mis[4].lv[2].ammo[10]=-1
+g.g_GameOpts.mis[4].lv[2].ammo[11]=-1
+g.g_GameOpts.mis[4].lv[2].ammo[12]=-1
+g.g_GameOpts.mis[4].lv[2].rating=-1
+g.g_GameOpts.mis[4].lv[2].health=0
+g.g_GameOpts.mis[4].lv[2].open=0
+g.g_GameOpts.mis[4].lv[3].ammo[0]=-1
+g.g_GameOpts.mis[4].lv[3].ammo[1]=-1
+g.g_GameOpts.mis[4].lv[3].ammo[2]=-1
+g.g_GameOpts.mis[4].lv[3].ammo[3]=-1
+g.g_GameOpts.mis[4].lv[3].ammo[4]=-1
+g.g_GameOpts.mis[4].lv[3].ammo[5]=-1
+g.g_GameOpts.mis[4].lv[3].ammo[6]=-1
+g.g_GameOpts.mis[4].lv[3].ammo[7]=-1
+g.g_GameOpts.mis[4].lv[3].ammo[8]=-1
+g.g_GameOpts.mis[4].lv[3].ammo[9]=-1
+g.g_GameOpts.mis[4].lv[3].ammo[10]=-1
+g.g_GameOpts.mis[4].lv[3].ammo[11]=-1
+g.g_GameOpts.mis[4].lv[3].ammo[12]=-1
+g.g_GameOpts.mis[4].lv[3].rating=-1
+g.g_GameOpts.mis[4].lv[3].health=0
+g.g_GameOpts.mis[4].lv[3].open=0
+g.g_GameOpts.mis[4].done=0
+g.g_GameOpts.mis[4].played=0
+g.g_GameOpts.mis[5].lv[0].ammo[0]=-1
+g.g_GameOpts.mis[5].lv[0].ammo[1]=-1
+g.g_GameOpts.mis[5].lv[0].ammo[2]=-1
+g.g_GameOpts.mis[5].lv[0].ammo[3]=-1
+g.g_GameOpts.mis[5].lv[0].ammo[4]=-1
+g.g_GameOpts.mis[5].lv[0].ammo[5]=-1
+g.g_GameOpts.mis[5].lv[0].ammo[6]=-1
+g.g_GameOpts.mis[5].lv[0].ammo[7]=-1
+g.g_GameOpts.mis[5].lv[0].ammo[8]=-1
+g.g_GameOpts.mis[5].lv[0].ammo[9]=-1
+g.g_GameOpts.mis[5].lv[0].ammo[10]=-1
+g.g_GameOpts.mis[5].lv[0].ammo[11]=-1
+g.g_GameOpts.mis[5].lv[0].ammo[12]=-1
+g.g_GameOpts.mis[5].lv[0].rating=-1
+g.g_GameOpts.mis[5].lv[0].health=8388608
+g.g_GameOpts.mis[5].lv[0].open=0
+g.g_GameOpts.mis[5].lv[1].ammo[0]=-1
+g.g_GameOpts.mis[5].lv[1].ammo[1]=-1
+g.g_GameOpts.mis[5].lv[1].ammo[2]=-1
+g.g_GameOpts.mis[5].lv[1].ammo[3]=-1
+g.g_GameOpts.mis[5].lv[1].ammo[4]=-1
+g.g_GameOpts.mis[5].lv[1].ammo[5]=-1
+g.g_GameOpts.mis[5].lv[1].ammo[6]=-1
+g.g_GameOpts.mis[5].lv[1].ammo[7]=-1
+g.g_GameOpts.mis[5].lv[1].ammo[8]=-1
+g.g_GameOpts.mis[5].lv[1].ammo[9]=-1
+g.g_GameOpts.mis[5].lv[1].ammo[10]=-1
+g.g_GameOpts.mis[5].lv[1].ammo[11]=-1
+g.g_GameOpts.mis[5].lv[1].ammo[12]=-1
+g.g_GameOpts.mis[5].lv[1].rating=-1
+g.g_GameOpts.mis[5].lv[1].health=0
+g.g_GameOpts.mis[5].lv[1].open=0
+g.g_GameOpts.mis[5].lv[2].ammo[0]=-1
+g.g_GameOpts.mis[5].lv[2].ammo[1]=-1
+g.g_GameOpts.mis[5].lv[2].ammo[2]=-1
+g.g_GameOpts.mis[5].lv[2].ammo[3]=-1
+g.g_GameOpts.mis[5].lv[2].ammo[4]=-1
+g.g_GameOpts.mis[5].lv[2].ammo[5]=-1
+g.g_GameOpts.mis[5].lv[2].ammo[6]=-1
+g.g_GameOpts.mis[5].lv[2].ammo[7]=-1
+g.g_GameOpts.mis[5].lv[2].ammo[8]=-1
+g.g_GameOpts.mis[5].lv[2].ammo[9]=-1
+g.g_GameOpts.mis[5].lv[2].ammo[10]=-1
+g.g_GameOpts.mis[5].lv[2].ammo[11]=-1
+g.g_GameOpts.mis[5].lv[2].ammo[12]=-1
+g.g_GameOpts.mis[5].lv[2].rating=-1
+g.g_GameOpts.mis[5].lv[2].health=0
+g.g_GameOpts.mis[5].lv[2].open=0
+g.g_GameOpts.mis[5].lv[3].ammo[0]=-1
+g.g_GameOpts.mis[5].lv[3].ammo[1]=-1
+g.g_GameOpts.mis[5].lv[3].ammo[2]=-1
+g.g_GameOpts.mis[5].lv[3].ammo[3]=-1
+g.g_GameOpts.mis[5].lv[3].ammo[4]=-1
+g.g_GameOpts.mis[5].lv[3].ammo[5]=-1
+g.g_GameOpts.mis[5].lv[3].ammo[6]=-1
+g.g_GameOpts.mis[5].lv[3].ammo[7]=-1
+g.g_GameOpts.mis[5].lv[3].ammo[8]=-1
+g.g_GameOpts.mis[5].lv[3].ammo[9]=-1
+g.g_GameOpts.mis[5].lv[3].ammo[10]=-1
+g.g_GameOpts.mis[5].lv[3].ammo[11]=-1
+g.g_GameOpts.mis[5].lv[3].ammo[12]=-1
+g.g_GameOpts.mis[5].lv[3].rating=-1
+g.g_GameOpts.mis[5].lv[3].health=0
+g.g_GameOpts.mis[5].lv[3].open=0
+g.g_GameOpts.mis[5].done=0
+g.g_GameOpts.mis[5].played=0
+g.g_GameOpts.mis[6].lv[0].ammo[0]=-1
+g.g_GameOpts.mis[6].lv[0].ammo[1]=-1
+g.g_GameOpts.mis[6].lv[0].ammo[2]=-1
+g.g_GameOpts.mis[6].lv[0].ammo[3]=-1
+g.g_GameOpts.mis[6].lv[0].ammo[4]=-1
+g.g_GameOpts.mis[6].lv[0].ammo[5]=-1
+g.g_GameOpts.mis[6].lv[0].ammo[6]=-1
+g.g_GameOpts.mis[6].lv[0].ammo[7]=-1
+g.g_GameOpts.mis[6].lv[0].ammo[8]=-1
+g.g_GameOpts.mis[6].lv[0].ammo[9]=-1
+g.g_GameOpts.mis[6].lv[0].ammo[10]=-1
+g.g_GameOpts.mis[6].lv[0].ammo[11]=-1
+g.g_GameOpts.mis[6].lv[0].ammo[12]=-1
+g.g_GameOpts.mis[6].lv[0].rating=-1
+g.g_GameOpts.mis[6].lv[0].health=8388608
+g.g_GameOpts.mis[6].lv[0].open=0
+g.g_GameOpts.mis[6].lv[1].ammo[0]=-1
+g.g_GameOpts.mis[6].lv[1].ammo[1]=-1
+g.g_GameOpts.mis[6].lv[1].ammo[2]=-1
+g.g_GameOpts.mis[6].lv[1].ammo[3]=-1
+g.g_GameOpts.mis[6].lv[1].ammo[4]=-1
+g.g_GameOpts.mis[6].lv[1].ammo[5]=-1
+g.g_GameOpts.mis[6].lv[1].ammo[6]=-1
+g.g_GameOpts.mis[6].lv[1].ammo[7]=-1
+g.g_GameOpts.mis[6].lv[1].ammo[8]=-1
+g.g_GameOpts.mis[6].lv[1].ammo[9]=-1
+g.g_GameOpts.mis[6].lv[1].ammo[10]=-1
+g.g_GameOpts.mis[6].lv[1].ammo[11]=-1
+g.g_GameOpts.mis[6].lv[1].ammo[12]=-1
+g.g_GameOpts.mis[6].lv[1].rating=-1
+g.g_GameOpts.mis[6].lv[1].health=0
+g.g_GameOpts.mis[6].lv[1].open=0
+g.g_GameOpts.mis[6].lv[2].ammo[0]=-1
+g.g_GameOpts.mis[6].lv[2].ammo[1]=-1
+g.g_GameOpts.mis[6].lv[2].ammo[2]=-1
+g.g_GameOpts.mis[6].lv[2].ammo[3]=-1
+g.g_GameOpts.mis[6].lv[2].ammo[4]=-1
+g.g_GameOpts.mis[6].lv[2].ammo[5]=-1
+g.g_GameOpts.mis[6].lv[2].ammo[6]=-1
+g.g_GameOpts.mis[6].lv[2].ammo[7]=-1
+g.g_GameOpts.mis[6].lv[2].ammo[8]=-1
+g.g_GameOpts.mis[6].lv[2].ammo[9]=-1
+g.g_GameOpts.mis[6].lv[2].ammo[10]=-1
+g.g_GameOpts.mis[6].lv[2].ammo[11]=-1
+g.g_GameOpts.mis[6].lv[2].ammo[12]=-1
+g.g_GameOpts.mis[6].lv[2].rating=-1
+g.g_GameOpts.mis[6].lv[2].health=0
+g.g_GameOpts.mis[6].lv[2].open=0
+g.g_GameOpts.mis[6].lv[3].ammo[0]=-1
+g.g_GameOpts.mis[6].lv[3].ammo[1]=-1
+g.g_GameOpts.mis[6].lv[3].ammo[2]=-1
+g.g_GameOpts.mis[6].lv[3].ammo[3]=-1
+g.g_GameOpts.mis[6].lv[3].ammo[4]=-1
+g.g_GameOpts.mis[6].lv[3].ammo[5]=-1
+g.g_GameOpts.mis[6].lv[3].ammo[6]=-1
+g.g_GameOpts.mis[6].lv[3].ammo[7]=-1
+g.g_GameOpts.mis[6].lv[3].ammo[8]=-1
+g.g_GameOpts.mis[6].lv[3].ammo[9]=-1
+g.g_GameOpts.mis[6].lv[3].ammo[10]=-1
+g.g_GameOpts.mis[6].lv[3].ammo[11]=-1
+g.g_GameOpts.mis[6].lv[3].ammo[12]=-1
+g.g_GameOpts.mis[6].lv[3].rating=-1
+g.g_GameOpts.mis[6].lv[3].health=0
+g.g_GameOpts.mis[6].lv[3].open=0
+g.g_GameOpts.mis[6].done=0
+g.g_GameOpts.mis[6].played=0
+g.g_GameOpts.mis[7].lv[0].ammo[0]=-1
+g.g_GameOpts.mis[7].lv[0].ammo[1]=-1
+g.g_GameOpts.mis[7].lv[0].ammo[2]=-1
+g.g_GameOpts.mis[7].lv[0].ammo[3]=-1
+g.g_GameOpts.mis[7].lv[0].ammo[4]=-1
+g.g_GameOpts.mis[7].lv[0].ammo[5]=-1
+g.g_GameOpts.mis[7].lv[0].ammo[6]=-1
+g.g_GameOpts.mis[7].lv[0].ammo[7]=-1
+g.g_GameOpts.mis[7].lv[0].ammo[8]=-1
+g.g_GameOpts.mis[7].lv[0].ammo[9]=-1
+g.g_GameOpts.mis[7].lv[0].ammo[10]=-1
+g.g_GameOpts.mis[7].lv[0].ammo[11]=-1
+g.g_GameOpts.mis[7].lv[0].ammo[12]=-1
+g.g_GameOpts.mis[7].lv[0].rating=-1
+g.g_GameOpts.mis[7].lv[0].health=8388608
+g.g_GameOpts.mis[7].lv[0].open=0
+g.g_GameOpts.mis[7].lv[1].ammo[0]=-1
+g.g_GameOpts.mis[7].lv[1].ammo[1]=-1
+g.g_GameOpts.mis[7].lv[1].ammo[2]=-1
+g.g_GameOpts.mis[7].lv[1].ammo[3]=-1
+g.g_GameOpts.mis[7].lv[1].ammo[4]=-1
+g.g_GameOpts.mis[7].lv[1].ammo[5]=-1
+g.g_GameOpts.mis[7].lv[1].ammo[6]=-1
+g.g_GameOpts.mis[7].lv[1].ammo[7]=-1
+g.g_GameOpts.mis[7].lv[1].ammo[8]=-1
+g.g_GameOpts.mis[7].lv[1].ammo[9]=-1
+g.g_GameOpts.mis[7].lv[1].ammo[10]=-1
+g.g_GameOpts.mis[7].lv[1].ammo[11]=-1
+g.g_GameOpts.mis[7].lv[1].ammo[12]=-1
+g.g_GameOpts.mis[7].lv[1].rating=-1
+g.g_GameOpts.mis[7].lv[1].health=0
+g.g_GameOpts.mis[7].lv[1].open=0
+g.g_GameOpts.mis[7].lv[2].ammo[0]=-1
+g.g_GameOpts.mis[7].lv[2].ammo[1]=-1
+g.g_GameOpts.mis[7].lv[2].ammo[2]=-1
+g.g_GameOpts.mis[7].lv[2].ammo[3]=-1
+g.g_GameOpts.mis[7].lv[2].ammo[4]=-1
+g.g_GameOpts.mis[7].lv[2].ammo[5]=-1
+g.g_GameOpts.mis[7].lv[2].ammo[6]=-1
+g.g_GameOpts.mis[7].lv[2].ammo[7]=-1
+g.g_GameOpts.mis[7].lv[2].ammo[8]=-1
+g.g_GameOpts.mis[7].lv[2].ammo[9]=-1
+g.g_GameOpts.mis[7].lv[2].ammo[10]=-1
+g.g_GameOpts.mis[7].lv[2].ammo[11]=-1
+g.g_GameOpts.mis[7].lv[2].ammo[12]=-1
+g.g_GameOpts.mis[7].lv[2].rating=-1
+g.g_GameOpts.mis[7].lv[2].health=0
+g.g_GameOpts.mis[7].lv[2].open=0
+g.g_GameOpts.mis[7].lv[3].ammo[0]=-1
+g.g_GameOpts.mis[7].lv[3].ammo[1]=-1
+g.g_GameOpts.mis[7].lv[3].ammo[2]=-1
+g.g_GameOpts.mis[7].lv[3].ammo[3]=-1
+g.g_GameOpts.mis[7].lv[3].ammo[4]=-1
+g.g_GameOpts.mis[7].lv[3].ammo[5]=-1
+g.g_GameOpts.mis[7].lv[3].ammo[6]=-1
+g.g_GameOpts.mis[7].lv[3].ammo[7]=-1
+g.g_GameOpts.mis[7].lv[3].ammo[8]=-1
+g.g_GameOpts.mis[7].lv[3].ammo[9]=-1
+g.g_GameOpts.mis[7].lv[3].ammo[10]=-1
+g.g_GameOpts.mis[7].lv[3].ammo[11]=-1
+g.g_GameOpts.mis[7].lv[3].ammo[12]=-1
+g.g_GameOpts.mis[7].lv[3].rating=-1
+g.g_GameOpts.mis[7].lv[3].health=0
+g.g_GameOpts.mis[7].lv[3].open=0
+g.g_GameOpts.mis[7].done=0
+g.g_GameOpts.mis[7].played=0
+g.g_GameOpts.mis[8].lv[0].ammo[0]=-1
+g.g_GameOpts.mis[8].lv[0].ammo[1]=-1
+g.g_GameOpts.mis[8].lv[0].ammo[2]=-1
+g.g_GameOpts.mis[8].lv[0].ammo[3]=-1
+g.g_GameOpts.mis[8].lv[0].ammo[4]=-1
+g.g_GameOpts.mis[8].lv[0].ammo[5]=-1
+g.g_GameOpts.mis[8].lv[0].ammo[6]=-1
+g.g_GameOpts.mis[8].lv[0].ammo[7]=-1
+g.g_GameOpts.mis[8].lv[0].ammo[8]=-1
+g.g_GameOpts.mis[8].lv[0].ammo[9]=-1
+g.g_GameOpts.mis[8].lv[0].ammo[10]=-1
+g.g_GameOpts.mis[8].lv[0].ammo[11]=-1
+g.g_GameOpts.mis[8].lv[0].ammo[12]=-1
+g.g_GameOpts.mis[8].lv[0].rating=-1
+g.g_GameOpts.mis[8].lv[0].health=8388608
+g.g_GameOpts.mis[8].lv[0].open=0
+g.g_GameOpts.mis[8].lv[1].ammo[0]=-1
+g.g_GameOpts.mis[8].lv[1].ammo[1]=-1
+g.g_GameOpts.mis[8].lv[1].ammo[2]=-1
+g.g_GameOpts.mis[8].lv[1].ammo[3]=-1
+g.g_GameOpts.mis[8].lv[1].ammo[4]=-1
+g.g_GameOpts.mis[8].lv[1].ammo[5]=-1
+g.g_GameOpts.mis[8].lv[1].ammo[6]=-1
+g.g_GameOpts.mis[8].lv[1].ammo[7]=-1
+g.g_GameOpts.mis[8].lv[1].ammo[8]=-1
+g.g_GameOpts.mis[8].lv[1].ammo[9]=-1
+g.g_GameOpts.mis[8].lv[1].ammo[10]=-1
+g.g_GameOpts.mis[8].lv[1].ammo[11]=-1
+g.g_GameOpts.mis[8].lv[1].ammo[12]=-1
+g.g_GameOpts.mis[8].lv[1].rating=-1
+g.g_GameOpts.mis[8].lv[1].health=0
+g.g_GameOpts.mis[8].lv[1].open=0
+g.g_GameOpts.mis[8].lv[2].ammo[0]=-1
+g.g_GameOpts.mis[8].lv[2].ammo[1]=-1
+g.g_GameOpts.mis[8].lv[2].ammo[2]=-1
+g.g_GameOpts.mis[8].lv[2].ammo[3]=-1
+g.g_GameOpts.mis[8].lv[2].ammo[4]=-1
+g.g_GameOpts.mis[8].lv[2].ammo[5]=-1
+g.g_GameOpts.mis[8].lv[2].ammo[6]=-1
+g.g_GameOpts.mis[8].lv[2].ammo[7]=-1
+g.g_GameOpts.mis[8].lv[2].ammo[8]=-1
+g.g_GameOpts.mis[8].lv[2].ammo[9]=-1
+g.g_GameOpts.mis[8].lv[2].ammo[10]=-1
+g.g_GameOpts.mis[8].lv[2].ammo[11]=-1
+g.g_GameOpts.mis[8].lv[2].ammo[12]=-1
+g.g_GameOpts.mis[8].lv[2].rating=-1
+g.g_GameOpts.mis[8].lv[2].health=0
+g.g_GameOpts.mis[8].lv[2].open=0
+g.g_GameOpts.mis[8].lv[3].ammo[0]=-1
+g.g_GameOpts.mis[8].lv[3].ammo[1]=-1
+g.g_GameOpts.mis[8].lv[3].ammo[2]=-1
+g.g_GameOpts.mis[8].lv[3].ammo[3]=-1
+g.g_GameOpts.mis[8].lv[3].ammo[4]=-1
+g.g_GameOpts.mis[8].lv[3].ammo[5]=-1
+g.g_GameOpts.mis[8].lv[3].ammo[6]=-1
+g.g_GameOpts.mis[8].lv[3].ammo[7]=-1
+g.g_GameOpts.mis[8].lv[3].ammo[8]=-1
+g.g_GameOpts.mis[8].lv[3].ammo[9]=-1
+g.g_GameOpts.mis[8].lv[3].ammo[10]=-1
+g.g_GameOpts.mis[8].lv[3].ammo[11]=-1
+g.g_GameOpts.mis[8].lv[3].ammo[12]=-1
+g.g_GameOpts.mis[8].lv[3].rating=-1
+g.g_GameOpts.mis[8].lv[3].health=0
+g.g_GameOpts.mis[8].lv[3].open=0
+g.g_GameOpts.mis[8].done=0
+g.g_GameOpts.mis[8].played=0
+g.g_GameOpts.mis[9].lv[0].ammo[0]=-1
+g.g_GameOpts.mis[9].lv[0].ammo[1]=-1
+g.g_GameOpts.mis[9].lv[0].ammo[2]=-1
+g.g_GameOpts.mis[9].lv[0].ammo[3]=-1
+g.g_GameOpts.mis[9].lv[0].ammo[4]=-1
+g.g_GameOpts.mis[9].lv[0].ammo[5]=-1
+g.g_GameOpts.mis[9].lv[0].ammo[6]=-1
+g.g_GameOpts.mis[9].lv[0].ammo[7]=-1
+g.g_GameOpts.mis[9].lv[0].ammo[8]=-1
+g.g_GameOpts.mis[9].lv[0].ammo[9]=-1
+g.g_GameOpts.mis[9].lv[0].ammo[10]=-1
+g.g_GameOpts.mis[9].lv[0].ammo[11]=-1
+g.g_GameOpts.mis[9].lv[0].ammo[12]=-1
+g.g_GameOpts.mis[9].lv[0].rating=-1
+g.g_GameOpts.mis[9].lv[0].health=8388608
+g.g_GameOpts.mis[9].lv[0].open=0
+g.g_GameOpts.mis[9].lv[1].ammo[0]=-1
+g.g_GameOpts.mis[9].lv[1].ammo[1]=-1
+g.g_GameOpts.mis[9].lv[1].ammo[2]=-1
+g.g_GameOpts.mis[9].lv[1].ammo[3]=-1
+g.g_GameOpts.mis[9].lv[1].ammo[4]=-1
+g.g_GameOpts.mis[9].lv[1].ammo[5]=-1
+g.g_GameOpts.mis[9].lv[1].ammo[6]=-1
+g.g_GameOpts.mis[9].lv[1].ammo[7]=-1
+g.g_GameOpts.mis[9].lv[1].ammo[8]=-1
+g.g_GameOpts.mis[9].lv[1].ammo[9]=-1
+g.g_GameOpts.mis[9].lv[1].ammo[10]=-1
+g.g_GameOpts.mis[9].lv[1].ammo[11]=-1
+g.g_GameOpts.mis[9].lv[1].ammo[12]=-1
+g.g_GameOpts.mis[9].lv[1].rating=-1
+g.g_GameOpts.mis[9].lv[1].health=0
+g.g_GameOpts.mis[9].lv[1].open=0
+g.g_GameOpts.mis[9].lv[2].ammo[0]=-1
+g.g_GameOpts.mis[9].lv[2].ammo[1]=-1
+g.g_GameOpts.mis[9].lv[2].ammo[2]=-1
+g.g_GameOpts.mis[9].lv[2].ammo[3]=-1
+g.g_GameOpts.mis[9].lv[2].ammo[4]=-1
+g.g_GameOpts.mis[9].lv[2].ammo[5]=-1
+g.g_GameOpts.mis[9].lv[2].ammo[6]=-1
+g.g_GameOpts.mis[9].lv[2].ammo[7]=-1
+g.g_GameOpts.mis[9].lv[2].ammo[8]=-1
+g.g_GameOpts.mis[9].lv[2].ammo[9]=-1
+g.g_GameOpts.mis[9].lv[2].ammo[10]=-1
+g.g_GameOpts.mis[9].lv[2].ammo[11]=-1
+g.g_GameOpts.mis[9].lv[2].ammo[12]=-1
+g.g_GameOpts.mis[9].lv[2].rating=-1
+g.g_GameOpts.mis[9].lv[2].health=0
+g.g_GameOpts.mis[9].lv[2].open=0
+g.g_GameOpts.mis[9].lv[3].ammo[0]=-1
+g.g_GameOpts.mis[9].lv[3].ammo[1]=-1
+g.g_GameOpts.mis[9].lv[3].ammo[2]=-1
+g.g_GameOpts.mis[9].lv[3].ammo[3]=-1
+g.g_GameOpts.mis[9].lv[3].ammo[4]=-1
+g.g_GameOpts.mis[9].lv[3].ammo[5]=-1
+g.g_GameOpts.mis[9].lv[3].ammo[6]=-1
+g.g_GameOpts.mis[9].lv[3].ammo[7]=-1
+g.g_GameOpts.mis[9].lv[3].ammo[8]=-1
+g.g_GameOpts.mis[9].lv[3].ammo[9]=-1
+g.g_GameOpts.mis[9].lv[3].ammo[10]=-1
+g.g_GameOpts.mis[9].lv[3].ammo[11]=-1
+g.g_GameOpts.mis[9].lv[3].ammo[12]=-1
+g.g_GameOpts.mis[9].lv[3].rating=-1
+g.g_GameOpts.mis[9].lv[3].health=0
+g.g_GameOpts.mis[9].lv[3].open=0
+g.g_GameOpts.mis[9].done=0
+g.g_GameOpts.mis[9].played=0
+g.g_GameOpts.magicEnd[0]=77
+g.g_GameOpts.magicEnd[1]=79
+g.g_GameOpts.magicEnd[2]=72
+g.g_GameOpts.magicEnd[3]=0
+g.g_GameOpts.pad780[0]=0
+g.g_GameOpts.pad780[1]=0
+g.g_GameOpts.pad780[2]=0
+g.g_GameOpts.pad780[3]=0
+g.g_GameOpts.pad780[4]=0
+g.g_GameOpts.pad780[5]=0
+g.g_GameOpts.pad780[6]=0
+g.g_GameOpts.pad780[7]=0
+g.g_GameOpts.resultHealth=0
+g.g_GameOpts.resultComplete=0
+g.g_LevelHitsPart16=0
+g.g_LevelPropsBroken=0
+g.g_LevelResult.numObjectives=0
+g.g_LevelResult.numDone=0
+g.g_LevelResult.unused2[0]=0
+g.g_LevelResult.unused2[1]=0
+g.g_LevelResult.unused2[2]=0
+g.g_LevelResult.unused2[3]=0
+g.g_LevelResult.pad6[0]=0
+g.g_LevelResult.pad6[1]=0
+g.g_LevelResult.health=0
+g.g_LevelResult.complete=0
+g.g_Missions[0].slot=0
+g.g_Missions[0].level=0
+g.g_Missions[0].levelCount=3
+g.g_Missions[1].slot=1
+g.g_Missions[1].level=0
+g.g_Missions[1].levelCount=4
+g.g_Missions[2].slot=2
+g.g_Missions[2].level=0
+g.g_Missions[2].levelCount=4
+g.g_Missions[3].slot=3
+g.g_Missions[3].level=0
+g.g_Missions[3].levelCount=3
+g.g_Missions[4].slot=4
+g.g_Missions[4].level=0
+g.g_Missions[4].levelCount=4
+g.g_Missions[5].slot=6
+g.g_Missions[5].level=0
+g.g_Missions[5].levelCount=3
+g.g_Missions[6].slot=7
+g.g_Missions[6].level=0
+g.g_Missions[6].levelCount=3
+g.g_Missions[7].slot=8
+g.g_Missions[7].level=0
+g.g_Missions[7].levelCount=3
+g.g_LevelExitReason=4
+g.g_ShowLegal=0
+g.g_TitleCount=2
+g.g_MultStage=0
+g.g_MultChar1=x86:00000001
+g.g_MultChar2=0
+g.g_LaunchLevel=0
+g.g_LaunchMission=0
+g.g_UnsavedProgress=0
+g.g_PlayerNamed=0
+g.g_LevelShots=0
+g.g_LevelHits=0
+g.g_LevelHitsTaken=0
+g.g_LevelHitsHead=0
+g.g_LevelHitsPart5=0
+g.g_LevelHitsPart6=0
+g.g_LevelHitsPart1=0
+g.g_LevelHitsPart2=0
+g.g_LevelHitsPart8=0
+g.g_LevelHitsPart10=0
+g.g_LevelHitsPart11=0
+g.g_LevelHitsPart12=0
+g.g_LevelHitsPart13=0
+g.g_LevelHitsPart14=0
+g.g_LaunchMode=0
+g.g_FileBuffer=ram:801223D0
+g.g_CurPlayer=0
+g.g_CalibStick=0
+g.g_CardFile.name[0]=0
+g.g_CardFile.name[1]=0
+g.g_CardFile.name[2]=0
+g.g_CardFile.name[3]=0
+g.g_CardFile.name[4]=0
+g.g_CardFile.name[5]=0
+g.g_CardFile.name[6]=0
+g.g_CardFile.name[7]=0
+g.g_CardFile.name[8]=0
+g.g_CardFile.name[9]=0
+g.g_CardFile.name[10]=0
+g.g_CardFile.name[11]=0
+g.g_CardFile.name[12]=0
+g.g_CardFile.name[13]=0
+g.g_CardFile.name[14]=0
+g.g_CardFile.name[15]=0
+g.g_CardFile.name[16]=0
+g.g_CardFile.name[17]=0
+g.g_CardFile.name[18]=0
+g.g_CardFile.name[19]=0
+g.g_CardFile.name[20]=0
+g.g_CardFile.name[21]=0
+g.g_CardFile.name[22]=0
+g.g_CardFile.name[23]=0
+g.g_CardFile.data=0
+g.g_CardFile.size=0
+g.g_CardFile.offset=0
+g.g_CardFile.title[0]=0
+g.g_CardFile.title[1]=0
+g.g_CardFile.title[2]=0
+g.g_CardFile.title[3]=0
+g.g_CardFile.title[4]=0
+g.g_CardFile.title[5]=0
+g.g_CardFile.title[6]=0
+g.g_CardFile.title[7]=0
+g.g_CardFile.title[8]=0
+g.g_CardFile.title[9]=0
+g.g_CardFile.title[10]=0
+g.g_CardFile.title[11]=0
+g.g_CardFile.title[12]=0
+g.g_CardFile.title[13]=0
+g.g_CardFile.title[14]=0
+g.g_CardFile.title[15]=0
+g.g_CardFile.title[16]=0
+g.g_CardFile.title[17]=0
+g.g_CardFile.title[18]=0
+g.g_CardFile.title[19]=0
+g.g_CardFile.title[20]=0
+g.g_CardFile.title[21]=0
+g.g_CardFile.title[22]=0
+g.g_CardFile.title[23]=0
+g.g_CardFile.title[24]=0
+g.g_CardFile.title[25]=0
+g.g_CardFile.title[26]=0
+g.g_CardFile.title[27]=0
+g.g_CardFile.title[28]=0
+g.g_CardFile.title[29]=0
+g.g_CardFile.title[30]=0
+g.g_CardFile.title[31]=0
+g.g_CardFile.titleSjis[0]=0
+g.g_CardFile.titleSjis[1]=0
+g.g_CardFile.titleSjis[2]=0
+g.g_CardFile.titleSjis[3]=0
+g.g_CardFile.titleSjis[4]=0
+g.g_CardFile.titleSjis[5]=0
+g.g_CardFile.titleSjis[6]=0
+g.g_CardFile.titleSjis[7]=0
+g.g_CardFile.titleSjis[8]=0
+g.g_CardFile.titleSjis[9]=0
+g.g_CardFile.titleSjis[10]=0
+g.g_CardFile.titleSjis[11]=0
+g.g_CardFile.titleSjis[12]=0
+g.g_CardFile.titleSjis[13]=0
+g.g_CardFile.titleSjis[14]=0
+g.g_CardFile.titleSjis[15]=0
+g.g_CardFile.titleSjis[16]=0
+g.g_CardFile.titleSjis[17]=0
+g.g_CardFile.titleSjis[18]=0
+g.g_CardFile.titleSjis[19]=0
+g.g_CardFile.titleSjis[20]=0
+g.g_CardFile.titleSjis[21]=0
+g.g_CardFile.titleSjis[22]=0
+g.g_CardFile.titleSjis[23]=0
+g.g_CardFile.titleSjis[24]=0
+g.g_CardFile.titleSjis[25]=0
+g.g_CardFile.titleSjis[26]=0
+g.g_CardFile.titleSjis[27]=0
+g.g_CardFile.titleSjis[28]=0
+g.g_CardFile.titleSjis[29]=0
+g.g_CardFile.titleSjis[30]=0
+g.g_CardFile.titleSjis[31]=0
+g.g_CardFile.titleSjis[32]=0
+g.g_CardFile.titleSjis[33]=0
+g.g_CardFile.titleSjis[34]=0
+g.g_CardFile.titleSjis[35]=0
+g.g_CardFile.titleSjis[36]=0
+g.g_CardFile.titleSjis[37]=0
+g.g_CardFile.titleSjis[38]=0
+g.g_CardFile.titleSjis[39]=0
+g.g_CardFile.titleSjis[40]=0
+g.g_CardFile.titleSjis[41]=0
+g.g_CardFile.titleSjis[42]=0
+g.g_CardFile.titleSjis[43]=0
+g.g_CardFile.titleSjis[44]=0
+g.g_CardFile.titleSjis[45]=0
+g.g_CardFile.titleSjis[46]=0
+g.g_CardFile.titleSjis[47]=0
+g.g_CardFile.titleSjis[48]=0
+g.g_CardFile.titleSjis[49]=0
+g.g_CardFile.titleSjis[50]=0
+g.g_CardFile.titleSjis[51]=0
+g.g_CardFile.titleSjis[52]=0
+g.g_CardFile.titleSjis[53]=0
+g.g_CardFile.titleSjis[54]=0
+g.g_CardFile.titleSjis[55]=0
+g.g_CardFile.titleSjis[56]=0
+g.g_CardFile.titleSjis[57]=0
+g.g_CardFile.titleSjis[58]=0
+g.g_CardFile.titleSjis[59]=0
+g.g_CardFile.titleSjis[60]=0
+g.g_CardFile.titleSjis[61]=0
+g.g_CardFile.titleSjis[62]=0
+g.g_CardFile.titleSjis[63]=0
+g.g_CardFile.iconClut=0
+g.g_CardFile.icon0=0
+g.g_CardFile.icon1=0
+g.g_CardFile.icon2=0
+g.g_CardBusy=0
+g.g_pCurMenu=ram:801A57E0
+g.g_pMenuFirst=ram:801A57E0
+g.g_PulseOff=0
+g.g_MenuError=0
+g.g_InputEnabled=1
+g.g_Fade.fromR=0
+g.g_Fade.fromG=0
+g.g_Fade.fromB=0
+g.g_Fade.pad3[0]=0
+g.g_Fade.toR=0
+g.g_Fade.toG=0
+g.g_Fade.toB=0
+g.g_Fade.pad7[0]=0
+g.g_Fade.curR=0
+g.g_Fade.curG=0
+g.g_Fade.curB=0
+g.g_Fade.padB[0]=0
+g.g_Fade.padB[1]=0
+g.g_Fade.padB[2]=0
+g.g_Fade.padB[3]=0
+g.g_Fade.padB[4]=0
+g.g_Fade.padB[5]=0
+g.g_Fade.padB[6]=0
+g.g_Fade.padB[7]=0
+g.g_Fade.padB[8]=0
+g.g_Fade.padB[9]=0
+g.g_Fade.padB[10]=0
+g.g_Fade.padB[11]=0
+g.g_Fade.padB[12]=0
+g.g_Fade.padB[13]=0
+g.g_Fade.padB[14]=0
+g.g_Fade.padB[15]=0
+g.g_Fade.padB[16]=0
+g.g_Fade.padB[17]=0
+g.g_Fade.padB[18]=0
+g.g_Fade.padB[19]=0
+g.g_Fade.padB[20]=0
+g.g_Fade.padB[21]=0
+g.g_Fade.padB[22]=0
+g.g_Fade.padB[23]=0
+g.g_Fade.padB[24]=0
+g.g_Fade.padB[25]=0
+g.g_Fade.padB[26]=0
+g.g_Fade.padB[27]=0
+g.g_Fade.padB[28]=0
+g.g_Fade.padB[29]=0
+g.g_Fade.padB[30]=0
+g.g_Fade.padB[31]=0
+g.g_Fade.padB[32]=0
+g.g_Fade.frames=0
+g.g_Fade.pos=0
+g.g_Fade.flip=0
+g.g_Fade.pad35[0]=0
+g.g_Fade.pad35[1]=0
+g.g_Fade.pad35[2]=0
+g.g_Fade.mode[0].tag=0
+g.g_Fade.mode[0].code=0
+g.g_Fade.mode[1].tag=0
+g.g_Fade.mode[1].code=0
+g.g_Fade.quad[0].tag=0
+g.g_Fade.quad[0].r0=0
+g.g_Fade.quad[0].g0=0
+g.g_Fade.quad[0].b0=0
+g.g_Fade.quad[0].code=0
+g.g_Fade.quad[0].x0=0
+g.g_Fade.quad[0].y0=0
+g.g_Fade.quad[0].x1=0
+g.g_Fade.quad[0].y1=0
+g.g_Fade.quad[0].x2=0
+g.g_Fade.quad[0].y2=0
+g.g_Fade.quad[0].x3=0
+g.g_Fade.quad[0].y3=0
+g.g_Fade.quad[1].tag=0
+g.g_Fade.quad[1].r0=0
+g.g_Fade.quad[1].g0=0
+g.g_Fade.quad[1].b0=0
+g.g_Fade.quad[1].code=0
+g.g_Fade.quad[1].x0=0
+g.g_Fade.quad[1].y0=0
+g.g_Fade.quad[1].x1=0
+g.g_Fade.quad[1].y1=0
+g.g_Fade.quad[1].x2=0
+g.g_Fade.quad[1].y2=0
+g.g_Fade.quad[1].x3=0
+g.g_Fade.quad[1].y3=0
+g.g_Fade.done=0
+g.g_Fade.pad79[0]=0
+g.g_Fade.pad79[1]=0
+g.g_Fade.pad79[2]=0
+g.g_Fade.dir=0
+g.g_ModelFacesCulled=0
+g.g_ModelFacesTotal=0
+g.g_MovieVolume=110
+g.g_MovieDoubleSpeed=1
+g.g_MovieParams.rgb24=0
+g.g_MovieParams.clear=0
+g.g_MovieParams.screenW=0
+g.g_MovieParams.x=0
+g.g_MovieParams.y=0
+g.g_MovieParams.frameW=0
+g.g_MovieParams.frameH=0
+g.g_MovieParams.padE=0
+g.g_MovieParams.lastFrame=0
+g.g_MovieParams.vlcSize=0
+g.g_MovieParams.volume=0
+g.g_MovieParams.pad1A=0
+g.g_MovieParams.pollCb=0
+g.g_MovieParams.keep=0
+g.g_MovieParams.pad21=0
+g.g_MovieParams.keepX=0
+g.g_MovieParams.keepY=0
+g.g_MovieCdVol[0]=0
+g.g_MovieCdVol[1]=0
+g.g_Pad1LeftX=0
+g.g_Pad1LeftY=0
+g.g_Pad1RightX=0
+g.g_Pad1RightY=0
+g.g_Pad2LeftX=128
+g.g_Pad2LeftY=128
+g.g_Pad2RightX=128
+g.g_Pad2RightY=128
+g.g_PadBtn1[0].down=0
+g.g_PadBtn1[0].prev=0
+g.g_PadBtn1[0].changed=0
+g.g_PadBtn1[0].used=0
+g.g_PadBtn1[1].down=0
+g.g_PadBtn1[1].prev=0
+g.g_PadBtn1[1].changed=0
+g.g_PadBtn1[1].used=0
+g.g_PadBtn1[2].down=0
+g.g_PadBtn1[2].prev=0
+g.g_PadBtn1[2].changed=0
+g.g_PadBtn1[2].used=0
+g.g_PadBtn1[3].down=0
+g.g_PadBtn1[3].prev=0
+g.g_PadBtn1[3].changed=0
+g.g_PadBtn1[3].used=0
+g.g_PadBtn1[4].down=0
+g.g_PadBtn1[4].prev=0
+g.g_PadBtn1[4].changed=0
+g.g_PadBtn1[4].used=0
+g.g_PadBtn1[5].down=0
+g.g_PadBtn1[5].prev=0
+g.g_PadBtn1[5].changed=0
+g.g_PadBtn1[5].used=0
+g.g_PadBtn1[6].down=0
+g.g_PadBtn1[6].prev=0
+g.g_PadBtn1[6].changed=0
+g.g_PadBtn1[6].used=0
+g.g_PadBtn1[7].down=0
+g.g_PadBtn1[7].prev=0
+g.g_PadBtn1[7].changed=0
+g.g_PadBtn1[7].used=0
+g.g_PadBtn1[8].down=0
+g.g_PadBtn1[8].prev=0
+g.g_PadBtn1[8].changed=0
+g.g_PadBtn1[8].used=0
+g.g_PadBtn1[9].down=0
+g.g_PadBtn1[9].prev=0
+g.g_PadBtn1[9].changed=0
+g.g_PadBtn1[9].used=0
+g.g_PadBtn1[10].down=0
+g.g_PadBtn1[10].prev=0
+g.g_PadBtn1[10].changed=0
+g.g_PadBtn1[10].used=0
+g.g_PadBtn1[11].down=0
+g.g_PadBtn1[11].prev=0
+g.g_PadBtn1[11].changed=0
+g.g_PadBtn1[11].used=0
+g.g_PadBtn1[12].down=0
+g.g_PadBtn1[12].prev=0
+g.g_PadBtn1[12].changed=0
+g.g_PadBtn1[12].used=0
+g.g_PadBtn1[13].down=0
+g.g_PadBtn1[13].prev=0
+g.g_PadBtn1[13].changed=0
+g.g_PadBtn1[13].used=0
+g.g_PadBtn1[14].down=0
+g.g_PadBtn1[14].prev=0
+g.g_PadBtn1[14].changed=0
+g.g_PadBtn1[14].used=0
+g.g_PadBtn1[15].down=0
+g.g_PadBtn1[15].prev=0
+g.g_PadBtn1[15].changed=0
+g.g_PadBtn1[15].used=0
+g.g_PadBtn1[16].down=0
+g.g_PadBtn1[16].prev=0
+g.g_PadBtn1[16].changed=0
+g.g_PadBtn1[16].used=0
+g.g_PadBtn1[17].down=0
+g.g_PadBtn1[17].prev=0
+g.g_PadBtn1[17].changed=0
+g.g_PadBtn1[17].used=0
+g.g_PadBtn1[18].down=0
+g.g_PadBtn1[18].prev=0
+g.g_PadBtn1[18].changed=0
+g.g_PadBtn1[18].used=0
+g.g_PadBtn1[19].down=0
+g.g_PadBtn1[19].prev=0
+g.g_PadBtn1[19].changed=0
+g.g_PadBtn1[19].used=0
+g.g_PadBtn1[20].down=0
+g.g_PadBtn1[20].prev=0
+g.g_PadBtn1[20].changed=0
+g.g_PadBtn1[20].used=0
+g.g_PadBtn1[21].down=0
+g.g_PadBtn1[21].prev=0
+g.g_PadBtn1[21].changed=0
+g.g_PadBtn1[21].used=0
+g.g_PadBtn1[22].down=0
+g.g_PadBtn1[22].prev=0
+g.g_PadBtn1[22].changed=0
+g.g_PadBtn1[22].used=0
+g.g_PadBtn1[23].down=0
+g.g_PadBtn1[23].prev=0
+g.g_PadBtn1[23].changed=0
+g.g_PadBtn1[23].used=0
+g.g_PadBtn1[24].down=0
+g.g_PadBtn1[24].prev=0
+g.g_PadBtn1[24].changed=0
+g.g_PadBtn1[24].used=0
+g.g_PadBtn1[25].down=0
+g.g_PadBtn1[25].prev=0
+g.g_PadBtn1[25].changed=0
+g.g_PadBtn1[25].used=0
+g.g_PadBtn1[26].down=0
+g.g_PadBtn1[26].prev=0
+g.g_PadBtn1[26].changed=0
+g.g_PadBtn1[26].used=0
+g.g_PadBtn1[27].down=0
+g.g_PadBtn1[27].prev=0
+g.g_PadBtn1[27].changed=0
+g.g_PadBtn1[27].used=0
+g.g_PadBtn1[28].down=0
+g.g_PadBtn1[28].prev=0
+g.g_PadBtn1[28].changed=0
+g.g_PadBtn1[28].used=0
+g.g_PadBtn1[29].down=0
+g.g_PadBtn1[29].prev=0
+g.g_PadBtn1[29].changed=0
+g.g_PadBtn1[29].used=0
+g.g_PadBtn1[30].down=0
+g.g_PadBtn1[30].prev=0
+g.g_PadBtn1[30].changed=0
+g.g_PadBtn1[30].used=0
+g.g_PadBtn1[31].down=0
+g.g_PadBtn1[31].prev=0
+g.g_PadBtn1[31].changed=0
+g.g_PadBtn1[31].used=0
+g.g_PadBtn1[32].down=0
+g.g_PadBtn1[32].prev=0
+g.g_PadBtn1[32].changed=0
+g.g_PadBtn1[32].used=0
+g.g_PadBtn1[33].down=0
+g.g_PadBtn1[33].prev=0
+g.g_PadBtn1[33].changed=0
+g.g_PadBtn1[33].used=0
+g.g_PadBtn2[0].down=0
+g.g_PadBtn2[0].prev=0
+g.g_PadBtn2[0].changed=0
+g.g_PadBtn2[0].used=0
+g.g_PadBtn2[1].down=0
+g.g_PadBtn2[1].prev=0
+g.g_PadBtn2[1].changed=0
+g.g_PadBtn2[1].used=0
+g.g_PadBtn2[2].down=0
+g.g_PadBtn2[2].prev=0
+g.g_PadBtn2[2].changed=0
+g.g_PadBtn2[2].used=0
+g.g_PadBtn2[3].down=0
+g.g_PadBtn2[3].prev=0
+g.g_PadBtn2[3].changed=0
+g.g_PadBtn2[3].used=0
+g.g_PadBtn2[4].down=0
+g.g_PadBtn2[4].prev=0
+g.g_PadBtn2[4].changed=0
+g.g_PadBtn2[4].used=0
+g.g_PadBtn2[5].down=0
+g.g_PadBtn2[5].prev=0
+g.g_PadBtn2[5].changed=0
+g.g_PadBtn2[5].used=0
+g.g_PadBtn2[6].down=0
+g.g_PadBtn2[6].prev=0
+g.g_PadBtn2[6].changed=0
+g.g_PadBtn2[6].used=0
+g.g_PadBtn2[7].down=0
+g.g_PadBtn2[7].prev=0
+g.g_PadBtn2[7].changed=0
+g.g_PadBtn2[7].used=0
+g.g_PadBtn2[8].down=0
+g.g_PadBtn2[8].prev=0
+g.g_PadBtn2[8].changed=0
+g.g_PadBtn2[8].used=0
+g.g_PadBtn2[9].down=0
+g.g_PadBtn2[9].prev=0
+g.g_PadBtn2[9].changed=0
+g.g_PadBtn2[9].used=0
+g.g_PadBtn2[10].down=0
+g.g_PadBtn2[10].prev=0
+g.g_PadBtn2[10].changed=0
+g.g_PadBtn2[10].used=0
+g.g_PadBtn2[11].down=0
+g.g_PadBtn2[11].prev=0
+g.g_PadBtn2[11].changed=0
+g.g_PadBtn2[11].used=0
+g.g_PadBtn2[12].down=0
+g.g_PadBtn2[12].prev=0
+g.g_PadBtn2[12].changed=0
+g.g_PadBtn2[12].used=0
+g.g_PadBtn2[13].down=0
+g.g_PadBtn2[13].prev=0
+g.g_PadBtn2[13].changed=0
+g.g_PadBtn2[13].used=0
+g.g_PadBtn2[14].down=0
+g.g_PadBtn2[14].prev=0
+g.g_PadBtn2[14].changed=0
+g.g_PadBtn2[14].used=0
+g.g_PadBtn2[15].down=0
+g.g_PadBtn2[15].prev=0
+g.g_PadBtn2[15].changed=0
+g.g_PadBtn2[15].used=0
+g.g_PadBtn2[16].down=0
+g.g_PadBtn2[16].prev=0
+g.g_PadBtn2[16].changed=0
+g.g_PadBtn2[16].used=0
+g.g_PadBtn2[17].down=0
+g.g_PadBtn2[17].prev=0
+g.g_PadBtn2[17].changed=0
+g.g_PadBtn2[17].used=0
+g.g_PadBtn2[18].down=0
+g.g_PadBtn2[18].prev=0
+g.g_PadBtn2[18].changed=0
+g.g_PadBtn2[18].used=0
+g.g_PadBtn2[19].down=0
+g.g_PadBtn2[19].prev=0
+g.g_PadBtn2[19].changed=0
+g.g_PadBtn2[19].used=0
+g.g_PadBtn2[20].down=0
+g.g_PadBtn2[20].prev=0
+g.g_PadBtn2[20].changed=0
+g.g_PadBtn2[20].used=0
+g.g_PadBtn2[21].down=0
+g.g_PadBtn2[21].prev=0
+g.g_PadBtn2[21].changed=0
+g.g_PadBtn2[21].used=0
+g.g_PadBtn2[22].down=0
+g.g_PadBtn2[22].prev=0
+g.g_PadBtn2[22].changed=0
+g.g_PadBtn2[22].used=0
+g.g_PadBtn2[23].down=0
+g.g_PadBtn2[23].prev=0
+g.g_PadBtn2[23].changed=0
+g.g_PadBtn2[23].used=0
+g.g_PadBtn2[24].down=0
+g.g_PadBtn2[24].prev=0
+g.g_PadBtn2[24].changed=0
+g.g_PadBtn2[24].used=0
+g.g_PadBtn2[25].down=0
+g.g_PadBtn2[25].prev=0
+g.g_PadBtn2[25].changed=0
+g.g_PadBtn2[25].used=0
+g.g_PadBtn2[26].down=0
+g.g_PadBtn2[26].prev=0
+g.g_PadBtn2[26].changed=0
+g.g_PadBtn2[26].used=0
+g.g_PadBtn2[27].down=0
+g.g_PadBtn2[27].prev=0
+g.g_PadBtn2[27].changed=0
+g.g_PadBtn2[27].used=0
+g.g_PadBtn2[28].down=0
+g.g_PadBtn2[28].prev=0
+g.g_PadBtn2[28].changed=0
+g.g_PadBtn2[28].used=0
+g.g_PadBtn2[29].down=0
+g.g_PadBtn2[29].prev=0
+g.g_PadBtn2[29].changed=0
+g.g_PadBtn2[29].used=0
+g.g_PadBtn2[30].down=0
+g.g_PadBtn2[30].prev=0
+g.g_PadBtn2[30].changed=0
+g.g_PadBtn2[30].used=0
+g.g_PadBtn2[31].down=0
+g.g_PadBtn2[31].prev=0
+g.g_PadBtn2[31].changed=0
+g.g_PadBtn2[31].used=0
+g.g_PadBtn2[32].down=0
+g.g_PadBtn2[32].prev=0
+g.g_PadBtn2[32].changed=0
+g.g_PadBtn2[32].used=0
+g.g_PadBtn2[33].down=0
+g.g_PadBtn2[33].prev=0
+g.g_PadBtn2[33].changed=0
+g.g_PadBtn2[33].used=0
+g.g_PadBtn2[34].down=0
+g.g_PadBtn2[34].prev=0
+g.g_PadBtn2[34].changed=0
+g.g_PadBtn2[34].used=0
+g.g_PadBuf0[0]=0
+g.g_PadBuf0[1]=65
+g.g_PadBuf0[2]=255
+g.g_PadBuf0[3]=255
+g.g_PadBuf0[4]=0
+g.g_PadBuf0[5]=0
+g.g_PadBuf0[6]=0
+g.g_PadBuf0[7]=0
+g.g_PadBuf0[8]=0
+g.g_PadBuf0[9]=0
+g.g_PadBuf0[10]=0
+g.g_PadBuf0[11]=0
+g.g_PadBuf0[12]=0
+g.g_PadBuf0[13]=0
+g.g_PadBuf0[14]=0
+g.g_PadBuf0[15]=0
+g.g_PadBuf0[16]=0
+g.g_PadBuf0[17]=0
+g.g_PadBuf0[18]=0
+g.g_PadBuf0[19]=0
+g.g_PadBuf0[20]=0
+g.g_PadBuf0[21]=0
+g.g_PadBuf0[22]=0
+g.g_PadBuf0[23]=0
+g.g_PadBuf0[24]=0
+g.g_PadBuf0[25]=0
+g.g_PadBuf0[26]=0
+g.g_PadBuf0[27]=0
+g.g_PadBuf0[28]=0
+g.g_PadBuf0[29]=0
+g.g_PadBuf0[30]=0
+g.g_PadBuf0[31]=0
+g.g_PadBuf0[32]=0
+g.g_PadBuf0[33]=0
+g.g_PadBuf0[34]=0
+g.g_PadBuf0[35]=0
+g.g_PadBuf0[36]=0
+g.g_PadBuf0[37]=0
+g.g_PadBuf0[38]=0
+g.g_PadBuf0[39]=0
+g.g_PadBuf1[0]=255
+g.g_PadBuf1[1]=0
+g.g_PadBuf1[2]=0
+g.g_PadBuf1[3]=0
+g.g_PadBuf1[4]=0
+g.g_PadBuf1[5]=0
+g.g_PadBuf1[6]=0
+g.g_PadBuf1[7]=0
+g.g_PadBuf1[8]=0
+g.g_PadBuf1[9]=0
+g.g_PadBuf1[10]=0
+g.g_PadBuf1[11]=0
+g.g_PadBuf1[12]=0
+g.g_PadBuf1[13]=0
+g.g_PadBuf1[14]=0
+g.g_PadBuf1[15]=0
+g.g_PadBuf1[16]=0
+g.g_PadBuf1[17]=0
+g.g_PadBuf1[18]=0
+g.g_PadBuf1[19]=0
+g.g_PadBuf1[20]=0
+g.g_PadBuf1[21]=0
+g.g_PadBuf1[22]=0
+g.g_PadBuf1[23]=0
+g.g_PadBuf1[24]=0
+g.g_PadBuf1[25]=0
+g.g_PadBuf1[26]=0
+g.g_PadBuf1[27]=0
+g.g_PadBuf1[28]=0
+g.g_PadBuf1[29]=0
+g.g_PadBuf1[30]=0
+g.g_PadBuf1[31]=0
+g.g_PadBuf1[32]=0
+g.g_PadBuf1[33]=0
+g.g_PadBuf1[34]=0
+g.g_PadBuf1[35]=0
+g.g_PadBuf1[36]=0
+g.g_PadBuf1[37]=0
+g.g_PadBuf1[38]=0
+g.g_PadBuf1[39]=0
+g.g_PadType=0
+g.g_Gfx.buf[0].draw.clip.x=0
+g.g_Gfx.buf[0].draw.clip.y=0
+g.g_Gfx.buf[0].draw.clip.w=512
+g.g_Gfx.buf[0].draw.clip.h=240
+g.g_Gfx.buf[0].draw.ofs[0]=0
+g.g_Gfx.buf[0].draw.ofs[1]=0
+g.g_Gfx.buf[0].draw.tw.x=0
+g.g_Gfx.buf[0].draw.tw.y=0
+g.g_Gfx.buf[0].draw.tw.w=0
+g.g_Gfx.buf[0].draw.tw.h=0
+g.g_Gfx.buf[0].draw.tpage=10
+g.g_Gfx.buf[0].draw.dtd=1
+g.g_Gfx.buf[0].draw.dfe=1
+g.g_Gfx.buf[0].draw.isbg=1
+g.g_Gfx.buf[0].draw.r0=0
+g.g_Gfx.buf[0].draw.g0=0
+g.g_Gfx.buf[0].draw.b0=0
+g.g_Gfx.buf[0].draw.dr_env[0]=0
+g.g_Gfx.buf[0].draw.dr_env[1]=0
+g.g_Gfx.buf[0].draw.dr_env[2]=0
+g.g_Gfx.buf[0].draw.dr_env[3]=0
+g.g_Gfx.buf[0].draw.dr_env[4]=0
+g.g_Gfx.buf[0].draw.dr_env[5]=0
+g.g_Gfx.buf[0].draw.dr_env[6]=0
+g.g_Gfx.buf[0].draw.dr_env[7]=0
+g.g_Gfx.buf[0].draw.dr_env[8]=0
+g.g_Gfx.buf[0].draw.dr_env[9]=0
+g.g_Gfx.buf[0].draw.dr_env[10]=0
+g.g_Gfx.buf[0].draw.dr_env[11]=0
+g.g_Gfx.buf[0].draw.dr_env[12]=0
+g.g_Gfx.buf[0].draw.dr_env[13]=0
+g.g_Gfx.buf[0].draw.dr_env[14]=0
+g.g_Gfx.buf[0].draw.dr_env[15]=0
+g.g_Gfx.buf[0].disp.disp.x=0
+g.g_Gfx.buf[0].disp.disp.y=240
+g.g_Gfx.buf[0].disp.disp.w=512
+g.g_Gfx.buf[0].disp.disp.h=240
+g.g_Gfx.buf[0].disp.screen.x=0
+g.g_Gfx.buf[0].disp.screen.y=0
+g.g_Gfx.buf[0].disp.screen.w=0
+g.g_Gfx.buf[0].disp.screen.h=0
+g.g_Gfx.buf[0].disp.isinter=0
+g.g_Gfx.buf[0].disp.isrgb24=0
+g.g_Gfx.buf[0].disp.pad[0]=0
+g.g_Gfx.buf[0].disp.pad[1]=0
+g.g_Gfx.buf[0].otBack=0
+g.g_Gfx.buf[0].ot=ram:8010DFC0
+g.g_Gfx.buf[1].draw.clip.x=0
+g.g_Gfx.buf[1].draw.clip.y=240
+g.g_Gfx.buf[1].draw.clip.w=512
+g.g_Gfx.buf[1].draw.clip.h=240
+g.g_Gfx.buf[1].draw.ofs[0]=0
+g.g_Gfx.buf[1].draw.ofs[1]=240
+g.g_Gfx.buf[1].draw.tw.x=0
+g.g_Gfx.buf[1].draw.tw.y=0
+g.g_Gfx.buf[1].draw.tw.w=0
+g.g_Gfx.buf[1].draw.tw.h=0
+g.g_Gfx.buf[1].draw.tpage=10
+g.g_Gfx.buf[1].draw.dtd=1
+g.g_Gfx.buf[1].draw.dfe=1
+g.g_Gfx.buf[1].draw.isbg=1
+g.g_Gfx.buf[1].draw.r0=0
+g.g_Gfx.buf[1].draw.g0=0
+g.g_Gfx.buf[1].draw.b0=0
+g.g_Gfx.buf[1].draw.dr_env[0]=0
+g.g_Gfx.buf[1].draw.dr_env[1]=0
+g.g_Gfx.buf[1].draw.dr_env[2]=0
+g.g_Gfx.buf[1].draw.dr_env[3]=0
+g.g_Gfx.buf[1].draw.dr_env[4]=0
+g.g_Gfx.buf[1].draw.dr_env[5]=0
+g.g_Gfx.buf[1].draw.dr_env[6]=0
+g.g_Gfx.buf[1].draw.dr_env[7]=0
+g.g_Gfx.buf[1].draw.dr_env[8]=0
+g.g_Gfx.buf[1].draw.dr_env[9]=0
+g.g_Gfx.buf[1].draw.dr_env[10]=0
+g.g_Gfx.buf[1].draw.dr_env[11]=0
+g.g_Gfx.buf[1].draw.dr_env[12]=0
+g.g_Gfx.buf[1].draw.dr_env[13]=0
+g.g_Gfx.buf[1].draw.dr_env[14]=0
+g.g_Gfx.buf[1].draw.dr_env[15]=0
+g.g_Gfx.buf[1].disp.disp.x=0
+g.g_Gfx.buf[1].disp.disp.y=0
+g.g_Gfx.buf[1].disp.disp.w=512
+g.g_Gfx.buf[1].disp.disp.h=240
+g.g_Gfx.buf[1].disp.screen.x=0
+g.g_Gfx.buf[1].disp.screen.y=0
+g.g_Gfx.buf[1].disp.screen.w=0
+g.g_Gfx.buf[1].disp.screen.h=0
+g.g_Gfx.buf[1].disp.isinter=0
+g.g_Gfx.buf[1].disp.isrgb24=0
+g.g_Gfx.buf[1].disp.pad[0]=0
+g.g_Gfx.buf[1].disp.pad[1]=0
+g.g_Gfx.buf[1].otBack=0
+g.g_Gfx.buf[1].ot=ram:8010C7B0
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.mode=2
+g.g_Gfx.bgOn=1
+g.g_Gfx.unusedF9=0
+g.g_Gfx.unusedFA=0
+g.g_Gfx.unusedFB=0
+g.g_Gfx.width=512
+g.g_Gfx.height=240
+g.g_Gfx.x=0
+g.g_Gfx.y=0
+g.g_Gfx.xEnd=511
+g.g_Gfx.yEnd=239
+g.g_Gfx.centerX=255
+g.g_Gfx.centerY=119
+g.g_Gfx.projDist=443
+g.g_Gfx.aspectOn=1
+g.g_Gfx.pad121[0]=0
+g.g_Gfx.pad121[1]=0
+g.g_Gfx.pad121[2]=0
+g.g_Gfx.aspectNum=5
+g.g_Gfx.aspectDen=8
+g.g_Gfx.drawSync=0
+g.g_Gfx.vsync=0
+g.g_Gfx.bufIdx=0
+g.g_Gfx.hasOtBack=0
+g.g_Gfx.pad136[0]=0
+g.g_Gfx.pad136[1]=0
+g.g_Gfx.pad136[2]=0
+g.g_Gfx.pad136[3]=0
+g.g_Gfx.pad136[4]=0
+g.g_Gfx.pad136[5]=0
+g.g_Gfx.uploadOn=0
+g.g_Gfx.pad13D[0]=0
+g.g_Gfx.pad13D[1]=0
+g.g_Gfx.pad13D[2]=0
+g.g_Gfx.uploads=0
+g.g_Gfx.uploadMax=0
+g.g_Gfx.uploadCount=0
+g.g_pSfxBank=ram:800E4D90
+g.g_pGlobalRsc=0
+g.g_pGlobalRsc2=ram:800E4E90
+g.g_pMovieFrame=0
+g.g_MemPoolOn=0
+g.g_MovieFromTitle=0
+g.g_MovieAfterMission=0
+g.g_ShellUnused1=0
+g.g_ShellDone=0
+g.g_OverallRating=0
+g.g_MovieFromGallery=0
+g.g_MovieReturn=0
+g.g_SndError=0
+g.g_BankSlotFree[0]=1
+g.g_BankSlotFree[1]=1
+g.g_BankSlotFree[2]=1
+g.g_BankSlotFree[3]=1
+g.g_BankSlotFree[4]=1
+g.g_BankSlotFree[5]=1
+g.g_BankSlotFree[6]=1
+g.g_BankSlotFree[7]=1
+g.g_BankSlotFree[8]=1
+g.g_BankSlotFree[9]=1
+g.g_BankSlotFree[10]=1
+g.g_BankSlotFree[11]=1
+g.g_BankSlotFree[12]=1
+g.g_BankSlotFree[13]=1
+g.g_BankSlotFree[14]=1
+g.g_BankSlotFree[15]=1
+g.g_VoiceStatus[0]=0
+g.g_VoiceStatus[1]=0
+g.g_VoiceStatus[2]=0
+g.g_VoiceStatus[3]=0
+g.g_VoiceStatus[4]=0
+g.g_VoiceStatus[5]=0
+g.g_VoiceStatus[6]=0
+g.g_VoiceStatus[7]=0
+g.g_VoiceStatus[8]=0
+g.g_VoiceStatus[9]=0
+g.g_VoiceStatus[10]=0
+g.g_VoiceStatus[11]=0
+g.g_VoiceStatus[12]=1
+g.g_VoiceStatus[13]=0
+g.g_VoiceStatus[14]=0
+g.g_VoiceStatus[15]=0
+g.g_VoiceStatus[16]=0
+g.g_VoiceStatus[17]=0
+g.g_VoiceStatus[18]=0
+g.g_VoiceStatus[19]=0
+g.g_VoiceStatus[20]=0
+g.g_VoiceStatus[21]=0
+g.g_VoiceStatus[22]=0
+g.g_VoiceStatus[23]=0
+g.g_Snd.cdMode=110
+g.g_Snd.sfxMode=110
+g.g_Snd.stereoInit=1
+g.g_Snd.pad3=0
+g.g_Snd.unused4=32
+g.g_Snd.sfxVol=84
+g.g_Snd.stereo=1
+g.g_Snd.mute=0
+g.g_Snd.masterVol=110
+g.g_Snd.padB=0
+g.g_SfxLastVoice=12
+g.g_VoiceMuted[0]=0
+g.g_VoiceMuted[1]=0
+g.g_VoiceMuted[2]=0
+g.g_VoiceMuted[3]=0
+g.g_VoiceMuted[4]=0
+g.g_VoiceMuted[5]=0
+g.g_VoiceMuted[6]=0
+g.g_VoiceMuted[7]=0
+g.g_VoiceMuted[8]=0
+g.g_VoiceMuted[9]=0
+g.g_VoiceMuted[10]=0
+g.g_VoiceMuted[11]=0
+g.g_VoiceMuted[12]=1
+g.g_VoiceMuted[13]=0
+g.g_VoiceMuted[14]=0
+g.g_VoiceMuted[15]=0
+g.g_VoiceMuted[16]=0
+g.g_VoiceMuted[17]=0
+g.g_VoiceMuted[18]=0
+g.g_VoiceMuted[19]=0
+g.g_VoiceMuted[20]=0
+g.g_VoiceMuted[21]=0
+g.g_VoiceMuted[22]=0
+g.g_VoiceMuted[23]=0
+g.g_SaveDone=0
+g.g_SaveFromMission=0
+g.g_SlideSet=1
+g.g_SlideIndex=1
+g.g_CreditsBonus=0
+g.g_LevelKills=0
+g.g_LevelHitsTorso=0
+g.g_LevelHitsPart9=0
+g.g_LevelHitsPart15=0
+@ 2
+rand.semilla=1
+g.g_pCurMenu=ram:801A5A3C
+g.g_MovieVolume=127
+g.g_MovieParams.screenW=320
+g.g_MovieParams.frameW=320
+g.g_MovieParams.frameH=240
+g.g_MovieParams.lastFrame=57
+g.g_MovieParams.vlcSize=132096
+g.g_MovieParams.volume=127
+g.g_MovieParams.pollCb=&Movie_PollSkip
+g.g_MovieParams.keepX=512
+g.g_MovieCdVol[0]=127
+g.g_MovieCdVol[1]=127
+@ 3
+rand.semilla=1
+g.g_pCurMenu=ram:801A5C98
+g.g_MovieParams.lastFrame=223
+@ 4
+rand.semilla=1
+g.g_pCurMenu=ram:801A90E0
+g.g_MovieParams.lastFrame=1117
+@ 5
+rand.semilla=662824084
+g.g_InputEnabled=0
+g.g_Fade.fromR=255
+g.g_Fade.fromG=255
+g.g_Fade.fromB=255
+g.g_Fade.curR=255
+g.g_Fade.curG=255
+g.g_Fade.curB=255
+g.g_Fade.padB[2]=128
+g.g_Fade.padB[3]=212
+g.g_Fade.padB[6]=128
+g.g_Fade.padB[7]=212
+g.g_Fade.padB[10]=128
+g.g_Fade.padB[11]=212
+g.g_Fade.padB[18]=128
+g.g_Fade.padB[19]=213
+g.g_Fade.padB[20]=255
+g.g_Fade.padB[22]=128
+g.g_Fade.padB[23]=213
+g.g_Fade.padB[24]=255
+g.g_Fade.padB[26]=128
+g.g_Fade.padB[27]=213
+g.g_Fade.padB[28]=255
+g.g_Fade.frames=6
+g.g_Fade.pos=1
+g.g_Fade.flip=1
+g.g_Fade.mode[0].tag=17883072
+g.g_Fade.mode[0].code=3774875200
+g.g_Fade.quad[0].tag=100663295
+g.g_Fade.quad[0].r0=255
+g.g_Fade.quad[0].g0=255
+g.g_Fade.quad[0].b0=255
+g.g_Fade.quad[0].code=42
+g.g_Fade.quad[0].x1=512
+g.g_Fade.quad[0].y2=240
+g.g_Fade.quad[0].x3=512
+g.g_Fade.quad[0].y3=240
+g.g_Fade.dir=1
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+g.g_VoiceMuted[12]=0
+@ 6
+rand.semilla=662824084
+g.g_Fade.curR=212
+g.g_Fade.curG=212
+g.g_Fade.curB=212
+g.g_Fade.padB[2]=0
+g.g_Fade.padB[3]=170
+g.g_Fade.padB[6]=0
+g.g_Fade.padB[7]=170
+g.g_Fade.padB[10]=0
+g.g_Fade.padB[11]=170
+g.g_Fade.pos=2
+g.g_Fade.mode[1].tag=17876912
+g.g_Fade.mode[1].code=3774875200
+g.g_Fade.quad[1].tag=100663295
+g.g_Fade.quad[1].r0=212
+g.g_Fade.quad[1].g0=212
+g.g_Fade.quad[1].b0=212
+g.g_Fade.quad[1].code=42
+g.g_Fade.quad[1].x1=512
+g.g_Fade.quad[1].y2=240
+g.g_Fade.quad[1].x3=512
+g.g_Fade.quad[1].y3=240
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 7
+rand.semilla=662824084
+g.g_Fade.curR=170
+g.g_Fade.curG=170
+g.g_Fade.curB=170
+g.g_Fade.padB[2]=128
+g.g_Fade.padB[3]=127
+g.g_Fade.padB[6]=128
+g.g_Fade.padB[7]=127
+g.g_Fade.padB[10]=128
+g.g_Fade.padB[11]=127
+g.g_Fade.pos=3
+g.g_Fade.quad[0].r0=170
+g.g_Fade.quad[0].g0=170
+g.g_Fade.quad[0].b0=170
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 8
+rand.semilla=662824084
+g.g_Fade.curR=127
+g.g_Fade.curG=127
+g.g_Fade.curB=127
+g.g_Fade.padB[2]=0
+g.g_Fade.padB[3]=85
+g.g_Fade.padB[6]=0
+g.g_Fade.padB[7]=85
+g.g_Fade.padB[10]=0
+g.g_Fade.padB[11]=85
+g.g_Fade.pos=4
+g.g_Fade.quad[1].r0=127
+g.g_Fade.quad[1].g0=127
+g.g_Fade.quad[1].b0=127
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 9
+rand.semilla=662824084
+g.g_Fade.curR=85
+g.g_Fade.curG=85
+g.g_Fade.curB=85
+g.g_Fade.padB[2]=128
+g.g_Fade.padB[3]=42
+g.g_Fade.padB[6]=128
+g.g_Fade.padB[7]=42
+g.g_Fade.padB[10]=128
+g.g_Fade.padB[11]=42
+g.g_Fade.pos=5
+g.g_Fade.quad[0].r0=85
+g.g_Fade.quad[0].g0=85
+g.g_Fade.quad[0].b0=85
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 10
+rand.semilla=662824084
+g.g_Fade.curR=42
+g.g_Fade.curG=42
+g.g_Fade.curB=42
+g.g_Fade.padB[2]=0
+g.g_Fade.padB[3]=0
+g.g_Fade.padB[6]=0
+g.g_Fade.padB[7]=0
+g.g_Fade.padB[10]=0
+g.g_Fade.padB[11]=0
+g.g_Fade.pos=0
+g.g_Fade.quad[1].r0=42
+g.g_Fade.quad[1].g0=42
+g.g_Fade.quad[1].b0=42
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 11
+rand.semilla=662824084
+g.g_Fade.curR=0
+g.g_Fade.curG=0
+g.g_Fade.curB=0
+g.g_Fade.padB[2]=128
+g.g_Fade.padB[3]=42
+g.g_Fade.padB[6]=128
+g.g_Fade.padB[7]=42
+g.g_Fade.padB[10]=128
+g.g_Fade.padB[11]=42
+g.g_Fade.padB[19]=42
+g.g_Fade.padB[20]=0
+g.g_Fade.padB[23]=42
+g.g_Fade.padB[24]=0
+g.g_Fade.padB[27]=42
+g.g_Fade.padB[28]=0
+g.g_Fade.pos=1
+g.g_Fade.flip=0
+g.g_Fade.quad[0].r0=0
+g.g_Fade.quad[0].g0=0
+g.g_Fade.quad[0].b0=0
+g.g_Fade.done=1
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 12
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 13
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 14
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 15
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 16
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 17
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 18
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 19
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 20
+rand.semilla=662824084
+g.g_InputEnabled=1
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 21
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 22
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 23
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 24
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 25
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 26
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 27
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 28
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 29
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 30
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 31
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 32
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 33
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 34
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 35
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 36
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 37
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 38
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 39
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 40
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 41
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 42
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 43
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 44
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 45
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 46
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 47
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 48
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 49
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 50
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 51
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 52
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 53
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 54
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 55
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 56
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 57
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 58
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 59
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 60
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 61
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 62
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 63
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 64
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 65
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 66
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 67
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 68
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 69
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 70
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 71
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 72
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 73
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 74
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 75
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 76
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 77
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 78
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 79
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 80
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 81
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 82
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 83
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 84
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 85
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 86
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 87
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 88
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 89
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 90
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 91
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 92
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 93
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 94
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 95
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 96
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 97
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 98
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 99
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 100
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 101
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 102
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 103
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 104
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 105
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 106
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 107
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 108
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 109
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 110
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 111
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 112
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 113
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 114
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 115
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 116
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 117
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 118
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 119
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 120
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 121
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 122
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 123
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 124
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 125
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 126
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 127
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 128
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 129
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 130
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 131
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 132
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 133
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 134
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 135
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 136
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 137
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 138
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 139
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 140
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 141
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 142
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 143
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 144
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 145
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 146
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 147
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 148
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 149
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 150
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 151
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 152
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 153
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 154
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 155
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 156
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 157
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 158
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 159
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 160
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 161
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 162
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 163
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 164
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 165
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 166
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 167
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 168
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 169
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 170
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 171
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 172
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 173
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 174
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 175
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 176
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 177
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 178
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 179
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 180
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 181
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 182
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 183
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 184
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 185
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 186
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 187
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 188
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 189
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 190
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 191
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 192
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 193
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 194
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 195
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 196
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 197
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 198
+rand.semilla=662824084
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 199
+rand.semilla=4182499122
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+g.g_VoiceStatus[13]=1
+g.g_SfxLastVoice=13
+@ 200
+rand.semilla=4182499122
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 201
+rand.semilla=4182499122
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 202
+rand.semilla=4182499122
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 203
+rand.semilla=4182499122
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 204
+rand.semilla=4182499122
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+g.g_VoiceStatus[14]=1
+g.g_SfxLastVoice=14
+@ 205
+rand.semilla=4182499122
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 206
+rand.semilla=4182499122
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 207
+rand.semilla=4182499122
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 208
+rand.semilla=4182499122
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 209
+rand.semilla=4182499122
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 210
+rand.semilla=4182499122
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 211
+rand.semilla=4182499122
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 212
+rand.semilla=4182499122
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 213
+rand.semilla=4182499122
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 214
+rand.semilla=4182499122
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 215
+rand.semilla=4182499122
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 216
+rand.semilla=4182499122
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 217
+rand.semilla=4182499122
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 218
+rand.semilla=4182499122
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 219
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+g.g_VoiceStatus[15]=1
+g.g_SfxLastVoice=15
+@ 220
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 221
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 222
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 223
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 224
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 225
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 226
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 227
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 228
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 229
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 230
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 231
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 232
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 233
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 234
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 235
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 236
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 237
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 238
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 239
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 240
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 241
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 242
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 243
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 244
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 245
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 246
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 247
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 248
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 249
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 250
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 251
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 252
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 253
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 254
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 255
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 256
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 257
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 258
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 259
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 260
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 261
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 262
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 263
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 264
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 265
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 266
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 267
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 268
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 269
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 270
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 271
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 272
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 273
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 274
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 275
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 276
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 277
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 278
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 279
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 280
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 281
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 282
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 283
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 284
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 285
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 286
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 287
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 288
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 289
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 290
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 291
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 292
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 293
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 294
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 295
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 296
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 297
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 298
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 299
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 300
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 301
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 302
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 303
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 304
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 305
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 306
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 307
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 308
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 309
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 310
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 311
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 312
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 313
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 314
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 315
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 316
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 317
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 318
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 319
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 320
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 321
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 322
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 323
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 324
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 325
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 326
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 327
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 328
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 329
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 330
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 331
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 332
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 333
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 334
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 335
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 336
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 337
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 338
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 339
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 340
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 341
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 342
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 343
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 344
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 345
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 346
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 347
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 348
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 349
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 350
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 351
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 352
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 353
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 354
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 355
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 356
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 357
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 358
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 359
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 360
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 361
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 362
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 363
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 364
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 365
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 366
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 367
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 368
+rand.semilla=2633739833
+g.g_TitleCount=5
+g.g_PadBtn1[12].down=1
+g.g_PadBtn1[12].changed=1
+g.g_PadBtn1[24].down=1
+g.g_PadBtn1[24].changed=1
+g.g_PadBtn2[12].down=1
+g.g_PadBtn2[12].changed=1
+g.g_PadBuf0[2]=247
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 369
+rand.semilla=2633739833
+g.g_InputEnabled=0
+g.g_Fade.fromR=0
+g.g_Fade.fromG=0
+g.g_Fade.fromB=0
+g.g_Fade.toR=255
+g.g_Fade.toG=255
+g.g_Fade.toB=255
+g.g_Fade.padB[2]=0
+g.g_Fade.padB[3]=0
+g.g_Fade.padB[6]=0
+g.g_Fade.padB[7]=0
+g.g_Fade.padB[10]=0
+g.g_Fade.padB[11]=0
+g.g_Fade.padB[18]=0
+g.g_Fade.padB[19]=0
+g.g_Fade.padB[22]=0
+g.g_Fade.padB[23]=0
+g.g_Fade.padB[26]=0
+g.g_Fade.padB[27]=0
+g.g_Fade.pos=0
+g.g_Fade.mode[0].tag=0
+g.g_Fade.mode[0].code=0
+g.g_Fade.mode[1].tag=0
+g.g_Fade.mode[1].code=0
+g.g_Fade.quad[0].tag=0
+g.g_Fade.quad[0].code=0
+g.g_Fade.quad[0].x1=0
+g.g_Fade.quad[0].y2=0
+g.g_Fade.quad[0].x3=0
+g.g_Fade.quad[0].y3=0
+g.g_Fade.quad[1].tag=0
+g.g_Fade.quad[1].r0=0
+g.g_Fade.quad[1].g0=0
+g.g_Fade.quad[1].b0=0
+g.g_Fade.quad[1].code=0
+g.g_Fade.quad[1].x1=0
+g.g_Fade.quad[1].y2=0
+g.g_Fade.quad[1].x3=0
+g.g_Fade.quad[1].y3=0
+g.g_Fade.done=0
+g.g_Fade.dir=2
+g.g_PadBtn1[12].prev=1
+g.g_PadBtn1[12].used=1
+g.g_PadBtn1[24].prev=1
+g.g_PadBtn1[24].used=1
+g.g_PadBtn2[12].prev=1
+g.g_PadBtn2[12].used=1
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+g.g_VoiceStatus[16]=1
+g.g_SfxLastVoice=16
+@ 370
+rand.semilla=2633739833
+g.g_Fade.padB[2]=128
+g.g_Fade.padB[3]=42
+g.g_Fade.padB[6]=128
+g.g_Fade.padB[7]=42
+g.g_Fade.padB[10]=128
+g.g_Fade.padB[11]=42
+g.g_Fade.padB[18]=128
+g.g_Fade.padB[19]=42
+g.g_Fade.padB[22]=128
+g.g_Fade.padB[23]=42
+g.g_Fade.padB[26]=128
+g.g_Fade.padB[27]=42
+g.g_Fade.pos=1
+g.g_Fade.flip=1
+g.g_Fade.mode[1].tag=17876912
+g.g_Fade.mode[1].code=3774875200
+g.g_Fade.quad[1].tag=100663295
+g.g_Fade.quad[1].code=42
+g.g_Fade.quad[1].x1=512
+g.g_Fade.quad[1].y2=240
+g.g_Fade.quad[1].x3=512
+g.g_Fade.quad[1].y3=240
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 371
+rand.semilla=2633739833
+g.g_Fade.curR=42
+g.g_Fade.curG=42
+g.g_Fade.curB=42
+g.g_Fade.padB[2]=0
+g.g_Fade.padB[3]=85
+g.g_Fade.padB[6]=0
+g.g_Fade.padB[7]=85
+g.g_Fade.padB[10]=0
+g.g_Fade.padB[11]=85
+g.g_Fade.pos=2
+g.g_Fade.mode[0].tag=17883072
+g.g_Fade.mode[0].code=3774875200
+g.g_Fade.quad[0].tag=100663295
+g.g_Fade.quad[0].r0=42
+g.g_Fade.quad[0].g0=42
+g.g_Fade.quad[0].b0=42
+g.g_Fade.quad[0].code=42
+g.g_Fade.quad[0].x1=512
+g.g_Fade.quad[0].y2=240
+g.g_Fade.quad[0].x3=512
+g.g_Fade.quad[0].y3=240
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 372
+rand.semilla=2633739833
+g.g_TitleCount=8
+g.g_Fade.curR=85
+g.g_Fade.curG=85
+g.g_Fade.curB=85
+g.g_Fade.padB[2]=128
+g.g_Fade.padB[3]=127
+g.g_Fade.padB[6]=128
+g.g_Fade.padB[7]=127
+g.g_Fade.padB[10]=128
+g.g_Fade.padB[11]=127
+g.g_Fade.pos=3
+g.g_Fade.quad[1].r0=85
+g.g_Fade.quad[1].g0=85
+g.g_Fade.quad[1].b0=85
+g.g_PadBtn1[12].down=0
+g.g_PadBtn1[12].changed=0
+g.g_PadBtn1[12].used=0
+g.g_PadBtn1[24].down=0
+g.g_PadBtn1[24].changed=0
+g.g_PadBtn1[24].used=0
+g.g_PadBtn2[12].down=0
+g.g_PadBtn2[12].changed=0
+g.g_PadBtn2[12].used=0
+g.g_PadBuf0[2]=255
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 373
+rand.semilla=2633739833
+g.g_Fade.curR=127
+g.g_Fade.curG=127
+g.g_Fade.curB=127
+g.g_Fade.padB[2]=0
+g.g_Fade.padB[3]=170
+g.g_Fade.padB[6]=0
+g.g_Fade.padB[7]=170
+g.g_Fade.padB[10]=0
+g.g_Fade.padB[11]=170
+g.g_Fade.pos=4
+g.g_Fade.quad[0].r0=127
+g.g_Fade.quad[0].g0=127
+g.g_Fade.quad[0].b0=127
+g.g_PadBtn1[12].prev=0
+g.g_PadBtn1[24].prev=0
+g.g_PadBtn2[12].prev=0
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 374
+rand.semilla=2633739833
+g.g_Fade.curR=170
+g.g_Fade.curG=170
+g.g_Fade.curB=170
+g.g_Fade.padB[2]=128
+g.g_Fade.padB[3]=212
+g.g_Fade.padB[6]=128
+g.g_Fade.padB[7]=212
+g.g_Fade.padB[10]=128
+g.g_Fade.padB[11]=212
+g.g_Fade.pos=5
+g.g_Fade.quad[1].r0=170
+g.g_Fade.quad[1].g0=170
+g.g_Fade.quad[1].b0=170
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 375
+rand.semilla=2633739833
+g.g_Fade.curR=212
+g.g_Fade.curG=212
+g.g_Fade.curB=212
+g.g_Fade.padB[2]=0
+g.g_Fade.padB[3]=255
+g.g_Fade.padB[6]=0
+g.g_Fade.padB[7]=255
+g.g_Fade.padB[10]=0
+g.g_Fade.padB[11]=255
+g.g_Fade.pos=0
+g.g_Fade.quad[0].r0=212
+g.g_Fade.quad[0].g0=212
+g.g_Fade.quad[0].b0=212
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 376
+rand.semilla=2633739833
+g.g_LaunchMode=1
+g.g_pCurMenu=ram:801A6AC0
+g.g_Fade.curR=255
+g.g_Fade.curG=255
+g.g_Fade.curB=255
+g.g_Fade.padB[2]=128
+g.g_Fade.padB[3]=212
+g.g_Fade.padB[6]=128
+g.g_Fade.padB[7]=212
+g.g_Fade.padB[10]=128
+g.g_Fade.padB[11]=212
+g.g_Fade.padB[19]=213
+g.g_Fade.padB[20]=255
+g.g_Fade.padB[23]=213
+g.g_Fade.padB[24]=255
+g.g_Fade.padB[27]=213
+g.g_Fade.padB[28]=255
+g.g_Fade.pos=1
+g.g_Fade.flip=0
+g.g_Fade.quad[1].r0=255
+g.g_Fade.quad[1].g0=255
+g.g_Fade.quad[1].b0=255
+g.g_Fade.done=1
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+g.g_VoiceMuted[12]=1
+@ 377
+rand.semilla=2633739833
+g.g_pCurMenu=ram:801C13F4
+g.g_MovieDoubleSpeed=0
+g.g_MovieParams.lastFrame=998
+@ 378
+rand.semilla=2633739833
+g.g_Fade.fromR=255
+g.g_Fade.fromG=255
+g.g_Fade.fromB=255
+g.g_Fade.toR=0
+g.g_Fade.toG=0
+g.g_Fade.toB=0
+g.g_Fade.flip=1
+g.g_Fade.mode[1].tag=0
+g.g_Fade.mode[1].code=0
+g.g_Fade.quad[0].r0=255
+g.g_Fade.quad[0].g0=255
+g.g_Fade.quad[0].b0=255
+g.g_Fade.quad[1].tag=0
+g.g_Fade.quad[1].r0=0
+g.g_Fade.quad[1].g0=0
+g.g_Fade.quad[1].b0=0
+g.g_Fade.quad[1].code=0
+g.g_Fade.quad[1].x1=0
+g.g_Fade.quad[1].y2=0
+g.g_Fade.quad[1].x3=0
+g.g_Fade.quad[1].y3=0
+g.g_Fade.done=0
+g.g_Fade.dir=1
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 379
+rand.semilla=2633739833
+g.g_Fade.curR=212
+g.g_Fade.curG=212
+g.g_Fade.curB=212
+g.g_Fade.padB[2]=0
+g.g_Fade.padB[3]=170
+g.g_Fade.padB[6]=0
+g.g_Fade.padB[7]=170
+g.g_Fade.padB[10]=0
+g.g_Fade.padB[11]=170
+g.g_Fade.pos=2
+g.g_Fade.mode[1].tag=17876912
+g.g_Fade.mode[1].code=3774875200
+g.g_Fade.quad[1].tag=100663295
+g.g_Fade.quad[1].r0=212
+g.g_Fade.quad[1].g0=212
+g.g_Fade.quad[1].b0=212
+g.g_Fade.quad[1].code=42
+g.g_Fade.quad[1].x1=512
+g.g_Fade.quad[1].y2=240
+g.g_Fade.quad[1].x3=512
+g.g_Fade.quad[1].y3=240
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 380
+rand.semilla=2633739833
+g.g_Fade.curR=170
+g.g_Fade.curG=170
+g.g_Fade.curB=170
+g.g_Fade.padB[2]=128
+g.g_Fade.padB[3]=127
+g.g_Fade.padB[6]=128
+g.g_Fade.padB[7]=127
+g.g_Fade.padB[10]=128
+g.g_Fade.padB[11]=127
+g.g_Fade.pos=3
+g.g_Fade.quad[0].r0=170
+g.g_Fade.quad[0].g0=170
+g.g_Fade.quad[0].b0=170
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 381
+rand.semilla=2633739833
+g.g_Fade.curR=127
+g.g_Fade.curG=127
+g.g_Fade.curB=127
+g.g_Fade.padB[2]=0
+g.g_Fade.padB[3]=85
+g.g_Fade.padB[6]=0
+g.g_Fade.padB[7]=85
+g.g_Fade.padB[10]=0
+g.g_Fade.padB[11]=85
+g.g_Fade.pos=4
+g.g_Fade.quad[1].r0=127
+g.g_Fade.quad[1].g0=127
+g.g_Fade.quad[1].b0=127
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 382
+rand.semilla=2633739833
+g.g_Fade.curR=85
+g.g_Fade.curG=85
+g.g_Fade.curB=85
+g.g_Fade.padB[2]=128
+g.g_Fade.padB[3]=42
+g.g_Fade.padB[6]=128
+g.g_Fade.padB[7]=42
+g.g_Fade.padB[10]=128
+g.g_Fade.padB[11]=42
+g.g_Fade.pos=5
+g.g_Fade.quad[0].r0=85
+g.g_Fade.quad[0].g0=85
+g.g_Fade.quad[0].b0=85
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 383
+rand.semilla=2633739833
+g.g_Fade.curR=42
+g.g_Fade.curG=42
+g.g_Fade.curB=42
+g.g_Fade.padB[2]=0
+g.g_Fade.padB[3]=0
+g.g_Fade.padB[6]=0
+g.g_Fade.padB[7]=0
+g.g_Fade.padB[10]=0
+g.g_Fade.padB[11]=0
+g.g_Fade.pos=0
+g.g_Fade.quad[1].r0=42
+g.g_Fade.quad[1].g0=42
+g.g_Fade.quad[1].b0=42
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 384
+rand.semilla=2633739833
+g.g_Fade.curR=0
+g.g_Fade.curG=0
+g.g_Fade.curB=0
+g.g_Fade.padB[2]=128
+g.g_Fade.padB[3]=42
+g.g_Fade.padB[6]=128
+g.g_Fade.padB[7]=42
+g.g_Fade.padB[10]=128
+g.g_Fade.padB[11]=42
+g.g_Fade.padB[19]=42
+g.g_Fade.padB[20]=0
+g.g_Fade.padB[23]=42
+g.g_Fade.padB[24]=0
+g.g_Fade.padB[27]=42
+g.g_Fade.padB[28]=0
+g.g_Fade.pos=1
+g.g_Fade.flip=0
+g.g_Fade.quad[0].r0=0
+g.g_Fade.quad[0].g0=0
+g.g_Fade.quad[0].b0=0
+g.g_Fade.done=1
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 385
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 386
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 387
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 388
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 389
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 390
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 391
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 392
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 393
+rand.semilla=2633739833
+g.g_InputEnabled=1
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 394
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 395
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 396
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 397
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 398
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 399
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 400
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 401
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 402
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 403
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 404
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 405
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 406
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 407
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 408
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 409
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 410
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 411
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 412
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 413
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 414
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 415
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 416
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 417
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 418
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 419
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 420
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 421
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 422
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 423
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 424
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 425
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 426
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 427
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 428
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 429
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 430
+rand.semilla=2633739833
+g.g_TitleCount=11
+g.g_PadBtn1[7].down=1
+g.g_PadBtn1[7].changed=1
+g.g_PadBtn1[22].down=1
+g.g_PadBtn1[22].changed=1
+g.g_PadBtn2[7].down=1
+g.g_PadBtn2[7].changed=1
+g.g_PadBuf0[3]=191
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 431
+rand.semilla=2633739833
+g.g_PadBtn1[7].prev=1
+g.g_PadBtn1[7].used=1
+g.g_PadBtn1[22].prev=1
+g.g_PadBtn2[7].prev=1
+g.g_PadBtn2[7].used=1
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+g.g_VoiceStatus[17]=1
+g.g_SfxLastVoice=17
+@ 432
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 433
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 434
+rand.semilla=2633739833
+g.g_TitleCount=14
+g.g_PadBtn1[7].down=0
+g.g_PadBtn1[7].changed=0
+g.g_PadBtn1[7].used=0
+g.g_PadBtn1[22].down=0
+g.g_PadBtn1[22].changed=0
+g.g_PadBtn2[7].down=0
+g.g_PadBtn2[7].changed=0
+g.g_PadBtn2[7].used=0
+g.g_PadBuf0[3]=255
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 435
+rand.semilla=2633739833
+g.g_PadBtn1[7].prev=0
+g.g_PadBtn1[22].prev=0
+g.g_PadBtn2[7].prev=0
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 436
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 437
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 438
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 439
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 440
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 441
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 442
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 443
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 444
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 445
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 446
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 447
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 448
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 449
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 450
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 451
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 452
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 453
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 454
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 455
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 456
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 457
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 458
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 459
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 460
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 461
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 462
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 463
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 464
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 465
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 466
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 467
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 468
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 469
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 470
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 471
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 472
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 473
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 474
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 475
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 476
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 477
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 478
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 479
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 480
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 481
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 482
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 483
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 484
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 485
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 486
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 487
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 488
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 489
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 490
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 491
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 492
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 493
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 494
+rand.semilla=2633739833
+g.g_TitleCount=17
+g.g_PadBtn1[7].down=1
+g.g_PadBtn1[7].changed=1
+g.g_PadBtn1[22].down=1
+g.g_PadBtn1[22].changed=1
+g.g_PadBtn2[7].down=1
+g.g_PadBtn2[7].changed=1
+g.g_PadBuf0[3]=191
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 495
+rand.semilla=2633739833
+g.g_PadBtn1[7].prev=1
+g.g_PadBtn1[7].used=1
+g.g_PadBtn1[22].prev=1
+g.g_PadBtn2[7].prev=1
+g.g_PadBtn2[7].used=1
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+g.g_VoiceStatus[18]=1
+g.g_SfxLastVoice=18
+@ 496
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 497
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 498
+rand.semilla=2633739833
+g.g_TitleCount=20
+g.g_PadBtn1[7].down=0
+g.g_PadBtn1[7].changed=0
+g.g_PadBtn1[7].used=0
+g.g_PadBtn1[22].down=0
+g.g_PadBtn1[22].changed=0
+g.g_PadBtn2[7].down=0
+g.g_PadBtn2[7].changed=0
+g.g_PadBtn2[7].used=0
+g.g_PadBuf0[3]=255
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 499
+rand.semilla=2633739833
+g.g_PadBtn1[7].prev=0
+g.g_PadBtn1[22].prev=0
+g.g_PadBtn2[7].prev=0
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 500
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 501
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 502
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 503
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 504
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 505
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 506
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 507
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 508
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 509
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 510
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 511
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 512
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 513
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 514
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 515
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 516
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 517
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 518
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 519
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 520
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 521
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 522
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 523
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 524
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 525
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 526
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 527
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 528
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 529
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 530
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 531
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 532
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 533
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 534
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 535
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 536
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 537
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 538
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 539
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 540
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 541
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 542
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 543
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 544
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 545
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 546
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 547
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 548
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 549
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 550
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 551
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 552
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 553
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 554
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 555
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 556
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 557
+rand.semilla=2633739833
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 558
+rand.semilla=2633739833
+g.g_TitleCount=23
+g.g_PadBtn1[7].down=1
+g.g_PadBtn1[7].changed=1
+g.g_PadBtn1[22].down=1
+g.g_PadBtn1[22].changed=1
+g.g_PadBtn2[7].down=1
+g.g_PadBtn2[7].changed=1
+g.g_PadBuf0[3]=191
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 559
+rand.semilla=2633739833
+g.g_InputEnabled=0
+g.g_Fade.fromR=0
+g.g_Fade.fromG=0
+g.g_Fade.fromB=0
+g.g_Fade.toR=255
+g.g_Fade.toG=255
+g.g_Fade.toB=255
+g.g_Fade.padB[2]=0
+g.g_Fade.padB[3]=0
+g.g_Fade.padB[6]=0
+g.g_Fade.padB[7]=0
+g.g_Fade.padB[10]=0
+g.g_Fade.padB[11]=0
+g.g_Fade.padB[18]=0
+g.g_Fade.padB[19]=0
+g.g_Fade.padB[22]=0
+g.g_Fade.padB[23]=0
+g.g_Fade.padB[26]=0
+g.g_Fade.padB[27]=0
+g.g_Fade.pos=0
+g.g_Fade.mode[0].tag=0
+g.g_Fade.mode[0].code=0
+g.g_Fade.mode[1].tag=0
+g.g_Fade.mode[1].code=0
+g.g_Fade.quad[0].tag=0
+g.g_Fade.quad[0].code=0
+g.g_Fade.quad[0].x1=0
+g.g_Fade.quad[0].y2=0
+g.g_Fade.quad[0].x3=0
+g.g_Fade.quad[0].y3=0
+g.g_Fade.quad[1].tag=0
+g.g_Fade.quad[1].r0=0
+g.g_Fade.quad[1].g0=0
+g.g_Fade.quad[1].b0=0
+g.g_Fade.quad[1].code=0
+g.g_Fade.quad[1].x1=0
+g.g_Fade.quad[1].y2=0
+g.g_Fade.quad[1].x3=0
+g.g_Fade.quad[1].y3=0
+g.g_Fade.done=0
+g.g_Fade.dir=2
+g.g_PadBtn1[7].prev=1
+g.g_PadBtn1[7].used=1
+g.g_PadBtn1[22].prev=1
+g.g_PadBtn2[7].prev=1
+g.g_PadBtn2[7].used=1
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+g.g_VoiceStatus[19]=1
+g.g_SfxLastVoice=19
+@ 560
+rand.semilla=2633739833
+g.g_Fade.padB[2]=128
+g.g_Fade.padB[3]=42
+g.g_Fade.padB[6]=128
+g.g_Fade.padB[7]=42
+g.g_Fade.padB[10]=128
+g.g_Fade.padB[11]=42
+g.g_Fade.padB[18]=128
+g.g_Fade.padB[19]=42
+g.g_Fade.padB[22]=128
+g.g_Fade.padB[23]=42
+g.g_Fade.padB[26]=128
+g.g_Fade.padB[27]=42
+g.g_Fade.pos=1
+g.g_Fade.flip=1
+g.g_Fade.mode[0].tag=17883072
+g.g_Fade.mode[0].code=3774875200
+g.g_Fade.quad[0].tag=100663295
+g.g_Fade.quad[0].code=42
+g.g_Fade.quad[0].x1=512
+g.g_Fade.quad[0].y2=240
+g.g_Fade.quad[0].x3=512
+g.g_Fade.quad[0].y3=240
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 561
+rand.semilla=2633739833
+g.g_Fade.curR=42
+g.g_Fade.curG=42
+g.g_Fade.curB=42
+g.g_Fade.padB[2]=0
+g.g_Fade.padB[3]=85
+g.g_Fade.padB[6]=0
+g.g_Fade.padB[7]=85
+g.g_Fade.padB[10]=0
+g.g_Fade.padB[11]=85
+g.g_Fade.pos=2
+g.g_Fade.mode[1].tag=17876912
+g.g_Fade.mode[1].code=3774875200
+g.g_Fade.quad[1].tag=100663295
+g.g_Fade.quad[1].r0=42
+g.g_Fade.quad[1].g0=42
+g.g_Fade.quad[1].b0=42
+g.g_Fade.quad[1].code=42
+g.g_Fade.quad[1].x1=512
+g.g_Fade.quad[1].y2=240
+g.g_Fade.quad[1].x3=512
+g.g_Fade.quad[1].y3=240
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 562
+rand.semilla=2633739833
+g.g_TitleCount=26
+g.g_Fade.curR=85
+g.g_Fade.curG=85
+g.g_Fade.curB=85
+g.g_Fade.padB[2]=128
+g.g_Fade.padB[3]=127
+g.g_Fade.padB[6]=128
+g.g_Fade.padB[7]=127
+g.g_Fade.padB[10]=128
+g.g_Fade.padB[11]=127
+g.g_Fade.pos=3
+g.g_Fade.quad[0].r0=85
+g.g_Fade.quad[0].g0=85
+g.g_Fade.quad[0].b0=85
+g.g_PadBtn1[7].down=0
+g.g_PadBtn1[7].changed=0
+g.g_PadBtn1[7].used=0
+g.g_PadBtn1[22].down=0
+g.g_PadBtn1[22].changed=0
+g.g_PadBtn2[7].down=0
+g.g_PadBtn2[7].changed=0
+g.g_PadBtn2[7].used=0
+g.g_PadBuf0[3]=255
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 563
+rand.semilla=2633739833
+g.g_Fade.curR=127
+g.g_Fade.curG=127
+g.g_Fade.curB=127
+g.g_Fade.padB[2]=0
+g.g_Fade.padB[3]=170
+g.g_Fade.padB[6]=0
+g.g_Fade.padB[7]=170
+g.g_Fade.padB[10]=0
+g.g_Fade.padB[11]=170
+g.g_Fade.pos=4
+g.g_Fade.quad[1].r0=127
+g.g_Fade.quad[1].g0=127
+g.g_Fade.quad[1].b0=127
+g.g_PadBtn1[7].prev=0
+g.g_PadBtn1[22].prev=0
+g.g_PadBtn2[7].prev=0
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 564
+rand.semilla=2633739833
+g.g_Fade.curR=170
+g.g_Fade.curG=170
+g.g_Fade.curB=170
+g.g_Fade.padB[2]=128
+g.g_Fade.padB[3]=212
+g.g_Fade.padB[6]=128
+g.g_Fade.padB[7]=212
+g.g_Fade.padB[10]=128
+g.g_Fade.padB[11]=212
+g.g_Fade.pos=5
+g.g_Fade.quad[0].r0=170
+g.g_Fade.quad[0].g0=170
+g.g_Fade.quad[0].b0=170
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+@ 565
+rand.semilla=2633739833
+g.g_Fade.curR=212
+g.g_Fade.curG=212
+g.g_Fade.curB=212
+g.g_Fade.padB[2]=0
+g.g_Fade.padB[3]=255
+g.g_Fade.padB[6]=0
+g.g_Fade.padB[7]=255
+g.g_Fade.padB[10]=0
+g.g_Fade.padB[11]=255
+g.g_Fade.pos=0
+g.g_Fade.quad[1].r0=212
+g.g_Fade.quad[1].g0=212
+g.g_Fade.quad[1].b0=212
+g.g_Gfx.cur=ram:8007BE5C
+g.g_Gfx.bufIdx=0
+@ 566
+rand.semilla=2633739833
+g.g_Fade.curR=255
+g.g_Fade.curG=255
+g.g_Fade.curB=255
+g.g_Fade.padB[2]=128
+g.g_Fade.padB[3]=212
+g.g_Fade.padB[6]=128
+g.g_Fade.padB[7]=212
+g.g_Fade.padB[10]=128
+g.g_Fade.padB[11]=212
+g.g_Fade.padB[19]=213
+g.g_Fade.padB[20]=255
+g.g_Fade.padB[23]=213
+g.g_Fade.padB[24]=255
+g.g_Fade.padB[27]=213
+g.g_Fade.padB[28]=255
+g.g_Fade.pos=1
+g.g_Fade.flip=0
+g.g_Fade.quad[0].r0=255
+g.g_Fade.quad[0].g0=255
+g.g_Fade.quad[0].b0=255
+g.g_Fade.done=1
+g.g_Gfx.cur=ram:8007BED4
+g.g_Gfx.bufIdx=1
+g.g_ShellDone=1

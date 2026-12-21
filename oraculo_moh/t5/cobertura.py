@@ -1,6 +1,6 @@
 # Cobertura de las 90 funciones de T5 en las 28 grabaciones del oráculo.
 import glob, json, os
-B = 'C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t5/'
+B = 'C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t5/'
 lista = [l.strip() for l in open(B + 'lista.txt') if l.strip()]
 niv = {}
 for f in glob.glob(B + 'w_*/*.cobertura.txt'):

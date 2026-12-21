@@ -1,0 +1,70 @@
+$ cargo test --profile pruebas -p oraculo --test t9_jugador --no-fail-fast -- --nocapture
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutC\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutC\crates\game)
+   Compiling net v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutC\crates\net)
+   Compiling render v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutC\crates\render)
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutC\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutC\crates\app)
+    Finished `pruebas` profile [optimized] target(s) in 7.11s
+     Running tests\t9_jugador.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t9f_mutC\pruebas\build\oraculo/13a6e86a8144a347\out\t9_jugador-13a6e86a8144a347.exe)
+
+running 21 tests
+inl_to_sv: 1594 llamadas
+test inl_to_sv ... ok
+inl_min_of: 4144 llamadas
+test inl_min_of ... ok
+match_weapon_set: 34 llamadas
+test match_weapon_set ... ok
+player_center_crosshair: 86 llamadas
+inl_approx_len2: 8810 llamadas
+test inl_approx_len2 ... ok
+test player_center_crosshair ... ok
+inl_dist_v: 9076 llamadas
+test inl_dist_v ... ok
+player_apply_options: 16 llamadas
+test player_apply_options ... ok
+match_character_name: 52 llamadas
+test match_character_name ... ok
+pose_blend: 8868 llamadas (44340 cuaterniones, 360 opuestos en el caso lineal negativo)
+test pose_blend ... ok
+player_holster_weapon: 145 llamadas (145 guardando)
+test player_holster_weapon ... ok
+player_axis_with: 212 llamadas, 39 distintas de 0 (1 con stick y 50 con el port fuera, sin comparar)
+test player_axis_with ... ok
+pose_slerp_quarter: 8869 llamadas (44345 cuaterniones, 360 opuestos en el caso lineal negativo)
+test pose_slerp_quarter ... ok
+
+thread 'player_on_touch' (11200) panicked at tools\oraculo\tests\t9_jugador.rs:774:17:
+assertion `left == right` failed: azar_12_5 llamada 58 (paso 1213): obj.move
+  left: [158253, 0, -3276800]
+ right: [158253, 0, -905656]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test player_on_touch ... FAILED
+set_push_dir: 34 llamadas
+test set_push_dir ... ok
+player_axis: 655 llamadas, 332 distintas de 0 (19 con stick y 208 con el port fuera, sin comparar)
+test player_axis ... ok
+player_scale_aim: 3778 llamadas, 18 con un enemigo lejos bajo la mira
+test player_scale_aim ... ok
+player_throw_grenade: 2515 llamadas (15 al soltar, 15 granadas)
+test player_throw_grenade ... ok
+player_pitch: 10695 llamadas (186 con el eje)
+test player_pitch ... ok
+player_scale: 10863 llamadas
+test player_scale ... ok
+player_axis_with_flag: 10091 llamadas, 186 distintas de 0 (26 con stick y 527 con el port fuera, sin comparar)
+test player_axis_with_flag ... ok
+player_use_weapon: 10759 llamadas (173 disparos, 15 con granada), 0 con el jugador muerto
+test player_use_weapon ... ok
+
+failures:
+
+failures:
+    player_on_touch
+
+test result: FAILED. 20 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 21.43s
+
+error: test failed, to rerun pass `-p oraculo --test t9_jugador`
+error: 1 target failed:
+    `-p oraculo --test t9_jugador`
+

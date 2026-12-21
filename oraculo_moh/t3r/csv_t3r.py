@@ -1,5 +1,5 @@
 import csv,shutil,sys
-P='C:/Users/Pablo/Documents/Proyectos/auditoria_openpatterson/revision/funciones.csv'
+P='C:/Proyectos/OpenPatterson/openpatterson_auditoria/auditoria_openpatterson/revision/funciones.csv'
 rows=list(csv.DictReader(open(P,encoding='utf-8',newline='')))
 campos=list(rows[0].keys())
 A='aceptada: '

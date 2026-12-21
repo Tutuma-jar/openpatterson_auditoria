@@ -1,0 +1,676 @@
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling thiserror v2.0.21
+   Compiling windows-link v0.2.1
+   Compiling serde_core v1.0.230
+   Compiling libgte v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T10R2\crates\libgte)
+   Compiling cfg-if v1.0.5
+   Compiling cfg_aliases v0.2.2
+   Compiling serde v1.0.230
+   Compiling log v0.4.35
+   Compiling bitflags v2.13.2
+   Compiling windows-strings v0.5.1
+   Compiling windows-result v0.4.1
+   Compiling windows-threading v0.2.1
+   Compiling disc v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T10R2\crates\disc)
+   Compiling assets v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T10R2\crates\assets)
+   Compiling foldhash v0.2.0
+   Compiling equivalent v1.0.3
+   Compiling autocfg v1.5.1
+   Compiling libm v0.2.16
+   Compiling raw-window-handle v0.6.2
+   Compiling khronos_api v3.1.0
+   Compiling zerocopy v0.8.66
+   Compiling hashbrown v0.17.2
+   Compiling num-traits v0.2.19
+   Compiling xml-rs v0.8.29
+   Compiling parking_lot_core v0.9.12
+   Compiling rustc-hash v1.1.0
+   Compiling syn v3.0.10
+   Compiling syn v2.0.119
+   Compiling naga v31.0.1
+   Compiling libloading v0.8.9
+   Compiling bit-vec v0.10.2
+   Compiling indexmap v2.14.2
+   Compiling gl_generator v0.14.0
+   Compiling macro_rules_attribute-proc_macro v0.2.3
+   Compiling smallvec v1.16.6
+   Compiling pastey v0.2.3
+   Compiling once_cell v1.21.4
+   Compiling scopeguard v1.2.0
+   Compiling libc v0.2.191
+   Compiling ash v0.38.0+1.3.281
+   Compiling unicode-width v0.2.3
+   Compiling glutin_wgl_sys v0.6.1
+   Compiling macro_rules_attribute v0.2.3
+   Compiling codespan-reporting v0.13.1
+   Compiling lock_api v0.4.14
+   Compiling bit-set v0.11.1
+   Compiling spirv v0.4.0+sdk-1.4.341.0
+   Compiling memchr v2.8.4
+   Compiling cpufeatures v0.3.2
+   Compiling typenum v1.20.1
+   Compiling static_assertions v1.1.0
+   Compiling allocator-api2 v0.2.22
+   Compiling khronos-egl v6.0.0
+   Compiling arrayvec v0.7.9
+   Compiling parking_lot v0.12.5
+   Compiling wgpu-hal v31.0.1
+   Compiling presser v0.3.1
+   Compiling hashbrown v0.16.1
+   Compiling wgpu-sync v31.0.1
+   Compiling thiserror-impl v2.0.21
+   Compiling serde_derive v1.0.230
+   Compiling bytemuck_derive v1.12.1
+   Compiling hybrid-array v0.4.16
+   Compiling ordered-float v5.4.0
+   Compiling glow v0.18.0
+   Compiling windows-link v0.101.0
+   Compiling itoa v1.0.19
+   Compiling range-alloc v0.1.5
+   Compiling crossbeam-utils v0.8.23
+   Compiling windows_x86_64_gnu v0.52.6
+   Compiling getrandom v0.4.4
+   Compiling renderdoc-sys v1.1.0
+   Compiling profiling v1.0.18
+   Compiling rand_core v0.10.1
+   Compiling crypto-common v0.2.2
+   Compiling windows-implement v0.60.2
+   Compiling windows-interface v0.59.3
+   Compiling zerocopy-derive v0.8.66
+   Compiling block-buffer v0.12.2
+   Compiling cobs v0.3.0
+   Compiling bytemuck v1.25.2
+   Compiling windows-sys v0.101.0
+   Compiling aho-corasick v1.1.5
+   Compiling wgpu-core v31.0.1
+   Compiling naga-types v31.0.1
+   Compiling wgpu-types v31.0.1
+   Compiling httparse v1.10.1
+   Compiling windows-core v0.62.2
+   Compiling regex-syntax v0.8.12
+   Compiling const-oid v0.10.3
+   Compiling windows-collections v0.3.2
+   Compiling windows-numerics v0.3.1
+   Compiling windows-future v0.3.2
+   Compiling litrs v1.1.0
+   Compiling regex-automata v0.4.19
+   Compiling postcard v1.1.3
+   Compiling windows v0.62.2
+   Compiling document-features v0.2.12
+   Compiling digest v0.11.3
+   Compiling sim v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T10R2\crates\sim)
+   Compiling chacha20 v0.10.2
+   Compiling wgpu v31.0.1
+   Compiling bytes v1.12.2
+   Compiling pollster v1.0.3
+   Compiling utf8parse v0.2.2
+   Compiling anstyle v1.0.15
+   Compiling once_cell_polyfill v1.70.2
+   Compiling simd-adler32 v0.3.10
+   Compiling anstyle-wincon v3.0.12
+   Compiling http v1.6.0
+   Compiling anstyle-parse v1.0.1
+   Compiling windows-targets v0.52.6
+   Compiling regex v1.13.2
+   Compiling rand v0.10.5
+   Compiling concurrent-queue v2.5.0
+   Compiling sha1 v0.11.0
+   Compiling anstyle-query v1.1.6
+   Compiling winit v0.30.13
+   Compiling data-encoding v2.11.1
+   Compiling half v2.7.1
+   Compiling pin-project-lite v0.2.19
+   Compiling colorchoice v1.0.6
+   Compiling gilrs v0.11.2
+   Compiling adler2 v2.0.1
+   Compiling jiff-core v1.1.1
+   Compiling uuid v1.26.1
+   Compiling tracing-core v0.1.36
+   Compiling cpal v0.18.2
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling crc32fast v1.5.6
+   Compiling anstream v1.0.1
+   Compiling tracing v0.1.44
+   Compiling jiff v1.1.1
+   Compiling tungstenite v0.30.0
+   Compiling env_filter v2.1.0
+   Compiling windows-sys v0.52.0
+   Compiling smol_str v0.2.2
+   Compiling vec_map v0.8.2
+   Compiling cursor-icon v1.2.0
+   Compiling dpi v0.1.2
+   Compiling dasp_sample v0.11.0
+   Compiling glam v0.34.3
+   Compiling unicode-segmentation v1.14.0
+   Compiling fnv v1.0.7
+   Compiling miniz_oxide v0.9.1
+   Compiling web-time v1.1.0
+   Compiling miniz_oxide v0.8.9
+   Compiling fdeflate v0.3.7
+   Compiling game v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T10R2\crates\game)
+   Compiling env_logger v0.11.13
+   Compiling net v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T10R2\crates\net)
+   Compiling flate2 v1.1.11
+   Compiling png v0.18.1
+   Compiling zmij v1.0.23
+   Compiling serde_json v1.0.157
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T10R2\tools\oraculo)
+   Compiling extract v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T10R2\tools\extract)
+   Compiling wgpu-naga-bridge v31.0.1
+   Compiling servidor v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T10R2\tools\servidor)
+   Compiling replay v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T10R2\tools\replay)
+   Compiling gpu-allocator v0.28.0
+   Compiling gilrs-core v0.6.8
+   Compiling platform v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T10R2\crates\platform)
+   Compiling wgpu-core-deps-windows v31.0.1
+   Compiling render v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T10R2\crates\render)
+   Compiling app v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T10R2\crates\app)
+    Finished `pruebas` profile [optimized] target(s) in 1m 40s
+     Running unittests src\lib.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t10r2\pruebas\build\app/9277ef7a51e0daaa\out\app-9277ef7a51e0daaa.exe)
+
+running 33 tests
+test estallidos::tests::con_dos_jugadores_como_mucho_cinco_restos ... ok
+test estallidos::tests::el_estallido_echa_diez_estelas_por_tres_pasos ... ok
+test estallidos::tests::la_explosion_grande_destella ... ok
+test estallidos::tests::el_fuego_crece_se_apaga_y_luego_el_humo ... ok
+test estallidos::tests::la_explosion_ilumina_y_se_apaga ... ok
+test estallidos::tests::la_misma_explosion_dos_veces_se_ve_dos_veces ... ok
+test fija::tests::al_volver_se_apaga_hasta_el_negro ... ok
+test estallidos::tests::los_restos_saltan_caen_y_se_acaban ... ok
+test fija::tests::el_aviso_legal_entra_espera_y_sale ... ok
+test fija::tests::hacia_un_nivel_la_barra_crece_hasta_llenarse ... ok
+test fija::tests::saltar_acaba_la_carga ... ok
+test hud::tests::anillo_lleno_y_vacio ... ok
+test hud::tests::cifras_como_format_number ... ok
+test hud::tests::fundidos_de_la_reaparicion ... ok
+test pausa::tests::la_x_actua_al_soltarla ... ok
+test pausa::tests::salir_pide_confirmacion ... ok
+test pausa::tests::igual_que_la_del_nativo ... ok
+test pausa::tests::start_espera_diez_pasos ... ok
+test personajes::tests::entre_pasos_los_extremos_son_las_poses ... ok
+test personajes::tests::la_mezcla_va_por_cuartos_y_la_raiz_en_enteros ... ok
+test sonido::tests::distancia ... ok
+test sonido::tests::el_cd_en_mono_suma_los_dos_lados_con_tope ... ok
+test sonido::tests::mezcla ... ok
+test sonido::tests::distancia_aproximada ... ok
+test sonido::tests::paneo ... ok
+test vibracion::tests::el_disparo_dura_sus_pasos ... ok
+test tests::vista_en_unidades ... ok
+test vibracion::tests::la_explosion_baja_a_la_mitad_cada_dos_pasos ... ok
+test tests::video_por_sectores ... ok
+error: test failed, to rerun pass `-p app --lib`
+
+Caused by:
+  process didn't exit successfully: `C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t10r2\pruebas\build\app/9277ef7a51e0daaa\out\app-9277ef7a51e0daaa.exe` (exit code: 0xc0000374, STATUS_HEAP_CORRUPTION)
+note: test exited abnormally; to see the full output pass --no-capture to the harness.
+     Running unittests src\main.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t10r2\pruebas\build\app/9e1040179fb0b27e\out\openpatterson-9e1040179fb0b27e.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t10r2\pruebas\build\assets/6bea814244b7ba85\out\assets-6bea814244b7ba85.exe)
+
+running 55 tests
+test adpcm::tests::bloque_sin_filtro ... ok
+test adpcm::tests::filtro_predice ... ok
+test bsd::pose::tests::matriz_de_un_cuaternion ... ok
+test bsd::guion::tests::decodifica_literales_alineados_y_llamadas ... ok
+test adpcm::tests::para_en_el_fin ... ok
+test armas::tests::fuera_de_la_imagen ... ok
+test bsd::guion::tests::sigue_los_saltos ... ok
+test bsd::guion::tests::variables_de_quien_envia ... ok
+test bsd::pose::tests::pose_entre_claves ... ok
+test bsd::pose::tests::un_hueso_sin_pose_corta_a_sus_hermanos ... ok
+test bsd::pose::tests::vertices_de_cada_hueso ... ok
+test armas::tests::tablas ... ok
+test bsd::pose::tests::interpolacion_por_cuartos ... ok
+test bsd::tests::cuaterniones_de_12_bits ... ok
+test bsd::tests::bsd_minimo ... ok
+test bsd::tests::datos_cortados ... ok
+test bsd::tests::desplazamientos_malos ... ok
+test bsd::tests::posevec ... ok
+test dos_jugadores::tests::formatos_del_marcador ... ok
+test exe::tests::datos_cortados ... ok
+test exe::tests::overlay ... ok
+test exe::tests::psx_exe ... ok
+test gfx::tests::datos_cortados_o_sobrantes ... ok
+test gfx::tests::indice_fuera_de_rango ... ok
+test gfx::tests::modelo_animado ... ok
+test movie::mdec::tests::escape_y_tamanos_no_multiplos ... ok
+test movie::mdec::tests::bloque_solo_dc ... ok
+test movie::mdec::tests::datos_rotos ... ok
+test movie::mdec::tests::idct_de_un_ac ... ok
+test movie::mdec::tests::tabla_sin_prefijos_repetidos ... ok
+test movie::tests::datos_cortados ... ok
+test movie::tests::separa_video_y_audio ... ok
+test movie::xa::tests::codificacion ... ok
+test movie::xa::tests::grupo_cortado ... ok
+test movie::xa::tests::grupo_de_8_bits ... ok
+test movie::xa::tests::grupo_estereo_con_filtro ... ok
+test movie::xa::tests::grupo_mono_sin_filtro ... ok
+test reader::tests::lecturas_basicas ... ok
+test rsc::tests::entrada_fuera_del_archivo ... ok
+test rsc::tests::indice_y_busqueda ... ok
+test sst::tests::datos_cortados ... ok
+test sst::tests::tipo_desconocido ... ok
+test sst::tests::todos_los_registros ... ok
+test taf::tests::banco_fuera ... ok
+test taf::tests::tims_y_un_banco ... ok
+test tests::formato_por_extension ... ok
+test tim::tests::lista_de_tims ... ok
+test tim::tests::tim_cortado ... ok
+test tim::tests::tim_de_4_bits ... ok
+test tsp::tests::compartimento_cortado ... ok
+test tsp::tests::compartimento_minimo ... ok
+test tsp::tests::hijo_fuera_de_un_nodo ... ok
+test vab::tests::banco_cortado ... ok
+test vab::tests::banco_minimo ... ok
+test bsd::tests::sin_panico_con_datos_corruptos ... ok
+
+test result: ok. 55 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests\disco.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t10r2\pruebas\build\assets/7cb86306f5633d45\out\disco-7cb86306f5633d45.exe)
+
+running 2 tests
+test tabla_de_armas ... ok
+test disco_completo ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 46.78s
+
+     Running unittests src\lib.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t10r2\pruebas\build\disc/85aef4b24a04d1bb\out\disc-85aef4b24a04d1bb.exe)
+
+running 6 tests
+test image::tests::modo_del_sector ... ok
+test cue::tests::hoja_de_una_pista ... ok
+test cue::tests::hoja_sin_pista ... ok
+test tests::iso_de_2048 ... ok
+test tests::no_es_imagen ... ok
+test tests::bin_de_2352 ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\disco.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t10r2\pruebas\build\disc/840c7dc4cb939767\out\disco-840c7dc4cb939767.exe)
+
+running 1 test
+test imagen_real ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\main.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t10r2\pruebas\build\extract/8a8aaa4aca1f27dd\out\extract-8a8aaa4aca1f27dd.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t10r2\pruebas\build\game/40cc09bdcb38620c\out\game-40cc09bdcb38620c.exe)
+
+running 6 tests
+test campana::tests::siguiente_cruza_las_misiones ... ok
+test campana::tests::ultimos_de_cada_mision ... ok
+test shell::dibujo::tests::fundidos_de_siete_pasos ... ok
+test shell::progreso::tests::la_campana_entera_da_todas_las_medallas ... ok
+test shell::dibujo::tests::vaiven_triangular ... ok
+test campana::tests::veinticuatro_niveles_sin_la_mision_8 ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\disco.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t10r2\pruebas\build\game/e37d6820e144a497\out\disco-e37d6820e144a497.exe)
+
+running 27 tests
+test condecoraciones_estadisticas_y_sonido ... ok
+test flujo_de_la_shell ... ok
+test imagenes_fijas_de_la_shell ... ok
+test arreglos_de_la_shell_m12 ... ok
+test la_camara_de_la_muerte_agachado ... ok
+test disparar_a_un_soldado_de_1_1 ... ok
+test el_muerto_no_toca_la_ametralladora_fija ... ok
+test la_bala_sale_de_la_boca ... ok
+test el_culatazo_quita_salud ... ok
+test la_ametralladora_fija_de_1_1 ... ok
+test pantallas_de_la_shell ... ok
+test la_camara_de_la_muerte ... ok
+test el_objeto_giratorio_de_1_1 ... ok
+test textos_de_pausa ... ok
+test la_granada_sale_de_la_mano ... ok
+test las_puertas_de_1_1_se_abren ... ok
+test armas_de_la_mision_1 ... ok
+test los_cristales_se_rompen ... ok
+test vida_nueva_al_morir ... ok
+test la_mira_frena_sobre_un_soldado ... ok
+test un_soldado_por_cobertura ... ok
+test guiones_de_la_mision_1 ... ok
+test partidas_de_la_mision_1 ... ok
+test la_mascara_de_la_mira ... ok
+test partidas_de_la_campana ... ok
+test guiones_de_la_campana ... ok
+test grabaciones_de_regresion ... ok
+
+test result: ok. 27 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.50s
+
+     Running tests\enemigos.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t10r2\pruebas\build\game/d0fbe6b10d0e517d\out\enemigos-d0fbe6b10d0e517d.exe)
+
+running 3 tests
+test un_soldado_lanza_su_granada ... ok
+test un_soldado_de_1_1_dispara_al_jugador ... ok
+test soldados_deterministas ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.52s
+
+     Running unittests src\lib.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t10r2\pruebas\build\libgte/53fc50e01554f48a\out\libgte-53fc50e01554f48a.exe)
+
+running 8 tests
+test tests::arcotangente ... ok
+test tests::igual_que_el_seno_redondeado ... ok
+test tests::raiz_en_4_12 ... ok
+test tests::raiz_por_defecto ... ok
+test tests::valores_conocidos ... ok
+test tests::simetrias_y_periodo ... ok
+test tests::raiz_de_negativos_lee_la_tabla_de_senos ... ok
+test tests::raiz_de_libgte ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t10r2\pruebas\build\net/412c3f1705c0d1ad\out\net-412c3f1705c0d1ad.exe)
+
+running 2 tests
+test protocolo::tests::ida_y_vuelta ... ok
+test tests::unir_suma_giros_y_acciones ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\lockstep.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t10r2\pruebas\build\net/0b79b0ba0c0abac1\out\lockstep-0b79b0ba0c0abac1.exe)
+
+running 6 tests
+test la_cola_no_crece ... ok
+test prediccion_hasta_que_entra ... ok
+test con_la_cola_llena_no_se_pierden_pulsaciones ... ok
+test rechazos ... ok
+test desincronia ... ok
+test todos_acaban_igual ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running unittests src\lib.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t10r2\pruebas\build\platform/dbd7445ad0eb928d\out\platform-dbd7445ad0eb928d.exe)
+
+running 14 tests
+test almacen::base64::tests::ida_y_vuelta ... ok
+test input::tests::pulsacion_dura_un_paso ... ok
+test input::tests::perder_el_foco_suelta_todo ... ok
+test input::tests::pulsacion_corta_cuenta_un_paso ... ok
+test input::tests::el_mando_cuenta_las_pulsaciones_cortas ... ok
+test input::tests::raton_se_acumula_hasta_el_paso ... ok
+test time::tests::los_restos_se_acumulan ... ok
+test time::tests::menos_de_un_paso_no_avanza ... ok
+test time::tests::tope_de_pasos_por_fotograma ... ok
+test time::tests::ritmo_aproximado ... ok
+test time::tests::un_paso_exacto ... ok
+test time::tests::un_segundo_son_30000_entre_1001_pasos ... ok
+test almacen::tests::guardar_leer_y_borrar ... ok
+test red::tests::eco_por_websocket ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.03s
+
+     Running unittests src\lib.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t10r2\pruebas\build\render/ebb599725210ffb2\out\render-ebb599725210ffb2.exe)
+
+running 13 tests
+test camara::tests::alabeo ... ok
+test cielo::tests::degradado_mirando_al_frente ... ok
+test camara::tests::guinada_y_cabeceo ... ok
+test escena::tests::malla_con_piel ... ok
+test hud::tests::pasadas_juntas_y_en_orden ... ok
+test cielo::tests::estrellas_por_encima_y_en_la_esfera ... ok
+test cielo::tests::luna_rectangulo_de_pantalla ... ok
+test cielo::tests::mirar_arriba_baja_el_horizonte ... ok
+test cielo::tests::relampago ... ok
+test camara::tests::mira_hacia_z_con_y_hacia_abajo ... ok
+test camara::tests::campo_de_vision_del_original ... ok
+test hud::tests::viewport_4_3_centrado ... ok
+test hud::tests::linea_horizontal_y_vertical ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\mundo.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t10r2\pruebas\build\render/2d340792f11f90b0\out\mundo-2d340792f11f90b0.exe)
+
+running 11 tests
+test caras_de_espaldas_no_se_ven ... ok
+test color_de_vertice_modula_x2 ... ok
+test encima_tapa_lo_que_esta_mas_cerca ... ok
+test texeles_stp_solo_se_mezclan_en_caras_semitransparentes ... ok
+test hud_en_el_4_3_central ... ok
+test imagen_a_pantalla_completa ... ok
+test mezclas_semitransparentes ... ok
+test niebla_de_los_compartimentos ... ok
+test niebla_hacia_el_color_lejano ... ok
+test texeles_como_la_vram_de_assets ... ok
+test hud_cuadro_linea_y_sprite ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.62s
+
+     Running unittests src\main.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t10r2\pruebas\build\replay/c49de5bd94a9e13e\out\replay-c49de5bd94a9e13e.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\main.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t10r2\pruebas\build\servidor/8cbaacee1d2a8b04\out\servidor-8cbaacee1d2a8b04.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t10r2\pruebas\build\sim/65888e15d6f8440c\out\sim-65888e15d6f8440c.exe)
+
+running 136 tests
+test acople::tests::la_matriz_identidad_da_angulos_nulos ... ok
+test acople::tests::reposa_poco_a_poco ... ok
+test alarma::tests::otra_alarma_de_guion_la_acaba ... ok
+test arma_fija::pruebas::la_diferencia_da_la_vuelta_en_16_bits ... ok
+test armas::pruebas::enfundar_cambia_a_la_siguiente_ranura ... ok
+test armas::pruebas::mantener_dispara_cada_espera ... ok
+test anim::pruebas::xor_or_y_and_escriben_tambien_las_de_sistema ... ok
+test armas::pruebas::partida_nueva_con_el_garand_vacio ... ok
+test armas::pruebas::recarga_lo_que_falta_o_lo_que_queda ... ok
+test armas::pruebas::sin_balas_no_dispara ... ok
+test armas::pruebas::la_granada_sale_al_soltar_con_su_carga ... ok
+test armas::pruebas::sin_ultimo_recurso_empieza_en_la_primera_con_municion ... ok
+test armas::pruebas::suma_municion_hasta_el_maximo ... ok
+test alarma::tests::la_sirena_se_repite_y_calla_a_los_0x708_pasos ... ok
+test bot::tests::mantiene_y_cambia ... ok
+test cielo::tests::gasta_511_numeros ... ok
+test cielo::tests::sobre_la_esfera ... ok
+test colores::tests::cada_color_dura_sus_pasos ... ok
+test enemigo::pruebas::el_lado_de_la_caja_va_con_la_matriz ... ok
+test enemigo::pruebas::en_un_empate_gana_el_mas_nuevo ... ok
+test enemigo::pruebas::la_velocidad_contra_una_caja_va_con_la_matriz ... ok
+test enemigo::pruebas::la_voz_de_uno_agachado_se_oye_a_su_altura ... ok
+test entidad::tests::animacion_en_bucle ... ok
+test entidad::tests::identificadores_con_generacion ... ok
+test fijo::tests::angulos_envueltos ... ok
+test fijo::tests::producto_hacia_menos_infinito ... ok
+test grabacion::tests::archivo_ida_y_vuelta ... ok
+test guion::tests::etiquetas_compartidas ... ok
+test guion::tests::el_mensaje_0_acaba_el_nivel ... ok
+test guion::tests::las_explosiones_de_guion_sacuden_la_camara ... ok
+test guion::tests::las_texturas_animadas_avanzan_segun_su_modo ... ok
+test guion::tests::registra_y_atiende_un_mensaje ... ok
+test guion::tests::volumenes ... ok
+test hash::tests::valores_de_referencia ... ok
+test jugador::tests::agacharse_tarda_8_pasos ... ok
+test jugador::tests::anda_a_32_y_luego_a_35 ... ok
+test jugador::tests::apuntando_la_mira_se_mueve_y_la_vista_gira_en_el_borde ... ok
+test jugador::tests::apuntando_solo_se_asoma_de_lado ... ok
+test jugador::tests::baja_por_la_escalera_hasta_el_suelo ... ok
+test jugador::tests::cae_desde_un_borde_y_no_sale_del_mapa ... ok
+test jugador::tests::con_varios_reaparece_antes_con_un_boton ... ok
+test jugador::tests::el_giro_acelera_en_8_pasos ... ok
+test jugador::tests::el_salto_sube_156_en_12_pasos ... ok
+test jugador::tests::la_pared_lo_para ... ok
+test jugador::tests::el_truco_del_salto_sube_y_cae_despacio ... ok
+test jugador::tests::sube_por_la_escalera ... ok
+test mando::tests::botones_del_esquema_1 ... ok
+test jugador::tests::un_enemigo_bajo_la_mira_frena_el_giro ... ok
+test mando::tests::lo_que_no_cabe ... ok
+test jugador::tests::muere_al_caer_del_mundo_y_reaparece ... ok
+test mundo::tests::en_la_partida_no_hay_trucos ... ok
+test mundo::tests::entra_un_jugador_con_su_comando ... ok
+test mundo::tests::siguiente_animacion_al_pulsar ... ok
+test mundo::tests::vuelo_como_la_camara_libre ... ok
+test objetos::tests::cae_encima_y_se_queda ... ok
+test grabacion::tests::la_misma_traza_cada_vez ... ok
+test objetos::tests::contra_un_jugador_quieto_se_queda_a_unos_285 ... ok
+test objetos::tests::dos_jugadores_de_frente_no_se_atraviesan ... ok
+test objetos::tests::la_caja_girada_para_en_su_lado ... ok
+test objetos::tests::la_caja_de_un_objeto_que_se_mueve_le_sigue ... ok
+test objetos::tests::la_separacion_entre_jugadores ... ok
+test objetos::tests::la_caja_lo_para ... ok
+test objetos::tests::sube_a_una_caja_baja_y_la_cruza ... ok
+test objetos::tests::un_jugador_muerto_no_aparta ... ok
+test objetos::tests::un_soldado_no_atraviesa_la_caja ... ok
+test paredes::pruebas::esquina ... ok
+test mando::tests::todos_los_ejes_vuelven ... ok
+test paredes::pruebas::la_sonda_ve_la_pared_de_delante ... ok
+test paredes::pruebas::por_encima_de_la_pared_no_choca ... ok
+test paredes::pruebas::quieto_o_alejandose_no_choca ... ok
+test paredes::pruebas::se_desliza_en_diagonal ... ok
+test paredes::pruebas::se_para_a_104_de_la_pared ... ok
+test partida::tests::al_acabarse_uno_el_ultimo_ocupa_su_hueco ... ok
+test partida::tests::al_volver_sale_lejos_de_los_demas ... ok
+test partida::tests::con_el_rival_muerto_se_pausan ... ok
+test partida::tests::el_recogible_se_esconde_y_reaparece ... ok
+test partida::tests::las_bajas_y_el_limite ... ok
+test partida::tests::los_mandos_al_azar_del_nativo ... ok
+test partida::tests::los_mandos_al_reves ... ok
+test mundo::tests::huella_dorada ... ok
+test mundo::tests::guardar_y_seguir ... ok
+test partida::tests::los_potenciadores_van_al_dueno_o_al_rival_y_caben_cuatro ... ok
+test proyectil::tests::direccion_de_los_angulos ... ok
+test proyectil::tests::el_humo_del_cohete_se_acaba ... ok
+test proyectil::tests::el_rebote_refleja_en_planta_con_la_misma_rapidez ... ok
+test proyectil::tests::disparar_y_recibir_vibran ... ok
+test proyectil::tests::escala_por_pieza ... ok
+test proyectil::tests::el_jugador_invulnerable_no_pierde_salud ... ok
+test proyectil::tests::el_truco_del_dano_cuadruplica_las_balas ... ok
+test proyectil::tests::la_bala_atraviesa_la_caja_invisible ... ok
+test proyectil::tests::la_bala_retrasada_nace_con_el_previo_en_su_sitio ... ok
+test proyectil::tests::la_bala_deja_marca_en_el_suelo ... ok
+test proyectil::tests::la_bala_se_para_en_un_objeto_con_chispas ... ok
+test proyectil::tests::la_granada_cae_con_la_gravedad_del_original ... ok
+test proyectil::tests::la_granada_cae_rueda_y_estalla ... ok
+test proyectil::tests::la_explosion_cercana_mata ... ok
+test proyectil::tests::la_granada_estalla_contra_un_objeto ... ok
+test proyectil::tests::la_marca_queda_en_el_plano_y_dentro_del_triangulo ... ok
+test proyectil::tests::la_granada_gira_en_el_aire_y_se_tumba_al_rodar ... ok
+test proyectil::tests::la_mira_no_ve_el_v2 ... ok
+test proyectil::tests::la_mira_se_acerca_al_objeto_que_tapa_el_blanco ... ok
+test proyectil::tests::la_mira_usa_el_radio_del_otro_jugador ... ok
+test proyectil::tests::la_mira_ve_al_otro_jugador ... ok
+test proyectil::tests::la_mira_ve_la_caja2 ... ok
+test proyectil::tests::marcas_en_anillo ... ok
+test proyectil::tests::un_jugador_golpea_a_otro_cuerpo_a_cuerpo ... ok
+test proyectil::tests::matar_a_otro_jugador_suma_una_baja ... ok
+test proyectil::tests::los_potenciadores_de_dano_y_aquiles ... ok
+test proyectil::tests::un_jugador_hiere_a_otro ... ok
+test proyectil::tests::una_explosion_hace_estallar_las_granadas_del_jugador ... ok
+test proyectil::tests::un_tiro_en_la_cabeza_mata ... ok
+test rand::tests::como_la_ps1 ... ok
+test rand::tests::con_signo_sin_alcance_no_gasta ... ok
+test rand::tests::el_producto_se_desborda_en_32_bits ... ok
+test rand::tests::rangos ... ok
+test rayo::tests::caja_por_arriba_y_por_un_lado ... ok
+test rayo::tests::el_mas_cercano_de_varias_zonas ... ok
+test rayo::tests::el_suelo_corta_por_delante ... ok
+test rayo::tests::esfera_delante_y_detras ... ok
+test rayo::tests::la_pared_de_la_sala ... ok
+test rayo::tests::la_rejilla_parte_el_segmento ... ok
+test rayo::tests::piezas_en_orden_de_pieza ... ok
+test recogible::tests::el_de_mensaje_desaparece ... ok
+test recogible::tests::la_municion_se_suma_hasta_el_tope ... ok
+test recogible::tests::la_salud_no_se_coge_llena ... ok
+test suelo::pruebas::dos_pisos ... ok
+test suelo::pruebas::rampa ... ok
+test suelo::pruebas::rejilla_y_zonas ... ok
+test suelo::pruebas::suelo_de_colision ... ok
+test suelo::pruebas::suelo_empinado ... ok
+test suelo::pruebas::suelo_plano_y_fuera ... ok
+test v2::tests::el_estallido_acaba_y_sacude_la_camara ... ok
+test v2::tests::el_humo_del_encendido_sale_y_se_apaga ... ok
+test mundo::tests::mismas_entradas_mismo_resultado ... ok
+test partida::tests::los_mandos_cambiados_leen_el_mando_del_comando ... ok
+test mando::tests::todos_los_mandos_vuelven ... ok
+
+test result: ok. 136 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests\disco.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t10r2\pruebas\build\sim/5a696f5dad6d6182\out\disco-5a696f5dad6d6182.exe)
+
+running 2 tests
+test senos_como_libgte ... ok
+test raices_como_libgte ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\mando.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t10r2\pruebas\build\sim/6c8ec714ec01be45\out\mando-6c8ec714ec01be45.exe)
+
+running 1 test
+test las_grabaciones_del_repo_y_su_mando ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+   Doc-tests app
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests assets
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests disc
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests game
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests libgte
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests net
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests platform
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests render
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests sim
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: 1 target failed:
+    `-p app --lib`

@@ -1,0 +1,2 @@
+19 (3, None, Some(146), None, Some(80), Some(Jugador(0)))
+19 (3, None, Some(145), None, Some(80), Some(Jugador(0)))

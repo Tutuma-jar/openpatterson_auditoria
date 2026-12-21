@@ -3,13 +3,13 @@
 # juego y corre las pruebas que la deben detectar. Sale mut/<id>.log y una línea por entrada en mut/resumen.txt.
 # Uso: mut_t9.py [ids...]
 import os, subprocess, sys
-W = r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t9'
+W = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\t9'
 T9 = os.path.dirname(os.path.abspath(__file__))
-REPO = r'C:\Users\Pablo\Documents\Proyectos\openpatterson_rust'
+REPO = r'C:\Proyectos\OpenPatterson\openpatterson_rust'
 ENV = dict(os.environ,
-           CARGO_TARGET_DIR=r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t9\target_w',
-           ORACULO_VECTORES=r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\vectores_t9',
-           OPENPATTERSON_DISC=r'C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)\Medal of Honor (USA).cue')
+           CARGO_TARGET_DIR=r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9\target_w',
+           ORACULO_VECTORES=r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\vectores_t9',
+           OPENPATTERSON_DISC=r'C:\Proyectos\OpenPatterson\MOH\Medal of Honor (USA).cue')
 J = 'crates/sim/src/jugador.rs'
 P = 'crates/sim/src/proyectil.rs'
 A = 'crates/sim/src/armas.rs'

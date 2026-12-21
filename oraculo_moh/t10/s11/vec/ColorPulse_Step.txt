@@ -1,0 +1,1117 @@
+# ColorPulse_Step src/shell/menu_draw.c:418 firma: v pulse:p.ColorPulse
+llamada 1 paso=4
+  desde MenuImage_Draw
+  arg pulse:p.ColorPulse=ram:801AA3DC
+  *pulse.from.r=128
+  *pulse.from.g=128
+  *pulse.from.b=128
+  *pulse.from.cd=0
+  *pulse.to.r=128
+  *pulse.to.g=128
+  *pulse.to.b=128
+  *pulse.to.cd=0
+  *pulse.cur.r=128
+  *pulse.cur.g=128
+  *pulse.cur.b=128
+  *pulse.cur.cd=0
+  *pulse.val[0]=0
+  *pulse.val[1]=0
+  *pulse.val[2]=0
+  *pulse.pad18=0
+  *pulse.step[0]=0
+  *pulse.step[1]=0
+  *pulse.step[2]=0
+  *pulse.pad28=0
+  *pulse.period=-1
+  *pulse.pos=0
+  *pulse.flip=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+llamada 2 paso=4
+  desde MenuImage_Draw
+  arg pulse:p.ColorPulse=ram:801AA4B8
+  *pulse.from.r=128
+  *pulse.from.g=128
+  *pulse.from.b=128
+  *pulse.from.cd=0
+  *pulse.to.r=128
+  *pulse.to.g=128
+  *pulse.to.b=128
+  *pulse.to.cd=0
+  *pulse.cur.r=128
+  *pulse.cur.g=128
+  *pulse.cur.b=128
+  *pulse.cur.cd=0
+  *pulse.val[0]=0
+  *pulse.val[1]=0
+  *pulse.val[2]=0
+  *pulse.pad18=0
+  *pulse.step[0]=0
+  *pulse.step[1]=0
+  *pulse.step[2]=0
+  *pulse.pad28=0
+  *pulse.period=-1
+  *pulse.pos=0
+  *pulse.flip=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+llamada 3 paso=4
+  desde MenuImage_Draw
+  arg pulse:p.ColorPulse=ram:801AA594
+  *pulse.from.r=128
+  *pulse.from.g=128
+  *pulse.from.b=128
+  *pulse.from.cd=0
+  *pulse.to.r=128
+  *pulse.to.g=128
+  *pulse.to.b=128
+  *pulse.to.cd=0
+  *pulse.cur.r=128
+  *pulse.cur.g=128
+  *pulse.cur.b=128
+  *pulse.cur.cd=0
+  *pulse.val[0]=0
+  *pulse.val[1]=0
+  *pulse.val[2]=0
+  *pulse.pad18=0
+  *pulse.step[0]=0
+  *pulse.step[1]=0
+  *pulse.step[2]=0
+  *pulse.pad28=0
+  *pulse.period=-1
+  *pulse.pos=0
+  *pulse.flip=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+llamada 4 paso=4
+  desde MenuImage_Draw
+  arg pulse:p.ColorPulse=ram:801AA670
+  *pulse.from.r=128
+  *pulse.from.g=128
+  *pulse.from.b=128
+  *pulse.from.cd=0
+  *pulse.to.r=0
+  *pulse.to.g=255
+  *pulse.to.b=255
+  *pulse.to.cd=0
+  *pulse.cur.r=128
+  *pulse.cur.g=128
+  *pulse.cur.b=128
+  *pulse.cur.cd=0
+  *pulse.val[0]=0
+  *pulse.val[1]=0
+  *pulse.val[2]=0
+  *pulse.pad18=0
+  *pulse.step[0]=0
+  *pulse.step[1]=0
+  *pulse.step[2]=0
+  *pulse.pad28=0
+  *pulse.period=-1
+  *pulse.pos=0
+  *pulse.flip=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+llamada 5 paso=4
+  desde MenuImage_Draw
+  arg pulse:p.ColorPulse=ram:801AA828
+  *pulse.from.r=128
+  *pulse.from.g=128
+  *pulse.from.b=128
+  *pulse.from.cd=0
+  *pulse.to.r=0
+  *pulse.to.g=255
+  *pulse.to.b=255
+  *pulse.to.cd=0
+  *pulse.cur.r=128
+  *pulse.cur.g=128
+  *pulse.cur.b=128
+  *pulse.cur.cd=0
+  *pulse.val[0]=0
+  *pulse.val[1]=0
+  *pulse.val[2]=0
+  *pulse.pad18=0
+  *pulse.step[0]=0
+  *pulse.step[1]=0
+  *pulse.step[2]=0
+  *pulse.pad28=0
+  *pulse.period=-1
+  *pulse.pos=0
+  *pulse.flip=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+llamada 6 paso=4
+  desde MenuImage_Draw
+  arg pulse:p.ColorPulse=ram:801AA9E0
+  *pulse.from.r=128
+  *pulse.from.g=128
+  *pulse.from.b=128
+  *pulse.from.cd=0
+  *pulse.to.r=0
+  *pulse.to.g=255
+  *pulse.to.b=255
+  *pulse.to.cd=0
+  *pulse.cur.r=128
+  *pulse.cur.g=128
+  *pulse.cur.b=128
+  *pulse.cur.cd=0
+  *pulse.val[0]=0
+  *pulse.val[1]=0
+  *pulse.val[2]=0
+  *pulse.pad18=0
+  *pulse.step[0]=0
+  *pulse.step[1]=0
+  *pulse.step[2]=0
+  *pulse.pad28=0
+  *pulse.period=-1
+  *pulse.pos=0
+  *pulse.flip=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,7864320 h=443
+llamada 7 paso=4
+  desde MenuImage_Draw
+  arg pulse:p.ColorPulse=ram:801A9524
+  *pulse.from.r=128
+  *pulse.from.g=128
+  *pulse.from.b=128
+  *pulse.from.cd=0
+  *pulse.to.r=0
+  *pulse.to.g=255
+  *pulse.to.b=255
+  *pulse.to.cd=0
+  *pulse.cur.r=128
+  *pulse.cur.g=128
+  *pulse.cur.b=128
+  *pulse.cur.cd=0
+  *pulse.val[0]=0
+  *pulse.val[1]=0
+  *pulse.val[2]=0
+  *pulse.pad18=0
+  *pulse.step[0]=0
+  *pulse.step[1]=0
+  *pulse.step[2]=0
+  *pulse.pad28=0
+  *pulse.period=-1
+  *pulse.pos=0
+  *pulse.flip=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16711680,7798784 h=443
+llamada 8 paso=4
+  desde MenuImage_Draw
+  arg pulse:p.ColorPulse=ram:801A9600
+  *pulse.from.r=128
+  *pulse.from.g=128
+  *pulse.from.b=128
+  *pulse.from.cd=0
+  *pulse.to.r=0
+  *pulse.to.g=255
+  *pulse.to.b=255
+  *pulse.to.cd=0
+  *pulse.cur.r=128
+  *pulse.cur.g=128
+  *pulse.cur.b=128
+  *pulse.cur.cd=0
+  *pulse.val[0]=0
+  *pulse.val[1]=0
+  *pulse.val[2]=0
+  *pulse.pad18=0
+  *pulse.step[0]=0
+  *pulse.step[1]=0
+  *pulse.step[2]=0
+  *pulse.pad28=0
+  *pulse.period=-1
+  *pulse.pos=0
+  *pulse.flip=0
+  gte rot=0,0,0,0,0,0,0,0,0 tras=0,0,0 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16711680,7798784 h=443
+llamada 9 paso=4
+  desde Fade_Draw
+  arg pulse:p.ColorPulse=ram:8007BA98
+  *pulse.from.r=255
+  *pulse.from.g=255
+  *pulse.from.b=255
+  *pulse.from.cd=0
+  *pulse.to.r=0
+  *pulse.to.g=0
+  *pulse.to.b=0
+  *pulse.to.cd=0
+  *pulse.cur.r=0
+  *pulse.cur.g=0
+  *pulse.cur.b=0
+  *pulse.cur.cd=0
+  *pulse.val[0]=0
+  *pulse.val[1]=0
+  *pulse.val[2]=0
+  *pulse.pad18=0
+  *pulse.step[0]=0
+  *pulse.step[1]=0
+  *pulse.step[2]=0
+  *pulse.pad28=0
+  *pulse.period=6
+  *pulse.pos=0
+  *pulse.flip=0
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16711680,7798784 h=443
+  despues *pulse.cur.r=255
+  despues *pulse.cur.g=255
+  despues *pulse.cur.b=255
+  despues *pulse.val[0]=13926400
+  despues *pulse.val[1]=13926400
+  despues *pulse.val[2]=13926400
+  despues *pulse.step[0]=-2785280
+  despues *pulse.step[1]=-2785280
+  despues *pulse.step[2]=-2785280
+  despues *pulse.pos=1
+  despues *pulse.flip=1
+  mem g.g_Fade.curR: 0 -> 255
+  mem g.g_Fade.curG: 0 -> 255
+  mem g.g_Fade.curB: 0 -> 255
+  mem g.g_Fade.padB[2]: 0 -> 128
+  mem g.g_Fade.padB[3]: 0 -> 212
+  mem g.g_Fade.padB[6]: 0 -> 128
+  mem g.g_Fade.padB[7]: 0 -> 212
+  mem g.g_Fade.padB[10]: 0 -> 128
+  mem g.g_Fade.padB[11]: 0 -> 212
+  mem g.g_Fade.padB[18]: 0 -> 128
+  mem g.g_Fade.padB[19]: 0 -> 213
+  mem g.g_Fade.padB[20]: 0 -> 255
+  mem g.g_Fade.padB[22]: 0 -> 128
+  mem g.g_Fade.padB[23]: 0 -> 213
+  mem g.g_Fade.padB[24]: 0 -> 255
+  mem g.g_Fade.padB[26]: 0 -> 128
+  mem g.g_Fade.padB[27]: 0 -> 213
+  mem g.g_Fade.padB[28]: 0 -> 255
+  mem g.g_Fade.pos: 0 -> 1
+  mem g.g_Fade.flip: 0 -> 1
+llamada 10 paso=5
+  desde Fade_Draw
+  arg pulse:p.ColorPulse=ram:8007BA98
+  *pulse.from.r=255
+  *pulse.from.g=255
+  *pulse.from.b=255
+  *pulse.from.cd=0
+  *pulse.to.r=0
+  *pulse.to.g=0
+  *pulse.to.b=0
+  *pulse.to.cd=0
+  *pulse.cur.r=255
+  *pulse.cur.g=255
+  *pulse.cur.b=255
+  *pulse.cur.cd=0
+  *pulse.val[0]=13926400
+  *pulse.val[1]=13926400
+  *pulse.val[2]=13926400
+  *pulse.pad18=0
+  *pulse.step[0]=-2785280
+  *pulse.step[1]=-2785280
+  *pulse.step[2]=-2785280
+  *pulse.pad28=0
+  *pulse.period=6
+  *pulse.pos=1
+  *pulse.flip=1
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16711680,7798784 h=443
+  despues *pulse.cur.r=212
+  despues *pulse.cur.g=212
+  despues *pulse.cur.b=212
+  despues *pulse.val[0]=11141120
+  despues *pulse.val[1]=11141120
+  despues *pulse.val[2]=11141120
+  despues *pulse.pos=2
+  mem g.g_Fade.curR: 255 -> 212
+  mem g.g_Fade.curG: 255 -> 212
+  mem g.g_Fade.curB: 255 -> 212
+  mem g.g_Fade.padB[2]: 128 -> 0
+  mem g.g_Fade.padB[3]: 212 -> 170
+  mem g.g_Fade.padB[6]: 128 -> 0
+  mem g.g_Fade.padB[7]: 212 -> 170
+  mem g.g_Fade.padB[10]: 128 -> 0
+  mem g.g_Fade.padB[11]: 212 -> 170
+  mem g.g_Fade.pos: 1 -> 2
+llamada 11 paso=6
+  desde Fade_Draw
+  arg pulse:p.ColorPulse=ram:8007BA98
+  *pulse.from.r=255
+  *pulse.from.g=255
+  *pulse.from.b=255
+  *pulse.from.cd=0
+  *pulse.to.r=0
+  *pulse.to.g=0
+  *pulse.to.b=0
+  *pulse.to.cd=0
+  *pulse.cur.r=212
+  *pulse.cur.g=212
+  *pulse.cur.b=212
+  *pulse.cur.cd=0
+  *pulse.val[0]=11141120
+  *pulse.val[1]=11141120
+  *pulse.val[2]=11141120
+  *pulse.pad18=0
+  *pulse.step[0]=-2785280
+  *pulse.step[1]=-2785280
+  *pulse.step[2]=-2785280
+  *pulse.pad28=0
+  *pulse.period=6
+  *pulse.pos=2
+  *pulse.flip=1
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16711680,7798784 h=443
+  despues *pulse.cur.r=170
+  despues *pulse.cur.g=170
+  despues *pulse.cur.b=170
+  despues *pulse.val[0]=8355840
+  despues *pulse.val[1]=8355840
+  despues *pulse.val[2]=8355840
+  despues *pulse.pos=3
+  mem g.g_Fade.curR: 212 -> 170
+  mem g.g_Fade.curG: 212 -> 170
+  mem g.g_Fade.curB: 212 -> 170
+  mem g.g_Fade.padB[2]: 0 -> 128
+  mem g.g_Fade.padB[3]: 170 -> 127
+  mem g.g_Fade.padB[6]: 0 -> 128
+  mem g.g_Fade.padB[7]: 170 -> 127
+  mem g.g_Fade.padB[10]: 0 -> 128
+  mem g.g_Fade.padB[11]: 170 -> 127
+  mem g.g_Fade.pos: 2 -> 3
+llamada 12 paso=7
+  desde Fade_Draw
+  arg pulse:p.ColorPulse=ram:8007BA98
+  *pulse.from.r=255
+  *pulse.from.g=255
+  *pulse.from.b=255
+  *pulse.from.cd=0
+  *pulse.to.r=0
+  *pulse.to.g=0
+  *pulse.to.b=0
+  *pulse.to.cd=0
+  *pulse.cur.r=170
+  *pulse.cur.g=170
+  *pulse.cur.b=170
+  *pulse.cur.cd=0
+  *pulse.val[0]=8355840
+  *pulse.val[1]=8355840
+  *pulse.val[2]=8355840
+  *pulse.pad18=0
+  *pulse.step[0]=-2785280
+  *pulse.step[1]=-2785280
+  *pulse.step[2]=-2785280
+  *pulse.pad28=0
+  *pulse.period=6
+  *pulse.pos=3
+  *pulse.flip=1
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16711680,7798784 h=443
+  despues *pulse.cur.r=127
+  despues *pulse.cur.g=127
+  despues *pulse.cur.b=127
+  despues *pulse.val[0]=5570560
+  despues *pulse.val[1]=5570560
+  despues *pulse.val[2]=5570560
+  despues *pulse.pos=4
+  mem g.g_Fade.curR: 170 -> 127
+  mem g.g_Fade.curG: 170 -> 127
+  mem g.g_Fade.curB: 170 -> 127
+  mem g.g_Fade.padB[2]: 128 -> 0
+  mem g.g_Fade.padB[3]: 127 -> 85
+  mem g.g_Fade.padB[6]: 128 -> 0
+  mem g.g_Fade.padB[7]: 127 -> 85
+  mem g.g_Fade.padB[10]: 128 -> 0
+  mem g.g_Fade.padB[11]: 127 -> 85
+  mem g.g_Fade.pos: 3 -> 4
+llamada 13 paso=8
+  desde Fade_Draw
+  arg pulse:p.ColorPulse=ram:8007BA98
+  *pulse.from.r=255
+  *pulse.from.g=255
+  *pulse.from.b=255
+  *pulse.from.cd=0
+  *pulse.to.r=0
+  *pulse.to.g=0
+  *pulse.to.b=0
+  *pulse.to.cd=0
+  *pulse.cur.r=127
+  *pulse.cur.g=127
+  *pulse.cur.b=127
+  *pulse.cur.cd=0
+  *pulse.val[0]=5570560
+  *pulse.val[1]=5570560
+  *pulse.val[2]=5570560
+  *pulse.pad18=0
+  *pulse.step[0]=-2785280
+  *pulse.step[1]=-2785280
+  *pulse.step[2]=-2785280
+  *pulse.pad28=0
+  *pulse.period=6
+  *pulse.pos=4
+  *pulse.flip=1
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16711680,7798784 h=443
+  despues *pulse.cur.r=85
+  despues *pulse.cur.g=85
+  despues *pulse.cur.b=85
+  despues *pulse.val[0]=2785280
+  despues *pulse.val[1]=2785280
+  despues *pulse.val[2]=2785280
+  despues *pulse.pos=5
+  mem g.g_Fade.curR: 127 -> 85
+  mem g.g_Fade.curG: 127 -> 85
+  mem g.g_Fade.curB: 127 -> 85
+  mem g.g_Fade.padB[2]: 0 -> 128
+  mem g.g_Fade.padB[3]: 85 -> 42
+  mem g.g_Fade.padB[6]: 0 -> 128
+  mem g.g_Fade.padB[7]: 85 -> 42
+  mem g.g_Fade.padB[10]: 0 -> 128
+  mem g.g_Fade.padB[11]: 85 -> 42
+  mem g.g_Fade.pos: 4 -> 5
+llamada 14 paso=9
+  desde Fade_Draw
+  arg pulse:p.ColorPulse=ram:8007BA98
+  *pulse.from.r=255
+  *pulse.from.g=255
+  *pulse.from.b=255
+  *pulse.from.cd=0
+  *pulse.to.r=0
+  *pulse.to.g=0
+  *pulse.to.b=0
+  *pulse.to.cd=0
+  *pulse.cur.r=85
+  *pulse.cur.g=85
+  *pulse.cur.b=85
+  *pulse.cur.cd=0
+  *pulse.val[0]=2785280
+  *pulse.val[1]=2785280
+  *pulse.val[2]=2785280
+  *pulse.pad18=0
+  *pulse.step[0]=-2785280
+  *pulse.step[1]=-2785280
+  *pulse.step[2]=-2785280
+  *pulse.pad28=0
+  *pulse.period=6
+  *pulse.pos=5
+  *pulse.flip=1
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16711680,7798784 h=443
+  despues *pulse.cur.r=42
+  despues *pulse.cur.g=42
+  despues *pulse.cur.b=42
+  despues *pulse.val[0]=0
+  despues *pulse.val[1]=0
+  despues *pulse.val[2]=0
+  despues *pulse.pos=0
+  mem g.g_Fade.curR: 85 -> 42
+  mem g.g_Fade.curG: 85 -> 42
+  mem g.g_Fade.curB: 85 -> 42
+  mem g.g_Fade.padB[2]: 128 -> 0
+  mem g.g_Fade.padB[3]: 42 -> 0
+  mem g.g_Fade.padB[6]: 128 -> 0
+  mem g.g_Fade.padB[7]: 42 -> 0
+  mem g.g_Fade.padB[10]: 128 -> 0
+  mem g.g_Fade.padB[11]: 42 -> 0
+  mem g.g_Fade.pos: 5 -> 0
+llamada 15 paso=10
+  desde Fade_Draw
+  arg pulse:p.ColorPulse=ram:8007BA98
+  *pulse.from.r=255
+  *pulse.from.g=255
+  *pulse.from.b=255
+  *pulse.from.cd=0
+  *pulse.to.r=0
+  *pulse.to.g=0
+  *pulse.to.b=0
+  *pulse.to.cd=0
+  *pulse.cur.r=42
+  *pulse.cur.g=42
+  *pulse.cur.b=42
+  *pulse.cur.cd=0
+  *pulse.val[0]=0
+  *pulse.val[1]=0
+  *pulse.val[2]=0
+  *pulse.pad18=0
+  *pulse.step[0]=-2785280
+  *pulse.step[1]=-2785280
+  *pulse.step[2]=-2785280
+  *pulse.pad28=0
+  *pulse.period=6
+  *pulse.pos=0
+  *pulse.flip=1
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16711680,7798784 h=443
+  despues *pulse.cur.r=0
+  despues *pulse.cur.g=0
+  despues *pulse.cur.b=0
+  despues *pulse.val[0]=2785280
+  despues *pulse.val[1]=2785280
+  despues *pulse.val[2]=2785280
+  despues *pulse.step[0]=2785280
+  despues *pulse.step[1]=2785280
+  despues *pulse.step[2]=2785280
+  despues *pulse.pos=1
+  despues *pulse.flip=0
+  mem g.g_Fade.curR: 42 -> 0
+  mem g.g_Fade.curG: 42 -> 0
+  mem g.g_Fade.curB: 42 -> 0
+  mem g.g_Fade.padB[2]: 0 -> 128
+  mem g.g_Fade.padB[3]: 0 -> 42
+  mem g.g_Fade.padB[6]: 0 -> 128
+  mem g.g_Fade.padB[7]: 0 -> 42
+  mem g.g_Fade.padB[10]: 0 -> 128
+  mem g.g_Fade.padB[11]: 0 -> 42
+  mem g.g_Fade.padB[19]: 213 -> 42
+  mem g.g_Fade.padB[20]: 255 -> 0
+  mem g.g_Fade.padB[23]: 213 -> 42
+  mem g.g_Fade.padB[24]: 255 -> 0
+  mem g.g_Fade.padB[27]: 213 -> 42
+  mem g.g_Fade.padB[28]: 255 -> 0
+  mem g.g_Fade.pos: 0 -> 1
+  mem g.g_Fade.flip: 1 -> 0
+llamada 16 paso=369
+  desde Fade_Draw
+  arg pulse:p.ColorPulse=ram:8007BA98
+  *pulse.from.r=0
+  *pulse.from.g=0
+  *pulse.from.b=0
+  *pulse.from.cd=0
+  *pulse.to.r=255
+  *pulse.to.g=255
+  *pulse.to.b=255
+  *pulse.to.cd=0
+  *pulse.cur.r=0
+  *pulse.cur.g=0
+  *pulse.cur.b=0
+  *pulse.cur.cd=0
+  *pulse.val[0]=0
+  *pulse.val[1]=0
+  *pulse.val[2]=0
+  *pulse.pad18=0
+  *pulse.step[0]=0
+  *pulse.step[1]=0
+  *pulse.step[2]=0
+  *pulse.pad28=0
+  *pulse.period=6
+  *pulse.pos=0
+  *pulse.flip=0
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16711680,7798784 h=443
+  despues *pulse.val[0]=2785280
+  despues *pulse.val[1]=2785280
+  despues *pulse.val[2]=2785280
+  despues *pulse.step[0]=2785280
+  despues *pulse.step[1]=2785280
+  despues *pulse.step[2]=2785280
+  despues *pulse.pos=1
+  despues *pulse.flip=1
+  mem g.g_Fade.padB[2]: 0 -> 128
+  mem g.g_Fade.padB[3]: 0 -> 42
+  mem g.g_Fade.padB[6]: 0 -> 128
+  mem g.g_Fade.padB[7]: 0 -> 42
+  mem g.g_Fade.padB[10]: 0 -> 128
+  mem g.g_Fade.padB[11]: 0 -> 42
+  mem g.g_Fade.padB[18]: 0 -> 128
+  mem g.g_Fade.padB[19]: 0 -> 42
+  mem g.g_Fade.padB[22]: 0 -> 128
+  mem g.g_Fade.padB[23]: 0 -> 42
+  mem g.g_Fade.padB[26]: 0 -> 128
+  mem g.g_Fade.padB[27]: 0 -> 42
+  mem g.g_Fade.pos: 0 -> 1
+  mem g.g_Fade.flip: 0 -> 1
+llamada 17 paso=370
+  desde Fade_Draw
+  arg pulse:p.ColorPulse=ram:8007BA98
+  *pulse.from.r=0
+  *pulse.from.g=0
+  *pulse.from.b=0
+  *pulse.from.cd=0
+  *pulse.to.r=255
+  *pulse.to.g=255
+  *pulse.to.b=255
+  *pulse.to.cd=0
+  *pulse.cur.r=0
+  *pulse.cur.g=0
+  *pulse.cur.b=0
+  *pulse.cur.cd=0
+  *pulse.val[0]=2785280
+  *pulse.val[1]=2785280
+  *pulse.val[2]=2785280
+  *pulse.pad18=0
+  *pulse.step[0]=2785280
+  *pulse.step[1]=2785280
+  *pulse.step[2]=2785280
+  *pulse.pad28=0
+  *pulse.period=6
+  *pulse.pos=1
+  *pulse.flip=1
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16711680,7798784 h=443
+  despues *pulse.cur.r=42
+  despues *pulse.cur.g=42
+  despues *pulse.cur.b=42
+  despues *pulse.val[0]=5570560
+  despues *pulse.val[1]=5570560
+  despues *pulse.val[2]=5570560
+  despues *pulse.pos=2
+  mem g.g_Fade.curR: 0 -> 42
+  mem g.g_Fade.curG: 0 -> 42
+  mem g.g_Fade.curB: 0 -> 42
+  mem g.g_Fade.padB[2]: 128 -> 0
+  mem g.g_Fade.padB[3]: 42 -> 85
+  mem g.g_Fade.padB[6]: 128 -> 0
+  mem g.g_Fade.padB[7]: 42 -> 85
+  mem g.g_Fade.padB[10]: 128 -> 0
+  mem g.g_Fade.padB[11]: 42 -> 85
+  mem g.g_Fade.pos: 1 -> 2
+llamada 18 paso=371
+  desde Fade_Draw
+  arg pulse:p.ColorPulse=ram:8007BA98
+  *pulse.from.r=0
+  *pulse.from.g=0
+  *pulse.from.b=0
+  *pulse.from.cd=0
+  *pulse.to.r=255
+  *pulse.to.g=255
+  *pulse.to.b=255
+  *pulse.to.cd=0
+  *pulse.cur.r=42
+  *pulse.cur.g=42
+  *pulse.cur.b=42
+  *pulse.cur.cd=0
+  *pulse.val[0]=5570560
+  *pulse.val[1]=5570560
+  *pulse.val[2]=5570560
+  *pulse.pad18=0
+  *pulse.step[0]=2785280
+  *pulse.step[1]=2785280
+  *pulse.step[2]=2785280
+  *pulse.pad28=0
+  *pulse.period=6
+  *pulse.pos=2
+  *pulse.flip=1
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16711680,7798784 h=443
+  despues *pulse.cur.r=85
+  despues *pulse.cur.g=85
+  despues *pulse.cur.b=85
+  despues *pulse.val[0]=8355840
+  despues *pulse.val[1]=8355840
+  despues *pulse.val[2]=8355840
+  despues *pulse.pos=3
+  mem g.g_Fade.curR: 42 -> 85
+  mem g.g_Fade.curG: 42 -> 85
+  mem g.g_Fade.curB: 42 -> 85
+  mem g.g_Fade.padB[2]: 0 -> 128
+  mem g.g_Fade.padB[3]: 85 -> 127
+  mem g.g_Fade.padB[6]: 0 -> 128
+  mem g.g_Fade.padB[7]: 85 -> 127
+  mem g.g_Fade.padB[10]: 0 -> 128
+  mem g.g_Fade.padB[11]: 85 -> 127
+  mem g.g_Fade.pos: 2 -> 3
+llamada 19 paso=372
+  desde Fade_Draw
+  arg pulse:p.ColorPulse=ram:8007BA98
+  *pulse.from.r=0
+  *pulse.from.g=0
+  *pulse.from.b=0
+  *pulse.from.cd=0
+  *pulse.to.r=255
+  *pulse.to.g=255
+  *pulse.to.b=255
+  *pulse.to.cd=0
+  *pulse.cur.r=85
+  *pulse.cur.g=85
+  *pulse.cur.b=85
+  *pulse.cur.cd=0
+  *pulse.val[0]=8355840
+  *pulse.val[1]=8355840
+  *pulse.val[2]=8355840
+  *pulse.pad18=0
+  *pulse.step[0]=2785280
+  *pulse.step[1]=2785280
+  *pulse.step[2]=2785280
+  *pulse.pad28=0
+  *pulse.period=6
+  *pulse.pos=3
+  *pulse.flip=1
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16711680,7798784 h=443
+  despues *pulse.cur.r=127
+  despues *pulse.cur.g=127
+  despues *pulse.cur.b=127
+  despues *pulse.val[0]=11141120
+  despues *pulse.val[1]=11141120
+  despues *pulse.val[2]=11141120
+  despues *pulse.pos=4
+  mem g.g_Fade.curR: 85 -> 127
+  mem g.g_Fade.curG: 85 -> 127
+  mem g.g_Fade.curB: 85 -> 127
+  mem g.g_Fade.padB[2]: 128 -> 0
+  mem g.g_Fade.padB[3]: 127 -> 170
+  mem g.g_Fade.padB[6]: 128 -> 0
+  mem g.g_Fade.padB[7]: 127 -> 170
+  mem g.g_Fade.padB[10]: 128 -> 0
+  mem g.g_Fade.padB[11]: 127 -> 170
+  mem g.g_Fade.pos: 3 -> 4
+llamada 20 paso=373
+  desde Fade_Draw
+  arg pulse:p.ColorPulse=ram:8007BA98
+  *pulse.from.r=0
+  *pulse.from.g=0
+  *pulse.from.b=0
+  *pulse.from.cd=0
+  *pulse.to.r=255
+  *pulse.to.g=255
+  *pulse.to.b=255
+  *pulse.to.cd=0
+  *pulse.cur.r=127
+  *pulse.cur.g=127
+  *pulse.cur.b=127
+  *pulse.cur.cd=0
+  *pulse.val[0]=11141120
+  *pulse.val[1]=11141120
+  *pulse.val[2]=11141120
+  *pulse.pad18=0
+  *pulse.step[0]=2785280
+  *pulse.step[1]=2785280
+  *pulse.step[2]=2785280
+  *pulse.pad28=0
+  *pulse.period=6
+  *pulse.pos=4
+  *pulse.flip=1
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16711680,7798784 h=443
+  despues *pulse.cur.r=170
+  despues *pulse.cur.g=170
+  despues *pulse.cur.b=170
+  despues *pulse.val[0]=13926400
+  despues *pulse.val[1]=13926400
+  despues *pulse.val[2]=13926400
+  despues *pulse.pos=5
+  mem g.g_Fade.curR: 127 -> 170
+  mem g.g_Fade.curG: 127 -> 170
+  mem g.g_Fade.curB: 127 -> 170
+  mem g.g_Fade.padB[2]: 0 -> 128
+  mem g.g_Fade.padB[3]: 170 -> 212
+  mem g.g_Fade.padB[6]: 0 -> 128
+  mem g.g_Fade.padB[7]: 170 -> 212
+  mem g.g_Fade.padB[10]: 0 -> 128
+  mem g.g_Fade.padB[11]: 170 -> 212
+  mem g.g_Fade.pos: 4 -> 5
+llamada 21 paso=374
+  desde Fade_Draw
+  arg pulse:p.ColorPulse=ram:8007BA98
+  *pulse.from.r=0
+  *pulse.from.g=0
+  *pulse.from.b=0
+  *pulse.from.cd=0
+  *pulse.to.r=255
+  *pulse.to.g=255
+  *pulse.to.b=255
+  *pulse.to.cd=0
+  *pulse.cur.r=170
+  *pulse.cur.g=170
+  *pulse.cur.b=170
+  *pulse.cur.cd=0
+  *pulse.val[0]=13926400
+  *pulse.val[1]=13926400
+  *pulse.val[2]=13926400
+  *pulse.pad18=0
+  *pulse.step[0]=2785280
+  *pulse.step[1]=2785280
+  *pulse.step[2]=2785280
+  *pulse.pad28=0
+  *pulse.period=6
+  *pulse.pos=5
+  *pulse.flip=1
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16711680,7798784 h=443
+  despues *pulse.cur.r=212
+  despues *pulse.cur.g=212
+  despues *pulse.cur.b=212
+  despues *pulse.val[0]=16711680
+  despues *pulse.val[1]=16711680
+  despues *pulse.val[2]=16711680
+  despues *pulse.pos=0
+  mem g.g_Fade.curR: 170 -> 212
+  mem g.g_Fade.curG: 170 -> 212
+  mem g.g_Fade.curB: 170 -> 212
+  mem g.g_Fade.padB[2]: 128 -> 0
+  mem g.g_Fade.padB[3]: 212 -> 255
+  mem g.g_Fade.padB[6]: 128 -> 0
+  mem g.g_Fade.padB[7]: 212 -> 255
+  mem g.g_Fade.padB[10]: 128 -> 0
+  mem g.g_Fade.padB[11]: 212 -> 255
+  mem g.g_Fade.pos: 5 -> 0
+llamada 22 paso=375
+  desde Fade_Draw
+  arg pulse:p.ColorPulse=ram:8007BA98
+  *pulse.from.r=0
+  *pulse.from.g=0
+  *pulse.from.b=0
+  *pulse.from.cd=0
+  *pulse.to.r=255
+  *pulse.to.g=255
+  *pulse.to.b=255
+  *pulse.to.cd=0
+  *pulse.cur.r=212
+  *pulse.cur.g=212
+  *pulse.cur.b=212
+  *pulse.cur.cd=0
+  *pulse.val[0]=16711680
+  *pulse.val[1]=16711680
+  *pulse.val[2]=16711680
+  *pulse.pad18=0
+  *pulse.step[0]=2785280
+  *pulse.step[1]=2785280
+  *pulse.step[2]=2785280
+  *pulse.pad28=0
+  *pulse.period=6
+  *pulse.pos=0
+  *pulse.flip=1
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16711680,7798784 h=443
+  despues *pulse.cur.r=255
+  despues *pulse.cur.g=255
+  despues *pulse.cur.b=255
+  despues *pulse.val[0]=13926400
+  despues *pulse.val[1]=13926400
+  despues *pulse.val[2]=13926400
+  despues *pulse.step[0]=-2785280
+  despues *pulse.step[1]=-2785280
+  despues *pulse.step[2]=-2785280
+  despues *pulse.pos=1
+  despues *pulse.flip=0
+  mem g.g_Fade.curR: 212 -> 255
+  mem g.g_Fade.curG: 212 -> 255
+  mem g.g_Fade.curB: 212 -> 255
+  mem g.g_Fade.padB[2]: 0 -> 128
+  mem g.g_Fade.padB[3]: 255 -> 212
+  mem g.g_Fade.padB[6]: 0 -> 128
+  mem g.g_Fade.padB[7]: 255 -> 212
+  mem g.g_Fade.padB[10]: 0 -> 128
+  mem g.g_Fade.padB[11]: 255 -> 212
+  mem g.g_Fade.padB[19]: 42 -> 213
+  mem g.g_Fade.padB[20]: 0 -> 255
+  mem g.g_Fade.padB[23]: 42 -> 213
+  mem g.g_Fade.padB[24]: 0 -> 255
+  mem g.g_Fade.padB[27]: 42 -> 213
+  mem g.g_Fade.padB[28]: 0 -> 255
+  mem g.g_Fade.pos: 0 -> 1
+  mem g.g_Fade.flip: 1 -> 0
+llamada 23 paso=377
+  desde MenuImage_Draw
+  arg pulse:p.ColorPulse=ram:801C16A0
+  *pulse.from.r=128
+  *pulse.from.g=128
+  *pulse.from.b=128
+  *pulse.from.cd=0
+  *pulse.to.r=0
+  *pulse.to.g=255
+  *pulse.to.b=255
+  *pulse.to.cd=0
+  *pulse.cur.r=128
+  *pulse.cur.g=128
+  *pulse.cur.b=128
+  *pulse.cur.cd=0
+  *pulse.val[0]=0
+  *pulse.val[1]=0
+  *pulse.val[2]=0
+  *pulse.pad18=0
+  *pulse.step[0]=0
+  *pulse.step[1]=0
+  *pulse.step[2]=0
+  *pulse.pad28=0
+  *pulse.period=-1
+  *pulse.pos=0
+  *pulse.flip=0
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16777216,7864320 h=443
+llamada 24 paso=377
+  desde MenuImage_Draw
+  arg pulse:p.ColorPulse=ram:801C177C
+  *pulse.from.r=128
+  *pulse.from.g=128
+  *pulse.from.b=128
+  *pulse.from.cd=0
+  *pulse.to.r=0
+  *pulse.to.g=255
+  *pulse.to.b=255
+  *pulse.to.cd=0
+  *pulse.cur.r=128
+  *pulse.cur.g=128
+  *pulse.cur.b=128
+  *pulse.cur.cd=0
+  *pulse.val[0]=0
+  *pulse.val[1]=0
+  *pulse.val[2]=0
+  *pulse.pad18=0
+  *pulse.step[0]=0
+  *pulse.step[1]=0
+  *pulse.step[2]=0
+  *pulse.pad28=0
+  *pulse.period=-1
+  *pulse.pos=0
+  *pulse.flip=0
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16777216,7864320 h=443
+llamada 25 paso=377
+  desde MenuImage_Draw
+  arg pulse:p.ColorPulse=ram:801C1858
+  *pulse.from.r=128
+  *pulse.from.g=128
+  *pulse.from.b=128
+  *pulse.from.cd=0
+  *pulse.to.r=0
+  *pulse.to.g=255
+  *pulse.to.b=255
+  *pulse.to.cd=0
+  *pulse.cur.r=128
+  *pulse.cur.g=128
+  *pulse.cur.b=128
+  *pulse.cur.cd=0
+  *pulse.val[0]=0
+  *pulse.val[1]=0
+  *pulse.val[2]=0
+  *pulse.pad18=0
+  *pulse.step[0]=0
+  *pulse.step[1]=0
+  *pulse.step[2]=0
+  *pulse.pad28=0
+  *pulse.period=-1
+  *pulse.pos=0
+  *pulse.flip=0
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16777216,7864320 h=443
+llamada 26 paso=431
+  desde MenuImage_Draw
+  arg pulse:p.ColorPulse=ram:801C1ACC
+  *pulse.from.r=128
+  *pulse.from.g=128
+  *pulse.from.b=128
+  *pulse.from.cd=0
+  *pulse.to.r=0
+  *pulse.to.g=255
+  *pulse.to.b=255
+  *pulse.to.cd=0
+  *pulse.cur.r=128
+  *pulse.cur.g=128
+  *pulse.cur.b=128
+  *pulse.cur.cd=0
+  *pulse.val[0]=0
+  *pulse.val[1]=0
+  *pulse.val[2]=0
+  *pulse.pad18=0
+  *pulse.step[0]=0
+  *pulse.step[1]=0
+  *pulse.step[2]=0
+  *pulse.pad28=0
+  *pulse.period=-1
+  *pulse.pos=0
+  *pulse.flip=0
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16777216,7864320 h=443
+llamada 27 paso=431
+  desde MenuImage_Draw
+  arg pulse:p.ColorPulse=ram:801C1BA8
+  *pulse.from.r=128
+  *pulse.from.g=128
+  *pulse.from.b=128
+  *pulse.from.cd=0
+  *pulse.to.r=0
+  *pulse.to.g=255
+  *pulse.to.b=255
+  *pulse.to.cd=0
+  *pulse.cur.r=128
+  *pulse.cur.g=128
+  *pulse.cur.b=128
+  *pulse.cur.cd=0
+  *pulse.val[0]=0
+  *pulse.val[1]=0
+  *pulse.val[2]=0
+  *pulse.pad18=0
+  *pulse.step[0]=0
+  *pulse.step[1]=0
+  *pulse.step[2]=0
+  *pulse.pad28=0
+  *pulse.period=-1
+  *pulse.pos=0
+  *pulse.flip=0
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16777216,7864320 h=443
+llamada 28 paso=431
+  desde MenuImage_Draw
+  arg pulse:p.ColorPulse=ram:801C1C84
+  *pulse.from.r=128
+  *pulse.from.g=128
+  *pulse.from.b=128
+  *pulse.from.cd=0
+  *pulse.to.r=0
+  *pulse.to.g=255
+  *pulse.to.b=255
+  *pulse.to.cd=0
+  *pulse.cur.r=128
+  *pulse.cur.g=128
+  *pulse.cur.b=128
+  *pulse.cur.cd=0
+  *pulse.val[0]=0
+  *pulse.val[1]=0
+  *pulse.val[2]=0
+  *pulse.pad18=0
+  *pulse.step[0]=0
+  *pulse.step[1]=0
+  *pulse.step[2]=0
+  *pulse.pad28=0
+  *pulse.period=-1
+  *pulse.pos=0
+  *pulse.flip=0
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16777216,7864320 h=443
+llamada 29 paso=495
+  desde MenuImage_Draw
+  arg pulse:p.ColorPulse=ram:801C1EF8
+  *pulse.from.r=128
+  *pulse.from.g=128
+  *pulse.from.b=128
+  *pulse.from.cd=0
+  *pulse.to.r=0
+  *pulse.to.g=255
+  *pulse.to.b=255
+  *pulse.to.cd=0
+  *pulse.cur.r=128
+  *pulse.cur.g=128
+  *pulse.cur.b=128
+  *pulse.cur.cd=0
+  *pulse.val[0]=0
+  *pulse.val[1]=0
+  *pulse.val[2]=0
+  *pulse.pad18=0
+  *pulse.step[0]=0
+  *pulse.step[1]=0
+  *pulse.step[2]=0
+  *pulse.pad28=0
+  *pulse.period=-1
+  *pulse.pos=0
+  *pulse.flip=0
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16777216,7864320 h=443
+llamada 30 paso=495
+  desde MenuImage_Draw
+  arg pulse:p.ColorPulse=ram:801C1FD4
+  *pulse.from.r=128
+  *pulse.from.g=128
+  *pulse.from.b=128
+  *pulse.from.cd=0
+  *pulse.to.r=0
+  *pulse.to.g=255
+  *pulse.to.b=255
+  *pulse.to.cd=0
+  *pulse.cur.r=128
+  *pulse.cur.g=128
+  *pulse.cur.b=128
+  *pulse.cur.cd=0
+  *pulse.val[0]=0
+  *pulse.val[1]=0
+  *pulse.val[2]=0
+  *pulse.pad18=0
+  *pulse.step[0]=0
+  *pulse.step[1]=0
+  *pulse.step[2]=0
+  *pulse.pad28=0
+  *pulse.period=-1
+  *pulse.pos=0
+  *pulse.flip=0
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16777216,7864320 h=443
+llamada 31 paso=495
+  desde MenuImage_Draw
+  arg pulse:p.ColorPulse=ram:801C20B0
+  *pulse.from.r=128
+  *pulse.from.g=128
+  *pulse.from.b=128
+  *pulse.from.cd=0
+  *pulse.to.r=0
+  *pulse.to.g=255
+  *pulse.to.b=255
+  *pulse.to.cd=0
+  *pulse.cur.r=128
+  *pulse.cur.g=128
+  *pulse.cur.b=128
+  *pulse.cur.cd=0
+  *pulse.val[0]=0
+  *pulse.val[1]=0
+  *pulse.val[2]=0
+  *pulse.pad18=0
+  *pulse.step[0]=0
+  *pulse.step[1]=0
+  *pulse.step[2]=0
+  *pulse.pad28=0
+  *pulse.period=-1
+  *pulse.pos=0
+  *pulse.flip=0
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16777216,7864320 h=443

@@ -1,0 +1,272 @@
+## Powerups_Pause src/level2p/powerup.c:1008
+  metodo = T
+  ejecucion = pot_12_5_205: 4 llamadas, primera en el paso 671 (30 en 19 corridas); pot_12_4_304: 3; azar_12_4: 2; pot_12_1: 2; pot_12_1_301: 2; pot_12_4: 2; pot_12_4_204: 2; pot_12_5_305: 2; azar_12_1: 1
+  resultado = igual
+  prueba = tools/oraculo/tests/t9_partida.rs::powerups_pause
+  commit = 
+  excepcion = 
+  notas = Inline en empezar_muerte
+## Powerups_Update src/level2p/powerup.c:1052
+  metodo = T
+  ejecucion = pot_12_3_203: 14404 llamadas, primera en el paso 1 (349426 en 34 corridas); pot_12_6_206: 14404; pot_12_6_306: 14404; pot_12_7_207: 14404; pot_12_7_307: 14404; pot_12_5: 14394; pot_12_4: 14382; pot_12_2_302: 14373; pot_12_2_202: 14353; con potenciadores en la lista, expira_12_2_1292, expira_12_2_1891, expira_12_5_2729 y expira_12_5_3167 (los pasos de alrededor de cada vez que se quita uno, de las corridas de piloto pila_12_2 y pila_12_5): 34 llamadas con lista, 27 con alguno que corre
+  resultado = igual
+  prueba = tools/oraculo/tests/t9_recogibles.rs::powerups_update (exige llamadas que descuentan, alguna en que uno llega a 0 y se quita, alguna con flag que quita uno que corre, la del Player_Reset de expira_12_2_1292 en el paso 1291, y alguna con dos: 7868 llamadas, 27 que cuentan, 3 que llegan a 0, 1 con flag, 7 con dos); crates/sim/src/partida.rs::tests::al_acabarse_uno_el_ultimo_ocupa_su_hueco (el último ocupa el hueco, con tres: en el nativo nunca hay más de dos)
+  commit = b0f9e25; db6df94
+  excepcion = 
+  notas = 
+## Powerup_Expire src/level2p/powerup.c:957
+  metodo = T
+  ejecucion = mata2_12_5: 3 llamadas, primera en el paso 2818 (7 en 4 corridas de vectores_t9); mata2_12_2: 2; radar_12_2: 1; recoger_12_2: 1; y 4 más en expira_12_2_1292, expira_12_2_1891, expira_12_5_2729 y expira_12_5_3167 (10 en total)
+  resultado = igual
+  prueba = tools/oraculo/tests/t9_recogibles.rs::powerup_expire
+  commit = 
+  excepcion = 
+  notas = 
+## Powerup_Grant src/level2p/powerup.c:833
+  metodo = T
+  ejecucion = mata2_12_5: 3 llamadas, primera en el paso 1546 (10 en 7 corridas de vectores_t9); mata2_12_2: 2; radar_12_2: 1; radar_12_3: 1; radar_12_3b: 1; recoger_12_2: 1; recoger_12_3: 1
+  resultado = igual
+  prueba = tools/oraculo/tests/t9_recogibles.rs::powerup_grant
+  commit = 
+  excepcion = 
+  notas = 
+## Player_DropPowerup src/level2p/powerup.c:650
+  metodo = T
+  ejecucion = pot_12_5_205: 4 llamadas, primera en el paso 671 (30 en 19 corridas); pot_12_4_304: 3; azar_12_4: 2; pot_12_1: 2; pot_12_1_301: 2; pot_12_4: 2; pot_12_4_204: 2; pot_12_5_305: 2; azar_12_1: 1
+  resultado = igual
+  prueba = tools/oraculo/tests/t9_partida.rs::player_drop_powerup
+  commit = 
+  excepcion = 
+  notas = 
+## Player_StartDeath src/level2p/player.c:265
+  metodo = T
+  ejecucion = pot_12_5_205: 4 llamadas, primera en el paso 671 (30 en 19 corridas); pot_12_4_304: 3; azar_12_4: 2; pot_12_1: 2; pot_12_1_301: 2; pot_12_4: 2; pot_12_4_204: 2; pot_12_5_305: 2; azar_12_1: 1
+  resultado = arreglado
+  prueba = tools/oraculo/tests/t9_partida.rs::player_start_death; tools/oraculo/tests/t9_partida.rs::player_update_dead
+  commit = 6f070db; 9c27c6b
+  excepcion = el tono al azar del grito (sound.c:269) no gasta el rand de la simulación (divergencia declarada «Dos generadores aleatorios»); la prueba lo cuenta
+  notas = Pista con líneas desplazadas corregida.
+## Player_Reset src/level2p/player.c:1679
+  metodo = T
+  ejecucion = pot_12_5_205: 8 llamadas, primera en el paso 1 (166 en 34 corridas); pot_12_4_304: 7; azar_12_4: 6; pot_12_1: 6; pot_12_1_301: 6; pot_12_4: 6; pot_12_4_204: 6; pot_12_5_305: 6; azar_12_1: 5
+  resultado = igual
+  prueba = tools/oraculo/tests/t9_partida.rs::player_reset
+  commit = 
+  excepcion = 
+  notas = Pistas con líneas desplazadas corregidas. Con la lista con un potenciador que corre (el Player_Reset de expira_12_2_1292, paso 1291), que Powerups_Update quita con flag.
+## Powerups_Resume src/level2p/powerup.c:1030
+  metodo = T
+  ejecucion = pot_12_5_205: 15 llamadas, primera en el paso 1 (298 en 34 corridas); pot_12_4_304: 13; azar_12_4: 11; pot_12_1: 11; pot_12_1_301: 11; pot_12_4: 11; pot_12_4_204: 11; pot_12_5_305: 11; azar_12_1: 9
+  resultado = igual
+  prueba = tools/oraculo/tests/t9_recogibles.rs::powerups_resume
+  commit = 
+  excepcion = 
+  notas = Inline en reiniciar_potenciadores
+## Powerup_UpdateHidden src/level2p/powerup.c:43
+  metodo = T
+  ejecucion = pot_12_1: 18796 llamadas, primera en el paso 171 (224989 en 33 corridas); pot_12_7_307: 18599; pot_12_1_301: 18238; pot_12_7_207: 13500; pot_12_4_304: 12000; pot_12_2_202: 9000; azar_12_7: 8350; azar_12_1: 8204; dig_12_1: 8102
+  resultado = igual
+  prueba = tools/oraculo/tests/t9_recogibles.rs::powerup_update_hidden
+  commit = 
+  excepcion = 
+  notas = 
+## Powerup_OnTouchDrop src/level2p/powerup.c:168
+  metodo = T
+  ejecucion = azar_12_4: 58 llamadas, primera en el paso 1651 (167 en 6 corridas); pot_12_3_303: 55; azar_12_1: 18; azar_12_5: 17; azar_12_2: 12; pot_12_5_305: 7; una aceptada (vuelve=1) en suelta_12_2, paso 1660
+  resultado = igual
+  prueba = tools/oraculo/tests/t9_recogibles.rs::powerup_on_touch_drop (cogido por el vivo en suelta_12_2, paso 1660: la munición de las cuatro armas del DropCtl a los dos jugadores; además, en todos los OnTouch, la munición, el cargador, la ranura y el enfundado de los dos jugadores y a quién se anuncia)
+  commit = 9eb9117; bfa5f3c
+  excepcion = 
+  notas = 
+## Powerups_ShowList src/level2p/powerup.c:775
+  metodo = P
+  ejecucion = mata2_12_5: 12 llamadas, primera en el paso 1546 (34 en 7 corridas de vectores_t9); mata2_12_2: 8; radar_12_2: 4; recoger_12_2: 4; radar_12_3: 2; radar_12_3b: 2; recoger_12_3: 2
+  resultado = igual
+  prueba = tools/oraculo/tests/t9_recogibles.rs::powerups_show_list
+  commit = 
+  excepcion = 
+  notas = La pista (hud.rs:6, :66) eran el comentario y las constantes
+## Player_UpdateDead src/level2p/player.c:184
+  metodo = T
+  ejecucion = pot_12_5_205: 211 llamadas, primera en el paso 672 (1226 en 19 corridas); pot_12_4_304: 138; pot_12_4_204: 113; pot_12_1: 103; pot_12_5_305: 94; pot_12_1_301: 90; pot_12_3_303: 69; azar_12_4: 56; azar_12_5: 54
+  resultado = arreglado
+  prueba = tools/oraculo/tests/t9_partida.rs::player_update_dead (las 17 vueltas del nativo en el mismo paso, también las de vuelta_12_5a/b/c: con L2 y R2 vuelve antes y con L3 no, la máscara 0xF0FF; la espera de 300 desde Player_StartDeath)
+  commit = 6f070db; 9c27c6b
+  excepcion = al morir, el cuerpo sale con la guiñada de la vista y no con la del cuerpo, que el port no tiene (divergencia declarada «Los demás muertos se ven tumbados» y «El cuerpo del jugador no gira hacia la mira»); la prueba le pone la del nativo (rot.y al empezar, ctl.yaw al moverse) y el empujón pendiente
+  notas = El port usa la muerte de LEVEL con cámara de muerte (divergencia declarada, Red); la reaparición antes con botón y los fundidos sí son de LEVEL2P.
+## Powerup_OnTouchDamageDown src/level2p/powerup.c:279
+  metodo = T
+  ejecucion = ninguna llamada en las 34 corridas de nativo_level2p (ni como asm_)
+  resultado = 
+  prueba = 
+  commit = 
+  excepcion = sin ejecutar: ninguna llamada en las 34 corridas de nativo_level2p (ni como asm_)
+  notas = 
+## Powerup_InitDamageDown src/level2p/powerup.c:564
+  metodo = V
+  ejecucion = ninguna llamada en las 34 corridas de nativo_level2p (ni como asm_)
+  resultado = 
+  prueba = 
+  commit = 
+  excepcion = sin ejecutar: ninguna llamada en las 34 corridas de nativo_level2p (ni como asm_)
+  notas = 
+## Powerup_OnTouchAir src/level2p/powerup.c:299
+  metodo = T
+  ejecucion = ninguna llamada en las 34 corridas de nativo_level2p (ni como asm_)
+  resultado = 
+  prueba = 
+  commit = 
+  excepcion = sin ejecutar: ninguna llamada en las 34 corridas de nativo_level2p (ni como asm_)
+  notas = 
+## Powerup_InitAir src/level2p/powerup.c:574
+  metodo = V
+  ejecucion = ninguna llamada en las 34 corridas de nativo_level2p (ni como asm_)
+  resultado = 
+  prueba = 
+  commit = 
+  excepcion = sin ejecutar: ninguna llamada en las 34 corridas de nativo_level2p (ni como asm_)
+  notas = 
+## Player_Restart src/level2p/main_loop.c:282
+  metodo = T
+  ejecucion = pot_12_5_205: 6 llamadas, primera en el paso 1 (98 en 34 corridas); pot_12_4_304: 5; azar_12_4: 4; pot_12_1: 4; pot_12_1_301: 4; pot_12_4: 4; pot_12_4_204: 4; pot_12_5_305: 4; azar_12_1: 3
+  resultado = arreglado
+  prueba = tools/oraculo/tests/t9_level2p.rs::player_restart
+  commit = 0204125
+  excepcion = 
+  notas = 
+## Player_Init src/level2p/player.c:1871
+  metodo = T
+  ejecucion = apuntar_level2p_12_1: 2 llamadas, primera en el paso 1 (68 en 34 corridas); azar_12_1: 2; azar_12_2: 2; azar_12_3: 2; azar_12_4: 2; azar_12_5: 2; azar_12_6: 2; azar_12_7: 2; dig_12_1: 2
+  resultado = arreglado
+  prueba = tools/oraculo/tests/t9_level2p.rs::player_init
+  commit = 0204125
+  excepcion = 
+  notas = La pista apuntaba a un test (disco.rs); corregida.
+## Obj_Hurt src/level/obj_collide.c:159
+  metodo = T
+  ejecucion = pot_12_7_307: 33 llamadas, primera en el paso 2671 (221 en 22 corridas); pot_12_1_301: 29; azar_12_4: 25; dig_12_1: 25; dig_12_4: 23; dig_12_5: 16; pot_12_1: 10; pot_12_5_205: 8; pot_12_2: 7
+  resultado = igual
+  prueba = tools/oraculo/tests/t9_partida.rs::obj_hurt
+  commit = 
+  excepcion = 
+  notas = La pista (enemigo.rs danar/herir, jugador.rs herir) es la rama LEVEL
+## inl_ResetPlayer src/level2p/player.c:1669
+  metodo = T
+  ejecucion = pot_12_5_205: 6 llamadas, primera en el paso 1 (98 en 34 corridas); pot_12_4_304: 5; azar_12_4: 4; pot_12_1: 4; pot_12_1_301: 4; pot_12_4: 4; pot_12_4_204: 4; pot_12_5_305: 4; azar_12_1: 3
+  resultado = igual
+  prueba = tools/oraculo/tests/t9_partida.rs::inl_reset_player
+  commit = 
+  excepcion = 
+  notas = 
+## Player_AimCamera src/level2p/player.c:1643
+  metodo = T
+  ejecucion = pot_12_2_302: 14134 llamadas, primera en el paso 1 (333070 en 34 corridas); pot_12_7_207: 13937; pot_12_7_307: 13914; pot_12_4_204: 13902; pot_12_4: 13857; pot_12_5_305: 13830; pot_12_6_206: 13823; pot_12_2_202: 13770; pot_12_5: 13726
+  resultado = igual
+  prueba = tools/oraculo/tests/t9_partida.rs::player_aim_camera
+  commit = 
+  excepcion = 
+  notas = El port lo calcula en coma flotante al construir la cámara.
+## Player_Fire src/level2p/player.c:2402
+  metodo = T
+  ejecucion = pot_12_6_306: 14400 llamadas, primera en el paso 1 (340161 en 34 corridas); pot_12_3_203: 14293; pot_12_5: 14225; pot_12_1_301: 14195; pot_12_5_305: 14147; pot_12_1: 14062; pot_12_2_302: 14049; pot_12_5_205: 14044; pot_12_6_206: 13981
+  resultado = igual
+  prueba = tools/oraculo/tests/t9_partida.rs::player_fire
+  commit = 
+  excepcion = 
+  notas = 
+## PlayerScaleAim src/level2p/player.c:3027
+  metodo = V
+  ejecucion = pot_12_2: 1818 llamadas, primera en el paso 135 (32992 en 34 corridas); apuntar_level2p_12_1: 1812; pot_12_1_301: 1706; pot_12_3_303: 1674; pot_12_3_203: 1574; pot_12_4_304: 1540; pot_12_6_306: 1504; pot_12_1: 1348; pot_12_5: 1330
+  resultado = igual
+  prueba = tools/oraculo/tests/t9_jugador.rs::player_scale_aim
+  commit = 
+  excepcion = 
+  notas = El port fija PL_SLOW_AIM (sin FAST AIM).
+## PlayerAxisWith src/level2p/player.c:3005
+  metodo = T
+  ejecucion = pot_12_2: 909 llamadas, primera en el paso 135 (16496 en 34 corridas); apuntar_level2p_12_1: 906; pot_12_1_301: 853; pot_12_3_303: 837; pot_12_3_203: 787; pot_12_4_304: 770; pot_12_6_306: 752; pot_12_1: 674; pot_12_5: 665
+  resultado = igual
+  prueba = tools/oraculo/tests/t9_jugador.rs::player_axis_with
+  commit = 
+  excepcion = 
+  notas = El port no tiene el respaldo al stick de AXIS_WALK.
+## Player_UseWeapon src/level2p/player.c:1350
+  metodo = T
+  ejecucion = pot_12_1: 14400 llamadas, primera en el paso 1 (350486 en 34 corridas); pot_12_1_301: 14400; pot_12_2: 14400; pot_12_2_202: 14400; pot_12_2_302: 14400; pot_12_3_203: 14400; pot_12_3_303: 14400; pot_12_4: 14400; pot_12_4_204: 14400
+  resultado = igual
+  prueba = tools/oraculo/tests/t9_jugador.rs::player_use_weapon
+  commit = 
+  excepcion = 
+  notas = 
+## LoadExtraObjDefs src/level/load_scene.c:465
+  metodo = V
+  ejecucion = apuntar_level2p_12_1: 3 llamadas, primera en el paso 1 (102 en 34 corridas); azar_12_1: 3; azar_12_2: 3; azar_12_3: 3; azar_12_4: 3; azar_12_5: 3; azar_12_6: 3; azar_12_7: 3; dig_12_1: 3
+  resultado = igual
+  prueba = tools/oraculo/tests/t9_partida.rs::load_extra_obj_defs
+  commit = 
+  excepcion = 
+  notas = 
+## Player_SetStanding src/level2p/player.c:95
+  metodo = V
+  ejecucion = pot_12_5_305: 31 llamadas, primera en el paso 1 (644 en 34 corridas); pot_12_1_301: 25; pot_12_2_202: 25; pot_12_2: 24; pot_12_4_304: 24; pot_12_5: 24; pot_12_5_205: 24; pot_12_1: 23; pot_12_3_303: 23
+  resultado = igual
+  prueba = tools/oraculo/tests/t9_level2p.rs::player_set_standing
+  commit = 
+  excepcion = 
+  notas = El port no lleva bodySpeedFactors (cuerpo visible) ni los esquemas de mando.
+## Player_SetCrouching src/level2p/player.c:139
+  metodo = V
+  ejecucion = pot_12_5_305: 21 llamadas, primera en el paso 111 (388 en 34 corridas); pot_12_2: 18; pot_12_2_202: 18; pot_12_5: 18; pot_12_1_301: 16; pot_12_4_304: 16; pot_12_6_306: 16; pot_12_7_307: 16; pot_12_5_205: 15
+  resultado = arreglado
+  prueba = tools/oraculo/tests/t9_level2p.rs::player_set_crouching
+  commit = 3e79537
+  excepcion = 
+  notas = Ojo agachado del port es el de LEVEL (-0x50), no el -0x96 de LEVEL2P.
+## Match_CharacterName src/level/load_scene.c:860
+  metodo = T
+  ejecucion = pot_12_4_304: 14 llamadas, primera en el paso 1842 (168 en 30 corridas); pot_12_1_301: 12; pot_12_5_205: 12; azar_12_4: 10; pot_12_3_303: 10; pot_12_4: 10; pot_12_4_204: 10; azar_12_5: 8; pot_12_1: 8
+  resultado = igual
+  prueba = tools/oraculo/tests/t9_jugador.rs::match_character_name
+  commit = 
+  excepcion = 
+  notas = La pista eran un comentario y un campo; los nombres se calculan al cargar (por paridad del jugador)
+## Powerup_Announce src/level2p/powerup.c:69
+  metodo = T
+  ejecucion = pot_12_7_307: 14 llamadas, primera en el paso 959 (166 en 33 corridas); pot_12_1: 13; pot_12_1_301: 13; pot_12_7_207: 9; pot_12_4_304: 8; azar_12_7: 7; azar_12_1: 6; dig_12_1: 6; pot_12_2_202: 6
+  resultado = igual
+  prueba = tools/oraculo/tests/t9_recogibles.rs::powerup_announce
+  commit = 
+  excepcion = 
+  notas = 
+## SoundQueue_Update src/level/sound.c:532
+  metodo = T
+  ejecucion = pot_12_1: 7200 llamadas, primera en el paso 1 (175243 en 34 corridas); pot_12_1_301: 7200; pot_12_2: 7200; pot_12_2_202: 7200; pot_12_2_302: 7200; pot_12_3_203: 7200; pot_12_3_303: 7200; pot_12_4: 7200; pot_12_4_204: 7200
+  resultado = igual
+  prueba = tools/oraculo/tests/t9_partida.rs::sound_queue_update
+  commit = 
+  excepcion = 
+  notas = 
+## Player_CenterCrosshair src/level2p/player.c:2936
+  metodo = V
+  ejecucion = apuntar_level2p_12_1: 30 llamadas, primera en el paso 301 (30 en 1 corridas)
+  resultado = igual
+  prueba = tools/oraculo/tests/t9_jugador.rs::player_center_crosshair
+  commit = 
+  excepcion = 
+  notas = Trozo de mira_movil (CTL_FREE_AIM); el port usa los centros y rangos de LEVEL (0x83, 120, 0x56), no los de media pantalla (0x47, 0x3C, 0x2B).
+## ResetLevelStats src/level2p/main_loop.c:243
+  metodo = T
+  ejecucion = pot_12_5_205: 6 llamadas, primera en el paso 1 (98 en 34 corridas); pot_12_4_304: 5; azar_12_4: 4; pot_12_1: 4; pot_12_1_301: 4; pot_12_4: 4; pot_12_4_204: 4; pot_12_5_305: 4; azar_12_1: 3
+  resultado = igual
+  prueba = tools/oraculo/tests/t9_partida.rs::reset_level_stats
+  commit = 
+  excepcion = 
+  notas = Estadisticas::default (crates/sim/src/estadisticas.rs:15); en LEVEL2P también en cada reaparición (Player_Restart) y el port no las borra al reaparecer; la pista era el struct
+## Decals_Reset src/level2p/main_loop.c:368
+  metodo = T
+  ejecucion = apuntar_level2p_12_1: 1 llamadas, primera en el paso 1 (34 en 34 corridas); azar_12_1: 1; azar_12_2: 1; azar_12_3: 1; azar_12_4: 1; azar_12_5: 1; azar_12_6: 1; azar_12_7: 1; dig_12_1: 1
+  resultado = igual
+  prueba = tools/oraculo/tests/t9_partida.rs::decals_reset
+  commit = 
+  excepcion = 
+  notas = 

@@ -1,0 +1,18 @@
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R8_c\tools\oraculo)
+    Finished `pruebas` profile [optimized] target(s) in 1.03s
+     Running tests\t6_m05.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_c\pruebas\build\oraculo/3787b9d6ad0fd7c3\out\t6_m05-3787b9d6ad0fd7c3.exe)
+
+running 10 tests
+test objective_add ... ok
+test fixed_gun_update_cabeceo ... ok
+test trigger_in_cylinder ... ok
+test trigger_in_box ... ok
+test trigger_contains ... ok
+test scene_update ... ok
+test entity_share_tag ... ok
+test scene_update_anim_colors ... ok
+test guiones_eventos ... ok
+test guiones_estado ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.55s
+

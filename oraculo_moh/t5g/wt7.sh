@@ -1,11 +1,11 @@
 #!/bin/bash
 # T5, 5.ª vuelta (E9 y huecos): cada commit compila solo, y cada mutación del JUEGO hace fallar su prueba.
 # Uso: wt7.sh <commit_base> <commits...>   (el último es el que se muta)
-W=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/worktrees/t5_rehaz5
-L=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t5g
-export CARGO_TARGET_DIR=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_wt CARGO_BUILD_JOBS=2
-export OPENPATTERSON_DISC="C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue"
-export ORACULO_VECTORES=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/vectores_t5
+W=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/worktrees/t5_rehaz5
+L=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t5g
+export CARGO_TARGET_DIR=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/target_wt CARGO_BUILD_JOBS=2
+export OPENPATTERSON_DISC="C:/Proyectos/OpenPatterson/MOH/Medal of Honor (USA).cue"
+export ORACULO_VECTORES=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/vectores_t5
 R=$L/wt7_resumen.txt
 cd $W
 : > $R

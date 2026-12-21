@@ -1,0 +1,31 @@
+    Finished `release` profile [optimized] target(s) in 0.34s
+     Running tests\t9_level2p.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9b\target_verif\release\build\oraculo/50db2d57bd8fabf4\out\t9_level2p-50db2d57bd8fabf4.exe)
+
+running 12 tests
+match_read_limits: 13 llamadas
+test match_read_limits ... ok
+powerup_init_health: 109 llamadas
+test powerup_init_health ... ok
+powerup_init_potenciadores: 26 llamadas de {"Powerup_InitDamageUp", "Powerup_InitDrop", "Powerup_InitFireRate", "Powerup_InitForce", "Powerup_InitFreeze", "Powerup_InitRandom", "Powerup_InitReverse", "Powerup_InitRicochet", "Powerup_InitSlow", "Powerup_InitSwapAmmo"}
+test powerup_init_potenciadores ... ok
+pickup_find_kind: 636 llamadas
+test pickup_find_kind ... ok
+player_next_slot: 205 llamadas
+test player_next_slot ... ok
+player_init: 52 llamadas
+test player_init ... ok
+partida_dos_jugadores: 26172 pasos de jugador
+test partida_dos_jugadores ... ok
+player_set_crouching: 250 llamadas
+test player_set_crouching ... ok
+player_select_weapon: 435 llamadas (278 sin agachar, con la altura)
+test player_select_weapon ... ok
+player_set_standing: 403 llamadas (52 sin altura de pie, de Player_Reset)
+test player_set_standing ... ok
+inl_rival: 4320 llamadas
+test inl_rival ... ok
+obj_approx_dist_xz: 4320 llamadas
+test obj_approx_dist_xz ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 14.94s
+

@@ -1,0 +1,20 @@
+s01 FALLA (bien): A1: tope de OnTouchHealth con VIDA_MAX de LEVEL — --release -p oraculo --test t9_recogibles powerup_on_touch_health
+s01b FALLA (bien): A1: OnTouchHealth recoge también con la salud llena — --release -p oraculo --test t9_recogibles powerup_on_touch_health
+s02 FALLA (bien): A1: al reaparecer, el culatazo de LEVEL — --release -p oraculo --test t9_level2p player_restart
+s03 FALLA (bien): A4: al reaparecer no toma la altura del arma — --release -p oraculo --test t9_level2p player_restart
+s05 FALLA (bien): A4: agachado también toma la altura del modelo — --release -p oraculo --test t9_level2p player_select_weapon
+s14 FALLA (bien): GetCtlMode: la BAR apuntando, a APUNTAR_TIRO — --release -p oraculo --test t9_level2p player_get_ctl_mode
+m23 FALLA (bien): GetCtlMode: granada apuntando, a PESADA — --release -p oraculo --test t9_level2p player_get_ctl_mode
+m24 FALLA (bien): GetCtlMode: bazuca apuntando, a APUNTAR_LANZAR — --release -p oraculo --test t9_level2p player_get_ctl_mode
+m26 FALLA (bien): GetCtlMode: bazuca sin apuntar, a TIRO — --release -p oraculo --test t9_level2p player_get_ctl_mode
+s16 FALLA (bien): A5: girando solo en los modos 7 y 8 (como T9) — --release -p oraculo --test t9_level2p partida_dos_jugadores
+r01 FALLA (bien): Radar: el anillo con la salud llena de LEVEL (128) — --release -p oraculo --test t9_level2p radar_draw
+r02 FALLA (bien): Radar: sin segmentos oscuros — --release -p oraculo --test t9_level2p radar_draw
+p01 FALLA (bien): PlayerPitchCenter: sin el redondeo — --release -p oraculo --test t9_level2p player_pitch_center
+k01 FALLA (bien): Trucos de LEVEL también en la partida — --release -p sim --lib en_la_partida_no_hay_trucos
+f01 FALLA (bien): L3 mantenido: se vuelven a leer la guiñada y el cabeceo — --release -p oraculo --test t9_jugador player_axis_with_flag
+c01 FALLA (bien): Recogibles del paso 0: buscan el suelo como los demás — --release -p oraculo --test t9_recogibles pickup_create
+x01 FALLA (bien): Explosión de la partida sin partir por la distancia — --release -p oraculo --test t9_partida player_on_damage_explosion
+x02 FALLA (bien): Granada de la partida con el daño de LEVEL — --release -p oraculo --test t9_partida projectile_create
+x03 PASA (mal): Volver antes: la cruceta no cuenta — --release -p oraculo --test t9_partida player_update_dead
+x04 PASA (mal): Muerte de pie: otra caída por el azar — --release -p oraculo --test t9_partida player_start_death

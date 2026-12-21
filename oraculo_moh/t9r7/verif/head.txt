@@ -1,0 +1,1 @@
+e4d6724 oraculo: Compara el signo del stick fuera de la zona muerta en PlayerAxis (0 cambios)

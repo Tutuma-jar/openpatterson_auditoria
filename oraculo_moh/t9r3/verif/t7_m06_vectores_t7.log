@@ -1,0 +1,61 @@
+    Finished `release` profile [optimized] target(s) in 0.28s
+     Running tests\t7_m06.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision\release\build\oraculo/f8c8f9e5d3fbb64c\out\t7_m06-f8c8f9e5d3fbb64c.exe)
+
+running 29 tests
+burst_create: 14 llamadas, 980 palabras
+test burst_create ... ok
+aviso_de_lo_cogido: 18 avisos hasta que se quitan, 0 tapados por otro
+test aviso_de_lo_cogido ... ok
+burst_spawn: 14 llamadas
+test burst_spawn ... ok
+test explosion_dano_y_temblor ... ok
+fundidos_de_pantalla: 38 de InitNewLife, 11 de la muerte, 1265 pasos; 2 grabaciones LEVEL2P sin fundidos
+test fundidos_de_pantalla ... ok
+test inl_dist_abs ... ok
+test inl_set_hit_normal ... ok
+test explosion_actualizar_imagenes ... ok
+test explosion_crear ... ok
+explosion_luz_y_estelas: 368 pasos de luz, 77 de estelas
+test explosion_luz_y_estelas ... ok
+delayed_sound_create: 205 llamadas, 0 con 5
+test delayed_sound_create ... ok
+smoke_init: 2 llamadas
+test smoke_init ... ok
+test play_sfx0 ... ok
+smoke_set_pos: 45 pasos, 23 sueltan bocanadas
+test smoke_set_pos ... ok
+smoke_update: 45 llamadas, 23 sueltan bocanadas
+test smoke_update ... ok
+nivel_1_1: 9 pasos con los mismos sonidos
+nivel_4_1: 9 pasos con los mismos sonidos
+hit_indicator_show: 224 llamadas, 23 con la flecha ya encendida o ninguna, 83 con la guiñada cambiando
+test hit_indicator_show ... ok
+nivel_5_1: 9 pasos con los mismos sonidos
+chispas_de_los_impactos: 808 grupos, 4033 pasos, 4 borrados por la vida nueva
+test chispas_de_los_impactos ... ok
+test sound_bank_tone_pitch ... ok
+text_update_textos_de_guion: 1799 pasos, 100 con textos de guion
+test text_update_textos_de_guion ... ok
+nivel_7_1: 9 pasos con los mismos sonidos
+test recarga_del_principio ... ok
+sound_dist_volume: 11560 llamadas
+test sound_dist_volume ... ok
+debris_se_borran: 185 restos
+test debris_se_borran ... ok
+debris_crear: 418 llamadas, 34 sin crear, 40089 palabras
+test debris_crear ... ok
+debris_empiezan_el_paso_siguiente: 754 grupos
+test debris_empiezan_el_paso_siguiente ... ok
+debris_actualizar: 21487 llamadas, 806318 palabras
+test debris_actualizar ... ok
+delayed_sound_update: 2956 descuentan, 204 suenan, 0 sin su DelayedSound_Create
+test delayed_sound_update ... ok
+sound_calc_volume: 5004 llamadas, 249 con el volumen de la voz cambiando, 1052 sin su Sound_ToListener
+test sound_calc_volume ... ok
+matriz_de_la_vista: 1801 matrices distintas; dirección a 0.0007, largo a 0.75 %; la derecha del nativo encoge hasta 39 %
+test matriz_de_la_vista ... ok
+sound_to_listener: 23186 llamadas, 1500 de la cámara del jugador 2
+test sound_to_listener ... ok
+
+test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 19.38s
+

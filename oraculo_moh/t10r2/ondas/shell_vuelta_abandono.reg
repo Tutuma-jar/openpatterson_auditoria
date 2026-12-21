@@ -1,0 +1,30 @@
+[0] \SLUS_009.74;1: 0x2A000 bytes en 0x80010000
+[0] 2 punteros a función corregidos en [(8002D4F8, 800361E0), (80037D90, 80039D90)]
+[0] printf: Custom heap initialization called (addr=0x800D17E8, size=1226768d.
+[0] printf: Returning from InitHeap()...
+[6] cargando SHELL.BIN
+[6] printf: 
+File \SHELL.BIN;1
+[6] printf: Pos 647 Size 351912
+[6] 61 punteros a función corregidos en [(8007A210, 8008FC38)]
+[7] printf: Custom heap initialization called (addr=0x800D17E8, size=1226768d.
+[7] printf: Returning from InitHeap()...
+[11] printf: 
+File \DATA\GLOBAL.RSC;1
+[11] printf: Pos 1304 Size 598872
+[11] printf: 
+File \DATA\GLOBAL2.RSC;1
+[11] printf: Pos 1597 Size 160008
+[11] spu: voz 12 on 0x14320 tono 0x0400
+[25] printf: 
+File \DATA\SCR1\MTITLE2.RSC;1
+[25] printf: Pos 119921 Size 447148
+[413] spu: voz 13 on 0x0E7C0 tono 0x0800
+[423] spu: voz 14 on 0x0E7C0 tono 0x0800
+[453] spu: voz 15 on 0x279F0 tono 0x08CF
+[601] spu: voz 13 on 0x1AB30 tono 0x0800
+[689] spu: voz 13 on 0x4EC10 tono 0x0800
+[707] printf: 
+File \DATA\SCR1\MWAR.RSC;1
+[707] printf: Pos 120140 Size 195552
+[1202] nativo: pasos hechos; vsync=1202 paso=0000024C semilla=9CFBAE39 menu=m_war cursor=00000000:m_war_i_log opcion=00000000 lanzar=00000001 mision=00000000 nivel=00000000 dificultad=00000000 hecho=00000000 opciones=AF35FC3B mando=00000000 musica=00000004 efectos=00000004 estereo=00000000 fondo=00000000 en_curso=00000000 niveles=00000000 medallas=00000000 trucos=00000000 activos=00000000 abiertos=0000007F escenarios=0000001F totales=397A9E35 misiones=2EAECFE4 sin_guardar=00000000 razon=00000001 nota=00000000 voz=00000000; DrawOTag=595 primitivas=59819; spu órdenes=116 voces=6; CD lecturas=14 sectores=867; lecturas bajas=0

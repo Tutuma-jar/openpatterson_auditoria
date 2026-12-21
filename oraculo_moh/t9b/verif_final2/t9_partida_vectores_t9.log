@@ -1,0 +1,75 @@
+    Finished `release` profile [optimized] target(s) in 0.28s
+     Running tests\t9_partida.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9b\target_verif\release\build\oraculo/381ffbc8ebe7564c\out\t9_partida-381ffbc8ebe7564c.exe)
+
+running 25 tests
+compartment_load_now: 12 llamadas
+test compartment_load_now ... ok
+decals_reset: 3 llamadas
+test decals_reset ... ok
+inl_reset_player: 9 llamadas
+inl_setup_player: 6 llamadas
+test inl_setup_player ... ok
+test inl_reset_player ... ok
+obj_def_init_from_tsp: 100 llamadas
+load_extra_obj_defs: 75 llamadas
+test obj_def_init_from_tsp ... ok
+test load_extra_obj_defs ... ok
+match_show_results: 9 voces
+match_show_results: 27 llamadas
+test match_show_results ... ok
+player_drop_powerup: 30 potenciadores, 27 con el PickupCtl a la vista
+player_drop_powerup: 38 llamadas
+test player_drop_powerup ... ok
+player_aim_camera: 1 cabeceos distintos
+player_aim_camera: 900 llamadas
+player_add_kills: 0 llegan al límite
+player_add_kills: 148 llamadas
+test player_add_kills ... ok
+test player_aim_camera ... ok
+player_start_death: 38 muertes, 3 de pie (una de tres al azar), 38 con el rand() del tono del grito
+player_start_death: 38 llamadas
+powerups_pause: 0 potenciadores pausados
+powerups_pause: 38 llamadas
+test powerups_pause ... ok
+test player_start_death ... ok
+reset_level_stats: 3 llamadas
+test reset_level_stats ... ok
+sound_queue_update: 3 llamadas
+test sound_queue_update ... ok
+player_reset: 182 llamadas
+test player_reset ... ok
+player_update_dead: 421 llamadas, 11 vueltas, 5 distintas por el vuelo del cuerpo lanzado, 0 distintas
+  mata2_12_5 jugador 1, muerto en el paso 4594: nativo Some(4616), port Some(4618) (paso 4606: cuerpo nativo Some(39) (acabada Some(false)), port (37, false))
+  recoger_12_3 jugador 0, muerto en el paso 4937: nativo Some(4963), port Some(4988) (paso 4953: cuerpo nativo Some(39) (acabada Some(false)), port (37, false))
+  tipo_12_1_301 jugador 1, muerto en el paso 905: nativo Some(963), port Some(959) (paso 908: cuerpo nativo Some(37) (acabada Some(false)), port (39, false))
+  tipo_12_5_305 jugador 1, muerto en el paso 1442: nativo Some(1492), port Some(1487) (paso 1456: cuerpo nativo Some(38) (acabada Some(false)), port (40, false))
+  tipo_12_5_305 jugador 0, muerto en el paso 5006: nativo Some(5050), port Some(5046) (paso 5018: cuerpo nativo Some(37) (acabada Some(false)), port (35, false))
+test player_update_dead ... ok
+player_pick_spawn_point: 38 llamadas
+test player_pick_spawn_point ... ok
+player_on_damage_explosion: 66 llamadas, 66 iguales, 0 distintas
+test player_on_damage_explosion ... ok
+player_respawn: 33 llamadas
+test player_respawn ... ok
+player_new_life: 38 con respawn
+player_new_life: 110 llamadas
+test player_new_life ... ok
+obj_hurt: 38 muertes, 0 invulnerables
+obj_hurt: 202 llamadas
+test obj_hurt ... ok
+player_on_damage: 52 con daño, 1716 de su propio proyectil, 52 empujones (27 de un proyectil con la dirección a unas unidades de 4096 de la del nativo)
+player_on_damage: p. ej. azar_12_5 llamada 53 paso 1329 (tipo 0x13F7): port [-4224, -66336, 387648], nativo [-4224, -66048, 387648]
+player_on_damage: 1919 llamadas
+projectile_create: armas {2, 3, 6, 8}
+projectile_create: 2248 llamadas
+test player_on_damage ... ok
+player_fire: 20 disparos
+player_fire: 900 llamadas
+test projectile_create ... ok
+test player_fire ... ok
+inl_ladder_check: 264 al alcance
+inl_ladder_check: 2400 llamadas
+test inl_ladder_check ... ok
+
+test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 18.71s
+

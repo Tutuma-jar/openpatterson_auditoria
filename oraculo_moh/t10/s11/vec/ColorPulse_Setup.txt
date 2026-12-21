@@ -1,0 +1,178 @@
+# ColorPulse_Setup src/shell/menu_draw.c:451 firma: v pulse:p.ColorPulse from:p to:p
+llamada 1 paso=4
+  desde ColorPulse_Step
+  arg pulse:p.ColorPulse=ram:8007BA98
+  arg from:p=ram:8007BA98
+  arg to:p=ram:8007BA9C
+  *pulse.from.r=255
+  *pulse.from.g=255
+  *pulse.from.b=255
+  *pulse.from.cd=0
+  *pulse.to.r=0
+  *pulse.to.g=0
+  *pulse.to.b=0
+  *pulse.to.cd=0
+  *pulse.cur.r=0
+  *pulse.cur.g=0
+  *pulse.cur.b=0
+  *pulse.cur.cd=0
+  *pulse.val[0]=0
+  *pulse.val[1]=0
+  *pulse.val[2]=0
+  *pulse.pad18=0
+  *pulse.step[0]=0
+  *pulse.step[1]=0
+  *pulse.step[2]=0
+  *pulse.pad28=0
+  *pulse.period=6
+  *pulse.pos=0
+  *pulse.flip=0
+  *from[0..32]=FF FF FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  *to[0..32]=00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16711680,7798784 h=443
+  despues *pulse.val[0]=16711680
+  despues *pulse.val[1]=16711680
+  despues *pulse.val[2]=16711680
+  despues *pulse.step[0]=-2785280
+  despues *pulse.step[1]=-2785280
+  despues *pulse.step[2]=-2785280
+  despues *from[0..32]=FF FF FF 00 00 00 00 00 00 00 00 00 00 00 FF 00 00 00 FF 00 00 00 FF 00 00 00 00 00 00 80 D5 FF
+  despues *to[0..32]=00 00 00 00 00 00 00 00 00 00 FF 00 00 00 FF 00 00 00 FF 00 00 00 00 00 00 80 D5 FF 00 80 D5 FF
+  mem g.g_Fade.padB[3]: 0 -> 255
+  mem g.g_Fade.padB[7]: 0 -> 255
+  mem g.g_Fade.padB[11]: 0 -> 255
+  mem g.g_Fade.padB[18]: 0 -> 128
+  mem g.g_Fade.padB[19]: 0 -> 213
+  mem g.g_Fade.padB[20]: 0 -> 255
+  mem g.g_Fade.padB[22]: 0 -> 128
+  mem g.g_Fade.padB[23]: 0 -> 213
+  mem g.g_Fade.padB[24]: 0 -> 255
+  mem g.g_Fade.padB[26]: 0 -> 128
+  mem g.g_Fade.padB[27]: 0 -> 213
+  mem g.g_Fade.padB[28]: 0 -> 255
+llamada 2 paso=10
+  desde ColorPulse_Step
+  arg pulse:p.ColorPulse=ram:8007BA98
+  arg from:p=ram:8007BA9C
+  arg to:p=ram:8007BA98
+  *pulse.from.r=255
+  *pulse.from.g=255
+  *pulse.from.b=255
+  *pulse.from.cd=0
+  *pulse.to.r=0
+  *pulse.to.g=0
+  *pulse.to.b=0
+  *pulse.to.cd=0
+  *pulse.cur.r=42
+  *pulse.cur.g=42
+  *pulse.cur.b=42
+  *pulse.cur.cd=0
+  *pulse.val[0]=0
+  *pulse.val[1]=0
+  *pulse.val[2]=0
+  *pulse.pad18=0
+  *pulse.step[0]=-2785280
+  *pulse.step[1]=-2785280
+  *pulse.step[2]=-2785280
+  *pulse.pad28=0
+  *pulse.period=6
+  *pulse.pos=0
+  *pulse.flip=1
+  *from[0..32]=00 00 00 00 2A 2A 2A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 D5 FF 00 80 D5 FF
+  *to[0..32]=FF FF FF 00 00 00 00 00 2A 2A 2A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 D5 FF
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16711680,7798784 h=443
+  despues *pulse.step[0]=2785280
+  despues *pulse.step[1]=2785280
+  despues *pulse.step[2]=2785280
+  despues *from[0..32]=00 00 00 00 2A 2A 2A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 2A 00 00 80 2A 00
+  despues *to[0..32]=FF FF FF 00 00 00 00 00 2A 2A 2A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 2A 00
+  mem g.g_Fade.padB[19]: 213 -> 42
+  mem g.g_Fade.padB[20]: 255 -> 0
+  mem g.g_Fade.padB[23]: 213 -> 42
+  mem g.g_Fade.padB[24]: 255 -> 0
+  mem g.g_Fade.padB[27]: 213 -> 42
+  mem g.g_Fade.padB[28]: 255 -> 0
+llamada 3 paso=369
+  desde ColorPulse_Step
+  arg pulse:p.ColorPulse=ram:8007BA98
+  arg from:p=ram:8007BA98
+  arg to:p=ram:8007BA9C
+  *pulse.from.r=0
+  *pulse.from.g=0
+  *pulse.from.b=0
+  *pulse.from.cd=0
+  *pulse.to.r=255
+  *pulse.to.g=255
+  *pulse.to.b=255
+  *pulse.to.cd=0
+  *pulse.cur.r=0
+  *pulse.cur.g=0
+  *pulse.cur.b=0
+  *pulse.cur.cd=0
+  *pulse.val[0]=0
+  *pulse.val[1]=0
+  *pulse.val[2]=0
+  *pulse.pad18=0
+  *pulse.step[0]=0
+  *pulse.step[1]=0
+  *pulse.step[2]=0
+  *pulse.pad28=0
+  *pulse.period=6
+  *pulse.pos=0
+  *pulse.flip=0
+  *from[0..32]=00 00 00 00 FF FF FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  *to[0..32]=FF FF FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16711680,7798784 h=443
+  despues *pulse.step[0]=2785280
+  despues *pulse.step[1]=2785280
+  despues *pulse.step[2]=2785280
+  despues *from[0..32]=00 00 00 00 FF FF FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 2A 00
+  despues *to[0..32]=FF FF FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 80 2A 00 00 80 2A 00
+  mem g.g_Fade.padB[18]: 0 -> 128
+  mem g.g_Fade.padB[19]: 0 -> 42
+  mem g.g_Fade.padB[22]: 0 -> 128
+  mem g.g_Fade.padB[23]: 0 -> 42
+  mem g.g_Fade.padB[26]: 0 -> 128
+  mem g.g_Fade.padB[27]: 0 -> 42
+llamada 4 paso=375
+  desde ColorPulse_Step
+  arg pulse:p.ColorPulse=ram:8007BA98
+  arg from:p=ram:8007BA9C
+  arg to:p=ram:8007BA98
+  *pulse.from.r=0
+  *pulse.from.g=0
+  *pulse.from.b=0
+  *pulse.from.cd=0
+  *pulse.to.r=255
+  *pulse.to.g=255
+  *pulse.to.b=255
+  *pulse.to.cd=0
+  *pulse.cur.r=212
+  *pulse.cur.g=212
+  *pulse.cur.b=212
+  *pulse.cur.cd=0
+  *pulse.val[0]=16711680
+  *pulse.val[1]=16711680
+  *pulse.val[2]=16711680
+  *pulse.pad18=0
+  *pulse.step[0]=2785280
+  *pulse.step[1]=2785280
+  *pulse.step[2]=2785280
+  *pulse.pad28=0
+  *pulse.period=6
+  *pulse.pos=0
+  *pulse.flip=1
+  *from[0..32]=FF FF FF 00 D4 D4 D4 00 00 00 FF 00 00 00 FF 00 00 00 FF 00 00 00 00 00 00 80 2A 00 00 80 2A 00
+  *to[0..32]=00 00 00 00 FF FF FF 00 D4 D4 D4 00 00 00 FF 00 00 00 FF 00 00 00 FF 00 00 00 00 00 00 80 2A 00
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16711680,7798784 h=443
+  despues *pulse.step[0]=-2785280
+  despues *pulse.step[1]=-2785280
+  despues *pulse.step[2]=-2785280
+  despues *from[0..32]=FF FF FF 00 D4 D4 D4 00 00 00 FF 00 00 00 FF 00 00 00 FF 00 00 00 00 00 00 80 D5 FF 00 80 D5 FF
+  despues *to[0..32]=00 00 00 00 FF FF FF 00 D4 D4 D4 00 00 00 FF 00 00 00 FF 00 00 00 FF 00 00 00 00 00 00 80 D5 FF
+  mem g.g_Fade.padB[19]: 42 -> 213
+  mem g.g_Fade.padB[20]: 0 -> 255
+  mem g.g_Fade.padB[23]: 42 -> 213
+  mem g.g_Fade.padB[24]: 0 -> 255
+  mem g.g_Fade.padB[27]: 42 -> 213
+  mem g.g_Fade.padB[28]: 0 -> 255

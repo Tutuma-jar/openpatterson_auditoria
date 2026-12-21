@@ -1,0 +1,37 @@
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R8_muta\tools\oraculo)
+    Finished `pruebas` profile [optimized] target(s) in 8.65s
+     Running tests\t7_m06.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9r8\target_muta\pruebas\build\oraculo/bd6e19ced7b309a5\out\t7_m06-bd6e19ced7b309a5.exe)
+
+running 29 tests
+test burst_create ... ok
+test burst_spawn ... ok
+test explosion_dano_y_temblor ... ok
+test aviso_de_lo_cogido ... ok
+test fundidos_de_pantalla ... ok
+test inl_dist_abs ... ok
+test delayed_sound_create ... ok
+test inl_set_hit_normal ... ok
+test explosion_crear ... ok
+test explosion_luz_y_estelas ... ok
+test explosion_actualizar_imagenes ... ok
+test smoke_init ... ok
+test play_sfx0 ... ok
+test smoke_set_pos ... ok
+test smoke_update ... ok
+test hit_indicator_show ... ok
+test chispas_de_los_impactos ... ok
+test sound_bank_tone_pitch ... ok
+test text_update_textos_de_guion ... ok
+test recarga_del_principio ... ok
+test sound_dist_volume ... ok
+test debris_se_borran ... ok
+test debris_crear ... ok
+test debris_empiezan_el_paso_siguiente ... ok
+test debris_actualizar ... ok
+test delayed_sound_update ... ok
+test sound_calc_volume ... ok
+test matriz_de_la_vista ... ok
+test sound_to_listener ... ok
+
+test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 17.80s
+

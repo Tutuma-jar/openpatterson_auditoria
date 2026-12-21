@@ -1,0 +1,1 @@
+308 archivos, 1381647 pasos, 0 con Obj_Hurt antes de Obj_CollideAll

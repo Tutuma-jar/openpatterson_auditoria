@@ -1,0 +1,1 @@
+8a12aa1 traspaso: Los guiones de T9R corren cada prueba del oráculo una vez y con sus vectores (7 cambios)

@@ -2,7 +2,7 @@
 # en que aparecen, a vectores_t6/<g>/entidades.txt ("i dirección"). Sirve para pasar los punteros a Entity y
 # EntityDef de los vectores a índices de entidad.
 import glob, os, re
-B = 'C:/Users/Pablo/Documents/Proyectos/oraculo_moh/'
+B = 'C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/'
 for d in sorted(glob.glob(B + 't6/w_*')):
     g = os.path.basename(d)[2:]
     t = glob.glob(d + '/*.traza.txt')[0]

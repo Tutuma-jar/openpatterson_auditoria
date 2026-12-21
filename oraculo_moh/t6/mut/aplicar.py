@@ -1,5 +1,5 @@
 import sys
-sys.path.insert(0, r'C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t6/mut')
+sys.path.insert(0, r'C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t6/mut')
 from mutaciones import M, M2, M3, M4, M5, M6, M7
 import os
 if os.environ.get("TANDA")=="2": M=M2

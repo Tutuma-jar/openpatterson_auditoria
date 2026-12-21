@@ -1,0 +1,20 @@
+e1a FALLA: A5: girando sin el modo 1 [t9_level2p rc 101 spin_y_por_modo]
+l3y FALLA: L3: con la mira móvil se lee la guiñada [t9_jugador rc 0 ; t9_level2p rc 101 partida_dos_jugadores]
+rga PASA: Recogibles de entidad (game): sin ángulos [t9_level2p rc 0 ; t9_recogibles rc 0 ]
+rgb FALLA: Recogibles de entidad (guion): sin ángulos [t9_level2p rc 101 recogibles_de_la_escena; t9_recogibles rc 0 ]
+hfu FALLA: Golpe fuerte: umbral 0x6FFFF [t9_partida rc 101 player_on_damage_herida]
+hha FALLA: Fin de Player_Update: herida a 0 en vez de la mitad [t9_partida rc 101 player_on_damage_herida]
+dde FALLA: StartDeath: derribado solo a más de 150 [t9_partida rc 101 player_start_death]
+dwa FALLA: UpdateDead: sin la pared [t9_partida rc 101 player_update_dead]
+dso FALLA: UpdateDead: suena MUERE_1 en 0x30 [t9_partida rc 101 player_update_dead]
+msk FALLA: Vuelta antes: la máscara de antes (L3 sí, L2 y R2 no) [t9_partida rc 101 player_update_dead; t9_level2p rc 0 ; sim rc 101 jugador::tests::con_varios_reaparece_antes_con_un_boton]
+raz FALLA: E1: el cuerpo no suma la raíz de sus fotogramas [t9_partida rc 101 player_update_dead]
+rzv PASA: E1: la raíz sin dar la vuelta al acabar [t9_partida rc 0 ]
+ini FALLA: La espera de 300 desde la muerte y no desde Player_StartDeath [t9_partida rc 101 player_update_dead]
+org PASA: La vuelta antes con el comando de los mandos cambiados [t9_partida rc 0 ; t9_level2p rc 0 ]
+fin
+rga PASA: Recogibles de entidad (game): sin ángulos [t9_level2p rc 0 ; t9_recogibles rc 0 ]
+fin
+rga FALLA: Recogibles de entidad (game): sin ángulos [t9_level2p rc 101 recogibles_de_la_escena; t9_recogibles rc 0 ]
+rgb FALLA: Recogibles de entidad (guion): sin ángulos [t9_level2p rc 101 recogibles_de_la_escena; t9_recogibles rc 0 ]
+fin

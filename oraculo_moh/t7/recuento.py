@@ -2,7 +2,7 @@
 # cohete (va_cohete_7_1). recuento.json: función -> grabación -> [llamadas, primer paso]; ejecucion.json: el texto de
 # la columna ejecucion del CSV.
 import csv, glob, os, json
-R = r'C:\Users\Pablo\Documents\Proyectos\auditoria_openpatterson\revision\funciones.csv'
+R = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\auditoria_openpatterson\revision\funciones.csv'
 fs = list(dict.fromkeys(x['funcion'] for x in csv.DictReader(open(R, encoding='utf-8')) if x['tanda'] == 'T7'))
 B = os.path.dirname(os.path.abspath(__file__))
 res = {f: {} for f in fs}

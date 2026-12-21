@@ -1,13 +1,13 @@
 # T7R: cada arreglo de T7 deshecho en el código del juego sobre 4420653 (con las pruebas de HEAD), en el worktree
 # T7R_check: la prueba del arreglo tiene que fallar.
 import os, subprocess
-W = r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R_check'
+W = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T7R_check'
 O = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'antes')
 os.makedirs(O, exist_ok=True)
 ENV = dict(os.environ,
-           CARGO_TARGET_DIR=r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision_tmp',
-           ORACULO_VECTORES=r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\vectores_t7',
-           OPENPATTERSON_DISC=r'C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)\Medal of Honor (USA).cue')
+           CARGO_TARGET_DIR=r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_tmp',
+           ORACULO_VECTORES=r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\vectores_t7',
+           OPENPATTERSON_DISC=r'C:\Proyectos\OpenPatterson\MOH\Medal of Honor (USA).cue')
 E = 'crates/app/src/estallidos.rs'; P = 'crates/sim/src/proyectil.rs'; S = 'crates/app/src/sonido.rs'
 M = [
  ('a1', '2167477 daño 25 pasos', [(P, 'const FUEGO: u8 = ((0x40_0000 - 0x5_0000 + 0x14_0000 - 1) / 0x14_0000 + 5 + 1) as u8;', 'const FUEGO: u8 = 25;')], ['explosion_dano_y_temblor']),

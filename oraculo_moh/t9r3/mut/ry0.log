@@ -1,0 +1,65 @@
+$ cargo test --release -p oraculo --test t9_partida --no-fail-fast
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R3_mut\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R3_mut\crates\game)
+   Compiling render v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R3_mut\crates\render)
+   Compiling net v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R3_mut\crates\net)
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R3_mut\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R3_mut\crates\app)
+    Finished `release` profile [optimized] target(s) in 24.96s
+     Running tests\t9_partida.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_mut\release\build\oraculo/381ffbc8ebe7564c\out\t9_partida-381ffbc8ebe7564c.exe)
+
+running 26 tests
+test compartment_load_now ... ok
+test decals_reset ... ok
+test inl_setup_player ... ok
+test inl_reset_player ... ok
+test obj_def_init_from_tsp ... ok
+test load_extra_obj_defs ... ok
+test match_show_results ... ok
+test player_drop_powerup ... ok
+test player_add_kills ... ok
+test player_start_death ... ok
+test player_reset ... ok
+test powerups_pause ... ok
+test player_pick_spawn_point ... ok
+test reset_level_stats ... ok
+test sound_queue_update ... ok
+test player_respawn ... ok
+test player_new_life ... ok
+test player_on_damage_explosion ... ok
+test player_aim_camera ... ok
+test obj_hurt ... ok
+test player_update_dead ... FAILED
+test player_on_damage ... ok
+test projectile_create ... ok
+test inl_ladder_check ... ok
+test player_on_damage_herida ... ok
+test player_fire ... ok
+
+failures:
+
+---- player_update_dead stdout ----
+player_update_dead: 1164 llamadas, 17 vueltas, 8 distintas
+  mata2_12_5 jugador 0, muerto en el paso 2905: el nativo pide la vida nueva en el paso Some(2916), el port vuelve en el Some(2916) (paso 2907: el cuerpo en [Some(2306053), Some(2013184), Some(-133872039)] en el nativo, [2306053, 2265088, -133872039] en el port)
+  mata2_12_5 jugador 1, muerto en el paso 4594: el nativo pide la vida nueva en el paso Some(4616), el port vuelve en el Some(4616) (paso 4595: el cuerpo en [Some(9579019), Some(3082240), Some(-68379095)] en el nativo, [9579019, 3334144, -68379095] en el port)
+  recoger_12_2 jugador 0, muerto en el paso 1417: el nativo pide la vida nueva en el paso Some(1428), el port vuelve en el Some(1428) (paso 1419: el cuerpo en [Some(-50904186), Some(45252608), Some(-724717101)] en el nativo, [-50904186, 45527040, -724667693] en el port)
+  recoger_12_3 jugador 0, muerto en el paso 4937: el nativo pide la vida nueva en el paso Some(4963), el port vuelve en el Some(4988) (paso 4938: el cuerpo en [Some(-279797937), Some(54290432), Some(98546169)] en el nativo, [-279797937, 54542336, 98546169] en el port)
+  tipo_12_1_301 jugador 1, muerto en el paso 905: el nativo pide la vida nueva en el paso Some(963), el port vuelve en el Some(959) (paso 906: el cuerpo en [Some(-224782937), Some(6932480), Some(-55730119)] en el nativo, [-224782937, 7184384, -55730119] en el port)
+  tipo_12_1_301 jugador 1, muerto en el paso 3437: el nativo pide la vida nueva en el paso Some(3469), el port vuelve en el Some(3469) (paso 3438: el cuerpo en [Some(-101378885), Some(10094592), Some(72748514)] en el nativo, [-101378885, 10346496, 72748514] en el port)
+  tipo_12_5_305 jugador 1, muerto en el paso 1442: el nativo pide la vida nueva en el paso Some(1492), el port vuelve en el Some(1487) (paso 1443: el cuerpo en [Some(83042923), Some(3887104), Some(8275908)] en el nativo, [83042923, 4161536, 8275908] en el port)
+  tipo_12_5_305 jugador 0, muerto en el paso 5006: el nativo pide la vida nueva en el paso Some(5050), el port vuelve en el Some(5046) (paso 5007: el cuerpo en [Some(-80550811), Some(4573184), Some(-232356498)] en el nativo, [-80550811, 4825088, -232356498] en el port)
+
+thread 'player_update_dead' (2832) panicked at tools\oraculo\tests\t9_partida.rs:1495:5:
+mata2_12_5 jugador 0, muerto en el paso 2905: el nativo pide la vida nueva en el paso Some(2916), el port vuelve en el Some(2916) (paso 2907: el cuerpo en [Some(2306053), Some(2013184), Some(-133872039)] en el nativo, [2306053, 2265088, -133872039] en el port)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    player_update_dead
+
+test result: FAILED. 25 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 54.62s
+
+error: test failed, to rerun pass `-p oraculo --test t9_partida`
+error: 1 target failed:
+    `-p oraculo --test t9_partida`
+

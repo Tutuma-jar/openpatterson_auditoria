@@ -1,0 +1,1 @@
+x04b FALLA (bien): Muerte de pie sin gastar el rand (siempre MUERE_1) — --release -p oraculo --test t9_partida player_start_death

@@ -1,6 +1,6 @@
 # La tabla por función del informe, de las filas T6 del CSV (prueba o motivo abreviado).
 import csv, re
-CSV = r'C:/Users/Pablo/Documents/Proyectos/auditoria_openpatterson/revision/funciones.csv'
+CSV = r'C:/Proyectos/OpenPatterson/openpatterson_auditoria/auditoria_openpatterson/revision/funciones.csv'
 rows = list(csv.DictReader(open(CSV, encoding='utf-8', newline='')))
 out = ['| Función | Método | Resultado | Prueba o motivo | Commit |', '|---|---|---|---|---|']
 def corto(r):
@@ -25,5 +25,5 @@ for r in rows:
     if r['tanda'] != 'T6': continue
     res = r['resultado'] or 'excepción'
     out.append(f"| `{r['funcion']}` | {r['metodo']} | {res} | {corto(r)} | {r['commit'] or '—'} |")
-open(r'C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t6/csv/tabla.md', 'w', encoding='utf-8').write('\n'.join(out) + '\n')
+open(r'C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t6/csv/tabla.md', 'w', encoding='utf-8').write('\n'.join(out) + '\n')
 print(len(out) - 2)

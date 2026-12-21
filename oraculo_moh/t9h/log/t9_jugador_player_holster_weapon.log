@@ -1,0 +1,10 @@
+    Finished `pruebas` profile [optimized] target(s) in 0.45s
+     Running tests\t9_jugador.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9h\target\pruebas\build\oraculo/13a6e86a8144a347\out\t9_jugador-13a6e86a8144a347.exe)
+
+running 1 test
+player_holster_weapon: 145 llamadas (145 guardando, 145 con su sonido comparado); campos de la voz escritos y comparados: {"bank": 32, "baseVolume": 75, "flags": 8, "obj": 142, "pitch": 85, "pitchRand": 85, "range": 10, "snd": 126}
+test player_holster_weapon ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 20 filtered out; finished in 0.57s
+
+rc 0

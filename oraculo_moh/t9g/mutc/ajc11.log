@@ -1,0 +1,307 @@
+$ cargo test --profile pruebas -p oraculo --test t9_level2p --no-fail-fast -- --nocapture
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9G_mutc\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9G_mutc\crates\game)
+   Compiling render v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9G_mutc\crates\render)
+   Compiling net v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9G_mutc\crates\net)
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9G_mutc\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9G_mutc\crates\app)
+    Finished `pruebas` profile [optimized] target(s) in 13.42s
+     Running tests\t9_level2p.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t9g_mutc\pruebas\build\oraculo/3ddffe3c5ddc3edb\out\t9_level2p-3ddffe3c5ddc3edb.exe)
+
+running 18 tests
+player_pitch_center: 263 llamadas (49 lejos)
+test player_pitch_center ... ok
+match_read_limits: 34 llamadas
+test match_read_limits ... ok
+pickup_find_kind: 1145 llamadas
+test pickup_find_kind ... ok
+powerup_init_potenciadores: 49 llamadas de {"Powerup_InitAchilles", "Powerup_InitAir", "Powerup_InitBlink", "Powerup_InitDamageDown", "Powerup_InitDamageUp", "Powerup_InitDrop", "Powerup_InitFireRate", "Powerup_InitForce", "Powerup_InitFreeze", "Powerup_InitRandom", "Powerup_InitReverse", "Powerup_InitRicochet", "Powerup_InitSlow", "Powerup_InitSwapAmmo"}
+test powerup_init_potenciadores ... ok
+player_next_slot: 307 llamadas
+test player_next_slot ... ok
+powerup_init_health: 205 llamadas
+test powerup_init_health ... ok
+player_restart: 138 llamadas (44 al volver a la vida, 138 con el rand() del tono del arma)
+test player_restart ... ok
+recogibles_de_la_escena: 495 recogibles (495 con algún ángulo)
+test recogibles_de_la_escena ... ok
+player_init: 144 llamadas
+test player_init ... ok
+player_set_crouching: 287 llamadas
+test player_set_crouching ... ok
+partida_dos_jugadores: 50726 pasos de jugador; en el modo 1, 96 del primero, 24 girando en el port, 4 con el resto de una unidad; en el modo 0, 44 con PL_ANIM_NO_AIM, 8 girando en el port (52 sin ella, sin comparar); 7094 con cabeceo; 98 con zum y 98 con la mira telescópica (98 tras uno con el zum de la mira)
+test partida_dos_jugadores ... ok
+player_set_standing: 582 llamadas (94 sin altura de pie, de Player_Reset)
+test player_set_standing ... ok
+player_select_weapon: 547 llamadas (379 de pie y 168 agachado, 4 con la mira telescópica, 415 con el cargador vacío)
+test player_select_weapon ... ok
+spin_y_por_modo: pasos con spin.y distinto de 0 por modo [3723, 2101, 0, 0, 0, 0, 0, 136217, 43799, 0, 0, 0, 0, 0, 0, 0], de [6482, 3843, 0, 0, 0, 2974, 331, 202990, 52957, 41373, 0, 0, 0, 0, 0, 0]
+test spin_y_por_modo ... ok
+player_get_ctl_mode: 10675 llamadas, 21 armas y apuntar: {(0, false), (1, false), (1, true), (2, false), (2, true), (3, false), (3, true), (4, false), (4, true), (5, false), (5, true), (6, false), (6, true), (8, false), (8, true), (10, false), (10, true), (11, false), (11, true), (12, false), (12, true)}
+test player_get_ctl_mode ... ok
+radar_draw: 8657 llamadas, 1807 colores, 79 negros en 10
+test radar_draw ... ok
+inl_rival: 10684 llamadas
+test inl_rival ... ok
+test obj_approx_dist_xz has been running for over 60 seconds
+obj_approx_dist_xz: 10684 llamadas
+test obj_approx_dist_xz ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 62.15s
+
+
+$ cargo test --profile pruebas -p oraculo --test t9_jugador --no-fail-fast -- --nocapture
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9G_mutc\tools\oraculo)
+    Finished `pruebas` profile [optimized] target(s) in 2.84s
+     Running tests\t9_jugador.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t9g_mutc\pruebas\build\oraculo/13a6e86a8144a347\out\t9_jugador-13a6e86a8144a347.exe)
+
+running 21 tests
+inl_to_sv: 1594 llamadas
+test inl_to_sv ... ok
+inl_min_of: 4166 llamadas
+test inl_min_of ... ok
+match_weapon_set: 34 llamadas
+test match_weapon_set ... ok
+player_center_crosshair: 86 llamadas
+test player_center_crosshair ... ok
+inl_dist_v: 9076 llamadas
+test inl_dist_v ... ok
+inl_approx_len2: 8810 llamadas
+test inl_approx_len2 ... ok
+player_apply_options: 16 llamadas
+test player_apply_options ... ok
+match_character_name: 52 llamadas
+test match_character_name ... ok
+pose_blend: 8868 llamadas (44340 cuaterniones, 360 opuestos en el caso lineal negativo)
+test pose_blend ... ok
+player_holster_weapon: 145 llamadas (145 guardando, 145 con su sonido comparado, 126 con la muestra escrita)
+test player_holster_weapon ... ok
+player_axis_with: 213 llamadas, 39 distintas de 0, 0 con el stick de andar sin leer (1 con stick y 49 con el port fuera, sin comparar)
+test player_axis_with ... ok
+pose_slerp_quarter: 8869 llamadas (44345 cuaterniones, 360 opuestos en el caso lineal negativo)
+test pose_slerp_quarter ... ok
+set_push_dir: 34 llamadas
+test set_push_dir ... ok
+player_axis: 659 llamadas, 335 distintas de 0, 0 con el stick de andar sin leer (19 con stick y 204 con el port fuera, sin comparar)
+test player_axis ... ok
+player_scale_aim: 3778 llamadas, 18 con un enemigo lejos bajo la mira
+test player_scale_aim ... ok
+player_throw_grenade: 2515 llamadas (15 al soltar, 15 granadas)
+test player_throw_grenade ... ok
+player_pitch: 10695 llamadas (186 con el eje)
+test player_pitch ... ok
+player_scale: 10863 llamadas
+test player_scale ... ok
+player_axis_with_flag: 10091 llamadas, 186 distintas de 0, 26 con el stick de andar sin leer (0 con stick y 527 con el port fuera, sin comparar)
+test player_axis_with_flag ... ok
+player_on_touch: 4550 llamadas entre jugadores (1444 separándolos, 13 con un muerto), 1473 con otros objetos
+test player_on_touch ... ok
+player_use_weapon: 10759 llamadas (173 disparos, 15 con granada), 0 con el jugador muerto
+test player_use_weapon ... ok
+
+test result: ok. 21 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 21.78s
+
+
+$ cargo test --profile pruebas -p oraculo --test t9_recogibles --no-fail-fast -- --nocapture
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9G_mutc\tools\oraculo)
+    Finished `pruebas` profile [optimized] target(s) in 2.29s
+     Running tests\t9_recogibles.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t9g_mutc\pruebas\build\oraculo/c347a731bd93268f\out\t9_recogibles-c347a731bd93268f.exe)
+
+running 37 tests
+ctl_load_scheme_altered: 5 llamadas (2 al azar, 1 al revés)
+ctl_digital_set_buttons: 20 llamadas
+test ctl_load_scheme_altered ... ok
+ctl_axis_set_stick: 20 llamadas
+test ctl_digital_set_buttons ... ok
+test ctl_axis_set_stick ... ok
+Powerup_OnTouchBlink: 2 llamadas (1 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro)
+test powerup_on_touch_blink ... ok
+Powerup_OnTouchAchilles: 2 llamadas (1 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro)
+test powerup_on_touch_achilles ... ok
+Powerup_OnTouchAir: 2 llamadas (1 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro)
+test powerup_on_touch_air ... ok
+Powerup_OnTouchDamageDown: 2 llamadas (1 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 1 anunciados al otro)
+test powerup_on_touch_damage_down ... ok
+pickup_create_for_entity: 1567 llamadas (277 se crean)
+test pickup_create_for_entity ... ok
+powerup_init_weapon_ammo: 460 llamadas (183 municiones)
+test powerup_init_weapon_ammo ... ok
+powerup_init_ammo: 410 llamadas (0 sin el arma en la partida)
+test powerup_init_ammo ... ok
+Powerup_OnTouchForce: 33 llamadas (32 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 1 anunciados al otro)
+test powerup_on_touch_force ... ok
+Powerup_OnTouchDamageUp: 69 llamadas (67 con el que lo toca muerto, 2 lo cogen, 2 con su anuncio, 1 anunciados al otro)
+test powerup_on_touch_damage_up ... ok
+Powerup_OnTouchFireRate: 111 llamadas (110 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro)
+test powerup_on_touch_fire_rate ... ok
+pickup_create: 1152 llamadas (682 se crean, 633 en el paso 0, 633 cayendo)
+test pickup_create ... ok
+powerup_expire: 10 llamadas
+test powerup_expire ... ok
+Powerup_OnTouchFreeze: 113 llamadas (112 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 1 anunciados al otro)
+test powerup_on_touch_freeze ... ok
+powerup_announce: 181 llamadas (161 con el texto, 1 bajado por la lista, 85 con el tono)
+test powerup_announce ... ok
+Powerup_OnTouchRandom: 65 llamadas (63 con el que lo toca muerto, 2 lo cogen, 2 con su anuncio, 1 anunciados al otro)
+test powerup_on_touch_random ... ok
+Powerup_OnTouchRicochet: 15 llamadas (14 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro)
+test powerup_on_touch_ricochet ... ok
+Powerup_OnTouchSlow: 11 llamadas (10 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 1 anunciados al otro)
+test powerup_on_touch_slow ... ok
+Powerup_OnTouchReverse: 44 llamadas (43 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro)
+test powerup_on_touch_reverse ... ok
+Powerup_OnTouchDrop: 178 llamadas (176 con el que lo toca muerto, 2 lo cogen, 2 con su anuncio, 0 anunciados al otro)
+test powerup_on_touch_drop ... ok
+Powerup_OnTouchSwapAmmo: 45 llamadas (44 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro)
+test powerup_on_touch_swap_ammo ... ok
+powerup_on_touch_ammo: 151 llamadas (151 lo cogen; 0 sin clase)
+test powerup_on_touch_ammo ... ok
+sound_queue_push: 147 llamadas
+test sound_queue_push ... ok
+powerup_taken: 211 llamadas (50 se borran)
+test powerup_taken ... ok
+powerup_grant: 17 llamadas (1 con los mandos al revés y 2 al azar comparados)
+test powerup_grant ... ok
+powerups_resume: 419 llamadas (12 potenciadores en pausa)
+test powerups_resume ... ok
+spawn_entity_pickup: 2795 llamadas (495 se crean, 495 cayendo)
+test spawn_entity_pickup ... ok
+powerups_show_list: 39 llamadas, 33 textos (16 grises, 6 apagándose); nombres {3: "FIR", 4: "ACH", 5: "RFL", 6: "DMX", 7: "DMD", 10: "FRZ", 11: "SLW", 12: "REV", 13: "RND", 14: "FRC", 15: "BLK"}; src − ctl Some(738)
+test powerups_show_list ... ok
+powerup_update_hidden: 4002 llamadas (4 vuelven a verse)
+powerup_update_falling_partida: 5146 llamadas (13 se posan)
+test powerup_update_hidden ... ok
+powerup_update_falling: 5146 llamadas (15 buscan suelo, 13 se posan)
+test powerup_update_falling_partida ... ok
+powerup_update: 7391 llamadas (11 con vida que cuenta, 1 llegan a 0)
+test powerup_update_falling ... ok
+test powerup_update ... ok
+powerup_can_take: 3686 llamadas (620 no pueden)
+test powerup_can_take ... ok
+powerup_on_touch_health: 2953 llamadas (10 lo cogen, 8 llegan al tope, 2943 con la salud llena, 0 muertos; 0 sin clase)
+test powerup_on_touch_health ... ok
+powerups_update: 7948 llamadas (60 con potenciadores, 35 con alguno que corre, 3 en que uno llega a 0, 1 con flag que quitan uno que corre, 14 con dos o más, 2 en que vuelven los mandos)
+test powerups_update ... ok
+
+test result: ok. 37 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 47.08s
+
+
+$ cargo test --profile pruebas -p oraculo --test t9_partida --no-fail-fast -- --nocapture
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9G_mutc\tools\oraculo)
+    Finished `pruebas` profile [optimized] target(s) in 1.70s
+     Running tests\t9_partida.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t9g_mutc\pruebas\build\oraculo/4c027f9b2052a4a7\out\t9_partida-4c027f9b2052a4a7.exe)
+
+running 32 tests
+player_body_update_dead_caida: muestra → golpes {25: 2, 26: 2}
+test player_body_update_dead_caida ... ok
+compartment_load_now: 56 llamadas
+test compartment_load_now ... ok
+decals_reset: 14 llamadas
+test decals_reset ... ok
+inl_setup_player: 28 llamadas
+inl_reset_player: 38 llamadas, 1 con cabeceo
+inl_reset_player: 38 llamadas
+test inl_setup_player ... ok
+test inl_reset_player ... ok
+load_extra_obj_defs: 108 llamadas
+test load_extra_obj_defs ... ok
+match_show_results: 9 voces, 9 con banco y muestra comparados
+match_show_results: 27 llamadas
+test match_show_results ... ok
+obj_def_init_from_tsp: 32461 hijos
+obj_def_init_from_tsp: 144 llamadas
+test obj_def_init_from_tsp ... ok
+player_drop_powerup: 40 potenciadores, 34 con el PickupCtl a la vista, 15 palabras de la munición del DropCtl
+player_drop_powerup: 49 llamadas
+test player_drop_powerup ... ok
+player_add_kills: 0 llegan al límite
+player_add_kills: 188 llamadas
+test player_add_kills ... ok
+player_start_death: 49 muertes, 12 de pie (una de tres al azar), 49 con el rand() del tono del grito
+player_start_death: altura del golpe fuerte (out[1]) [-390, -390, -390, -389, -389, -381, -370, -368, -350, -338, -338, -338, -338, -337, -336, -330, -307, -307, -304, -304, -300, -300, -300, -299, -299, -292, -145, -145, -145, -130, -128, -106, -83, -76, -59, -59, 218]
+player_start_death: 49 con la pausa del rival a la vista, 1 en que se pausa alguno suyo
+player_start_death: 49 llamadas
+test player_start_death ... ok
+player_pick_spawn_point: 44 llamadas
+player_new_life: 44 con respawn
+player_new_life: 138 llamadas
+test player_pick_spawn_point ... ok
+test player_new_life ... ok
+player_aim_camera: 22 cabeceos distintos
+player_aim_camera: 4322 llamadas
+player_on_damage_explosion: 66 llamadas, 66 iguales, 0 distintas
+test player_on_damage_explosion ... ok
+
+thread 'player_update_retroceso_y_carga' (17264) panicked at tools\oraculo\tests\t9_partida.rs:1742:13:
+assertion `left == right` failed: azar_12_1 paso 2364: throwCharge
+  left: 2
+ right: 1
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test player_update_retroceso_y_carga ... FAILED
+player_respawn: 39 vueltas, 3 que cambian los potenciadores, 10 con la burla del rival a la vista (10 que se la quitan)
+player_respawn: 39 llamadas
+test player_respawn ... ok
+obj_hurt: 50 muertes, 0 invulnerables, 0 con el daño cambiado por un potenciador
+obj_hurt: 260 llamadas
+powerups_pause: 49 llamadas, 1 potenciadores pausados
+powerups_pause: 49 llamadas
+test powerups_pause ... ok
+test obj_hurt ... ok
+player_reset: 235 llamadas, 233 con la vuelta de los potenciadores del rival a la vista, 9 en que vuelve a contar alguno suyo
+player_reset: 235 llamadas
+test player_reset ... ok
+reset_level_stats: 14 llamadas
+test reset_level_stats ... ok
+sound_queue_update: 14 en el paso 0, 200 pasos seguidos, 3 voces tocadas
+sound_queue_update: 214 llamadas
+test sound_queue_update ... ok
+test player_aim_camera ... ok
+player_throw_grenade_colocar: 15 granadas, 2 bajo el suelo
+test player_throw_grenade_colocar ... ok
+player_update_empujon: 75 pasos con las llamadas (8 con empujón); en la traza, 1847 de pie y 4 agachado
+test player_update_empujon ... ok
+player_update_dead: 1192 llamadas, 17 vueltas, 0 distintas, 2 que vuelven después de la ventana de los vectores
+test player_update_dead ... ok
+test inl_ladder_check has been running for over 60 seconds
+test player_fire has been running for over 60 seconds
+test player_on_damage has been running for over 60 seconds
+test player_on_damage_herida has been running for over 60 seconds
+test projectile_create has been running for over 60 seconds
+test projectile_create_a_la_mira has been running for over 60 seconds
+test projectile_create_retroceso has been running for over 60 seconds
+player_on_damage: 106 con daño, 1809 de su propio proyectil, 106 empujones (58 de un proyectil con la dirección a unas unidades de 4096 de la del nativo)
+player_on_damage: p. ej. azar_12_5 llamada 53 paso 1329 (tipo 0x13F7): port [-4224, -66336, 387648], nativo [-4224, -66048, 387648]
+player_on_damage: 2258 llamadas
+test player_on_damage ... ok
+projectile_create: armas {2, 3, 6, 8}
+projectile_create: 2520 llamadas
+projectile_create_retroceso: 7 cohetes
+test projectile_create_retroceso ... ok
+test projectile_create ... ok
+projectile_create_a_la_mira: (modo, a la mira) → llamadas {(0, true): 39, (1, true): 130, (7, true): 1460, (8, true): 869}
+projectile_create_a_la_mira: 2498 llamadas
+inl_ladder_check: 264 al alcance
+inl_ladder_check: 2400 llamadas
+test inl_ladder_check ... ok
+test projectile_create_a_la_mira ... ok
+player_on_damage_herida: 172 golpes con daño (92 fuertes), 152 veces lo acumulado a medias entre dos golpes, 0 distintas
+player_on_damage_herida: golpes por tipo del causante {1: 48, 49: 66, 5110: 54, 5111: 4}; hitFrom por el camino del juego {1: 48, 49: 66, 5110: 54, 5111: 4} (0 en que el jugador del port no pierde salud), con prevPos distinto de pos {1: 42, 5110: 54, 5111: 4}
+player_on_damage_herida: 48 empujones del otro jugador por el camino del juego
+player_on_damage_herida: 27 bajas comparadas, 9 propias (0 en que el golpe del port no mata)
+player_on_damage_herida: 2324 llamadas
+test player_on_damage_herida ... ok
+player_fire: 81 disparos, de las ranuras {0, 2}
+player_fire: 4290 llamadas
+test player_fire ... ok
+
+failures:
+
+failures:
+    player_update_retroceso_y_carga
+
+test result: FAILED. 31 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 237.03s
+
+error: test failed, to rerun pass `-p oraculo --test t9_partida`
+error: 1 target failed:
+    `-p oraculo --test t9_partida`
+

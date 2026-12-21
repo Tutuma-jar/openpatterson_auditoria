@@ -1,0 +1,173 @@
+$ cargo test --profile pruebas -p oraculo --test t9_partida --no-fail-fast -- --nocapture
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+   Compiling game v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9G_mut\crates\game)
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9G_mut\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9G_mut\crates\app)
+    Finished `pruebas` profile [optimized] target(s) in 6.49s
+     Running tests\t9_partida.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t9g_mut\pruebas\build\oraculo/4c027f9b2052a4a7\out\t9_partida-4c027f9b2052a4a7.exe)
+
+running 32 tests
+
+thread 'load_extra_obj_defs' (5508) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp: no existe en el disco: data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp"
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test load_extra_obj_defs ... FAILED
+
+thread 'match_show_results' (17464) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp: no existe en el disco: data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp"
+test match_show_results ... FAILED
+
+thread 'player_add_kills' (11280) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp: no existe en el disco: data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp"
+
+thread 'decals_reset' (14332) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl2\\tsp0\\12_2_c5.tsp: no existe en el disco: data\\msn12\\lvl2\\tsp0\\12_2_c5.tsp"
+test decals_reset ... FAILED
+
+thread 'obj_def_init_from_tsp' (15532) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp: no existe en el disco: data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp"
+test obj_def_init_from_tsp ... FAILED
+test player_add_kills ... FAILED
+
+thread 'obj_hurt' (8964) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp: no existe en el disco: data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp"
+
+thread 'compartment_load_now' (16124) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl2\\tsp0\\12_2_c5.tsp: no existe en el disco: data\\msn12\\lvl2\\tsp0\\12_2_c5.tsp"
+test compartment_load_now ... FAILED
+test obj_hurt ... FAILED
+
+thread 'inl_setup_player' (20308) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl2\\tsp0\\12_2_c5.tsp: no existe en el disco: data\\msn12\\lvl2\\tsp0\\12_2_c5.tsp"
+test inl_setup_player ... FAILED
+
+thread 'inl_reset_player' (9296) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl2\\tsp0\\12_2_c5.tsp: no existe en el disco: data\\msn12\\lvl2\\tsp0\\12_2_c5.tsp"
+test inl_reset_player ... FAILED
+
+thread 'player_new_life' (16776) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp: no existe en el disco: data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp"
+
+thread 'player_drop_powerup' (9788) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp: no existe en el disco: data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp"
+test player_drop_powerup ... FAILED
+test player_new_life ... FAILED
+
+thread 'player_pick_spawn_point' (20076) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp: no existe en el disco: data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp"
+test player_pick_spawn_point ... FAILED
+
+thread 'player_reset' (18028) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp: no existe en el disco: data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp"
+test player_reset ... FAILED
+
+thread 'player_start_death' (16088) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp: no existe en el disco: data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp"
+test player_start_death ... FAILED
+
+thread 'player_respawn' (18692) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl2\\tsp0\\12_2_c5.tsp: no existe en el disco: data\\msn12\\lvl2\\tsp0\\12_2_c5.tsp"
+
+thread 'player_update_dead' (20140) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl2\\tsp0\\12_2_c5.tsp: no existe en el disco: data\\msn12\\lvl2\\tsp0\\12_2_c5.tsp"
+test player_respawn ... FAILED
+test player_update_dead ... FAILED
+player_body_update_dead_caida: muestra → golpes {25: 2, 26: 2}
+test player_body_update_dead_caida ... ok
+
+thread 'player_on_damage' (19140) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp: no existe en el disco: data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp"
+
+thread 'player_fire' (7412) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl3\\tsp0\\12_3_c5.tsp: no existe en el disco: data\\msn12\\lvl3\\tsp0\\12_3_c5.tsp"
+test player_fire ... FAILED
+test player_on_damage ... FAILED
+
+thread 'reset_level_stats' (16032) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl2\\tsp0\\12_2_c5.tsp: no existe en el disco: data\\msn12\\lvl2\\tsp0\\12_2_c5.tsp"
+test reset_level_stats ... FAILED
+
+thread 'sound_queue_update' (18568) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl2\\tsp0\\12_2_c5.tsp: no existe en el disco: data\\msn12\\lvl2\\tsp0\\12_2_c5.tsp"
+test sound_queue_update ... FAILED
+
+thread 'projectile_create' (14896) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp: no existe en el disco: data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp"
+
+thread 'projectile_create_a_la_mira' (3888) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp: no existe en el disco: data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp"
+
+thread 'projectile_create_retroceso' (10736) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp: no existe en el disco: data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp"
+test projectile_create ... FAILED
+test projectile_create_a_la_mira ... FAILED
+test projectile_create_retroceso ... FAILED
+
+thread 'player_update_empujon' (15936) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl5\\tsp0\\12_5_c5.tsp: no existe en el disco: data\\msn12\\lvl5\\tsp0\\12_5_c5.tsp"
+
+thread 'player_update_retroceso_y_carga' (1796) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl5\\tsp0\\12_5_c5.tsp: no existe en el disco: data\\msn12\\lvl5\\tsp0\\12_5_c5.tsp"
+test player_update_empujon ... FAILED
+test player_update_retroceso_y_carga ... FAILED
+
+thread 'inl_ladder_check' (20408) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp: no existe en el disco: data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp"
+
+thread 'player_throw_grenade_colocar' (3220) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp: no existe en el disco: data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp"
+powerups_pause: 49 llamadas, 1 potenciadores pausados
+powerups_pause: 49 llamadas
+test inl_ladder_check ... FAILED
+test powerups_pause ... ok
+test player_throw_grenade_colocar ... FAILED
+
+thread 'player_on_damage_herida' (19588) panicked at tools\oraculo\tests\t9_partida.rs:162:14:
+cargar el nivel: "data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp: no existe en el disco: data\\msn12\\lvl1\\tsp0\\12_1_c5.tsp"
+test player_on_damage_herida ... FAILED
+player_aim_camera: 22 cabeceos distintos
+player_aim_camera: 4322 llamadas
+test player_aim_camera ... ok
+player_on_damage_explosion: 66 llamadas, 66 iguales, 0 distintas
+test player_on_damage_explosion ... ok
+
+failures:
+
+failures:
+    compartment_load_now
+    decals_reset
+    inl_ladder_check
+    inl_reset_player
+    inl_setup_player
+    load_extra_obj_defs
+    match_show_results
+    obj_def_init_from_tsp
+    obj_hurt
+    player_add_kills
+    player_drop_powerup
+    player_fire
+    player_new_life
+    player_on_damage
+    player_on_damage_herida
+    player_pick_spawn_point
+    player_reset
+    player_respawn
+    player_start_death
+    player_throw_grenade_colocar
+    player_update_dead
+    player_update_empujon
+    player_update_retroceso_y_carga
+    projectile_create
+    projectile_create_a_la_mira
+    projectile_create_retroceso
+    reset_level_stats
+    sound_queue_update
+
+test result: FAILED. 4 passed; 28 failed; 0 ignored; 0 measured; 0 filtered out; finished in 12.34s
+
+error: test failed, to rerun pass `-p oraculo --test t9_partida`
+error: 1 target failed:
+    `-p oraculo --test t9_partida`
+

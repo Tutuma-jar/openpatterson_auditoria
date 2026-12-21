@@ -1,0 +1,7 @@
+release_frio 132 s (salida 0)
+pruebas_frio 120 s (salida 0)
+release_sim_1 125 s (salida 0)
+pruebas_sim_1 8 s (salida 0)
+release_sim_2 125 s (salida 0)
+pruebas_sim_2 6 s (salida 0)
+fin

@@ -1,0 +1,23 @@
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\tools\oraculo)
+    Finished `pruebas` profile [optimized] target(s) in 7.99s
+     Running tests\t9_recogibles.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9h\target\pruebas\build\oraculo/c347a731bd93268f\out\t9_recogibles-c347a731bd93268f.exe)
+
+running 1 test
+DEPURA apuntar_level2p_12_1: [(8, [1, -1], [20, 0], [20, 0], 0), (6, [1, -1], [21, 0], [21, 0], 0), (2, [10, 1], [22, 0], [22, 0], 0), (3, [23, 0], [23, 0], [23, 0], 0)]
+
+thread 'powerup_on_touch_ammo' (19620) panicked at tools\oraculo\tests\t9_recogibles.rs:375:5:
+apuntar_level2p_12_1 llamada 1 paso 811: las voces del nativo [[("obj", 1), ("snd", 11), ("baseVolume", 65536), ("pitch", 32767), ("pitchRand", 0)], [("obj", 1), ("snd", 32), ("bank", 0), ("pitch", 65536), ("pitchRand", 6553)]] no casan con los sonidos del port [[("snd", 1), ("bank", 0), ("baseVolume", 65536), ("volRand", 0), ("pitch", 32767), ("pitchRand", 0), ("loop", 0), ("range", 0), ("flags", 0), ("obj", 1)], [("snd", 32), ("bank", 0), ("baseVolume", 131072), ("volRand", 0), ("pitch", 65536), ("pitchRand", 6553), ("loop", 0), ("range", 0), ("flags", 0), ("obj", 1)]]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test powerup_on_touch_ammo ... FAILED
+
+failures:
+
+failures:
+    powerup_on_touch_ammo
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 36 filtered out; finished in 0.03s
+
+error: test failed, to rerun pass `-p oraculo --test t9_recogibles`
+error: 1 target failed:
+    `-p oraculo --test t9_recogibles`
+rc 101

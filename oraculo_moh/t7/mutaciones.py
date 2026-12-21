@@ -1,13 +1,13 @@
 # Mutaciones de T7: cada una cambia el código del juego en el worktree t7_antes (sobre HEAD de openpatterson_rust) y
 # corre las pruebas que la deben detectar. Sale mut/<id>.log y una línea por mutación en mut/resumen.txt.
 import os, subprocess, sys
-W = r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t7b'
+W = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\t7b'
 T7 = os.path.dirname(os.path.abspath(__file__))
-REPO = r'C:\Users\Pablo\Documents\Proyectos\openpatterson_rust'
+REPO = r'C:\Proyectos\OpenPatterson\openpatterson_rust'
 ENV = dict(os.environ,
-           CARGO_TARGET_DIR=r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t7w',
-           ORACULO_VECTORES=r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\vectores_t7',
-           OPENPATTERSON_DISC=r'C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)\Medal of Honor (USA).cue')
+           CARGO_TARGET_DIR=r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t7w',
+           ORACULO_VECTORES=r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\vectores_t7',
+           OPENPATTERSON_DISC=r'C:\Proyectos\OpenPatterson\MOH\Medal of Honor (USA).cue')
 E = 'crates/app/src/estallidos.rs'
 P = 'crates/sim/src/proyectil.rs'
 S = 'crates/app/src/sonido.rs'

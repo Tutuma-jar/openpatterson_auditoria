@@ -1,0 +1,22 @@
+# Compilaciones y worktrees de las revisiones, a cualquier nivel
+/oraculo_moh/**/target/
+/oraculo_moh/**/target_*/
+/oraculo_moh/worktrees/
+# Vectores y trazas del nativo (se regeneran)
+/oraculo_moh/**/vectores/
+/oraculo_moh/**/vectores_*/*/
+/oraculo_moh/**/*.traza.txt
+/oraculo_moh/**/*.traza
+# Nombre reservado en Windows: no se puede leer
+con.log
+# Salidas grandes del nativo y ejecutables (se regeneran)
+/oraculo_moh/**/*.llamadas.txt
+/oraculo_moh/**/*.llam
+/oraculo_moh/**/*.vol
+/oraculo_moh/**/*.pres
+/oraculo_moh/**/*.volcado
+/oraculo_moh/**/*.exe
+/oraculo_moh/t9c/e4/busca_12_2/p*/llam.txt
+/oraculo_moh/t9c/muere1/prueba/ll.txt
+# Capturas del nativo: llevan imagen del disco
+/oraculo_moh/**/*.png

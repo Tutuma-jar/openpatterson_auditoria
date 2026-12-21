@@ -1,0 +1,15 @@
+3decb88 oraculo: Las pruebas de T9 leen corridas con vectores de unos pocos pasos | t9_partida 0 
+dc3785a oraculo: Compara Powerups_Pause con un potenciador que corre | t9_partida 0 
+166dbf1 oraculo: Powerups_Update compara lo que deshace Powerup_Expire | t9_partida 0 
+41f774d oraculo: Compara los mandos que pone Powerup_Grant con los del nativo | t9_partida 0 
+0e3a9d6 oraculo: Compara la munición que Player_DropPowerup pone en el DropCtl | t9_partida 0 
+48d322c oraculo: Compara la pausa y la vuelta de los potenciadores del rival | t9_partida 0 
+f088c7e oraculo: Exige recogibles que reaparecen y cuenta los anuncios al otro | t9_partida 0 
+f9826e2 oraculo: Compara la munición de Player_Restart y la mira de Player_Init | t9_partida 0 
+e01bab7 oraculo: Exige cabeceo y bazuca y lee bien el causante de Obj_Hurt | t9_partida 0 
+8ffbc0b oraculo: Exige cabeceo digital, granada y enemigo lejos en T9 | t9_partida 0 
+261f4cc oraculo: Exige que se cojan los potenciadores de aire y de menos daño | t9_partida 0 
+ef88695 oraculo: Compara las ObjDef que añade LoadExtraObjDefs | t9_partida 0 
+20dde6d oraculo: Compara PL_CROUCHED al agacharse y al levantarse | t9_partida 0 
+4a34c5d game: Saca el nombre del personaje a nombre_personaje para compararlo | t9_partida 0 
+09b6094 oraculo: Exige el aviso de Powerup_Announce bajado por la lista | t9_partida 0 

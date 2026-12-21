@@ -1,0 +1,36 @@
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\tools\oraculo)
+    Finished `pruebas` profile [optimized] target(s) in 8.93s
+     Running tests\t9_partida.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9h\target\pruebas\build\oraculo/4c027f9b2052a4a7\out\t9_partida-4c027f9b2052a4a7.exe)
+
+running 1 test
+TMP LEVEL.BIN arma 0: fire/draw/holster/reload [(2, 1), (20, 0), (20, 0), (3, 1)]
+TMP LEVEL.BIN arma 1: fire/draw/holster/reload [(0, 1), (21, 0), (21, 0), (1, 1)]
+TMP LEVEL.BIN arma 2: fire/draw/holster/reload [(9, 1), (22, 0), (22, 0), (10, 1)]
+TMP LEVEL.BIN arma 3: fire/draw/holster/reload [(6, 1), (23, 0), (23, 0), (23, 0)]
+TMP LEVEL.BIN arma 4: fire/draw/holster/reload [(0, -1), (24, 0), (24, 0), (1, -1)]
+TMP LEVEL.BIN arma 5: fire/draw/holster/reload [(0, -1), (24, 0), (24, 0), (1, -1)]
+TMP LEVEL.BIN arma 6: fire/draw/holster/reload [(0, -1), (21, 0), (21, 0), (1, -1)]
+TMP LEVEL.BIN arma 7: fire/draw/holster/reload [(33, 0), (-1, -1), (-1, -1), (-1, -1)]
+TMP LEVEL.BIN arma 8: fire/draw/holster/reload [(0, -1), (20, 0), (20, 0), (1, -1)]
+TMP LEVEL.BIN arma 9: fire/draw/holster/reload [(0, -1), (20, 0), (20, 0), (1, -1)]
+TMP LEVEL.BIN arma 10: fire/draw/holster/reload [(6, 1), (23, 0), (23, 0), (23, 0)]
+TMP LEVEL.BIN arma 11: fire/draw/holster/reload [(0, -1), (21, 0), (21, 0), (1, -1)]
+TMP LEVEL.BIN arma 12: fire/draw/holster/reload [(0, -1), (24, 0), (24, 0), (1, -1)]
+TMP LEVEL2P.BIN arma 0: fire/draw/holster/reload [(2, 1), (20, 0), (20, 0), (3, 1)]
+TMP LEVEL2P.BIN arma 1: fire/draw/holster/reload [(0, 1), (21, 0), (21, 0), (1, 1)]
+TMP LEVEL2P.BIN arma 2: fire/draw/holster/reload [(9, 1), (22, 0), (22, 0), (10, 1)]
+TMP LEVEL2P.BIN arma 3: fire/draw/holster/reload [(6, 1), (23, 0), (23, 0), (23, 0)]
+TMP LEVEL2P.BIN arma 4: fire/draw/holster/reload [(6, 2), (24, 0), (24, 0), (7, 2)]
+TMP LEVEL2P.BIN arma 5: fire/draw/holster/reload [(8, 2), (24, 0), (24, 0), (9, 2)]
+TMP LEVEL2P.BIN arma 6: fire/draw/holster/reload [(10, 2), (21, 0), (21, 0), (11, 2)]
+TMP LEVEL2P.BIN arma 7: fire/draw/holster/reload [(33, 0), (-1, -1), (-1, -1), (-1, -1)]
+TMP LEVEL2P.BIN arma 8: fire/draw/holster/reload [(2, 2), (20, 0), (20, 0), (3, 2)]
+TMP LEVEL2P.BIN arma 9: fire/draw/holster/reload [(-1, -1), (20, 0), (20, 0), (-1, -1)]
+TMP LEVEL2P.BIN arma 10: fire/draw/holster/reload [(6, 1), (23, 0), (23, 0), (23, 0)]
+TMP LEVEL2P.BIN arma 11: fire/draw/holster/reload [(0, 2), (21, 0), (21, 0), (1, 2)]
+TMP LEVEL2P.BIN arma 12: fire/draw/holster/reload [(4, 2), (24, 0), (24, 0), (5, 2)]
+test zz_tmp_tabla_armas ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 33 filtered out; finished in 0.01s
+
+rc 0

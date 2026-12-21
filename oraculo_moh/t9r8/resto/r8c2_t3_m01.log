@@ -1,0 +1,17 @@
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R8_muta\tools\oraculo)
+    Finished `pruebas` profile [optimized] target(s) in 1.25s
+     Running tests\t3_m01.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9r8\target_muta\pruebas\build\oraculo/39a7c002d32d7bfd\out\t3_m01-39a7c002d32d7bfd.exe)
+
+running 9 tests
+test inl_to_sv ... ok
+test inl_dist_xz ... ok
+test inl_dist_vec ... ok
+test player_stand ... ok
+test mira_level2p ... ok
+test player_on_damage ... ok
+test estadisticas_level2p ... ok
+test player_scale ... ok
+test mira_stick ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.57s
+

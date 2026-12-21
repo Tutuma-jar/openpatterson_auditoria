@@ -1,0 +1,25 @@
+223 filas; 81 igual; 123 con excepción
+== IGUAL
+Powerup_Update | src/level2p/powerup.c:9 | crates/sim/src/recogible.rs:211 (paso_recogibles) | tools/oraculo/tests/t9_recogibles.rs::powerup_update | 
+Powerup_Taken | src/level2p/powerup.c:101 | crates/sim/src/recogible.rs:246 (tomar) | tools/oraculo/tests/t9_recogibles.rs::powerup_taken | 
+Powerup_Expire | src/level2p/powerup.c:957 | crates/sim/src/partida.rs:642 (acabar_potenciador) | tools/oraculo/tests/t9_recogibles.rs::powerup_expire | 
+Powerup_InitReverse | src/level2p/powerup.c:603 | crates/sim/src/partida.rs:117 (duracion) | tools/oraculo/tests/t9_level2p.rs::powerup_init_potenciadores | 
+Powerup_InitFreeze | src/level2p/powerup.c:588 | crates/sim/src/partida.rs:117 (duracion) | tools/oraculo/tests/t9_level2p.rs::powerup_init_potenciadores | 
+inl_ToSV | src/level2p/player.c:86 | crates/sim/src/objetos.rs:356 (unidades); crates/sim/src/pro | tools/oraculo/tests/t9_jugador.rs::inl_to_sv | 
+Powerup_InitForce | src/level2p/powerup.c:613 | crates/sim/src/partida.rs:117 (duracion); crates/game/src/es | tools/oraculo/tests/t9_level2p.rs::powerup_init_potenciadores | 
+Player_GetCtlMode | src/level2p/player.c:1596 | crates/sim/src/jugador.rs:974 (modo) | tools/oraculo/tests/t9_level2p.rs::player_get_ctl_mode; tools/oraculo/tests/t9_level2p.rs::partida_dos_jugadores | 
+inl_ResetPlayer | src/level2p/player.c:1669 | crates/sim/src/jugador.rs:583 (reaparecer) | tools/oraculo/tests/t9_partida.rs::inl_reset_player | 
+== EXCEPCION
+Frame_Flush | src/level2p/display.c:198 | ninguno |  | sin equivalente en el port: Sin equivalente en wgpu
+DrawConfirm | src/level2p/main_loop.c:682 | crates/app/src/pausa.rs:206 (textos) |  | sin ejecutar: ninguna llamada en las 34 corridas de nativo_level2p (ni como asm_)
+PrintControlConfig | src/level2p/player.c:1490 | ninguno |  | sin equivalente en el port: Código de depuración (printf); el port no tiene esquemas de mando que imprimir.
+Pose_SlerpQuarter | src/level/pose.c:492 | crates/assets/src/bsd/pose.rs:28 (slerp) | tools/oraculo/tests/t9_jugador.rs::pose_slerp_quarter | el port no tiene Player_PoseBody; la mezcla de assets::bsd::pose::slerp da el cuaternión opuesto con ±1 en la rama lineal de coseno negativo (divergencia anotada en «Los demás jugadores se ven con el 
+Player_OnCollide | src/level2p/player.c:1372 | crates/sim/src/jugador.rs:1153 (mover) |  | sin prueba por llamada: el onCollide del choque en Obj_Move (player.c:1372); el port lo hace dentro de Jugador::mover sin llamada propia; posición, velocidad y suelo se comparan paso a paso en t9_leve
+Player_SetHandlers | src/level2p/player.c:1736 | ninguno |  | sin equivalente en el port: El port no usa manejadores: el jugador se despacha en Mundo::paso (crates/sim/src/mundo.rs:149).
+Player_DrawAimCross | src/level2p/player.c:2142 | crates/app/src/hud.rs:122 (primitivas); crates/app/src/hud.r |  | P: lo que dibuja no se compara: el port no tiene OT ni pantalla partida (cada jugador ve su vista entera en su equipo, docs/divergencias.md) y el comparador P solo compara los sonidos pedidos (informe
+Player_DrawHud | src/level2p/player.c:3301 | crates/app/src/hud.rs:122 (primitivas); crates/app/src/hud.r |  | P: lo que dibuja no se compara: el port no tiene OT ni pantalla partida (cada jugador ve su vista entera en su equipo, docs/divergencias.md) y el comparador P solo compara los sonidos pedidos (informe
+Player_UpdateBodyMatrix | src/level/objects.c:276 | ninguno |  | sin equivalente en el port: Los demás jugadores se dibujan con obj_matrix en personajes_de (crates/app/src/lib.rs:527), sin bodyMarkPos (divergencia declarada, Red)
+Level_Respawn | src/level2p/main_loop.c:577 | crates/sim/src/mundo.rs:223 (paso); crates/sim/src/jugador.r |  | sin prueba por llamada: solo llama a Player_Respawn con el jugador del bit LVL_RESPAWN_P1/P2 de g_LevelFlags (main_loop.c:577); el bit lo compara t9_partida.rs::player_update_dead y la vida nueva t9_p
+inl_AddNode | src/level2p/tsp.c:88 | ninguno |  | sin ejecutar: ninguna llamada en las 34 corridas de nativo_level2p (ni como asm_); El port carga y dibuja todos los compartimentos (docs/divergencias.md, Mundo: «Se dibuja el nivel entero»)
+PlayerBody_InitHead | src/level2p/player.c:1764 | ninguno |  | sin equivalente en el port: No implementado: sin cuerpo visible propio (divergencia declarada, Red).
+DrawSplitLine | src/level2p/display.c:106 | ninguno |  | sin equivalente en el port: la pantalla partida no existe en el port: cada jugador ve su vista a pantalla completa en su equipo (docs/divergencias.md, Red)

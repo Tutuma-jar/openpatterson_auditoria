@@ -1,0 +1,98 @@
+$ cargo test --profile pruebas -p oraculo --test t9_partida --no-fail-fast -- --nocapture
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutB\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutB\crates\game)
+   Compiling render v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutB\crates\render)
+   Compiling net v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutB\crates\net)
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutB\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutB\crates\app)
+    Finished `pruebas` profile [optimized] target(s) in 6.02s
+     Running tests\t9_partida.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t9f_mutB\pruebas\build\oraculo/4c027f9b2052a4a7\out\t9_partida-4c027f9b2052a4a7.exe)
+
+running 26 tests
+compartment_load_now: 56 llamadas
+test compartment_load_now ... ok
+decals_reset: 14 llamadas
+inl_setup_player: 28 llamadas
+test decals_reset ... ok
+inl_reset_player: 38 llamadas, 1 con cabeceo
+inl_reset_player: 38 llamadas
+obj_def_init_from_tsp: 144 llamadas
+test inl_setup_player ... ok
+test inl_reset_player ... ok
+test obj_def_init_from_tsp ... ok
+match_show_results: 9 voces
+match_show_results: 27 llamadas
+test match_show_results ... ok
+load_extra_obj_defs: 108 llamadas
+test load_extra_obj_defs ... ok
+player_drop_powerup: 40 potenciadores, 34 con el PickupCtl a la vista, 15 palabras de la munición del DropCtl
+player_drop_powerup: 49 llamadas
+test player_drop_powerup ... ok
+player_add_kills: 0 llegan al límite
+player_add_kills: 188 llamadas
+test player_add_kills ... ok
+
+thread 'player_start_death' (7248) panicked at tools\oraculo\tests\t9_partida.rs:1290:25:
+assertion `left == right` failed: azar_12_1 llamada 1 paso 2507: con el golpe a 1 del pecho, la animación 0x25
+  left: false
+ right: true
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test player_start_death ... FAILED
+player_aim_camera: 22 cabeceos distintos
+player_aim_camera: 4322 llamadas
+player_pick_spawn_point: 44 llamadas
+test player_pick_spawn_point ... ok
+player_respawn: 39 llamadas
+player_reset: 235 llamadas, 233 con la vuelta de los potenciadores del rival a la vista, 9 en que vuelve a contar alguno suyo
+player_reset: 235 llamadas
+player_new_life: 44 con respawn
+player_new_life: 138 llamadas
+test player_respawn ... ok
+powerups_pause: 49 llamadas, 1 potenciadores pausados
+powerups_pause: 49 llamadas
+test powerups_pause ... ok
+reset_level_stats: 14 llamadas
+test reset_level_stats ... ok
+test player_reset ... ok
+test player_new_life ... ok
+sound_queue_update: 14 en el paso 0, 200 pasos seguidos, 3 voces tocadas
+sound_queue_update: 214 llamadas
+test sound_queue_update ... ok
+player_on_damage_explosion: 66 llamadas, 66 iguales, 0 distintas
+test player_on_damage_explosion ... ok
+obj_hurt: 50 muertes, 0 invulnerables, 0 con el daño cambiado por un potenciador
+obj_hurt: 260 llamadas
+test obj_hurt ... ok
+player_update_dead: 1192 llamadas, 17 vueltas, 0 distintas, 2 que vuelven después de la ventana de los vectores
+test player_update_dead ... ok
+test player_aim_camera ... ok
+player_on_damage: 106 con daño, 1809 de su propio proyectil, 106 empujones (58 de un proyectil con la dirección a unas unidades de 4096 de la del nativo)
+player_on_damage: p. ej. azar_12_5 llamada 53 paso 1329 (tipo 0x13F7): port [-4224, -66336, 387648], nativo [-4224, -66048, 387648]
+player_on_damage: 2258 llamadas
+projectile_create: armas {2, 3, 6, 8}
+projectile_create: 2520 llamadas
+test player_on_damage ... ok
+inl_ladder_check: 264 al alcance
+inl_ladder_check: 2400 llamadas
+test projectile_create ... ok
+test inl_ladder_check ... ok
+player_on_damage_herida: 172 golpes con daño (92 fuertes), 152 veces lo acumulado a medias entre dos golpes, 0 distintas
+player_on_damage_herida: golpes por tipo del causante {1: 48, 49: 66, 5110: 54, 5111: 4}; hitFrom por el camino del juego {1: 48, 49: 66, 5110: 54, 5111: 4} (0 en que el jugador del port no pierde salud), con prevPos distinto de pos {1: 42, 5110: 54, 5111: 4}
+player_on_damage_herida: 2324 llamadas
+test player_on_damage_herida ... ok
+test player_fire has been running for over 60 seconds
+player_fire: 81 disparos, de las ranuras {0, 2}
+player_fire: 4290 llamadas
+test player_fire ... ok
+
+failures:
+
+failures:
+    player_start_death
+
+test result: FAILED. 25 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 83.84s
+
+error: test failed, to rerun pass `-p oraculo --test t9_partida`
+error: 1 target failed:
+    `-p oraculo --test t9_partida`
+

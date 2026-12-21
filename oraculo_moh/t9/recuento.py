@@ -1,6 +1,6 @@
 # Llamadas de cada función de T9 en las corridas del nativo de LEVEL2P (y de LEVEL, por si acaso).
 import csv, glob, os, json, sys
-R = r'C:\Users\Pablo\Documents\Proyectos\auditoria_openpatterson\revision\funciones.csv'
+R = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\auditoria_openpatterson\revision\funciones.csv'
 fs = list(dict.fromkeys(x['funcion'] for x in csv.DictReader(open(R, encoding='utf-8')) if x['tanda'] == 'T9'))
 dirs = sys.argv[1:]
 res = {f: {} for f in fs}

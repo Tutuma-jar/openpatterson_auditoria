@@ -2,7 +2,7 @@
 # Uso: python csv_t5e.py HASH_DE_LAS_TRAZAS
 import csv, io, sys
 TRAZA = sys.argv[1]
-P = 'C:/Users/Pablo/Documents/Proyectos/auditoria_openpatterson/revision/funciones.csv'
+P = 'C:/Proyectos/OpenPatterson/openpatterson_auditoria/auditoria_openpatterson/revision/funciones.csv'
 raw = open(P, 'rb').read()
 crlf = b'\r\n' in raw
 txt = raw.decode('utf-8')

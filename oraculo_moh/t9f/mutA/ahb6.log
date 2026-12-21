@@ -1,0 +1,121 @@
+$ cargo test --profile pruebas -p oraculo --test t9_partida --no-fail-fast -- --nocapture
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutA\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutA\crates\game)
+   Compiling net v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutA\crates\net)
+   Compiling render v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutA\crates\render)
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutA\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutA\crates\app)
+    Finished `pruebas` profile [optimized] target(s) in 6.27s
+     Running tests\t9_partida.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t9f_mutA\pruebas\build\oraculo/4c027f9b2052a4a7\out\t9_partida-4c027f9b2052a4a7.exe)
+
+running 26 tests
+compartment_load_now: 56 llamadas
+test compartment_load_now ... ok
+decals_reset: 14 llamadas
+inl_setup_player: 28 llamadas
+test decals_reset ... ok
+inl_reset_player: 38 llamadas, 1 con cabeceo
+inl_reset_player: 38 llamadas
+obj_def_init_from_tsp: 144 llamadas
+test inl_setup_player ... ok
+test obj_def_init_from_tsp ... ok
+test inl_reset_player ... ok
+load_extra_obj_defs: 108 llamadas
+test load_extra_obj_defs ... ok
+match_show_results: 9 voces
+match_show_results: 27 llamadas
+test match_show_results ... ok
+player_drop_powerup: 40 potenciadores, 34 con el PickupCtl a la vista, 15 palabras de la munición del DropCtl
+player_drop_powerup: 49 llamadas
+test player_drop_powerup ... ok
+player_add_kills: 0 llegan al límite
+player_add_kills: 188 llamadas
+test player_add_kills ... ok
+player_start_death: 49 muertes, 12 de pie (una de tres al azar), 49 con el rand() del tono del grito
+player_start_death: altura del golpe fuerte (out[1]) [-390, -390, -390, -389, -389, -381, -370, -368, -350, -338, -338, -338, -338, -337, -336, -330, -307, -307, -304, -304, -300, -300, -300, -299, -299, -292, -145, -145, -145, -130, -128, -106, -83, -76, -59, -59, 218]
+player_start_death: 49 con la pausa del rival a la vista, 1 en que se pausa alguno suyo
+player_start_death: 49 llamadas
+test player_start_death ... ok
+player_aim_camera: 22 cabeceos distintos
+player_aim_camera: 4322 llamadas
+player_pick_spawn_point: 44 llamadas
+test player_pick_spawn_point ... ok
+player_respawn: 39 llamadas
+test player_respawn ... ok
+player_new_life: 44 con respawn
+player_new_life: 138 llamadas
+player_reset: 235 llamadas, 233 con la vuelta de los potenciadores del rival a la vista, 9 en que vuelve a contar alguno suyo
+player_reset: 235 llamadas
+test player_reset ... ok
+powerups_pause: 49 llamadas, 1 potenciadores pausados
+powerups_pause: 49 llamadas
+test player_new_life ... ok
+reset_level_stats: 14 llamadas
+test reset_level_stats ... ok
+sound_queue_update: 14 en el paso 0, 200 pasos seguidos, 3 voces tocadas
+sound_queue_update: 214 llamadas
+test sound_queue_update ... ok
+test powerups_pause ... ok
+player_on_damage_explosion: 66 llamadas, 66 iguales, 0 distintas
+test player_on_damage_explosion ... ok
+test player_aim_camera ... ok
+obj_hurt: 50 muertes, 0 invulnerables, 0 con el daño cambiado por un potenciador
+obj_hurt: 260 llamadas
+test obj_hurt ... ok
+player_update_dead: 1192 llamadas, 17 vueltas, 19 distintas, 0 que vuelven después de la ventana de los vectores
+  cambio_12_2 jugador 0, muerto en el paso 1608: el nativo pide la vida nueva en el paso Some(1661), el port vuelve en el Some(1661) (paso 1621: el cuerpo en [Some(178706808), Some(48693248), Some(-776692320)] en el nativo, [178773368, 48693248, -776692320] en el port)
+  lento_12_2 jugador 0, muerto en el paso 1673: el nativo pide la vida nueva en el paso None, el port vuelve en el None (paso 1676: el cuerpo en [Some(198855465), Some(46333952), Some(-745598297)] en el nativo, [198941481, 46333952, -745598297] en el port)
+  mata2_12_2 jugador 0, muerto en el paso 1660: el nativo pide la vida nueva en el paso Some(1713), el port vuelve en el Some(1713) (paso 1673: el cuerpo en [Some(199889439), Some(47579136), Some(-735546878)] en el nativo, [199955999, 47579136, -735546878] en el port)
+  mata2_12_2 jugador 1, muerto en el paso 4658: el nativo pide la vida nueva en el paso Some(4713), el port vuelve en el Some(4713) (paso 4671: el cuerpo en [Some(-102247656), Some(47448064), Some(-738111256)] en el nativo, [-102181096, 47448064, -738111256] en el port)
+  mata2_12_5 jugador 0, muerto en el paso 1546: el nativo pide la vida nueva en el paso Some(1618), el port vuelve en el Some(1618) (paso 1549: el cuerpo en [Some(85186496), Some(6356992), Some(-146767020)] en el nativo, [85272512, 6356992, -146767020] en el port)
+  muere1_12_2 jugador 0, muerto en el paso 1597: el nativo pide la vida nueva en el paso Some(1682), el port vuelve en el Some(1682) (paso 1600: el cuerpo en [Some(192674512), Some(46268416), Some(-752110234)] en el nativo, [192745168, 46268416, -752110234] en el port)
+  parado_12_2 jugador 0, muerto en el paso 1659: el nativo pide la vida nueva en el paso None, el port vuelve en el None (paso 1662: el cuerpo en [Some(199401694), Some(46333952), Some(-745846506)] en el nativo, [199487710, 46333952, -745846506] en el port)
+  pausa_12_5_2075 jugador 0, muerto en el paso 2075: el nativo pide la vida nueva en el paso None, el port vuelve en el Some(2129) (paso 2089: el cuerpo en [Some(131599991), Some(-5967872), Some(-140192222)] en el nativo, [131665527, -5967872, -140192222] en el port)
+  rebote_12_2 jugador 0, muerto en el paso 1661: el nativo pide la vida nueva en el paso None, el port vuelve en el None (paso 1674: el cuerpo en [Some(213371987), Some(46268416), Some(-747811490)] en el nativo, [213438547, 46268416, -747811490] en el port)
+  recoger_12_3 jugador 0, muerto en el paso 4937: el nativo pide la vida nueva en el paso Some(4963), el port vuelve en el Some(4963) (paso 4951: el cuerpo en [Some(-282902705), Some(44228608), Some(82328057)] en el nativo, [-282837169, 44228608, 82328057] en el port)
+  suelta_12_2 jugador 0, muerto en el paso 1660: el nativo pide la vida nueva en el paso Some(1713), el port vuelve en el Some(1713) (paso 1673: el cuerpo en [Some(199889439), Some(46333952), Some(-744066558)] en el nativo, [199955999, 46333952, -744066558] en el port)
+  tipo_12_1_301 jugador 1, muerto en el paso 905: el nativo pide la vida nueva en el paso Some(963), el port vuelve en el Some(963) (paso 919: el cuerpo en [Some(-217823833), Some(-5099520), Some(-57411527)] en el nativo, [-217758297, -5099520, -57411527] en el port)
+  tipo_12_1_301 jugador 1, muerto en el paso 3437: el nativo pide la vida nueva en el paso Some(3469), el port vuelve en el Some(3469) (paso 3459: el cuerpo en [Some(-100350789), Some(10747904), Some(72549858)] en el nativo, [-100283205, 10747904, 72549858] en el port)
+  tipo_12_5_305 jugador 1, muerto en el paso 1442: el nativo pide la vida nueva en el paso Some(1492), el port vuelve en el Some(1492) (paso 1463: el cuerpo en [Some(73155247), Some(6356992), Some(-6936101)] en el nativo, [73222759, 6356992, -6937571] en el port)
+  tipo_12_5_305 jugador 0, muerto en el paso 5006: el nativo pide la vida nueva en el paso Some(5050), el port vuelve en el Some(5050) (paso 5020: el cuerpo en [Some(-89299867), Some(4042752), Some(-225168786)] en el nativo, [-89234331, 4042752, -225168786] en el port)
+  toma_12_2_633 jugador 0, muerto en el paso 633: el nativo pide la vida nueva en el paso None, el port vuelve en el Some(689) (paso 647: el cuerpo en [Some(-66511197), Some(36298752), Some(-725934172)] en el nativo, [-66445661, 36298752, -725934172] en el port)
+  vuelta_12_5a jugador 0, muerto en el paso 1546: el nativo pide la vida nueva en el paso Some(1620), el port vuelve en el Some(1620) (paso 1549: el cuerpo en [Some(85186496), Some(6356992), Some(-146767020)] en el nativo, [85272512, 6356992, -146767020] en el port)
+  vuelta_12_5b jugador 0, muerto en el paso 1546: el nativo pide la vida nueva en el paso Some(1620), el port vuelve en el Some(1620) (paso 1549: el cuerpo en [Some(85186496), Some(6356992), Some(-146767020)] en el nativo, [85272512, 6356992, -146767020] en el port)
+  vuelta_12_5c jugador 0, muerto en el paso 1546: el nativo pide la vida nueva en el paso Some(1846), el port vuelve en el Some(1846) (paso 1549: el cuerpo en [Some(85186496), Some(6356992), Some(-146767020)] en el nativo, [85272512, 6356992, -146767020] en el port)
+
+thread 'player_update_dead' (392) panicked at tools\oraculo\tests\t9_partida.rs:1723:5:
+cambio_12_2 jugador 0, muerto en el paso 1608: el nativo pide la vida nueva en el paso Some(1661), el port vuelve en el Some(1661) (paso 1621: el cuerpo en [Some(178706808), Some(48693248), Some(-776692320)] en el nativo, [178773368, 48693248, -776692320] en el port)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test player_update_dead ... FAILED
+player_on_damage: 106 con daño, 1809 de su propio proyectil, 106 empujones (58 de un proyectil con la dirección a unas unidades de 4096 de la del nativo)
+player_on_damage: p. ej. azar_12_5 llamada 53 paso 1329 (tipo 0x13F7): port [-4224, -66336, 387648], nativo [-4224, -66048, 387648]
+player_on_damage: 2258 llamadas
+test player_on_damage ... ok
+projectile_create: armas {2, 3, 6, 8}
+projectile_create: 2520 llamadas
+test inl_ladder_check has been running for over 60 seconds
+test player_fire has been running for over 60 seconds
+test player_on_damage_herida has been running for over 60 seconds
+test projectile_create ... ok
+inl_ladder_check: 264 al alcance
+inl_ladder_check: 2400 llamadas
+test inl_ladder_check ... ok
+player_on_damage_herida: 172 golpes con daño (92 fuertes), 152 veces lo acumulado a medias entre dos golpes, 0 distintas
+player_on_damage_herida: golpes por tipo del causante {1: 48, 49: 66, 5110: 54, 5111: 4}; hitFrom por el camino del juego {1: 48, 49: 66, 5110: 54, 5111: 4} (0 en que el jugador del port no pierde salud), con prevPos distinto de pos {1: 42, 5110: 54, 5111: 4}
+player_on_damage_herida: 2324 llamadas
+test player_on_damage_herida ... ok
+player_fire: 81 disparos, de las ranuras {0, 2}
+player_fire: 4290 llamadas
+test player_fire ... ok
+
+failures:
+
+failures:
+    player_update_dead
+
+test result: FAILED. 25 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 110.77s
+
+error: test failed, to rerun pass `-p oraculo --test t9_partida`
+error: 1 target failed:
+    `-p oraculo --test t9_partida`
+

@@ -1,6 +1,6 @@
 import sys,subprocess,struct
 a=int(sys.argv[1],16); b=int(sys.argv[2],16)
-d=open('C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t1r/asm/slus.text','rb').read()[a-0x80010000:b-0x80010000]
+d=open('C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t1r/asm/slus.text','rb').read()[a-0x80010000:b-0x80010000]
 ws=[struct.unpack('<I',d[i:i+4])[0] for i in range(0,len(d),4)]
 inp='\n'.join(' '.join('0x%02x'%x for x in d[i:i+4]) for i in range(0,len(d),4))
 GTE={0x01:'rtps',0x06:'nclip',0x0c:'op',0x10:'dpcs',0x11:'intpl',0x12:'mvmva',0x13:'ncds',0x14:'cdp',0x16:'ncdt',0x1b:'nccs',0x1c:'cc',0x1e:'ncs',0x20:'nct',0x28:'sqr',0x29:'dcpl',0x2a:'dpct',0x2d:'avsz3',0x2e:'avsz4',0x30:'rtpt',0x3d:'gpf',0x3e:'gpl',0x3f:'ncct'}

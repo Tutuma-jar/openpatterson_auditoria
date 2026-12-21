@@ -1,7 +1,7 @@
 # T5R2: rellena revisada_por y revision_excepcion de filas T5 en funciones.csv (solo esas dos columnas).
 import csv, io, sys
 
-P = r'C:\Users\Pablo\Documents\Proyectos\auditoria_openpatterson\revision\funciones.csv'
+P = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\auditoria_openpatterson\revision\funciones.csv'
 raw = open(P, encoding='utf-8', newline='').read()
 nl = '\r\n' if '\r\n' in raw else '\n'
 rows = list(csv.DictReader(io.StringIO(raw, newline='')))

@@ -1,0 +1,51 @@
+$ cargo test --release -p oraculo --test t9_level2p --no-fail-fast
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9C_mut\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9C_mut\crates\game)
+   Compiling net v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9C_mut\crates\net)
+   Compiling render v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9C_mut\crates\render)
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9C_mut\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9C_mut\crates\app)
+    Finished `release` profile [optimized] target(s) in 24.06s
+     Running tests\t9_level2p.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9c\target_mut\release\build\oraculo/50db2d57bd8fabf4\out\t9_level2p-50db2d57bd8fabf4.exe)
+
+running 18 tests
+test player_pitch_center ... ok
+test match_read_limits ... ok
+test pickup_find_kind ... ok
+test player_next_slot ... ok
+test player_init ... ok
+test powerup_init_health ... ok
+test powerup_init_potenciadores ... ok
+test player_restart ... ok
+test partida_dos_jugadores ... ok
+test recogibles_de_la_escena ... ok
+test player_set_crouching ... ok
+test player_select_weapon ... ok
+test player_set_standing ... ok
+test spin_y_por_modo ... FAILED
+test player_get_ctl_mode ... ok
+test radar_draw ... ok
+test inl_rival ... ok
+test obj_approx_dist_xz ... ok
+
+failures:
+
+---- spin_y_por_modo stdout ----
+spin_y_por_modo: pasos con spin.y distinto de 0 por modo [2357, 1741, 0, 0, 0, 0, 0, 83754, 36445, 0, 0, 0, 0, 0, 0, 0], de [3982, 3145, 0, 0, 0, 2488, 198, 115063, 43927, 35690, 0, 0, 0, 0, 0, 0]
+
+thread 'spin_y_por_modo' (18520) panicked at tools\oraculo\tests\t9_level2p.rs:1037:13:
+assertion `left == right` failed: modo 1: el nativo gira con la mira en 1741 de 3145 pasos
+  left: 1741
+ right: 0
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    spin_y_por_modo
+
+test result: FAILED. 17 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 35.84s
+
+error: test failed, to rerun pass `-p oraculo --test t9_level2p`
+error: 1 target failed:
+    `-p oraculo --test t9_level2p`
+

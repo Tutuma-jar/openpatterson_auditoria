@@ -1,0 +1,235 @@
+$ cargo test --profile pruebas -p oraculo --test t9_recogibles --no-fail-fast -- --nocapture
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutA\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutA\crates\game)
+   Compiling render v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutA\crates\render)
+   Compiling net v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutA\crates\net)
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutA\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutA\crates\app)
+    Finished `pruebas` profile [optimized] target(s) in 7.21s
+     Running tests\t9_recogibles.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t9f_mutA\pruebas\build\oraculo/c347a731bd93268f\out\t9_recogibles-c347a731bd93268f.exe)
+
+running 37 tests
+ctl_digital_set_buttons: 20 llamadas
+ctl_axis_set_stick: 20 llamadas
+ctl_load_scheme_altered: 5 llamadas (2 al azar, 1 al revés)
+test ctl_axis_set_stick ... ok
+test ctl_digital_set_buttons ... ok
+test ctl_load_scheme_altered ... ok
+Powerup_OnTouchAchilles: 2 llamadas (1 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro)
+test powerup_on_touch_achilles ... ok
+Powerup_OnTouchBlink: 2 llamadas (1 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro)
+test powerup_on_touch_blink ... ok
+Powerup_OnTouchDamageDown: 2 llamadas (1 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 1 anunciados al otro)
+test powerup_on_touch_damage_down ... ok
+Powerup_OnTouchAir: 2 llamadas (1 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro)
+test powerup_on_touch_air ... ok
+pickup_create_for_entity: 1567 llamadas (277 se crean)
+test pickup_create_for_entity ... ok
+powerup_init_weapon_ammo: 460 llamadas (183 municiones)
+test powerup_init_weapon_ammo ... ok
+powerup_init_ammo: 410 llamadas (0 sin el arma en la partida)
+test powerup_init_ammo ... ok
+Powerup_OnTouchForce: 33 llamadas (32 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 1 anunciados al otro)
+test powerup_on_touch_force ... ok
+Powerup_OnTouchFireRate: 111 llamadas (110 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro)
+test powerup_on_touch_fire_rate ... ok
+Powerup_OnTouchDamageUp: 69 llamadas (67 con el que lo toca muerto, 2 lo cogen, 2 con su anuncio, 1 anunciados al otro)
+test powerup_on_touch_damage_up ... ok
+pickup_create: 1152 llamadas (682 se crean, 633 en el paso 0, 633 cayendo)
+test pickup_create ... ok
+Powerup_OnTouchFreeze: 113 llamadas (112 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 1 anunciados al otro)
+test powerup_on_touch_freeze ... ok
+Powerup_OnTouchRicochet: 15 llamadas (14 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro)
+test powerup_on_touch_ricochet ... ok
+powerup_announce: 181 llamadas (161 con el texto, 1 bajado por la lista, 85 con el tono)
+test powerup_announce ... ok
+Powerup_OnTouchDrop: 178 llamadas (176 con el que lo toca muerto, 2 lo cogen, 2 con su anuncio, 0 anunciados al otro)
+test powerup_on_touch_drop ... ok
+Powerup_OnTouchRandom: 65 llamadas (63 con el que lo toca muerto, 2 lo cogen, 2 con su anuncio, 1 anunciados al otro)
+test powerup_on_touch_random ... ok
+Powerup_OnTouchSlow: 11 llamadas (10 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 1 anunciados al otro)
+test powerup_on_touch_slow ... ok
+Powerup_OnTouchReverse: 44 llamadas (43 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro)
+test powerup_on_touch_reverse ... ok
+powerup_expire: 10 llamadas
+test powerup_expire ... ok
+Powerup_OnTouchSwapAmmo: 45 llamadas (44 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro)
+test powerup_on_touch_swap_ammo ... ok
+powerup_on_touch_ammo: 151 llamadas (151 lo cogen; 0 sin clase)
+test powerup_on_touch_ammo ... ok
+sound_queue_push: 147 llamadas
+test sound_queue_push ... ok
+powerup_taken: 211 llamadas (50 se borran)
+test powerup_taken ... ok
+powerup_grant: 17 llamadas (1 con los mandos al revés y 2 al azar comparados)
+test powerup_grant ... ok
+powerups_resume: 419 llamadas (12 potenciadores en pausa)
+test powerups_resume ... ok
+spawn_entity_pickup: 2795 llamadas (495 se crean, 495 cayendo)
+test spawn_entity_pickup ... ok
+powerups_show_list: 39 llamadas, 33 textos (16 grises, 6 apagándose); nombres {3: "FIR", 4: "ACH", 5: "RFL", 6: "DMX", 7: "DMD", 10: "FRZ", 11: "SLW", 12: "REV", 13: "RND", 14: "FRC", 15: "BLK"}; src − ctl Some(738)
+test powerups_show_list ... ok
+powerup_update_hidden: 4002 llamadas (4 vuelven a verse)
+powerup_update_falling_partida: 5146 llamadas (13 se posan)
+test powerup_update_hidden ... ok
+powerup_update_falling: 5146 llamadas (15 buscan suelo, 13 se posan)
+test powerup_update_falling_partida ... ok
+powerup_update: 7391 llamadas (11 con vida que cuenta, 1 llegan a 0)
+test powerup_update_falling ... ok
+test powerup_update ... ok
+powerup_can_take: 3686 llamadas (620 no pueden)
+test powerup_can_take ... ok
+powerup_on_touch_health: 2953 llamadas (10 lo cogen, 8 llegan al tope, 2943 con la salud llena, 0 muertos; 0 sin clase)
+test powerup_on_touch_health ... ok
+powerups_update: 7948 llamadas (60 con potenciadores, 35 con alguno que corre, 3 en que uno llega a 0, 1 con flag que quitan uno que corre, 14 con dos o más, 2 en que vuelven los mandos)
+test powerups_update ... ok
+
+test result: ok. 37 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 35.90s
+
+
+$ cargo test --profile pruebas -p sim --lib --no-fail-fast
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutA\crates\sim)
+    Finished `pruebas` profile [optimized] target(s) in 5.68s
+     Running unittests src\lib.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t9f_mutA\pruebas\build\sim/928472aa2fa0102d\out\sim-928472aa2fa0102d.exe)
+
+running 136 tests
+test acople::tests::la_matriz_identidad_da_angulos_nulos ... ok
+test arma_fija::pruebas::la_diferencia_da_la_vuelta_en_16_bits ... ok
+test anim::pruebas::xor_or_y_and_escriben_tambien_las_de_sistema ... ok
+test acople::tests::reposa_poco_a_poco ... ok
+test armas::pruebas::enfundar_cambia_a_la_siguiente_ranura ... ok
+test armas::pruebas::la_granada_sale_al_soltar_con_su_carga ... ok
+test alarma::tests::otra_alarma_de_guion_la_acaba ... ok
+test armas::pruebas::partida_nueva_con_el_garand_vacio ... ok
+test armas::pruebas::sin_balas_no_dispara ... ok
+test armas::pruebas::recarga_lo_que_falta_o_lo_que_queda ... ok
+test armas::pruebas::mantener_dispara_cada_espera ... ok
+test armas::pruebas::sin_ultimo_recurso_empieza_en_la_primera_con_municion ... ok
+test armas::pruebas::suma_municion_hasta_el_maximo ... ok
+test bot::tests::mantiene_y_cambia ... ok
+test alarma::tests::la_sirena_se_repite_y_calla_a_los_0x708_pasos ... ok
+test cielo::tests::gasta_511_numeros ... ok
+test cielo::tests::sobre_la_esfera ... ok
+test colores::tests::cada_color_dura_sus_pasos ... ok
+test enemigo::pruebas::el_lado_de_la_caja_va_con_la_matriz ... ok
+test enemigo::pruebas::en_un_empate_gana_el_mas_nuevo ... ok
+test enemigo::pruebas::la_velocidad_contra_una_caja_va_con_la_matriz ... ok
+test enemigo::pruebas::la_voz_de_uno_agachado_se_oye_a_su_altura ... ok
+test entidad::tests::animacion_en_bucle ... ok
+test entidad::tests::identificadores_con_generacion ... ok
+test fijo::tests::angulos_envueltos ... ok
+test fijo::tests::producto_hacia_menos_infinito ... ok
+test grabacion::tests::archivo_ida_y_vuelta ... ok
+test guion::tests::etiquetas_compartidas ... ok
+test guion::tests::el_mensaje_0_acaba_el_nivel ... ok
+test guion::tests::las_explosiones_de_guion_sacuden_la_camara ... ok
+test guion::tests::las_texturas_animadas_avanzan_segun_su_modo ... ok
+test guion::tests::registra_y_atiende_un_mensaje ... ok
+test guion::tests::volumenes ... ok
+test hash::tests::valores_de_referencia ... ok
+test jugador::tests::agacharse_tarda_8_pasos ... ok
+test jugador::tests::anda_a_32_y_luego_a_35 ... ok
+test jugador::tests::baja_por_la_escalera_hasta_el_suelo ... ok
+test jugador::tests::apuntando_solo_se_asoma_de_lado ... ok
+test jugador::tests::cae_desde_un_borde_y_no_sale_del_mapa ... ok
+test jugador::tests::el_giro_acelera_en_8_pasos ... ok
+test jugador::tests::el_salto_sube_156_en_12_pasos ... ok
+test jugador::tests::con_varios_reaparece_antes_con_un_boton ... ok
+test jugador::tests::apuntando_la_mira_se_mueve_y_la_vista_gira_en_el_borde ... ok
+test jugador::tests::la_pared_lo_para ... ok
+test jugador::tests::el_truco_del_salto_sube_y_cae_despacio ... ok
+test jugador::tests::sube_por_la_escalera ... ok
+test jugador::tests::un_enemigo_bajo_la_mira_frena_el_giro ... ok
+test mando::tests::botones_del_esquema_1 ... ok
+test jugador::tests::muere_al_caer_del_mundo_y_reaparece ... ok
+test mando::tests::lo_que_no_cabe ... ok
+test mundo::tests::en_la_partida_no_hay_trucos ... ok
+test mundo::tests::entra_un_jugador_con_su_comando ... ok
+test mundo::tests::siguiente_animacion_al_pulsar ... ok
+test grabacion::tests::la_misma_traza_cada_vez ... ok
+test mundo::tests::vuelo_como_la_camara_libre ... ok
+test objetos::tests::cae_encima_y_se_queda ... ok
+test objetos::tests::contra_un_jugador_quieto_se_queda_a_unos_285 ... ok
+test objetos::tests::dos_jugadores_de_frente_no_se_atraviesan ... ok
+test objetos::tests::la_caja_de_un_objeto_que_se_mueve_le_sigue ... ok
+test objetos::tests::la_caja_girada_para_en_su_lado ... ok
+test objetos::tests::la_separacion_entre_jugadores ... ok
+test objetos::tests::la_caja_lo_para ... ok
+test objetos::tests::sube_a_una_caja_baja_y_la_cruza ... ok
+test objetos::tests::un_soldado_no_atraviesa_la_caja ... ok
+test objetos::tests::un_jugador_muerto_no_aparta ... ok
+test paredes::pruebas::esquina ... ok
+test paredes::pruebas::la_sonda_ve_la_pared_de_delante ... ok
+test paredes::pruebas::por_encima_de_la_pared_no_choca ... ok
+test paredes::pruebas::quieto_o_alejandose_no_choca ... ok
+test paredes::pruebas::se_desliza_en_diagonal ... ok
+test paredes::pruebas::se_para_a_104_de_la_pared ... ok
+test partida::tests::al_acabarse_uno_el_ultimo_ocupa_su_hueco ... ok
+test mando::tests::todos_los_ejes_vuelven ... ok
+test partida::tests::al_volver_sale_lejos_de_los_demas ... ok
+test partida::tests::con_el_rival_muerto_se_pausan ... ok
+test partida::tests::el_recogible_se_esconde_y_reaparece ... ok
+test partida::tests::los_mandos_al_azar_del_nativo ... ok
+test partida::tests::las_bajas_y_el_limite ... ok
+test mundo::tests::huella_dorada ... ok
+test mundo::tests::guardar_y_seguir ... ok
+test partida::tests::los_mandos_al_reves ... ok
+test partida::tests::los_potenciadores_van_al_dueno_o_al_rival_y_caben_cuatro ... ok
+test proyectil::tests::direccion_de_los_angulos ... ok
+test proyectil::tests::el_humo_del_cohete_se_acaba ... ok
+test proyectil::tests::el_rebote_refleja_en_planta_con_la_misma_rapidez ... ok
+test proyectil::tests::disparar_y_recibir_vibran ... ok
+test proyectil::tests::escala_por_pieza ... ok
+test proyectil::tests::el_jugador_invulnerable_no_pierde_salud ... ok
+test proyectil::tests::el_truco_del_dano_cuadruplica_las_balas ... ok
+test proyectil::tests::la_bala_retrasada_nace_con_el_previo_en_su_sitio ... ok
+test proyectil::tests::la_bala_atraviesa_la_caja_invisible ... ok
+test proyectil::tests::la_bala_deja_marca_en_el_suelo ... ok
+test proyectil::tests::la_bala_se_para_en_un_objeto_con_chispas ... ok
+test proyectil::tests::la_granada_cae_con_la_gravedad_del_original ... ok
+test proyectil::tests::la_granada_cae_rueda_y_estalla ... ok
+test proyectil::tests::la_marca_queda_en_el_plano_y_dentro_del_triangulo ... ok
+test proyectil::tests::la_explosion_cercana_mata ... ok
+test proyectil::tests::la_granada_estalla_contra_un_objeto ... ok
+test proyectil::tests::la_granada_gira_en_el_aire_y_se_tumba_al_rodar ... ok
+test proyectil::tests::la_mira_no_ve_el_v2 ... ok
+test proyectil::tests::la_mira_se_acerca_al_objeto_que_tapa_el_blanco ... ok
+test proyectil::tests::la_mira_ve_al_otro_jugador ... ok
+test proyectil::tests::la_mira_usa_el_radio_del_otro_jugador ... ok
+test proyectil::tests::la_mira_ve_la_caja2 ... ok
+test proyectil::tests::marcas_en_anillo ... ok
+test proyectil::tests::un_jugador_golpea_a_otro_cuerpo_a_cuerpo ... ok
+test proyectil::tests::matar_a_otro_jugador_suma_una_baja ... ok
+test proyectil::tests::los_potenciadores_de_dano_y_aquiles ... ok
+test proyectil::tests::una_explosion_hace_estallar_las_granadas_del_jugador ... ok
+test proyectil::tests::un_jugador_hiere_a_otro ... ok
+test rand::tests::como_la_ps1 ... ok
+test proyectil::tests::un_tiro_en_la_cabeza_mata ... ok
+test rand::tests::con_signo_sin_alcance_no_gasta ... ok
+test rand::tests::el_producto_se_desborda_en_32_bits ... ok
+test rand::tests::rangos ... ok
+test rayo::tests::caja_por_arriba_y_por_un_lado ... ok
+test rayo::tests::el_mas_cercano_de_varias_zonas ... ok
+test rayo::tests::el_suelo_corta_por_delante ... ok
+test rayo::tests::esfera_delante_y_detras ... ok
+test rayo::tests::la_pared_de_la_sala ... ok
+test rayo::tests::la_rejilla_parte_el_segmento ... ok
+test rayo::tests::piezas_en_orden_de_pieza ... ok
+test recogible::tests::el_de_mensaje_desaparece ... ok
+test recogible::tests::la_municion_se_suma_hasta_el_tope ... ok
+test recogible::tests::la_salud_no_se_coge_llena ... ok
+test suelo::pruebas::dos_pisos ... ok
+test suelo::pruebas::rampa ... ok
+test suelo::pruebas::rejilla_y_zonas ... ok
+test suelo::pruebas::suelo_de_colision ... ok
+test suelo::pruebas::suelo_empinado ... ok
+test suelo::pruebas::suelo_plano_y_fuera ... ok
+test v2::tests::el_estallido_acaba_y_sacude_la_camara ... ok
+test v2::tests::el_humo_del_encendido_sale_y_se_apaga ... ok
+test mundo::tests::mismas_entradas_mismo_resultado ... ok
+test partida::tests::los_mandos_cambiados_leen_el_mando_del_comando ... ok
+test mando::tests::todos_los_mandos_vuelven ... ok
+
+test result: ok. 136 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+

@@ -1,0 +1,49 @@
+    Finished `release` profile [optimized] target(s) in 0.27s
+     Running tests\t9_jugador.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9b\target_verif\release\build\oraculo/86b9f600b79d7e24\out\t9_jugador-86b9f600b79d7e24.exe)
+
+running 21 tests
+inl_min_of: 1424 llamadas
+test inl_min_of ... ok
+match_weapon_set: 23 llamadas
+test match_weapon_set ... ok
+inl_to_sv: 1534 llamadas
+test inl_to_sv ... ok
+player_center_crosshair: 30 llamadas
+test player_center_crosshair ... ok
+inl_approx_len2: 5924 llamadas
+test inl_approx_len2 ... ok
+inl_dist_v: 6121 llamadas
+test inl_dist_v ... ok
+player_apply_options: 16 llamadas
+test player_apply_options ... ok
+match_character_name: 30 llamadas
+test match_character_name ... ok
+pose_blend: 5926 llamadas (29630 cuaterniones, 250 opuestos en el caso lineal negativo)
+test pose_blend ... ok
+pose_slerp_quarter: 5927 llamadas (29635 cuaterniones, 250 opuestos en el caso lineal negativo)
+test pose_slerp_quarter ... ok
+player_axis_with: 204 llamadas (1 con stick y 0 con el port fuera, sin comparar)
+test player_axis_with ... ok
+player_holster_weapon: 129 llamadas (129 guardando)
+test player_holster_weapon ... ok
+set_push_dir: 23 llamadas
+test set_push_dir ... ok
+player_axis: 640 llamadas (18 con stick y 46 con el port fuera, sin comparar)
+test player_axis ... ok
+player_scale_aim: 3542 llamadas
+test player_scale_aim ... ok
+player_pitch: 7297 llamadas (186 con el eje)
+test player_pitch ... ok
+player_scale: 7496 llamadas
+test player_scale ... ok
+player_throw_grenade: 2256 llamadas (15 al soltar, 15 granadas)
+test player_throw_grenade ... ok
+player_axis_with_flag: 7151 llamadas (26 con stick y 120 con el port fuera, sin comparar)
+test player_axis_with_flag ... ok
+player_on_touch: 1824 llamadas entre jugadores (514 separándolos), 1438 con otros objetos
+test player_on_touch ... ok
+player_use_weapon: 7327 llamadas (112 disparos), 0 con el jugador muerto
+test player_use_weapon ... ok
+
+test result: ok. 21 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 10.24s
+

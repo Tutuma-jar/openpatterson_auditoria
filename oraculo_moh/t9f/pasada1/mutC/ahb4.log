@@ -1,0 +1,110 @@
+$ cargo test --profile pruebas -p oraculo --test t9_partida --no-fail-fast -- --nocapture
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutC\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutC\crates\game)
+   Compiling net v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutC\crates\net)
+   Compiling render v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutC\crates\render)
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutC\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutC\crates\app)
+    Finished `pruebas` profile [optimized] target(s) in 10.34s
+     Running tests\t9_partida.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t9f_mutC\pruebas\build\oraculo/4c027f9b2052a4a7\out\t9_partida-4c027f9b2052a4a7.exe)
+
+running 26 tests
+compartment_load_now: 56 llamadas
+test compartment_load_now ... ok
+decals_reset: 14 llamadas
+test decals_reset ... ok
+inl_setup_player: 28 llamadas
+inl_reset_player: 38 llamadas
+obj_def_init_from_tsp: 144 llamadas
+test obj_def_init_from_tsp ... ok
+load_extra_obj_defs: 108 llamadas
+test load_extra_obj_defs ... ok
+test inl_setup_player ... ok
+match_show_results: 9 voces
+match_show_results: 27 llamadas
+test match_show_results ... ok
+test inl_reset_player ... ok
+player_drop_powerup: 40 potenciadores, 34 con el PickupCtl a la vista, 15 palabras de la munición del DropCtl
+player_drop_powerup: 49 llamadas
+test player_drop_powerup ... ok
+player_add_kills: 0 llegan al límite
+player_add_kills: 188 llamadas
+test player_add_kills ... ok
+player_reset: 235 llamadas, 233 con la vuelta de los potenciadores del rival a la vista, 9 en que vuelve a contar alguno suyo
+player_reset: 235 llamadas
+player_start_death: 49 muertes, 12 de pie (una de tres al azar), 49 con el rand() del tono del grito
+player_start_death: altura del golpe fuerte (out[1]) [-390, -390, -390, -389, -389, -381, -370, -368, -350, -338, -338, -338, -338, -337, -336, -330, -307, -307, -304, -304, -300, -300, -300, -299, -299, -292, -145, -145, -145, -130, -128, -106, -83, -76, -59, -59, 218]
+player_start_death: 49 con la pausa del rival a la vista, 1 en que se pausa alguno suyo
+player_start_death: 49 llamadas
+test player_start_death ... ok
+test player_reset ... ok
+powerups_pause: 49 llamadas, 1 potenciadores pausados
+powerups_pause: 49 llamadas
+test powerups_pause ... ok
+player_aim_camera: 22 cabeceos distintos
+player_aim_camera: 4322 llamadas
+player_pick_spawn_point: 44 llamadas
+player_respawn: 39 llamadas
+test player_pick_spawn_point ... ok
+reset_level_stats: 14 llamadas
+test reset_level_stats ... ok
+test player_aim_camera ... ok
+player_new_life: 44 con respawn
+player_new_life: 138 llamadas
+test player_respawn ... ok
+sound_queue_update: 14 llamadas
+
+thread 'sound_queue_update' (19656) panicked at tools\oraculo\tests\t9_partida.rs:81:9:
+sound_queue_update: 14 de 216
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test sound_queue_update ... FAILED
+test player_new_life ... ok
+player_on_damage_explosion: 66 llamadas, 66 iguales, 0 distintas
+test player_on_damage_explosion ... ok
+obj_hurt: 50 muertes, 0 invulnerables
+obj_hurt: 260 llamadas
+test obj_hurt ... ok
+player_update_dead: 1192 llamadas, 17 vueltas, 7 distintas, 1 que vuelven después de la ventana de los vectores
+  mata2_12_5 jugador 0, muerto en el paso 2905: el nativo pide la vida nueva en el paso Some(2916), el port vuelve en el Some(2960) (paso 2906: cuerpo nativo Some(39) (acabada Some(false)), port (37, false))
+  mata2_12_5 jugador 1, muerto en el paso 4594: el nativo pide la vida nueva en el paso Some(4616), el port vuelve en el Some(4650) (paso 4606: cuerpo nativo Some(39) (acabada Some(false)), port (37, false))
+  pausa_12_5_2075 jugador 0, muerto en el paso 2075: el nativo pide la vida nueva en el paso None, el port vuelve en el Some(2130) (paso 2097: cuerpo nativo Some(39) (acabada Some(false)), port (37, false))
+  recoger_12_2 jugador 0, muerto en el paso 1417: el nativo pide la vida nueva en el paso Some(1428), el port vuelve en el Some(1477) (paso 1418: cuerpo nativo Some(40) (acabada Some(false)), port (38, false))
+  recoger_12_3 jugador 0, muerto en el paso 4937: el nativo pide la vida nueva en el paso Some(4963), el port vuelve en el Some(4993) (paso 4953: cuerpo nativo Some(39) (acabada Some(false)), port (37, false))
+  tipo_12_5_305 jugador 1, muerto en el paso 1442: el nativo pide la vida nueva en el paso Some(1492), el port vuelve en el Some(1492) (paso 1457: cuerpo nativo Some(40) (acabada Some(false)), port (38, false))
+  tipo_12_5_305 jugador 0, muerto en el paso 5006: el nativo pide la vida nueva en el paso Some(5050), el port vuelve en el Some(5050) (paso 5021: cuerpo nativo Some(39) (acabada Some(false)), port (37, false))
+
+thread 'player_update_dead' (9204) panicked at tools\oraculo\tests\t9_partida.rs:1713:5:
+mata2_12_5 jugador 0, muerto en el paso 2905: el nativo pide la vida nueva en el paso Some(2916), el port vuelve en el Some(2960) (paso 2906: cuerpo nativo Some(39) (acabada Some(false)), port (37, false))
+test player_update_dead ... FAILED
+player_on_damage: 106 con daño, 1809 de su propio proyectil, 106 empujones (58 de un proyectil con la dirección a unas unidades de 4096 de la del nativo)
+player_on_damage: p. ej. azar_12_5 llamada 53 paso 1329 (tipo 0x13F7): port [-4224, -66336, 387648], nativo [-4224, -66048, 387648]
+player_on_damage: 2258 llamadas
+projectile_create: armas {2, 3, 6, 8}
+projectile_create: 2520 llamadas
+inl_ladder_check: 264 al alcance
+inl_ladder_check: 2400 llamadas
+test player_on_damage ... ok
+test projectile_create ... ok
+test inl_ladder_check ... ok
+player_on_damage_herida: 172 golpes con daño (92 fuertes), 152 veces lo acumulado a medias entre dos golpes, 0 distintas
+player_on_damage_herida: golpes por tipo del causante {1: 48, 49: 66, 5110: 54, 5111: 4}; hitFrom por el camino del juego {1: 48, 49: 66, 5110: 54, 5111: 4} (0 en que el jugador del port no pierde salud), con prevPos distinto de pos {1: 42, 5110: 54, 5111: 4}
+player_on_damage_herida: 2324 llamadas
+test player_fire has been running for over 60 seconds
+test player_on_damage_herida has been running for over 60 seconds
+test player_on_damage_herida ... ok
+player_fire: 81 disparos
+player_fire: 4290 llamadas
+test player_fire ... ok
+
+failures:
+
+failures:
+    player_update_dead
+    sound_queue_update
+
+test result: FAILED. 24 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 93.89s
+
+error: test failed, to rerun pass `-p oraculo --test t9_partida`
+error: 1 target failed:
+    `-p oraculo --test t9_partida`
+

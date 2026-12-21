@@ -10,3 +10,8 @@ s09 | A6 Player_UpdateAim: factor vertical 3/2 | t9_level2p: rc 101, fallan ['pa
 s10 | A7 Player_Update: el modo con el arma nueva (después del cambio) | t9_level2p: rc 101, fallan ['partida_dos_jugadores']
 s11 | A1 Player_Init: la salud empieza en la de LEVEL (vida_max sí 32) | t9_level2p: rc 101, fallan ['partida_dos_jugadores', 'player_init']
 s12 | Obj_ApproxDistXZ: resta min/4 | t9_level2p: rc 101, fallan ['obj_approx_dist_xz']
+s13 | NO APLICA crates/sim/src/armas.rs 2
+s14 | Player_GetCtlMode: BAR apuntando a tiro a tiro | t9_level2p: rc 0, fallan []
+s15 | Player_SetStanding: centro de pie −99 | t9_level2p: rc 101, fallan ['player_set_standing']
+s16 | A5 como el C: girando también en APUNTAR_TIRO/APUNTAR_AUTOMATICA (modos 0 y 1, Player_UpdateAim) | t9_level2p: rc 0, fallan []
+s13b | Player_NextSlot: munición > 0 (con contexto: la de siguiente()) | t9_level2p: rc 101, fallan ['player_next_slot', 'partida_dos_jugadores']

@@ -1,0 +1,13 @@
+ tools/nativo/src/shell_sdk.rs | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+diff --git a/tools/nativo/src/shell_sdk.rs b/tools/nativo/src/shell_sdk.rs
+index 0ad7d9b..83eb599 100644
+--- a/tools/nativo/src/shell_sdk.rs
++++ b/tools/nativo/src/shell_sdk.rs
+@@ -352,5 +352,5 @@ pub extern "C" fn SsVabClose(vab: u32) {
+ /// Dirección en la RAM de sonido del cuerpo de un VAB (`SsVabOpenHead`).
+ #[unsafe(no_mangle)]
+ pub extern "C" fn SsUtGetVBaddrInSB(vab: u32) -> u32 {
+-    CUERPOS.lock().unwrap()[(vab & 0xF) as usize].1
++    0x1010 + (vab & 0xF) * 0x8000
+ }

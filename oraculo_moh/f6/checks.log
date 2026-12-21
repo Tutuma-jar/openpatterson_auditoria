@@ -1,0 +1,38 @@
+Diff in \\?\C:\Proyectos\Open Patterson\openpatterson_rust\crates\app\src\shell.rs:446:
+         }
+         // El fondo (tres imágenes y las 26 letras) y las 28 teclas; las casillas, vacías.
+         assert_eq!(nombres.len(), 3 + 26 + 28, "{nombres:?}");
+[31m-        assert!(nombres.iter().all(|n| sh.texturas.contains_key(n)), "{nombres:?}");
+[0m[32m+        assert!(
+[0m[32m+            nombres.iter().all(|n| sh.texturas.contains_key(n)),
+[0m[32m+            "{nombres:?}"
+[0m[32m+        );
+[0m         for _ in 0..40 {
+             sh.shell.paso(botones(|_| false));
+         }
+Diff in \\?\C:\Proyectos\Open Patterson\openpatterson_rust\crates\app\src\shell.rs:466:
+         assert!(sh.texturas.contains_key(r"mpname\q.tim"));
+         assert!(sh.primitivas().len() > 3 + 28);
+     }
+[31m-
+[0m }
+ 
+error: field assignment outside of initializer for an instance created with Default::default()
+   --> crates\game\src\shell\progreso.rs:644:9
+    |
+644 |         q.medallas = 0x205;
+    |         ^^^^^^^^^^^^^^^^^^^
+    |
+note: consider initializing the variable with `shell::progreso::Progreso { medallas: 0x205, ..Default::default() }` and removing relevant reassignments
+   --> crates\game\src\shell\progreso.rs:643:9
+    |
+643 |         let mut q = Progreso::default();
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#field_reassign_with_default
+    = note: `-D clippy::field-reassign-with-default` implied by `-D warnings`
+    = help: to override `-D warnings` add `#[allow(clippy::field_reassign_with_default)]`
+
+error: could not compile `game` (lib test) due to 1 previous error
+WASM_OK
+TEST_OK
+REL_OK

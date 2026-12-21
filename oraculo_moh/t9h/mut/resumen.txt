@@ -1,0 +1,8 @@
+ajk4 FALLA (111 s): Player_OnTouch: los muertos siguen chocando (OBJ_DEAD) [sobrevive esperado en player_on_touch: la prueba hace la condición] [t9_jugador rc 101 player_on_touch]
+q1 FALLA (252 s): T9R7: la voz de enfundar con volumen 0x1_0001 [t9_recogibles rc 0 ; t9_partida rc 0 ; t9_level2p rc 0 ; t9_jugador rc 101 player_holster_weapon]
+q2 FALLA (212 s): T9R7: la voz de enfundar con otra variación de tono (0x3330) [t9_recogibles rc 0 ; t9_partida rc 0 ; t9_level2p rc 0 ; t9_jugador rc 101 player_holster_weapon]
+q15 PASA (305 s): T9R7: el que acaba de morir (muerte 1) ya no choca [t9_recogibles rc 0 ; t9_partida rc 0 ; t9_level2p rc 0 ; t9_jugador rc 0 ; sim rc 0 ]
+h1 FALLA (314 s): T9H: la voz de enfundar con alcance 1 [t9_recogibles rc 0 ; t9_partida rc 0 ; t9_level2p rc 0 ; t9_jugador rc 101 player_holster_weapon]
+h2 FALLA (261 s): T9H: la voz de enfundar sin emisor [t9_recogibles rc 0 ; t9_partida rc 0 ; t9_level2p rc 0 ; t9_jugador rc 101 player_holster_weapon]
+q3 PASA (229 s): T9R7: la voz de enfundar sin sus banderas [t9_recogibles rc 0 ; t9_partida rc 0 ; t9_level2p rc 0 ; t9_jugador rc 0 ; sim rc 0 ]
+fin

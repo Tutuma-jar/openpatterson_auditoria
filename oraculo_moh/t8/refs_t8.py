@@ -1,8 +1,8 @@
 # Comprueba que cada «ruta:línea (nombre)» de equivalente_port de las filas T8 apunta a la definición de `nombre` en
 # HEAD de openpatterson_rust; si no, dice dónde está.
 import csv, re, os, sys
-REPO = r'C:\Users\Pablo\Documents\Proyectos\openpatterson_rust'
-F = r'C:\Users\Pablo\Documents\Proyectos\auditoria_openpatterson\revision\funciones.csv'
+REPO = r'C:\Proyectos\OpenPatterson\openpatterson_rust'
+F = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\auditoria_openpatterson\revision\funciones.csv'
 mal = 0
 for x in csv.DictReader(open(F, encoding='utf-8')):
     if x['tanda'] != 'T8':

@@ -1,0 +1,42 @@
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9H_c\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9H_c\crates\app)
+    Finished `pruebas` profile [optimized] target(s) in 10.79s
+     Running unittests src\lib.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9h\target_c\pruebas\build\oraculo/a312970c997d8207\out\oraculo-a312970c997d8207.exe)
+
+running 19 tests
+test entrada::tests::ida_y_vuelta_del_texto ... ok
+test llamadas::tests::registro ... ok
+test comparar::tests::por_orden_y_por_posicion ... ok
+test llamadas::tests::coberturas ... ok
+test adaptador::tests::el_jugador_va_y_vuelve ... ok
+test shell::pruebas::botones_del_mando ... ok
+test comparar::tests::primera_diferencia ... ok
+test nivel::tests::escenarios_de_la_partida_a_dos ... ok
+test shell::pruebas::filtrar_cifra_los_nombres_y_se_vuelve_a_leer ... ok
+test presentacion::pruebas::lee_y_compara ... ok
+test nivel::tests::carpetas ... ok
+test shell::pruebas::el_port_que_lanza_antes_es_una_diferencia ... ok
+test shell::pruebas::lee_el_volcado_sin_la_linea_previa_ni_el_fin ... ok
+test traza::tests::deltas ... ok
+test traza::tests::escribir_y_leer ... ok
+test traza::tests::solo_numeros ... ok
+test vectores::tests::lee_el_gte_y_los_bytes_sin_tipo ... ok
+test vectores::tests::leer ... ok
+test vectores::tests::recorrer_da_lo_mismo_que_leer ... ok
+
+test result: ok. 19 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\main.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9h\target_c\pruebas\build\oraculo/b7154490368b88da\out\oraculo-b7154490368b88da.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\grabaciones.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9h\target_c\pruebas\build\oraculo/82a70d8442c52305\out\grabaciones-82a70d8442c52305.exe)
+
+running 2 tests
+test ida_y_vuelta_exacta ... ok
+test adaptadores_y_traza_del_port_en_una_partida ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.29s
+

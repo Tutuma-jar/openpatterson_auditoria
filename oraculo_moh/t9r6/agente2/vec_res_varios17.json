@@ -1,0 +1,5814 @@
+{
+"Powerup_OnTouchDrop": {
+"t9f/vectores_t9_sin_locutor/azar_12_4/vectores/Powerup_OnTouchDrop.txt": {
+"llamadas": [
+58,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_4@1651",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1652",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1653",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1654",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1655",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1656",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1657",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1658"
+]
+],
+"toca_muerto": [
+58,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_4@1651",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1652",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1653",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1654",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1655",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1656",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1657",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1658"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_3_303/vectores/Powerup_OnTouchDrop.txt": {
+"llamadas": [
+55,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1147",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1148",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1149",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1150",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1151",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1152",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1153",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1154"
+]
+],
+"toca_muerto": [
+55,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1147",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1148",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1149",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1150",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1151",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1152",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1153",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1154"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_1/vectores/Powerup_OnTouchDrop.txt": {
+"llamadas": [
+18,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_1@2507",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2508",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2509",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2510",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2511",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2512",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2513",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2514"
+]
+],
+"toca_muerto": [
+18,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_1@2507",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2508",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2509",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2510",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2511",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2512",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2513",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2514"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_5/vectores/Powerup_OnTouchDrop.txt": {
+"llamadas": [
+17,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_5@2579",
+"t9f/vectores_t9_sin_locutor/azar_12_5@2580",
+"t9f/vectores_t9_sin_locutor/azar_12_5@2581",
+"t9f/vectores_t9_sin_locutor/azar_12_5@2582",
+"t9f/vectores_t9_sin_locutor/azar_12_5@2583",
+"t9f/vectores_t9_sin_locutor/azar_12_5@2584",
+"t9f/vectores_t9_sin_locutor/azar_12_5@2585",
+"t9f/vectores_t9_sin_locutor/azar_12_5@2586"
+]
+],
+"toca_muerto": [
+17,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_5@2579",
+"t9f/vectores_t9_sin_locutor/azar_12_5@2580",
+"t9f/vectores_t9_sin_locutor/azar_12_5@2581",
+"t9f/vectores_t9_sin_locutor/azar_12_5@2582",
+"t9f/vectores_t9_sin_locutor/azar_12_5@2583",
+"t9f/vectores_t9_sin_locutor/azar_12_5@2584",
+"t9f/vectores_t9_sin_locutor/azar_12_5@2585",
+"t9f/vectores_t9_sin_locutor/azar_12_5@2586"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_2/vectores/Powerup_OnTouchDrop.txt": {
+"llamadas": [
+12,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_2@3292",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3293",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3294",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3295",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3296",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3297",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3298",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3299"
+]
+],
+"toca_muerto": [
+12,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_2@3292",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3293",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3294",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3295",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3296",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3297",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3298",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3299"
+]
+]
+},
+"t9b/potb/pot_12_5_305/vectores/Powerup_OnTouchDrop.txt": {
+"llamadas": [
+7,
+[
+"t9b/potb/pot_12_5_305@1442",
+"t9b/potb/pot_12_5_305@1443",
+"t9b/potb/pot_12_5_305@1444",
+"t9b/potb/pot_12_5_305@1445",
+"t9b/potb/pot_12_5_305@1446",
+"t9b/potb/pot_12_5_305@1447",
+"t9b/potb/pot_12_5_305@1448"
+]
+],
+"toca_muerto": [
+7,
+[
+"t9b/potb/pot_12_5_305@1442",
+"t9b/potb/pot_12_5_305@1443",
+"t9b/potb/pot_12_5_305@1444",
+"t9b/potb/pot_12_5_305@1445",
+"t9b/potb/pot_12_5_305@1446",
+"t9b/potb/pot_12_5_305@1447",
+"t9b/potb/pot_12_5_305@1448"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_5_305/vectores/Powerup_OnTouchDrop.txt": {
+"llamadas": [
+7,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@1442",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@1443",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@1444",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@1445",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@1446",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@1447",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@1448"
+]
+],
+"toca_muerto": [
+7,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@1442",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@1443",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@1444",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@1445",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@1446",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@1447",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@1448"
+]
+]
+},
+"t9c/e4/corr/suelta_12_2/vectores/Powerup_OnTouchDrop.txt": {
+"llamadas": [
+2,
+[
+"t9c/e4/corr/suelta_12_2@1660",
+"t9c/e4/corr/suelta_12_2@1660"
+]
+],
+"toca_vivo": [
+1,
+[
+"t9c/e4/corr/suelta_12_2@1660 ret=1 owner=327684 toca=327684"
+]
+],
+"toca_muerto": [
+1,
+[
+"t9c/e4/corr/suelta_12_2@1660"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/suelta_12_5_3528/vectores/Powerup_OnTouchDrop.txt": {
+"llamadas": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/suelta_12_5_3528@3528",
+"t9f/vectores_t9_sin_locutor/suelta_12_5_3528@3528"
+]
+],
+"toca_vivo": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/suelta_12_5_3528@3528 ret=1 owner=327684 toca=327684"
+]
+],
+"toca_muerto": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/suelta_12_5_3528@3528"
+]
+]
+}
+},
+"Powerup_OnTouchSwapAmmo": {
+"t9f/vectores_t9_sin_locutor/pot_12_5_205/vectores/Powerup_OnTouchSwapAmmo.txt": {
+"llamadas": [
+33,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@671",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@672",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@673",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@674",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@675",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@676",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@677",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@678"
+]
+],
+"toca_muerto": [
+33,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@671",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@672",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@673",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@674",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@675",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@676",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@677",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@678"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_4_204/vectores/Powerup_OnTouchSwapAmmo.txt": {
+"llamadas": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2174",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2175",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2176",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2177",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2178",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2179",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2180",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2181"
+]
+],
+"toca_muerto": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2174",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2175",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2176",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2177",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2178",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2179",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2180",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2181"
+]
+]
+},
+"t9c/e4/corr/cambio_12_2/vectores/Powerup_OnTouchSwapAmmo.txt": {
+"llamadas": [
+2,
+[
+"t9c/e4/corr/cambio_12_2@1608",
+"t9c/e4/corr/cambio_12_2@1608"
+]
+],
+"toca_vivo": [
+1,
+[
+"t9c/e4/corr/cambio_12_2@1608 ret=1 owner=327684 toca=327684"
+]
+],
+"toca_muerto": [
+1,
+[
+"t9c/e4/corr/cambio_12_2@1608"
+]
+]
+}
+},
+"Player_NextSlot": {
+"t9b/potb/pot_12_1_301/vectores/Player_NextSlot.txt": {
+"llamadas": [
+36,
+[
+"t9b/potb/pot_12_1_301@464",
+"t9b/potb/pot_12_1_301@474",
+"t9b/potb/pot_12_1_301@535",
+"t9b/potb/pot_12_1_301@549",
+"t9b/potb/pot_12_1_301@753",
+"t9b/potb/pot_12_1_301@770",
+"t9b/potb/pot_12_1_301@816",
+"t9b/potb/pot_12_1_301@857"
+]
+]
+},
+"t9b/potb/pot_12_5_305/vectores/Player_NextSlot.txt": {
+"llamadas": [
+34,
+[
+"t9b/potb/pot_12_5_305@1",
+"t9b/potb/pot_12_5_305@11",
+"t9b/potb/pot_12_5_305@87",
+"t9b/potb/pot_12_5_305@98",
+"t9b/potb/pot_12_5_305@101",
+"t9b/potb/pot_12_5_305@108",
+"t9b/potb/pot_12_5_305@1177",
+"t9b/potb/pot_12_5_305@1194"
+]
+]
+},
+"t9b/partb/partb_pot_12_1/vectores/Player_NextSlot.txt": {
+"llamadas": [
+34,
+[
+"t9b/partb/partb_pot_12_1@388",
+"t9b/partb/partb_pot_12_1@398",
+"t9b/partb/partb_pot_12_1@1888",
+"t9b/partb/partb_pot_12_1@1902",
+"t9b/partb/partb_pot_12_1@2032",
+"t9b/partb/partb_pot_12_1@2049",
+"t9b/partb/partb_pot_12_1@2161",
+"t9b/partb/partb_pot_12_1@2705"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_4/vectores/Player_NextSlot.txt": {
+"llamadas": [
+27,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_4@141",
+"t9f/vectores_t9_sin_locutor/azar_12_4@151",
+"t9f/vectores_t9_sin_locutor/azar_12_4@565",
+"t9f/vectores_t9_sin_locutor/azar_12_4@575",
+"t9f/vectores_t9_sin_locutor/azar_12_4@683",
+"t9f/vectores_t9_sin_locutor/azar_12_4@697",
+"t9f/vectores_t9_sin_locutor/azar_12_4@848",
+"t9f/vectores_t9_sin_locutor/azar_12_4@865"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_3/vectores/Player_NextSlot.txt": {
+"llamadas": [
+25,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_3@17",
+"t9f/vectores_t9_sin_locutor/azar_12_3@27",
+"t9f/vectores_t9_sin_locutor/azar_12_3@1179",
+"t9f/vectores_t9_sin_locutor/azar_12_3@1193",
+"t9f/vectores_t9_sin_locutor/azar_12_3@1449",
+"t9f/vectores_t9_sin_locutor/azar_12_3@1466",
+"t9f/vectores_t9_sin_locutor/azar_12_3@1474",
+"t9f/vectores_t9_sin_locutor/azar_12_3@1484"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_5/vectores/Player_NextSlot.txt": {
+"llamadas": [
+22,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_5@273",
+"t9f/vectores_t9_sin_locutor/azar_12_5@283",
+"t9f/vectores_t9_sin_locutor/azar_12_5@443",
+"t9f/vectores_t9_sin_locutor/azar_12_5@457",
+"t9f/vectores_t9_sin_locutor/azar_12_5@490",
+"t9f/vectores_t9_sin_locutor/azar_12_5@507",
+"t9f/vectores_t9_sin_locutor/azar_12_5@537",
+"t9f/vectores_t9_sin_locutor/azar_12_5@1136"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_7/vectores/Player_NextSlot.txt": {
+"llamadas": [
+18,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_7@20",
+"t9f/vectores_t9_sin_locutor/azar_12_7@30",
+"t9f/vectores_t9_sin_locutor/azar_12_7@708",
+"t9f/vectores_t9_sin_locutor/azar_12_7@722",
+"t9f/vectores_t9_sin_locutor/azar_12_7@1002",
+"t9f/vectores_t9_sin_locutor/azar_12_7@1019",
+"t9f/vectores_t9_sin_locutor/azar_12_7@1093",
+"t9f/vectores_t9_sin_locutor/azar_12_7@1103"
+]
+]
+},
+"t9b/modos/modos_12_3/vectores/Player_NextSlot.txt": {
+"llamadas": [
+16,
+[
+"t9b/modos/modos_12_3@41",
+"t9b/modos/modos_12_3@59",
+"t9b/modos/modos_12_3@105",
+"t9b/modos/modos_12_3@123",
+"t9b/modos/modos_12_3@169",
+"t9b/modos/modos_12_3@187",
+"t9b/modos/modos_12_3@233",
+"t9b/modos/modos_12_3@247"
+]
+]
+},
+"t9b/modos/modos_12_5/vectores/Player_NextSlot.txt": {
+"llamadas": [
+16,
+[
+"t9b/modos/modos_12_5@41",
+"t9b/modos/modos_12_5@59",
+"t9b/modos/modos_12_5@105",
+"t9b/modos/modos_12_5@119",
+"t9b/modos/modos_12_5@169",
+"t9b/modos/modos_12_5@188",
+"t9b/modos/modos_12_5@233",
+"t9b/modos/modos_12_5@242"
+]
+]
+},
+"t9b/modos/modos_12_2/vectores/Player_NextSlot.txt": {
+"llamadas": [
+16,
+[
+"t9b/modos/modos_12_2@41",
+"t9b/modos/modos_12_2@51",
+"t9b/modos/modos_12_2@105",
+"t9b/modos/modos_12_2@123",
+"t9b/modos/modos_12_2@169",
+"t9b/modos/modos_12_2@183",
+"t9b/modos/modos_12_2@233",
+"t9b/modos/modos_12_2@242"
+]
+]
+},
+"t9b/modos/modos_12_4/vectores/Player_NextSlot.txt": {
+"llamadas": [
+16,
+[
+"t9b/modos/modos_12_4@41",
+"t9b/modos/modos_12_4@60",
+"t9b/modos/modos_12_4@105",
+"t9b/modos/modos_12_4@123",
+"t9b/modos/modos_12_4@169",
+"t9b/modos/modos_12_4@186",
+"t9b/modos/modos_12_4@233",
+"t9b/modos/modos_12_4@247"
+]
+]
+},
+"t9c/centro/centro_12_2/vectores/Player_NextSlot.txt": {
+"llamadas": [
+16,
+[
+"t9c/centro/centro_12_2@41",
+"t9c/centro/centro_12_2@51",
+"t9c/centro/centro_12_2@105",
+"t9c/centro/centro_12_2@119",
+"t9c/centro/centro_12_2@169",
+"t9c/centro/centro_12_2@186",
+"t9c/centro/centro_12_2@233",
+"t9c/centro/centro_12_2@247"
+]
+]
+},
+"t9b/modos/modos_12_1/vectores/Player_NextSlot.txt": {
+"llamadas": [
+16,
+[
+"t9b/modos/modos_12_1@41",
+"t9b/modos/modos_12_1@51",
+"t9b/modos/modos_12_1@105",
+"t9b/modos/modos_12_1@119",
+"t9b/modos/modos_12_1@169",
+"t9b/modos/modos_12_1@186",
+"t9b/modos/modos_12_1@233",
+"t9b/modos/modos_12_1@247"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_1/vectores/Player_NextSlot.txt": {
+"llamadas": [
+15,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_1@446",
+"t9f/vectores_t9_sin_locutor/azar_12_1@456",
+"t9f/vectores_t9_sin_locutor/azar_12_1@781",
+"t9f/vectores_t9_sin_locutor/azar_12_1@791",
+"t9f/vectores_t9_sin_locutor/azar_12_1@1202",
+"t9f/vectores_t9_sin_locutor/azar_12_1@1216",
+"t9f/vectores_t9_sin_locutor/azar_12_1@1760",
+"t9f/vectores_t9_sin_locutor/azar_12_1@1774"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_2/vectores/Player_NextSlot.txt": {
+"llamadas": [
+14,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_2@1270",
+"t9f/vectores_t9_sin_locutor/azar_12_2@1280",
+"t9f/vectores_t9_sin_locutor/azar_12_2@2382",
+"t9f/vectores_t9_sin_locutor/azar_12_2@2396",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3044",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3061",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3129",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3139"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1/vectores/Player_NextSlot.txt": {
+"llamadas": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@744",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@754"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/level2p_12_1/vectores/Player_NextSlot.txt": {
+"llamadas": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/level2p_12_1@744",
+"t9f/vectores_t9_sin_locutor/level2p_12_1@754"
+]
+]
+}
+},
+"Player_SelectWeapon": {
+"t9f/vectores_t9_sin_locutor/pot_12_5/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+27,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5@254",
+"t9f/vectores_t9_sin_locutor/pot_12_5@418",
+"t9f/vectores_t9_sin_locutor/pot_12_5@498",
+"t9f/vectores_t9_sin_locutor/pot_12_5@533",
+"t9f/vectores_t9_sin_locutor/pot_12_5@2134",
+"t9f/vectores_t9_sin_locutor/pot_12_5@2520"
+]
+],
+"ajo2_clip[slot]==0": [
+23,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5@254",
+"t9f/vectores_t9_sin_locutor/pot_12_5@418",
+"t9f/vectores_t9_sin_locutor/pot_12_5@498",
+"t9f/vectores_t9_sin_locutor/pot_12_5@2520",
+"t9f/vectores_t9_sin_locutor/pot_12_5@2954",
+"t9f/vectores_t9_sin_locutor/pot_12_5@3125"
+]
+],
+"ajo2_clip[slot]!=0": [
+4,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5@533",
+"t9f/vectores_t9_sin_locutor/pot_12_5@2134",
+"t9f/vectores_t9_sin_locutor/pot_12_5@4366",
+"t9f/vectores_t9_sin_locutor/pot_12_5@5252"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_4/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+28,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4@213",
+"t9f/vectores_t9_sin_locutor/pot_12_4@302",
+"t9f/vectores_t9_sin_locutor/pot_12_4@648",
+"t9f/vectores_t9_sin_locutor/pot_12_4@807",
+"t9f/vectores_t9_sin_locutor/pot_12_4@970",
+"t9f/vectores_t9_sin_locutor/pot_12_4@1431"
+]
+],
+"ajo2_clip[slot]==0": [
+21,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4@213",
+"t9f/vectores_t9_sin_locutor/pot_12_4@302",
+"t9f/vectores_t9_sin_locutor/pot_12_4@648",
+"t9f/vectores_t9_sin_locutor/pot_12_4@807",
+"t9f/vectores_t9_sin_locutor/pot_12_4@970",
+"t9f/vectores_t9_sin_locutor/pot_12_4@1431"
+]
+],
+"ajo2_clip[slot]!=0": [
+7,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4@3239",
+"t9f/vectores_t9_sin_locutor/pot_12_4@3648",
+"t9f/vectores_t9_sin_locutor/pot_12_4@4025",
+"t9f/vectores_t9_sin_locutor/pot_12_4@4652",
+"t9f/vectores_t9_sin_locutor/pot_12_4@4905",
+"t9f/vectores_t9_sin_locutor/pot_12_4@5738",
+"t9f/vectores_t9_sin_locutor/pot_12_4@6451"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_4_304/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+30,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@393",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@596",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@1064",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@1794",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@1885",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@1957"
+]
+],
+"ajo2_clip[slot]==0": [
+22,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@393",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@596",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@1064",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@1794",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@1885",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@1957"
+]
+],
+"ajo2_clip[slot]!=0": [
+8,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@2218",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@3147",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@3223",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@4382",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@5068",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@5152",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@5382",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@6903"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_2_202/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+27,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@381",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@437",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@470",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@547",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@569",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@643"
+]
+],
+"ajo2_clip[slot]==0": [
+17,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@381",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@437",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@470",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@547",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@569",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@1461"
+]
+],
+"ajo2_clip[slot]!=0": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@643",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@876",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@1497",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@3871",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@4693",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@5398",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@5644",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@5941"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_3_303/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+25,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@0",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@0",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@11",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@522",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@813",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@849",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@883",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1058"
+]
+],
+"ajo2_clip[slot]==0": [
+19,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@0",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@0",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@11",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@522",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@813",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@849",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@883",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1077"
+]
+],
+"ajo2_clip[slot]!=0": [
+6,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1058",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1217",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@2313",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@4131",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@4239",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@7065"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_2_302/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+26,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@11",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@345",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@1261",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@1727",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@2549",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@2646"
+]
+],
+"ajo2_clip[slot]==0": [
+16,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@11",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@345",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@1261",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@1727",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@2549",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@2872"
+]
+],
+"ajo2_clip[slot]!=0": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@2646",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@4091",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@4342",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@4609",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@4782",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@6128",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@6731",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@6782"
+]
+]
+},
+"t9b/potb/pot_12_1_301/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+23,
+[
+"t9b/potb/pot_12_1_301@0",
+"t9b/potb/pot_12_1_301@0",
+"t9b/potb/pot_12_1_301@474",
+"t9b/potb/pot_12_1_301@549",
+"t9b/potb/pot_12_1_301@770",
+"t9b/potb/pot_12_1_301@816",
+"t9b/potb/pot_12_1_301@867",
+"t9b/potb/pot_12_1_301@963"
+]
+],
+"ajo2_clip[slot]==0": [
+18,
+[
+"t9b/potb/pot_12_1_301@0",
+"t9b/potb/pot_12_1_301@0",
+"t9b/potb/pot_12_1_301@474",
+"t9b/potb/pot_12_1_301@549",
+"t9b/potb/pot_12_1_301@770",
+"t9b/potb/pot_12_1_301@867",
+"t9b/potb/pot_12_1_301@963",
+"t9b/potb/pot_12_1_301@1424"
+]
+],
+"ajo2_clip[slot]!=0": [
+5,
+[
+"t9b/potb/pot_12_1_301@816",
+"t9b/potb/pot_12_1_301@2335",
+"t9b/potb/pot_12_1_301@4484",
+"t9b/potb/pot_12_1_301@4608",
+"t9b/potb/pot_12_1_301@6922"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_5_205/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+24,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@216",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@383",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@670",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@703",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@1279",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@1830"
+]
+],
+"ajo2_clip[slot]==0": [
+21,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@216",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@383",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@670",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@703",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@1279",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@1830"
+]
+],
+"ajo2_clip[slot]!=0": [
+3,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@3684",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@4254",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@7131"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_2/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+23,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2@134",
+"t9f/vectores_t9_sin_locutor/pot_12_2@325",
+"t9f/vectores_t9_sin_locutor/pot_12_2@616",
+"t9f/vectores_t9_sin_locutor/pot_12_2@2008",
+"t9f/vectores_t9_sin_locutor/pot_12_2@2307",
+"t9f/vectores_t9_sin_locutor/pot_12_2@2310"
+]
+],
+"ajo2_clip[slot]==0": [
+17,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2@134",
+"t9f/vectores_t9_sin_locutor/pot_12_2@325",
+"t9f/vectores_t9_sin_locutor/pot_12_2@616",
+"t9f/vectores_t9_sin_locutor/pot_12_2@2008",
+"t9f/vectores_t9_sin_locutor/pot_12_2@2310",
+"t9f/vectores_t9_sin_locutor/pot_12_2@2449"
+]
+],
+"ajo2_clip[slot]!=0": [
+6,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2@2307",
+"t9f/vectores_t9_sin_locutor/pot_12_2@2729",
+"t9f/vectores_t9_sin_locutor/pot_12_2@3284",
+"t9f/vectores_t9_sin_locutor/pot_12_2@3847",
+"t9f/vectores_t9_sin_locutor/pot_12_2@4351",
+"t9f/vectores_t9_sin_locutor/pot_12_2@6341"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_4_204/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+20,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@130",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@183",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@672",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@905",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@1871",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2083"
+]
+],
+"ajo2_clip[slot]==0": [
+15,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@130",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@183",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@672",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@905",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@1871",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2247"
+]
+],
+"ajo2_clip[slot]!=0": [
+5,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2083",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@3185",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@5159",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@5836",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@6700"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_4/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+19,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_4@0",
+"t9f/vectores_t9_sin_locutor/azar_12_4@0",
+"t9f/vectores_t9_sin_locutor/azar_12_4@151",
+"t9f/vectores_t9_sin_locutor/azar_12_4@575",
+"t9f/vectores_t9_sin_locutor/azar_12_4@697",
+"t9f/vectores_t9_sin_locutor/azar_12_4@865",
+"t9f/vectores_t9_sin_locutor/azar_12_4@926",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1113"
+]
+],
+"ajo2_clip[slot]==0": [
+13,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_4@0",
+"t9f/vectores_t9_sin_locutor/azar_12_4@0",
+"t9f/vectores_t9_sin_locutor/azar_12_4@151",
+"t9f/vectores_t9_sin_locutor/azar_12_4@575",
+"t9f/vectores_t9_sin_locutor/azar_12_4@697",
+"t9f/vectores_t9_sin_locutor/azar_12_4@865",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1687",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1869"
+]
+],
+"ajo2_clip[slot]!=0": [
+6,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_4@926",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1113",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1381",
+"t9f/vectores_t9_sin_locutor/azar_12_4@2710",
+"t9f/vectores_t9_sin_locutor/azar_12_4@3064",
+"t9f/vectores_t9_sin_locutor/azar_12_4@3119"
+]
+]
+},
+"t9b/potb/pot_12_5_305/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+22,
+[
+"t9b/potb/pot_12_5_305@0",
+"t9b/potb/pot_12_5_305@0",
+"t9b/potb/pot_12_5_305@11",
+"t9b/potb/pot_12_5_305@101",
+"t9b/potb/pot_12_5_305@108",
+"t9b/potb/pot_12_5_305@1194",
+"t9b/potb/pot_12_5_305@1351",
+"t9b/potb/pot_12_5_305@1492"
+]
+],
+"ajo2_clip[slot]==0": [
+19,
+[
+"t9b/potb/pot_12_5_305@0",
+"t9b/potb/pot_12_5_305@0",
+"t9b/potb/pot_12_5_305@11",
+"t9b/potb/pot_12_5_305@101",
+"t9b/potb/pot_12_5_305@108",
+"t9b/potb/pot_12_5_305@1194",
+"t9b/potb/pot_12_5_305@1492",
+"t9b/potb/pot_12_5_305@3084"
+]
+],
+"ajo2_clip[slot]!=0": [
+3,
+[
+"t9b/potb/pot_12_5_305@1351",
+"t9b/potb/pot_12_5_305@3498",
+"t9b/potb/pot_12_5_305@6143"
+]
+]
+},
+"t9b/partb/partb_pot_12_1/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+21,
+[
+"t9b/partb/partb_pot_12_1@0",
+"t9b/partb/partb_pot_12_1@0",
+"t9b/partb/partb_pot_12_1@398",
+"t9b/partb/partb_pot_12_1@1902",
+"t9b/partb/partb_pot_12_1@2049",
+"t9b/partb/partb_pot_12_1@2161",
+"t9b/partb/partb_pot_12_1@2328",
+"t9b/partb/partb_pot_12_1@2715"
+]
+],
+"ajo2_clip[slot]==0": [
+15,
+[
+"t9b/partb/partb_pot_12_1@0",
+"t9b/partb/partb_pot_12_1@0",
+"t9b/partb/partb_pot_12_1@398",
+"t9b/partb/partb_pot_12_1@1902",
+"t9b/partb/partb_pot_12_1@2049",
+"t9b/partb/partb_pot_12_1@2328",
+"t9b/partb/partb_pot_12_1@2715",
+"t9b/partb/partb_pot_12_1@3232"
+]
+],
+"ajo2_clip[slot]!=0": [
+6,
+[
+"t9b/partb/partb_pot_12_1@2161",
+"t9b/partb/partb_pot_12_1@4922",
+"t9b/partb/partb_pot_12_1@5281",
+"t9b/partb/partb_pot_12_1@5961",
+"t9b/partb/partb_pot_12_1@6182",
+"t9b/partb/partb_pot_12_1@7168"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_3/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+15,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_3@0",
+"t9f/vectores_t9_sin_locutor/azar_12_3@0",
+"t9f/vectores_t9_sin_locutor/azar_12_3@27",
+"t9f/vectores_t9_sin_locutor/azar_12_3@1193",
+"t9f/vectores_t9_sin_locutor/azar_12_3@1466",
+"t9f/vectores_t9_sin_locutor/azar_12_3@1484",
+"t9f/vectores_t9_sin_locutor/azar_12_3@1503",
+"t9f/vectores_t9_sin_locutor/azar_12_3@1758"
+]
+],
+"ajo2_clip[slot]==0": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_3@0",
+"t9f/vectores_t9_sin_locutor/azar_12_3@0",
+"t9f/vectores_t9_sin_locutor/azar_12_3@27",
+"t9f/vectores_t9_sin_locutor/azar_12_3@1193",
+"t9f/vectores_t9_sin_locutor/azar_12_3@1466",
+"t9f/vectores_t9_sin_locutor/azar_12_3@1484",
+"t9f/vectores_t9_sin_locutor/azar_12_3@1758",
+"t9f/vectores_t9_sin_locutor/azar_12_3@1812"
+]
+],
+"ajo2_clip[slot]!=0": [
+5,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_3@1503",
+"t9f/vectores_t9_sin_locutor/azar_12_3@2992",
+"t9f/vectores_t9_sin_locutor/azar_12_3@3026",
+"t9f/vectores_t9_sin_locutor/azar_12_3@3447",
+"t9f/vectores_t9_sin_locutor/azar_12_3@3494"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_5/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+14,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_5@0",
+"t9f/vectores_t9_sin_locutor/azar_12_5@0",
+"t9f/vectores_t9_sin_locutor/azar_12_5@283",
+"t9f/vectores_t9_sin_locutor/azar_12_5@457",
+"t9f/vectores_t9_sin_locutor/azar_12_5@507",
+"t9f/vectores_t9_sin_locutor/azar_12_5@537",
+"t9f/vectores_t9_sin_locutor/azar_12_5@1146",
+"t9f/vectores_t9_sin_locutor/azar_12_5@1259"
+]
+],
+"ajo2_clip[slot]==0": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_5@0",
+"t9f/vectores_t9_sin_locutor/azar_12_5@0",
+"t9f/vectores_t9_sin_locutor/azar_12_5@283",
+"t9f/vectores_t9_sin_locutor/azar_12_5@457",
+"t9f/vectores_t9_sin_locutor/azar_12_5@507",
+"t9f/vectores_t9_sin_locutor/azar_12_5@1146",
+"t9f/vectores_t9_sin_locutor/azar_12_5@1430",
+"t9f/vectores_t9_sin_locutor/azar_12_5@1986"
+]
+],
+"ajo2_clip[slot]!=0": [
+4,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_5@537",
+"t9f/vectores_t9_sin_locutor/azar_12_5@1259",
+"t9f/vectores_t9_sin_locutor/azar_12_5@1850",
+"t9f/vectores_t9_sin_locutor/azar_12_5@3184"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_7/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+12,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_7@0",
+"t9f/vectores_t9_sin_locutor/azar_12_7@0",
+"t9f/vectores_t9_sin_locutor/azar_12_7@30",
+"t9f/vectores_t9_sin_locutor/azar_12_7@722",
+"t9f/vectores_t9_sin_locutor/azar_12_7@1019",
+"t9f/vectores_t9_sin_locutor/azar_12_7@1103",
+"t9f/vectores_t9_sin_locutor/azar_12_7@1159",
+"t9f/vectores_t9_sin_locutor/azar_12_7@1451"
+]
+],
+"ajo2_clip[slot]==0": [
+9,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_7@0",
+"t9f/vectores_t9_sin_locutor/azar_12_7@0",
+"t9f/vectores_t9_sin_locutor/azar_12_7@30",
+"t9f/vectores_t9_sin_locutor/azar_12_7@722",
+"t9f/vectores_t9_sin_locutor/azar_12_7@1019",
+"t9f/vectores_t9_sin_locutor/azar_12_7@1103",
+"t9f/vectores_t9_sin_locutor/azar_12_7@1451",
+"t9f/vectores_t9_sin_locutor/azar_12_7@2463"
+]
+],
+"ajo2_clip[slot]!=0": [
+3,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_7@1159",
+"t9f/vectores_t9_sin_locutor/azar_12_7@2589",
+"t9f/vectores_t9_sin_locutor/azar_12_7@3069"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_1/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+11,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_1@0",
+"t9f/vectores_t9_sin_locutor/azar_12_1@0",
+"t9f/vectores_t9_sin_locutor/azar_12_1@456",
+"t9f/vectores_t9_sin_locutor/azar_12_1@791",
+"t9f/vectores_t9_sin_locutor/azar_12_1@1216",
+"t9f/vectores_t9_sin_locutor/azar_12_1@1774",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2212",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2296"
+]
+],
+"ajo2_clip[slot]==0": [
+9,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_1@0",
+"t9f/vectores_t9_sin_locutor/azar_12_1@0",
+"t9f/vectores_t9_sin_locutor/azar_12_1@456",
+"t9f/vectores_t9_sin_locutor/azar_12_1@791",
+"t9f/vectores_t9_sin_locutor/azar_12_1@1216",
+"t9f/vectores_t9_sin_locutor/azar_12_1@1774",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2212",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2296"
+]
+],
+"ajo2_clip[slot]!=0": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_1@2388",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2414"
+]
+]
+},
+"t9b/modos/modos_12_5/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+10,
+[
+"t9b/modos/modos_12_5@0",
+"t9b/modos/modos_12_5@0",
+"t9b/modos/modos_12_5@59",
+"t9b/modos/modos_12_5@119",
+"t9b/modos/modos_12_5@188",
+"t9b/modos/modos_12_5@242",
+"t9b/modos/modos_12_5@315",
+"t9b/modos/modos_12_5@375"
+]
+],
+"ajo2_clip[slot]==0": [
+5,
+[
+"t9b/modos/modos_12_5@0",
+"t9b/modos/modos_12_5@0",
+"t9b/modos/modos_12_5@59",
+"t9b/modos/modos_12_5@119",
+"t9b/modos/modos_12_5@188"
+]
+],
+"ajo2_clip[slot]!=0": [
+5,
+[
+"t9b/modos/modos_12_5@242",
+"t9b/modos/modos_12_5@315",
+"t9b/modos/modos_12_5@375",
+"t9b/modos/modos_12_5@444",
+"t9b/modos/modos_12_5@498"
+]
+]
+},
+"t9b/modos/modos_12_3/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+10,
+[
+"t9b/modos/modos_12_3@0",
+"t9b/modos/modos_12_3@0",
+"t9b/modos/modos_12_3@59",
+"t9b/modos/modos_12_3@123",
+"t9b/modos/modos_12_3@187",
+"t9b/modos/modos_12_3@247",
+"t9b/modos/modos_12_3@315",
+"t9b/modos/modos_12_3@379"
+]
+],
+"ajo2_clip[slot]==0": [
+5,
+[
+"t9b/modos/modos_12_3@0",
+"t9b/modos/modos_12_3@0",
+"t9b/modos/modos_12_3@59",
+"t9b/modos/modos_12_3@123",
+"t9b/modos/modos_12_3@187"
+]
+],
+"ajo1_con_mira": [
+2,
+[
+"t9b/modos/modos_12_3@123 zoom=408",
+"t9b/modos/modos_12_3@379 zoom=408"
+]
+],
+"ajo2_clip[slot]!=0": [
+5,
+[
+"t9b/modos/modos_12_3@247",
+"t9b/modos/modos_12_3@315",
+"t9b/modos/modos_12_3@379",
+"t9b/modos/modos_12_3@443",
+"t9b/modos/modos_12_3@503"
+]
+]
+},
+"t9b/modos/modos_12_1/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+10,
+[
+"t9b/modos/modos_12_1@0",
+"t9b/modos/modos_12_1@0",
+"t9b/modos/modos_12_1@51",
+"t9b/modos/modos_12_1@119",
+"t9b/modos/modos_12_1@186",
+"t9b/modos/modos_12_1@247",
+"t9b/modos/modos_12_1@307",
+"t9b/modos/modos_12_1@375"
+]
+],
+"ajo2_clip[slot]==0": [
+6,
+[
+"t9b/modos/modos_12_1@0",
+"t9b/modos/modos_12_1@0",
+"t9b/modos/modos_12_1@51",
+"t9b/modos/modos_12_1@119",
+"t9b/modos/modos_12_1@186",
+"t9b/modos/modos_12_1@375"
+]
+],
+"ajo2_clip[slot]!=0": [
+4,
+[
+"t9b/modos/modos_12_1@247",
+"t9b/modos/modos_12_1@307",
+"t9b/modos/modos_12_1@442",
+"t9b/modos/modos_12_1@503"
+]
+]
+},
+"t9b/modos/modos_12_4/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+10,
+[
+"t9b/modos/modos_12_4@0",
+"t9b/modos/modos_12_4@0",
+"t9b/modos/modos_12_4@60",
+"t9b/modos/modos_12_4@123",
+"t9b/modos/modos_12_4@186",
+"t9b/modos/modos_12_4@247",
+"t9b/modos/modos_12_4@316",
+"t9b/modos/modos_12_4@379"
+]
+],
+"ajo2_clip[slot]==0": [
+6,
+[
+"t9b/modos/modos_12_4@0",
+"t9b/modos/modos_12_4@0",
+"t9b/modos/modos_12_4@60",
+"t9b/modos/modos_12_4@123",
+"t9b/modos/modos_12_4@186",
+"t9b/modos/modos_12_4@379"
+]
+],
+"ajo2_clip[slot]!=0": [
+4,
+[
+"t9b/modos/modos_12_4@247",
+"t9b/modos/modos_12_4@316",
+"t9b/modos/modos_12_4@442",
+"t9b/modos/modos_12_4@503"
+]
+]
+},
+"t9c/centro/centro_12_2/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+10,
+[
+"t9c/centro/centro_12_2@0",
+"t9c/centro/centro_12_2@0",
+"t9c/centro/centro_12_2@51",
+"t9c/centro/centro_12_2@119",
+"t9c/centro/centro_12_2@186",
+"t9c/centro/centro_12_2@247",
+"t9c/centro/centro_12_2@307",
+"t9c/centro/centro_12_2@375"
+]
+],
+"ajo2_clip[slot]==0": [
+6,
+[
+"t9c/centro/centro_12_2@0",
+"t9c/centro/centro_12_2@0",
+"t9c/centro/centro_12_2@51",
+"t9c/centro/centro_12_2@119",
+"t9c/centro/centro_12_2@186",
+"t9c/centro/centro_12_2@375"
+]
+],
+"ajo2_clip[slot]!=0": [
+4,
+[
+"t9c/centro/centro_12_2@247",
+"t9c/centro/centro_12_2@307",
+"t9c/centro/centro_12_2@442",
+"t9c/centro/centro_12_2@503"
+]
+]
+},
+"t9b/modos/modos_12_2/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+10,
+[
+"t9b/modos/modos_12_2@0",
+"t9b/modos/modos_12_2@0",
+"t9b/modos/modos_12_2@51",
+"t9b/modos/modos_12_2@123",
+"t9b/modos/modos_12_2@183",
+"t9b/modos/modos_12_2@242",
+"t9b/modos/modos_12_2@307",
+"t9b/modos/modos_12_2@379"
+]
+],
+"ajo2_clip[slot]==0": [
+5,
+[
+"t9b/modos/modos_12_2@0",
+"t9b/modos/modos_12_2@0",
+"t9b/modos/modos_12_2@51",
+"t9b/modos/modos_12_2@123",
+"t9b/modos/modos_12_2@183"
+]
+],
+"ajo1_con_mira": [
+2,
+[
+"t9b/modos/modos_12_2@123 zoom=408",
+"t9b/modos/modos_12_2@379 zoom=408"
+]
+],
+"ajo2_clip[slot]!=0": [
+5,
+[
+"t9b/modos/modos_12_2@242",
+"t9b/modos/modos_12_2@307",
+"t9b/modos/modos_12_2@379",
+"t9b/modos/modos_12_2@439",
+"t9b/modos/modos_12_2@498"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_2/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_2@0",
+"t9f/vectores_t9_sin_locutor/azar_12_2@0",
+"t9f/vectores_t9_sin_locutor/azar_12_2@1280",
+"t9f/vectores_t9_sin_locutor/azar_12_2@2396",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3061",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3139",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3200",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3303"
+]
+],
+"ajo2_clip[slot]==0": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_2@0",
+"t9f/vectores_t9_sin_locutor/azar_12_2@0",
+"t9f/vectores_t9_sin_locutor/azar_12_2@1280",
+"t9f/vectores_t9_sin_locutor/azar_12_2@2396",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3061",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3139",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3200",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3303"
+]
+]
+},
+"t9b/matav/mata2_12_5/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+5,
+[
+"t9b/matav/mata2_12_5@0",
+"t9b/matav/mata2_12_5@0",
+"t9b/matav/mata2_12_5@1618",
+"t9b/matav/mata2_12_5@2916",
+"t9b/matav/mata2_12_5@4616"
+]
+],
+"ajo2_clip[slot]==0": [
+5,
+[
+"t9b/matav/mata2_12_5@0",
+"t9b/matav/mata2_12_5@0",
+"t9b/matav/mata2_12_5@1618",
+"t9b/matav/mata2_12_5@2916",
+"t9b/matav/mata2_12_5@4616"
+]
+]
+},
+"t9b/matav/mata2_12_2/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+4,
+[
+"t9b/matav/mata2_12_2@0",
+"t9b/matav/mata2_12_2@0",
+"t9b/matav/mata2_12_2@1713",
+"t9b/matav/mata2_12_2@4713"
+]
+],
+"ajo2_clip[slot]==0": [
+4,
+[
+"t9b/matav/mata2_12_2@0",
+"t9b/matav/mata2_12_2@0",
+"t9b/matav/mata2_12_2@1713",
+"t9b/matav/mata2_12_2@4713"
+]
+]
+},
+"t9b/partb/partb_recoger_12_2/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+3,
+[
+"t9b/partb/partb_recoger_12_2@0",
+"t9b/partb/partb_recoger_12_2@0",
+"t9b/partb/partb_recoger_12_2@1428"
+]
+],
+"ajo2_clip[slot]==0": [
+3,
+[
+"t9b/partb/partb_recoger_12_2@0",
+"t9b/partb/partb_recoger_12_2@0",
+"t9b/partb/partb_recoger_12_2@1428"
+]
+]
+},
+"t9c/e4/corr/cambio_12_2/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+3,
+[
+"t9c/e4/corr/cambio_12_2@0",
+"t9c/e4/corr/cambio_12_2@0",
+"t9c/e4/corr/cambio_12_2@1661"
+]
+],
+"ajo2_clip[slot]==0": [
+3,
+[
+"t9c/e4/corr/cambio_12_2@0",
+"t9c/e4/corr/cambio_12_2@0",
+"t9c/e4/corr/cambio_12_2@1661"
+]
+]
+},
+"t9c/e4/corr/suelta_12_2/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+3,
+[
+"t9c/e4/corr/suelta_12_2@0",
+"t9c/e4/corr/suelta_12_2@0",
+"t9c/e4/corr/suelta_12_2@1713"
+]
+],
+"ajo2_clip[slot]==0": [
+3,
+[
+"t9c/e4/corr/suelta_12_2@0",
+"t9c/e4/corr/suelta_12_2@0",
+"t9c/e4/corr/suelta_12_2@1713"
+]
+]
+},
+"t9b/recoger/recoger_12_3/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+3,
+[
+"t9b/recoger/recoger_12_3@0",
+"t9b/recoger/recoger_12_3@0",
+"t9b/recoger/recoger_12_3@4963"
+]
+],
+"ajo2_clip[slot]==0": [
+3,
+[
+"t9b/recoger/recoger_12_3@0",
+"t9b/recoger/recoger_12_3@0",
+"t9b/recoger/recoger_12_3@4963"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+3,
+[
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@0",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@0",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@754"
+]
+],
+"ajo2_clip[slot]==0": [
+3,
+[
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@0",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@0",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@754"
+]
+]
+},
+"t9c/vuelta/vuelta_12_5a/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+3,
+[
+"t9c/vuelta/vuelta_12_5a@0",
+"t9c/vuelta/vuelta_12_5a@0",
+"t9c/vuelta/vuelta_12_5a@1620"
+]
+],
+"ajo2_clip[slot]==0": [
+3,
+[
+"t9c/vuelta/vuelta_12_5a@0",
+"t9c/vuelta/vuelta_12_5a@0",
+"t9c/vuelta/vuelta_12_5a@1620"
+]
+]
+},
+"t9c/muere1/corr/muere1_12_2/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+3,
+[
+"t9c/muere1/corr/muere1_12_2@0",
+"t9c/muere1/corr/muere1_12_2@0",
+"t9c/muere1/corr/muere1_12_2@1682"
+]
+],
+"ajo2_clip[slot]==0": [
+3,
+[
+"t9c/muere1/corr/muere1_12_2@0",
+"t9c/muere1/corr/muere1_12_2@0",
+"t9c/muere1/corr/muere1_12_2@1682"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/level2p_12_1/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+3,
+[
+"t9f/vectores_t9_sin_locutor/level2p_12_1@0",
+"t9f/vectores_t9_sin_locutor/level2p_12_1@0",
+"t9f/vectores_t9_sin_locutor/level2p_12_1@754"
+]
+],
+"ajo2_clip[slot]==0": [
+3,
+[
+"t9f/vectores_t9_sin_locutor/level2p_12_1@0",
+"t9f/vectores_t9_sin_locutor/level2p_12_1@0",
+"t9f/vectores_t9_sin_locutor/level2p_12_1@754"
+]
+]
+},
+"t9c/vuelta/vuelta_12_5c/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+3,
+[
+"t9c/vuelta/vuelta_12_5c@0",
+"t9c/vuelta/vuelta_12_5c@0",
+"t9c/vuelta/vuelta_12_5c@1846"
+]
+],
+"ajo2_clip[slot]==0": [
+3,
+[
+"t9c/vuelta/vuelta_12_5c@0",
+"t9c/vuelta/vuelta_12_5c@0",
+"t9c/vuelta/vuelta_12_5c@1846"
+]
+]
+},
+"t9b/matav/mata2_12_6/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+2,
+[
+"t9b/matav/mata2_12_6@0",
+"t9b/matav/mata2_12_6@0"
+]
+],
+"ajo2_clip[slot]==0": [
+2,
+[
+"t9b/matav/mata2_12_6@0",
+"t9b/matav/mata2_12_6@0"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_6/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_6@0",
+"t9f/vectores_t9_sin_locutor/azar_12_6@0"
+]
+],
+"ajo2_clip[slot]==0": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_6@0",
+"t9f/vectores_t9_sin_locutor/azar_12_6@0"
+]
+]
+},
+"t9b/matav/mata2_12_3/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+2,
+[
+"t9b/matav/mata2_12_3@0",
+"t9b/matav/mata2_12_3@0"
+]
+],
+"ajo2_clip[slot]==0": [
+2,
+[
+"t9b/matav/mata2_12_3@0",
+"t9b/matav/mata2_12_3@0"
+]
+]
+},
+"t9b/rec/rec_12_2/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+2,
+[
+"t9b/rec/rec_12_2@0",
+"t9b/rec/rec_12_2@0"
+]
+],
+"ajo2_clip[slot]==0": [
+2,
+[
+"t9b/rec/rec_12_2@0",
+"t9b/rec/rec_12_2@0"
+]
+]
+},
+"t9b/rec/rec_12_1/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+2,
+[
+"t9b/rec/rec_12_1@0",
+"t9b/rec/rec_12_1@0"
+]
+],
+"ajo2_clip[slot]==0": [
+2,
+[
+"t9b/rec/rec_12_1@0",
+"t9b/rec/rec_12_1@0"
+]
+]
+},
+"t9b/centro/centro_12_1/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+2,
+[
+"t9b/centro/centro_12_1@0",
+"t9b/centro/centro_12_1@0"
+]
+],
+"ajo2_clip[slot]==0": [
+2,
+[
+"t9b/centro/centro_12_1@0",
+"t9b/centro/centro_12_1@0"
+]
+]
+},
+"t9b/matav/mata2_12_4/vectores/Player_SelectWeapon.txt": {
+"llamadas": [
+2,
+[
+"t9b/matav/mata2_12_4@0",
+"t9b/matav/mata2_12_4@0"
+]
+],
+"ajo2_clip[slot]==0": [
+2,
+[
+"t9b/matav/mata2_12_4@0",
+"t9b/matav/mata2_12_4@0"
+]
+]
+}
+},
+"Obj_Hurt": {
+"t9b/potb/pot_12_1_301/vectores/Obj_Hurt.txt": {
+"llamadas": [
+29,
+[
+"t9b/potb/pot_12_1_301@904",
+"t9b/potb/pot_12_1_301@1256",
+"t9b/potb/pot_12_1_301@2429",
+"t9b/potb/pot_12_1_301@2430",
+"t9b/potb/pot_12_1_301@2431",
+"t9b/potb/pot_12_1_301@2432",
+"t9b/potb/pot_12_1_301@2433",
+"t9b/potb/pot_12_1_301@2434"
+]
+],
+"causante=P2 victima=obj[00050004]": [
+2,
+[
+"t9b/potb/pot_12_1_301@904",
+"t9b/potb/pot_12_1_301@3436"
+]
+],
+"causante=P1 victima=obj[00050004]": [
+1,
+[
+"t9b/potb/pot_12_1_301@1256"
+]
+],
+"causante=P1 victima=obj[00040003]": [
+26,
+[
+"t9b/potb/pot_12_1_301@2429",
+"t9b/potb/pot_12_1_301@2430",
+"t9b/potb/pot_12_1_301@2431",
+"t9b/potb/pot_12_1_301@2432",
+"t9b/potb/pot_12_1_301@2433",
+"t9b/potb/pot_12_1_301@2434",
+"t9b/potb/pot_12_1_301@2435",
+"t9b/potb/pot_12_1_301@2436"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_4/vectores/Obj_Hurt.txt": {
+"llamadas": [
+25,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_4@1014",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1015",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1016",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1017",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1018",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1019",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1020",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1021"
+]
+],
+"causante=P2 victima=obj[00050004]": [
+25,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_4@1014",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1015",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1016",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1017",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1018",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1019",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1020",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1021"
+]
+]
+},
+"t9b/matav/mata2_12_5/vectores/Obj_Hurt.txt": {
+"llamadas": [
+13,
+[
+"t9b/matav/mata2_12_5@584",
+"t9b/matav/mata2_12_5@1252",
+"t9b/matav/mata2_12_5@1397",
+"t9b/matav/mata2_12_5@1474",
+"t9b/matav/mata2_12_5@1545",
+"t9b/matav/mata2_12_5@2570",
+"t9b/matav/mata2_12_5@2736",
+"t9b/matav/mata2_12_5@2883"
+]
+],
+"causante=P2 victima=obj[00040003]": [
+2,
+[
+"t9b/matav/mata2_12_5@584",
+"t9b/matav/mata2_12_5@1252"
+]
+],
+"causante=obj[00050004] victima=obj[00040003]": [
+7,
+[
+"t9b/matav/mata2_12_5@1397",
+"t9b/matav/mata2_12_5@1474",
+"t9b/matav/mata2_12_5@1545",
+"t9b/matav/mata2_12_5@2570",
+"t9b/matav/mata2_12_5@2736",
+"t9b/matav/mata2_12_5@2883",
+"t9b/matav/mata2_12_5@2904"
+]
+],
+"causante=obj[00040003] victima=obj[00050004]": [
+4,
+[
+"t9b/matav/mata2_12_5@4355",
+"t9b/matav/mata2_12_5@4423",
+"t9b/matav/mata2_12_5@4477",
+"t9b/matav/mata2_12_5@4593"
+]
+]
+},
+"t9b/matav/mata2_12_2/vectores/Obj_Hurt.txt": {
+"llamadas": [
+15,
+[
+"t9b/matav/mata2_12_2@554",
+"t9b/matav/mata2_12_2@568",
+"t9b/matav/mata2_12_2@582",
+"t9b/matav/mata2_12_2@596",
+"t9b/matav/mata2_12_2@1421",
+"t9b/matav/mata2_12_2@1659",
+"t9b/matav/mata2_12_2@2310",
+"t9b/matav/mata2_12_2@2386"
+]
+],
+"causante=P2 victima=obj[00040003]": [
+6,
+[
+"t9b/matav/mata2_12_2@554",
+"t9b/matav/mata2_12_2@568",
+"t9b/matav/mata2_12_2@582",
+"t9b/matav/mata2_12_2@596",
+"t9b/matav/mata2_12_2@5024",
+"t9b/matav/mata2_12_2@5038"
+]
+],
+"causante=obj[00050004] victima=obj[00040003]": [
+2,
+[
+"t9b/matav/mata2_12_2@1421",
+"t9b/matav/mata2_12_2@1659"
+]
+],
+"causante=P1 victima=obj[00050004]": [
+3,
+[
+"t9b/matav/mata2_12_2@2310",
+"t9b/matav/mata2_12_2@2386",
+"t9b/matav/mata2_12_2@3020"
+]
+],
+"causante=obj[00040003] victima=obj[00050004]": [
+4,
+[
+"t9b/matav/mata2_12_2@3097",
+"t9b/matav/mata2_12_2@3226",
+"t9b/matav/mata2_12_2@3467",
+"t9b/matav/mata2_12_2@4657"
+]
+]
+},
+"t9b/recoger/recoger_12_3/vectores/Obj_Hurt.txt": {
+"llamadas": [
+7,
+[
+"t9b/recoger/recoger_12_3@329",
+"t9b/recoger/recoger_12_3@343",
+"t9b/recoger/recoger_12_3@3003",
+"t9b/recoger/recoger_12_3@4159",
+"t9b/recoger/recoger_12_3@4174",
+"t9b/recoger/recoger_12_3@4202",
+"t9b/recoger/recoger_12_3@4936"
+]
+],
+"causante=P2 victima=obj[00040003]": [
+2,
+[
+"t9b/recoger/recoger_12_3@329",
+"t9b/recoger/recoger_12_3@343"
+]
+],
+"causante=P1 victima=obj[00050004]": [
+1,
+[
+"t9b/recoger/recoger_12_3@3003"
+]
+],
+"causante=obj[00050004] victima=obj[00040003]": [
+4,
+[
+"t9b/recoger/recoger_12_3@4159",
+"t9b/recoger/recoger_12_3@4174",
+"t9b/recoger/recoger_12_3@4202",
+"t9b/recoger/recoger_12_3@4936"
+]
+]
+},
+"t9b/partb/partb_pot_12_1/vectores/Obj_Hurt.txt": {
+"llamadas": [
+10,
+[
+"t9b/partb/partb_pot_12_1@2249",
+"t9b/partb/partb_pot_12_1@2250",
+"t9b/partb/partb_pot_12_1@2251",
+"t9b/partb/partb_pot_12_1@2252",
+"t9b/partb/partb_pot_12_1@3730",
+"t9b/partb/partb_pot_12_1@5631",
+"t9b/partb/partb_pot_12_1@6511",
+"t9b/partb/partb_pot_12_1@6627"
+]
+],
+"causante=P2 victima=obj[00050004]": [
+4,
+[
+"t9b/partb/partb_pot_12_1@2249",
+"t9b/partb/partb_pot_12_1@2250",
+"t9b/partb/partb_pot_12_1@2251",
+"t9b/partb/partb_pot_12_1@2252"
+]
+],
+"causante=P1 victima=obj[00040003]": [
+1,
+[
+"t9b/partb/partb_pot_12_1@3730"
+]
+],
+"causante=P2 victima=obj[00040003]": [
+2,
+[
+"t9b/partb/partb_pot_12_1@5631",
+"t9b/partb/partb_pot_12_1@6511"
+]
+],
+"causante=P1 victima=obj[00050004]": [
+3,
+[
+"t9b/partb/partb_pot_12_1@6627",
+"t9b/partb/partb_pot_12_1@6904",
+"t9b/partb/partb_pot_12_1@6995"
+]
+]
+},
+"t9b/matav/mata2_12_3/vectores/Obj_Hurt.txt": {
+"llamadas": [
+9,
+[
+"t9b/matav/mata2_12_3@329",
+"t9b/matav/mata2_12_3@343",
+"t9b/matav/mata2_12_3@511",
+"t9b/matav/mata2_12_3@4613",
+"t9b/matav/mata2_12_3@4627",
+"t9b/matav/mata2_12_3@5550",
+"t9b/matav/mata2_12_3@5592",
+"t9b/matav/mata2_12_3@5606"
+]
+],
+"causante=P2 victima=obj[00040003]": [
+3,
+[
+"t9b/matav/mata2_12_3@329",
+"t9b/matav/mata2_12_3@343",
+"t9b/matav/mata2_12_3@511"
+]
+],
+"causante=P1 victima=obj[00050004]": [
+6,
+[
+"t9b/matav/mata2_12_3@4613",
+"t9b/matav/mata2_12_3@4627",
+"t9b/matav/mata2_12_3@5550",
+"t9b/matav/mata2_12_3@5592",
+"t9b/matav/mata2_12_3@5606",
+"t9b/matav/mata2_12_3@5648"
+]
+]
+},
+"t9c/e4/corr/lento_12_2/vectores/Obj_Hurt.txt": {
+"llamadas": [
+7,
+[
+"t9c/e4/corr/lento_12_2@554",
+"t9c/e4/corr/lento_12_2@568",
+"t9c/e4/corr/lento_12_2@582",
+"t9c/e4/corr/lento_12_2@596",
+"t9c/e4/corr/lento_12_2@1421",
+"t9c/e4/corr/lento_12_2@1659",
+"t9c/e4/corr/lento_12_2@1672"
+]
+],
+"causante=P2 victima=obj[00040003]": [
+4,
+[
+"t9c/e4/corr/lento_12_2@554",
+"t9c/e4/corr/lento_12_2@568",
+"t9c/e4/corr/lento_12_2@582",
+"t9c/e4/corr/lento_12_2@596"
+]
+],
+"causante=obj[00050004] victima=obj[00040003]": [
+2,
+[
+"t9c/e4/corr/lento_12_2@1421",
+"t9c/e4/corr/lento_12_2@1672"
+]
+],
+"causante=P1 victima=obj[00050004]": [
+1,
+[
+"t9c/e4/corr/lento_12_2@1659"
+]
+]
+},
+"t9c/e4/corr/rebote_12_2/vectores/Obj_Hurt.txt": {
+"llamadas": [
+6,
+[
+"t9c/e4/corr/rebote_12_2@554",
+"t9c/e4/corr/rebote_12_2@568",
+"t9c/e4/corr/rebote_12_2@582",
+"t9c/e4/corr/rebote_12_2@596",
+"t9c/e4/corr/rebote_12_2@1421",
+"t9c/e4/corr/rebote_12_2@1660"
+]
+],
+"causante=P2 victima=obj[00040003]": [
+4,
+[
+"t9c/e4/corr/rebote_12_2@554",
+"t9c/e4/corr/rebote_12_2@568",
+"t9c/e4/corr/rebote_12_2@582",
+"t9c/e4/corr/rebote_12_2@596"
+]
+],
+"causante=obj[00050004] victima=obj[00040003]": [
+2,
+[
+"t9c/e4/corr/rebote_12_2@1421",
+"t9c/e4/corr/rebote_12_2@1660"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_5_205/vectores/Obj_Hurt.txt": {
+"llamadas": [
+8,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@669",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@670",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@3075",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@3773",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@4342",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@4343",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@4344",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@4345"
+]
+],
+"causante=P2 victima=obj[00050004]": [
+7,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@669",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@670",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@3075",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@4342",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@4343",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@4344",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@4345"
+]
+],
+"causante=P1 victima=obj[00040003]": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@3773"
+]
+]
+},
+"t9c/e4/corr/cambio_12_2/vectores/Obj_Hurt.txt": {
+"llamadas": [
+6,
+[
+"t9c/e4/corr/cambio_12_2@554",
+"t9c/e4/corr/cambio_12_2@568",
+"t9c/e4/corr/cambio_12_2@582",
+"t9c/e4/corr/cambio_12_2@596",
+"t9c/e4/corr/cambio_12_2@1421",
+"t9c/e4/corr/cambio_12_2@1607"
+]
+],
+"causante=P2 victima=obj[00040003]": [
+4,
+[
+"t9c/e4/corr/cambio_12_2@554",
+"t9c/e4/corr/cambio_12_2@568",
+"t9c/e4/corr/cambio_12_2@582",
+"t9c/e4/corr/cambio_12_2@596"
+]
+],
+"causante=obj[00050004] victima=obj[00040003]": [
+2,
+[
+"t9c/e4/corr/cambio_12_2@1421",
+"t9c/e4/corr/cambio_12_2@1607"
+]
+]
+},
+"t9c/muere1/corr/muere1_12_2/vectores/Obj_Hurt.txt": {
+"llamadas": [
+6,
+[
+"t9c/muere1/corr/muere1_12_2@554",
+"t9c/muere1/corr/muere1_12_2@568",
+"t9c/muere1/corr/muere1_12_2@582",
+"t9c/muere1/corr/muere1_12_2@596",
+"t9c/muere1/corr/muere1_12_2@1421",
+"t9c/muere1/corr/muere1_12_2@1596"
+]
+],
+"causante=P2 victima=obj[00040003]": [
+4,
+[
+"t9c/muere1/corr/muere1_12_2@554",
+"t9c/muere1/corr/muere1_12_2@568",
+"t9c/muere1/corr/muere1_12_2@582",
+"t9c/muere1/corr/muere1_12_2@596"
+]
+],
+"causante=obj[00050004] victima=obj[00040003]": [
+2,
+[
+"t9c/muere1/corr/muere1_12_2@1421",
+"t9c/muere1/corr/muere1_12_2@1596"
+]
+]
+},
+"t9c/e4/corr/suelta_12_2/vectores/Obj_Hurt.txt": {
+"llamadas": [
+6,
+[
+"t9c/e4/corr/suelta_12_2@554",
+"t9c/e4/corr/suelta_12_2@568",
+"t9c/e4/corr/suelta_12_2@582",
+"t9c/e4/corr/suelta_12_2@596",
+"t9c/e4/corr/suelta_12_2@1421",
+"t9c/e4/corr/suelta_12_2@1659"
+]
+],
+"causante=P2 victima=obj[00040003]": [
+4,
+[
+"t9c/e4/corr/suelta_12_2@554",
+"t9c/e4/corr/suelta_12_2@568",
+"t9c/e4/corr/suelta_12_2@582",
+"t9c/e4/corr/suelta_12_2@596"
+]
+],
+"causante=obj[00050004] victima=obj[00040003]": [
+2,
+[
+"t9c/e4/corr/suelta_12_2@1421",
+"t9c/e4/corr/suelta_12_2@1659"
+]
+]
+},
+"t9c/vuelta/vuelta_12_5a/vectores/Obj_Hurt.txt": {
+"llamadas": [
+5,
+[
+"t9c/vuelta/vuelta_12_5a@584",
+"t9c/vuelta/vuelta_12_5a@1252",
+"t9c/vuelta/vuelta_12_5a@1397",
+"t9c/vuelta/vuelta_12_5a@1474",
+"t9c/vuelta/vuelta_12_5a@1545"
+]
+],
+"causante=P2 victima=obj[00040003]": [
+2,
+[
+"t9c/vuelta/vuelta_12_5a@584",
+"t9c/vuelta/vuelta_12_5a@1252"
+]
+],
+"causante=obj[00050004] victima=obj[00040003]": [
+3,
+[
+"t9c/vuelta/vuelta_12_5a@1397",
+"t9c/vuelta/vuelta_12_5a@1474",
+"t9c/vuelta/vuelta_12_5a@1545"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/herida_12_2_943/vectores/Obj_Hurt.txt": {
+"llamadas": [
+4,
+[
+"t9f/vectores_t9_sin_locutor/herida_12_2_943@943",
+"t9f/vectores_t9_sin_locutor/herida_12_2_943@1066",
+"t9f/vectores_t9_sin_locutor/herida_12_2_943@1185",
+"t9f/vectores_t9_sin_locutor/herida_12_2_943@1236"
+]
+],
+"causante=obj[00050004] victima=obj[00040003]": [
+4,
+[
+"t9f/vectores_t9_sin_locutor/herida_12_2_943@943",
+"t9f/vectores_t9_sin_locutor/herida_12_2_943@1066",
+"t9f/vectores_t9_sin_locutor/herida_12_2_943@1185",
+"t9f/vectores_t9_sin_locutor/herida_12_2_943@1236"
+]
+]
+},
+"t9c/e4/corr/parado_12_2/vectores/Obj_Hurt.txt": {
+"llamadas": [
+6,
+[
+"t9c/e4/corr/parado_12_2@554",
+"t9c/e4/corr/parado_12_2@568",
+"t9c/e4/corr/parado_12_2@582",
+"t9c/e4/corr/parado_12_2@596",
+"t9c/e4/corr/parado_12_2@1421",
+"t9c/e4/corr/parado_12_2@1658"
+]
+],
+"causante=P2 victima=obj[00040003]": [
+4,
+[
+"t9c/e4/corr/parado_12_2@554",
+"t9c/e4/corr/parado_12_2@568",
+"t9c/e4/corr/parado_12_2@582",
+"t9c/e4/corr/parado_12_2@596"
+]
+],
+"causante=obj[00050004] victima=obj[00040003]": [
+2,
+[
+"t9c/e4/corr/parado_12_2@1421",
+"t9c/e4/corr/parado_12_2@1658"
+]
+]
+},
+"t9b/partb/partb_recoger_12_2/vectores/Obj_Hurt.txt": {
+"llamadas": [
+4,
+[
+"t9b/partb/partb_recoger_12_2@1303",
+"t9b/partb/partb_recoger_12_2@1367",
+"t9b/partb/partb_recoger_12_2@1396",
+"t9b/partb/partb_recoger_12_2@1416"
+]
+],
+"causante=obj[00050004] victima=obj[00040003]": [
+4,
+[
+"t9b/partb/partb_recoger_12_2@1303",
+"t9b/partb/partb_recoger_12_2@1367",
+"t9b/partb/partb_recoger_12_2@1396",
+"t9b/partb/partb_recoger_12_2@1416"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_2/vectores/Obj_Hurt.txt": {
+"llamadas": [
+7,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2@2290",
+"t9f/vectores_t9_sin_locutor/pot_12_2@2818",
+"t9f/vectores_t9_sin_locutor/pot_12_2@3962",
+"t9f/vectores_t9_sin_locutor/pot_12_2@3963",
+"t9f/vectores_t9_sin_locutor/pot_12_2@3964",
+"t9f/vectores_t9_sin_locutor/pot_12_2@3965",
+"t9f/vectores_t9_sin_locutor/pot_12_2@3966"
+]
+],
+"causante=P1 victima=obj[00050004]": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2@2290"
+]
+],
+"causante=P1 victima=obj[00040003]": [
+6,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2@2818",
+"t9f/vectores_t9_sin_locutor/pot_12_2@3962",
+"t9f/vectores_t9_sin_locutor/pot_12_2@3963",
+"t9f/vectores_t9_sin_locutor/pot_12_2@3964",
+"t9f/vectores_t9_sin_locutor/pot_12_2@3965",
+"t9f/vectores_t9_sin_locutor/pot_12_2@3966"
+]
+]
+},
+"t9b/potb/pot_12_5_305/vectores/Obj_Hurt.txt": {
+"llamadas": [
+6,
+[
+"t9b/potb/pot_12_5_305@653",
+"t9b/potb/pot_12_5_305@657",
+"t9b/potb/pot_12_5_305@1439",
+"t9b/potb/pot_12_5_305@1440",
+"t9b/potb/pot_12_5_305@1441",
+"t9b/potb/pot_12_5_305@5005"
+]
+],
+"causante=P1 victima=obj[00050004]": [
+2,
+[
+"t9b/potb/pot_12_5_305@653",
+"t9b/potb/pot_12_5_305@657"
+]
+],
+"causante=P2 victima=obj[00050004]": [
+3,
+[
+"t9b/potb/pot_12_5_305@1439",
+"t9b/potb/pot_12_5_305@1440",
+"t9b/potb/pot_12_5_305@1441"
+]
+],
+"causante=P1 victima=obj[00040003]": [
+1,
+[
+"t9b/potb/pot_12_5_305@5005"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_4_204/vectores/Obj_Hurt.txt": {
+"llamadas": [
+6,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2172",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2173",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@6288",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@6289",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@6290",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@6291"
+]
+],
+"causante=P1 victima=obj[00040003]": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2172",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2173"
+]
+],
+"causante=P2 victima=obj[00050004]": [
+4,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@6288",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@6289",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@6290",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@6291"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_5/vectores/Obj_Hurt.txt": {
+"llamadas": [
+4,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5@4427",
+"t9f/vectores_t9_sin_locutor/pot_12_5@4428",
+"t9f/vectores_t9_sin_locutor/pot_12_5@4429",
+"t9f/vectores_t9_sin_locutor/pot_12_5@4430"
+]
+],
+"causante=P2 victima=obj[00050004]": [
+4,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5@4427",
+"t9f/vectores_t9_sin_locutor/pot_12_5@4428",
+"t9f/vectores_t9_sin_locutor/pot_12_5@4429",
+"t9f/vectores_t9_sin_locutor/pot_12_5@4430"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_2/vectores/Obj_Hurt.txt": {
+"llamadas": [
+4,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_2@3288",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3289",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3290",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3291"
+]
+],
+"causante=P2 victima=obj[00050004]": [
+4,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_2@3288",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3289",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3290",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3291"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_4/vectores/Obj_Hurt.txt": {
+"llamadas": [
+4,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4@793",
+"t9f/vectores_t9_sin_locutor/pot_12_4@794",
+"t9f/vectores_t9_sin_locutor/pot_12_4@2166",
+"t9f/vectores_t9_sin_locutor/pot_12_4@6529"
+]
+],
+"causante=P2 victima=obj[00050004]": [
+3,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4@793",
+"t9f/vectores_t9_sin_locutor/pot_12_4@794",
+"t9f/vectores_t9_sin_locutor/pot_12_4@2166"
+]
+],
+"causante=P1 victima=obj[00050004]": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4@6529"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_1/vectores/Obj_Hurt.txt": {
+"llamadas": [
+4,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_1@2503",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2504",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2505",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2506"
+]
+],
+"causante=P1 victima=obj[00040003]": [
+4,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_1@2503",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2504",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2505",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2506"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_4_304/vectores/Obj_Hurt.txt": {
+"llamadas": [
+3,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@1841",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@2307",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@3234"
+]
+],
+"causante=P2 victima=obj[00050004]": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@1841"
+]
+],
+"causante=P1 victima=obj[00040003]": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@2307",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@3234"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_3_303/vectores/Obj_Hurt.txt": {
+"llamadas": [
+3,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@739",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1146",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@5932"
+]
+],
+"causante=P1 victima=obj[00050004]": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@739",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@5932"
+]
+],
+"causante=P2 victima=obj[00050004]": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1146"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_2_202/vectores/Obj_Hurt.txt": {
+"llamadas": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@1585",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@1586"
+]
+],
+"causante=P2 victima=obj[00050004]": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@1585",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@1586"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_2_302/vectores/Obj_Hurt.txt": {
+"llamadas": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@5213",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@5214"
+]
+],
+"causante=P2 victima=obj[00050004]": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@5213",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@5214"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075/vectores/Obj_Hurt.txt": {
+"llamadas": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075@2074"
+]
+],
+"causante=obj[00050004] victima=obj[00040003]": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075@2074"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/toma_12_2_633/vectores/Obj_Hurt.txt": {
+"llamadas": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/toma_12_2_633@632"
+]
+],
+"causante=obj[00050004] victima=obj[00040003]": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/toma_12_2_633@632"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_5/vectores/Obj_Hurt.txt": {
+"llamadas": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_5@1329",
+"t9f/vectores_t9_sin_locutor/azar_12_5@2578"
+]
+],
+"causante=P1 victima=obj[00050004]": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_5@1329"
+]
+],
+"causante=P2 victima=obj[00050004]": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_5@2578"
+]
+]
+},
+"t9b/rec/rec_12_2/vectores/Obj_Hurt.txt": {
+"llamadas": [
+1,
+[
+"t9b/rec/rec_12_2@497"
+]
+],
+"causante=P2 victima=obj[00040003]": [
+1,
+[
+"t9b/rec/rec_12_2@497"
+]
+]
+}
+},
+"Player_SetCrouching": {
+"t9b/potb/pot_12_5_305/vectores/Player_SetCrouching.txt": {
+"llamadas": [
+21,
+[
+"t9b/potb/pot_12_5_305@111",
+"t9b/potb/pot_12_5_305@480",
+"t9b/potb/pot_12_5_305@573",
+"t9b/potb/pot_12_5_305@802",
+"t9b/potb/pot_12_5_305@985",
+"t9b/potb/pot_12_5_305@1266",
+"t9b/potb/pot_12_5_305@1499",
+"t9b/potb/pot_12_5_305@1943"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_2/vectores/Player_SetCrouching.txt": {
+"llamadas": [
+18,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2@161",
+"t9f/vectores_t9_sin_locutor/pot_12_2@517",
+"t9f/vectores_t9_sin_locutor/pot_12_2@968",
+"t9f/vectores_t9_sin_locutor/pot_12_2@1017",
+"t9f/vectores_t9_sin_locutor/pot_12_2@1155",
+"t9f/vectores_t9_sin_locutor/pot_12_2@2711",
+"t9f/vectores_t9_sin_locutor/pot_12_2@2817",
+"t9f/vectores_t9_sin_locutor/pot_12_2@3180"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_5/vectores/Player_SetCrouching.txt": {
+"llamadas": [
+18,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5@199",
+"t9f/vectores_t9_sin_locutor/pot_12_5@924",
+"t9f/vectores_t9_sin_locutor/pot_12_5@1167",
+"t9f/vectores_t9_sin_locutor/pot_12_5@1553",
+"t9f/vectores_t9_sin_locutor/pot_12_5@1937",
+"t9f/vectores_t9_sin_locutor/pot_12_5@2361",
+"t9f/vectores_t9_sin_locutor/pot_12_5@2477",
+"t9f/vectores_t9_sin_locutor/pot_12_5@3045"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_2_202/vectores/Player_SetCrouching.txt": {
+"llamadas": [
+18,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@114",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@465",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@686",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@871",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@2063",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@2351",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@2578",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@2578"
+]
+]
+},
+"t9b/potb/pot_12_1_301/vectores/Player_SetCrouching.txt": {
+"llamadas": [
+16,
+[
+"t9b/potb/pot_12_1_301@418",
+"t9b/potb/pot_12_1_301@509",
+"t9b/potb/pot_12_1_301@813",
+"t9b/potb/pot_12_1_301@1078",
+"t9b/potb/pot_12_1_301@2123",
+"t9b/potb/pot_12_1_301@2315",
+"t9b/potb/pot_12_1_301@2398",
+"t9b/potb/pot_12_1_301@3216"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_4_304/vectores/Player_SetCrouching.txt": {
+"llamadas": [
+16,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@375",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@1785",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@1858",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@2466",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@2837",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@2961",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@3678",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@3777"
+]
+]
+},
+"t9b/partb/partb_pot_12_1/vectores/Player_SetCrouching.txt": {
+"llamadas": [
+14,
+[
+"t9b/partb/partb_pot_12_1@121",
+"t9b/partb/partb_pot_12_1@417",
+"t9b/partb/partb_pot_12_1@589",
+"t9b/partb/partb_pot_12_1@757",
+"t9b/partb/partb_pot_12_1@2209",
+"t9b/partb/partb_pot_12_1@2443",
+"t9b/partb/partb_pot_12_1@2604",
+"t9b/partb/partb_pot_12_1@3260"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_2_302/vectores/Player_SetCrouching.txt": {
+"llamadas": [
+14,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@66",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@781",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@798",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@1422",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@2419",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@2558",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@3049",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@3370"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_5_205/vectores/Player_SetCrouching.txt": {
+"llamadas": [
+15,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@143",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@160",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@645",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@1695",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@1829",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@2498",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@2611",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@3453"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_3_303/vectores/Player_SetCrouching.txt": {
+"llamadas": [
+14,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@341",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1070",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1504",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1864",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@2850",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@3517",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@3806",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@4049"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_1/vectores/Player_SetCrouching.txt": {
+"llamadas": [
+12,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_1@117",
+"t9f/vectores_t9_sin_locutor/azar_12_1@156",
+"t9f/vectores_t9_sin_locutor/azar_12_1@835",
+"t9f/vectores_t9_sin_locutor/azar_12_1@1099",
+"t9f/vectores_t9_sin_locutor/azar_12_1@1306",
+"t9f/vectores_t9_sin_locutor/azar_12_1@1458",
+"t9f/vectores_t9_sin_locutor/azar_12_1@1987",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2194"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_4_204/vectores/Player_SetCrouching.txt": {
+"llamadas": [
+14,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@56",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@797",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2037",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2294",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2826",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2874",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@3454",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@3461"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_2/vectores/Player_SetCrouching.txt": {
+"llamadas": [
+11,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_2@227",
+"t9f/vectores_t9_sin_locutor/azar_12_2@419",
+"t9f/vectores_t9_sin_locutor/azar_12_2@714",
+"t9f/vectores_t9_sin_locutor/azar_12_2@1152",
+"t9f/vectores_t9_sin_locutor/azar_12_2@1357",
+"t9f/vectores_t9_sin_locutor/azar_12_2@1868",
+"t9f/vectores_t9_sin_locutor/azar_12_2@2094",
+"t9f/vectores_t9_sin_locutor/azar_12_2@2462"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_4/vectores/Player_SetCrouching.txt": {
+"llamadas": [
+11,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4@20",
+"t9f/vectores_t9_sin_locutor/pot_12_4@458",
+"t9f/vectores_t9_sin_locutor/pot_12_4@937",
+"t9f/vectores_t9_sin_locutor/pot_12_4@1230",
+"t9f/vectores_t9_sin_locutor/pot_12_4@1757",
+"t9f/vectores_t9_sin_locutor/pot_12_4@2117",
+"t9f/vectores_t9_sin_locutor/pot_12_4@2298",
+"t9f/vectores_t9_sin_locutor/pot_12_4@3042"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_3/vectores/Player_SetCrouching.txt": {
+"llamadas": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_3@198",
+"t9f/vectores_t9_sin_locutor/azar_12_3@544",
+"t9f/vectores_t9_sin_locutor/azar_12_3@936",
+"t9f/vectores_t9_sin_locutor/azar_12_3@1279",
+"t9f/vectores_t9_sin_locutor/azar_12_3@1781",
+"t9f/vectores_t9_sin_locutor/azar_12_3@1970",
+"t9f/vectores_t9_sin_locutor/azar_12_3@2061",
+"t9f/vectores_t9_sin_locutor/azar_12_3@2540"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_4/vectores/Player_SetCrouching.txt": {
+"llamadas": [
+8,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_4@505",
+"t9f/vectores_t9_sin_locutor/azar_12_4@976",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1308",
+"t9f/vectores_t9_sin_locutor/azar_12_4@2566",
+"t9f/vectores_t9_sin_locutor/azar_12_4@2944",
+"t9f/vectores_t9_sin_locutor/azar_12_4@3233",
+"t9f/vectores_t9_sin_locutor/azar_12_4@3293",
+"t9f/vectores_t9_sin_locutor/azar_12_4@3526"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_5/vectores/Player_SetCrouching.txt": {
+"llamadas": [
+7,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_5@6",
+"t9f/vectores_t9_sin_locutor/azar_12_5@339",
+"t9f/vectores_t9_sin_locutor/azar_12_5@974",
+"t9f/vectores_t9_sin_locutor/azar_12_5@1212",
+"t9f/vectores_t9_sin_locutor/azar_12_5@1602",
+"t9f/vectores_t9_sin_locutor/azar_12_5@1805",
+"t9f/vectores_t9_sin_locutor/azar_12_5@3556"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_7/vectores/Player_SetCrouching.txt": {
+"llamadas": [
+7,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_7@148",
+"t9f/vectores_t9_sin_locutor/azar_12_7@950",
+"t9f/vectores_t9_sin_locutor/azar_12_7@1561",
+"t9f/vectores_t9_sin_locutor/azar_12_7@1765",
+"t9f/vectores_t9_sin_locutor/azar_12_7@1964",
+"t9f/vectores_t9_sin_locutor/azar_12_7@3116",
+"t9f/vectores_t9_sin_locutor/azar_12_7@3186"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1/vectores/Player_SetCrouching.txt": {
+"llamadas": [
+3,
+[
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@759",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@1225",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@1589"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/level2p_12_1/vectores/Player_SetCrouching.txt": {
+"llamadas": [
+3,
+[
+"t9f/vectores_t9_sin_locutor/level2p_12_1@759",
+"t9f/vectores_t9_sin_locutor/level2p_12_1@1225",
+"t9f/vectores_t9_sin_locutor/level2p_12_1@1589"
+]
+]
+},
+"t9b/trucos/trucos_12_1/vectores/Player_SetCrouching.txt": {
+"llamadas": [
+2,
+[
+"t9b/trucos/trucos_12_1@36",
+"t9b/trucos/trucos_12_1@36"
+]
+]
+}
+},
+"Player_HolsterWeapon": {
+"t9b/partb/partb_pot_12_1/vectores/Player_HolsterWeapon.txt": {
+"desde=Player_Update": [
+15,
+[
+"t9b/partb/partb_pot_12_1@388",
+"t9b/partb/partb_pot_12_1@1888",
+"t9b/partb/partb_pot_12_1@2032",
+"t9b/partb/partb_pot_12_1@2705",
+"t9b/partb/partb_pot_12_1@3218",
+"t9b/partb/partb_pot_12_1@3882",
+"t9b/partb/partb_pot_12_1@4386",
+"t9b/partb/partb_pot_12_1@4679"
+]
+]
+},
+"t9b/potb/pot_12_1_301/vectores/Player_HolsterWeapon.txt": {
+"desde=Player_Update": [
+16,
+[
+"t9b/potb/pot_12_1_301@464",
+"t9b/potb/pot_12_1_301@535",
+"t9b/potb/pot_12_1_301@753",
+"t9b/potb/pot_12_1_301@857",
+"t9b/potb/pot_12_1_301@1410",
+"t9b/potb/pot_12_1_301@2179",
+"t9b/potb/pot_12_1_301@2209",
+"t9b/potb/pot_12_1_301@3232"
+]
+]
+},
+"t9b/potb/pot_12_5_305/vectores/Player_HolsterWeapon.txt": {
+"desde=Player_Update": [
+16,
+[
+"t9b/potb/pot_12_5_305@1",
+"t9b/potb/pot_12_5_305@87",
+"t9b/potb/pot_12_5_305@98",
+"t9b/potb/pot_12_5_305@1177",
+"t9b/potb/pot_12_5_305@3070",
+"t9b/potb/pot_12_5_305@3408",
+"t9b/potb/pot_12_5_305@3635",
+"t9b/potb/pot_12_5_305@4302"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_4/vectores/Player_HolsterWeapon.txt": {
+"desde=Player_Update": [
+12,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_4@141",
+"t9f/vectores_t9_sin_locutor/azar_12_4@565",
+"t9f/vectores_t9_sin_locutor/azar_12_4@683",
+"t9f/vectores_t9_sin_locutor/azar_12_4@848",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1103",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1367",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1855",
+"t9f/vectores_t9_sin_locutor/azar_12_4@1882"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_3/vectores/Player_HolsterWeapon.txt": {
+"desde=Player_Update": [
+11,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_3@17",
+"t9f/vectores_t9_sin_locutor/azar_12_3@1179",
+"t9f/vectores_t9_sin_locutor/azar_12_3@1449",
+"t9f/vectores_t9_sin_locutor/azar_12_3@1474",
+"t9f/vectores_t9_sin_locutor/azar_12_3@1748",
+"t9f/vectores_t9_sin_locutor/azar_12_3@1798",
+"t9f/vectores_t9_sin_locutor/azar_12_3@2900",
+"t9f/vectores_t9_sin_locutor/azar_12_3@3016"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_5/vectores/Player_HolsterWeapon.txt": {
+"desde=Player_Update": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_5@273",
+"t9f/vectores_t9_sin_locutor/azar_12_5@443",
+"t9f/vectores_t9_sin_locutor/azar_12_5@490",
+"t9f/vectores_t9_sin_locutor/azar_12_5@1136",
+"t9f/vectores_t9_sin_locutor/azar_12_5@1249",
+"t9f/vectores_t9_sin_locutor/azar_12_5@1416",
+"t9f/vectores_t9_sin_locutor/azar_12_5@1833",
+"t9f/vectores_t9_sin_locutor/azar_12_5@1972"
+]
+]
+},
+"t9b/modos/modos_12_5/vectores/Player_HolsterWeapon.txt": {
+"desde=Player_Update": [
+8,
+[
+"t9b/modos/modos_12_5@41",
+"t9b/modos/modos_12_5@105",
+"t9b/modos/modos_12_5@169",
+"t9b/modos/modos_12_5@233",
+"t9b/modos/modos_12_5@297",
+"t9b/modos/modos_12_5@361",
+"t9b/modos/modos_12_5@425",
+"t9b/modos/modos_12_5@489"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_7/vectores/Player_HolsterWeapon.txt": {
+"desde=Player_Update": [
+8,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_7@20",
+"t9f/vectores_t9_sin_locutor/azar_12_7@708",
+"t9f/vectores_t9_sin_locutor/azar_12_7@1002",
+"t9f/vectores_t9_sin_locutor/azar_12_7@1093",
+"t9f/vectores_t9_sin_locutor/azar_12_7@1437",
+"t9f/vectores_t9_sin_locutor/azar_12_7@2446",
+"t9f/vectores_t9_sin_locutor/azar_12_7@3059",
+"t9f/vectores_t9_sin_locutor/azar_12_7@3482"
+]
+]
+},
+"t9b/modos/modos_12_2/vectores/Player_HolsterWeapon.txt": {
+"desde=Player_Update": [
+8,
+[
+"t9b/modos/modos_12_2@41",
+"t9b/modos/modos_12_2@105",
+"t9b/modos/modos_12_2@169",
+"t9b/modos/modos_12_2@233",
+"t9b/modos/modos_12_2@297",
+"t9b/modos/modos_12_2@361",
+"t9b/modos/modos_12_2@425",
+"t9b/modos/modos_12_2@489"
+]
+]
+},
+"t9b/modos/modos_12_1/vectores/Player_HolsterWeapon.txt": {
+"desde=Player_Update": [
+8,
+[
+"t9b/modos/modos_12_1@41",
+"t9b/modos/modos_12_1@105",
+"t9b/modos/modos_12_1@169",
+"t9b/modos/modos_12_1@233",
+"t9b/modos/modos_12_1@297",
+"t9b/modos/modos_12_1@361",
+"t9b/modos/modos_12_1@425",
+"t9b/modos/modos_12_1@489"
+]
+]
+},
+"t9b/modos/modos_12_4/vectores/Player_HolsterWeapon.txt": {
+"desde=Player_Update": [
+8,
+[
+"t9b/modos/modos_12_4@41",
+"t9b/modos/modos_12_4@105",
+"t9b/modos/modos_12_4@169",
+"t9b/modos/modos_12_4@233",
+"t9b/modos/modos_12_4@297",
+"t9b/modos/modos_12_4@361",
+"t9b/modos/modos_12_4@425",
+"t9b/modos/modos_12_4@489"
+]
+]
+},
+"t9b/modos/modos_12_3/vectores/Player_HolsterWeapon.txt": {
+"desde=Player_Update": [
+8,
+[
+"t9b/modos/modos_12_3@41",
+"t9b/modos/modos_12_3@105",
+"t9b/modos/modos_12_3@169",
+"t9b/modos/modos_12_3@233",
+"t9b/modos/modos_12_3@297",
+"t9b/modos/modos_12_3@361",
+"t9b/modos/modos_12_3@425",
+"t9b/modos/modos_12_3@489"
+]
+]
+},
+"t9c/centro/centro_12_2/vectores/Player_HolsterWeapon.txt": {
+"desde=Player_Update": [
+8,
+[
+"t9c/centro/centro_12_2@41",
+"t9c/centro/centro_12_2@105",
+"t9c/centro/centro_12_2@169",
+"t9c/centro/centro_12_2@233",
+"t9c/centro/centro_12_2@297",
+"t9c/centro/centro_12_2@361",
+"t9c/centro/centro_12_2@425",
+"t9c/centro/centro_12_2@489"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_1/vectores/Player_HolsterWeapon.txt": {
+"desde=Player_Update": [
+7,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_1@446",
+"t9f/vectores_t9_sin_locutor/azar_12_1@781",
+"t9f/vectores_t9_sin_locutor/azar_12_1@1202",
+"t9f/vectores_t9_sin_locutor/azar_12_1@1760",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2195",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2279",
+"t9f/vectores_t9_sin_locutor/azar_12_1@2374"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_2/vectores/Player_HolsterWeapon.txt": {
+"desde=Player_Update": [
+7,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_2@1270",
+"t9f/vectores_t9_sin_locutor/azar_12_2@2382",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3044",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3129",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3282",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3402",
+"t9f/vectores_t9_sin_locutor/azar_12_2@3436"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1/vectores/Player_HolsterWeapon.txt": {
+"desde=Player_Update": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@744"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/level2p_12_1/vectores/Player_HolsterWeapon.txt": {
+"desde=Player_Update": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/level2p_12_1@744"
+]
+]
+}
+},
+"Powerup_Grant": {
+"t9b/matav/mata2_12_2/vectores/Powerup_Grant.txt": {
+"llamadas kind=14": [
+1,
+[
+"t9b/matav/mata2_12_2@1660"
+]
+],
+"llamadas kind=3": [
+1,
+[
+"t9b/matav/mata2_12_2@4658"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/aire_12_5_2849/vectores/Powerup_Grant.txt": {
+"llamadas kind=8": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/aire_12_5_2849@2849"
+]
+]
+},
+"t9b/matav/mata2_12_5/vectores/Powerup_Grant.txt": {
+"llamadas kind=4": [
+1,
+[
+"t9b/matav/mata2_12_5@1546"
+]
+],
+"llamadas kind=12": [
+1,
+[
+"t9b/matav/mata2_12_5@2905"
+]
+],
+"llamadas kind=6": [
+1,
+[
+"t9b/matav/mata2_12_5@4594"
+]
+]
+},
+"t9b/partb/partb_recoger_12_2/vectores/Powerup_Grant.txt": {
+"llamadas kind=13": [
+1,
+[
+"t9b/partb/partb_recoger_12_2@1417"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075/vectores/Powerup_Grant.txt": {
+"llamadas kind=13": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075@2075"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/toma_12_2_633/vectores/Powerup_Grant.txt": {
+"llamadas kind=7": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/toma_12_2_633@633"
+]
+]
+},
+"t9b/recoger/recoger_12_3/vectores/Powerup_Grant.txt": {
+"llamadas kind=6": [
+1,
+[
+"t9b/recoger/recoger_12_3@4937"
+]
+]
+},
+"t9c/e4/corr/rebote_12_2/vectores/Powerup_Grant.txt": {
+"llamadas kind=5": [
+1,
+[
+"t9c/e4/corr/rebote_12_2@1661"
+]
+]
+},
+"t9c/muere1/corr/muere1_12_2/vectores/Powerup_Grant.txt": {
+"llamadas kind=15": [
+1,
+[
+"t9c/muere1/corr/muere1_12_2@1597"
+]
+]
+},
+"t9c/vuelta/vuelta_12_5a/vectores/Powerup_Grant.txt": {
+"llamadas kind=4": [
+1,
+[
+"t9c/vuelta/vuelta_12_5a@1546"
+]
+]
+},
+"t9c/e4/corr/lento_12_2/vectores/Powerup_Grant.txt": {
+"llamadas kind=11": [
+1,
+[
+"t9c/e4/corr/lento_12_2@1673"
+]
+]
+},
+"t9c/e4/corr/parado_12_2/vectores/Powerup_Grant.txt": {
+"llamadas kind=10": [
+1,
+[
+"t9c/e4/corr/parado_12_2@1659"
+]
+]
+}
+},
+"Player_CenterCrosshair": {
+"t9c/centro/centro_12_2/vectores/Player_CenterCrosshair.txt": {
+"llamadas": [
+32,
+[
+"t9c/centro/centro_12_2@65",
+"t9c/centro/centro_12_2@66",
+"t9c/centro/centro_12_2@67",
+"t9c/centro/centro_12_2@68",
+"t9c/centro/centro_12_2@69",
+"t9c/centro/centro_12_2@70",
+"t9c/centro/centro_12_2@71",
+"t9c/centro/centro_12_2@72"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1/vectores/Player_CenterCrosshair.txt": {
+"llamadas": [
+30,
+[
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@301",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@302",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@303",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@304",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@305",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@306",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@307",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@308"
+]
+]
+},
+"t9e/mira0/mira0_12_2/vectores/Player_CenterCrosshair.txt": {
+"llamadas": [
+24,
+[
+"t9e/mira0/mira0_12_2@65",
+"t9e/mira0/mira0_12_2@66",
+"t9e/mira0/mira0_12_2@67",
+"t9e/mira0/mira0_12_2@68",
+"t9e/mira0/mira0_12_2@69",
+"t9e/mira0/mira0_12_2@70",
+"t9e/mira0/mira0_12_2@71",
+"t9e/mira0/mira0_12_2@72"
+]
+]
+}
+},
+"PlayerBody_UpdateDead": {
+"t9f/vectores_t9_sin_locutor/toma_12_2_633/vectores/PlayerBody_UpdateDead.txt": {},
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075/vectores/PlayerBody_UpdateDead.txt": {}
+},
+"Pickup_Create": {
+"t9f/vectores_t9_sin_locutor/pot_12_5_205/vectores/Pickup_Create.txt": {
+"llamadas": [
+26,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_3_303/vectores/Pickup_Create.txt": {
+"llamadas": [
+33,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@0",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@0",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@0",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@0",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@0",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@0",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@0",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9b/matav/mata2_12_5/vectores/Pickup_Create.txt": {
+"llamadas": [
+25,
+[
+"t9b/matav/mata2_12_5@0",
+"t9b/matav/mata2_12_5@0",
+"t9b/matav/mata2_12_5@0",
+"t9b/matav/mata2_12_5@0",
+"t9b/matav/mata2_12_5@0",
+"t9b/matav/mata2_12_5@0",
+"t9b/matav/mata2_12_5@0",
+"t9b/matav/mata2_12_5@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9b/matav/mata2_12_5@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_5@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_5@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_5@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_5@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_5@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_5@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_5@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9b/recoger/recoger_12_3/vectores/Pickup_Create.txt": {
+"llamadas": [
+33,
+[
+"t9b/recoger/recoger_12_3@0",
+"t9b/recoger/recoger_12_3@0",
+"t9b/recoger/recoger_12_3@0",
+"t9b/recoger/recoger_12_3@0",
+"t9b/recoger/recoger_12_3@0",
+"t9b/recoger/recoger_12_3@0",
+"t9b/recoger/recoger_12_3@0",
+"t9b/recoger/recoger_12_3@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9b/recoger/recoger_12_3@0 desde=Pickup_CreateForEntity",
+"t9b/recoger/recoger_12_3@0 desde=Pickup_CreateForEntity",
+"t9b/recoger/recoger_12_3@0 desde=Pickup_CreateForEntity",
+"t9b/recoger/recoger_12_3@0 desde=Pickup_CreateForEntity",
+"t9b/recoger/recoger_12_3@0 desde=Pickup_CreateForEntity",
+"t9b/recoger/recoger_12_3@0 desde=Pickup_CreateForEntity",
+"t9b/recoger/recoger_12_3@0 desde=Pickup_CreateForEntity",
+"t9b/recoger/recoger_12_3@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_1/vectores/Pickup_Create.txt": {
+"llamadas": [
+26,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_1@0",
+"t9f/vectores_t9_sin_locutor/pot_12_1@0",
+"t9f/vectores_t9_sin_locutor/pot_12_1@0",
+"t9f/vectores_t9_sin_locutor/pot_12_1@0",
+"t9f/vectores_t9_sin_locutor/pot_12_1@0",
+"t9f/vectores_t9_sin_locutor/pot_12_1@0",
+"t9f/vectores_t9_sin_locutor/pot_12_1@0",
+"t9f/vectores_t9_sin_locutor/pot_12_1@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_1@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_1@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_1@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_1@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_1@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_1@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_1@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_1@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_4_304/vectores/Pickup_Create.txt": {
+"llamadas": [
+24,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_5_305/vectores/Pickup_Create.txt": {
+"llamadas": [
+24,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9b/potb/pot_12_5_305/vectores/Pickup_Create.txt": {
+"llamadas": [
+24,
+[
+"t9b/potb/pot_12_5_305@0",
+"t9b/potb/pot_12_5_305@0",
+"t9b/potb/pot_12_5_305@0",
+"t9b/potb/pot_12_5_305@0",
+"t9b/potb/pot_12_5_305@0",
+"t9b/potb/pot_12_5_305@0",
+"t9b/potb/pot_12_5_305@0",
+"t9b/potb/pot_12_5_305@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9b/potb/pot_12_5_305@0 desde=Pickup_CreateForEntity",
+"t9b/potb/pot_12_5_305@0 desde=Pickup_CreateForEntity",
+"t9b/potb/pot_12_5_305@0 desde=Pickup_CreateForEntity",
+"t9b/potb/pot_12_5_305@0 desde=Pickup_CreateForEntity",
+"t9b/potb/pot_12_5_305@0 desde=Pickup_CreateForEntity",
+"t9b/potb/pot_12_5_305@0 desde=Pickup_CreateForEntity",
+"t9b/potb/pot_12_5_305@0 desde=Pickup_CreateForEntity",
+"t9b/potb/pot_12_5_305@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9b/potb/pot_12_1_301/vectores/Pickup_Create.txt": {
+"llamadas": [
+26,
+[
+"t9b/potb/pot_12_1_301@0",
+"t9b/potb/pot_12_1_301@0",
+"t9b/potb/pot_12_1_301@0",
+"t9b/potb/pot_12_1_301@0",
+"t9b/potb/pot_12_1_301@0",
+"t9b/potb/pot_12_1_301@0",
+"t9b/potb/pot_12_1_301@0",
+"t9b/potb/pot_12_1_301@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9b/potb/pot_12_1_301@0 desde=Pickup_CreateForEntity",
+"t9b/potb/pot_12_1_301@0 desde=Pickup_CreateForEntity",
+"t9b/potb/pot_12_1_301@0 desde=Pickup_CreateForEntity",
+"t9b/potb/pot_12_1_301@0 desde=Pickup_CreateForEntity",
+"t9b/potb/pot_12_1_301@0 desde=Pickup_CreateForEntity",
+"t9b/potb/pot_12_1_301@0 desde=Pickup_CreateForEntity",
+"t9b/potb/pot_12_1_301@0 desde=Pickup_CreateForEntity",
+"t9b/potb/pot_12_1_301@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_4/vectores/Pickup_Create.txt": {
+"llamadas": [
+23,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_4@0",
+"t9f/vectores_t9_sin_locutor/azar_12_4@0",
+"t9f/vectores_t9_sin_locutor/azar_12_4@0",
+"t9f/vectores_t9_sin_locutor/azar_12_4@0",
+"t9f/vectores_t9_sin_locutor/azar_12_4@0",
+"t9f/vectores_t9_sin_locutor/azar_12_4@0",
+"t9f/vectores_t9_sin_locutor/azar_12_4@0",
+"t9f/vectores_t9_sin_locutor/azar_12_4@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_4@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_4@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_4@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_4@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_4@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_4@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_4@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_4@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9b/partb/partb_pot_12_1/vectores/Pickup_Create.txt": {
+"llamadas": [
+26,
+[
+"t9b/partb/partb_pot_12_1@0",
+"t9b/partb/partb_pot_12_1@0",
+"t9b/partb/partb_pot_12_1@0",
+"t9b/partb/partb_pot_12_1@0",
+"t9b/partb/partb_pot_12_1@0",
+"t9b/partb/partb_pot_12_1@0",
+"t9b/partb/partb_pot_12_1@0",
+"t9b/partb/partb_pot_12_1@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9b/partb/partb_pot_12_1@0 desde=Pickup_CreateForEntity",
+"t9b/partb/partb_pot_12_1@0 desde=Pickup_CreateForEntity",
+"t9b/partb/partb_pot_12_1@0 desde=Pickup_CreateForEntity",
+"t9b/partb/partb_pot_12_1@0 desde=Pickup_CreateForEntity",
+"t9b/partb/partb_pot_12_1@0 desde=Pickup_CreateForEntity",
+"t9b/partb/partb_pot_12_1@0 desde=Pickup_CreateForEntity",
+"t9b/partb/partb_pot_12_1@0 desde=Pickup_CreateForEntity",
+"t9b/partb/partb_pot_12_1@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_4/vectores/Pickup_Create.txt": {
+"llamadas": [
+23,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_4@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_4@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_4@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_4@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_4@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_4@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_4@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_1/vectores/Pickup_Create.txt": {
+"llamadas": [
+25,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_1@0",
+"t9f/vectores_t9_sin_locutor/azar_12_1@0",
+"t9f/vectores_t9_sin_locutor/azar_12_1@0",
+"t9f/vectores_t9_sin_locutor/azar_12_1@0",
+"t9f/vectores_t9_sin_locutor/azar_12_1@0",
+"t9f/vectores_t9_sin_locutor/azar_12_1@0",
+"t9f/vectores_t9_sin_locutor/azar_12_1@0",
+"t9f/vectores_t9_sin_locutor/azar_12_1@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_1@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_1@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_1@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_1@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_1@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_1@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_1@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_1@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_1_301/vectores/Pickup_Create.txt": {
+"llamadas": [
+26,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_1_301@0",
+"t9f/vectores_t9_sin_locutor/pot_12_1_301@0",
+"t9f/vectores_t9_sin_locutor/pot_12_1_301@0",
+"t9f/vectores_t9_sin_locutor/pot_12_1_301@0",
+"t9f/vectores_t9_sin_locutor/pot_12_1_301@0",
+"t9f/vectores_t9_sin_locutor/pot_12_1_301@0",
+"t9f/vectores_t9_sin_locutor/pot_12_1_301@0",
+"t9f/vectores_t9_sin_locutor/pot_12_1_301@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_1_301@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_1_301@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_1_301@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_1_301@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_1_301@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_1_301@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_1_301@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_1_301@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_5/vectores/Pickup_Create.txt": {
+"llamadas": [
+23,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5@0",
+"t9f/vectores_t9_sin_locutor/pot_12_5@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_5@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_5@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_5@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_5@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_5@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_5@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_5@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9b/matav/mata2_12_6/vectores/Pickup_Create.txt": {
+"llamadas": [
+28,
+[
+"t9b/matav/mata2_12_6@0",
+"t9b/matav/mata2_12_6@0",
+"t9b/matav/mata2_12_6@0",
+"t9b/matav/mata2_12_6@0",
+"t9b/matav/mata2_12_6@0",
+"t9b/matav/mata2_12_6@0",
+"t9b/matav/mata2_12_6@0",
+"t9b/matav/mata2_12_6@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9b/matav/mata2_12_6@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_6@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_6@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_6@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_6@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_6@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_6@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_6@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9b/matav/mata2_12_3/vectores/Pickup_Create.txt": {
+"llamadas": [
+32,
+[
+"t9b/matav/mata2_12_3@0",
+"t9b/matav/mata2_12_3@0",
+"t9b/matav/mata2_12_3@0",
+"t9b/matav/mata2_12_3@0",
+"t9b/matav/mata2_12_3@0",
+"t9b/matav/mata2_12_3@0",
+"t9b/matav/mata2_12_3@0",
+"t9b/matav/mata2_12_3@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9b/matav/mata2_12_3@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_3@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_3@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_3@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_3@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_3@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_3@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_3@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9b/matav/mata2_12_2/vectores/Pickup_Create.txt": {
+"llamadas": [
+23,
+[
+"t9b/matav/mata2_12_2@0",
+"t9b/matav/mata2_12_2@0",
+"t9b/matav/mata2_12_2@0",
+"t9b/matav/mata2_12_2@0",
+"t9b/matav/mata2_12_2@0",
+"t9b/matav/mata2_12_2@0",
+"t9b/matav/mata2_12_2@0",
+"t9b/matav/mata2_12_2@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9b/matav/mata2_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_2@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_4_204/vectores/Pickup_Create.txt": {
+"llamadas": [
+23,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@0",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_3/vectores/Pickup_Create.txt": {
+"llamadas": [
+32,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_3@0",
+"t9f/vectores_t9_sin_locutor/azar_12_3@0",
+"t9f/vectores_t9_sin_locutor/azar_12_3@0",
+"t9f/vectores_t9_sin_locutor/azar_12_3@0",
+"t9f/vectores_t9_sin_locutor/azar_12_3@0",
+"t9f/vectores_t9_sin_locutor/azar_12_3@0",
+"t9f/vectores_t9_sin_locutor/azar_12_3@0",
+"t9f/vectores_t9_sin_locutor/azar_12_3@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_3@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_3@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_3@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_3@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_3@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_3@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_3@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_3@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_2/vectores/Pickup_Create.txt": {
+"llamadas": [
+22,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_2@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_2@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_2@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_2@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_2@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_2@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_2@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_2_302/vectores/Pickup_Create.txt": {
+"llamadas": [
+22,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_5/vectores/Pickup_Create.txt": {
+"llamadas": [
+23,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_5@0",
+"t9f/vectores_t9_sin_locutor/azar_12_5@0",
+"t9f/vectores_t9_sin_locutor/azar_12_5@0",
+"t9f/vectores_t9_sin_locutor/azar_12_5@0",
+"t9f/vectores_t9_sin_locutor/azar_12_5@0",
+"t9f/vectores_t9_sin_locutor/azar_12_5@0",
+"t9f/vectores_t9_sin_locutor/azar_12_5@0",
+"t9f/vectores_t9_sin_locutor/azar_12_5@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_5@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_5@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_5@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_5@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_5@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_5@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_5@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_5@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9c/vuelta/vuelta_12_5a/vectores/Pickup_Create.txt": {
+"llamadas": [
+23,
+[
+"t9c/vuelta/vuelta_12_5a@0",
+"t9c/vuelta/vuelta_12_5a@0",
+"t9c/vuelta/vuelta_12_5a@0",
+"t9c/vuelta/vuelta_12_5a@0",
+"t9c/vuelta/vuelta_12_5a@0",
+"t9c/vuelta/vuelta_12_5a@0",
+"t9c/vuelta/vuelta_12_5a@0",
+"t9c/vuelta/vuelta_12_5a@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9c/vuelta/vuelta_12_5a@0 desde=Pickup_CreateForEntity",
+"t9c/vuelta/vuelta_12_5a@0 desde=Pickup_CreateForEntity",
+"t9c/vuelta/vuelta_12_5a@0 desde=Pickup_CreateForEntity",
+"t9c/vuelta/vuelta_12_5a@0 desde=Pickup_CreateForEntity",
+"t9c/vuelta/vuelta_12_5a@0 desde=Pickup_CreateForEntity",
+"t9c/vuelta/vuelta_12_5a@0 desde=Pickup_CreateForEntity",
+"t9c/vuelta/vuelta_12_5a@0 desde=Pickup_CreateForEntity",
+"t9c/vuelta/vuelta_12_5a@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_6/vectores/Pickup_Create.txt": {
+"llamadas": [
+28,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_6@0",
+"t9f/vectores_t9_sin_locutor/azar_12_6@0",
+"t9f/vectores_t9_sin_locutor/azar_12_6@0",
+"t9f/vectores_t9_sin_locutor/azar_12_6@0",
+"t9f/vectores_t9_sin_locutor/azar_12_6@0",
+"t9f/vectores_t9_sin_locutor/azar_12_6@0",
+"t9f/vectores_t9_sin_locutor/azar_12_6@0",
+"t9f/vectores_t9_sin_locutor/azar_12_6@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_6@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_6@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_6@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_6@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_6@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_6@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_6@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_6@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_2_202/vectores/Pickup_Create.txt": {
+"llamadas": [
+22,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@0",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9b/partb/partb_recoger_12_2/vectores/Pickup_Create.txt": {
+"llamadas": [
+22,
+[
+"t9b/partb/partb_recoger_12_2@0",
+"t9b/partb/partb_recoger_12_2@0",
+"t9b/partb/partb_recoger_12_2@0",
+"t9b/partb/partb_recoger_12_2@0",
+"t9b/partb/partb_recoger_12_2@0",
+"t9b/partb/partb_recoger_12_2@0",
+"t9b/partb/partb_recoger_12_2@0",
+"t9b/partb/partb_recoger_12_2@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9b/partb/partb_recoger_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/partb/partb_recoger_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/partb/partb_recoger_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/partb/partb_recoger_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/partb/partb_recoger_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/partb/partb_recoger_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/partb/partb_recoger_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/partb/partb_recoger_12_2@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9c/e4/corr/suelta_12_2/vectores/Pickup_Create.txt": {
+"llamadas": [
+22,
+[
+"t9c/e4/corr/suelta_12_2@0",
+"t9c/e4/corr/suelta_12_2@0",
+"t9c/e4/corr/suelta_12_2@0",
+"t9c/e4/corr/suelta_12_2@0",
+"t9c/e4/corr/suelta_12_2@0",
+"t9c/e4/corr/suelta_12_2@0",
+"t9c/e4/corr/suelta_12_2@0",
+"t9c/e4/corr/suelta_12_2@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9c/e4/corr/suelta_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/suelta_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/suelta_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/suelta_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/suelta_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/suelta_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/suelta_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/suelta_12_2@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9c/e4/corr/cambio_12_2/vectores/Pickup_Create.txt": {
+"llamadas": [
+22,
+[
+"t9c/e4/corr/cambio_12_2@0",
+"t9c/e4/corr/cambio_12_2@0",
+"t9c/e4/corr/cambio_12_2@0",
+"t9c/e4/corr/cambio_12_2@0",
+"t9c/e4/corr/cambio_12_2@0",
+"t9c/e4/corr/cambio_12_2@0",
+"t9c/e4/corr/cambio_12_2@0",
+"t9c/e4/corr/cambio_12_2@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9c/e4/corr/cambio_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/cambio_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/cambio_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/cambio_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/cambio_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/cambio_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/cambio_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/cambio_12_2@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9c/e4/corr/rebote_12_2/vectores/Pickup_Create.txt": {
+"llamadas": [
+22,
+[
+"t9c/e4/corr/rebote_12_2@0",
+"t9c/e4/corr/rebote_12_2@0",
+"t9c/e4/corr/rebote_12_2@0",
+"t9c/e4/corr/rebote_12_2@0",
+"t9c/e4/corr/rebote_12_2@0",
+"t9c/e4/corr/rebote_12_2@0",
+"t9c/e4/corr/rebote_12_2@0",
+"t9c/e4/corr/rebote_12_2@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9c/e4/corr/rebote_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/rebote_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/rebote_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/rebote_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/rebote_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/rebote_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/rebote_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/rebote_12_2@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9c/muere1/corr/muere1_12_2/vectores/Pickup_Create.txt": {
+"llamadas": [
+22,
+[
+"t9c/muere1/corr/muere1_12_2@0",
+"t9c/muere1/corr/muere1_12_2@0",
+"t9c/muere1/corr/muere1_12_2@0",
+"t9c/muere1/corr/muere1_12_2@0",
+"t9c/muere1/corr/muere1_12_2@0",
+"t9c/muere1/corr/muere1_12_2@0",
+"t9c/muere1/corr/muere1_12_2@0",
+"t9c/muere1/corr/muere1_12_2@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9c/muere1/corr/muere1_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/muere1/corr/muere1_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/muere1/corr/muere1_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/muere1/corr/muere1_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/muere1/corr/muere1_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/muere1/corr/muere1_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/muere1/corr/muere1_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/muere1/corr/muere1_12_2@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9c/e4/corr/lento_12_2/vectores/Pickup_Create.txt": {
+"llamadas": [
+22,
+[
+"t9c/e4/corr/lento_12_2@0",
+"t9c/e4/corr/lento_12_2@0",
+"t9c/e4/corr/lento_12_2@0",
+"t9c/e4/corr/lento_12_2@0",
+"t9c/e4/corr/lento_12_2@0",
+"t9c/e4/corr/lento_12_2@0",
+"t9c/e4/corr/lento_12_2@0",
+"t9c/e4/corr/lento_12_2@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9c/e4/corr/lento_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/lento_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/lento_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/lento_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/lento_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/lento_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/lento_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/lento_12_2@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_2/vectores/Pickup_Create.txt": {
+"llamadas": [
+22,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_2@0",
+"t9f/vectores_t9_sin_locutor/azar_12_2@0",
+"t9f/vectores_t9_sin_locutor/azar_12_2@0",
+"t9f/vectores_t9_sin_locutor/azar_12_2@0",
+"t9f/vectores_t9_sin_locutor/azar_12_2@0",
+"t9f/vectores_t9_sin_locutor/azar_12_2@0",
+"t9f/vectores_t9_sin_locutor/azar_12_2@0",
+"t9f/vectores_t9_sin_locutor/azar_12_2@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_2@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_2@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_2@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_2@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_2@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_2@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_2@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_2@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9b/modos/modos_12_2/vectores/Pickup_Create.txt": {
+"llamadas": [
+25,
+[
+"t9b/modos/modos_12_2@0",
+"t9b/modos/modos_12_2@0",
+"t9b/modos/modos_12_2@0",
+"t9b/modos/modos_12_2@0",
+"t9b/modos/modos_12_2@0",
+"t9b/modos/modos_12_2@0",
+"t9b/modos/modos_12_2@0",
+"t9b/modos/modos_12_2@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9b/modos/modos_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_2@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9b/centro/centro_12_1/vectores/Pickup_Create.txt": {
+"llamadas": [
+24,
+[
+"t9b/centro/centro_12_1@0",
+"t9b/centro/centro_12_1@0",
+"t9b/centro/centro_12_1@0",
+"t9b/centro/centro_12_1@0",
+"t9b/centro/centro_12_1@0",
+"t9b/centro/centro_12_1@0",
+"t9b/centro/centro_12_1@0",
+"t9b/centro/centro_12_1@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9b/centro/centro_12_1@0 desde=Pickup_CreateForEntity",
+"t9b/centro/centro_12_1@0 desde=Pickup_CreateForEntity",
+"t9b/centro/centro_12_1@0 desde=Pickup_CreateForEntity",
+"t9b/centro/centro_12_1@0 desde=Pickup_CreateForEntity",
+"t9b/centro/centro_12_1@0 desde=Pickup_CreateForEntity",
+"t9b/centro/centro_12_1@0 desde=Pickup_CreateForEntity",
+"t9b/centro/centro_12_1@0 desde=Pickup_CreateForEntity",
+"t9b/centro/centro_12_1@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1/vectores/Pickup_Create.txt": {
+"llamadas": [
+24,
+[
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@0",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@0",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@0",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@0",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@0",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@0",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@0",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9c/e4/corr/parado_12_2/vectores/Pickup_Create.txt": {
+"llamadas": [
+22,
+[
+"t9c/e4/corr/parado_12_2@0",
+"t9c/e4/corr/parado_12_2@0",
+"t9c/e4/corr/parado_12_2@0",
+"t9c/e4/corr/parado_12_2@0",
+"t9c/e4/corr/parado_12_2@0",
+"t9c/e4/corr/parado_12_2@0",
+"t9c/e4/corr/parado_12_2@0",
+"t9c/e4/corr/parado_12_2@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9c/e4/corr/parado_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/parado_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/parado_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/parado_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/parado_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/parado_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/parado_12_2@0 desde=Pickup_CreateForEntity",
+"t9c/e4/corr/parado_12_2@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9b/modos/modos_12_5/vectores/Pickup_Create.txt": {
+"llamadas": [
+25,
+[
+"t9b/modos/modos_12_5@0",
+"t9b/modos/modos_12_5@0",
+"t9b/modos/modos_12_5@0",
+"t9b/modos/modos_12_5@0",
+"t9b/modos/modos_12_5@0",
+"t9b/modos/modos_12_5@0",
+"t9b/modos/modos_12_5@0",
+"t9b/modos/modos_12_5@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9b/modos/modos_12_5@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_5@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_5@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_5@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_5@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_5@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_5@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_5@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9b/modos/modos_12_3/vectores/Pickup_Create.txt": {
+"llamadas": [
+25,
+[
+"t9b/modos/modos_12_3@0",
+"t9b/modos/modos_12_3@0",
+"t9b/modos/modos_12_3@0",
+"t9b/modos/modos_12_3@0",
+"t9b/modos/modos_12_3@0",
+"t9b/modos/modos_12_3@0",
+"t9b/modos/modos_12_3@0",
+"t9b/modos/modos_12_3@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9b/modos/modos_12_3@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_3@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_3@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_3@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_3@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_3@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_3@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_3@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9b/modos/modos_12_4/vectores/Pickup_Create.txt": {
+"llamadas": [
+24,
+[
+"t9b/modos/modos_12_4@0",
+"t9b/modos/modos_12_4@0",
+"t9b/modos/modos_12_4@0",
+"t9b/modos/modos_12_4@0",
+"t9b/modos/modos_12_4@0",
+"t9b/modos/modos_12_4@0",
+"t9b/modos/modos_12_4@0",
+"t9b/modos/modos_12_4@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9b/modos/modos_12_4@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_4@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_4@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_4@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_4@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_4@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_4@0 desde=Pickup_CreateForEntity",
+"t9b/modos/modos_12_4@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9b/matav/mata2_12_4/vectores/Pickup_Create.txt": {
+"llamadas": [
+21,
+[
+"t9b/matav/mata2_12_4@0",
+"t9b/matav/mata2_12_4@0",
+"t9b/matav/mata2_12_4@0",
+"t9b/matav/mata2_12_4@0",
+"t9b/matav/mata2_12_4@0",
+"t9b/matav/mata2_12_4@0",
+"t9b/matav/mata2_12_4@0",
+"t9b/matav/mata2_12_4@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9b/matav/mata2_12_4@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_4@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_4@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_4@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_4@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_4@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_4@0 desde=Pickup_CreateForEntity",
+"t9b/matav/mata2_12_4@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9b/rec/rec_12_2/vectores/Pickup_Create.txt": {
+"llamadas": [
+21,
+[
+"t9b/rec/rec_12_2@0",
+"t9b/rec/rec_12_2@0",
+"t9b/rec/rec_12_2@0",
+"t9b/rec/rec_12_2@0",
+"t9b/rec/rec_12_2@0",
+"t9b/rec/rec_12_2@0",
+"t9b/rec/rec_12_2@0",
+"t9b/rec/rec_12_2@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9b/rec/rec_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/rec/rec_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/rec/rec_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/rec/rec_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/rec/rec_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/rec/rec_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/rec/rec_12_2@0 desde=Pickup_CreateForEntity",
+"t9b/rec/rec_12_2@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_7/vectores/Pickup_Create.txt": {
+"llamadas": [
+25,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_7@0",
+"t9f/vectores_t9_sin_locutor/azar_12_7@0",
+"t9f/vectores_t9_sin_locutor/azar_12_7@0",
+"t9f/vectores_t9_sin_locutor/azar_12_7@0",
+"t9f/vectores_t9_sin_locutor/azar_12_7@0",
+"t9f/vectores_t9_sin_locutor/azar_12_7@0",
+"t9f/vectores_t9_sin_locutor/azar_12_7@0",
+"t9f/vectores_t9_sin_locutor/azar_12_7@0"
+]
+],
+"vuelve_NULL": [
+10,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_7@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_7@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_7@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_7@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_7@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_7@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_7@0 desde=Pickup_CreateForEntity",
+"t9f/vectores_t9_sin_locutor/azar_12_7@0 desde=Pickup_CreateForEntity"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075/vectores/Pickup_Create.txt": {
+"llamadas": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075@2075"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/toma_12_2_633/vectores/Pickup_Create.txt": {
+"llamadas": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/toma_12_2_633@633"
+]
+]
+}
+},
+"Player_StartDeath": {
+"t9f/vectores_t9_sin_locutor/pot_12_5_205/vectores/Player_StartDeath.txt": {
+"llamadas": [
+4,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@671",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@3076",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@3774",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@4346"
+]
+],
+"golpe_fuerte": [
+4,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@671 ba=37",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@3076 ba=37",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@3774 ba=38",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@4346 ba=37"
+]
+],
+"lanzado": [
+4,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@671 v=-1398960,-407360,-1082720",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@3076 v=-615000,-1658040,-334560",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@3774 v=-760144,-1480800,893416",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@4346 v=-418656,-1281600,-1567824"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_4_304/vectores/Player_StartDeath.txt": {
+"llamadas": [
+3,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@1842",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@2308",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@3235"
+]
+],
+"golpe_fuerte": [
+3,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@1842 ba=37",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@2308 ba=38",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@3235 ba=37"
+]
+],
+"lanzado": [
+3,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@1842 v=-725760,-873600,-87360",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@2308 v=-771184,-1493248,854688",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@3235 v=-514360,-855040,-474280"
+]
+]
+},
+"t9b/matav/mata2_12_5/vectores/Player_StartDeath.txt": {
+"llamadas": [
+3,
+[
+"t9b/matav/mata2_12_5@1546",
+"t9b/matav/mata2_12_5@2905",
+"t9b/matav/mata2_12_5@4594"
+]
+],
+"golpe_fuerte": [
+2,
+[
+"t9b/matav/mata2_12_5@2905 ba=37",
+"t9b/matav/mata2_12_5@4594 ba=37"
+]
+],
+"lanzado": [
+2,
+[
+"t9b/matav/mata2_12_5@2905 v=-269248,-1625104,-903904",
+"t9b/matav/mata2_12_5@4594 v=-105024,-1706640,-1010856"
+]
+]
+},
+"t9b/potb/pot_12_5_305/vectores/Player_StartDeath.txt": {
+"llamadas": [
+2,
+[
+"t9b/potb/pot_12_5_305@1442",
+"t9b/potb/pot_12_5_305@5006"
+]
+],
+"golpe_fuerte": [
+2,
+[
+"t9b/potb/pot_12_5_305@1442 ba=38",
+"t9b/potb/pot_12_5_305@5006 ba=37"
+]
+],
+"lanzado": [
+2,
+[
+"t9b/potb/pot_12_5_305@1442 v=-642432,-1292512,1514304",
+"t9b/potb/pot_12_5_305@5006 v=-697600,-928000,-723200"
+]
+]
+},
+"t9b/partb/partb_pot_12_1/vectores/Player_StartDeath.txt": {
+"llamadas": [
+2,
+[
+"t9b/partb/partb_pot_12_1@2253",
+"t9b/partb/partb_pot_12_1@3731"
+]
+],
+"golpe_fuerte": [
+2,
+[
+"t9b/partb/partb_pot_12_1@2253 ba=37",
+"t9b/partb/partb_pot_12_1@3731 ba=35"
+]
+],
+"lanzado": [
+1,
+[
+"t9b/partb/partb_pot_12_1@2253 v=-917440,-1186816,-1475712"
+]
+]
+},
+"t9b/potb/pot_12_1_301/vectores/Player_StartDeath.txt": {
+"llamadas": [
+2,
+[
+"t9b/potb/pot_12_1_301@905",
+"t9b/potb/pot_12_1_301@3437"
+]
+],
+"golpe_fuerte": [
+2,
+[
+"t9b/potb/pot_12_1_301@905 ba=37",
+"t9b/potb/pot_12_1_301@3437 ba=37"
+]
+],
+"lanzado": [
+2,
+[
+"t9b/potb/pot_12_1_301@905 v=-9312,-1811184,-544752",
+"t9b/potb/pot_12_1_301@3437 v=-607152,-393648,-860688"
+]
+]
+},
+"t9b/matav/mata2_12_2/vectores/Player_StartDeath.txt": {
+"llamadas": [
+2,
+[
+"t9b/matav/mata2_12_2@1660",
+"t9b/matav/mata2_12_2@4658"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_4/vectores/Player_StartDeath.txt": {
+"llamadas": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4@795",
+"t9f/vectores_t9_sin_locutor/pot_12_4@2167"
+]
+],
+"golpe_fuerte": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4@795 ba=37",
+"t9f/vectores_t9_sin_locutor/pot_12_4@2167 ba=38"
+]
+],
+"lanzado": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4@795 v=-646416,-1408608,-1384488",
+"t9f/vectores_t9_sin_locutor/pot_12_4@2167 v=854672,-1643600,333416"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_4_204/vectores/Player_StartDeath.txt": {
+"llamadas": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2174",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@6292"
+]
+],
+"golpe_fuerte": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2174 ba=37",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@6292 ba=37"
+]
+],
+"lanzado": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2174 v=1159960,-1475864,-503472",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@6292 v=-1381584,-744720,-1088832"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_1_301/vectores/Player_StartDeath.txt": {
+"llamadas": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_1_301@905",
+"t9f/vectores_t9_sin_locutor/pot_12_1_301@3437"
+]
+],
+"golpe_fuerte": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_1_301@905 ba=37",
+"t9f/vectores_t9_sin_locutor/pot_12_1_301@3437 ba=37"
+]
+],
+"lanzado": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_1_301@905 v=-9312,-1811184,-544752",
+"t9f/vectores_t9_sin_locutor/pot_12_1_301@3437 v=-607152,-393648,-860688"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_5_305/vectores/Player_StartDeath.txt": {
+"llamadas": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@1442",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@5006"
+]
+],
+"golpe_fuerte": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@1442 ba=38",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@5006 ba=37"
+]
+],
+"lanzado": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@1442 v=-642432,-1292512,1514304",
+"t9f/vectores_t9_sin_locutor/pot_12_5_305@5006 v=-697600,-928000,-723200"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_1/vectores/Player_StartDeath.txt": {
+"llamadas": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_1@2253",
+"t9f/vectores_t9_sin_locutor/pot_12_1@3731"
+]
+],
+"golpe_fuerte": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_1@2253 ba=37",
+"t9f/vectores_t9_sin_locutor/pot_12_1@3731 ba=35"
+]
+],
+"lanzado": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_1@2253 v=-917440,-1186816,-1475712"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_2/vectores/Player_StartDeath.txt": {
+"llamadas": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2@2819"
+]
+],
+"golpe_fuerte": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2@2819 ba=38"
+]
+],
+"lanzado": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2@2819 v=-916120,-1520264,549672"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_4/vectores/Player_StartDeath.txt": {
+"llamadas": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_4@1651",
+"t9f/vectores_t9_sin_locutor/azar_12_4@3154"
+]
+],
+"golpe_fuerte": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_4@1651 ba=37",
+"t9f/vectores_t9_sin_locutor/azar_12_4@3154 ba=38"
+]
+],
+"lanzado": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_4@1651 v=-231768,-663984,-1140048",
+"t9f/vectores_t9_sin_locutor/azar_12_4@3154 v=1134016,-1500616,479024"
+]
+]
+},
+"t9c/vuelta/vuelta_12_5a/vectores/Player_StartDeath.txt": {
+"llamadas": [
+1,
+[
+"t9c/vuelta/vuelta_12_5a@1546"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_1/vectores/Player_StartDeath.txt": {
+"llamadas": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_1@2507"
+]
+],
+"golpe_fuerte": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_1@2507 ba=37"
+]
+],
+"lanzado": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_1@2507 v=755008,-1349376,-1473872"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_2/vectores/Player_StartDeath.txt": {
+"llamadas": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_2@3292"
+]
+],
+"golpe_fuerte": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_2@3292 ba=38"
+]
+],
+"lanzado": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_2@3292 v=-866232,-1411920,1427184"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_3_303/vectores/Player_StartDeath.txt": {
+"llamadas": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1147"
+]
+],
+"golpe_fuerte": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1147 ba=37"
+]
+],
+"lanzado": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1147 v=137576,-1850160,-189760"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_5/vectores/Player_StartDeath.txt": {
+"llamadas": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_5@2579"
+]
+],
+"golpe_fuerte": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_5@2579 ba=37"
+]
+],
+"lanzado": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_5@2579 v=-599840,-1559584,-432928"
+]
+]
+},
+"t9c/e4/corr/rebote_12_2/vectores/Player_StartDeath.txt": {
+"llamadas": [
+1,
+[
+"t9c/e4/corr/rebote_12_2@1661"
+]
+]
+},
+"t9c/e4/corr/cambio_12_2/vectores/Player_StartDeath.txt": {
+"llamadas": [
+1,
+[
+"t9c/e4/corr/cambio_12_2@1608"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075/vectores/Player_StartDeath.txt": {
+"llamadas": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075@2075"
+]
+],
+"golpe_fuerte": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075@2075 ba=37"
+]
+],
+"lanzado": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075@2075 v=449160,-1598064,-907776"
+]
+]
+},
+"t9c/e4/corr/parado_12_2/vectores/Player_StartDeath.txt": {
+"llamadas": [
+1,
+[
+"t9c/e4/corr/parado_12_2@1659"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_2_202/vectores/Player_StartDeath.txt": {
+"llamadas": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@1587"
+]
+],
+"golpe_fuerte": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@1587 ba=37"
+]
+],
+"lanzado": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@1587 v=932800,-1539120,-704264"
+]
+]
+},
+"t9c/e4/corr/lento_12_2/vectores/Player_StartDeath.txt": {
+"llamadas": [
+1,
+[
+"t9c/e4/corr/lento_12_2@1673"
+]
+]
+},
+"t9b/recoger/recoger_12_3/vectores/Player_StartDeath.txt": {
+"llamadas": [
+1,
+[
+"t9b/recoger/recoger_12_3@4937"
+]
+],
+"golpe_fuerte": [
+1,
+[
+"t9b/recoger/recoger_12_3@4937 ba=37"
+]
+],
+"lanzado": [
+1,
+[
+"t9b/recoger/recoger_12_3@4937 v=1129960,-1662960,-183352"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_2_302/vectores/Player_StartDeath.txt": {
+"llamadas": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@5215"
+]
+],
+"golpe_fuerte": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@5215 ba=37"
+]
+],
+"lanzado": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@5215 v=-1194800,-481400,-1119400"
+]
+]
+},
+"t9c/e4/corr/suelta_12_2/vectores/Player_StartDeath.txt": {
+"llamadas": [
+1,
+[
+"t9c/e4/corr/suelta_12_2@1660"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/toma_12_2_633/vectores/Player_StartDeath.txt": {
+"llamadas": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/toma_12_2_633@633"
+]
+],
+"golpe_fuerte": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/toma_12_2_633@633 ba=37"
+]
+],
+"lanzado": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/toma_12_2_633@633 v=283400,-1661160,-1015880"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_5/vectores/Player_StartDeath.txt": {
+"llamadas": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5@4431"
+]
+],
+"golpe_fuerte": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5@4431 ba=37"
+]
+],
+"lanzado": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5@4431 v=618240,-1344000,-1482880"
+]
+]
+},
+"t9b/partb/partb_recoger_12_2/vectores/Player_StartDeath.txt": {
+"llamadas": [
+1,
+[
+"t9b/partb/partb_recoger_12_2@1417"
+]
+],
+"golpe_fuerte": [
+1,
+[
+"t9b/partb/partb_recoger_12_2@1417 ba=38"
+]
+],
+"lanzado": [
+1,
+[
+"t9b/partb/partb_recoger_12_2@1417 v=378624,-1601536,1153280"
+]
+]
+},
+"t9c/muere1/corr/muere1_12_2/vectores/Player_StartDeath.txt": {
+"llamadas": [
+1,
+[
+"t9c/muere1/corr/muere1_12_2@1597"
+]
+]
+}
+},
+"Player_PickSpawnPoint": {
+"t9f/vectores_t9_sin_locutor/pot_12_5_205/vectores/Player_PickSpawnPoint.txt": {
+"desde=Player_NewLife": [
+4,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@703",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@3142",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@3827",
+"t9f/vectores_t9_sin_locutor/pot_12_5_205@4406"
+]
+]
+},
+"t9b/matav/mata2_12_5/vectores/Player_PickSpawnPoint.txt": {
+"desde=Player_NewLife": [
+3,
+[
+"t9b/matav/mata2_12_5@1618",
+"t9b/matav/mata2_12_5@2916",
+"t9b/matav/mata2_12_5@4616"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_4_304/vectores/Player_PickSpawnPoint.txt": {
+"desde=Player_NewLife": [
+3,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@1885",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@2361",
+"t9f/vectores_t9_sin_locutor/pot_12_4_304@3277"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_4/vectores/Player_PickSpawnPoint.txt": {
+"desde=Player_NewLife": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_4@1687",
+"t9f/vectores_t9_sin_locutor/azar_12_4@3174"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_4/vectores/Player_PickSpawnPoint.txt": {
+"desde=Player_NewLife": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4@807",
+"t9f/vectores_t9_sin_locutor/pot_12_4@2179"
+]
+]
+},
+"t9b/matav/mata2_12_2/vectores/Player_PickSpawnPoint.txt": {
+"desde=Player_NewLife": [
+2,
+[
+"t9b/matav/mata2_12_2@1713",
+"t9b/matav/mata2_12_2@4713"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_4_204/vectores/Player_PickSpawnPoint.txt": {
+"desde=Player_NewLife": [
+2,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@2247",
+"t9f/vectores_t9_sin_locutor/pot_12_4_204@6332"
+]
+]
+},
+"t9b/partb/partb_pot_12_1/vectores/Player_PickSpawnPoint.txt": {
+"desde=Player_NewLife": [
+2,
+[
+"t9b/partb/partb_pot_12_1@2328",
+"t9b/partb/partb_pot_12_1@3759"
+]
+]
+},
+"t9b/potb/pot_12_5_305/vectores/Player_PickSpawnPoint.txt": {
+"desde=Player_NewLife": [
+2,
+[
+"t9b/potb/pot_12_5_305@1492",
+"t9b/potb/pot_12_5_305@5050"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_2/vectores/Player_PickSpawnPoint.txt": {
+"desde=Player_NewLife": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_2@3303"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_2_202/vectores/Player_PickSpawnPoint.txt": {
+"desde=Player_NewLife": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2_202@1639"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_3_303/vectores/Player_PickSpawnPoint.txt": {
+"desde=Player_NewLife": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_3_303@1216"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_1/vectores/Player_PickSpawnPoint.txt": {
+"desde=Player_NewLife": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_1@2524"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_2/vectores/Player_PickSpawnPoint.txt": {
+"desde=Player_NewLife": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2@2872"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_5/vectores/Player_PickSpawnPoint.txt": {
+"desde=Player_NewLife": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_5@4442"
+]
+]
+},
+"t9c/muere1/corr/muere1_12_2/vectores/Player_PickSpawnPoint.txt": {
+"desde=Player_NewLife": [
+1,
+[
+"t9c/muere1/corr/muere1_12_2@1682"
+]
+]
+},
+"t9b/partb/partb_recoger_12_2/vectores/Player_PickSpawnPoint.txt": {
+"desde=Player_NewLife": [
+1,
+[
+"t9b/partb/partb_recoger_12_2@1428"
+]
+]
+},
+"t9c/e4/corr/cambio_12_2/vectores/Player_PickSpawnPoint.txt": {
+"desde=Player_NewLife": [
+1,
+[
+"t9c/e4/corr/cambio_12_2@1661"
+]
+]
+},
+"t9b/recoger/recoger_12_3/vectores/Player_PickSpawnPoint.txt": {
+"desde=Player_NewLife": [
+1,
+[
+"t9b/recoger/recoger_12_3@4963"
+]
+]
+},
+"t9b/potb/pot_12_1_301/vectores/Player_PickSpawnPoint.txt": {
+"desde=Player_NewLife": [
+2,
+[
+"t9b/potb/pot_12_1_301@963",
+"t9b/potb/pot_12_1_301@3469"
+]
+]
+},
+"t9c/vuelta/vuelta_12_5a/vectores/Player_PickSpawnPoint.txt": {
+"desde=Player_NewLife": [
+1,
+[
+"t9c/vuelta/vuelta_12_5a@1620"
+]
+]
+},
+"t9c/vuelta/vuelta_12_5c/vectores/Player_PickSpawnPoint.txt": {
+"desde=Player_NewLife": [
+1,
+[
+"t9c/vuelta/vuelta_12_5c@1846"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_2_302/vectores/Player_PickSpawnPoint.txt": {
+"desde=Player_NewLife": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pot_12_2_302@5247"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_5/vectores/Player_PickSpawnPoint.txt": {
+"desde=Player_NewLife": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_5@2633"
+]
+]
+},
+"t9c/e4/corr/suelta_12_2/vectores/Player_PickSpawnPoint.txt": {
+"desde=Player_NewLife": [
+1,
+[
+"t9c/e4/corr/suelta_12_2@1713"
+]
+]
+}
+},
+"Powerup_InitAmmo": {
+"t9b/matav/mata2_12_6/vectores/Powerup_InitAmmo.txt": {
+"llamadas": [
+12,
+[
+"t9b/matav/mata2_12_6@0",
+"t9b/matav/mata2_12_6@0",
+"t9b/matav/mata2_12_6@0",
+"t9b/matav/mata2_12_6@0",
+"t9b/matav/mata2_12_6@0",
+"t9b/matav/mata2_12_6@0",
+"t9b/matav/mata2_12_6@0",
+"t9b/matav/mata2_12_6@0"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_7/vectores/Powerup_InitAmmo.txt": {
+"llamadas": [
+12,
+[
+"t9f/vectores_t9_sin_locutor/azar_12_7@0",
+"t9f/vectores_t9_sin_locutor/azar_12_7@0",
+"t9f/vectores_t9_sin_locutor/azar_12_7@0",
+"t9f/vectores_t9_sin_locutor/azar_12_7@0",
+"t9f/vectores_t9_sin_locutor/azar_12_7@0",
+"t9f/vectores_t9_sin_locutor/azar_12_7@0",
+"t9f/vectores_t9_sin_locutor/azar_12_7@0",
+"t9f/vectores_t9_sin_locutor/azar_12_7@0"
+]
+]
+},
+"t9b/modos/modos_12_3/vectores/Powerup_InitAmmo.txt": {
+"llamadas": [
+10,
+[
+"t9b/modos/modos_12_3@0",
+"t9b/modos/modos_12_3@0",
+"t9b/modos/modos_12_3@0",
+"t9b/modos/modos_12_3@0",
+"t9b/modos/modos_12_3@0",
+"t9b/modos/modos_12_3@0",
+"t9b/modos/modos_12_3@0",
+"t9b/modos/modos_12_3@0"
+]
+]
+},
+"t9b/modos/modos_12_2/vectores/Powerup_InitAmmo.txt": {
+"llamadas": [
+10,
+[
+"t9b/modos/modos_12_2@0",
+"t9b/modos/modos_12_2@0",
+"t9b/modos/modos_12_2@0",
+"t9b/modos/modos_12_2@0",
+"t9b/modos/modos_12_2@0",
+"t9b/modos/modos_12_2@0",
+"t9b/modos/modos_12_2@0",
+"t9b/modos/modos_12_2@0"
+]
+]
+},
+"t9b/modos/modos_12_5/vectores/Powerup_InitAmmo.txt": {
+"llamadas": [
+10,
+[
+"t9b/modos/modos_12_5@0",
+"t9b/modos/modos_12_5@0",
+"t9b/modos/modos_12_5@0",
+"t9b/modos/modos_12_5@0",
+"t9b/modos/modos_12_5@0",
+"t9b/modos/modos_12_5@0",
+"t9b/modos/modos_12_5@0",
+"t9b/modos/modos_12_5@0"
+]
+]
+},
+"t9b/modos/modos_12_4/vectores/Powerup_InitAmmo.txt": {
+"llamadas": [
+9,
+[
+"t9b/modos/modos_12_4@0",
+"t9b/modos/modos_12_4@0",
+"t9b/modos/modos_12_4@0",
+"t9b/modos/modos_12_4@0",
+"t9b/modos/modos_12_4@0",
+"t9b/modos/modos_12_4@0",
+"t9b/modos/modos_12_4@0",
+"t9b/modos/modos_12_4@0"
+]
+]
+},
+"t9b/centro/centro_12_1/vectores/Powerup_InitAmmo.txt": {
+"llamadas": [
+9,
+[
+"t9b/centro/centro_12_1@0",
+"t9b/centro/centro_12_1@0",
+"t9b/centro/centro_12_1@0",
+"t9b/centro/centro_12_1@0",
+"t9b/centro/centro_12_1@0",
+"t9b/centro/centro_12_1@0",
+"t9b/centro/centro_12_1@0",
+"t9b/centro/centro_12_1@0"
+]
+]
+},
+"t9b/matav/mata2_12_4/vectores/Powerup_InitAmmo.txt": {
+"llamadas": [
+9,
+[
+"t9b/matav/mata2_12_4@0",
+"t9b/matav/mata2_12_4@0",
+"t9b/matav/mata2_12_4@0",
+"t9b/matav/mata2_12_4@0",
+"t9b/matav/mata2_12_4@0",
+"t9b/matav/mata2_12_4@0",
+"t9b/matav/mata2_12_4@0",
+"t9b/matav/mata2_12_4@0"
+]
+]
+},
+"t9b/matav/mata2_12_2/vectores/Powerup_InitAmmo.txt": {
+"llamadas": [
+7,
+[
+"t9b/matav/mata2_12_2@0",
+"t9b/matav/mata2_12_2@0",
+"t9b/matav/mata2_12_2@0",
+"t9b/matav/mata2_12_2@0",
+"t9b/matav/mata2_12_2@0",
+"t9b/matav/mata2_12_2@0",
+"t9b/matav/mata2_12_2@0"
+]
+]
+},
+"t9b/matav/mata2_12_5/vectores/Powerup_InitAmmo.txt": {
+"llamadas": [
+8,
+[
+"t9b/matav/mata2_12_5@0",
+"t9b/matav/mata2_12_5@0",
+"t9b/matav/mata2_12_5@0",
+"t9b/matav/mata2_12_5@0",
+"t9b/matav/mata2_12_5@0",
+"t9b/matav/mata2_12_5@0",
+"t9b/matav/mata2_12_5@0",
+"t9b/matav/mata2_12_5@0"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_6/vectores/Powerup_InitAmmo.txt": {},
+"t9b/matav/mata2_12_3/vectores/Powerup_InitAmmo.txt": {
+"llamadas": [
+14,
+[
+"t9b/matav/mata2_12_3@0",
+"t9b/matav/mata2_12_3@0",
+"t9b/matav/mata2_12_3@0",
+"t9b/matav/mata2_12_3@0",
+"t9b/matav/mata2_12_3@0",
+"t9b/matav/mata2_12_3@0",
+"t9b/matav/mata2_12_3@0",
+"t9b/matav/mata2_12_3@0"
+]
+]
+}
+},
+"SoundQueue_Push": {
+"t9b/matav/mata2_12_5/vectores/SoundQueue_Push.txt": {
+"llamadas": [
+6,
+[
+"t9b/matav/mata2_12_5@0",
+"t9b/matav/mata2_12_5@0",
+"t9b/matav/mata2_12_5@0",
+"t9b/matav/mata2_12_5@3600",
+"t9b/matav/mata2_12_5@3600",
+"t9b/matav/mata2_12_5@3600"
+]
+],
+"tail 0->1": [
+1,
+[
+"t9b/matav/mata2_12_5@0"
+]
+],
+"tail 1->2": [
+1,
+[
+"t9b/matav/mata2_12_5@0"
+]
+],
+"tail 2->3": [
+1,
+[
+"t9b/matav/mata2_12_5@0"
+]
+],
+"tail 3->4": [
+1,
+[
+"t9b/matav/mata2_12_5@3600"
+]
+],
+"tail 4->5": [
+1,
+[
+"t9b/matav/mata2_12_5@3600"
+]
+],
+"tail 5->6": [
+1,
+[
+"t9b/matav/mata2_12_5@3600"
+]
+]
+},
+"t9b/partb/partb_recoger_12_2/vectores/SoundQueue_Push.txt": {
+"llamadas": [
+6,
+[
+"t9b/partb/partb_recoger_12_2@0",
+"t9b/partb/partb_recoger_12_2@0",
+"t9b/partb/partb_recoger_12_2@0",
+"t9b/partb/partb_recoger_12_2@3600",
+"t9b/partb/partb_recoger_12_2@3600",
+"t9b/partb/partb_recoger_12_2@3600"
+]
+],
+"tail 0->1": [
+1,
+[
+"t9b/partb/partb_recoger_12_2@0"
+]
+],
+"tail 1->2": [
+1,
+[
+"t9b/partb/partb_recoger_12_2@0"
+]
+],
+"tail 2->3": [
+1,
+[
+"t9b/partb/partb_recoger_12_2@0"
+]
+],
+"tail 3->4": [
+1,
+[
+"t9b/partb/partb_recoger_12_2@3600"
+]
+],
+"tail 4->5": [
+1,
+[
+"t9b/partb/partb_recoger_12_2@3600"
+]
+],
+"tail 5->6": [
+1,
+[
+"t9b/partb/partb_recoger_12_2@3600"
+]
+]
+},
+"t9b/matav/mata2_12_2/vectores/SoundQueue_Push.txt": {
+"llamadas": [
+6,
+[
+"t9b/matav/mata2_12_2@0",
+"t9b/matav/mata2_12_2@0",
+"t9b/matav/mata2_12_2@0",
+"t9b/matav/mata2_12_2@3600",
+"t9b/matav/mata2_12_2@3600",
+"t9b/matav/mata2_12_2@3600"
+]
+],
+"tail 0->1": [
+1,
+[
+"t9b/matav/mata2_12_2@0"
+]
+],
+"tail 1->2": [
+1,
+[
+"t9b/matav/mata2_12_2@0"
+]
+],
+"tail 2->3": [
+1,
+[
+"t9b/matav/mata2_12_2@0"
+]
+],
+"tail 3->4": [
+1,
+[
+"t9b/matav/mata2_12_2@3600"
+]
+],
+"tail 4->5": [
+1,
+[
+"t9b/matav/mata2_12_2@3600"
+]
+],
+"tail 5->6": [
+1,
+[
+"t9b/matav/mata2_12_2@3600"
+]
+]
+},
+"t9b/centro/centro_12_1/vectores/SoundQueue_Push.txt": {
+"llamadas": [
+3,
+[
+"t9b/centro/centro_12_1@0",
+"t9b/centro/centro_12_1@0",
+"t9b/centro/centro_12_1@0"
+]
+],
+"tail 0->1": [
+1,
+[
+"t9b/centro/centro_12_1@0"
+]
+],
+"tail 1->2": [
+1,
+[
+"t9b/centro/centro_12_1@0"
+]
+],
+"tail 2->3": [
+1,
+[
+"t9b/centro/centro_12_1@0"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_6/vectores/SoundQueue_Push.txt": {}
+},
+"CtlAxisSetStick": {
+"t9b/matav/mata2_12_5/vectores/CtlAxisSetStick.txt": {
+"strafe_stick=0": [
+2,
+[
+"t9b/matav/mata2_12_5@2905",
+"t9b/matav/mata2_12_5@3516"
+]
+]
+},
+"t9b/partb/partb_recoger_12_2/vectores/CtlAxisSetStick.txt": {
+"strafe_stick=2": [
+1,
+[
+"t9b/partb/partb_recoger_12_2@1417"
+]
+],
+"strafe_stick=0": [
+1,
+[
+"t9b/partb/partb_recoger_12_2@2028"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075/vectores/CtlAxisSetStick.txt": {
+"strafe_stick=2": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075@2075"
+]
+]
+}
+},
+"CtlLoadSchemeAltered": {
+"t9b/partb/partb_recoger_12_2/vectores/CtlLoadSchemeAltered.txt": {
+"effect=2": [
+1,
+[
+"t9b/partb/partb_recoger_12_2@1417"
+]
+],
+"effect=0": [
+1,
+[
+"t9b/partb/partb_recoger_12_2@2028"
+]
+]
+},
+"t9b/matav/mata2_12_5/vectores/CtlLoadSchemeAltered.txt": {
+"effect=1": [
+1,
+[
+"t9b/matav/mata2_12_5@2905"
+]
+],
+"effect=0": [
+1,
+[
+"t9b/matav/mata2_12_5@3516"
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075/vectores/CtlLoadSchemeAltered.txt": {
+"effect=2": [
+1,
+[
+"t9f/vectores_t9_sin_locutor/pausa_12_5_2075@2075"
+]
+]
+}
+}
+}

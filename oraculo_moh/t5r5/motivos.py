@@ -1,7 +1,7 @@
 # Cuenta, en todas las corridas de vectores_t5, los motivos de las mutaciones que pasan (5.ª revisión de T5).
 import glob, os, re, math
 
-V = "C:/Users/Pablo/Documents/Proyectos/oraculo_moh/vectores_t5"
+V = "C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/vectores_t5"
 HIT = {5, 6, 9}
 
 
@@ -107,5 +107,5 @@ for p in sorted(glob.glob(f"{V}/*/Enemy_AlertStep.txt")):
 out.append(f"== Enemy_AlertStep con a y b: {len(al)}")
 for x in al:
     out.append(f"   {x}")
-open("C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t5r5/motivos.txt", "w", encoding="utf-8").write("\n".join(out) + "\n")
+open("C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t5r5/motivos.txt", "w", encoding="utf-8").write("\n".join(out) + "\n")
 print("\n".join(out[:12]))

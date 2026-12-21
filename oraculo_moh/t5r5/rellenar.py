@@ -2,8 +2,8 @@
 # Las 48 que solo cambian de línea recuperan la revisión de antes (t5g/funciones_antes.csv); las 6 de texto nuevo, nueva.
 import csv, io, re
 
-P = r'C:\Users\Pablo\Documents\Proyectos\auditoria_openpatterson\revision\funciones.csv'
-ANTES = r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t5g\funciones_antes.csv'
+P = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\auditoria_openpatterson\revision\funciones.csv'
+ANTES = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t5g\funciones_antes.csv'
 raw = open(P, encoding='utf-8', newline='').read()
 nl = '\r\n' if '\r\n' in raw else '\n'
 rows = list(csv.DictReader(io.StringIO(raw, newline='')))

@@ -1,14 +1,14 @@
 #!/bin/bash
 # T5R3: las trazas de regresión cambian solo por el orden de la cola (.rev() de cola_de_alerta).
-W=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/worktrees/T5R3_wt
-L=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t5r3/trazas
-M="python C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t5r3/mutar.py"
+W=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/worktrees/T5R3_wt
+L=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t5r3/trazas
+M="python C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t5r3/mutar.py"
 mkdir -p $L
 cd $W
 git checkout -- .
 export CARGO_BUILD_JOBS=2
-export CARGO_TARGET_DIR=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_wt
-export OPENPATTERSON_DISC="C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue"
+export CARGO_TARGET_DIR=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/target_revision_wt
+export OPENPATTERSON_DISC="C:/Proyectos/OpenPatterson/MOH/Medal of Honor (USA).cue"
 R=$L/resumen.txt; : > $R
 for p in piloto_1_3 piloto_4_1 piloto_7_1; do git show cc1cdd4:grabaciones/$p.traza > $L/${p}_cc1cdd4.traza; done
 $M crates/sim/src/enemigo.rs "    otros

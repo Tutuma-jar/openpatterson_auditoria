@@ -1,0 +1,50 @@
+    Finished `pruebas` profile [optimized] target(s) in 0.38s
+     Running tests\t9_partida.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9c\target_commits\pruebas\build\oraculo/4c027f9b2052a4a7\out\t9_partida-4c027f9b2052a4a7.exe)
+
+running 26 tests
+test compartment_load_now ... ok
+test decals_reset ... ok
+test inl_setup_player ... ok
+test inl_reset_player ... ok
+test obj_def_init_from_tsp ... ok
+test load_extra_obj_defs ... ok
+test match_show_results ... ok
+test player_drop_powerup ... ok
+test player_add_kills ... ok
+test player_start_death ... ok
+test player_reset ... ok
+test powerups_pause ... ok
+test player_pick_spawn_point ... ok
+test reset_level_stats ... ok
+test player_respawn ... ok
+test sound_queue_update ... FAILED
+test player_new_life ... ok
+test player_on_damage_explosion ... ok
+test obj_hurt ... ok
+test player_aim_camera ... ok
+test player_update_dead ... ok
+test player_on_damage ... ok
+test projectile_create ... ok
+test inl_ladder_check ... ok
+test player_on_damage_herida ... ok
+test player_fire has been running for over 60 seconds
+test player_fire ... ok
+
+failures:
+
+---- sound_queue_update stdout ----
+sound_queue_update: 14 llamadas
+
+thread 'sound_queue_update' (17968) panicked at tools\oraculo\tests\t9_partida.rs:81:9:
+sound_queue_update: 14 de 216
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    sound_queue_update
+
+test result: FAILED. 25 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 64.35s
+
+error: test failed, to rerun pass `-p oraculo --test t9_partida`
+error: 1 target failed:
+    `-p oraculo --test t9_partida`

@@ -1,7 +1,7 @@
 # Corre cada mutación en el worktree y apunta si la prueba falla.
-W=/c/Users/Pablo/Documents/Proyectos/oraculo_moh/worktrees/t6_mut2
-B=/c/Users/Pablo/Documents/Proyectos/oraculo_moh/t6/mut
-export CARGO_TARGET_DIR='C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t6w2' ORACULO_VECTORES='C:\Users\Pablo\Documents\Proyectos\oraculo_moh\vectores_t6' OPENPATTERSON_DISC='C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)\Medal of Honor (USA).cue'
+W=/c/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/worktrees/t6_mut2
+B=/c/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t6/mut
+export CARGO_TARGET_DIR='C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t6w2' ORACULO_VECTORES='C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\vectores_t6' OPENPATTERSON_DISC='C:\Proyectos\OpenPatterson\MOH\Medal of Honor (USA).cue'
 cd $W
 python $B/aplicar.py lista > $B/lista$TANDA.txt
 : > $B/resultados$TANDA.txt

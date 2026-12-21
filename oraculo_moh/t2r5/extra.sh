@@ -1,10 +1,10 @@
 #!/bin/bash
-cd C:/Users/Pablo/Documents/Proyectos/oraculo_moh/worktrees/T2R5_extra
+cd C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/worktrees/T2R5_extra
 export CARGO_BUILD_JOBS=4
-export CARGO_TARGET_DIR=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_antes
-export OPENPATTERSON_DISC="C:/Users/Pablo/Documents/Proyectos/Medal of Honor (USA)/Medal of Honor (USA).cue"
-export ORACULO_VECTORES=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/vectores_t2
-L=C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t2r5
+export CARGO_TARGET_DIR=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/target_revision_antes
+export OPENPATTERSON_DISC="C:/Proyectos/OpenPatterson/MOH/Medal of Honor (USA).cue"
+export ORACULO_VECTORES=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/vectores_t2
+L=C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t2r5
 : > $L/x_resumen.txt
 cargo test --release -p oraculo --test t2_m02 --no-run > $L/x_build.log 2>&1
 cargo test --release -p sim --lib --no-run >> $L/x_build.log 2>&1

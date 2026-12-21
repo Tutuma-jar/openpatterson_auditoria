@@ -1,0 +1,6 @@
+q1o FALLA (291 s): T9R8: la voz de ENFUNDAR (sonidos_guardar_recargar) con volumen 0x1_0001 [t9_recogibles rc 0 ; t9_partida rc 0 ; t9_level2p rc 0 ; t9_jugador rc 101 player_holster_weapon]
+q2o FALLA (305 s): T9R8: la voz de ENFUNDAR con variación de tono 0x3330 [t9_recogibles rc 0 ; t9_partida rc 0 ; t9_level2p rc 0 ; t9_jugador rc 101 player_holster_weapon]
+q3o PASA (363 s): T9R8: la voz de ENFUNDAR sin banderas [t9_recogibles rc 0 ; t9_partida rc 0 ; t9_level2p rc 0 ; t9_jugador rc 0 ; sim rc 0 ]
+h1o FALLA (329 s): T9R8: la voz de ENFUNDAR con alcance 1 [t9_recogibles rc 0 ; t9_partida rc 0 ; t9_level2p rc 0 ; t9_jugador rc 101 player_holster_weapon]
+h2o FALLA (369 s): T9R8: la voz de ENFUNDAR sin emisor [t9_recogibles rc 0 ; t9_partida rc 0 ; t9_level2p rc 0 ; t9_jugador rc 101 player_holster_weapon]
+fin

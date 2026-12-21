@@ -1,0 +1,67 @@
+$ cargo test --release -p oraculo --test t9_recogibles --no-fail-fast
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9D_mut\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9D_mut\crates\game)
+   Compiling render v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9D_mut\crates\render)
+   Compiling net v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9D_mut\crates\net)
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9D_mut\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9D_mut\crates\app)
+    Finished `release` profile [optimized] target(s) in 19.22s
+     Running tests\t9_recogibles.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9c\target_mut\release\build\oraculo/086f6d33caaf18bc\out\t9_recogibles-086f6d33caaf18bc.exe)
+
+running 37 tests
+test ctl_digital_set_buttons ... ok
+test ctl_load_scheme_altered ... ok
+test ctl_axis_set_stick ... ok
+test powerup_on_touch_air ... ok
+test powerup_on_touch_damage_down ... ok
+test powerup_on_touch_achilles ... ok
+test powerup_on_touch_blink ... ok
+test pickup_create_for_entity ... ok
+test powerup_init_weapon_ammo ... ok
+test powerup_init_ammo ... ok
+test powerup_expire ... ok
+test powerup_on_touch_force ... ok
+test powerup_on_touch_damage_up ... ok
+test powerup_on_touch_fire_rate ... ok
+test powerup_on_touch_drop ... ok
+test powerup_on_touch_ricochet ... ok
+test powerup_on_touch_slow ... ok
+test powerup_update ... FAILED
+test powerup_on_touch_reverse ... ok
+test powerup_announce ... ok
+test pickup_create ... ok
+test powerup_on_touch_random ... ok
+test powerup_on_touch_freeze ... ok
+test powerup_on_touch_swap_ammo ... ok
+test sound_queue_push ... ok
+test powerup_grant ... ok
+test powerup_taken ... ok
+test spawn_entity_pickup ... ok
+test powerups_resume ... ok
+test powerups_show_list ... ok
+test powerup_on_touch_ammo ... ok
+test powerup_update_hidden ... ok
+test powerup_update_falling_partida ... ok
+test powerup_update_falling ... ok
+test powerup_can_take ... ok
+test powerup_on_touch_health ... ok
+test powerups_update ... ok
+
+failures:
+
+---- powerup_update stdout ----
+
+thread 'powerup_update' (9604) panicked at tools\oraculo\tests\t9_recogibles.rs:1019:9:
+caduca_12_1_301 llamada 141 paso 1805: se borra
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    powerup_update
+
+test result: FAILED. 36 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 24.08s
+
+error: test failed, to rerun pass `-p oraculo --test t9_recogibles`
+error: 1 target failed:
+    `-p oraculo --test t9_recogibles`
+

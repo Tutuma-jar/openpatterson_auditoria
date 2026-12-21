@@ -2,7 +2,7 @@
 import os, re, subprocess
 B = os.path.dirname(os.path.abspath(__file__))
 V = os.path.join(B, 'verif')
-REPO = r'C:\Users\Pablo\Documents\Proyectos\openpatterson_rust'
+REPO = r'C:\Proyectos\OpenPatterson\openpatterson_rust'
 leer = lambda *p: open(os.path.join(*p), encoding='utf-8', errors='replace').read()
 cab = leer(B, 'informe_cabeza.md').rstrip() + '\n'
 est = leer(V, 'estado.txt').split()
@@ -49,5 +49,5 @@ out.append(leer(B, 'excepciones.md').rstrip() + '\n')
 out.append('## Tabla por función\n')
 out.append(leer(B, 'tabla_funciones.md').rstrip() + '\n')
 txt = '\n'.join(out)
-open(r'C:\Users\Pablo\Documents\Proyectos\auditoria_openpatterson\revision\informes\T8.md', 'w', encoding='utf-8').write(txt)
+open(r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\auditoria_openpatterson\revision\informes\T8.md', 'w', encoding='utf-8').write(txt)
 print(len(txt.splitlines()), 'líneas')

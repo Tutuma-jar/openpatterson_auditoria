@@ -1,0 +1,11 @@
+    Finished `pruebas` profile [optimized] target(s) in 0.36s
+     Running tests\t9_partida.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9h\target\pruebas\build\oraculo/4c027f9b2052a4a7\out\t9_partida-4c027f9b2052a4a7.exe)
+
+running 1 test
+player_on_damage_voces: 2324 llamadas, 172 golpes con daño por el camino del juego (0 sin él), 55 con dos voces
+player_on_damage_voces: 227 voces comparadas, por campo {"bank": 105, "baseVolume": 153, "obj": 208, "pitch": 97, "pitchRand": 175, "range": 44, "snd": 158}, 0 diferencias
+test player_on_damage_voces ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 33 filtered out; finished in 5.35s
+
+rc 0

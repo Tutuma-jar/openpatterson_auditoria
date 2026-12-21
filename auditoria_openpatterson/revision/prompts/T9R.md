@@ -21,10 +21,33 @@ Lee antes: el plan (Fase T), `C:\Users\Pablo\Documents\Proyectos\auditoria_openp
    `rechazada: …`.
 5. La verificación completa en el worktree pasa.
 
-Si todo está bien, pon `revisada_por = T9R` en las filas de T9. Si encuentras **cualquier error** (prueba que no
-fallaba, arreglo infiel al decomp, función mal dada por igual, excepción sin base), la tanda **se rehace**: el informe
-empieza con `VEREDICTO: SE REHACE` y la lista de errores, con todo lo necesario para que la sesión que arregla los
-corrija. Si no, empieza con `VEREDICTO: OK`.
+Si todo está bien, pon `revisada_por = T9R` en las filas de T9.
+
+### Qué bloquea y qué no (criterio decidido por Pablo el 2026-12-19)
+
+- **Bloqueante** (provoca SE REHACE): un **fallo del port** (hace otra cosa que el decomp o el nativo fiel al
+  decomp), o una **afirmación falsa** del informe o del CSV: una función dada por `igual` que no lo es, un arreglo
+  sin prueba que falle sin él, un arreglo infiel al decomp, una rama apuntada como «no corre» que sí corre, una
+  excepción sin base o una verificación que no da 0.
+- **Observación** (no bloquea): un **hueco de cobertura sin fallo detrás**, por ejemplo datos del nativo que ninguna
+  prueba compara pero cuyo valor coincide con el port, o un campo más que se podría comparar. Va en el informe en un
+  apartado «Observaciones / pendientes de cobertura», con su razón, y no provoca SE REHACE. Si sospechas que un
+  hueco esconde un fallo, **mídelo**: si hay discrepancia, es bloqueante; si coincide, es observación.
+
+### Revisión de un rehacer
+
+Si ya hubo una revisión anterior (existe `T9R.md`), esta revisión **se limita** a: los errores bloqueantes de la
+revisión anterior, los commits nuevos del rehacer (sus arreglos y sus pruebas), la verificación completa y la de cada
+commit, y una muestra acotada (la del 10 % y las excepciones) para descartar afirmaciones falsas. **No se hace un
+barrido nuevo de toda la tabla** buscando más huecos. Las mutaciones, solo sobre el código que tocan los commits
+nuevos y una muestra de las que viven; no se repite la batería entera.
+
+**Tope de 3 revisiones por tanda.** Si en la tercera quedan bloqueantes, el informe los lista y la orquestadora decide;
+lo que quede como observación pasa a una lista de pendientes de cobertura para una tanda aparte.
+
+Si encuentras algún **error bloqueante**, la tanda **se rehace**: el informe empieza con `VEREDICTO: SE REHACE` y la
+lista exacta de bloqueantes, con todo lo necesario para que la sesión que arregla los corrija (el rehacer se limitará
+a esa lista). Si no, empieza con `VEREDICTO: OK` (las observaciones no lo impiden).
 
 Tu informe va en `C:\Users\Pablo\Documents\Proyectos\auditoria_openpatterson\revision\informes\T9R.md` (si ya existía de una revisión anterior, renómbralo a
 `T9R_<n>.md` y escribe el nuevo).

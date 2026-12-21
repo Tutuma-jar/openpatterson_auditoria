@@ -1,9 +1,9 @@
 #!/bin/bash
-cd /c/Users/Pablo/Documents/Proyectos/oraculo_moh/worktrees/T7R
-export CARGO_TARGET_DIR='C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision'
-export OPENPATTERSON_DISC='C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)\Medal of Honor (USA).cue'
-export ORACULO_VECTORES='C:\Users\Pablo\Documents\Proyectos\oraculo_moh\vectores_t7'
-O=/c/Users/Pablo/Documents/Proyectos/oraculo_moh/t7r
+cd /c/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/worktrees/T7R
+export CARGO_TARGET_DIR='C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision'
+export OPENPATTERSON_DISC='C:\Proyectos\OpenPatterson\MOH\Medal of Honor (USA).cue'
+export ORACULO_VECTORES='C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\vectores_t7'
+O=/c/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t7r
 echo "HEAD $(git rev-parse --short HEAD)" > $O/resumen.txt
 cargo fmt --all -- --check > $O/fmt.log 2>&1; echo "fmt $?" >> $O/resumen.txt
 cargo clippy --workspace --all-targets -- -D warnings > $O/clippy.log 2>&1; echo "clippy $?" >> $O/resumen.txt

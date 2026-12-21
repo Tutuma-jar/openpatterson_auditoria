@@ -1,8 +1,8 @@
 # Corridas de cobertura de LEVEL2P: los 7 mapas, comandos al azar para los dos jugadores.
-cd /c/Users/Pablo/Documents/Proyectos/openpatterson_rust
-export ORACULO_TARGET='C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target'
-D='C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)\Medal of Honor (USA).cue'
-O=/c/Users/Pablo/Documents/Proyectos/oraculo_moh/t9/cob
+cd /c/Proyectos/OpenPatterson/openpatterson_rust
+export ORACULO_TARGET='C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target'
+D='C:\Proyectos\OpenPatterson\MOH\Medal of Honor (USA).cue'
+O=/c/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t9/cob
 R=target/release/replay.exe; OR=target/release/oraculo.exe
 for l in 1 2 3 4 5 6 7; do
   n=azar_12_$l

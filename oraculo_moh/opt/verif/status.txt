@@ -1,0 +1,7 @@
+ M Cargo.toml
+ M tools/oraculo/src/vectores.rs
+ M tools/oraculo/tests/t4_m04.rs
+ M tools/oraculo/tests/t5_m03.rs
+ M tools/oraculo/verificar.sh
+ M traspaso/t9r/commits.sh
+ M traspaso/t9r/verif.sh

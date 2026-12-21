@@ -1,0 +1,1 @@
+08f82f8 oraculo: Compara el empujón del golpe entre jugadores por el camino del port | fmt 0 clippy 0 wasm 0 test 0 t6_m05 0 t9_jugador 0 t9_level2p 0 t9_partida 0 t9_recogibles 0 todas 0 oraculo 0

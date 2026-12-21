@@ -87,7 +87,7 @@ R={
  'Obj_DrawAll': 'rechazada: no es solo dibujo: borra los OBJ_DELETE_OFFSCREEN y avisa a su entidad con MSG_OFFSCREEN (objects.c:1466-1472). Citar la divergencia «Nada se borra fuera de la vista»',
 }
 MAL_SIN_REVISAR={'ObjDef_Find','TransposeMatrix','Obj_UpdateMatrix','RotMatrixX'}
-P='C:/Users/Pablo/Documents/Proyectos/auditoria_openpatterson/revision/funciones.csv'
+P='C:/Proyectos/OpenPatterson/openpatterson_auditoria/auditoria_openpatterson/revision/funciones.csv'
 rows=list(csv.DictReader(open(P,encoding='utf-8',newline='')))
 fields=list(rows[0].keys())
 n=0;faltan=[];rech=0;rev=0

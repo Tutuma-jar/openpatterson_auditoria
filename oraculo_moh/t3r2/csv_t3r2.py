@@ -1,5 +1,5 @@
 import csv, io, sys
-P = r'C:\Users\Pablo\Documents\Proyectos\auditoria_openpatterson\revision\funciones.csv'
+P = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\auditoria_openpatterson\revision\funciones.csv'
 raw = open(P, encoding='utf-8', newline='').read()
 filas = list(csv.DictReader(io.StringIO(raw)))
 campos = list(filas[0].keys())

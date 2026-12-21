@@ -1,0 +1,4555 @@
+{
+"t9f/vectores_t9_sin_locutor/pot_12_1_301/pot_12_1_301.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=301",
+"esc": "5",
+"ev": {
+"clip0_en_mano": [
+3048,
+[
+"240p0",
+"241p0",
+"242p0",
+"243p0",
+"244p0",
+"245p0"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+2895,
+[
+"549p1 w=2",
+"550p1 w=2",
+"551p1 w=2",
+"552p1 w=2",
+"553p1 w=2",
+"554p1 w=2"
+]
+],
+"lanzado_empieza": [
+2,
+[
+"905p1 v=-9312,-1680112,-544752",
+"3437p1 v=-607152,-262576,-860688"
+]
+]
+},
+"spawns": [
+[
+964,
+"p1",
+[
+-184258560,
+191246336
+],
+[
+-209957465,
+-62812103
+],
+[
+-207669604,
+40440156
+],
+[
+-207690084,
+40472924
+]
+],
+[
+3470,
+"p1",
+[
+-268632064,
+-193396736
+],
+[
+-100406085,
+70807010
+],
+[
+-205736114,
+148165867
+],
+[
+-205850802,
+144925931
+]
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/lejos_12_3_6219/lejos_12_3_6219.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=2 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=303",
+"esc": "2",
+"ev": {
+"clip0_en_mano": [
+7685,
+[
+"454p0",
+"455p0",
+"456p0",
+"457p0",
+"458p0",
+"459p0"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+7588,
+[
+"600p1 w=6",
+"601p1 w=6",
+"602p1 w=6",
+"603p1 w=6",
+"604p1 w=6",
+"605p1 w=6"
+]
+],
+"lanzado_empieza": [
+1,
+[
+"1147p1 v=137576,-1719088,-189760"
+]
+]
+},
+"spawns": [
+[
+1217,
+"p1",
+[
+-335085568,
+40763392
+],
+[
+-279646209,
+251975416
+],
+[
+12058364,
+-26583646
+],
+[
+12041468,
+-25842048
+]
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_4_304/pot_12_4_304.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=0 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=304",
+"esc": "0",
+"ev": {
+"clip0_en_mano": [
+4696,
+[
+"201p1",
+"202p1",
+"203p1",
+"204p1",
+"205p1",
+"206p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+4523,
+[
+"1064p0 w=2",
+"1065p0 w=2",
+"1066p0 w=2",
+"1067p0 w=2",
+"1068p0 w=2",
+"1069p0 w=2"
+]
+],
+"lanzado_empieza": [
+3,
+[
+"1842p1 v=-725760,-742528,-87360",
+"2308p0 v=-771184,-1362176,854688",
+"3235p0 v=-514360,-723968,-474280"
+]
+]
+},
+"spawns": [
+[
+1886,
+"p1",
+[
+335669632,
+-205873152
+],
+[
+299733622,
+-53975913
+],
+[
+-39286432,
+101855140
+],
+[
+-39417504,
+102657956
+]
+],
+[
+2362,
+"p0",
+[
+126021632,
+-6545408
+],
+[
+-32482976,
+151797668
+],
+[
+185831507,
+-191647247
+],
+[
+183689395,
+-191637007
+]
+],
+[
+3278,
+"p0",
+[
+331780096,
+179757056
+],
+[
+305665233,
+12498264
+],
+[
+252565057,
+-201351288
+],
+[
+252565057,
+-201351288
+]
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_1/pot_12_1.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=101",
+"esc": "5",
+"ev": {
+"clip0_en_mano": [
+1413,
+[
+"362p0",
+"363p0",
+"364p0",
+"365p0",
+"366p0",
+"367p0"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+1209,
+[
+"1902p1 w=2",
+"1903p1 w=2",
+"1904p1 w=2",
+"1905p1 w=2",
+"1906p1 w=2",
+"1907p1 w=2"
+]
+],
+"lanzado_empieza": [
+1,
+[
+"2253p1 v=-917440,-1055744,-1475712"
+]
+]
+},
+"spawns": [
+[
+2329,
+"p1",
+[
+-184258560,
+191246336
+],
+[
+-56613537,
+-91392115
+],
+[
+-63394368,
+-32875779
+],
+[
+-61858368,
+-31167747
+]
+],
+[
+3760,
+"p0",
+[
+-177733632,
+-244973568
+],
+[
+-965252,
+-126964838
+],
+[
+-283137403,
+68758917
+],
+[
+-283139340,
+71005428
+]
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_2_302/pot_12_2_302.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=302",
+"esc": "1",
+"ev": {
+"clip0_en_mano": [
+6926,
+[
+"240p1",
+"241p1",
+"242p1",
+"243p1",
+"244p1",
+"245p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+6814,
+[
+"345p0 w=2",
+"346p0 w=2",
+"347p0 w=2",
+"348p0 w=2",
+"349p0 w=2",
+"350p0 w=2"
+]
+],
+"lanzado_empieza": [
+1,
+[
+"5215p1 v=-1194800,-350328,-1119400"
+]
+]
+},
+"spawns": [
+[
+5248,
+"p1",
+[
+-102105088,
+-407633920
+],
+[
+-209488957,
+-777317870
+],
+[
+28361859,
+-765197033
+],
+[
+28628099,
+-764680937
+]
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_4/pot_12_4.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=0 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=104",
+"esc": "0",
+"ev": {
+"clip0_en_mano": [
+6305,
+[
+"404p0",
+"405p0",
+"504p1",
+"505p1",
+"709p0",
+"710p0"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+6137,
+[
+"709p0 w=6",
+"710p0 w=6",
+"711p0 w=6",
+"712p0 w=6",
+"713p0 w=6",
+"714p0 w=6"
+]
+],
+"lanzado_empieza": [
+2,
+[
+"795p1 v=-646416,-1277536,-1384488",
+"2167p1 v=854672,-1512528,333416"
+]
+]
+},
+"spawns": [
+[
+808,
+"p1",
+[
+339013632,
+-207990784
+],
+[
+291271853,
+-88578712
+],
+[
+-39126399,
+-150126031
+],
+[
+-39126399,
+-150126031
+]
+],
+[
+2180,
+"p1",
+[
+78598144,
+181547008
+],
+[
+343258628,
+-84732178
+],
+[
+-42776177,
+-25781149
+],
+[
+-43058801,
+-25281437
+]
+]
+]
+},
+"t9b/apply/tipo_12_1_301/tipo_12_1_301.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=301",
+"esc": "5",
+"ev": {
+"clip0_en_mano": [
+3048,
+[
+"240p0",
+"241p0",
+"242p0",
+"243p0",
+"244p0",
+"245p0"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+2895,
+[
+"549p1 w=2",
+"550p1 w=2",
+"551p1 w=2",
+"552p1 w=2",
+"553p1 w=2",
+"554p1 w=2"
+]
+],
+"lanzado_empieza": [
+2,
+[
+"905p1 v=-9312,-1680112,-544752",
+"3437p1 v=-607152,-262576,-860688"
+]
+]
+},
+"spawns": [
+[
+964,
+"p1",
+[
+-184258560,
+191246336
+],
+[
+-209957465,
+-62812103
+],
+[
+-207669604,
+40440156
+],
+[
+-207690084,
+40472924
+]
+],
+[
+3470,
+"p1",
+[
+-268632064,
+-193396736
+],
+[
+-100406085,
+70807010
+],
+[
+-205736114,
+148165867
+],
+[
+-205850802,
+144925931
+]
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_3_303/pot_12_3_303.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=2 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=303",
+"esc": "2",
+"ev": {
+"clip0_en_mano": [
+7685,
+[
+"454p0",
+"455p0",
+"456p0",
+"457p0",
+"458p0",
+"459p0"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+7588,
+[
+"600p1 w=6",
+"601p1 w=6",
+"602p1 w=6",
+"603p1 w=6",
+"604p1 w=6",
+"605p1 w=6"
+]
+],
+"lanzado_empieza": [
+1,
+[
+"1147p1 v=137576,-1719088,-189760"
+]
+]
+},
+"spawns": [
+[
+1217,
+"p1",
+[
+-335085568,
+40763392
+],
+[
+-279646209,
+251975416
+],
+[
+12058364,
+-26583646
+],
+[
+12041468,
+-25842048
+]
+]
+]
+},
+"t9b/partb/partb_pot_12_1/partb_pot_12_1.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=101",
+"esc": "5",
+"ev": {
+"clip0_en_mano": [
+1413,
+[
+"362p0",
+"363p0",
+"364p0",
+"365p0",
+"366p0",
+"367p0"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+1209,
+[
+"1902p1 w=2",
+"1903p1 w=2",
+"1904p1 w=2",
+"1905p1 w=2",
+"1906p1 w=2",
+"1907p1 w=2"
+]
+],
+"lanzado_empieza": [
+1,
+[
+"2253p1 v=-917440,-1055744,-1475712"
+]
+]
+},
+"spawns": [
+[
+2329,
+"p1",
+[
+-184258560,
+191246336
+],
+[
+-56613537,
+-91392115
+],
+[
+-63394368,
+-32875779
+],
+[
+-61858368,
+-31167747
+]
+],
+[
+3760,
+"p0",
+[
+-177733632,
+-244973568
+],
+[
+-965252,
+-126964838
+],
+[
+-283137403,
+68758917
+],
+[
+-283139340,
+71005428
+]
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_2/pot_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=102",
+"esc": "1",
+"ev": {
+"clip0_en_mano": [
+6541,
+[
+"184p0",
+"185p0",
+"186p0",
+"187p0",
+"188p0",
+"189p0"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+6406,
+[
+"325p1 w=2",
+"326p1 w=2",
+"327p1 w=2",
+"328p1 w=2",
+"329p1 w=2",
+"330p1 w=2"
+]
+],
+"lanzado_empieza": [
+1,
+[
+"2819p0 v=-916120,-1389192,549672"
+]
+]
+},
+"spawns": [
+[
+2873,
+"p0",
+[
+177217536,
+-476311552
+],
+[
+-24746039,
+-769000256
+],
+[
+205586386,
+-769248409
+],
+[
+205029330,
+-771472537
+]
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_5_205/pot_12_5_205.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=205",
+"esc": "4",
+"ev": {
+"clip0_en_mano": [
+7064,
+[
+"369p0",
+"370p0",
+"371p0",
+"372p0",
+"373p0",
+"374p0"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+6947,
+[
+"383p1 w=2",
+"384p1 w=2",
+"385p1 w=2",
+"386p1 w=2",
+"387p1 w=2",
+"388p1 w=2"
+]
+],
+"lanzado_empieza": [
+4,
+[
+"671p1 v=-1398960,-276288,-1082720",
+"3076p1 v=-615000,-1526968,-334560",
+"3774p0 v=-760144,-1349728,893416",
+"4346p1 v=-418656,-1150528,-1567824"
+]
+]
+},
+"spawns": [
+[
+704,
+"p1",
+[
+-203535680,
+172793856
+],
+[
+106885280,
+-67330149
+],
+[
+65863188,
+-203531090
+],
+[
+65863188,
+-203531090
+]
+],
+[
+3143,
+"p1",
+[
+-203083776,
+172630016
+],
+[
+92150546,
+29060223
+],
+[
+32870015,
+-229961330
+],
+[
+32308863,
+-229850738
+]
+],
+[
+3828,
+"p0",
+[
+182243328,
+167976960
+],
+[
+31408871,
+-186085870
+],
+[
+-148971903,
+157586334
+],
+[
+-150921599,
+156312478
+]
+],
+[
+4407,
+"p1",
+[
+96546816,
+16457728
+],
+[
+-159859071,
+157057430
+],
+[
+99691034,
+175507727
+],
+[
+99691034,
+175507727
+]
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_4_204/pot_12_4_204.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=0 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=204",
+"esc": "0",
+"ev": {
+"clip0_en_mano": [
+7349,
+[
+"129p1",
+"130p1",
+"131p1",
+"132p1",
+"133p1",
+"134p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+7195,
+[
+"183p0 w=2",
+"184p0 w=2",
+"185p0 w=2",
+"186p0 w=2",
+"187p0 w=2",
+"188p0 w=2"
+]
+],
+"lanzado_empieza": [
+2,
+[
+"2174p0 v=1159960,-1344792,-503472",
+"6292p1 v=-1381584,-613648,-1088832"
+]
+]
+},
+"spawns": [
+[
+2248,
+"p0",
+[
+75124736,
+-206098432
+],
+[
+-29053013,
+35359812
+],
+[
+257172995,
+99318868
+],
+[
+257172995,
+99318868
+]
+],
+[
+6333,
+"p1",
+[
+125337344,
+-4493312
+],
+[
+293011310,
+-19067956
+],
+[
+172583190,
+-154960793
+],
+[
+172583190,
+-154960793
+]
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/pot_12_5/pot_12_5.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=105",
+"esc": "4",
+"ev": {
+"clip0_en_mano": [
+7159,
+[
+"240p0",
+"241p0",
+"242p0",
+"243p0",
+"244p0",
+"245p0"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+6951,
+[
+"418p0 w=2",
+"419p0 w=2",
+"420p0 w=2",
+"421p0 w=2",
+"422p0 w=2",
+"423p0 w=2"
+]
+],
+"lanzado_empieza": [
+1,
+[
+"4431p1 v=618240,-1212928,-1482880"
+]
+]
+},
+"spawns": [
+[
+4443,
+"p1",
+[
+-55635968,
+-163708928
+],
+[
+2243521,
+-57041120
+],
+[
+232706047,
+-270725194
+],
+[
+232706047,
+-270725194
+]
+]
+]
+},
+"t9b/potb/pot_12_5_305/pot_12_5_305.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=305",
+"esc": "4",
+"ev": {
+"ajn4_clip0_y_ammo0_en_mano": [
+8003,
+[
+"101p1 w=2",
+"102p1 w=2",
+"103p1 w=2",
+"104p1 w=2",
+"105p1 w=2",
+"106p1 w=2"
+]
+],
+"clip0_en_mano": [
+8093,
+[
+"101p1",
+"102p1",
+"103p1",
+"104p1",
+"105p1",
+"106p1"
+]
+],
+"lanzado_empieza": [
+2,
+[
+"1442p1 v=-642432,-1161440,1514304",
+"5006p0 v=-697600,-796928,-723200"
+]
+]
+},
+"spawns": [
+[
+1493,
+"p1",
+[
+-203288576,
+172818432
+],
+[
+72975070,
+-9215424
+],
+[
+-88400148,
+-232493703
+],
+[
+-88797460,
+-233198215
+]
+],
+[
+5051,
+"p0",
+[
+-206159872,
+174809088
+],
+[
+-90639259,
+-225183378
+],
+[
+-42630946,
+133591601
+],
+[
+-40398626,
+131236401
+]
+]
+]
+},
+"t9f/cob/pila_12_4/pila_12_4.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=0 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "0",
+"ev": {
+"clip0_en_mano": [
+6471,
+[
+"168p1",
+"169p1",
+"170p1",
+"171p1",
+"172p1",
+"173p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+6325,
+[
+"546p1 w=8",
+"547p1 w=8",
+"548p1 w=8",
+"549p1 w=8",
+"550p1 w=8",
+"551p1 w=8"
+]
+]
+},
+"spawns": []
+},
+"t9f/vectores_t9_sin_locutor/pot_12_2_202/pot_12_2_202.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=202",
+"esc": "1",
+"ev": {
+"ajn4_clip0_y_ammo0_en_mano": [
+8553,
+[
+"437p0 w=2",
+"438p0 w=2",
+"439p0 w=2",
+"440p0 w=2",
+"441p0 w=2",
+"442p0 w=2"
+]
+],
+"clip0_en_mano": [
+8630,
+[
+"437p0",
+"438p0",
+"439p0",
+"440p0",
+"441p0",
+"442p0"
+]
+],
+"lanzado_empieza": [
+1,
+[
+"1587p1 v=932800,-1408048,-704264"
+]
+]
+},
+"spawns": [
+[
+1640,
+"p1",
+[
+-102105088,
+-409731072
+],
+[
+208305908,
+-765525317
+],
+[
+-143358651,
+-710606898
+],
+[
+-143367099,
+-710772849
+]
+]
+]
+},
+"t9f/cob/pila_12_3/pila_12_3.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=2 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "2",
+"ev": {
+"clip0_en_mano": [
+6811,
+[
+"166p1",
+"167p1",
+"168p1",
+"169p1",
+"170p1",
+"171p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+6691,
+[
+"544p1 w=8",
+"545p1 w=8",
+"546p1 w=8",
+"547p1 w=8",
+"548p1 w=8",
+"549p1 w=8"
+]
+]
+},
+"spawns": []
+},
+"t9e/pila/pila_12_4/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=3 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "3",
+"ev": {
+"clip0_en_mano": [
+6526,
+[
+"168p1",
+"169p1",
+"170p1",
+"171p1",
+"172p1",
+"173p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+6417,
+[
+"546p1 w=8",
+"547p1 w=8",
+"548p1 w=8",
+"549p1 w=8",
+"550p1 w=8",
+"551p1 w=8"
+]
+],
+"ajk4_muerto_vivo_d<=300": [
+70,
+[
+"3565p0 d=243",
+"3566p0 d=300",
+"3567p0 d=280",
+"3568p0 d=259",
+"3569p0 d=239",
+"3570p0 d=219"
+]
+],
+"lanzado_empieza": [
+2,
+[
+"3566p0 v=-450256,-1510048,-976256",
+"6688p1 v=-705744,-1497568,-764208"
+]
+],
+"ajk4_muerto_vivo_d<=200": [
+55,
+[
+"3571p0 d=199",
+"3572p0 d=179",
+"3573p0 d=158",
+"3574p0 d=138",
+"3575p0 d=128",
+"3576p0 d=117"
+]
+]
+},
+"spawns": [
+[
+3626,
+"p0",
+[
+-340384768,
+-590657792
+],
+[
+6321305,
+-539113195
+],
+[
+6366369,
+-541123575
+],
+[
+6366369,
+-541123575
+]
+],
+[
+6746,
+"p1",
+[
+32661600,
+-186017056
+],
+[
+-153489868,
+-625034456
+],
+[
+-142892699,
+-649605150
+],
+[
+-142892699,
+-649605150
+]
+]
+]
+},
+"t9b/pot/pot_12_5_305/pot_12_5_305.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=305",
+"esc": "4",
+"ev": {
+"ajn4_clip0_y_ammo0_en_mano": [
+8003,
+[
+"101p1 w=2",
+"102p1 w=2",
+"103p1 w=2",
+"104p1 w=2",
+"105p1 w=2",
+"106p1 w=2"
+]
+],
+"clip0_en_mano": [
+8093,
+[
+"101p1",
+"102p1",
+"103p1",
+"104p1",
+"105p1",
+"106p1"
+]
+],
+"lanzado_empieza": [
+2,
+[
+"1442p1 v=-642432,-1161440,1514304",
+"5006p0 v=-697600,-796928,-723200"
+]
+]
+},
+"spawns": [
+[
+1493,
+"p1",
+[
+-203288576,
+172818432
+],
+[
+72975070,
+-9215424
+],
+[
+-88400148,
+-232493703
+],
+[
+-88797460,
+-233198215
+]
+],
+[
+5051,
+"p0",
+[
+-206159872,
+174809088
+],
+[
+-90639259,
+-225183378
+],
+[
+-42630946,
+133591601
+],
+[
+-40398626,
+131236401
+]
+]
+]
+},
+"t9e/pila/pila_12_3/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=2 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "2",
+"ev": {
+"clip0_en_mano": [
+6813,
+[
+"166p1",
+"167p1",
+"168p1",
+"169p1",
+"170p1",
+"171p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+6693,
+[
+"544p1 w=8",
+"545p1 w=8",
+"546p1 w=8",
+"547p1 w=8",
+"548p1 w=8",
+"549p1 w=8"
+]
+]
+},
+"spawns": []
+},
+"t9b/matav/mata2_12_2/mata2_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "1",
+"ev": {
+"clip0_en_mano": [
+5786,
+[
+"146p1",
+"147p1",
+"148p1",
+"149p1",
+"150p1",
+"151p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+5676,
+[
+"1284p1 w=8",
+"1285p1 w=8",
+"1286p1 w=8",
+"1287p1 w=8",
+"1288p1 w=8",
+"1289p1 w=8"
+]
+],
+"ajk4_muerto_vivo_d<=300": [
+56,
+[
+"1659p0 d=280",
+"1660p0 d=280",
+"1661p0 d=249",
+"1662p0 d=219",
+"1663p0 d=188",
+"1664p0 d=157"
+]
+],
+"ajk4_muerto_vivo_d<=200": [
+47,
+[
+"1663p0 d=188",
+"1664p0 d=157",
+"1665p0 d=127",
+"1666p0 d=97",
+"1667p0 d=67",
+"1668p0 d=37"
+]
+]
+},
+"spawns": [
+[
+1714,
+"p0",
+[
+28223648,
+-690070304
+],
+[
+199422559,
+-724567550
+],
+[
+210871327,
+-724551385
+],
+[
+210871327,
+-724551385
+]
+],
+[
+4714,
+"p1",
+[
+27678848,
+-691196448
+],
+[
+-102647016,
+-736061208
+],
+[
+-88084728,
+-724835214
+],
+[
+-88084728,
+-724835214
+]
+]
+]
+},
+"t9b/mata/mata_12_2/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=2 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "2",
+"ev": {
+"clip0_en_mano": [
+5621,
+[
+"146p1",
+"147p1",
+"148p1",
+"149p1",
+"150p1",
+"151p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+5477,
+[
+"524p1 w=8",
+"525p1 w=8",
+"526p1 w=8",
+"527p1 w=8",
+"528p1 w=8",
+"529p1 w=8"
+]
+]
+},
+"spawns": []
+},
+"t9e/pila/pila_12_5s7/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "4",
+"ev": {
+"clip0_en_mano": [
+7349,
+[
+"186p1",
+"187p1",
+"188p1",
+"189p1",
+"190p1",
+"191p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+7277,
+[
+"690p1 w=8",
+"691p1 w=8",
+"692p1 w=8",
+"693p1 w=8",
+"694p1 w=8",
+"695p1 w=8"
+]
+],
+"ajk4_muerto_vivo_d<=300": [
+16,
+[
+"2848p0 d=245",
+"2849p0 d=279",
+"2850p0 d=239",
+"2851p0 d=199",
+"2852p0 d=159",
+"2853p0 d=119"
+]
+],
+"ajk4_muerto_vivo_d<=200": [
+11,
+[
+"2851p0 d=199",
+"2852p0 d=159",
+"2853p0 d=119",
+"2854p0 d=80",
+"2855p0 d=40",
+"2856p0 d=7"
+]
+]
+},
+"spawns": [
+[
+2906,
+"p0",
+[
+180583008,
+169855296
+],
+[
+115856954,
+-82279954
+],
+[
+125603928,
+-31567019
+],
+[
+125603928,
+-31567019
+]
+]
+]
+},
+"t9b/mata/mata_12_1/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "1",
+"ev": {
+"clip0_en_mano": [
+5787,
+[
+"146p1",
+"147p1",
+"148p1",
+"149p1",
+"150p1",
+"151p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+5677,
+[
+"1284p1 w=8",
+"1285p1 w=8",
+"1286p1 w=8",
+"1287p1 w=8",
+"1288p1 w=8",
+"1289p1 w=8"
+]
+],
+"ajk4_muerto_vivo_d<=300": [
+56,
+[
+"1659p0 d=280",
+"1660p0 d=280",
+"1661p0 d=249",
+"1662p0 d=219",
+"1663p0 d=188",
+"1664p0 d=157"
+]
+],
+"ajk4_muerto_vivo_d<=200": [
+47,
+[
+"1663p0 d=188",
+"1664p0 d=157",
+"1665p0 d=127",
+"1666p0 d=97",
+"1667p0 d=67",
+"1668p0 d=37"
+]
+]
+},
+"spawns": [
+[
+1714,
+"p0",
+[
+28223648,
+-690070304
+],
+[
+199422559,
+-724567550
+],
+[
+210871327,
+-724551385
+],
+[
+210871327,
+-724551385
+]
+],
+[
+4714,
+"p1",
+[
+27678848,
+-691196448
+],
+[
+-102647016,
+-736061208
+],
+[
+-88084728,
+-724835214
+],
+[
+-88084728,
+-724835214
+]
+]
+]
+},
+"t9e/expira/expira_12_5_2729/expira_12_5_2729.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "4",
+"ev": {
+"clip0_en_mano": [
+4185,
+[
+"154p1",
+"155p1",
+"156p1",
+"157p1",
+"158p1",
+"159p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+4075,
+[
+"690p1 w=8",
+"691p1 w=8",
+"692p1 w=8",
+"693p1 w=8",
+"694p1 w=8",
+"695p1 w=8"
+]
+],
+"ajk4_muerto_vivo_d<=300": [
+119,
+[
+"1236p0 d=265",
+"2074p0 d=245",
+"2075p0 d=298",
+"2076p0 d=280",
+"2077p0 d=261",
+"2078p0 d=243"
+]
+],
+"lanzado_empieza": [
+2,
+[
+"2075p0 v=449160,-1466992,-907776",
+"5304p1 v=99728,-1555632,-1110016"
+]
+],
+"ajk4_muerto_vivo_d<=200": [
+19,
+[
+"2115p0 d=191",
+"3531p0 d=188",
+"3532p0 d=173",
+"3533p0 d=159",
+"3534p0 d=144",
+"3535p0 d=147"
+]
+]
+},
+"spawns": [
+[
+1314,
+"p0",
+[
+-56008416,
+-162138144
+],
+[
+81976996,
+-93220546
+],
+[
+101431291,
+-82097906
+],
+[
+101431291,
+-82097906
+]
+],
+[
+2130,
+"p0",
+[
+-55380192,
+-162299904
+],
+[
+136687223,
+-139428941
+],
+[
+111665434,
+-124790932
+],
+[
+111665434,
+-124790932
+]
+],
+[
+3618,
+"p0",
+[
+-203553888,
+174814112
+],
+[
+-30553273,
+-188327014
+],
+[
+-9707622,
+-203829073
+],
+[
+-11677798,
+-202657617
+]
+],
+[
+5327,
+"p1",
+[
+-203683488,
+172221408
+],
+[
+-173852689,
+-233699212
+],
+[
+-141413261,
+-231990517
+],
+[
+-141413261,
+-231990517
+]
+]
+]
+},
+"t9e/pila/pila_12_5/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "4",
+"ev": {
+"clip0_en_mano": [
+4186,
+[
+"154p1",
+"155p1",
+"156p1",
+"157p1",
+"158p1",
+"159p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+4076,
+[
+"690p1 w=8",
+"691p1 w=8",
+"692p1 w=8",
+"693p1 w=8",
+"694p1 w=8",
+"695p1 w=8"
+]
+],
+"ajk4_muerto_vivo_d<=300": [
+119,
+[
+"1236p0 d=265",
+"2074p0 d=245",
+"2075p0 d=298",
+"2076p0 d=280",
+"2077p0 d=261",
+"2078p0 d=243"
+]
+],
+"lanzado_empieza": [
+2,
+[
+"2075p0 v=449160,-1466992,-907776",
+"5304p1 v=99728,-1555632,-1110016"
+]
+],
+"ajk4_muerto_vivo_d<=200": [
+19,
+[
+"2115p0 d=191",
+"3531p0 d=188",
+"3532p0 d=173",
+"3533p0 d=159",
+"3534p0 d=144",
+"3535p0 d=147"
+]
+]
+},
+"spawns": [
+[
+1314,
+"p0",
+[
+-56008416,
+-162138144
+],
+[
+81976996,
+-93220546
+],
+[
+101431291,
+-82097906
+],
+[
+101431291,
+-82097906
+]
+],
+[
+2130,
+"p0",
+[
+-55380192,
+-162299904
+],
+[
+136687223,
+-139428941
+],
+[
+111665434,
+-124790932
+],
+[
+111665434,
+-124790932
+]
+],
+[
+3618,
+"p0",
+[
+-203553888,
+174814112
+],
+[
+-30553273,
+-188327014
+],
+[
+-9707622,
+-203829073
+],
+[
+-11677798,
+-202657617
+]
+],
+[
+5327,
+"p1",
+[
+-203683488,
+172221408
+],
+[
+-173852689,
+-233699212
+],
+[
+-141413261,
+-231990517
+],
+[
+-141413261,
+-231990517
+]
+]
+]
+},
+"t9f/cob/pila_12_5s7/pila_12_5s7.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "4",
+"ev": {
+"clip0_en_mano": [
+7347,
+[
+"186p1",
+"187p1",
+"188p1",
+"189p1",
+"190p1",
+"191p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+7275,
+[
+"690p1 w=8",
+"691p1 w=8",
+"692p1 w=8",
+"693p1 w=8",
+"694p1 w=8",
+"695p1 w=8"
+]
+],
+"ajk4_muerto_vivo_d<=300": [
+16,
+[
+"2848p0 d=245",
+"2849p0 d=279",
+"2850p0 d=239",
+"2851p0 d=199",
+"2852p0 d=159",
+"2853p0 d=119"
+]
+],
+"ajk4_muerto_vivo_d<=200": [
+11,
+[
+"2851p0 d=199",
+"2852p0 d=159",
+"2853p0 d=119",
+"2854p0 d=80",
+"2855p0 d=40",
+"2856p0 d=7"
+]
+]
+},
+"spawns": [
+[
+2906,
+"p0",
+[
+180583008,
+169855296
+],
+[
+115856954,
+-82279954
+],
+[
+125603928,
+-31567019
+],
+[
+125603928,
+-31567019
+]
+]
+]
+},
+"t9b/matav/mata2_12_3/mata2_12_3.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=2 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "2",
+"ev": {
+"clip0_en_mano": [
+5620,
+[
+"146p1",
+"147p1",
+"148p1",
+"149p1",
+"150p1",
+"151p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+5476,
+[
+"524p1 w=8",
+"525p1 w=8",
+"526p1 w=8",
+"527p1 w=8",
+"528p1 w=8",
+"529p1 w=8"
+]
+]
+},
+"spawns": []
+},
+"t9c/e4/prueba/t.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "1",
+"ev": {
+"clip0_en_mano": [
+4571,
+[
+"146p1",
+"147p1",
+"148p1",
+"149p1",
+"150p1",
+"151p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+4379,
+[
+"1622p1 w=8",
+"1623p1 w=8",
+"1624p1 w=8",
+"1625p1 w=8",
+"1626p1 w=8",
+"1627p1 w=8"
+]
+]
+},
+"spawns": []
+},
+"t9b/mata/mata_12_4/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "4",
+"ev": {
+"clip0_en_mano": [
+7331,
+[
+"154p1",
+"155p1",
+"156p1",
+"157p1",
+"158p1",
+"159p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+7187,
+[
+"1252p1 w=8",
+"1253p1 w=8",
+"1254p1 w=8",
+"1255p1 w=8",
+"1256p1 w=8",
+"1257p1 w=8"
+]
+],
+"ajk4_muerto_vivo_d<=300": [
+29,
+[
+"1545p0 d=246",
+"1546p0 d=285",
+"1547p0 d=251",
+"1548p0 d=217",
+"1549p0 d=183",
+"1550p0 d=148"
+]
+],
+"ajk4_muerto_vivo_d<=200": [
+9,
+[
+"1549p0 d=183",
+"1550p0 d=148",
+"1551p0 d=123",
+"1552p0 d=119",
+"1553p0 d=115",
+"1554p0 d=129"
+]
+],
+"lanzado_empieza": [
+2,
+[
+"2905p0 v=-269248,-1494032,-903904",
+"4594p1 v=-105024,-1575568,-1010856"
+]
+]
+},
+"spawns": [
+[
+1619,
+"p0",
+[
+-52365216,
+171287872
+],
+[
+81287104,
+-147000492
+],
+[
+102854303,
+-150335678
+],
+[
+102854303,
+-150335678
+]
+],
+[
+2917,
+"p0",
+[
+-53023392,
+169411712
+],
+[
+2240517,
+-134150567
+],
+[
+11495054,
+-142769882
+],
+[
+11495054,
+-142769882
+]
+],
+[
+4617,
+"p1",
+[
+182964416,
+169135968
+],
+[
+10063436,
+-76063334
+],
+[
+2298997,
+-49013560
+],
+[
+2298997,
+-49013560
+]
+]
+]
+},
+"t9b/rec/rec_12_1/rec_12_1.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "5",
+"ev": {
+"clip0_en_mano": [
+5424,
+[
+"146p1",
+"147p1",
+"148p1",
+"149p1",
+"150p1",
+"151p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+5267,
+[
+"582p1 w=8",
+"583p1 w=8",
+"584p1 w=8",
+"585p1 w=8",
+"586p1 w=8",
+"587p1 w=8"
+]
+]
+},
+"spawns": []
+},
+"t9b/rec/rec_12_2/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=2 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "2",
+"ev": {
+"clip0_en_mano": [
+4561,
+[
+"146p1",
+"147p1",
+"148p1",
+"149p1",
+"150p1",
+"151p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+4477,
+[
+"524p1 w=8",
+"525p1 w=8",
+"526p1 w=8",
+"527p1 w=8",
+"528p1 w=8",
+"529p1 w=8"
+]
+],
+"ajk4_muerto_vivo_d<=300": [
+1,
+[
+"4936p0 d=285"
+]
+],
+"lanzado_empieza": [
+1,
+[
+"4937p0 v=1129960,-1531888,-183352"
+]
+]
+},
+"spawns": [
+[
+4964,
+"p0",
+[
+-330853088,
+339745920
+],
+[
+-283214001,
+82377479
+],
+[
+-279345092,
+121704813
+],
+[
+-279345092,
+121704813
+]
+]
+]
+},
+"t9b/matav/mata2_12_5/mata2_12_5.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "4",
+"ev": {
+"clip0_en_mano": [
+7329,
+[
+"154p1",
+"155p1",
+"156p1",
+"157p1",
+"158p1",
+"159p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+7185,
+[
+"1252p1 w=8",
+"1253p1 w=8",
+"1254p1 w=8",
+"1255p1 w=8",
+"1256p1 w=8",
+"1257p1 w=8"
+]
+],
+"ajk4_muerto_vivo_d<=300": [
+29,
+[
+"1545p0 d=246",
+"1546p0 d=285",
+"1547p0 d=251",
+"1548p0 d=217",
+"1549p0 d=183",
+"1550p0 d=148"
+]
+],
+"ajk4_muerto_vivo_d<=200": [
+9,
+[
+"1549p0 d=183",
+"1550p0 d=148",
+"1551p0 d=123",
+"1552p0 d=119",
+"1553p0 d=115",
+"1554p0 d=129"
+]
+],
+"lanzado_empieza": [
+2,
+[
+"2905p0 v=-269248,-1494032,-903904",
+"4594p1 v=-105024,-1575568,-1010856"
+]
+]
+},
+"spawns": [
+[
+1619,
+"p0",
+[
+-52365216,
+171287872
+],
+[
+81287104,
+-147000492
+],
+[
+102854303,
+-150335678
+],
+[
+102854303,
+-150335678
+]
+],
+[
+2917,
+"p0",
+[
+-53023392,
+169411712
+],
+[
+2240517,
+-134150567
+],
+[
+11495054,
+-142769882
+],
+[
+11495054,
+-142769882
+]
+],
+[
+4617,
+"p1",
+[
+182964416,
+169135968
+],
+[
+10063436,
+-76063334
+],
+[
+2298997,
+-49013560
+],
+[
+2298997,
+-49013560
+]
+]
+]
+},
+"t9b/mata/mata_12_5/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "5",
+"ev": {
+"clip0_en_mano": [
+5033,
+[
+"148p1",
+"149p1",
+"150p1",
+"151p1",
+"152p1",
+"153p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+4960,
+[
+"526p1 w=8",
+"527p1 w=8",
+"528p1 w=8",
+"529p1 w=8",
+"530p1 w=8",
+"531p1 w=8"
+]
+]
+},
+"spawns": []
+},
+"t9b/mata/mata_12_3/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=3 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "3",
+"ev": {
+"clip0_en_mano": [
+10485,
+[
+"148p1",
+"149p1",
+"150p1",
+"151p1",
+"152p1",
+"153p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+10413,
+[
+"526p1 w=8",
+"527p1 w=8",
+"528p1 w=8",
+"529p1 w=8",
+"530p1 w=8",
+"531p1 w=8"
+]
+]
+},
+"spawns": []
+},
+"t9b/apply/mata2_12_6/mata2_12_6.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=3 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "3",
+"ev": {
+"clip0_en_mano": [
+10483,
+[
+"148p1",
+"149p1",
+"150p1",
+"151p1",
+"152p1",
+"153p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+10411,
+[
+"526p1 w=8",
+"527p1 w=8",
+"528p1 w=8",
+"529p1 w=8",
+"530p1 w=8",
+"531p1 w=8"
+]
+]
+},
+"spawns": []
+},
+"t9b/matav/mata2_12_4/mata2_12_4.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=0 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "0",
+"ev": {
+"clip0_en_mano": [
+7797,
+[
+"148p1",
+"149p1",
+"150p1",
+"151p1",
+"152p1",
+"153p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+7614,
+[
+"526p1 w=8",
+"527p1 w=8",
+"528p1 w=8",
+"529p1 w=8",
+"530p1 w=8",
+"531p1 w=8"
+]
+]
+},
+"spawns": []
+},
+"t9b/radar/radar_12_3/radar_12_3.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=2 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "2",
+"ev": {
+"clip0_en_mano": [
+4560,
+[
+"146p1",
+"147p1",
+"148p1",
+"149p1",
+"150p1",
+"151p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+4476,
+[
+"524p1 w=8",
+"525p1 w=8",
+"526p1 w=8",
+"527p1 w=8",
+"528p1 w=8",
+"529p1 w=8"
+]
+],
+"ajk4_muerto_vivo_d<=300": [
+1,
+[
+"4936p0 d=285"
+]
+],
+"lanzado_empieza": [
+1,
+[
+"4937p0 v=1129960,-1531888,-183352"
+]
+]
+},
+"spawns": [
+[
+4964,
+"p0",
+[
+-330853088,
+339745920
+],
+[
+-283214001,
+82377479
+],
+[
+-279345092,
+121704813
+],
+[
+-279345092,
+121704813
+]
+]
+]
+},
+"t9e/pila/pila_12_2/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "1",
+"ev": {
+"clip0_en_mano": [
+7401,
+[
+"146p1",
+"147p1",
+"148p1",
+"149p1",
+"150p1",
+"151p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+7329,
+[
+"610p1 w=8",
+"611p1 w=8",
+"612p1 w=8",
+"613p1 w=8",
+"614p1 w=8",
+"615p1 w=8"
+]
+],
+"ajk4_muerto_vivo_d<=300": [
+18,
+[
+"632p0 d=282",
+"673p0 d=292",
+"674p0 d=261",
+"675p0 d=226",
+"676p0 d=192",
+"677p0 d=159"
+]
+],
+"lanzado_empieza": [
+2,
+[
+"633p0 v=283400,-1530088,-1015880",
+"1237p0 v=388416,-1431840,-1165248"
+]
+],
+"ajk4_muerto_vivo_d<=200": [
+10,
+[
+"676p0 d=192",
+"677p0 d=159",
+"678p0 d=125",
+"679p0 d=95",
+"680p0 d=81",
+"681p0 d=76"
+]
+]
+},
+"spawns": [
+[
+690,
+"p0",
+[
+209819680,
+-761732352
+],
+[
+-54110557,
+-730652764
+],
+[
+-33013114,
+-724772898
+],
+[
+-35282298,
+-724775970
+]
+],
+[
+1292,
+"p0",
+[
+180218048,
+-476561888
+],
+[
+208432125,
+-761315519
+],
+[
+91214753,
+-724655029
+],
+[
+93295521,
+-724664757
+]
+]
+]
+},
+"t9e/expira/expira_12_2_1292/expira_12_2_1292.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "1",
+"ev": {
+"clip0_en_mano": [
+7399,
+[
+"146p1",
+"147p1",
+"148p1",
+"149p1",
+"150p1",
+"151p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+7327,
+[
+"610p1 w=8",
+"611p1 w=8",
+"612p1 w=8",
+"613p1 w=8",
+"614p1 w=8",
+"615p1 w=8"
+]
+],
+"ajk4_muerto_vivo_d<=300": [
+18,
+[
+"632p0 d=282",
+"673p0 d=292",
+"674p0 d=261",
+"675p0 d=226",
+"676p0 d=192",
+"677p0 d=159"
+]
+],
+"lanzado_empieza": [
+2,
+[
+"633p0 v=283400,-1530088,-1015880",
+"1237p0 v=388416,-1431840,-1165248"
+]
+],
+"ajk4_muerto_vivo_d<=200": [
+10,
+[
+"676p0 d=192",
+"677p0 d=159",
+"678p0 d=125",
+"679p0 d=95",
+"680p0 d=81",
+"681p0 d=76"
+]
+]
+},
+"spawns": [
+[
+690,
+"p0",
+[
+209819680,
+-761732352
+],
+[
+-54110557,
+-730652764
+],
+[
+-33013114,
+-724772898
+],
+[
+-35282298,
+-724775970
+]
+],
+[
+1292,
+"p0",
+[
+180218048,
+-476561888
+],
+[
+208432125,
+-761315519
+],
+[
+91214753,
+-724655029
+],
+[
+93295521,
+-724664757
+]
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/reinicio_12_1_2524/reinicio_12_1_2524.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 dificultad=1 semilla=11",
+"esc": "5",
+"ev": {
+"clip0_en_mano": [
+1778,
+[
+"751p1",
+"752p1",
+"1036p1",
+"1037p1",
+"1038p1",
+"1039p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+1698,
+[
+"1036p1 w=6",
+"1037p1 w=6",
+"1038p1 w=6",
+"1039p1 w=6",
+"1040p1 w=6",
+"1041p1 w=6"
+]
+],
+"lanzado_empieza": [
+1,
+[
+"2507p0 v=755008,-1218304,-1473872"
+]
+]
+},
+"spawns": [
+[
+2525,
+"p0",
+[
+84958592,
+-23293952
+],
+[
+-283045309,
+123294526
+],
+[
+-175205890,
+-99793075
+],
+[
+-176696834,
+-101533875
+]
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_1/azar_12_1.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 dificultad=1 semilla=11",
+"esc": "5",
+"ev": {
+"clip0_en_mano": [
+1778,
+[
+"751p1",
+"752p1",
+"1036p1",
+"1037p1",
+"1038p1",
+"1039p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+1698,
+[
+"1036p1 w=6",
+"1037p1 w=6",
+"1038p1 w=6",
+"1039p1 w=6",
+"1040p1 w=6",
+"1041p1 w=6"
+]
+],
+"lanzado_empieza": [
+1,
+[
+"2507p0 v=755008,-1218304,-1473872"
+]
+]
+},
+"spawns": [
+[
+2525,
+"p0",
+[
+84958592,
+-23293952
+],
+[
+-283045309,
+123294526
+],
+[
+-175205890,
+-99793075
+],
+[
+-176696834,
+-101533875
+]
+]
+]
+},
+"t9b/dig/dig_12_1/dig_12_1.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=11",
+"esc": "5",
+"ev": {
+"clip0_en_mano": [
+1790,
+[
+"751p1",
+"752p1",
+"1036p1",
+"1037p1",
+"1038p1",
+"1039p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+1698,
+[
+"1036p1 w=6",
+"1037p1 w=6",
+"1038p1 w=6",
+"1039p1 w=6",
+"1040p1 w=6",
+"1041p1 w=6"
+]
+]
+},
+"spawns": []
+},
+"t9f/vectores_t9_sin_locutor/azar_12_4/azar_12_4.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=0 personaje1=1 personaje2=0 limite=0 armas=0 dificultad=1 semilla=14",
+"esc": "0",
+"ev": {
+"clip0_en_mano": [
+1758,
+[
+"301p0",
+"302p0",
+"446p1",
+"447p1",
+"448p1",
+"449p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+1638,
+[
+"797p0 w=6",
+"798p0 w=6",
+"799p0 w=6",
+"800p0 w=6",
+"801p0 w=6",
+"802p0 w=6"
+]
+],
+"lanzado_empieza": [
+2,
+[
+"1651p1 v=-231768,-532912,-1140048",
+"3154p1 v=1134016,-1369544,479024"
+]
+]
+},
+"spawns": [
+[
+1688,
+"p1",
+[
+331628544,
+180088832
+],
+[
+209514683,
+119689166
+],
+[
+-34976570,
+104811885
+],
+[
+-34976570,
+104811885
+]
+],
+[
+3175,
+"p1",
+[
+77189312,
+-205721600
+],
+[
+321281106,
+133000269
+],
+[
+-39552440,
+130776495
+],
+[
+-39512482,
+133801479
+]
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_5/azar_12_5.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 dificultad=1 semilla=15",
+"esc": "4",
+"ev": {
+"clip0_en_mano": [
+2254,
+[
+"257p1",
+"258p1",
+"259p1",
+"260p1",
+"261p1",
+"262p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+2139,
+[
+"457p0 w=2",
+"458p0 w=2",
+"459p0 w=2",
+"460p0 w=2",
+"461p0 w=2",
+"462p0 w=2"
+]
+],
+"lanzado_empieza": [
+1,
+[
+"2579p1 v=-599840,-1428512,-432928"
+]
+]
+},
+"spawns": [
+[
+2634,
+"p1",
+[
+-203292672,
+172818432
+],
+[
+70050893,
+-70203034
+],
+[
+11299256,
+-113498342
+],
+[
+11296440,
+-113686620
+]
+]
+]
+},
+"t9b/rec/rec_12_2/rec_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "1",
+"ev": {
+"clip0_en_mano": [
+3510,
+[
+"146p1",
+"147p1",
+"148p1",
+"149p1",
+"150p1",
+"151p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+3378,
+[
+"1622p1 w=8",
+"1623p1 w=8",
+"1624p1 w=8",
+"1625p1 w=8",
+"1626p1 w=8",
+"1627p1 w=8"
+]
+]
+},
+"spawns": []
+},
+"t9b/dig/dig_12_5/dig_12_5.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=15",
+"esc": "4",
+"ev": {
+"clip0_en_mano": [
+2675,
+[
+"257p1",
+"258p1",
+"259p1",
+"260p1",
+"261p1",
+"262p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+2575,
+[
+"457p0 w=2",
+"458p0 w=2",
+"459p0 w=2",
+"460p0 w=2",
+"461p0 w=2",
+"462p0 w=2"
+]
+],
+"lanzado_empieza": [
+1,
+[
+"2849p1 v=-1125480,-1224928,-1315320"
+]
+]
+},
+"spawns": [
+[
+2900,
+"p1",
+[
+-54837248,
+171741184
+],
+[
+8825013,
+-22149351
+],
+[
+2295790,
+-81788270
+],
+[
+2309359,
+-81382766
+]
+]
+]
+},
+"t9b/dig/dig_12_4/dig_12_4.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=0 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=14",
+"esc": "0",
+"ev": {
+"clip0_en_mano": [
+2158,
+[
+"301p0",
+"302p0",
+"446p1",
+"447p1",
+"448p1",
+"449p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+2050,
+[
+"797p0 w=6",
+"798p0 w=6",
+"799p0 w=6",
+"800p0 w=6",
+"801p0 w=6",
+"802p0 w=6"
+]
+],
+"lanzado_empieza": [
+1,
+[
+"1651p1 v=-229040,-562592,-961968"
+]
+]
+},
+"spawns": [
+[
+1689,
+"p1",
+[
+74727424,
+-205787136
+],
+[
+217098173,
+117280196
+],
+[
+-35021557,
+101294173
+],
+[
+-35021557,
+101294173
+]
+]
+]
+},
+"t9b/apply/recoger_12_2/recoger_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "1",
+"ev": {
+"clip0_en_mano": [
+7227,
+[
+"146p1",
+"147p1",
+"148p1",
+"149p1",
+"150p1",
+"151p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+7131,
+[
+"582p1 w=8",
+"583p1 w=8",
+"584p1 w=8",
+"585p1 w=8",
+"586p1 w=8",
+"587p1 w=8"
+]
+],
+"lanzado_empieza": [
+1,
+[
+"1417p0 v=378624,-1470464,1153280"
+]
+]
+},
+"spawns": [
+[
+1429,
+"p0",
+[
+180164672,
+-476312096
+],
+[
+-50953338,
+-724811309
+],
+[
+-67895331,
+-734045766
+],
+[
+-67895331,
+-734045766
+]
+]
+]
+},
+"t9b/apply/dig_12_3/dig_12_3.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=2 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=13",
+"esc": "2",
+"ev": {
+"clip0_en_mano": [
+2956,
+[
+"327p1",
+"328p1",
+"435p0",
+"436p0",
+"437p0",
+"438p0"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+2920,
+[
+"645p1 w=6",
+"646p1 w=6",
+"647p1 w=6",
+"648p1 w=6",
+"649p1 w=6",
+"650p1 w=6"
+]
+]
+},
+"spawns": []
+},
+"t9b/rec/rec_12_1/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "1",
+"ev": {
+"clip0_en_mano": [
+7229,
+[
+"146p1",
+"147p1",
+"148p1",
+"149p1",
+"150p1",
+"151p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+7133,
+[
+"582p1 w=8",
+"583p1 w=8",
+"584p1 w=8",
+"585p1 w=8",
+"586p1 w=8",
+"587p1 w=8"
+]
+],
+"lanzado_empieza": [
+1,
+[
+"1417p0 v=378624,-1470464,1153280"
+]
+]
+},
+"spawns": [
+[
+1429,
+"p0",
+[
+180164672,
+-476312096
+],
+[
+-50953338,
+-724811309
+],
+[
+-67895331,
+-734045766
+],
+[
+-67895331,
+-734045766
+]
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/azar_12_7/azar_12_7.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=6 personaje1=1 personaje2=0 limite=0 armas=0 dificultad=1 semilla=17",
+"esc": "6",
+"ev": {
+"clip0_en_mano": [
+2653,
+[
+"387p1",
+"388p1",
+"436p0",
+"437p0",
+"438p0",
+"439p0"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+2563,
+[
+"722p1 w=2",
+"723p1 w=2",
+"724p1 w=2",
+"725p1 w=2",
+"726p1 w=2",
+"727p1 w=2"
+]
+]
+},
+"spawns": []
+},
+"t9f/vectores_t9_sin_locutor/azar_12_2/azar_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 dificultad=1 semilla=12",
+"esc": "1",
+"ev": {
+"clip0_en_mano": [
+3139,
+[
+"170p1",
+"171p1",
+"172p1",
+"173p1",
+"174p1",
+"175p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+3013,
+[
+"776p1 w=8",
+"777p1 w=8",
+"778p1 w=8",
+"779p1 w=8",
+"780p1 w=8",
+"781p1 w=8"
+]
+],
+"lanzado_empieza": [
+1,
+[
+"3292p1 v=-866232,-1280848,1427184"
+]
+]
+},
+"spawns": [
+[
+3304,
+"p1",
+[
+-102105088,
+-407633920
+],
+[
+250895088,
+-757038420
+],
+[
+-207606257,
+-779534929
+],
+[
+-207606257,
+-779534929
+]
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/bazuca_12_3_1432/bazuca_12_3_1432.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=2 personaje1=1 personaje2=0 limite=0 armas=0 dificultad=1 semilla=13",
+"esc": "2",
+"ev": {
+"clip0_en_mano": [
+2956,
+[
+"327p1",
+"328p1",
+"435p0",
+"436p0",
+"437p0",
+"438p0"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+2920,
+[
+"645p1 w=6",
+"646p1 w=6",
+"647p1 w=6",
+"648p1 w=6",
+"649p1 w=6",
+"650p1 w=6"
+]
+]
+},
+"spawns": []
+},
+"t9f/vectores_t9_sin_locutor/level2p_12_1/level2p_12_1.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 dificultad=1 semilla=1",
+"esc": "5",
+"ev": {
+"clip0_en_mano": [
+332,
+[
+"144p1",
+"145p1",
+"146p1",
+"147p1",
+"148p1",
+"149p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+268,
+[
+"1532p0 w=8",
+"1533p0 w=8",
+"1534p0 w=8",
+"1535p0 w=8",
+"1536p0 w=8",
+"1537p0 w=8"
+]
+]
+},
+"spawns": []
+},
+"t9b/dig/dig_12_6/dig_12_6.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=3 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=16",
+"esc": "3",
+"ev": {
+"clip0_en_mano": [
+3128,
+[
+"294p1",
+"295p1",
+"296p0",
+"296p1",
+"297p0",
+"297p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+3078,
+[
+"428p0 w=2",
+"429p0 w=2",
+"430p0 w=2",
+"431p0 w=2",
+"432p0 w=2",
+"433p0 w=2"
+]
+]
+},
+"spawns": []
+},
+"t9b/dig/dig_12_3/dig_12_3.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=2 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=13",
+"esc": "2",
+"ev": {
+"clip0_en_mano": [
+2956,
+[
+"327p1",
+"328p1",
+"435p0",
+"436p0",
+"437p0",
+"438p0"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+2920,
+[
+"645p1 w=6",
+"646p1 w=6",
+"647p1 w=6",
+"648p1 w=6",
+"649p1 w=6",
+"650p1 w=6"
+]
+]
+},
+"spawns": []
+},
+"t9b/dig/dig_12_2/dig_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=12",
+"esc": "1",
+"ev": {
+"clip0_en_mano": [
+3139,
+[
+"170p1",
+"171p1",
+"172p1",
+"173p1",
+"174p1",
+"175p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+3013,
+[
+"776p1 w=8",
+"777p1 w=8",
+"778p1 w=8",
+"779p1 w=8",
+"780p1 w=8",
+"781p1 w=8"
+]
+],
+"lanzado_empieza": [
+1,
+[
+"3292p1 v=-875696,-1283808,1426352"
+]
+]
+},
+"spawns": [
+[
+3304,
+"p1",
+[
+179830784,
+-476119040
+],
+[
+250884446,
+-757038331
+],
+[
+-208775517,
+-779806351
+],
+[
+-208775517,
+-779806351
+]
+]
+]
+},
+"t9c/e4/prueba/t0.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 dificultad=1 semilla=1",
+"esc": "1",
+"ev": {
+"clip0_en_mano": [
+424,
+[
+"146p1",
+"147p1",
+"148p1",
+"149p1",
+"150p1",
+"151p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+376,
+[
+"1284p1 w=8",
+"1285p1 w=8",
+"1286p1 w=8",
+"1287p1 w=8",
+"1288p1 w=8",
+"1289p1 w=8"
+]
+],
+"ajk4_muerto_vivo_d<=300": [
+16,
+[
+"1659p0 d=280",
+"1660p0 d=280",
+"1661p0 d=239",
+"1662p0 d=199",
+"1663p0 d=158",
+"1664p0 d=117"
+]
+],
+"ajk4_muerto_vivo_d<=200": [
+11,
+[
+"1662p0 d=199",
+"1663p0 d=158",
+"1664p0 d=117",
+"1665p0 d=77",
+"1666p0 d=43",
+"1667p0 d=25"
+]
+]
+},
+"spawns": [
+[
+1714,
+"p0",
+[
+-215177056,
+-747414304
+],
+[
+199490079,
+-742016510
+],
+[
+210871327,
+-724551385
+],
+[
+210871327,
+-724551385
+]
+]
+]
+},
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1/apuntar_level2p_12_1.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 dificultad=1 semilla=1",
+"esc": "5",
+"ev": {
+"clip0_en_mano": [
+137,
+[
+"144p1",
+"145p1",
+"146p1",
+"147p1",
+"148p1",
+"149p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+73,
+[
+"1727p0 w=8",
+"1728p0 w=8",
+"1729p0 w=8",
+"1730p0 w=8",
+"1731p0 w=8",
+"1732p0 w=8"
+]
+]
+},
+"spawns": []
+},
+"t9f/vectores_t9_sin_locutor/azar_12_3/azar_12_3.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=2 personaje1=1 personaje2=0 limite=0 armas=0 dificultad=1 semilla=13",
+"esc": "2",
+"ev": {
+"clip0_en_mano": [
+2956,
+[
+"327p1",
+"328p1",
+"435p0",
+"436p0",
+"437p0",
+"438p0"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+2920,
+[
+"645p1 w=6",
+"646p1 w=6",
+"647p1 w=6",
+"648p1 w=6",
+"649p1 w=6",
+"650p1 w=6"
+]
+]
+},
+"spawns": []
+},
+"t9f/retiradas/cabeceo_12_1_210/cabeceo_12_1_210.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 dificultad=1 semilla=1",
+"esc": "5",
+"ev": {
+"clip0_en_mano": [
+137,
+[
+"144p1",
+"145p1",
+"146p1",
+"147p1",
+"148p1",
+"149p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+73,
+[
+"1727p0 w=8",
+"1728p0 w=8",
+"1729p0 w=8",
+"1730p0 w=8",
+"1731p0 w=8",
+"1732p0 w=8"
+]
+]
+},
+"spawns": []
+},
+"t9c/e4/corr/rebote_12_2/rebote_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "1",
+"ev": {
+"clip0_en_mano": [
+451,
+[
+"146p1",
+"147p1",
+"148p1",
+"149p1",
+"150p1",
+"151p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+415,
+[
+"1284p1 w=8",
+"1285p1 w=8",
+"1286p1 w=8",
+"1287p1 w=8",
+"1288p1 w=8",
+"1289p1 w=8"
+]
+],
+"ajk4_muerto_vivo_d<=300": [
+16,
+[
+"1660p0 d=272",
+"1661p0 d=284",
+"1662p0 d=253",
+"1663p0 d=222",
+"1664p0 d=191",
+"1665p0 d=159"
+]
+],
+"ajk4_muerto_vivo_d<=200": [
+9,
+[
+"1664p0 d=191",
+"1665p0 d=159",
+"1666p0 d=128",
+"1667p0 d=114",
+"1668p0 d=116",
+"1669p0 d=120"
+]
+]
+},
+"spawns": []
+},
+"t9b/rec/rec_12_3/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=3 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "3",
+"ev": {
+"clip0_en_mano": [
+7365,
+[
+"148p1",
+"149p1",
+"150p1",
+"151p1",
+"152p1",
+"153p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+7293,
+[
+"526p1 w=8",
+"527p1 w=8",
+"528p1 w=8",
+"529p1 w=8",
+"530p1 w=8",
+"531p1 w=8"
+]
+]
+},
+"spawns": []
+},
+"t9c/muere1/corr/muere1_12_2/muere1_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "1",
+"ev": {
+"clip0_en_mano": [
+512,
+[
+"146p1",
+"147p1",
+"148p1",
+"149p1",
+"150p1",
+"151p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+476,
+[
+"1284p1 w=8",
+"1285p1 w=8",
+"1286p1 w=8",
+"1287p1 w=8",
+"1288p1 w=8",
+"1289p1 w=8"
+]
+],
+"ajk4_muerto_vivo_d<=300": [
+32,
+[
+"1596p0 d=241",
+"1597p0 d=280",
+"1598p0 d=242",
+"1599p0 d=203",
+"1600p0 d=165",
+"1601p0 d=127"
+]
+],
+"ajk4_muerto_vivo_d<=200": [
+18,
+[
+"1600p0 d=165",
+"1601p0 d=127",
+"1602p0 d=89",
+"1603p0 d=51",
+"1604p0 d=25",
+"1605p0 d=41"
+]
+]
+},
+"spawns": [
+[
+1683,
+"p0",
+[
+-215468320,
+-748141120
+],
+[
+192037584,
+-753926810
+],
+[
+216801230,
+-724557831
+],
+[
+216801230,
+-724557831
+]
+]
+]
+},
+"t9c/e4/corr/suelta_12_2/suelta_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 dificultad=1 semilla=1",
+"esc": "1",
+"ev": {
+"clip0_en_mano": [
+423,
+[
+"146p1",
+"147p1",
+"148p1",
+"149p1",
+"150p1",
+"151p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+376,
+[
+"1284p1 w=8",
+"1285p1 w=8",
+"1286p1 w=8",
+"1287p1 w=8",
+"1288p1 w=8",
+"1289p1 w=8"
+]
+],
+"ajk4_muerto_vivo_d<=300": [
+16,
+[
+"1659p0 d=280",
+"1660p0 d=280",
+"1661p0 d=239",
+"1662p0 d=199",
+"1663p0 d=158",
+"1664p0 d=117"
+]
+],
+"ajk4_muerto_vivo_d<=200": [
+11,
+[
+"1662p0 d=199",
+"1663p0 d=158",
+"1664p0 d=117",
+"1665p0 d=77",
+"1666p0 d=43",
+"1667p0 d=25"
+]
+]
+},
+"spawns": [
+[
+1714,
+"p0",
+[
+-215177056,
+-747414304
+],
+[
+199490079,
+-742016510
+],
+[
+210871327,
+-724551385
+],
+[
+210871327,
+-724551385
+]
+]
+]
+},
+"t9c/e4/corr/parado_12_2/parado_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "1",
+"ev": {
+"clip0_en_mano": [
+451,
+[
+"146p1",
+"147p1",
+"148p1",
+"149p1",
+"150p1",
+"151p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+415,
+[
+"1284p1 w=8",
+"1285p1 w=8",
+"1286p1 w=8",
+"1287p1 w=8",
+"1288p1 w=8",
+"1289p1 w=8"
+]
+],
+"ajk4_muerto_vivo_d<=300": [
+16,
+[
+"1658p0 d=278",
+"1659p0 d=279",
+"1660p0 d=240",
+"1661p0 d=200",
+"1662p0 d=161",
+"1663p0 d=121"
+]
+],
+"ajk4_muerto_vivo_d<=200": [
+11,
+[
+"1661p0 d=200",
+"1662p0 d=161",
+"1663p0 d=121",
+"1664p0 d=81",
+"1665p0 d=49",
+"1666p0 d=26"
+]
+]
+},
+"spawns": []
+},
+"t9b/rec/rec_12_4/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "4",
+"ev": {
+"clip0_en_mano": [
+3225,
+[
+"154p1",
+"155p1",
+"156p1",
+"157p1",
+"158p1",
+"159p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+3189,
+[
+"1252p1 w=8",
+"1253p1 w=8",
+"1254p1 w=8",
+"1255p1 w=8",
+"1256p1 w=8",
+"1257p1 w=8"
+]
+]
+},
+"spawns": []
+},
+"t9b/ojo/ojo_12_2/ojo_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=11",
+"esc": "5",
+"ev": {},
+"spawns": []
+},
+"t9c/e4/corr/cambio_12_2/cambio_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "1",
+"ev": {
+"clip0_en_mano": [
+360,
+[
+"146p1",
+"147p1",
+"148p1",
+"149p1",
+"150p1",
+"151p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+324,
+[
+"1284p1 w=8",
+"1285p1 w=8",
+"1286p1 w=8",
+"1287p1 w=8",
+"1288p1 w=8",
+"1289p1 w=8"
+]
+],
+"ajk4_muerto_vivo_d<=300": [
+50,
+[
+"1607p0 d=251",
+"1608p0 d=279",
+"1609p0 d=253",
+"1610p0 d=227",
+"1611p0 d=200",
+"1612p0 d=174"
+]
+],
+"ajk4_muerto_vivo_d<=200": [
+43,
+[
+"1611p0 d=200",
+"1612p0 d=174",
+"1613p0 d=148",
+"1614p0 d=129",
+"1615p0 d=135",
+"1616p0 d=127"
+]
+]
+},
+"spawns": [
+[
+1662,
+"p0",
+[
+179713760,
+-479181376
+],
+[
+178307448,
+-774642272
+],
+[
+199597709,
+-756025745
+],
+[
+198659725,
+-758114705
+]
+]
+]
+},
+"t9b/ojo/ojo_12_1/ojo_12_1.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=11",
+"esc": "5",
+"ev": {},
+"spawns": []
+},
+"t9c/vuelta/vuelta_12_5c/vuelta_12_5c.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "4",
+"ev": {
+"clip0_en_mano": [
+684,
+[
+"154p1",
+"155p1",
+"156p1",
+"157p1",
+"158p1",
+"159p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+648,
+[
+"1252p1 w=8",
+"1253p1 w=8",
+"1254p1 w=8",
+"1255p1 w=8",
+"1256p1 w=8",
+"1257p1 w=8"
+]
+],
+"ajk4_muerto_vivo_d<=300": [
+26,
+[
+"1545p0 d=246",
+"1546p0 d=285",
+"1547p0 d=251",
+"1548p0 d=217",
+"1549p0 d=183",
+"1550p0 d=148"
+]
+],
+"ajk4_muerto_vivo_d<=200": [
+9,
+[
+"1549p0 d=183",
+"1550p0 d=148",
+"1551p0 d=123",
+"1552p0 d=119",
+"1553p0 d=115",
+"1554p0 d=129"
+]
+]
+},
+"spawns": [
+[
+1847,
+"p0",
+[
+-52365216,
+171287872
+],
+[
+81287104,
+-147000492
+],
+[
+2309492,
+44792898
+],
+[
+2293877,
+44762946
+]
+]
+]
+},
+"t9c/centro/centro_12_2/centro_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=11",
+"esc": "5",
+"ev": {
+"ajn4_clip0_y_ammo0_en_mano": [
+134,
+[
+"119p0 w=2",
+"120p0 w=2",
+"121p0 w=2",
+"122p0 w=2",
+"123p0 w=2",
+"124p0 w=2"
+]
+],
+"clip0_en_mano": [
+134,
+[
+"119p0",
+"120p0",
+"121p0",
+"122p0",
+"123p0",
+"124p0"
+]
+]
+},
+"spawns": []
+},
+"t9e/mira0/mira0_12_2/mira0_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=11",
+"esc": "5",
+"ev": {
+"ajn4_clip0_y_ammo0_en_mano": [
+134,
+[
+"119p0 w=2",
+"120p0 w=2",
+"121p0 w=2",
+"122p0 w=2",
+"123p0 w=2",
+"124p0 w=2"
+]
+],
+"clip0_en_mano": [
+134,
+[
+"119p0",
+"120p0",
+"121p0",
+"122p0",
+"123p0",
+"124p0"
+]
+]
+},
+"spawns": []
+},
+"t9b/centro/centro_12_1/centro_12_1.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=11",
+"esc": "5",
+"ev": {},
+"spawns": []
+},
+"t9c/e4/corr/lento_12_2/lento_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "1",
+"ev": {
+"clip0_en_mano": [
+451,
+[
+"146p1",
+"147p1",
+"148p1",
+"149p1",
+"150p1",
+"151p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+415,
+[
+"1284p1 w=8",
+"1285p1 w=8",
+"1286p1 w=8",
+"1287p1 w=8",
+"1288p1 w=8",
+"1289p1 w=8"
+]
+],
+"ajk4_muerto_vivo_d<=300": [
+27,
+[
+"1672p0 d=240",
+"1673p0 d=280",
+"1674p0 d=240",
+"1675p0 d=201",
+"1676p0 d=162",
+"1677p0 d=122"
+]
+],
+"ajk4_muerto_vivo_d<=200": [
+23,
+[
+"1676p0 d=162",
+"1677p0 d=122",
+"1678p0 d=82",
+"1679p0 d=43",
+"1680p0 d=9",
+"1681p0 d=9"
+]
+]
+},
+"spawns": []
+},
+"t9e/mira0_v1/mira0_12_2/mira0_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=11",
+"esc": "5",
+"ev": {
+"ajn4_clip0_y_ammo0_en_mano": [
+134,
+[
+"119p0 w=2",
+"120p0 w=2",
+"121p0 w=2",
+"122p0 w=2",
+"123p0 w=2",
+"124p0 w=2"
+]
+],
+"clip0_en_mano": [
+134,
+[
+"119p0",
+"120p0",
+"121p0",
+"122p0",
+"123p0",
+"124p0"
+]
+]
+},
+"spawns": []
+},
+"t9b/modos/modos_12_2/modos_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=1 trucos=0x1 dificultad=1 semilla=11",
+"esc": "5",
+"ev": {},
+"spawns": []
+},
+"t9b/modos/modos_12_5/modos_12_5.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=4 trucos=0x1 dificultad=1 semilla=11",
+"esc": "5",
+"ev": {},
+"spawns": []
+},
+"t9b/modos/modos_12_3/modos_12_3.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=2 trucos=0x1 dificultad=1 semilla=11",
+"esc": "5",
+"ev": {},
+"spawns": []
+},
+"t9b/modos/modos_12_4/modos_12_4.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=3 trucos=0x1 dificultad=1 semilla=11",
+"esc": "5",
+"ev": {
+"ajn4_clip0_y_ammo0_en_mano": [
+126,
+[
+"123p0 w=2",
+"124p0 w=2",
+"125p0 w=2",
+"126p0 w=2",
+"127p0 w=2",
+"128p0 w=2"
+]
+],
+"clip0_en_mano": [
+126,
+[
+"123p0",
+"124p0",
+"125p0",
+"126p0",
+"127p0",
+"128p0"
+]
+]
+},
+"spawns": []
+},
+"t9b/modos/modos_12_1/modos_12_1.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=11",
+"esc": "5",
+"ev": {
+"ajn4_clip0_y_ammo0_en_mano": [
+134,
+[
+"119p0 w=2",
+"120p0 w=2",
+"121p0 w=2",
+"122p0 w=2",
+"123p0 w=2",
+"124p0 w=2"
+]
+],
+"clip0_en_mano": [
+134,
+[
+"119p0",
+"120p0",
+"121p0",
+"122p0",
+"123p0",
+"124p0"
+]
+]
+},
+"spawns": []
+},
+"t9b/trucos/trucos_12_1/trucos_12_1.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=11",
+"esc": "5",
+"ev": {},
+"spawns": []
+},
+"t9c/vuelta/vuelta_12_5a/vuelta_12_5a.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "4",
+"ev": {
+"clip0_en_mano": [
+484,
+[
+"154p1",
+"155p1",
+"156p1",
+"157p1",
+"158p1",
+"159p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+448,
+[
+"1252p1 w=8",
+"1253p1 w=8",
+"1254p1 w=8",
+"1255p1 w=8",
+"1256p1 w=8",
+"1257p1 w=8"
+]
+],
+"ajk4_muerto_vivo_d<=300": [
+15,
+[
+"1545p0 d=246",
+"1546p0 d=285",
+"1547p0 d=251",
+"1548p0 d=217",
+"1549p0 d=183",
+"1550p0 d=148"
+]
+],
+"ajk4_muerto_vivo_d<=200": [
+9,
+[
+"1549p0 d=183",
+"1550p0 d=148",
+"1551p0 d=123",
+"1552p0 d=119",
+"1553p0 d=115",
+"1554p0 d=129"
+]
+]
+},
+"spawns": [
+[
+1621,
+"p0",
+[
+-52365216,
+171287872
+],
+[
+81287104,
+-147000492
+],
+[
+101301919,
+-148926654
+],
+[
+102854303,
+-150335678
+]
+]
+]
+},
+"t9c/vuelta/vuelta_12_5b/vuelta_12_5b.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"esc": "4",
+"ev": {
+"clip0_en_mano": [
+484,
+[
+"154p1",
+"155p1",
+"156p1",
+"157p1",
+"158p1",
+"159p1"
+]
+],
+"ajn4_clip0_y_ammo0_en_mano": [
+448,
+[
+"1252p1 w=8",
+"1253p1 w=8",
+"1254p1 w=8",
+"1255p1 w=8",
+"1256p1 w=8",
+"1257p1 w=8"
+]
+],
+"ajk4_muerto_vivo_d<=300": [
+15,
+[
+"1545p0 d=246",
+"1546p0 d=285",
+"1547p0 d=251",
+"1548p0 d=217",
+"1549p0 d=183",
+"1550p0 d=148"
+]
+],
+"ajk4_muerto_vivo_d<=200": [
+9,
+[
+"1549p0 d=183",
+"1550p0 d=148",
+"1551p0 d=123",
+"1552p0 d=119",
+"1553p0 d=115",
+"1554p0 d=129"
+]
+]
+},
+"spawns": [
+[
+1621,
+"p0",
+[
+-52365216,
+171287872
+],
+[
+81287104,
+-147000492
+],
+[
+101301919,
+-148926654
+],
+[
+102854303,
+-150335678
+]
+]
+]
+}
+}

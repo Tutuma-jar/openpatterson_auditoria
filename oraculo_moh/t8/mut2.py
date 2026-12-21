@@ -2,14 +2,14 @@
 # la primera ronda (mutaciones.py) y las de los arreglos nuevos. Cada una cambia el juego en worktrees/t8_mut (sobre el
 # commit BASE) y corre t8_m07 entero (vectores_t8) y, si se pide, disco. Salida: mut2/<id>.log y mut2/resumen.txt.
 import os, subprocess, sys
-W = r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\t8_mut'
+W = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\t8_mut'
 T8 = os.path.dirname(os.path.abspath(__file__))
-REPO = r'C:\Users\Pablo\Documents\Proyectos\openpatterson_rust'
+REPO = r'C:\Proyectos\OpenPatterson\openpatterson_rust'
 BASE = sys.argv[1]
 ENV = dict(os.environ,
-           CARGO_TARGET_DIR=r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_t8w',
-           ORACULO_VECTORES=r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\vectores_t8',
-           OPENPATTERSON_DISC=r'C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)\Medal of Honor (USA).cue')
+           CARGO_TARGET_DIR=r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t8w',
+           ORACULO_VECTORES=r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\vectores_t8',
+           OPENPATTERSON_DISC=r'C:\Proyectos\OpenPatterson\MOH\Medal of Honor (USA).cue')
 C = 'crates/sim/src/camara.rs'
 J = 'crates/sim/src/jugador.rs'
 R = 'crates/render/src/cielo.rs'

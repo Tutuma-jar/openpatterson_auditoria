@@ -1,0 +1,11 @@
+    Blocking waiting for file lock on package cache
+   Compiling nativo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T10b_sin\tools\nativo)
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.64s
+     Running tests\programas.rs (C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/target_t10b_sin\i686-pc-windows-msvc\release\build\nativo/07fedffae91a959e\out\programas-07fedffae91a959e.exe)
+
+running 1 test
+test las_voces_de_la_shell_acaban ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 6.75s
+
+salida=0

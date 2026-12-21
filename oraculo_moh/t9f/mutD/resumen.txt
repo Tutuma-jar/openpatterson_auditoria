@@ -1,0 +1,4 @@
+ajl3 FALLA: Player_OnDamage: knock x90 en vez de x96 [player_on_damage usa empujon() de la prueba] [t9_partida rc 101 player_on_damage_herida]
+ajl7 FALLA: Player_OnDamage: la pieza del otro jugador queda gastada y no normal [la prueba solo mira el nativo] [t9_partida rc 101 player_on_damage_herida]
+ajl8 FALLA: Player_OnDamage: el empujón no dura (knockFrames 0) [la prueba compara la constante] [t9_partida rc 101 player_on_damage_herida]
+fin

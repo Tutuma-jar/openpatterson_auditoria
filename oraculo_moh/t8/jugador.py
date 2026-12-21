@@ -1,8 +1,8 @@
 # De las trazas del nativo (t7/w_<g>/<g>.traza.txt) saca el estado de los jugadores (las líneas «jugador*.obj.» y
 # «jugador*.ctl.») al final de cada paso a vectores_t8/<g>/jugador.txt: «jugador paso=N quien=jugador campo=valor ...».
 import glob, os, re
-T7 = r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t7'
-V = r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\vectores_t8'
+T7 = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t7'
+V = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\vectores_t8'
 CAMPOS = ['ctl.pitch', 'ctl.flags', 'ctl.weapon', 'obj.height', 'obj.pos.x', 'obj.pos.y', 'obj.pos.z', 'obj.rot.y', 'obj.state']
 for d in sorted(glob.glob(os.path.join(T7, 'w_*'))):
     g = os.path.basename(d)[2:]

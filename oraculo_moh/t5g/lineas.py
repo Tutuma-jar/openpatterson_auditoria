@@ -1,8 +1,8 @@
 # T5, 5.ª vuelta: pone al día los números de línea de equivalente_port en las filas de T5. Para cada «ruta:N (nombre)»
 # busca las definiciones de `nombre` (fn, struct, enum, const, static, mod) en la ruta y toma la más cercana a N.
 import csv, io, re, sys
-R = 'C:/Users/Pablo/Documents/Proyectos/openpatterson_rust/'
-P = 'C:/Users/Pablo/Documents/Proyectos/auditoria_openpatterson/revision/funciones.csv'
+R = 'C:/Proyectos/OpenPatterson/openpatterson_rust/'
+P = 'C:/Proyectos/OpenPatterson/openpatterson_auditoria/auditoria_openpatterson/revision/funciones.csv'
 escribir = len(sys.argv) > 1 and sys.argv[1] == 'escribir'
 raw = open(P, 'rb').read()
 crlf = b'\r\n' in raw
@@ -42,4 +42,4 @@ if escribir:
     w = csv.DictWriter(out, fieldnames=campos, lineterminator='\r\n' if crlf else '\n')
     w.writeheader(); w.writerows(filas)
     open(P, 'wb').write(out.getvalue().encode('utf-8'))
-    open('C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t5g/lineas_cambiadas.txt', 'w', encoding='utf-8').write('\n'.join(cambiadas))
+    open('C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t5g/lineas_cambiadas.txt', 'w', encoding='utf-8').write('\n'.join(cambiadas))

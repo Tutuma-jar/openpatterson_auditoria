@@ -1,0 +1,57 @@
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\tools\oraculo)
+    Finished `pruebas` profile [optimized] target(s) in 7.32s
+     Running tests\t9_recogibles.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9h\target\pruebas\build\oraculo/c347a731bd93268f\out\t9_recogibles-c347a731bd93268f.exe)
+
+running 16 tests
+DIFERENCIA apuntar_level2p_12_1 llamada 1 paso 811: snd de la recarga, nativo 11, port Some(1) (sonido del port Sonido { banco: 0, muestra: 1, emisor: Some(Handle { indice: 1, generacion: 0 }), pos: [-3154, -388, -2029], volumen: 65536, volumen_azar: 0, tono: 32767, tono_azar: 0, bucle: false, alcance: 0, banderas: 0, bucle_guion: 0 })
+DIFERENCIA apuntar_level2p_12_1 llamada 2 paso 1485: bank de la recarga, nativo 2, port Some(0) (sonido del port Sonido { banco: 0, muestra: 1, emisor: Some(Handle { indice: 1, generacion: 0 }), pos: [-3154, -388, -2029], volumen: 65536, volumen_azar: 0, tono: 32767, tono_azar: 0, bucle: false, alcance: 0, banderas: 0, bucle_guion: 0 })
+Powerup_OnTouchDamageDown: 2 llamadas (1 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 1 anunciados al otro, 1 voces comparadas); campos de la voz escritos y comparados: {"bank": 1, "baseVolume": 1, "obj": 1, "snd": 1}
+test powerup_on_touch_damage_down ... ok
+Powerup_OnTouchBlink: 2 llamadas (1 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro, 1 voces comparadas); campos de la voz escritos y comparados: {"baseVolume": 1, "obj": 1, "pitch": 1, "pitchRand": 1, "snd": 1}
+test powerup_on_touch_blink ... ok
+Powerup_OnTouchAchilles: 2 llamadas (1 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro, 1 voces comparadas); campos de la voz escritos y comparados: {"obj": 1, "pitch": 1, "pitchRand": 1, "snd": 1}
+test powerup_on_touch_achilles ... ok
+Powerup_OnTouchAir: 2 llamadas (1 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro, 1 voces comparadas); campos de la voz escritos y comparados: {"obj": 1, "pitch": 1, "snd": 1}
+test powerup_on_touch_air ... ok
+Powerup_OnTouchRicochet: 15 llamadas (14 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro, 1 voces comparadas); campos de la voz escritos y comparados: {"bank": 1, "baseVolume": 1, "obj": 1, "pitch": 1, "pitchRand": 1, "snd": 1}
+test powerup_on_touch_ricochet ... ok
+Powerup_OnTouchSlow: 11 llamadas (10 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 1 anunciados al otro, 1 voces comparadas); campos de la voz escritos y comparados: {"obj": 1, "pitch": 1, "pitchRand": 1, "snd": 1}
+test powerup_on_touch_slow ... ok
+Powerup_OnTouchForce: 33 llamadas (32 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 1 anunciados al otro, 1 voces comparadas); campos de la voz escritos y comparados: {"obj": 1, "pitch": 1, "pitchRand": 1, "snd": 1}
+test powerup_on_touch_force ... ok
+Powerup_OnTouchSwapAmmo: 45 llamadas (44 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro, 1 voces comparadas); campos de la voz escritos y comparados: {"baseVolume": 1, "obj": 1, "pitch": 1, "pitchRand": 1, "snd": 1}
+test powerup_on_touch_swap_ammo ... ok
+Powerup_OnTouchFreeze: 113 llamadas (112 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 1 anunciados al otro, 1 voces comparadas); campos de la voz escritos y comparados: {"obj": 1, "pitch": 1, "pitchRand": 1, "snd": 1}
+test powerup_on_touch_freeze ... ok
+Powerup_OnTouchReverse: 44 llamadas (43 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro, 1 voces comparadas); campos de la voz escritos y comparados: {"bank": 1, "baseVolume": 1, "obj": 1, "pitch": 1, "pitchRand": 1, "snd": 1}
+Powerup_OnTouchRandom: 65 llamadas (63 con el que lo toca muerto, 2 lo cogen, 2 con su anuncio, 1 anunciados al otro, 2 voces comparadas); campos de la voz escritos y comparados: {"bank": 2, "baseVolume": 1, "obj": 2, "pitch": 2, "pitchRand": 2, "snd": 2}
+test powerup_on_touch_reverse ... ok
+test powerup_on_touch_random ... ok
+Powerup_OnTouchFireRate: 111 llamadas (110 con el que lo toca muerto, 1 lo cogen, 1 con su anuncio, 0 anunciados al otro, 1 voces comparadas); campos de la voz escritos y comparados: {"baseVolume": 1, "obj": 1, "pitch": 1, "pitchRand": 1, "range": 1, "snd": 1}
+test powerup_on_touch_fire_rate ... ok
+Powerup_OnTouchDamageUp: 69 llamadas (67 con el que lo toca muerto, 2 lo cogen, 2 con su anuncio, 1 anunciados al otro, 2 voces comparadas); campos de la voz escritos y comparados: {"baseVolume": 1, "obj": 2, "pitch": 2, "pitchRand": 1, "range": 1, "snd": 2}
+test powerup_on_touch_damage_up ... ok
+DIFERENCIA suelta_12_2 Powerup_OnTouchDrop llamada 1 paso 1660: snd de la recarga, nativo 3, port Some(1) (sonido del port Sonido { banco: 0, muestra: 1, emisor: Some(Handle { indice: 1, generacion: 0 }), pos: [2951, 2, -11481], volumen: 65536, volumen_azar: 0, tono: 32767, tono_azar: 0, bucle: false, alcance: 0, banderas: 0, bucle_guion: 0 })
+DIFERENCIA suelta_12_2 Powerup_OnTouchDrop llamada 1 paso 1660: bank de la recarga, nativo 2, port Some(0) (sonido del port Sonido { banco: 0, muestra: 1, emisor: Some(Handle { indice: 1, generacion: 0 }), pos: [2951, 2, -11481], volumen: 65536, volumen_azar: 0, tono: 32767, tono_azar: 0, bucle: false, alcance: 0, banderas: 0, bucle_guion: 0 })
+Powerup_OnTouchDrop: 178 llamadas (176 con el que lo toca muerto, 2 lo cogen, 2 con su anuncio, 0 anunciados al otro, 10 voces comparadas); campos de la voz escritos y comparados: {"bank": 1, "bank distinto": 5, "baseVolume": 9, "obj": 10, "pitch": 9, "pitchRand": 9, "range": 2, "snd": 4, "snd distinto": 6}
+test powerup_on_touch_drop ... ok
+powerup_on_touch_ammo: 151 llamadas (151 lo cogen; 0 sin clase; 302 voces comparadas); campos de la voz escritos y comparados: {"bank": 70, "bank distinto": 88, "baseVolume": 257, "flags": 1, "obj": 295, "pitch": 205, "pitchRand": 245, "range": 62, "snd": 179, "snd distinto": 108}
+
+thread 'powerup_on_touch_ammo' (16444) panicked at tools\oraculo\tests\t9_recogibles.rs:662:9:
+302 {"bank": 70, "bank distinto": 88, "baseVolume": 257, "flags": 1, "obj": 295, "pitch": 205, "pitchRand": 245, "range": 62, "snd": 179, "snd distinto": 108}
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test powerup_on_touch_ammo ... FAILED
+powerup_on_touch_health: 2953 llamadas (10 lo cogen, 8 llegan al tope, 2943 con la salud llena, 0 muertos; 0 sin clase; 10 voces comparadas); campos de la voz escritos y comparados: {"bank": 6, "baseVolume": 8, "obj": 10, "pitch": 3, "pitchRand": 10, "snd": 10}
+test powerup_on_touch_health ... ok
+
+failures:
+
+failures:
+    powerup_on_touch_ammo
+
+test result: FAILED. 15 passed; 1 failed; 0 ignored; 0 measured; 21 filtered out; finished in 11.58s
+
+error: test failed, to rerun pass `-p oraculo --test t9_recogibles`
+error: 1 target failed:
+    `-p oraculo --test t9_recogibles`
+rc 101

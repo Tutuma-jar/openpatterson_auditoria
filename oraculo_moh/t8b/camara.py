@@ -2,8 +2,8 @@
 # objeto cámara (onUpdate = &Camera_Update) al final de cada paso, con todos los campos de CAMPOS, a
 # vectores_t8/<g>/camara.txt: una línea «camara paso=N handle=H campo=valor ...» por paso y cámara.
 import glob, os, re
-T7 = r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\t8b'
-V = r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\vectores_t8'
+T7 = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t8b'
+V = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\vectores_t8'
 X = ['x', 'y', 'z']
 CAMPOS = ['ctl.mode', 'ctl.shakeAmp', 'ctl.shakeFrames', 'ctl.eyeHeight', 'ctl.lookHeight', 'ctl.offShift', 'ctl.lookYaw',
           'ctl.hTarget', 'ctl.viewDist']

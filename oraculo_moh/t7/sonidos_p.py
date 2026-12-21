@@ -3,8 +3,8 @@
 # (paso 0 de los vectores) salen en el paso 1 de la presentación. PlaySfx0 no pasa por Sound_Play y la presentación del
 # nativo no lo trae: el comparador P no lo ve (se prueba con t7_m06::play_sfx0).
 import os, re, glob
-REPO = r'C:\Users\Pablo\Documents\Proyectos\openpatterson_rust'
-V = r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\vectores_t7'
+REPO = r'C:\Proyectos\OpenPatterson\openpatterson_rust'
+V = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\vectores_t7'
 filas = []
 for d in sorted(glob.glob(V + '/*')):
     g = os.path.basename(d)

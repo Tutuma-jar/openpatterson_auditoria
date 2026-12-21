@@ -1,0 +1,38 @@
+
+running 1 test
+test player_select_weapon ... FAILED
+
+failures:
+
+---- player_select_weapon stdout ----
+
+thread 'player_select_weapon' (16452) panicked at tools\oraculo\tests\t9_level2p.rs:443:13:
+assertion `left == right` failed: azar_12_1 llamada 3 paso 456: la altura (agachado true)
+  left: 12320768
+ right: 9830400
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    player_select_weapon
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 15 filtered out; finished in 0.12s
+
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_mut\crates\sim)
+warning: unused variable: `esc`
+   --> crates\sim\src\jugador.rs:885:37
+    |
+885 |     pub fn alto_del_arma(&mut self, esc: &Escenario) {
+    |                                     ^^^ help: if this is intentional, prefix it with an underscore: `_esc`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+   Compiling game v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_mut\crates\game)
+   Compiling render v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_mut\crates\render)
+   Compiling net v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_mut\crates\net)
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_mut\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_mut\crates\app)
+warning: `sim` (lib) generated 1 warning (run `cargo fix --lib -p sim` to apply 1 suggestion)
+    Finished `release` profile [optimized] target(s) in 23.00s
+     Running tests\t9_level2p.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9b\target_mut\release\build\oraculo/50db2d57bd8fabf4\out\t9_level2p-50db2d57bd8fabf4.exe)
+error: test failed, to rerun pass `-p oraculo --test t9_level2p`

@@ -1,0 +1,11 @@
+r8c1 t2_m02 0
+r8c1 t3_m01 0
+r8c1 t7_m06 0
+r8c1 replay_oraculo 1
+r8c1 replay_todas 1
+r8c2 t2_m02 0
+r8c2 t3_m01 0
+r8c2 t7_m06 0
+r8c2 replay_oraculo 0
+r8c2 replay_todas 1
+fin

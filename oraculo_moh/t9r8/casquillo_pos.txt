@@ -1,0 +1,1 @@
+casquillos con jugadores.txt: 36 en la posición del tirador al final del paso, 0 distintos; 1 sin jugadores.txt

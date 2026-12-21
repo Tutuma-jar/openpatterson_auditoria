@@ -1,0 +1,78 @@
+$ cargo test --profile pruebas -p oraculo --test t9_jugador --no-fail-fast -- --nocapture
+   Compiling assets v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9G_mutb\crates\assets)
+   Compiling game v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9G_mutb\crates\game)
+   Compiling render v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9G_mutb\crates\render)
+warning: unused variable: `k`
+  --> crates\game\src\nivel.rs:46:67
+   |
+46 | pub fn nombre_personaje(tablas2p: &Tables2p, personajes: [u8; 2], k: usize) -> String {
+   |                                                                   ^ help: if this is intentional, prefix it with an underscore: `_k`
+   |
+   = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9G_mutb\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9G_mutb\crates\app)
+warning: `game` (lib) generated 1 warning (run `cargo fix --lib -p game` to apply 1 suggestion)
+    Finished `pruebas` profile [optimized] target(s) in 4.40s
+     Running tests\t9_jugador.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t9g_mutb\pruebas\build\oraculo/13a6e86a8144a347\out\t9_jugador-13a6e86a8144a347.exe)
+
+running 21 tests
+
+thread 'match_character_name' (5140) panicked at tools\oraculo\tests\t9_jugador.rs:1308:13:
+assertion `left == right` failed: azar_12_1 llamada 2 (jugador 1)
+  left: "JIMMY"
+ right: "GUNTHER"
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test match_character_name ... FAILED
+inl_to_sv: 1594 llamadas
+inl_min_of: 4166 llamadas
+match_weapon_set: 34 llamadas
+inl_approx_len2: 8810 llamadas
+test inl_to_sv ... ok
+inl_dist_v: test inl_min_of ... ok
+test match_weapon_set ... ok
+test inl_approx_len2 ... ok
+9076 llamadas
+test inl_dist_v ... ok
+player_center_crosshair: 86 llamadas
+player_apply_options: 16 llamadas
+test player_center_crosshair ... ok
+test player_apply_options ... ok
+pose_blend: 8868 llamadas (44340 cuaterniones, 360 opuestos en el caso lineal negativo)
+test pose_blend ... ok
+pose_slerp_quarter: 8869 llamadas (44345 cuaterniones, 360 opuestos en el caso lineal negativo)
+test pose_slerp_quarter ... ok
+player_holster_weapon: 145 llamadas (145 guardando, 145 con su sonido comparado, 126 con la muestra escrita)
+test player_holster_weapon ... ok
+player_axis_with: 213 llamadas, 39 distintas de 0, 0 con el stick de andar sin leer (1 con stick y 49 con el port fuera, sin comparar)
+test player_axis_with ... ok
+set_push_dir: 34 llamadas
+test set_push_dir ... ok
+player_axis: 659 llamadas, 335 distintas de 0, 0 con el stick de andar sin leer (19 con stick y 204 con el port fuera, sin comparar)
+test player_axis ... ok
+player_scale_aim: 3778 llamadas, 18 con un enemigo lejos bajo la mira
+test player_scale_aim ... ok
+player_throw_grenade: 2515 llamadas (15 al soltar, 15 granadas)
+test player_throw_grenade ... ok
+player_pitch: 10695 llamadas (186 con el eje)
+test player_pitch ... ok
+player_scale: 10863 llamadas
+test player_scale ... ok
+player_axis_with_flag: 10091 llamadas, 186 distintas de 0, 26 con el stick de andar sin leer (0 con stick y 527 con el port fuera, sin comparar)
+test player_axis_with_flag ... ok
+player_on_touch: 4550 llamadas entre jugadores (1444 separándolos, 13 con un muerto), 1473 con otros objetos
+test player_on_touch ... ok
+player_use_weapon: 10759 llamadas (173 disparos, 15 con granada), 0 con el jugador muerto
+test player_use_weapon ... ok
+
+failures:
+
+failures:
+    match_character_name
+
+test result: FAILED. 20 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 24.76s
+
+error: test failed, to rerun pass `-p oraculo --test t9_jugador`
+error: 1 target failed:
+    `-p oraculo --test t9_jugador`
+

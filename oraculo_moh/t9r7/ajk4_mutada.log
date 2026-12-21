@@ -1,0 +1,46 @@
+   Compiling sim v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R7_x\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R7_x\crates\game)
+   Compiling net v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R7_x\crates\net)
+   Compiling render v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R7_x\crates\render)
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R7_x\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R7_x\crates\app)
+    Finished `pruebas` profile [optimized] target(s) in 4.02s
+     Running tests\r7_ajk4.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_tmp\pruebas\build\oraculo/6cc2c90c6289efd8\out\r7_ajk4-6cc2c90c6289efd8.exe)
+
+running 1 test
+pausa_12_5_2075 llamada 10 paso 2075: el port separa al muerto (dx -268, dz 62); el nativo no (vuelve 0)
+pausa_12_5_2075 llamada 11 paso 2076: el port separa al muerto (dx -259, dz 43); el nativo no (vuelve 0)
+pausa_12_5_2075 llamada 12 paso 2077: el port separa al muerto (dx -249, dz 25); el nativo no (vuelve 0)
+pausa_12_5_2075 llamada 13 paso 2078: el port separa al muerto (dx -240, dz 7); el nativo no (vuelve 0)
+pausa_12_5_2075 llamada 14 paso 2079: el port separa al muerto (dx -231, dz -12); el nativo no (vuelve 0)
+pausa_12_5_2075 llamada 15 paso 2080: el port separa al muerto (dx -221, dz -30); el nativo no (vuelve 0)
+pausa_12_5_2075 llamada 16 paso 2081: el port separa al muerto (dx -212, dz -48); el nativo no (vuelve 0)
+pausa_12_5_2075 llamada 17 paso 2082: el port separa al muerto (dx -203, dz -67); el nativo no (vuelve 0)
+toque_12_2_1663 llamada 6 paso 1660: el port separa al muerto (dx -121, dz -221); el nativo no (vuelve 0)
+toque_12_2_1663 llamada 7 paso 1661: el port separa al muerto (dx -106, dz -197); el nativo no (vuelve 0)
+toque_12_2_1663 llamada 8 paso 1662: el port separa al muerto (dx -92, dz -174); el nativo no (vuelve 0)
+toque_12_2_1663 llamada 9 paso 1663: el port separa al muerto (dx -77, dz -151); el nativo no (vuelve 0)
+toque_12_2_1663 llamada 10 paso 1664: el port separa al muerto (dx -63, dz -127); el nativo no (vuelve 0)
+toque_12_2_1663 llamada 11 paso 1665: el port separa al muerto (dx -48, dz -104); el nativo no (vuelve 0)
+toque_12_2_1663 llamada 12 paso 1666: el port separa al muerto (dx -34, dz -81); el nativo no (vuelve 0)
+toque_12_2_1663 llamada 13 paso 1667: el port separa al muerto (dx -19, dz -58); el nativo no (vuelve 0)
+toque_12_2_1663 llamada 14 paso 1668: el port separa al muerto (dx -5, dz -36); el nativo no (vuelve 0)
+toque_12_2_1663 llamada 15 paso 1669: el port separa al muerto (dx 10, dz -14); el nativo no (vuelve 0)
+toque_12_2_1663 llamada 16 paso 1670: el port separa al muerto (dx 24, dz 9); el nativo no (vuelve 0)
+r7_muerto_pareja: 24 llamadas del jugador 1 con el 0 muerto, 19 cerca, 19 en que el port separa
+
+thread 'r7_muerto_pareja' (20172) panicked at tools\oraculo\tests\r7_ajk4.rs:1385:5:
+assertion `left == right` failed
+  left: 19
+ right: 0
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test r7_muerto_pareja ... FAILED
+
+failures:
+
+failures:
+    r7_muerto_pareja
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 21 filtered out; finished in 24.69s
+
+error: test failed, to rerun pass `-p oraculo --test r7_ajk4`

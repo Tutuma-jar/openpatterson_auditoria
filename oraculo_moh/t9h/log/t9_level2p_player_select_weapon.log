@@ -1,0 +1,24 @@
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\tools\oraculo)
+    Finished `pruebas` profile [optimized] target(s) in 2.19s
+     Running tests\t9_level2p.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9h\target\pruebas\build\oraculo/3ddffe3c5ddc3edb\out\t9_level2p-3ddffe3c5ddc3edb.exe)
+
+running 1 test
+
+thread 'player_select_weapon' (17528) panicked at tools\oraculo\tests\t9_level2p.rs:564:29:
+assertion `left == right` failed: apuntar_level2p_12_1 llamada 1 paso 0: pitchRand de la voz
+  left: 13107
+ right: 13108
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test player_select_weapon ... FAILED
+
+failures:
+
+failures:
+    player_select_weapon
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 17 filtered out; finished in 0.06s
+
+error: test failed, to rerun pass `-p oraculo --test t9_level2p`
+error: 1 target failed:
+    `-p oraculo --test t9_level2p`
+rc 101

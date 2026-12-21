@@ -1,0 +1,18 @@
+   Compiling sim v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\game)
+   Compiling net v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\net)
+   Compiling render v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\render)
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\crates\app)
+    Finished `pruebas` profile [optimized] target(s) in 19.54s
+     Running tests\t9_partida.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9h\target\pruebas\build\oraculo/4c027f9b2052a4a7\out\t9_partida-4c027f9b2052a4a7.exe)
+
+running 1 test
+player_fire: 81 disparos, de las ranuras {0, 2}; casquillos: 44 sueltos, 37 sin soltar pudiendo, 0 con un arma que no puede
+player_fire: 4290 llamadas
+player_fire: 81 voces comparadas, por campo {"bank": 53, "baseVolume": 62, "flags": 3, "obj": 81, "pitch": 26, "pitchRand": 62, "range": 33, "snd": 63}, 0 diferencias
+test player_fire ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 33 filtered out; finished in 35.31s
+
+rc 0

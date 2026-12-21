@@ -1,0 +1,135 @@
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_rust\tools\oraculo)
+    Finished `pruebas` profile [optimized] target(s) in 6.43s
+     Running tests\t9_jugador.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t9g\pruebas\build\oraculo/13a6e86a8144a347\out\t9_jugador-13a6e86a8144a347.exe)
+
+running 21 tests
+test match_weapon_set ... ok
+test inl_min_of ... ok
+test inl_to_sv ... ok
+test player_center_crosshair ... ok
+test inl_approx_len2 ... ok
+test inl_dist_v ... ok
+test player_apply_options ... ok
+test pose_blend ... ok
+test match_character_name ... ok
+test player_holster_weapon ... ok
+test player_axis_with ... ok
+test pose_slerp_quarter ... ok
+test set_push_dir ... ok
+test player_axis ... ok
+test player_scale_aim ... ok
+test player_throw_grenade ... ok
+test player_pitch ... ok
+test player_scale ... ok
+test player_axis_with_flag ... ok
+test player_on_touch ... ok
+test player_use_weapon ... ok
+
+test result: ok. 21 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 15.90s
+
+     Running tests\t9_level2p.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t9g\pruebas\build\oraculo/3ddffe3c5ddc3edb\out\t9_level2p-3ddffe3c5ddc3edb.exe)
+
+running 18 tests
+test player_pitch_center ... ok
+test match_read_limits ... ok
+test pickup_find_kind ... ok
+test player_next_slot ... ok
+test powerup_init_health ... ok
+test powerup_init_potenciadores ... ok
+test recogibles_de_la_escena ... ok
+test player_restart ... ok
+test player_set_crouching ... ok
+test player_init ... ok
+test partida_dos_jugadores ... ok
+test player_set_standing ... ok
+test spin_y_por_modo ... ok
+test player_select_weapon ... ok
+test player_get_ctl_mode ... ok
+test radar_draw ... ok
+test inl_rival ... ok
+test obj_approx_dist_xz ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 42.39s
+
+     Running tests\t9_partida.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t9g\pruebas\build\oraculo/4c027f9b2052a4a7\out\t9_partida-4c027f9b2052a4a7.exe)
+
+running 32 tests
+test player_body_update_dead_caida ... ok
+test compartment_load_now ... ok
+test decals_reset ... ok
+test inl_setup_player ... ok
+test inl_reset_player ... ok
+test match_show_results ... ok
+test load_extra_obj_defs ... ok
+test obj_def_init_from_tsp ... ok
+test player_drop_powerup ... ok
+test player_add_kills ... ok
+test player_start_death ... ok
+test player_pick_spawn_point ... ok
+test player_new_life ... ok
+test player_on_damage_explosion ... ok
+test player_respawn ... ok
+test obj_hurt ... ok
+test powerups_pause ... ok
+test player_reset ... ok
+test player_aim_camera ... ok
+test reset_level_stats ... ok
+test sound_queue_update ... ok
+test player_throw_grenade_colocar ... ok
+test player_update_retroceso_y_carga ... ok
+test player_update_empujon ... ok
+test player_update_dead ... ok
+test player_on_damage ... ok
+test projectile_create_retroceso ... ok
+test projectile_create ... ok
+test inl_ladder_check ... ok
+test projectile_create_a_la_mira ... ok
+test player_on_damage_herida ... ok
+test player_fire has been running for over 60 seconds
+test player_fire ... ok
+
+test result: ok. 32 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 87.61s
+
+     Running tests\t9_recogibles.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t9g\pruebas\build\oraculo/c347a731bd93268f\out\t9_recogibles-c347a731bd93268f.exe)
+
+running 37 tests
+test ctl_digital_set_buttons ... ok
+test ctl_axis_set_stick ... ok
+test ctl_load_scheme_altered ... ok
+test powerup_on_touch_achilles ... ok
+test powerup_on_touch_blink ... ok
+test powerup_on_touch_air ... ok
+test powerup_on_touch_damage_down ... ok
+test pickup_create_for_entity ... ok
+test powerup_init_ammo ... ok
+test powerup_init_weapon_ammo ... ok
+test powerup_on_touch_force ... ok
+test powerup_on_touch_damage_up ... ok
+test powerup_on_touch_fire_rate ... ok
+test powerup_on_touch_ricochet ... ok
+test pickup_create ... ok
+test powerup_on_touch_drop ... ok
+test powerup_announce ... ok
+test powerup_on_touch_freeze ... ok
+test powerup_expire ... ok
+test powerup_on_touch_reverse ... ok
+test powerup_on_touch_slow ... ok
+test powerup_on_touch_random ... ok
+test powerup_on_touch_swap_ammo ... ok
+test powerup_grant ... ok
+test powerup_taken ... ok
+test sound_queue_push ... ok
+test powerup_on_touch_ammo ... ok
+test powerups_resume ... ok
+test powerups_show_list ... ok
+test spawn_entity_pickup ... ok
+test powerup_update_hidden ... ok
+test powerup_update_falling_partida ... ok
+test powerup_update_falling ... ok
+test powerup_update ... ok
+test powerup_can_take ... ok
+test powerup_on_touch_health ... ok
+test powerups_update ... ok
+
+test result: ok. 37 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 29.44s
+

@@ -1,0 +1,101 @@
+   Compiling nativo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9C_t9e\tools\nativo)
+    Finished `release` profile [optimized + debuginfo] target(s) in 27.57s
+     Running unittests src\main.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9b\target_nativo_verif\i686-pc-windows-msvc\release\build\nativo/6512d7fa68690e91\out\nativo_level-6512d7fa68690e91.exe)
+
+running 7 tests
+test disco::pruebas::posiciones ... ok
+test entrada::pruebas::dos_mandos_y_fotogramas ... ok
+test entrada::pruebas::entrada ... ok
+test gte::pruebas::lzcr_cuenta_ceros_y_unos ... ok
+test gte::pruebas::rtps_identidad ... ok
+test gte::pruebas::irgb_orgb ... ok
+test gte::pruebas::sqr_y_banderas ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\main_level2p.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9b\target_nativo_verif\i686-pc-windows-msvc\release\build\nativo/b81c07844a737762\out\nativo_level2p-b81c07844a737762.exe)
+
+running 7 tests
+test disco::pruebas::posiciones ... ok
+test gte::pruebas::lzcr_cuenta_ceros_y_unos ... ok
+test entrada::pruebas::entrada ... ok
+test gte::pruebas::irgb_orgb ... ok
+test entrada::pruebas::dos_mandos_y_fotogramas ... ok
+test gte::pruebas::rtps_identidad ... ok
+test gte::pruebas::sqr_y_banderas ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\main_shell.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9b\target_nativo_verif\i686-pc-windows-msvc\release\build\nativo/0c5a1991323fb8dd\out\nativo_shell-0c5a1991323fb8dd.exe)
+
+running 7 tests
+test disco::pruebas::posiciones ... ok
+test entrada::pruebas::dos_mandos_y_fotogramas ... ok
+test gte::pruebas::irgb_orgb ... ok
+test entrada::pruebas::entrada ... ok
+test gte::pruebas::sqr_y_banderas ... ok
+test gte::pruebas::lzcr_cuenta_ceros_y_unos ... ok
+test gte::pruebas::rtps_identidad ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\arma_fija.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9b\target_nativo_verif\i686-pc-windows-msvc\release\build\nativo/14c7adf3d6694633\out\arma_fija-14c7adf3d6694633.exe)
+
+running 1 test
+test muere_subido_al_arma_fija_sin_caer ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.66s
+
+     Running tests\gte_cruzado.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9b\target_nativo_verif\i686-pc-windows-msvc\release\build\nativo/1dfdaf46c04cd4a7\out\gte_cruzado-1dfdaf46c04cd4a7.exe)
+
+running 15 tests
+test disco::pruebas::posiciones ... ok
+test gte::pruebas::irgb_orgb ... ok
+test gte::pruebas::sqr_y_banderas ... ok
+test gte::pruebas::rtps_identidad ... ok
+test gte::pruebas::lzcr_cuenta_ceros_y_unos ... ok
+test libgte::tests::raiz_en_4_12 ... ok
+test libgte::tests::igual_que_el_seno_redondeado ... ok
+test libgte::tests::raiz_de_libgte ... ok
+test libgte::tests::simetrias_y_periodo ... ok
+test libgte::tests::raiz_de_negativos_lee_la_tabla_de_senos ... ok
+test libgte::tests::arcotangente ... ok
+test libgte::tests::valores_conocidos ... ok
+test libgte::tests::raiz_por_defecto ... ok
+test ordenes_del_gte_iguales_que_las_del_port ... ok
+test libgte_del_port_frente_al_slus_del_disco ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.13s
+
+     Running tests\nivel_1_1.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9b\target_nativo_verif\i686-pc-windows-msvc\release\build\nativo/e06110fddcca184b\out\nivel_1_1-e06110fddcca184b.exe)
+
+running 2 tests
+test nivel_1_1_traza_determinista_con_y_sin_registro_de_llamadas ... ok
+test nivel_1_1_diez_mil_pasos_deterministas_y_salida_del_jugador ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 9.97s
+
+     Running tests\niveles.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9b\target_nativo_verif\i686-pc-windows-msvc\release\build\nativo/7da49f3ec105078b\out\niveles-7da49f3ec105078b.exe)
+
+running 1 test
+test los_niveles_del_disco_corren_dos_mil_pasos ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 16.08s
+
+     Running tests\pausa.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9b\target_nativo_verif\i686-pc-windows-msvc\release\build\nativo/4c762df64c506a67\out\pausa-4c762df64c506a67.exe)
+
+running 1 test
+test la_pausa_sale_del_nivel_y_cubre_sus_funciones ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.23s
+
+     Running tests\programas.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9b\target_nativo_verif\i686-pc-windows-msvc\release\build\nativo/07fedffae91a959e\out\programas-07fedffae91a959e.exe)
+
+running 4 tests
+test la_shell_llega_al_titulo ... ok
+test la_partida_a_dos_avanza_sin_entrada ... ok
+test shell_diez_mil_fotogramas_y_dos_corridas_iguales ... ok
+test level2p_diez_mil_pasos_y_dos_corridas_iguales ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 11.92s
+

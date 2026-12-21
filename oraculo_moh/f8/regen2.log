@@ -1,0 +1,19 @@
+shell_modelos: 2670 pasos 
+shell_nombre: 3270 pasos 
+shell_opciones: 2300 pasos 
+shell_titulo: 4200 pasos 
+shell_vuelta_1_3: 913 pasos --vuelta shell_vuelta_1_3.vuelta
+shell_vuelta_8_2: 1200 pasos --vuelta shell_vuelta_8_2.vuelta
+shell_vuelta_abandono: 1200 pasos --vuelta shell_vuelta_abandono.vuelta
+shell_vuelta_campana: 3200 pasos --vuelta shell_vuelta_campana.vuelta
+shell_vuelta_continuar: 800 pasos --vuelta shell_vuelta_continuar.vuelta
+shell_vuelta_galeria: 3000 pasos --vuelta shell_vuelta_galeria.vuelta
+shell_vuelta_guardar: 1500 pasos --vuelta shell_vuelta_guardar.vuelta
+shell_vuelta_incompleto: 1200 pasos --vuelta shell_vuelta_incompleto.vuelta
+shell_vuelta_medalla: 2400 pasos --vuelta shell_vuelta_medalla.vuelta
+shell_vuelta_nombre: 1928 pasos --vuelta shell_vuelta_nombre.vuelta
+shell_vuelta_pregunta: 1200 pasos --vuelta shell_vuelta_pregunta.vuelta
+shell_vuelta_registro: 3600 pasos --vuelta shell_vuelta_registro.vuelta
+shell_vuelta_repetir: 1200 pasos --vuelta shell_vuelta_repetir.vuelta
+shell_vuelta_titulo1: 2570 pasos --vuelta shell_vuelta_titulo1.vuelta
+hecho

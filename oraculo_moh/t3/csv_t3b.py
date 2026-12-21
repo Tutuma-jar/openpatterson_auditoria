@@ -1,6 +1,6 @@
 import csv, json, sys
-P='C:/Users/Pablo/Documents/Proyectos/auditoria_openpatterson/revision/funciones.csv'
-cob=json.load(open('C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t3/cobertura_t3.json'))
+P='C:/Proyectos/OpenPatterson/openpatterson_auditoria/auditoria_openpatterson/revision/funciones.csv'
+cob=json.load(open('C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t3/cobertura_t3.json'))
 def ejec(fn):
     c=cob[fn]; ap=c['ap']
     if c['tot']>0:

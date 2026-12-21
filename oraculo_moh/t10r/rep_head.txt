@@ -1,0 +1,15 @@
+1_1 nativo=0 repo=DISTINTO fotogramas comparados: 565, distintos: 0 primera diferencia: ninguna 
+opciones nativo=0 repo=DISTINTO fotogramas comparados: 2302, distintos: 135 primera diferencia: fotograma 420 campo cursor: nativo m_option_i_password, port m_option_audio 
+guerra nativo=0 repo=DISTINTO fotogramas comparados: 2602, distintos: 286 primera diferencia: fotograma 2169 campo cursor: nativo m_load_null, port m_load_i_chkbox1 
+titulo nativo=0 repo=DISTINTO fotogramas comparados: 4202, distintos: 0 primera diferencia: ninguna 
+vuelta_continuar nativo=0 repo=DISTINTO fotogramas comparados: 802, distintos: 0 primera diferencia: ninguna 
+vuelta_repetir nativo=0 repo=DISTINTO fotogramas comparados: 1202, distintos: 0 primera diferencia: ninguna 
+vuelta_pregunta nativo=0 repo=DISTINTO fotogramas comparados: 1202, distintos: 0 primera diferencia: ninguna 
+vuelta_incompleto nativo=0 repo=DISTINTO fotogramas comparados: 1202, distintos: 0 primera diferencia: ninguna 
+vuelta_abandono nativo=0 repo=DISTINTO fotogramas comparados: 1202, distintos: 0 primera diferencia: ninguna 
+vuelta_1_3 nativo=0 repo=DISTINTO fotogramas comparados: 912, distintos: 0 primera diferencia: ninguna 
+vuelta_8_2 nativo=0 repo=DISTINTO fotogramas comparados: 1202, distintos: 0 primera diferencia: ninguna 
+vuelta_medalla nativo=0 repo=DISTINTO fotogramas comparados: 2402, distintos: 0 primera diferencia: ninguna 
+vuelta_campana nativo=0 repo=DISTINTO fotogramas comparados: 3202, distintos: 0 primera diferencia: ninguna 
+vuelta_registro nativo=0 repo=DISTINTO fotogramas comparados: 3602, distintos: 0 primera diferencia: ninguna 
+vuelta_guardar nativo=0 repo=DISTINTO fotogramas comparados: 1502, distintos: 773 primera diferencia: fotograma 340 campo cursor: nativo m_save_null, port m_save_i_chkbox1 

@@ -1,12 +1,12 @@
 # Mutaciones de T7R sobre 4420653 en el worktree T7R: corre todas las pruebas de t7_m06 con cada una.
 import os, subprocess
-W = r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R'
+W = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T7R'
 O = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'mut')
 os.makedirs(O, exist_ok=True)
 ENV = dict(os.environ,
-           CARGO_TARGET_DIR=r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision',
-           ORACULO_VECTORES=r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\vectores_t7',
-           OPENPATTERSON_DISC=r'C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)\Medal of Honor (USA).cue')
+           CARGO_TARGET_DIR=r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision',
+           ORACULO_VECTORES=r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\vectores_t7',
+           OPENPATTERSON_DISC=r'C:\Proyectos\OpenPatterson\MOH\Medal of Honor (USA).cue')
 E = 'crates/app/src/estallidos.rs'; P = 'crates/sim/src/proyectil.rs'; S = 'crates/app/src/sonido.rs'
 M = [
  ('r01', 'Text_AddFading', 'crates/sim/src/recogible.rs', 'j.aviso = Some(Aviso { clase, pasos: 0 });', 'j.aviso = Some(Aviso { clase, pasos: 1 });'),

@@ -1,0 +1,4 @@
+21 (3, None, Some(86), None, Some(37), Some(Jugador(0)))
+21 (3, None, Some(85), None, Some(37), Some(Jugador(0)))
+21 (3, None, Some(9), None, Some(37), Some(Jugador(0)))
+22 (109, Some(Entidad(9)), None, Some(Entidad(9)), None, None)

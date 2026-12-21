@@ -1,8 +1,8 @@
 # Presentación del nativo para cada escenario de grabaciones/oraculo (y comprobación de que la traza no cambia).
-cd /c/Users/Pablo/Documents/Proyectos/openpatterson_rust
-export ORACULO_TARGET='C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target'
-D='C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)\Medal of Honor (USA).cue'
-O=/c/Users/Pablo/Documents/Proyectos/oraculo_moh/n3/pres
+cd /c/Proyectos/OpenPatterson/openpatterson_rust
+export ORACULO_TARGET='C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target'
+D='C:\Proyectos\OpenPatterson\MOH\Medal of Honor (USA).cue'
+O=/c/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/n3/pres
 mkdir -p $O
 OR=target/release/oraculo.exe
 for g in grabaciones/oraculo/*.opgrab; do

@@ -1,0 +1,69 @@
+[0] \SLUS_009.74;1: 0x2A000 bytes en 0x80010000
+[0] 2 punteros a función corregidos en [(8002D4F8, 800361E0), (80037D90, 80039D90)]
+[0] printf: Custom heap initialization called (addr=0x800D17E8, size=1226768d.
+[0] printf: Returning from InitHeap()...
+[6] cargando SHELL.BIN
+[6] printf: 
+File \SHELL.BIN;1
+[6] printf: Pos 647 Size 351912
+[6] 61 punteros a función corregidos en [(8007A210, 8008FC38)]
+[7] printf: Custom heap initialization called (addr=0x800D17E8, size=1226768d.
+[7] printf: Returning from InitHeap()...
+[11] printf: 
+File \DATA\GLOBAL.RSC;1
+[11] printf: Pos 1304 Size 598872
+[11] printf: 
+File \DATA\GLOBAL2.RSC;1
+[11] printf: Pos 1597 Size 160008
+[11] spu: voz 12 on 0x14320 tono 0x0400
+[25] printf: 
+File \MOVIE\INGAME\GAL\M1G.STR;1
+[25] printf: Pos 186136 Size 10764288
+[30] printf: 
+File \DATA\SCR2\MPMEVAL.RSC;1
+[30] printf: Pos 121775 Size 320696
+[600] spu: voz 13 on 0x1B7B0 tono 0x0800
+[618] printf: 
+File \DATA\SCR2\MPOSTMIS.RSC;1
+[618] printf: Pos 122023 Size 146692
+[888] spu: voz 13 on 0x1AB30 tono 0x0800
+[976] spu: voz 13 on 0x1AB30 tono 0x0800
+[1064] spu: voz 13 on 0x1B7B0 tono 0x0800
+[1272] spu: voz 13 on 0x1AB30 tono 0x0800
+[1360] spu: voz 13 on 0x1B7B0 tono 0x0800
+[1378] printf: 
+File \DATA\SCR1\MTITLE2.RSC;1
+[1378] printf: Pos 119921 Size 447148
+[1776] spu: voz 13 on 0x0E7C0 tono 0x0800
+[1806] spu: voz 14 on 0x0E7C0 tono 0x0800
+[1848] spu: voz 15 on 0x1AB30 tono 0x0800
+[1920] spu: voz 13 on 0x01010 tono 0x0800
+[1936] spu: voz 14 on 0x4EC10 tono 0x0800
+[1954] printf: 
+File \DATA\SCR1\MWAR.RSC;1
+[1954] printf: Pos 120140 Size 195552
+[2224] spu: voz 13 on 0x1AB30 tono 0x0800
+[2312] spu: voz 13 on 0x53D30 tono 0x0800
+[2330] printf: 
+File \DATA\SCR2\MCOMMEND.RSC;1
+[2330] printf: Pos 120956 Size 228008
+[2600] spu: voz 13 on 0x502C0 tono 0x0800
+[2618] printf: 
+File \DATA\SCR2\MEVAL.RSC;1
+[2618] printf: Pos 121325 Size 203152
+[3152] spu: voz 13 on 0x1F340 tono 0x0800
+[3440] spu: voz 13 on 0x1AB30 tono 0x0800
+[3528] spu: voz 13 on 0x1B7B0 tono 0x0800
+[3546] printf: 
+File \DATA\SCR2\MMEDALS.RSC;1
+[3546] printf: Pos 121425 Size 283852
+[3816] spu: voz 13 on 0x1F340 tono 0x0800
+[4104] spu: voz 13 on 0x1F340 tono 0x0800
+[4392] spu: voz 13 on 0x53D30 tono 0x0800
+[4856] spu: voz 13 on 0x1B7B0 tono 0x0800
+[5144] spu: voz 13 on 0x1AB30 tono 0x0800
+[5232] spu: voz 13 on 0x1AB30 tono 0x0800
+[5320] spu: voz 13 on 0x1AB30 tono 0x0800
+[5408] spu: voz 13 on 0x1AB30 tono 0x0800
+[5496] spu: voz 13 on 0x1B7B0 tono 0x0800
+[6035] nativo: pasos hechos; vsync=6035 paso=00000BB0 semilla=9CFBAE39 menu=m_commend cursor=00000000:m_commend_medals opcion=00000000 lanzar=00000001 mision=00000000 nivel=00000002 dificultad=00000000 hecho=00000000 opciones=157F42C5 mando=00000000 musica=00000004 efectos=00000004 estereo=00000000 fondo=00000000 en_curso=00000001 niveles=30000000 medallas=00000001 trucos=00000001 activos=00000000 abiertos=0000007F escenarios=0000001F totales=2C638C94 misiones=6312106D sin_guardar=00000001 razon=00000005 nota=00000002 voz=00000000; DrawOTag=3011 primitivas=84280; spu órdenes=268 voces=27; CD lecturas=35 sectores=2140; lecturas bajas=0

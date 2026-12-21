@@ -1,7 +1,7 @@
 # T5, 5.ª vuelta (E9 y huecos): las filas cuyas pruebas cambian, y luego los números de línea de todas las T5
 # (lineas.py). En cada fila que cambia, revisada_por y revision_excepcion quedan vacías.
 import csv, io, subprocess, sys
-P = 'C:/Users/Pablo/Documents/Proyectos/auditoria_openpatterson/revision/funciones.csv'
+P = 'C:/Proyectos/OpenPatterson/openpatterson_auditoria/auditoria_openpatterson/revision/funciones.csv'
 raw = open(P, 'rb').read()
 crlf = b'\r\n' in raw
 filas = list(csv.DictReader(io.StringIO(raw.decode('utf-8'), newline='')))

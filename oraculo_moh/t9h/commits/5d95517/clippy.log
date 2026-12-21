@@ -1,0 +1,9 @@
+    Checking assets v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9H_c\crates\assets)
+    Checking game v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9H_c\crates\game)
+    Checking render v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9H_c\crates\render)
+    Checking extract v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9H_c\tools\extract)
+    Checking sim v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9H_c\crates\sim)
+    Checking oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9H_c\tools\oraculo)
+    Checking replay v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9H_c\tools\replay)
+    Checking app v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9H_c\crates\app)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 7.59s

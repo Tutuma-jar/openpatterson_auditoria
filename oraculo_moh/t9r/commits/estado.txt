@@ -1,0 +1,19 @@
+b44f8b0 fmt 0
+b44f8b0 clippy 0
+b44f8b0 test 0
+b44f8b0 test_t9 101
+b44f8b0 todas 0
+b44f8b0 oraculo 0
+0204125 fmt 1
+0204125 clippy 101
+0204125 test 0
+0204125 test_t9 0
+0204125 todas 0
+0204125 oraculo 0
+3e79537 fmt 0
+3e79537 clippy 0
+3e79537 test 0
+3e79537 test_t9 0
+3e79537 todas 0
+3e79537 oraculo 0
+fin

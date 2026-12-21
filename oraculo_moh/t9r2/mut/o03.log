@@ -1,0 +1,48 @@
+$ cargo test --release -p oraculo --test t9_level2p --no-fail-fast
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R2_mut\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R2_mut\crates\game)
+   Compiling net v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R2_mut\crates\net)
+   Compiling render v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R2_mut\crates\render)
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R2_mut\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R2_mut\crates\app)
+    Finished `release` profile [optimized] target(s) in 21.79s
+     Running tests\t9_level2p.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_mut\release\build\oraculo/50db2d57bd8fabf4\out\t9_level2p-50db2d57bd8fabf4.exe)
+
+running 16 tests
+test player_restart ... FAILED
+test player_pitch_center ... ok
+test match_read_limits ... ok
+test pickup_find_kind ... ok
+test powerup_init_health ... ok
+test powerup_init_potenciadores ... ok
+test player_next_slot ... ok
+test player_init ... ok
+test partida_dos_jugadores ... ok
+test player_set_crouching ... ok
+test player_select_weapon ... ok
+test player_set_standing ... ok
+test player_get_ctl_mode ... ok
+test radar_draw ... ok
+test inl_rival ... ok
+test obj_approx_dist_xz ... ok
+
+failures:
+
+---- player_restart stdout ----
+
+thread 'player_restart' (10752) panicked at tools\oraculo\tests\t9_level2p.rs:526:17:
+assertion `left == right` failed: azar_12_1 llamada 3 paso 2524: la altura
+  left: 12386304
+ right: 12320768
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    player_restart
+
+test result: FAILED. 15 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 28.30s
+
+error: test failed, to rerun pass `-p oraculo --test t9_level2p`
+error: 1 target failed:
+    `-p oraculo --test t9_level2p`
+

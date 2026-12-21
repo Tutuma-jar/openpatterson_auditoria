@@ -1,0 +1,73 @@
+
+thread 'main' (17940) panicked at src\tablas.rs:295:32:
+la estructura ObjDef no está en las tablas generadas
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+thread 'main' (17940) panicked at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core\src\panicking.rs:225:5:
+panic in a function that cannot unwind
+stack backtrace:
+   0:   0x4b410f - core::fmt::write
+                       at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core\src\fmt\mod.rs:1687
+   1:   0x4aa322 - core::io::write::default_write_fmt
+                       at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core\src\io\write.rs:402
+   2:   0x4aa322 - core::io::write::Write::write_fmt<std::sys::stdio::windows::Stderr>
+                       at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core\src\io\write.rs:335
+   3:   0x49cafc - std::sys::backtrace::BacktraceLock::print
+                       at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std\src\sys\backtrace.rs:47
+   4:   0x49cafc - std::panicking::default_hook::closure$0
+                       at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std\src\panicking.rs:289
+   5:   0x4a1e14 - std::panicking::default_hook
+                       at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std\src\panicking.rs:316
+   6:   0x4a2001 - std::panicking::panic_with_hook
+                       at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std\src\panicking.rs:811
+   7:   0x49cc03 - std::panicking::panic_handler::closure$0
+                       at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std\src\panicking.rs:678
+   8:   0x49ba1b - std::sys::backtrace::__rust_end_short_backtrace<std::panicking::panic_handler::closure_env$0,never$>
+                       at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std\src\sys\backtrace.rs:182
+   9:   0x49d110 - std::panicking::panic_handler
+                       at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std\src\panicking.rs:676
+  10:   0x4c044f - core::panicking::panic_nounwind_fmt
+                       at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core\src\intrinsics\mod.rs:2563
+  11:   0x4c03aa - core::panicking::panic_nounwind
+                       at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core\src\panicking.rs:225
+  12:   0x4c053a - core::panicking::panic_cannot_unwind
+                       at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core\src\panicking.rs:350
+  13:   0x41009c - nativo_shell::llamadas::nat_vuelta
+                       at C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T10R_n\tools\nativo\src\llamadas.rs:945
+  14:   0x4999f9 - nat_trampolin
+                       at C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T10R_n\tools\nativo\c\llamadas.c:24
+  15:   0x479430 - Shell_Init
+                       at C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_nativo\i686-pc-windows-msvc\release\build\nativo\0efd40a5c5965bf1\out\shell\c\src\shell\shell_main.c:177
+  16:   0x479430 - Shell_Init
+                       at C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_nativo\i686-pc-windows-msvc\release\build\nativo\0efd40a5c5965bf1\out\shell\c\src\shell\shell_main.c:177
+  17:   0x47923b - shell_entry
+                       at C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_nativo\i686-pc-windows-msvc\release\build\nativo\0efd40a5c5965bf1\out\shell\c\src\shell\shell_main.c:84
+  18:   0x4336bf - nativo_shell::arranque::correr
+                       at C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T10R_n\tools\nativo\src\principal.rs:589
+  19:   0x443234 - nativo_shell::main
+                       at C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T10R_n\tools\nativo\src\principal.rs:431
+  20:   0x455b42 - core::ops::function::FnOnce::call_once
+                       at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core\src\ops\function.rs:250
+  21:   0x455b42 - std::sys::backtrace::__rust_begin_short_backtrace<void (*)(),tuple$<> >
+                       at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std\src\sys\backtrace.rs:166
+  22:   0x45693b - std::rt::lang_start::closure$0
+                       at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std\src\rt.rs:206
+  23:   0x45693b - core::ops::function::FnOnce::call_once
+                       at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core\src\ops\function.rs:250
+  24:   0x45693b - core::ops::function::FnOnce::call_once<std::rt::lang_start::closure_env$0<tuple$<> >,tuple$<> >
+                       at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std\src\rt.rs:206
+  25:   0x4a0ce9 - std::rt::lang_start_internal::closure$0
+                       at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std\src\rt.rs:175
+  26:   0x4a0ce9 - std::panicking::catch_unwind::do_call
+                       at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std\src\panicking.rs:573
+  27:   0x4a0ce9 - std::panicking::catch_unwind
+                       at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std\src\panicking.rs:541
+  28:   0x4a0ce9 - std::panic::catch_unwind
+                       at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std\src\panic.rs:359
+  29:   0x4a0ce9 - std::rt::lang_start_internal
+                       at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std\src\rt.rs:171
+  30:   0x4471b1 - main
+  31: 0x76485d49 - BaseThreadInitThunk
+  32: 0x77a4c98b - RtlInitializeExceptionChain
+  33: 0x77a4c911 - RtlGetAppContainerNamedObjectPath
+thread caused non-unwinding panic. aborting.

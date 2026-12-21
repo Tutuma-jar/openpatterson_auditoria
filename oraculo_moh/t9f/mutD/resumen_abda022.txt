@@ -1,0 +1,4 @@
+agh5 FALLA: Obj_Hurt: matarse a sí mismo suma una baja en vez de quitarla (danar_jugador); esperado vive en obj_hurt (la prueba calcula la baja ella misma), quizá mata player_add_kills/partida [t9_partida rc 101 player_on_damage_herida]
+aho1 PASA: Match_ShowResults: gana el jugador 1, el locutor dice las voces al reves [t9_partida rc 0 ]
+aho2 FALLA: Match_ShowResults: gana el jugador 2, el locutor dice las voces al reves [t9_partida rc 101 match_show_results]
+fin

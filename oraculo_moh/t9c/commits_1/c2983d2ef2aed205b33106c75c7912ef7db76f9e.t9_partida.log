@@ -1,0 +1,56 @@
+    Finished `release` profile [optimized] target(s) in 0.29s
+     Running tests\t9_partida.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9c\target_commits\release\build\oraculo/381ffbc8ebe7564c\out\t9_partida-381ffbc8ebe7564c.exe)
+
+running 25 tests
+test compartment_load_now ... ok
+test decals_reset ... ok
+test inl_setup_player ... ok
+test inl_reset_player ... ok
+test obj_def_init_from_tsp ... ok
+test load_extra_obj_defs ... ok
+test match_show_results ... ok
+test player_drop_powerup ... ok
+test player_add_kills ... ok
+test player_start_death ... ok
+test powerups_pause ... ok
+test player_reset ... ok
+test reset_level_stats ... ok
+test sound_queue_update ... ok
+test player_update_dead ... FAILED
+test player_pick_spawn_point ... ok
+test player_respawn ... ok
+test player_new_life ... ok
+test player_on_damage_explosion ... ok
+test player_aim_camera ... ok
+test obj_hurt ... ok
+test player_on_damage ... ok
+test projectile_create ... ok
+test inl_ladder_check ... ok
+test player_fire ... ok
+
+failures:
+
+---- player_update_dead stdout ----
+player_update_dead: 938 llamadas, 17 vueltas, 5 distintas por el vuelo del cuerpo lanzado, 3 distintas
+  mata2_12_5 jugador 1, muerto en el paso 4594: nativo Some(4616), port Some(4618) (paso 4606: cuerpo nativo Some(39) (acabada Some(false)), port (37, false))
+  recoger_12_3 jugador 0, muerto en el paso 4937: nativo Some(4963), port Some(4988) (paso 4953: cuerpo nativo Some(39) (acabada Some(false)), port (37, false))
+  tipo_12_1_301 jugador 1, muerto en el paso 905: nativo Some(963), port Some(959) (paso 908: cuerpo nativo Some(37) (acabada Some(false)), port (39, false))
+  tipo_12_5_305 jugador 1, muerto en el paso 1442: nativo Some(1492), port Some(1487) (paso 1456: cuerpo nativo Some(38) (acabada Some(false)), port (40, false))
+  tipo_12_5_305 jugador 0, muerto en el paso 5006: nativo Some(5050), port Some(5046) (paso 5018: cuerpo nativo Some(37) (acabada Some(false)), port (35, false))
+  vuelta_12_5a jugador 0, muerto en el paso 1546: el nativo pide la vida nueva en el paso Some(1620), el port vuelve en el None (paso 1621: cuerpo nativo Some(18) (acabada Some(false)), port (33, true))
+  vuelta_12_5b jugador 0, muerto en el paso 1546: el nativo pide la vida nueva en el paso Some(1620), el port vuelve en el None (paso 1621: cuerpo nativo Some(18) (acabada Some(false)), port (33, true))
+  vuelta_12_5c jugador 0, muerto en el paso 1546: el nativo pide la vida nueva en el paso Some(1846), el port vuelve en el Some(1620) (el cuerpo igual)
+
+thread 'player_update_dead' (20136) panicked at tools\oraculo\tests\t9_partida.rs:1306:5:
+vuelta_12_5a jugador 0, muerto en el paso 1546: el nativo pide la vida nueva en el paso Some(1620), el port vuelve en el None (paso 1621: cuerpo nativo Some(18) (acabada Some(false)), port (33, true))
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    player_update_dead
+
+test result: FAILED. 24 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 41.80s
+
+error: test failed, to rerun pass `-p oraculo --test t9_partida`
+error: 1 target failed:
+    `-p oraculo --test t9_partida`

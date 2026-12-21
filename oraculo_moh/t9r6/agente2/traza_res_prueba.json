@@ -1,0 +1,100 @@
+{
+"t9b/modos/modos_12_2/modos_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=1 trucos=0x1 dificultad=1 semilla=11",
+"ultimo": 559,
+"ev": {
+"cambios_de_arma": [
+8,
+[
+"51p0",
+"123p0",
+"183p0",
+"242p0",
+"307p0",
+"379p0"
+]
+],
+"ajc9_PL_SCOPE": [
+52,
+[
+"57p0",
+"58p0",
+"59p0",
+"60p0",
+"61p0",
+"62p0"
+]
+],
+"aku5_zoom>=0x191_sin_suave": [
+52,
+[
+"57p0",
+"58p0",
+"59p0",
+"60p0",
+"61p0",
+"62p0"
+]
+],
+"scope_mask": [
+52,
+[
+"57p0",
+"58p0",
+"59p0",
+"60p0",
+"61p0",
+"62p0"
+]
+],
+"ajo1_cambio_con_mira": [
+2,
+[
+"123p0 zoom=408",
+"379p0 zoom=408"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"10",
+"5",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 5, 6, 10)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+],
+"zoomGoal": [
+"2447"
+]
+},
+"maxima": {
+"pos.y_max": 10289152
+}
+}
+}

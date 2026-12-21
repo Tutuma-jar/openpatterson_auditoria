@@ -1,0 +1,47 @@
+diff --git a/tools/oraculo/tests/t9_level2p.rs b/tools/oraculo/tests/t9_level2p.rs
+index 28b50b1..ef329c3 100644
+--- a/tools/oraculo/tests/t9_level2p.rs
++++ b/tools/oraculo/tests/t9_level2p.rs
+@@ -703,6 +703,7 @@ fn partida_dos_jugadores() {
+     let mut n = 0u64;
+     let (mut en_modo_1, mut girando_1, mut resto_1) = (0, 0, 0);
+     let (mut en_modo_0, mut girando_0, mut fuera_0) = (0, 0, 0);
++    let (mut con_burla, mut con_potenciadores) = (0u64, 0u64);
+     for g in grabaciones() {
+         let nat = jugadores_nativos(&g);
+         if nat.is_empty() {
+@@ -753,6 +754,24 @@ fn partida_dos_jugadores() {
+                     });
+                     assert_eq!(Some(valor), nativo, "{g} paso {paso} jugador {k}: {campo}");
+                 }
++                // Los potenciadores que lleva y si puede burlarse (`PL_CAN_TAUNT`, 0x8000000 de `ctl.flags`: lo da una
++                // baja y lo quita, entre otras, la vida nueva del otro en `Player_UpdateDead`).
++                assert_eq!(
++                    Some(j.partida.potenciadores.len() as i64),
++                    v.get("ctl.numPowerups").copied(),
++                    "{g} paso {paso} jugador {k}: ctl.numPowerups"
++                );
++                assert_eq!(
++                    Some(j.partida.burla),
++                    v.get("ctl.flags").map(|&x| x & 0x800_0000 != 0),
++                    "{g} paso {paso} jugador {k}: PL_CAN_TAUNT"
++                );
++                if j.partida.burla {
++                    con_burla += 1;
++                }
++                if !j.partida.potenciadores.is_empty() {
++                    con_potenciadores += 1;
++                }
+                 // En el modo 1 (`APUNTAR_AUTOMATICA`) el cuerpo gira con la mira (A5): el `girando` del port es el
+                 // `spin.y` distinto de 0 del nativo (solo el del primer jugador sale en la traza).
+                 if let (0, Some(&(1, s, _))) = (k, giro.get(&paso)) {
+@@ -794,7 +813,8 @@ fn partida_dos_jugadores() {
+     eprintln!(
+         "partida_dos_jugadores: {n} pasos de jugador; en el modo 1, {en_modo_1} del primero, {girando_1} girando \
+          en el port, {resto_1} con el resto de una unidad; en el modo 0, {en_modo_0} con PL_ANIM_NO_AIM, {girando_0} \
+-         girando en el port ({fuera_0} sin ella, sin comparar)"
++         girando en el port ({fuera_0} sin ella, sin comparar); {con_burla} con PL_CAN_TAUNT y \
++         {con_potenciadores} con potenciadores"
+     );
+     if con_datos() {
+         assert!(n > 5000, "{n}");

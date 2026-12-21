@@ -1,19 +1,19 @@
 #!/bin/bash
 # Cada commit nuevo de T8, sano por sí solo: en worktrees/T8R_c.
-W=/c/Users/Pablo/Documents/Proyectos/oraculo_moh/worktrees/T8R_c
-O=/c/Users/Pablo/Documents/Proyectos/oraculo_moh/t8r/commits; mkdir -p $O
-export CARGO_TARGET_DIR='C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision_tmp'
-export OPENPATTERSON_DISC='C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)\Medal of Honor (USA).cue'
+W=/c/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/worktrees/T8R_c
+O=/c/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t8r/commits; mkdir -p $O
+export CARGO_TARGET_DIR='C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_tmp'
+export OPENPATTERSON_DISC='C:\Proyectos\OpenPatterson\MOH\Medal of Honor (USA).cue'
 DISC="$OPENPATTERSON_DISC"
 cd $W
 for c in "$@"; do
   git checkout -f --detach $c -q
   R=$O/$c; mkdir -p $R
-  ORACULO_VECTORES='C:\Users\Pablo\Documents\Proyectos\oraculo_moh\vectores_t7' cargo test --release --workspace --no-fail-fast > $R/test.log 2>&1; echo "$c test $?" >> $O/estado.txt
-  ORACULO_VECTORES='C:\Users\Pablo\Documents\Proyectos\oraculo_moh\vectores_t8' cargo test --release -p oraculo --test t8_m07 -- --nocapture > $R/test_t8.log 2>&1; echo "$c test_t8 $?" >> $O/estado.txt
+  ORACULO_VECTORES='C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\vectores_t7' cargo test --release --workspace --no-fail-fast > $R/test.log 2>&1; echo "$c test $?" >> $O/estado.txt
+  ORACULO_VECTORES='C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\vectores_t8' cargo test --release -p oraculo --test t8_m07 -- --nocapture > $R/test_t8.log 2>&1; echo "$c test_t8 $?" >> $O/estado.txt
   cargo build --release -p replay > $R/build.log 2>&1
-  /c/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_tmp/release/replay.exe todas "$DISC" grabaciones > $R/todas.log 2>&1; echo "$c todas $?" >> $O/estado.txt
-  /c/Users/Pablo/Documents/Proyectos/oraculo_moh/target_revision_tmp/release/replay.exe oraculo "$DISC" > $R/oraculo.log 2>&1; echo "$c oraculo $?" >> $O/estado.txt
+  /c/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/target_revision_tmp/release/replay.exe todas "$DISC" grabaciones > $R/todas.log 2>&1; echo "$c todas $?" >> $O/estado.txt
+  /c/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/target_revision_tmp/release/replay.exe oraculo "$DISC" > $R/oraculo.log 2>&1; echo "$c oraculo $?" >> $O/estado.txt
   git status --short > $R/status.txt
 done
 echo fin >> $O/estado.txt

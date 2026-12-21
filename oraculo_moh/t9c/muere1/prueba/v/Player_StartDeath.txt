@@ -1,0 +1,2907 @@
+# Player_StartDeath src/level2p/player.c:265 firma: s32 obj:p.Obj unused:s32 unused2:s32
+llamada 1 paso=1660
+  desde Player_Update
+  arg obj:p.Obj=obj[00040003]
+  arg unused:s32=4823456
+  arg unused2:s32=4750326
+  *obj.handle=262147
+  *obj.next=0
+  *obj.type=1
+  *obj.flags=536875049
+  *obj.flags2=135168
+  *obj.collideMask=-2011150767
+  *obj.rideFlags=0
+  *obj.entity=ram:801F66A4
+  *obj.scriptBytes[0]=128
+  *obj.scriptBytes[1]=0
+  *obj.scriptBytes[2]=0
+  *obj.scriptBytes[3]=0
+  *obj.scriptBytes[4]=0
+  *obj.scriptBytes[5]=0
+  *obj.scriptBytes[6]=0
+  *obj.scriptBytes[7]=0
+  *obj.updateStamp=1660
+  *obj.hParent=0
+  *obj.hAttach=0
+  *obj.attachJoint=0
+  *obj.instance=0
+  *obj.numParts=4
+  *obj.state=16448
+  *obj.request=0
+  *obj.scriptFlags=0
+  *obj.touchMuteFrames=0
+  *obj.invulnFrames=0
+  *obj.vars[0]=0
+  *obj.vars[1]=0
+  *obj.vars[2]=1
+  *obj.vars[3]=0
+  *obj.vars[4]=0
+  *obj.vars[5]=0
+  *obj.vars[6]=0
+  *obj.vars[7]=0
+  *obj.vars[8]=0
+  *obj.vars[9]=0
+  *obj.vars[10]=0
+  *obj.vars[11]=0
+  *obj.vars[12]=-1
+  *obj.vars[13]=0
+  *obj.vars[14]=0
+  *obj.vars[15]=0
+  *obj.vars[16]=0
+  *obj.vars[17]=0
+  *obj.vars[18]=0
+  *obj.vars[19]=0
+  *obj.vars[20]=0
+  *obj.vars[21]=0
+  *obj.vars[22]=0
+  *obj.vars[23]=0
+  *obj.vars[24]=0
+  *obj.vars[25]=0
+  *obj.vars[26]=0
+  *obj.vars[27]=0
+  *obj.vars[28]=0
+  *obj.vars[29]=0
+  *obj.vars[30]=0
+  *obj.vars[31]=0
+  *obj.vars[32]=0
+  *obj.vars[33]=0
+  *obj.vars[34]=0
+  *obj.vars[35]=0
+  *obj.vars[36]=0
+  *obj.vars[37]=0
+  *obj.vars[38]=0
+  *obj.vars[39]=0
+  *obj.varBits[0]=0
+  *obj.maxHealth=2097152
+  *obj.health=0
+  *obj.damage=0
+  *obj.soundVoice=0
+  *obj.render=ram:8014E5A4
+  *obj.chan[0].cutMask=0
+  *obj.chan[0].blendMask=-1
+  *obj.chan[0].lockMask=0
+  *obj.chan[0].lockMask2=0
+  *obj.chan[0].anim=ram:801C98B4
+  *obj.chan[0].pos=ram:801C9B94
+  *obj.chan[0].toFrame=26
+  *obj.chan[0].animIdx=7
+  *obj.chan[0].wait=0
+  *obj.chan[0].depth=0
+  *obj.chan[0].trig=ram:8014E774
+  *obj.chan[0].calls[0].ret=0
+  *obj.chan[0].calls[0].root=0
+  *obj.chan[0].calls[0].cmds=0
+  *obj.chan[0].calls[0].numCmds=0
+  *obj.chan[0].calls[0].padE=0
+  *obj.chan[0].calls[1].ret=0
+  *obj.chan[0].calls[1].root=0
+  *obj.chan[0].calls[1].cmds=0
+  *obj.chan[0].calls[1].numCmds=0
+  *obj.chan[0].calls[1].padE=0
+  *obj.chan[0].calls[2].ret=0
+  *obj.chan[0].calls[2].root=0
+  *obj.chan[0].calls[2].cmds=0
+  *obj.chan[0].calls[2].numCmds=0
+  *obj.chan[0].calls[2].padE=0
+  *obj.chan[0].calls[3].ret=0
+  *obj.chan[0].calls[3].root=0
+  *obj.chan[0].calls[3].cmds=0
+  *obj.chan[0].calls[3].numCmds=0
+  *obj.chan[0].calls[3].padE=0
+  *obj.chan[0].calls[4].ret=0
+  *obj.chan[0].calls[4].root=0
+  *obj.chan[0].calls[4].cmds=0
+  *obj.chan[0].calls[4].numCmds=0
+  *obj.chan[0].calls[4].padE=0
+  *obj.chan[1].cutMask=0
+  *obj.chan[1].blendMask=0
+  *obj.chan[1].lockMask=0
+  *obj.chan[1].lockMask2=0
+  *obj.chan[1].anim=0
+  *obj.chan[1].pos=0
+  *obj.chan[1].toFrame=-1
+  *obj.chan[1].animIdx=-1
+  *obj.chan[1].wait=0
+  *obj.chan[1].depth=0
+  *obj.chan[1].trig=ram:8014EC24
+  *obj.chan[1].calls[0].ret=0
+  *obj.chan[1].calls[0].root=0
+  *obj.chan[1].calls[0].cmds=0
+  *obj.chan[1].calls[0].numCmds=0
+  *obj.chan[1].calls[0].padE=0
+  *obj.chan[1].calls[1].ret=0
+  *obj.chan[1].calls[1].root=0
+  *obj.chan[1].calls[1].cmds=0
+  *obj.chan[1].calls[1].numCmds=0
+  *obj.chan[1].calls[1].padE=0
+  *obj.chan[1].calls[2].ret=0
+  *obj.chan[1].calls[2].root=0
+  *obj.chan[1].calls[2].cmds=0
+  *obj.chan[1].calls[2].numCmds=0
+  *obj.chan[1].calls[2].padE=0
+  *obj.chan[1].calls[3].ret=0
+  *obj.chan[1].calls[3].root=0
+  *obj.chan[1].calls[3].cmds=0
+  *obj.chan[1].calls[3].numCmds=0
+  *obj.chan[1].calls[3].padE=0
+  *obj.chan[1].calls[4].ret=0
+  *obj.chan[1].calls[4].root=0
+  *obj.chan[1].calls[4].cmds=0
+  *obj.chan[1].calls[4].numCmds=0
+  *obj.chan[1].calls[4].padE=0
+  *obj.numTriggers=20
+  *obj.move.x=531816
+  *obj.move.y=0
+  *obj.move.z=995827
+  *obj.accel=0
+  *obj.speed=2293760
+  *obj.maxSpeed=2359296
+  *obj.floorY=46333952
+  *obj.pos.x=199490743
+  *obj.pos.y=46333952
+  *obj.pos.z=-744402929
+  *obj.vel.x=0
+  *obj.vel.y=0
+  *obj.vel.z=2293760
+  *obj.velScale=65536
+  *obj.rot.x=7610368
+  *obj.rot.y=-123109376
+  *obj.rot.z=0
+  *obj.spin.x=131072
+  *obj.spin.y=-1638400
+  *obj.spin.z=0
+  *obj.modelRot.x=0
+  *obj.modelRot.y=0
+  *obj.modelRot.z=0
+  *obj.knock.x=0
+  *obj.knock.y=0
+  *obj.knock.z=0
+  *obj.prevPos.x=200465591
+  *obj.prevPos.y=46399488
+  *obj.prevPos.z=-742326257
+  *obj.prevRot.x=7479296
+  *obj.prevRot.y=-121470976
+  *obj.prevRot.z=0
+  *obj.scale.x=65536
+  *obj.scale.y=65536
+  *obj.scale.z=65536
+  *obj.animStepX=0
+  *obj.animStepY=0
+  *obj.animStepZ=0
+  *obj.pad282[0]=0
+  *obj.pad282[1]=0
+  *obj.onGround=1
+  *obj.side=1
+  *obj.sidePrev=1
+  *obj.offscreenLeft=1
+  *obj.offscreenFrames=1
+  *obj.seen=0
+  *obj.drawn=1
+  *obj.ambient[0]=64
+  *obj.ambient[1]=64
+  *obj.ambient[2]=64
+  *obj.ambient[3]=0
+  *obj.lights[0].color.vx=128
+  *obj.lights[0].color.vy=128
+  *obj.lights[0].color.vz=128
+  *obj.lights[0].color.pad=0
+  *obj.lights[0].dir.vx=4096
+  *obj.lights[0].dir.vy=4096
+  *obj.lights[0].dir.vz=4096
+  *obj.lights[0].dir.pad=0
+  *obj.lights[1].color.vx=0
+  *obj.lights[1].color.vy=0
+  *obj.lights[1].color.vz=0
+  *obj.lights[1].color.pad=0
+  *obj.lights[1].dir.vx=0
+  *obj.lights[1].dir.vy=0
+  *obj.lights[1].dir.vz=0
+  *obj.lights[1].dir.pad=0
+  *obj.lights[2].color.vx=0
+  *obj.lights[2].color.vy=0
+  *obj.lights[2].color.vz=0
+  *obj.lights[2].color.pad=0
+  *obj.lights[2].dir.vx=0
+  *obj.lights[2].dir.vy=0
+  *obj.lights[2].dir.vz=0
+  *obj.lights[2].dir.pad=0
+  *obj.height=15728640
+  *obj.boundLocal.vx=0
+  *obj.boundLocal.vy=-100
+  *obj.boundLocal.vz=0
+  *obj.boundLocal.pad=0
+  *obj.bound.vx=3043
+  *obj.bound.vy=607
+  *obj.bound.vz=-11359
+  *obj.bound.pad=0
+  *obj.boundRadius=200
+  *obj.boundJoint=-1
+  *obj.radius=100
+  *obj.numPlanes=0
+  *obj.boxLo.vx=0
+  *obj.boxLo.vy=0
+  *obj.boxLo.vz=0
+  *obj.boxLo.pad=0
+  *obj.boxHi.vx=0
+  *obj.boxHi.vy=0
+  *obj.boxHi.vz=0
+  *obj.boxHi.pad=0
+  *obj.planes=0
+  *obj.parts=ram:8014E654
+  *obj.partsMin.x=-32767
+  *obj.partsMin.y=-32767
+  *obj.partsMin.z=-32767
+  *obj.partsMax.x=32767
+  *obj.partsMax.y=32767
+  *obj.partsMax.z=32767
+  *obj.partHitDepth=1042
+  *obj.trace.point.vx=0
+  *obj.trace.point.vy=0
+  *obj.trace.point.vz=0
+  *obj.trace.point.pad=0
+  *obj.trace.normal.vx=0
+  *obj.trace.normal.vy=0
+  *obj.trace.normal.vz=0
+  *obj.trace.normal.pad=0
+  *obj.trace.v0.vx=0
+  *obj.trace.v0.vy=0
+  *obj.trace.v0.vz=0
+  *obj.trace.v0.pad=0
+  *obj.trace.v1.vx=0
+  *obj.trace.v1.vy=0
+  *obj.trace.v1.vz=0
+  *obj.trace.v1.pad=0
+  *obj.trace.v2.vx=0
+  *obj.trace.v2.vy=0
+  *obj.trace.v2.vz=0
+  *obj.trace.v2.pad=0
+  *obj.m.m[0][0]=-3959
+  *obj.m.m[0][1]=-186
+  *obj.m.m[0][2]=-1034
+  *obj.m.m[1][0]=0
+  *obj.m.m[1][1]=4031
+  *obj.m.m[1][2]=-725
+  *obj.m.m[2][0]=1050
+  *obj.m.m[2][1]=-701
+  *obj.m.m[2][2]=-3897
+  *obj.m.t[0]=3043
+  *obj.m.t[1]=707
+  *obj.m.t[2]=-11359
+  *obj.pad360[0]=0
+  *obj.pad360[1]=0
+  *obj.pad360[2]=0
+  *obj.pad360[3]=0
+  *obj.hitNormal.vx=7
+  *obj.hitNormal.vy=0
+  *obj.hitNormal.vz=27
+  *obj.hitNormal.pad=0
+  *obj.onUpdate=&Player_Update
+  *obj.onDraw=&Player_Draw
+  *obj.onDamage=&Player_OnDamage
+  *obj.onCollide=&Player_OnCollide
+  *obj.onTouch=&Player_OnTouch
+  *obj.onUnused=0
+  *obj.onDelete=&Player_OnDelete
+  *obj.ctl=ram:8014DC10
+  *obj.ai=0
+  *obj.cell=8
+  *obj.triggerMask=0
+  *obj.prevCell=8
+  *obj.prevTriggerMask=0
+  *obj.poseStamp=1658
+  *obj.goal.vx=0
+  *obj.goal.vy=0
+  *obj.goal.vz=0
+  *obj.goal.pad=0
+  *obj.goalRot.vx=0
+  *obj.goalRot.vy=0
+  *obj.goalRot.vz=0
+  *obj.goalRot.pad=0
+  *obj.pad3B4[0]=0
+  *obj.pad3B4[1]=0
+  *obj.pad3B4[2]=0
+  *obj.pad3B4[3]=0
+  *obj.pad3B4[4]=0
+  *obj.pad3B4[5]=0
+  *obj.pad3B4[6]=0
+  *obj.pad3B4[7]=0
+  *obj.boundsStamp=1659
+  *obj.safePos.x=199490743
+  *obj.safePos.y=46333952
+  *obj.safePos.z=-744402929
+  *obj.wallRadius=128
+  *obj.shotWeapon=-1
+  *obj.parts[0].touched=0
+  *obj.parts[0].zoneMask=1
+  *obj.parts[0].kind=7
+  *obj.parts[0].baseKind=7
+  *obj.parts[0].damage=524288
+  *obj.parts[0].baseDamage=524288
+  *obj.parts[0].render=ram:8014E5A4
+  *obj.parts[0].joint0=11
+  *obj.parts[0].joint1=11
+  *obj.parts[0].pos.vx=2966
+  *obj.parts[0].pos.vy=502
+  *obj.parts[0].pos.vz=-11492
+  *obj.parts[0].pos.pad=0
+  *obj.parts[0].baseRadius=50
+  *obj.parts[0].radius=50
+  *obj.parts[0].radiusSq=2500
+  *obj.parts[0].ownRender=0
+  *obj.parts[0].offset.vx=-40
+  *obj.parts[0].offset.vy=190
+  *obj.parts[0].offset.vz=-50
+  *obj.parts[0].offset.pad=0
+  *obj.parts[1].touched=0
+  *obj.parts[1].zoneMask=2
+  *obj.parts[1].kind=1
+  *obj.parts[1].baseKind=1
+  *obj.parts[1].damage=0
+  *obj.parts[1].baseDamage=0
+  *obj.parts[1].render=ram:8014E5A4
+  *obj.parts[1].joint0=65534
+  *obj.parts[1].joint1=65534
+  *obj.parts[1].pos.vx=3053
+  *obj.parts[1].pos.vy=454
+  *obj.parts[1].pos.vz=-11337
+  *obj.parts[1].pos.pad=0
+  *obj.parts[1].baseRadius=30
+  *obj.parts[1].radius=30
+  *obj.parts[1].radiusSq=900
+  *obj.parts[1].ownRender=0
+  *obj.parts[1].offset.vx=-4
+  *obj.parts[1].offset.vy=-13
+  *obj.parts[1].offset.vz=21
+  *obj.parts[1].offset.pad=0
+  *obj.parts[2].touched=0
+  *obj.parts[2].zoneMask=4
+  *obj.parts[2].kind=1
+  *obj.parts[2].baseKind=1
+  *obj.parts[2].damage=0
+  *obj.parts[2].baseDamage=0
+  *obj.parts[2].render=ram:8014E5A4
+  *obj.parts[2].joint0=65534
+  *obj.parts[2].joint1=65534
+  *obj.parts[2].pos.vx=3059
+  *obj.parts[2].pos.vy=522
+  *obj.parts[2].pos.vz=-11344
+  *obj.parts[2].pos.pad=0
+  *obj.parts[2].baseRadius=70
+  *obj.parts[2].radius=70
+  *obj.parts[2].radiusSq=4900
+  *obj.parts[2].ownRender=0
+  *obj.parts[2].offset.vx=-12
+  *obj.parts[2].offset.vy=55
+  *obj.parts[2].offset.vz=14
+  *obj.parts[2].offset.pad=0
+  *obj.parts[3].touched=0
+  *obj.parts[3].zoneMask=8
+  *obj.parts[3].kind=1
+  *obj.parts[3].baseKind=1
+  *obj.parts[3].damage=0
+  *obj.parts[3].baseDamage=0
+  *obj.parts[3].render=ram:8014E5A4
+  *obj.parts[3].joint0=65535
+  *obj.parts[3].joint1=65535
+  *obj.parts[3].pos.vx=3053
+  *obj.parts[3].pos.vy=644
+  *obj.parts[3].pos.vz=-11365
+  *obj.parts[3].pos.pad=0
+  *obj.parts[3].baseRadius=70
+  *obj.parts[3].radius=70
+  *obj.parts[3].radiusSq=4900
+  *obj.parts[3].ownRender=0
+  *obj.parts[3].offset.vx=-12
+  *obj.parts[3].offset.vy=-61
+  *obj.parts[3].offset.vz=14
+  *obj.parts[3].offset.pad=0
+  *obj.render.buf=ram:8014C420
+  *obj.render.flags=335
+  *obj.render.def=ram:8009BC9C
+  *obj.render.padC[0]=0
+  *obj.render.padC[1]=0
+  *obj.render.padC[2]=0
+  *obj.render.padC[3]=0
+  *obj.render.padC[4]=0
+  *obj.render.padC[5]=0
+  *obj.render.padC[6]=0
+  *obj.render.padC[7]=0
+  *obj.render.unused14=0
+  *obj.render.unused18=0
+  *obj.render.unused1C=0
+  *obj.render.tris=0
+  *obj.render.trisColored=0
+  *obj.render.trisFirst=0
+  *obj.render.verts=0
+  *obj.render.prevVerts=0
+  *obj.render.blendAnim=-1
+  *obj.render.blendFrame=-1
+  *obj.render.numVerts=0
+  *obj.render.blend=0
+  *obj.render.blendFrameFix=-1
+  *obj.render.numNormals=0
+  *obj.render.normals=0
+  *obj.render.colors=ram:801C983C
+  *obj.render.ownOt[0]=ram:8014C570
+  *obj.render.ownOt[1]=ram:8014CD70
+  *obj.render.hOwner=0
+  *obj.render.owner=0
+  *obj.render.sel[0].anim=0
+  *obj.render.sel[0].frame=9
+  *obj.render.sel[0].blendFrame=3
+  *obj.render.sel[0].shownAnim=0
+  *obj.render.sel[0].shownFrame=9
+  *obj.render.sel[0].padA=0
+  *obj.render.semiTrans=0
+  *obj.render.alpha=128
+  *obj.render.numAnims=7
+  *obj.render.numJoints=14
+  *obj.render.skel=ram:801C981C
+  *obj.render.poseAnims=ram:801C9820
+  *obj.render.skinMesh=ram:801BFFA8
+  *obj.render.skinVerts=ram:801C7FA4
+  *obj.render.bones=ram:801BFB20
+  *obj.render.pose=ram:8014C420
+  *obj.render.prevPose=ram:8014C490
+  *obj.render.poseBuf=ram:8014C420
+  *obj.render.jointPos=ram:8014C500
+  *obj.render.rootPos.vx=-45
+  *obj.render.rootPos.vy=555
+  *obj.render.rootPos.vz=-134
+  *obj.render.rootPos.pad=0
+  *obj.render.prevRootPos.vx=-45
+  *obj.render.prevRootPos.vy=556
+  *obj.render.prevRootPos.vz=-135
+  *obj.render.prevRootPos.pad=0
+  *obj.render.zMin=260
+  *obj.render.zMax=927
+  *obj.render.zShift=1
+  *obj.render.def.id=860498661
+  *obj.render.jointPos[0]=-45,555,-134
+  *obj.render.jointPos[1]=-45,555,-134
+  *obj.render.jointPos[2]=-44,533,-134
+  *obj.render.jointPos[3]=-41,449,-134
+  *obj.render.jointPos[4]=-38,365,-134
+  *obj.render.jointPos[5]=-35,281,-134
+  *obj.render.jointPos[6]=-33,197,-134
+  *obj.render.jointPos[7]=-1,199,-134
+  *obj.render.jointPos[8]=81,218,-134
+  *obj.render.jointPos[9]=99,241,57
+  *obj.render.jointPos[10]=85,166,258
+  *obj.render.jointPos[11]=93,114,370
+  *obj.render.jointPos[12]=-88,811,244
+  *obj.render.jointPos[13]=84,110,278
+  *obj.render.pose[0]=0,0,-70,4094
+  *obj.render.pose[1]=-2010,-2082,2010,2082
+  *obj.render.pose[2]=-2010,-2082,2012,2084
+  *obj.render.pose[3]=-2010,-2082,2012,2084
+  *obj.render.pose[4]=-2010,-2082,2012,2084
+  *obj.render.pose[5]=-2010,-2082,2012,2084
+  *obj.render.pose[6]=-2010,-2082,2012,2084
+  *obj.render.pose[7]=-2876,-338,-2876,-338
+  *obj.render.pose[8]=-294,-84,-3300,-2406
+  *obj.render.pose[9]=-532,-514,3270,2352
+  *obj.render.pose[10]=86,-44,-188,4090
+  *obj.render.pose[11]=-2882,60,130,-2904
+  *obj.render.pose[12]=-1964,-2148,2078,1994
+  *obj.render.pose[13]=-2460,-2614,1456,1324
+  *obj.render.prevPose[0]=0,0,-70,4094
+  *obj.render.prevPose[1]=-2010,-2082,2010,2082
+  *obj.render.prevPose[2]=-2010,-2082,2012,2084
+  *obj.render.prevPose[3]=-2010,-2082,2012,2084
+  *obj.render.prevPose[4]=-2010,-2082,2012,2084
+  *obj.render.prevPose[5]=-2010,-2082,2012,2084
+  *obj.render.prevPose[6]=-2010,-2082,2012,2084
+  *obj.render.prevPose[7]=-2876,-338,-2876,-338
+  *obj.render.prevPose[8]=-236,-84,-3306,-2402
+  *obj.render.prevPose[9]=-564,-496,3266,2352
+  *obj.render.prevPose[10]=84,-6,-134,4092
+  *obj.render.prevPose[11]=2880,-70,-64,2908
+  *obj.render.prevPose[12]=-2012,-2104,2084,1986
+  *obj.render.prevPose[13]=-2508,-2570,1448,1328
+  *obj.render.poseBuf[0]=0,0,-70,4094
+  *obj.render.poseBuf[1]=-2010,-2082,2010,2082
+  *obj.render.poseBuf[2]=-2010,-2082,2012,2084
+  *obj.render.poseBuf[3]=-2010,-2082,2012,2084
+  *obj.render.poseBuf[4]=-2010,-2082,2012,2084
+  *obj.render.poseBuf[5]=-2010,-2082,2012,2084
+  *obj.render.poseBuf[6]=-2010,-2082,2012,2084
+  *obj.render.poseBuf[7]=-2876,-338,-2876,-338
+  *obj.render.poseBuf[8]=-294,-84,-3300,-2406
+  *obj.render.poseBuf[9]=-532,-514,3270,2352
+  *obj.render.poseBuf[10]=86,-44,-188,4090
+  *obj.render.poseBuf[11]=-2882,60,130,-2904
+  *obj.render.poseBuf[12]=-1964,-2148,2078,1994
+  *obj.render.poseBuf[13]=-2460,-2614,1456,1324
+  *obj.chan[0].anim.classes=1
+  *obj.chan[0].anim.chance=0
+  *obj.chan[0].anim.pad6[0]=0
+  *obj.chan[0].anim.pad6[1]=0
+  *obj.chan[0].anim.pad6[2]=3
+  *obj.chan[0].anim.pad6[3]=0
+  *obj.chan[0].anim.numCmds=11
+  *obj.chan[0].anim.cmds=ram:801C9B6C
+  *obj.chan[0].trig[0].flags=4
+  *obj.chan[0].trig[0].mode=0
+  *obj.chan[0].trig[0].buttons=0
+  *obj.chan[0].trig[0].edge=0
+  *obj.chan[0].trig[0].stateAll=16384
+  *obj.chan[0].trig[0].stateNone=0
+  *obj.chan[0].trig[0].requestAll=0
+  *obj.chan[0].trig[0].requestNone=0
+  *obj.chan[0].trig[0].scriptAll=0
+  *obj.chan[0].trig[0].scriptNone=0
+  *obj.chan[0].trig[0].opArg=6
+  *obj.chan[0].trig[0].pad2A=0
+  *obj.chan[0].trig[0].type=29
+  *obj.chan[0].trig[0].pad2C[0]=224
+  *obj.chan[0].trig[0].pad2C[1]=246
+  *obj.chan[0].trig[0].pad2C[2]=128
+  *obj.chan[0].trig[0].pad2C[3]=0
+  *obj.chan[0].trig[0].pad2C[4]=93
+  *obj.chan[0].trig[0].pad2C[5]=0
+  *obj.chan[0].trig[0].pad2C[6]=0
+  *obj.chan[0].trig[0].pad2C[7]=0
+  *obj.chan[0].trig[0].pad2C[8]=68
+  *obj.chan[0].trig[0].pad2C[9]=36
+  *obj.chan[0].trig[0].pad2C[10]=0
+  *obj.chan[0].trig[0].pad2C[11]=0
+  *obj.chan[0].trig[0].pad2C[12]=128
+  *obj.chan[0].trig[0].pad2C[13]=201
+  *obj.chan[0].trig[0].pad2C[14]=135
+  *obj.chan[0].trig[0].pad2C[15]=0
+  *obj.chan[0].trig[1].flags=4
+  *obj.chan[0].trig[1].mode=0
+  *obj.chan[0].trig[1].buttons=0
+  *obj.chan[0].trig[1].edge=0
+  *obj.chan[0].trig[1].stateAll=2
+  *obj.chan[0].trig[1].stateNone=0
+  *obj.chan[0].trig[1].requestAll=0
+  *obj.chan[0].trig[1].requestNone=0
+  *obj.chan[0].trig[1].scriptAll=0
+  *obj.chan[0].trig[1].scriptNone=0
+  *obj.chan[0].trig[1].opArg=3
+  *obj.chan[0].trig[1].pad2A=0
+  *obj.chan[0].trig[1].type=29
+  *obj.chan[0].trig[1].pad2C[0]=224
+  *obj.chan[0].trig[1].pad2C[1]=246
+  *obj.chan[0].trig[1].pad2C[2]=128
+  *obj.chan[0].trig[1].pad2C[3]=0
+  *obj.chan[0].trig[1].pad2C[4]=93
+  *obj.chan[0].trig[1].pad2C[5]=0
+  *obj.chan[0].trig[1].pad2C[6]=0
+  *obj.chan[0].trig[1].pad2C[7]=0
+  *obj.chan[0].trig[1].pad2C[8]=68
+  *obj.chan[0].trig[1].pad2C[9]=36
+  *obj.chan[0].trig[1].pad2C[10]=0
+  *obj.chan[0].trig[1].pad2C[11]=0
+  *obj.chan[0].trig[1].pad2C[12]=128
+  *obj.chan[0].trig[1].pad2C[13]=201
+  *obj.chan[0].trig[1].pad2C[14]=135
+  *obj.chan[0].trig[1].pad2C[15]=0
+  *obj.chan[0].trig[2].flags=64
+  *obj.chan[0].trig[2].mode=0
+  *obj.chan[0].trig[2].buttons=0
+  *obj.chan[0].trig[2].edge=0
+  *obj.chan[0].trig[2].stateAll=0
+  *obj.chan[0].trig[2].stateNone=0
+  *obj.chan[0].trig[2].requestAll=0
+  *obj.chan[0].trig[2].requestNone=0
+  *obj.chan[0].trig[2].scriptAll=1
+  *obj.chan[0].trig[2].scriptNone=0
+  *obj.chan[0].trig[2].opArg=138
+  *obj.chan[0].trig[2].pad2A=0
+  *obj.chan[0].trig[2].type=19
+  *obj.chan[0].trig[2].pad2C[0]=1
+  *obj.chan[0].trig[2].pad2C[1]=0
+  *obj.chan[0].trig[2].pad2C[2]=0
+  *obj.chan[0].trig[2].pad2C[3]=0
+  *obj.chan[0].trig[2].pad2C[4]=93
+  *obj.chan[0].trig[2].pad2C[5]=0
+  *obj.chan[0].trig[2].pad2C[6]=0
+  *obj.chan[0].trig[2].pad2C[7]=0
+  *obj.chan[0].trig[2].pad2C[8]=68
+  *obj.chan[0].trig[2].pad2C[9]=36
+  *obj.chan[0].trig[2].pad2C[10]=0
+  *obj.chan[0].trig[2].pad2C[11]=0
+  *obj.chan[0].trig[2].pad2C[12]=128
+  *obj.chan[0].trig[2].pad2C[13]=201
+  *obj.chan[0].trig[2].pad2C[14]=135
+  *obj.chan[0].trig[2].pad2C[15]=0
+  *obj.chan[0].trig[3].flags=64
+  *obj.chan[0].trig[3].mode=0
+  *obj.chan[0].trig[3].buttons=0
+  *obj.chan[0].trig[3].edge=0
+  *obj.chan[0].trig[3].stateAll=0
+  *obj.chan[0].trig[3].stateNone=0
+  *obj.chan[0].trig[3].requestAll=0
+  *obj.chan[0].trig[3].requestNone=0
+  *obj.chan[0].trig[3].scriptAll=2
+  *obj.chan[0].trig[3].scriptNone=0
+  *obj.chan[0].trig[3].opArg=138
+  *obj.chan[0].trig[3].pad2A=0
+  *obj.chan[0].trig[3].type=19
+  *obj.chan[0].trig[3].pad2C[0]=0
+  *obj.chan[0].trig[3].pad2C[1]=0
+  *obj.chan[0].trig[3].pad2C[2]=0
+  *obj.chan[0].trig[3].pad2C[3]=0
+  *obj.chan[0].trig[3].pad2C[4]=93
+  *obj.chan[0].trig[3].pad2C[5]=0
+  *obj.chan[0].trig[3].pad2C[6]=0
+  *obj.chan[0].trig[3].pad2C[7]=0
+  *obj.chan[0].trig[3].pad2C[8]=68
+  *obj.chan[0].trig[3].pad2C[9]=36
+  *obj.chan[0].trig[3].pad2C[10]=0
+  *obj.chan[0].trig[3].pad2C[11]=0
+  *obj.chan[0].trig[3].pad2C[12]=128
+  *obj.chan[0].trig[3].pad2C[13]=201
+  *obj.chan[0].trig[3].pad2C[14]=135
+  *obj.chan[0].trig[3].pad2C[15]=0
+  *obj.chan[0].trig[4].flags=64
+  *obj.chan[0].trig[4].mode=0
+  *obj.chan[0].trig[4].buttons=0
+  *obj.chan[0].trig[4].edge=0
+  *obj.chan[0].trig[4].stateAll=0
+  *obj.chan[0].trig[4].stateNone=0
+  *obj.chan[0].trig[4].requestAll=0
+  *obj.chan[0].trig[4].requestNone=0
+  *obj.chan[0].trig[4].scriptAll=4
+  *obj.chan[0].trig[4].scriptNone=0
+  *obj.chan[0].trig[4].opArg=139
+  *obj.chan[0].trig[4].pad2A=0
+  *obj.chan[0].trig[4].type=19
+  *obj.chan[0].trig[4].pad2C[0]=1
+  *obj.chan[0].trig[4].pad2C[1]=0
+  *obj.chan[0].trig[4].pad2C[2]=0
+  *obj.chan[0].trig[4].pad2C[3]=0
+  *obj.chan[0].trig[4].pad2C[4]=93
+  *obj.chan[0].trig[4].pad2C[5]=0
+  *obj.chan[0].trig[4].pad2C[6]=0
+  *obj.chan[0].trig[4].pad2C[7]=0
+  *obj.chan[0].trig[4].pad2C[8]=68
+  *obj.chan[0].trig[4].pad2C[9]=36
+  *obj.chan[0].trig[4].pad2C[10]=0
+  *obj.chan[0].trig[4].pad2C[11]=0
+  *obj.chan[0].trig[4].pad2C[12]=128
+  *obj.chan[0].trig[4].pad2C[13]=201
+  *obj.chan[0].trig[4].pad2C[14]=135
+  *obj.chan[0].trig[4].pad2C[15]=0
+  *obj.chan[0].trig[5].flags=64
+  *obj.chan[0].trig[5].mode=0
+  *obj.chan[0].trig[5].buttons=0
+  *obj.chan[0].trig[5].edge=0
+  *obj.chan[0].trig[5].stateAll=0
+  *obj.chan[0].trig[5].stateNone=0
+  *obj.chan[0].trig[5].requestAll=0
+  *obj.chan[0].trig[5].requestNone=0
+  *obj.chan[0].trig[5].scriptAll=8
+  *obj.chan[0].trig[5].scriptNone=0
+  *obj.chan[0].trig[5].opArg=139
+  *obj.chan[0].trig[5].pad2A=0
+  *obj.chan[0].trig[5].type=19
+  *obj.chan[0].trig[5].pad2C[0]=0
+  *obj.chan[0].trig[5].pad2C[1]=0
+  *obj.chan[0].trig[5].pad2C[2]=0
+  *obj.chan[0].trig[5].pad2C[3]=0
+  *obj.chan[0].trig[5].pad2C[4]=93
+  *obj.chan[0].trig[5].pad2C[5]=0
+  *obj.chan[0].trig[5].pad2C[6]=0
+  *obj.chan[0].trig[5].pad2C[7]=0
+  *obj.chan[0].trig[5].pad2C[8]=68
+  *obj.chan[0].trig[5].pad2C[9]=36
+  *obj.chan[0].trig[5].pad2C[10]=0
+  *obj.chan[0].trig[5].pad2C[11]=0
+  *obj.chan[0].trig[5].pad2C[12]=128
+  *obj.chan[0].trig[5].pad2C[13]=201
+  *obj.chan[0].trig[5].pad2C[14]=135
+  *obj.chan[0].trig[5].pad2C[15]=0
+  *obj.chan[0].trig[6].flags=16
+  *obj.chan[0].trig[6].mode=0
+  *obj.chan[0].trig[6].buttons=0
+  *obj.chan[0].trig[6].edge=0
+  *obj.chan[0].trig[6].stateAll=0
+  *obj.chan[0].trig[6].stateNone=0
+  *obj.chan[0].trig[6].requestAll=2
+  *obj.chan[0].trig[6].requestNone=0
+  *obj.chan[0].trig[6].scriptAll=0
+  *obj.chan[0].trig[6].scriptNone=0
+  *obj.chan[0].trig[6].opArg=8
+  *obj.chan[0].trig[6].pad2A=0
+  *obj.chan[0].trig[6].type=29
+  *obj.chan[0].trig[6].pad2C[0]=224
+  *obj.chan[0].trig[6].pad2C[1]=246
+  *obj.chan[0].trig[6].pad2C[2]=128
+  *obj.chan[0].trig[6].pad2C[3]=0
+  *obj.chan[0].trig[6].pad2C[4]=93
+  *obj.chan[0].trig[6].pad2C[5]=0
+  *obj.chan[0].trig[6].pad2C[6]=0
+  *obj.chan[0].trig[6].pad2C[7]=0
+  *obj.chan[0].trig[6].pad2C[8]=68
+  *obj.chan[0].trig[6].pad2C[9]=36
+  *obj.chan[0].trig[6].pad2C[10]=0
+  *obj.chan[0].trig[6].pad2C[11]=0
+  *obj.chan[0].trig[6].pad2C[12]=128
+  *obj.chan[0].trig[6].pad2C[13]=201
+  *obj.chan[0].trig[6].pad2C[14]=135
+  *obj.chan[0].trig[6].pad2C[15]=0
+  *obj.chan[0].trig[7].flags=16
+  *obj.chan[0].trig[7].mode=0
+  *obj.chan[0].trig[7].buttons=0
+  *obj.chan[0].trig[7].edge=0
+  *obj.chan[0].trig[7].stateAll=0
+  *obj.chan[0].trig[7].stateNone=0
+  *obj.chan[0].trig[7].requestAll=128
+  *obj.chan[0].trig[7].requestNone=0
+  *obj.chan[0].trig[7].scriptAll=0
+  *obj.chan[0].trig[7].scriptNone=0
+  *obj.chan[0].trig[7].opArg=0
+  *obj.chan[0].trig[7].pad2A=0
+  *obj.chan[0].trig[7].type=29
+  *obj.chan[0].trig[7].pad2C[0]=224
+  *obj.chan[0].trig[7].pad2C[1]=246
+  *obj.chan[0].trig[7].pad2C[2]=128
+  *obj.chan[0].trig[7].pad2C[3]=0
+  *obj.chan[0].trig[7].pad2C[4]=93
+  *obj.chan[0].trig[7].pad2C[5]=0
+  *obj.chan[0].trig[7].pad2C[6]=0
+  *obj.chan[0].trig[7].pad2C[7]=0
+  *obj.chan[0].trig[7].pad2C[8]=68
+  *obj.chan[0].trig[7].pad2C[9]=36
+  *obj.chan[0].trig[7].pad2C[10]=0
+  *obj.chan[0].trig[7].pad2C[11]=0
+  *obj.chan[0].trig[7].pad2C[12]=128
+  *obj.chan[0].trig[7].pad2C[13]=201
+  *obj.chan[0].trig[7].pad2C[14]=135
+  *obj.chan[0].trig[7].pad2C[15]=0
+  *obj.chan[0].trig[8].flags=0
+  *obj.chan[0].trig[8].mode=0
+  *obj.chan[0].trig[8].buttons=0
+  *obj.chan[0].trig[8].edge=0
+  *obj.chan[0].trig[8].stateAll=0
+  *obj.chan[0].trig[8].stateNone=0
+  *obj.chan[0].trig[8].requestAll=0
+  *obj.chan[0].trig[8].requestNone=0
+  *obj.chan[0].trig[8].scriptAll=0
+  *obj.chan[0].trig[8].scriptNone=0
+  *obj.chan[0].trig[8].opArg=23776
+  *obj.chan[0].trig[8].pad2A=78
+  *obj.chan[0].trig[8].type=0
+  *obj.chan[0].trig[8].pad2C[0]=224
+  *obj.chan[0].trig[8].pad2C[1]=246
+  *obj.chan[0].trig[8].pad2C[2]=128
+  *obj.chan[0].trig[8].pad2C[3]=0
+  *obj.chan[0].trig[8].pad2C[4]=93
+  *obj.chan[0].trig[8].pad2C[5]=0
+  *obj.chan[0].trig[8].pad2C[6]=0
+  *obj.chan[0].trig[8].pad2C[7]=0
+  *obj.chan[0].trig[8].pad2C[8]=68
+  *obj.chan[0].trig[8].pad2C[9]=36
+  *obj.chan[0].trig[8].pad2C[10]=0
+  *obj.chan[0].trig[8].pad2C[11]=0
+  *obj.chan[0].trig[8].pad2C[12]=128
+  *obj.chan[0].trig[8].pad2C[13]=201
+  *obj.chan[0].trig[8].pad2C[14]=135
+  *obj.chan[0].trig[8].pad2C[15]=0
+  *obj.chan[0].trig[9].flags=0
+  *obj.chan[0].trig[9].mode=0
+  *obj.chan[0].trig[9].buttons=0
+  *obj.chan[0].trig[9].edge=0
+  *obj.chan[0].trig[9].stateAll=0
+  *obj.chan[0].trig[9].stateNone=0
+  *obj.chan[0].trig[9].requestAll=0
+  *obj.chan[0].trig[9].requestNone=0
+  *obj.chan[0].trig[9].scriptAll=0
+  *obj.chan[0].trig[9].scriptNone=0
+  *obj.chan[0].trig[9].opArg=23776
+  *obj.chan[0].trig[9].pad2A=78
+  *obj.chan[0].trig[9].type=0
+  *obj.chan[0].trig[9].pad2C[0]=224
+  *obj.chan[0].trig[9].pad2C[1]=246
+  *obj.chan[0].trig[9].pad2C[2]=128
+  *obj.chan[0].trig[9].pad2C[3]=0
+  *obj.chan[0].trig[9].pad2C[4]=93
+  *obj.chan[0].trig[9].pad2C[5]=0
+  *obj.chan[0].trig[9].pad2C[6]=0
+  *obj.chan[0].trig[9].pad2C[7]=0
+  *obj.chan[0].trig[9].pad2C[8]=68
+  *obj.chan[0].trig[9].pad2C[9]=36
+  *obj.chan[0].trig[9].pad2C[10]=0
+  *obj.chan[0].trig[9].pad2C[11]=0
+  *obj.chan[0].trig[9].pad2C[12]=128
+  *obj.chan[0].trig[9].pad2C[13]=201
+  *obj.chan[0].trig[9].pad2C[14]=135
+  *obj.chan[0].trig[9].pad2C[15]=0
+  *obj.chan[0].trig[10].flags=0
+  *obj.chan[0].trig[10].mode=0
+  *obj.chan[0].trig[10].buttons=0
+  *obj.chan[0].trig[10].edge=0
+  *obj.chan[0].trig[10].stateAll=0
+  *obj.chan[0].trig[10].stateNone=0
+  *obj.chan[0].trig[10].requestAll=0
+  *obj.chan[0].trig[10].requestNone=0
+  *obj.chan[0].trig[10].scriptAll=0
+  *obj.chan[0].trig[10].scriptNone=0
+  *obj.chan[0].trig[10].opArg=23776
+  *obj.chan[0].trig[10].pad2A=78
+  *obj.chan[0].trig[10].type=0
+  *obj.chan[0].trig[10].pad2C[0]=224
+  *obj.chan[0].trig[10].pad2C[1]=246
+  *obj.chan[0].trig[10].pad2C[2]=128
+  *obj.chan[0].trig[10].pad2C[3]=0
+  *obj.chan[0].trig[10].pad2C[4]=93
+  *obj.chan[0].trig[10].pad2C[5]=0
+  *obj.chan[0].trig[10].pad2C[6]=0
+  *obj.chan[0].trig[10].pad2C[7]=0
+  *obj.chan[0].trig[10].pad2C[8]=68
+  *obj.chan[0].trig[10].pad2C[9]=36
+  *obj.chan[0].trig[10].pad2C[10]=0
+  *obj.chan[0].trig[10].pad2C[11]=0
+  *obj.chan[0].trig[10].pad2C[12]=128
+  *obj.chan[0].trig[10].pad2C[13]=201
+  *obj.chan[0].trig[10].pad2C[14]=135
+  *obj.chan[0].trig[10].pad2C[15]=0
+  *obj.chan[0].trig[11].flags=0
+  *obj.chan[0].trig[11].mode=0
+  *obj.chan[0].trig[11].buttons=0
+  *obj.chan[0].trig[11].edge=0
+  *obj.chan[0].trig[11].stateAll=0
+  *obj.chan[0].trig[11].stateNone=0
+  *obj.chan[0].trig[11].requestAll=0
+  *obj.chan[0].trig[11].requestNone=0
+  *obj.chan[0].trig[11].scriptAll=0
+  *obj.chan[0].trig[11].scriptNone=0
+  *obj.chan[0].trig[11].opArg=23776
+  *obj.chan[0].trig[11].pad2A=78
+  *obj.chan[0].trig[11].type=0
+  *obj.chan[0].trig[11].pad2C[0]=224
+  *obj.chan[0].trig[11].pad2C[1]=246
+  *obj.chan[0].trig[11].pad2C[2]=128
+  *obj.chan[0].trig[11].pad2C[3]=0
+  *obj.chan[0].trig[11].pad2C[4]=93
+  *obj.chan[0].trig[11].pad2C[5]=0
+  *obj.chan[0].trig[11].pad2C[6]=0
+  *obj.chan[0].trig[11].pad2C[7]=0
+  *obj.chan[0].trig[11].pad2C[8]=68
+  *obj.chan[0].trig[11].pad2C[9]=36
+  *obj.chan[0].trig[11].pad2C[10]=0
+  *obj.chan[0].trig[11].pad2C[11]=0
+  *obj.chan[0].trig[11].pad2C[12]=128
+  *obj.chan[0].trig[11].pad2C[13]=201
+  *obj.chan[0].trig[11].pad2C[14]=135
+  *obj.chan[0].trig[11].pad2C[15]=0
+  *obj.chan[0].trig[12].flags=0
+  *obj.chan[0].trig[12].mode=0
+  *obj.chan[0].trig[12].buttons=0
+  *obj.chan[0].trig[12].edge=0
+  *obj.chan[0].trig[12].stateAll=0
+  *obj.chan[0].trig[12].stateNone=0
+  *obj.chan[0].trig[12].requestAll=0
+  *obj.chan[0].trig[12].requestNone=0
+  *obj.chan[0].trig[12].scriptAll=0
+  *obj.chan[0].trig[12].scriptNone=0
+  *obj.chan[0].trig[12].opArg=23776
+  *obj.chan[0].trig[12].pad2A=78
+  *obj.chan[0].trig[12].type=0
+  *obj.chan[0].trig[12].pad2C[0]=224
+  *obj.chan[0].trig[12].pad2C[1]=246
+  *obj.chan[0].trig[12].pad2C[2]=128
+  *obj.chan[0].trig[12].pad2C[3]=0
+  *obj.chan[0].trig[12].pad2C[4]=93
+  *obj.chan[0].trig[12].pad2C[5]=0
+  *obj.chan[0].trig[12].pad2C[6]=0
+  *obj.chan[0].trig[12].pad2C[7]=0
+  *obj.chan[0].trig[12].pad2C[8]=68
+  *obj.chan[0].trig[12].pad2C[9]=36
+  *obj.chan[0].trig[12].pad2C[10]=0
+  *obj.chan[0].trig[12].pad2C[11]=0
+  *obj.chan[0].trig[12].pad2C[12]=128
+  *obj.chan[0].trig[12].pad2C[13]=201
+  *obj.chan[0].trig[12].pad2C[14]=135
+  *obj.chan[0].trig[12].pad2C[15]=0
+  *obj.chan[0].trig[13].flags=0
+  *obj.chan[0].trig[13].mode=0
+  *obj.chan[0].trig[13].buttons=0
+  *obj.chan[0].trig[13].edge=0
+  *obj.chan[0].trig[13].stateAll=0
+  *obj.chan[0].trig[13].stateNone=0
+  *obj.chan[0].trig[13].requestAll=0
+  *obj.chan[0].trig[13].requestNone=0
+  *obj.chan[0].trig[13].scriptAll=0
+  *obj.chan[0].trig[13].scriptNone=0
+  *obj.chan[0].trig[13].opArg=23776
+  *obj.chan[0].trig[13].pad2A=78
+  *obj.chan[0].trig[13].type=0
+  *obj.chan[0].trig[13].pad2C[0]=224
+  *obj.chan[0].trig[13].pad2C[1]=246
+  *obj.chan[0].trig[13].pad2C[2]=128
+  *obj.chan[0].trig[13].pad2C[3]=0
+  *obj.chan[0].trig[13].pad2C[4]=93
+  *obj.chan[0].trig[13].pad2C[5]=0
+  *obj.chan[0].trig[13].pad2C[6]=0
+  *obj.chan[0].trig[13].pad2C[7]=0
+  *obj.chan[0].trig[13].pad2C[8]=68
+  *obj.chan[0].trig[13].pad2C[9]=36
+  *obj.chan[0].trig[13].pad2C[10]=0
+  *obj.chan[0].trig[13].pad2C[11]=0
+  *obj.chan[0].trig[13].pad2C[12]=128
+  *obj.chan[0].trig[13].pad2C[13]=201
+  *obj.chan[0].trig[13].pad2C[14]=135
+  *obj.chan[0].trig[13].pad2C[15]=0
+  *obj.chan[0].trig[14].flags=0
+  *obj.chan[0].trig[14].mode=0
+  *obj.chan[0].trig[14].buttons=0
+  *obj.chan[0].trig[14].edge=0
+  *obj.chan[0].trig[14].stateAll=0
+  *obj.chan[0].trig[14].stateNone=0
+  *obj.chan[0].trig[14].requestAll=0
+  *obj.chan[0].trig[14].requestNone=0
+  *obj.chan[0].trig[14].scriptAll=0
+  *obj.chan[0].trig[14].scriptNone=0
+  *obj.chan[0].trig[14].opArg=23776
+  *obj.chan[0].trig[14].pad2A=78
+  *obj.chan[0].trig[14].type=0
+  *obj.chan[0].trig[14].pad2C[0]=224
+  *obj.chan[0].trig[14].pad2C[1]=246
+  *obj.chan[0].trig[14].pad2C[2]=128
+  *obj.chan[0].trig[14].pad2C[3]=0
+  *obj.chan[0].trig[14].pad2C[4]=93
+  *obj.chan[0].trig[14].pad2C[5]=0
+  *obj.chan[0].trig[14].pad2C[6]=0
+  *obj.chan[0].trig[14].pad2C[7]=0
+  *obj.chan[0].trig[14].pad2C[8]=68
+  *obj.chan[0].trig[14].pad2C[9]=36
+  *obj.chan[0].trig[14].pad2C[10]=0
+  *obj.chan[0].trig[14].pad2C[11]=0
+  *obj.chan[0].trig[14].pad2C[12]=128
+  *obj.chan[0].trig[14].pad2C[13]=201
+  *obj.chan[0].trig[14].pad2C[14]=135
+  *obj.chan[0].trig[14].pad2C[15]=0
+  *obj.chan[0].trig[15].flags=0
+  *obj.chan[0].trig[15].mode=0
+  *obj.chan[0].trig[15].buttons=0
+  *obj.chan[0].trig[15].edge=0
+  *obj.chan[0].trig[15].stateAll=0
+  *obj.chan[0].trig[15].stateNone=0
+  *obj.chan[0].trig[15].requestAll=0
+  *obj.chan[0].trig[15].requestNone=0
+  *obj.chan[0].trig[15].scriptAll=0
+  *obj.chan[0].trig[15].scriptNone=0
+  *obj.chan[0].trig[15].opArg=23776
+  *obj.chan[0].trig[15].pad2A=78
+  *obj.chan[0].trig[15].type=0
+  *obj.chan[0].trig[15].pad2C[0]=224
+  *obj.chan[0].trig[15].pad2C[1]=246
+  *obj.chan[0].trig[15].pad2C[2]=128
+  *obj.chan[0].trig[15].pad2C[3]=0
+  *obj.chan[0].trig[15].pad2C[4]=93
+  *obj.chan[0].trig[15].pad2C[5]=0
+  *obj.chan[0].trig[15].pad2C[6]=0
+  *obj.chan[0].trig[15].pad2C[7]=0
+  *obj.chan[0].trig[15].pad2C[8]=68
+  *obj.chan[0].trig[15].pad2C[9]=36
+  *obj.chan[0].trig[15].pad2C[10]=0
+  *obj.chan[0].trig[15].pad2C[11]=0
+  *obj.chan[0].trig[15].pad2C[12]=128
+  *obj.chan[0].trig[15].pad2C[13]=201
+  *obj.chan[0].trig[15].pad2C[14]=135
+  *obj.chan[0].trig[15].pad2C[15]=0
+  *obj.chan[0].trig[16].flags=0
+  *obj.chan[0].trig[16].mode=0
+  *obj.chan[0].trig[16].buttons=0
+  *obj.chan[0].trig[16].edge=0
+  *obj.chan[0].trig[16].stateAll=0
+  *obj.chan[0].trig[16].stateNone=0
+  *obj.chan[0].trig[16].requestAll=0
+  *obj.chan[0].trig[16].requestNone=0
+  *obj.chan[0].trig[16].scriptAll=0
+  *obj.chan[0].trig[16].scriptNone=0
+  *obj.chan[0].trig[16].opArg=23776
+  *obj.chan[0].trig[16].pad2A=78
+  *obj.chan[0].trig[16].type=0
+  *obj.chan[0].trig[16].pad2C[0]=224
+  *obj.chan[0].trig[16].pad2C[1]=246
+  *obj.chan[0].trig[16].pad2C[2]=128
+  *obj.chan[0].trig[16].pad2C[3]=0
+  *obj.chan[0].trig[16].pad2C[4]=93
+  *obj.chan[0].trig[16].pad2C[5]=0
+  *obj.chan[0].trig[16].pad2C[6]=0
+  *obj.chan[0].trig[16].pad2C[7]=0
+  *obj.chan[0].trig[16].pad2C[8]=68
+  *obj.chan[0].trig[16].pad2C[9]=36
+  *obj.chan[0].trig[16].pad2C[10]=0
+  *obj.chan[0].trig[16].pad2C[11]=0
+  *obj.chan[0].trig[16].pad2C[12]=128
+  *obj.chan[0].trig[16].pad2C[13]=201
+  *obj.chan[0].trig[16].pad2C[14]=135
+  *obj.chan[0].trig[16].pad2C[15]=0
+  *obj.chan[0].trig[17].flags=0
+  *obj.chan[0].trig[17].mode=0
+  *obj.chan[0].trig[17].buttons=0
+  *obj.chan[0].trig[17].edge=0
+  *obj.chan[0].trig[17].stateAll=0
+  *obj.chan[0].trig[17].stateNone=0
+  *obj.chan[0].trig[17].requestAll=0
+  *obj.chan[0].trig[17].requestNone=0
+  *obj.chan[0].trig[17].scriptAll=0
+  *obj.chan[0].trig[17].scriptNone=0
+  *obj.chan[0].trig[17].opArg=23776
+  *obj.chan[0].trig[17].pad2A=78
+  *obj.chan[0].trig[17].type=0
+  *obj.chan[0].trig[17].pad2C[0]=224
+  *obj.chan[0].trig[17].pad2C[1]=246
+  *obj.chan[0].trig[17].pad2C[2]=128
+  *obj.chan[0].trig[17].pad2C[3]=0
+  *obj.chan[0].trig[17].pad2C[4]=93
+  *obj.chan[0].trig[17].pad2C[5]=0
+  *obj.chan[0].trig[17].pad2C[6]=0
+  *obj.chan[0].trig[17].pad2C[7]=0
+  *obj.chan[0].trig[17].pad2C[8]=68
+  *obj.chan[0].trig[17].pad2C[9]=36
+  *obj.chan[0].trig[17].pad2C[10]=0
+  *obj.chan[0].trig[17].pad2C[11]=0
+  *obj.chan[0].trig[17].pad2C[12]=128
+  *obj.chan[0].trig[17].pad2C[13]=201
+  *obj.chan[0].trig[17].pad2C[14]=135
+  *obj.chan[0].trig[17].pad2C[15]=0
+  *obj.chan[0].trig[18].flags=0
+  *obj.chan[0].trig[18].mode=0
+  *obj.chan[0].trig[18].buttons=0
+  *obj.chan[0].trig[18].edge=0
+  *obj.chan[0].trig[18].stateAll=0
+  *obj.chan[0].trig[18].stateNone=0
+  *obj.chan[0].trig[18].requestAll=0
+  *obj.chan[0].trig[18].requestNone=0
+  *obj.chan[0].trig[18].scriptAll=0
+  *obj.chan[0].trig[18].scriptNone=0
+  *obj.chan[0].trig[18].opArg=23776
+  *obj.chan[0].trig[18].pad2A=78
+  *obj.chan[0].trig[18].type=0
+  *obj.chan[0].trig[18].pad2C[0]=224
+  *obj.chan[0].trig[18].pad2C[1]=246
+  *obj.chan[0].trig[18].pad2C[2]=128
+  *obj.chan[0].trig[18].pad2C[3]=0
+  *obj.chan[0].trig[18].pad2C[4]=93
+  *obj.chan[0].trig[18].pad2C[5]=0
+  *obj.chan[0].trig[18].pad2C[6]=0
+  *obj.chan[0].trig[18].pad2C[7]=0
+  *obj.chan[0].trig[18].pad2C[8]=68
+  *obj.chan[0].trig[18].pad2C[9]=36
+  *obj.chan[0].trig[18].pad2C[10]=0
+  *obj.chan[0].trig[18].pad2C[11]=0
+  *obj.chan[0].trig[18].pad2C[12]=128
+  *obj.chan[0].trig[18].pad2C[13]=201
+  *obj.chan[0].trig[18].pad2C[14]=135
+  *obj.chan[0].trig[18].pad2C[15]=0
+  *obj.chan[0].trig[19].flags=0
+  *obj.chan[0].trig[19].mode=0
+  *obj.chan[0].trig[19].buttons=0
+  *obj.chan[0].trig[19].edge=0
+  *obj.chan[0].trig[19].stateAll=0
+  *obj.chan[0].trig[19].stateNone=0
+  *obj.chan[0].trig[19].requestAll=0
+  *obj.chan[0].trig[19].requestNone=0
+  *obj.chan[0].trig[19].scriptAll=0
+  *obj.chan[0].trig[19].scriptNone=0
+  *obj.chan[0].trig[19].opArg=23776
+  *obj.chan[0].trig[19].pad2A=78
+  *obj.chan[0].trig[19].type=0
+  *obj.chan[0].trig[19].pad2C[0]=224
+  *obj.chan[0].trig[19].pad2C[1]=246
+  *obj.chan[0].trig[19].pad2C[2]=128
+  *obj.chan[0].trig[19].pad2C[3]=0
+  *obj.chan[0].trig[19].pad2C[4]=93
+  *obj.chan[0].trig[19].pad2C[5]=0
+  *obj.chan[0].trig[19].pad2C[6]=0
+  *obj.chan[0].trig[19].pad2C[7]=0
+  *obj.chan[0].trig[19].pad2C[8]=68
+  *obj.chan[0].trig[19].pad2C[9]=36
+  *obj.chan[0].trig[19].pad2C[10]=0
+  *obj.chan[0].trig[19].pad2C[11]=0
+  *obj.chan[0].trig[19].pad2C[12]=128
+  *obj.chan[0].trig[19].pad2C[13]=201
+  *obj.chan[0].trig[19].pad2C[14]=135
+  *obj.chan[0].trig[19].pad2C[15]=0
+  *obj.chan[1].trig[0].flags=0
+  *obj.chan[1].trig[0].mode=0
+  *obj.chan[1].trig[0].buttons=0
+  *obj.chan[1].trig[0].edge=0
+  *obj.chan[1].trig[0].stateAll=0
+  *obj.chan[1].trig[0].stateNone=0
+  *obj.chan[1].trig[0].requestAll=0
+  *obj.chan[1].trig[0].requestNone=0
+  *obj.chan[1].trig[0].scriptAll=0
+  *obj.chan[1].trig[0].scriptNone=0
+  *obj.chan[1].trig[0].opArg=0
+  *obj.chan[1].trig[0].pad2A=0
+  *obj.chan[1].trig[0].type=0
+  *obj.chan[1].trig[0].pad2C[0]=0
+  *obj.chan[1].trig[0].pad2C[1]=0
+  *obj.chan[1].trig[0].pad2C[2]=0
+  *obj.chan[1].trig[0].pad2C[3]=0
+  *obj.chan[1].trig[0].pad2C[4]=0
+  *obj.chan[1].trig[0].pad2C[5]=0
+  *obj.chan[1].trig[0].pad2C[6]=0
+  *obj.chan[1].trig[0].pad2C[7]=0
+  *obj.chan[1].trig[0].pad2C[8]=0
+  *obj.chan[1].trig[0].pad2C[9]=0
+  *obj.chan[1].trig[0].pad2C[10]=0
+  *obj.chan[1].trig[0].pad2C[11]=0
+  *obj.chan[1].trig[0].pad2C[12]=0
+  *obj.chan[1].trig[0].pad2C[13]=0
+  *obj.chan[1].trig[0].pad2C[14]=0
+  *obj.chan[1].trig[0].pad2C[15]=0
+  *obj.chan[1].trig[1].flags=0
+  *obj.chan[1].trig[1].mode=0
+  *obj.chan[1].trig[1].buttons=0
+  *obj.chan[1].trig[1].edge=0
+  *obj.chan[1].trig[1].stateAll=0
+  *obj.chan[1].trig[1].stateNone=0
+  *obj.chan[1].trig[1].requestAll=0
+  *obj.chan[1].trig[1].requestNone=0
+  *obj.chan[1].trig[1].scriptAll=0
+  *obj.chan[1].trig[1].scriptNone=0
+  *obj.chan[1].trig[1].opArg=0
+  *obj.chan[1].trig[1].pad2A=0
+  *obj.chan[1].trig[1].type=0
+  *obj.chan[1].trig[1].pad2C[0]=0
+  *obj.chan[1].trig[1].pad2C[1]=0
+  *obj.chan[1].trig[1].pad2C[2]=0
+  *obj.chan[1].trig[1].pad2C[3]=0
+  *obj.chan[1].trig[1].pad2C[4]=0
+  *obj.chan[1].trig[1].pad2C[5]=0
+  *obj.chan[1].trig[1].pad2C[6]=0
+  *obj.chan[1].trig[1].pad2C[7]=0
+  *obj.chan[1].trig[1].pad2C[8]=0
+  *obj.chan[1].trig[1].pad2C[9]=0
+  *obj.chan[1].trig[1].pad2C[10]=0
+  *obj.chan[1].trig[1].pad2C[11]=0
+  *obj.chan[1].trig[1].pad2C[12]=0
+  *obj.chan[1].trig[1].pad2C[13]=0
+  *obj.chan[1].trig[1].pad2C[14]=0
+  *obj.chan[1].trig[1].pad2C[15]=0
+  *obj.chan[1].trig[2].flags=0
+  *obj.chan[1].trig[2].mode=0
+  *obj.chan[1].trig[2].buttons=0
+  *obj.chan[1].trig[2].edge=0
+  *obj.chan[1].trig[2].stateAll=0
+  *obj.chan[1].trig[2].stateNone=0
+  *obj.chan[1].trig[2].requestAll=0
+  *obj.chan[1].trig[2].requestNone=0
+  *obj.chan[1].trig[2].scriptAll=0
+  *obj.chan[1].trig[2].scriptNone=0
+  *obj.chan[1].trig[2].opArg=0
+  *obj.chan[1].trig[2].pad2A=0
+  *obj.chan[1].trig[2].type=0
+  *obj.chan[1].trig[2].pad2C[0]=0
+  *obj.chan[1].trig[2].pad2C[1]=0
+  *obj.chan[1].trig[2].pad2C[2]=0
+  *obj.chan[1].trig[2].pad2C[3]=0
+  *obj.chan[1].trig[2].pad2C[4]=0
+  *obj.chan[1].trig[2].pad2C[5]=0
+  *obj.chan[1].trig[2].pad2C[6]=0
+  *obj.chan[1].trig[2].pad2C[7]=0
+  *obj.chan[1].trig[2].pad2C[8]=0
+  *obj.chan[1].trig[2].pad2C[9]=0
+  *obj.chan[1].trig[2].pad2C[10]=0
+  *obj.chan[1].trig[2].pad2C[11]=0
+  *obj.chan[1].trig[2].pad2C[12]=0
+  *obj.chan[1].trig[2].pad2C[13]=0
+  *obj.chan[1].trig[2].pad2C[14]=0
+  *obj.chan[1].trig[2].pad2C[15]=0
+  *obj.chan[1].trig[3].flags=0
+  *obj.chan[1].trig[3].mode=0
+  *obj.chan[1].trig[3].buttons=0
+  *obj.chan[1].trig[3].edge=0
+  *obj.chan[1].trig[3].stateAll=0
+  *obj.chan[1].trig[3].stateNone=0
+  *obj.chan[1].trig[3].requestAll=0
+  *obj.chan[1].trig[3].requestNone=0
+  *obj.chan[1].trig[3].scriptAll=0
+  *obj.chan[1].trig[3].scriptNone=0
+  *obj.chan[1].trig[3].opArg=0
+  *obj.chan[1].trig[3].pad2A=0
+  *obj.chan[1].trig[3].type=0
+  *obj.chan[1].trig[3].pad2C[0]=0
+  *obj.chan[1].trig[3].pad2C[1]=0
+  *obj.chan[1].trig[3].pad2C[2]=0
+  *obj.chan[1].trig[3].pad2C[3]=0
+  *obj.chan[1].trig[3].pad2C[4]=0
+  *obj.chan[1].trig[3].pad2C[5]=0
+  *obj.chan[1].trig[3].pad2C[6]=0
+  *obj.chan[1].trig[3].pad2C[7]=0
+  *obj.chan[1].trig[3].pad2C[8]=0
+  *obj.chan[1].trig[3].pad2C[9]=0
+  *obj.chan[1].trig[3].pad2C[10]=0
+  *obj.chan[1].trig[3].pad2C[11]=0
+  *obj.chan[1].trig[3].pad2C[12]=0
+  *obj.chan[1].trig[3].pad2C[13]=0
+  *obj.chan[1].trig[3].pad2C[14]=0
+  *obj.chan[1].trig[3].pad2C[15]=0
+  *obj.chan[1].trig[4].flags=0
+  *obj.chan[1].trig[4].mode=0
+  *obj.chan[1].trig[4].buttons=0
+  *obj.chan[1].trig[4].edge=0
+  *obj.chan[1].trig[4].stateAll=0
+  *obj.chan[1].trig[4].stateNone=0
+  *obj.chan[1].trig[4].requestAll=0
+  *obj.chan[1].trig[4].requestNone=0
+  *obj.chan[1].trig[4].scriptAll=0
+  *obj.chan[1].trig[4].scriptNone=0
+  *obj.chan[1].trig[4].opArg=0
+  *obj.chan[1].trig[4].pad2A=0
+  *obj.chan[1].trig[4].type=0
+  *obj.chan[1].trig[4].pad2C[0]=0
+  *obj.chan[1].trig[4].pad2C[1]=0
+  *obj.chan[1].trig[4].pad2C[2]=0
+  *obj.chan[1].trig[4].pad2C[3]=0
+  *obj.chan[1].trig[4].pad2C[4]=0
+  *obj.chan[1].trig[4].pad2C[5]=0
+  *obj.chan[1].trig[4].pad2C[6]=0
+  *obj.chan[1].trig[4].pad2C[7]=0
+  *obj.chan[1].trig[4].pad2C[8]=0
+  *obj.chan[1].trig[4].pad2C[9]=0
+  *obj.chan[1].trig[4].pad2C[10]=0
+  *obj.chan[1].trig[4].pad2C[11]=0
+  *obj.chan[1].trig[4].pad2C[12]=0
+  *obj.chan[1].trig[4].pad2C[13]=0
+  *obj.chan[1].trig[4].pad2C[14]=0
+  *obj.chan[1].trig[4].pad2C[15]=0
+  *obj.chan[1].trig[5].flags=0
+  *obj.chan[1].trig[5].mode=0
+  *obj.chan[1].trig[5].buttons=0
+  *obj.chan[1].trig[5].edge=0
+  *obj.chan[1].trig[5].stateAll=0
+  *obj.chan[1].trig[5].stateNone=0
+  *obj.chan[1].trig[5].requestAll=0
+  *obj.chan[1].trig[5].requestNone=0
+  *obj.chan[1].trig[5].scriptAll=0
+  *obj.chan[1].trig[5].scriptNone=0
+  *obj.chan[1].trig[5].opArg=0
+  *obj.chan[1].trig[5].pad2A=0
+  *obj.chan[1].trig[5].type=0
+  *obj.chan[1].trig[5].pad2C[0]=0
+  *obj.chan[1].trig[5].pad2C[1]=0
+  *obj.chan[1].trig[5].pad2C[2]=0
+  *obj.chan[1].trig[5].pad2C[3]=0
+  *obj.chan[1].trig[5].pad2C[4]=0
+  *obj.chan[1].trig[5].pad2C[5]=0
+  *obj.chan[1].trig[5].pad2C[6]=0
+  *obj.chan[1].trig[5].pad2C[7]=0
+  *obj.chan[1].trig[5].pad2C[8]=0
+  *obj.chan[1].trig[5].pad2C[9]=0
+  *obj.chan[1].trig[5].pad2C[10]=0
+  *obj.chan[1].trig[5].pad2C[11]=0
+  *obj.chan[1].trig[5].pad2C[12]=0
+  *obj.chan[1].trig[5].pad2C[13]=0
+  *obj.chan[1].trig[5].pad2C[14]=0
+  *obj.chan[1].trig[5].pad2C[15]=0
+  *obj.chan[1].trig[6].flags=0
+  *obj.chan[1].trig[6].mode=0
+  *obj.chan[1].trig[6].buttons=0
+  *obj.chan[1].trig[6].edge=0
+  *obj.chan[1].trig[6].stateAll=0
+  *obj.chan[1].trig[6].stateNone=0
+  *obj.chan[1].trig[6].requestAll=0
+  *obj.chan[1].trig[6].requestNone=0
+  *obj.chan[1].trig[6].scriptAll=0
+  *obj.chan[1].trig[6].scriptNone=0
+  *obj.chan[1].trig[6].opArg=0
+  *obj.chan[1].trig[6].pad2A=0
+  *obj.chan[1].trig[6].type=0
+  *obj.chan[1].trig[6].pad2C[0]=0
+  *obj.chan[1].trig[6].pad2C[1]=0
+  *obj.chan[1].trig[6].pad2C[2]=0
+  *obj.chan[1].trig[6].pad2C[3]=0
+  *obj.chan[1].trig[6].pad2C[4]=0
+  *obj.chan[1].trig[6].pad2C[5]=0
+  *obj.chan[1].trig[6].pad2C[6]=0
+  *obj.chan[1].trig[6].pad2C[7]=0
+  *obj.chan[1].trig[6].pad2C[8]=0
+  *obj.chan[1].trig[6].pad2C[9]=0
+  *obj.chan[1].trig[6].pad2C[10]=0
+  *obj.chan[1].trig[6].pad2C[11]=0
+  *obj.chan[1].trig[6].pad2C[12]=0
+  *obj.chan[1].trig[6].pad2C[13]=0
+  *obj.chan[1].trig[6].pad2C[14]=0
+  *obj.chan[1].trig[6].pad2C[15]=0
+  *obj.chan[1].trig[7].flags=0
+  *obj.chan[1].trig[7].mode=0
+  *obj.chan[1].trig[7].buttons=0
+  *obj.chan[1].trig[7].edge=0
+  *obj.chan[1].trig[7].stateAll=0
+  *obj.chan[1].trig[7].stateNone=0
+  *obj.chan[1].trig[7].requestAll=0
+  *obj.chan[1].trig[7].requestNone=0
+  *obj.chan[1].trig[7].scriptAll=0
+  *obj.chan[1].trig[7].scriptNone=0
+  *obj.chan[1].trig[7].opArg=0
+  *obj.chan[1].trig[7].pad2A=0
+  *obj.chan[1].trig[7].type=0
+  *obj.chan[1].trig[7].pad2C[0]=0
+  *obj.chan[1].trig[7].pad2C[1]=0
+  *obj.chan[1].trig[7].pad2C[2]=0
+  *obj.chan[1].trig[7].pad2C[3]=0
+  *obj.chan[1].trig[7].pad2C[4]=0
+  *obj.chan[1].trig[7].pad2C[5]=0
+  *obj.chan[1].trig[7].pad2C[6]=0
+  *obj.chan[1].trig[7].pad2C[7]=0
+  *obj.chan[1].trig[7].pad2C[8]=0
+  *obj.chan[1].trig[7].pad2C[9]=0
+  *obj.chan[1].trig[7].pad2C[10]=0
+  *obj.chan[1].trig[7].pad2C[11]=0
+  *obj.chan[1].trig[7].pad2C[12]=0
+  *obj.chan[1].trig[7].pad2C[13]=0
+  *obj.chan[1].trig[7].pad2C[14]=0
+  *obj.chan[1].trig[7].pad2C[15]=0
+  *obj.chan[1].trig[8].flags=0
+  *obj.chan[1].trig[8].mode=0
+  *obj.chan[1].trig[8].buttons=0
+  *obj.chan[1].trig[8].edge=0
+  *obj.chan[1].trig[8].stateAll=0
+  *obj.chan[1].trig[8].stateNone=0
+  *obj.chan[1].trig[8].requestAll=0
+  *obj.chan[1].trig[8].requestNone=0
+  *obj.chan[1].trig[8].scriptAll=0
+  *obj.chan[1].trig[8].scriptNone=0
+  *obj.chan[1].trig[8].opArg=0
+  *obj.chan[1].trig[8].pad2A=0
+  *obj.chan[1].trig[8].type=0
+  *obj.chan[1].trig[8].pad2C[0]=0
+  *obj.chan[1].trig[8].pad2C[1]=0
+  *obj.chan[1].trig[8].pad2C[2]=0
+  *obj.chan[1].trig[8].pad2C[3]=0
+  *obj.chan[1].trig[8].pad2C[4]=0
+  *obj.chan[1].trig[8].pad2C[5]=0
+  *obj.chan[1].trig[8].pad2C[6]=0
+  *obj.chan[1].trig[8].pad2C[7]=0
+  *obj.chan[1].trig[8].pad2C[8]=0
+  *obj.chan[1].trig[8].pad2C[9]=0
+  *obj.chan[1].trig[8].pad2C[10]=0
+  *obj.chan[1].trig[8].pad2C[11]=0
+  *obj.chan[1].trig[8].pad2C[12]=0
+  *obj.chan[1].trig[8].pad2C[13]=0
+  *obj.chan[1].trig[8].pad2C[14]=0
+  *obj.chan[1].trig[8].pad2C[15]=0
+  *obj.chan[1].trig[9].flags=0
+  *obj.chan[1].trig[9].mode=0
+  *obj.chan[1].trig[9].buttons=0
+  *obj.chan[1].trig[9].edge=0
+  *obj.chan[1].trig[9].stateAll=0
+  *obj.chan[1].trig[9].stateNone=0
+  *obj.chan[1].trig[9].requestAll=0
+  *obj.chan[1].trig[9].requestNone=0
+  *obj.chan[1].trig[9].scriptAll=0
+  *obj.chan[1].trig[9].scriptNone=0
+  *obj.chan[1].trig[9].opArg=0
+  *obj.chan[1].trig[9].pad2A=0
+  *obj.chan[1].trig[9].type=0
+  *obj.chan[1].trig[9].pad2C[0]=0
+  *obj.chan[1].trig[9].pad2C[1]=0
+  *obj.chan[1].trig[9].pad2C[2]=0
+  *obj.chan[1].trig[9].pad2C[3]=0
+  *obj.chan[1].trig[9].pad2C[4]=0
+  *obj.chan[1].trig[9].pad2C[5]=0
+  *obj.chan[1].trig[9].pad2C[6]=0
+  *obj.chan[1].trig[9].pad2C[7]=0
+  *obj.chan[1].trig[9].pad2C[8]=0
+  *obj.chan[1].trig[9].pad2C[9]=0
+  *obj.chan[1].trig[9].pad2C[10]=0
+  *obj.chan[1].trig[9].pad2C[11]=0
+  *obj.chan[1].trig[9].pad2C[12]=0
+  *obj.chan[1].trig[9].pad2C[13]=0
+  *obj.chan[1].trig[9].pad2C[14]=0
+  *obj.chan[1].trig[9].pad2C[15]=0
+  *obj.chan[1].trig[10].flags=0
+  *obj.chan[1].trig[10].mode=0
+  *obj.chan[1].trig[10].buttons=0
+  *obj.chan[1].trig[10].edge=0
+  *obj.chan[1].trig[10].stateAll=0
+  *obj.chan[1].trig[10].stateNone=0
+  *obj.chan[1].trig[10].requestAll=0
+  *obj.chan[1].trig[10].requestNone=0
+  *obj.chan[1].trig[10].scriptAll=0
+  *obj.chan[1].trig[10].scriptNone=0
+  *obj.chan[1].trig[10].opArg=0
+  *obj.chan[1].trig[10].pad2A=0
+  *obj.chan[1].trig[10].type=0
+  *obj.chan[1].trig[10].pad2C[0]=0
+  *obj.chan[1].trig[10].pad2C[1]=0
+  *obj.chan[1].trig[10].pad2C[2]=0
+  *obj.chan[1].trig[10].pad2C[3]=0
+  *obj.chan[1].trig[10].pad2C[4]=0
+  *obj.chan[1].trig[10].pad2C[5]=0
+  *obj.chan[1].trig[10].pad2C[6]=0
+  *obj.chan[1].trig[10].pad2C[7]=0
+  *obj.chan[1].trig[10].pad2C[8]=0
+  *obj.chan[1].trig[10].pad2C[9]=0
+  *obj.chan[1].trig[10].pad2C[10]=0
+  *obj.chan[1].trig[10].pad2C[11]=0
+  *obj.chan[1].trig[10].pad2C[12]=0
+  *obj.chan[1].trig[10].pad2C[13]=0
+  *obj.chan[1].trig[10].pad2C[14]=0
+  *obj.chan[1].trig[10].pad2C[15]=0
+  *obj.chan[1].trig[11].flags=0
+  *obj.chan[1].trig[11].mode=0
+  *obj.chan[1].trig[11].buttons=0
+  *obj.chan[1].trig[11].edge=0
+  *obj.chan[1].trig[11].stateAll=0
+  *obj.chan[1].trig[11].stateNone=0
+  *obj.chan[1].trig[11].requestAll=0
+  *obj.chan[1].trig[11].requestNone=0
+  *obj.chan[1].trig[11].scriptAll=0
+  *obj.chan[1].trig[11].scriptNone=0
+  *obj.chan[1].trig[11].opArg=0
+  *obj.chan[1].trig[11].pad2A=0
+  *obj.chan[1].trig[11].type=0
+  *obj.chan[1].trig[11].pad2C[0]=0
+  *obj.chan[1].trig[11].pad2C[1]=0
+  *obj.chan[1].trig[11].pad2C[2]=0
+  *obj.chan[1].trig[11].pad2C[3]=0
+  *obj.chan[1].trig[11].pad2C[4]=0
+  *obj.chan[1].trig[11].pad2C[5]=0
+  *obj.chan[1].trig[11].pad2C[6]=0
+  *obj.chan[1].trig[11].pad2C[7]=0
+  *obj.chan[1].trig[11].pad2C[8]=0
+  *obj.chan[1].trig[11].pad2C[9]=0
+  *obj.chan[1].trig[11].pad2C[10]=0
+  *obj.chan[1].trig[11].pad2C[11]=0
+  *obj.chan[1].trig[11].pad2C[12]=0
+  *obj.chan[1].trig[11].pad2C[13]=0
+  *obj.chan[1].trig[11].pad2C[14]=0
+  *obj.chan[1].trig[11].pad2C[15]=0
+  *obj.chan[1].trig[12].flags=0
+  *obj.chan[1].trig[12].mode=0
+  *obj.chan[1].trig[12].buttons=0
+  *obj.chan[1].trig[12].edge=0
+  *obj.chan[1].trig[12].stateAll=0
+  *obj.chan[1].trig[12].stateNone=0
+  *obj.chan[1].trig[12].requestAll=0
+  *obj.chan[1].trig[12].requestNone=0
+  *obj.chan[1].trig[12].scriptAll=0
+  *obj.chan[1].trig[12].scriptNone=0
+  *obj.chan[1].trig[12].opArg=0
+  *obj.chan[1].trig[12].pad2A=0
+  *obj.chan[1].trig[12].type=0
+  *obj.chan[1].trig[12].pad2C[0]=0
+  *obj.chan[1].trig[12].pad2C[1]=0
+  *obj.chan[1].trig[12].pad2C[2]=0
+  *obj.chan[1].trig[12].pad2C[3]=0
+  *obj.chan[1].trig[12].pad2C[4]=0
+  *obj.chan[1].trig[12].pad2C[5]=0
+  *obj.chan[1].trig[12].pad2C[6]=0
+  *obj.chan[1].trig[12].pad2C[7]=0
+  *obj.chan[1].trig[12].pad2C[8]=0
+  *obj.chan[1].trig[12].pad2C[9]=0
+  *obj.chan[1].trig[12].pad2C[10]=0
+  *obj.chan[1].trig[12].pad2C[11]=0
+  *obj.chan[1].trig[12].pad2C[12]=0
+  *obj.chan[1].trig[12].pad2C[13]=0
+  *obj.chan[1].trig[12].pad2C[14]=0
+  *obj.chan[1].trig[12].pad2C[15]=0
+  *obj.chan[1].trig[13].flags=0
+  *obj.chan[1].trig[13].mode=0
+  *obj.chan[1].trig[13].buttons=0
+  *obj.chan[1].trig[13].edge=0
+  *obj.chan[1].trig[13].stateAll=0
+  *obj.chan[1].trig[13].stateNone=0
+  *obj.chan[1].trig[13].requestAll=0
+  *obj.chan[1].trig[13].requestNone=0
+  *obj.chan[1].trig[13].scriptAll=0
+  *obj.chan[1].trig[13].scriptNone=0
+  *obj.chan[1].trig[13].opArg=0
+  *obj.chan[1].trig[13].pad2A=0
+  *obj.chan[1].trig[13].type=0
+  *obj.chan[1].trig[13].pad2C[0]=0
+  *obj.chan[1].trig[13].pad2C[1]=0
+  *obj.chan[1].trig[13].pad2C[2]=0
+  *obj.chan[1].trig[13].pad2C[3]=0
+  *obj.chan[1].trig[13].pad2C[4]=0
+  *obj.chan[1].trig[13].pad2C[5]=0
+  *obj.chan[1].trig[13].pad2C[6]=0
+  *obj.chan[1].trig[13].pad2C[7]=0
+  *obj.chan[1].trig[13].pad2C[8]=0
+  *obj.chan[1].trig[13].pad2C[9]=0
+  *obj.chan[1].trig[13].pad2C[10]=0
+  *obj.chan[1].trig[13].pad2C[11]=0
+  *obj.chan[1].trig[13].pad2C[12]=0
+  *obj.chan[1].trig[13].pad2C[13]=0
+  *obj.chan[1].trig[13].pad2C[14]=0
+  *obj.chan[1].trig[13].pad2C[15]=0
+  *obj.chan[1].trig[14].flags=0
+  *obj.chan[1].trig[14].mode=0
+  *obj.chan[1].trig[14].buttons=0
+  *obj.chan[1].trig[14].edge=0
+  *obj.chan[1].trig[14].stateAll=0
+  *obj.chan[1].trig[14].stateNone=0
+  *obj.chan[1].trig[14].requestAll=0
+  *obj.chan[1].trig[14].requestNone=0
+  *obj.chan[1].trig[14].scriptAll=0
+  *obj.chan[1].trig[14].scriptNone=0
+  *obj.chan[1].trig[14].opArg=0
+  *obj.chan[1].trig[14].pad2A=0
+  *obj.chan[1].trig[14].type=0
+  *obj.chan[1].trig[14].pad2C[0]=0
+  *obj.chan[1].trig[14].pad2C[1]=0
+  *obj.chan[1].trig[14].pad2C[2]=0
+  *obj.chan[1].trig[14].pad2C[3]=0
+  *obj.chan[1].trig[14].pad2C[4]=0
+  *obj.chan[1].trig[14].pad2C[5]=0
+  *obj.chan[1].trig[14].pad2C[6]=0
+  *obj.chan[1].trig[14].pad2C[7]=0
+  *obj.chan[1].trig[14].pad2C[8]=0
+  *obj.chan[1].trig[14].pad2C[9]=0
+  *obj.chan[1].trig[14].pad2C[10]=0
+  *obj.chan[1].trig[14].pad2C[11]=0
+  *obj.chan[1].trig[14].pad2C[12]=0
+  *obj.chan[1].trig[14].pad2C[13]=0
+  *obj.chan[1].trig[14].pad2C[14]=0
+  *obj.chan[1].trig[14].pad2C[15]=0
+  *obj.chan[1].trig[15].flags=0
+  *obj.chan[1].trig[15].mode=0
+  *obj.chan[1].trig[15].buttons=0
+  *obj.chan[1].trig[15].edge=0
+  *obj.chan[1].trig[15].stateAll=0
+  *obj.chan[1].trig[15].stateNone=0
+  *obj.chan[1].trig[15].requestAll=0
+  *obj.chan[1].trig[15].requestNone=0
+  *obj.chan[1].trig[15].scriptAll=0
+  *obj.chan[1].trig[15].scriptNone=0
+  *obj.chan[1].trig[15].opArg=0
+  *obj.chan[1].trig[15].pad2A=0
+  *obj.chan[1].trig[15].type=0
+  *obj.chan[1].trig[15].pad2C[0]=0
+  *obj.chan[1].trig[15].pad2C[1]=0
+  *obj.chan[1].trig[15].pad2C[2]=0
+  *obj.chan[1].trig[15].pad2C[3]=0
+  *obj.chan[1].trig[15].pad2C[4]=0
+  *obj.chan[1].trig[15].pad2C[5]=0
+  *obj.chan[1].trig[15].pad2C[6]=0
+  *obj.chan[1].trig[15].pad2C[7]=0
+  *obj.chan[1].trig[15].pad2C[8]=0
+  *obj.chan[1].trig[15].pad2C[9]=0
+  *obj.chan[1].trig[15].pad2C[10]=0
+  *obj.chan[1].trig[15].pad2C[11]=0
+  *obj.chan[1].trig[15].pad2C[12]=0
+  *obj.chan[1].trig[15].pad2C[13]=0
+  *obj.chan[1].trig[15].pad2C[14]=0
+  *obj.chan[1].trig[15].pad2C[15]=0
+  *obj.chan[1].trig[16].flags=0
+  *obj.chan[1].trig[16].mode=0
+  *obj.chan[1].trig[16].buttons=0
+  *obj.chan[1].trig[16].edge=0
+  *obj.chan[1].trig[16].stateAll=0
+  *obj.chan[1].trig[16].stateNone=0
+  *obj.chan[1].trig[16].requestAll=0
+  *obj.chan[1].trig[16].requestNone=0
+  *obj.chan[1].trig[16].scriptAll=0
+  *obj.chan[1].trig[16].scriptNone=0
+  *obj.chan[1].trig[16].opArg=0
+  *obj.chan[1].trig[16].pad2A=0
+  *obj.chan[1].trig[16].type=0
+  *obj.chan[1].trig[16].pad2C[0]=0
+  *obj.chan[1].trig[16].pad2C[1]=0
+  *obj.chan[1].trig[16].pad2C[2]=0
+  *obj.chan[1].trig[16].pad2C[3]=0
+  *obj.chan[1].trig[16].pad2C[4]=0
+  *obj.chan[1].trig[16].pad2C[5]=0
+  *obj.chan[1].trig[16].pad2C[6]=0
+  *obj.chan[1].trig[16].pad2C[7]=0
+  *obj.chan[1].trig[16].pad2C[8]=0
+  *obj.chan[1].trig[16].pad2C[9]=0
+  *obj.chan[1].trig[16].pad2C[10]=0
+  *obj.chan[1].trig[16].pad2C[11]=0
+  *obj.chan[1].trig[16].pad2C[12]=0
+  *obj.chan[1].trig[16].pad2C[13]=0
+  *obj.chan[1].trig[16].pad2C[14]=0
+  *obj.chan[1].trig[16].pad2C[15]=0
+  *obj.chan[1].trig[17].flags=0
+  *obj.chan[1].trig[17].mode=0
+  *obj.chan[1].trig[17].buttons=0
+  *obj.chan[1].trig[17].edge=0
+  *obj.chan[1].trig[17].stateAll=0
+  *obj.chan[1].trig[17].stateNone=0
+  *obj.chan[1].trig[17].requestAll=0
+  *obj.chan[1].trig[17].requestNone=0
+  *obj.chan[1].trig[17].scriptAll=0
+  *obj.chan[1].trig[17].scriptNone=0
+  *obj.chan[1].trig[17].opArg=0
+  *obj.chan[1].trig[17].pad2A=0
+  *obj.chan[1].trig[17].type=0
+  *obj.chan[1].trig[17].pad2C[0]=0
+  *obj.chan[1].trig[17].pad2C[1]=0
+  *obj.chan[1].trig[17].pad2C[2]=0
+  *obj.chan[1].trig[17].pad2C[3]=0
+  *obj.chan[1].trig[17].pad2C[4]=0
+  *obj.chan[1].trig[17].pad2C[5]=0
+  *obj.chan[1].trig[17].pad2C[6]=0
+  *obj.chan[1].trig[17].pad2C[7]=0
+  *obj.chan[1].trig[17].pad2C[8]=0
+  *obj.chan[1].trig[17].pad2C[9]=0
+  *obj.chan[1].trig[17].pad2C[10]=0
+  *obj.chan[1].trig[17].pad2C[11]=0
+  *obj.chan[1].trig[17].pad2C[12]=0
+  *obj.chan[1].trig[17].pad2C[13]=0
+  *obj.chan[1].trig[17].pad2C[14]=0
+  *obj.chan[1].trig[17].pad2C[15]=0
+  *obj.chan[1].trig[18].flags=0
+  *obj.chan[1].trig[18].mode=0
+  *obj.chan[1].trig[18].buttons=0
+  *obj.chan[1].trig[18].edge=0
+  *obj.chan[1].trig[18].stateAll=0
+  *obj.chan[1].trig[18].stateNone=0
+  *obj.chan[1].trig[18].requestAll=0
+  *obj.chan[1].trig[18].requestNone=0
+  *obj.chan[1].trig[18].scriptAll=0
+  *obj.chan[1].trig[18].scriptNone=0
+  *obj.chan[1].trig[18].opArg=0
+  *obj.chan[1].trig[18].pad2A=0
+  *obj.chan[1].trig[18].type=0
+  *obj.chan[1].trig[18].pad2C[0]=0
+  *obj.chan[1].trig[18].pad2C[1]=0
+  *obj.chan[1].trig[18].pad2C[2]=0
+  *obj.chan[1].trig[18].pad2C[3]=0
+  *obj.chan[1].trig[18].pad2C[4]=0
+  *obj.chan[1].trig[18].pad2C[5]=0
+  *obj.chan[1].trig[18].pad2C[6]=0
+  *obj.chan[1].trig[18].pad2C[7]=0
+  *obj.chan[1].trig[18].pad2C[8]=0
+  *obj.chan[1].trig[18].pad2C[9]=0
+  *obj.chan[1].trig[18].pad2C[10]=0
+  *obj.chan[1].trig[18].pad2C[11]=0
+  *obj.chan[1].trig[18].pad2C[12]=0
+  *obj.chan[1].trig[18].pad2C[13]=0
+  *obj.chan[1].trig[18].pad2C[14]=0
+  *obj.chan[1].trig[18].pad2C[15]=0
+  *obj.chan[1].trig[19].flags=0
+  *obj.chan[1].trig[19].mode=0
+  *obj.chan[1].trig[19].buttons=0
+  *obj.chan[1].trig[19].edge=0
+  *obj.chan[1].trig[19].stateAll=0
+  *obj.chan[1].trig[19].stateNone=0
+  *obj.chan[1].trig[19].requestAll=0
+  *obj.chan[1].trig[19].requestNone=0
+  *obj.chan[1].trig[19].scriptAll=0
+  *obj.chan[1].trig[19].scriptNone=0
+  *obj.chan[1].trig[19].opArg=0
+  *obj.chan[1].trig[19].pad2A=0
+  *obj.chan[1].trig[19].type=0
+  *obj.chan[1].trig[19].pad2C[0]=0
+  *obj.chan[1].trig[19].pad2C[1]=0
+  *obj.chan[1].trig[19].pad2C[2]=0
+  *obj.chan[1].trig[19].pad2C[3]=0
+  *obj.chan[1].trig[19].pad2C[4]=0
+  *obj.chan[1].trig[19].pad2C[5]=0
+  *obj.chan[1].trig[19].pad2C[6]=0
+  *obj.chan[1].trig[19].pad2C[7]=0
+  *obj.chan[1].trig[19].pad2C[8]=0
+  *obj.chan[1].trig[19].pad2C[9]=0
+  *obj.chan[1].trig[19].pad2C[10]=0
+  *obj.chan[1].trig[19].pad2C[11]=0
+  *obj.chan[1].trig[19].pad2C[12]=0
+  *obj.chan[1].trig[19].pad2C[13]=0
+  *obj.chan[1].trig[19].pad2C[14]=0
+  *obj.chan[1].trig[19].pad2C[15]=0
+  *obj.def.firstAnim=2
+  *obj.def.numTriggers=30
+  *obj.def.triggers[0].flags=4
+  *obj.def.triggers[0].mode=0
+  *obj.def.triggers[0].buttons=0
+  *obj.def.triggers[0].edge=0
+  *obj.def.triggers[0].stateAll=16384
+  *obj.def.triggers[0].stateNone=0
+  *obj.def.triggers[0].requestAll=0
+  *obj.def.triggers[0].requestNone=0
+  *obj.def.triggers[0].scriptAll=0
+  *obj.def.triggers[0].scriptNone=0
+  *obj.def.triggers[0].opArg=6
+  *obj.def.triggers[0].pad2A=0
+  *obj.def.triggers[0].type=29
+  *obj.def.triggers[0].pad2C[0]=224
+  *obj.def.triggers[0].pad2C[1]=246
+  *obj.def.triggers[0].pad2C[2]=128
+  *obj.def.triggers[0].pad2C[3]=0
+  *obj.def.triggers[0].pad2C[4]=93
+  *obj.def.triggers[0].pad2C[5]=0
+  *obj.def.triggers[0].pad2C[6]=0
+  *obj.def.triggers[0].pad2C[7]=0
+  *obj.def.triggers[0].pad2C[8]=68
+  *obj.def.triggers[0].pad2C[9]=36
+  *obj.def.triggers[0].pad2C[10]=0
+  *obj.def.triggers[0].pad2C[11]=0
+  *obj.def.triggers[0].pad2C[12]=128
+  *obj.def.triggers[0].pad2C[13]=201
+  *obj.def.triggers[0].pad2C[14]=135
+  *obj.def.triggers[0].pad2C[15]=0
+  *obj.def.triggers[1].flags=4
+  *obj.def.triggers[1].mode=0
+  *obj.def.triggers[1].buttons=0
+  *obj.def.triggers[1].edge=0
+  *obj.def.triggers[1].stateAll=2
+  *obj.def.triggers[1].stateNone=0
+  *obj.def.triggers[1].requestAll=0
+  *obj.def.triggers[1].requestNone=0
+  *obj.def.triggers[1].scriptAll=0
+  *obj.def.triggers[1].scriptNone=0
+  *obj.def.triggers[1].opArg=3
+  *obj.def.triggers[1].pad2A=0
+  *obj.def.triggers[1].type=29
+  *obj.def.triggers[1].pad2C[0]=224
+  *obj.def.triggers[1].pad2C[1]=246
+  *obj.def.triggers[1].pad2C[2]=128
+  *obj.def.triggers[1].pad2C[3]=0
+  *obj.def.triggers[1].pad2C[4]=93
+  *obj.def.triggers[1].pad2C[5]=0
+  *obj.def.triggers[1].pad2C[6]=0
+  *obj.def.triggers[1].pad2C[7]=0
+  *obj.def.triggers[1].pad2C[8]=68
+  *obj.def.triggers[1].pad2C[9]=36
+  *obj.def.triggers[1].pad2C[10]=0
+  *obj.def.triggers[1].pad2C[11]=0
+  *obj.def.triggers[1].pad2C[12]=128
+  *obj.def.triggers[1].pad2C[13]=201
+  *obj.def.triggers[1].pad2C[14]=135
+  *obj.def.triggers[1].pad2C[15]=0
+  *obj.def.triggers[2].flags=64
+  *obj.def.triggers[2].mode=0
+  *obj.def.triggers[2].buttons=0
+  *obj.def.triggers[2].edge=0
+  *obj.def.triggers[2].stateAll=0
+  *obj.def.triggers[2].stateNone=0
+  *obj.def.triggers[2].requestAll=0
+  *obj.def.triggers[2].requestNone=0
+  *obj.def.triggers[2].scriptAll=1
+  *obj.def.triggers[2].scriptNone=0
+  *obj.def.triggers[2].opArg=138
+  *obj.def.triggers[2].pad2A=0
+  *obj.def.triggers[2].type=19
+  *obj.def.triggers[2].pad2C[0]=1
+  *obj.def.triggers[2].pad2C[1]=0
+  *obj.def.triggers[2].pad2C[2]=0
+  *obj.def.triggers[2].pad2C[3]=0
+  *obj.def.triggers[2].pad2C[4]=93
+  *obj.def.triggers[2].pad2C[5]=0
+  *obj.def.triggers[2].pad2C[6]=0
+  *obj.def.triggers[2].pad2C[7]=0
+  *obj.def.triggers[2].pad2C[8]=68
+  *obj.def.triggers[2].pad2C[9]=36
+  *obj.def.triggers[2].pad2C[10]=0
+  *obj.def.triggers[2].pad2C[11]=0
+  *obj.def.triggers[2].pad2C[12]=128
+  *obj.def.triggers[2].pad2C[13]=201
+  *obj.def.triggers[2].pad2C[14]=135
+  *obj.def.triggers[2].pad2C[15]=0
+  *obj.def.triggers[3].flags=64
+  *obj.def.triggers[3].mode=0
+  *obj.def.triggers[3].buttons=0
+  *obj.def.triggers[3].edge=0
+  *obj.def.triggers[3].stateAll=0
+  *obj.def.triggers[3].stateNone=0
+  *obj.def.triggers[3].requestAll=0
+  *obj.def.triggers[3].requestNone=0
+  *obj.def.triggers[3].scriptAll=2
+  *obj.def.triggers[3].scriptNone=0
+  *obj.def.triggers[3].opArg=138
+  *obj.def.triggers[3].pad2A=0
+  *obj.def.triggers[3].type=19
+  *obj.def.triggers[3].pad2C[0]=0
+  *obj.def.triggers[3].pad2C[1]=0
+  *obj.def.triggers[3].pad2C[2]=0
+  *obj.def.triggers[3].pad2C[3]=0
+  *obj.def.triggers[3].pad2C[4]=93
+  *obj.def.triggers[3].pad2C[5]=0
+  *obj.def.triggers[3].pad2C[6]=0
+  *obj.def.triggers[3].pad2C[7]=0
+  *obj.def.triggers[3].pad2C[8]=68
+  *obj.def.triggers[3].pad2C[9]=36
+  *obj.def.triggers[3].pad2C[10]=0
+  *obj.def.triggers[3].pad2C[11]=0
+  *obj.def.triggers[3].pad2C[12]=128
+  *obj.def.triggers[3].pad2C[13]=201
+  *obj.def.triggers[3].pad2C[14]=135
+  *obj.def.triggers[3].pad2C[15]=0
+  *obj.def.triggers[4].flags=64
+  *obj.def.triggers[4].mode=0
+  *obj.def.triggers[4].buttons=0
+  *obj.def.triggers[4].edge=0
+  *obj.def.triggers[4].stateAll=0
+  *obj.def.triggers[4].stateNone=0
+  *obj.def.triggers[4].requestAll=0
+  *obj.def.triggers[4].requestNone=0
+  *obj.def.triggers[4].scriptAll=4
+  *obj.def.triggers[4].scriptNone=0
+  *obj.def.triggers[4].opArg=139
+  *obj.def.triggers[4].pad2A=0
+  *obj.def.triggers[4].type=19
+  *obj.def.triggers[4].pad2C[0]=1
+  *obj.def.triggers[4].pad2C[1]=0
+  *obj.def.triggers[4].pad2C[2]=0
+  *obj.def.triggers[4].pad2C[3]=0
+  *obj.def.triggers[4].pad2C[4]=93
+  *obj.def.triggers[4].pad2C[5]=0
+  *obj.def.triggers[4].pad2C[6]=0
+  *obj.def.triggers[4].pad2C[7]=0
+  *obj.def.triggers[4].pad2C[8]=68
+  *obj.def.triggers[4].pad2C[9]=36
+  *obj.def.triggers[4].pad2C[10]=0
+  *obj.def.triggers[4].pad2C[11]=0
+  *obj.def.triggers[4].pad2C[12]=128
+  *obj.def.triggers[4].pad2C[13]=201
+  *obj.def.triggers[4].pad2C[14]=135
+  *obj.def.triggers[4].pad2C[15]=0
+  *obj.def.triggers[5].flags=64
+  *obj.def.triggers[5].mode=0
+  *obj.def.triggers[5].buttons=0
+  *obj.def.triggers[5].edge=0
+  *obj.def.triggers[5].stateAll=0
+  *obj.def.triggers[5].stateNone=0
+  *obj.def.triggers[5].requestAll=0
+  *obj.def.triggers[5].requestNone=0
+  *obj.def.triggers[5].scriptAll=8
+  *obj.def.triggers[5].scriptNone=0
+  *obj.def.triggers[5].opArg=139
+  *obj.def.triggers[5].pad2A=0
+  *obj.def.triggers[5].type=19
+  *obj.def.triggers[5].pad2C[0]=0
+  *obj.def.triggers[5].pad2C[1]=0
+  *obj.def.triggers[5].pad2C[2]=0
+  *obj.def.triggers[5].pad2C[3]=0
+  *obj.def.triggers[5].pad2C[4]=93
+  *obj.def.triggers[5].pad2C[5]=0
+  *obj.def.triggers[5].pad2C[6]=0
+  *obj.def.triggers[5].pad2C[7]=0
+  *obj.def.triggers[5].pad2C[8]=68
+  *obj.def.triggers[5].pad2C[9]=36
+  *obj.def.triggers[5].pad2C[10]=0
+  *obj.def.triggers[5].pad2C[11]=0
+  *obj.def.triggers[5].pad2C[12]=128
+  *obj.def.triggers[5].pad2C[13]=201
+  *obj.def.triggers[5].pad2C[14]=135
+  *obj.def.triggers[5].pad2C[15]=0
+  *obj.def.triggers[6].flags=0
+  *obj.def.triggers[6].mode=0
+  *obj.def.triggers[6].buttons=0
+  *obj.def.triggers[6].edge=0
+  *obj.def.triggers[6].stateAll=0
+  *obj.def.triggers[6].stateNone=0
+  *obj.def.triggers[6].requestAll=0
+  *obj.def.triggers[6].requestNone=0
+  *obj.def.triggers[6].scriptAll=0
+  *obj.def.triggers[6].scriptNone=0
+  *obj.def.triggers[6].opArg=23776
+  *obj.def.triggers[6].pad2A=78
+  *obj.def.triggers[6].type=0
+  *obj.def.triggers[6].pad2C[0]=224
+  *obj.def.triggers[6].pad2C[1]=246
+  *obj.def.triggers[6].pad2C[2]=128
+  *obj.def.triggers[6].pad2C[3]=0
+  *obj.def.triggers[6].pad2C[4]=93
+  *obj.def.triggers[6].pad2C[5]=0
+  *obj.def.triggers[6].pad2C[6]=0
+  *obj.def.triggers[6].pad2C[7]=0
+  *obj.def.triggers[6].pad2C[8]=68
+  *obj.def.triggers[6].pad2C[9]=36
+  *obj.def.triggers[6].pad2C[10]=0
+  *obj.def.triggers[6].pad2C[11]=0
+  *obj.def.triggers[6].pad2C[12]=128
+  *obj.def.triggers[6].pad2C[13]=201
+  *obj.def.triggers[6].pad2C[14]=135
+  *obj.def.triggers[6].pad2C[15]=0
+  *obj.def.triggers[7].flags=0
+  *obj.def.triggers[7].mode=0
+  *obj.def.triggers[7].buttons=0
+  *obj.def.triggers[7].edge=0
+  *obj.def.triggers[7].stateAll=0
+  *obj.def.triggers[7].stateNone=0
+  *obj.def.triggers[7].requestAll=0
+  *obj.def.triggers[7].requestNone=0
+  *obj.def.triggers[7].scriptAll=0
+  *obj.def.triggers[7].scriptNone=0
+  *obj.def.triggers[7].opArg=23776
+  *obj.def.triggers[7].pad2A=78
+  *obj.def.triggers[7].type=0
+  *obj.def.triggers[7].pad2C[0]=224
+  *obj.def.triggers[7].pad2C[1]=246
+  *obj.def.triggers[7].pad2C[2]=128
+  *obj.def.triggers[7].pad2C[3]=0
+  *obj.def.triggers[7].pad2C[4]=93
+  *obj.def.triggers[7].pad2C[5]=0
+  *obj.def.triggers[7].pad2C[6]=0
+  *obj.def.triggers[7].pad2C[7]=0
+  *obj.def.triggers[7].pad2C[8]=68
+  *obj.def.triggers[7].pad2C[9]=36
+  *obj.def.triggers[7].pad2C[10]=0
+  *obj.def.triggers[7].pad2C[11]=0
+  *obj.def.triggers[7].pad2C[12]=128
+  *obj.def.triggers[7].pad2C[13]=201
+  *obj.def.triggers[7].pad2C[14]=135
+  *obj.def.triggers[7].pad2C[15]=0
+  *obj.def.triggers[8].flags=0
+  *obj.def.triggers[8].mode=0
+  *obj.def.triggers[8].buttons=0
+  *obj.def.triggers[8].edge=0
+  *obj.def.triggers[8].stateAll=0
+  *obj.def.triggers[8].stateNone=0
+  *obj.def.triggers[8].requestAll=0
+  *obj.def.triggers[8].requestNone=0
+  *obj.def.triggers[8].scriptAll=0
+  *obj.def.triggers[8].scriptNone=0
+  *obj.def.triggers[8].opArg=23776
+  *obj.def.triggers[8].pad2A=78
+  *obj.def.triggers[8].type=0
+  *obj.def.triggers[8].pad2C[0]=224
+  *obj.def.triggers[8].pad2C[1]=246
+  *obj.def.triggers[8].pad2C[2]=128
+  *obj.def.triggers[8].pad2C[3]=0
+  *obj.def.triggers[8].pad2C[4]=93
+  *obj.def.triggers[8].pad2C[5]=0
+  *obj.def.triggers[8].pad2C[6]=0
+  *obj.def.triggers[8].pad2C[7]=0
+  *obj.def.triggers[8].pad2C[8]=68
+  *obj.def.triggers[8].pad2C[9]=36
+  *obj.def.triggers[8].pad2C[10]=0
+  *obj.def.triggers[8].pad2C[11]=0
+  *obj.def.triggers[8].pad2C[12]=128
+  *obj.def.triggers[8].pad2C[13]=201
+  *obj.def.triggers[8].pad2C[14]=135
+  *obj.def.triggers[8].pad2C[15]=0
+  *obj.def.triggers[9].flags=0
+  *obj.def.triggers[9].mode=0
+  *obj.def.triggers[9].buttons=0
+  *obj.def.triggers[9].edge=0
+  *obj.def.triggers[9].stateAll=0
+  *obj.def.triggers[9].stateNone=0
+  *obj.def.triggers[9].requestAll=0
+  *obj.def.triggers[9].requestNone=0
+  *obj.def.triggers[9].scriptAll=0
+  *obj.def.triggers[9].scriptNone=0
+  *obj.def.triggers[9].opArg=23776
+  *obj.def.triggers[9].pad2A=78
+  *obj.def.triggers[9].type=0
+  *obj.def.triggers[9].pad2C[0]=224
+  *obj.def.triggers[9].pad2C[1]=246
+  *obj.def.triggers[9].pad2C[2]=128
+  *obj.def.triggers[9].pad2C[3]=0
+  *obj.def.triggers[9].pad2C[4]=93
+  *obj.def.triggers[9].pad2C[5]=0
+  *obj.def.triggers[9].pad2C[6]=0
+  *obj.def.triggers[9].pad2C[7]=0
+  *obj.def.triggers[9].pad2C[8]=68
+  *obj.def.triggers[9].pad2C[9]=36
+  *obj.def.triggers[9].pad2C[10]=0
+  *obj.def.triggers[9].pad2C[11]=0
+  *obj.def.triggers[9].pad2C[12]=128
+  *obj.def.triggers[9].pad2C[13]=201
+  *obj.def.triggers[9].pad2C[14]=135
+  *obj.def.triggers[9].pad2C[15]=0
+  *obj.def.triggers[10].flags=0
+  *obj.def.triggers[10].mode=0
+  *obj.def.triggers[10].buttons=0
+  *obj.def.triggers[10].edge=0
+  *obj.def.triggers[10].stateAll=0
+  *obj.def.triggers[10].stateNone=0
+  *obj.def.triggers[10].requestAll=0
+  *obj.def.triggers[10].requestNone=0
+  *obj.def.triggers[10].scriptAll=0
+  *obj.def.triggers[10].scriptNone=0
+  *obj.def.triggers[10].opArg=23776
+  *obj.def.triggers[10].pad2A=78
+  *obj.def.triggers[10].type=0
+  *obj.def.triggers[10].pad2C[0]=224
+  *obj.def.triggers[10].pad2C[1]=246
+  *obj.def.triggers[10].pad2C[2]=128
+  *obj.def.triggers[10].pad2C[3]=0
+  *obj.def.triggers[10].pad2C[4]=93
+  *obj.def.triggers[10].pad2C[5]=0
+  *obj.def.triggers[10].pad2C[6]=0
+  *obj.def.triggers[10].pad2C[7]=0
+  *obj.def.triggers[10].pad2C[8]=68
+  *obj.def.triggers[10].pad2C[9]=36
+  *obj.def.triggers[10].pad2C[10]=0
+  *obj.def.triggers[10].pad2C[11]=0
+  *obj.def.triggers[10].pad2C[12]=128
+  *obj.def.triggers[10].pad2C[13]=201
+  *obj.def.triggers[10].pad2C[14]=135
+  *obj.def.triggers[10].pad2C[15]=0
+  *obj.def.triggers[11].flags=0
+  *obj.def.triggers[11].mode=0
+  *obj.def.triggers[11].buttons=0
+  *obj.def.triggers[11].edge=0
+  *obj.def.triggers[11].stateAll=0
+  *obj.def.triggers[11].stateNone=0
+  *obj.def.triggers[11].requestAll=0
+  *obj.def.triggers[11].requestNone=0
+  *obj.def.triggers[11].scriptAll=0
+  *obj.def.triggers[11].scriptNone=0
+  *obj.def.triggers[11].opArg=23776
+  *obj.def.triggers[11].pad2A=78
+  *obj.def.triggers[11].type=0
+  *obj.def.triggers[11].pad2C[0]=224
+  *obj.def.triggers[11].pad2C[1]=246
+  *obj.def.triggers[11].pad2C[2]=128
+  *obj.def.triggers[11].pad2C[3]=0
+  *obj.def.triggers[11].pad2C[4]=93
+  *obj.def.triggers[11].pad2C[5]=0
+  *obj.def.triggers[11].pad2C[6]=0
+  *obj.def.triggers[11].pad2C[7]=0
+  *obj.def.triggers[11].pad2C[8]=68
+  *obj.def.triggers[11].pad2C[9]=36
+  *obj.def.triggers[11].pad2C[10]=0
+  *obj.def.triggers[11].pad2C[11]=0
+  *obj.def.triggers[11].pad2C[12]=128
+  *obj.def.triggers[11].pad2C[13]=201
+  *obj.def.triggers[11].pad2C[14]=135
+  *obj.def.triggers[11].pad2C[15]=0
+  *obj.def.triggers[12].flags=0
+  *obj.def.triggers[12].mode=0
+  *obj.def.triggers[12].buttons=0
+  *obj.def.triggers[12].edge=0
+  *obj.def.triggers[12].stateAll=0
+  *obj.def.triggers[12].stateNone=0
+  *obj.def.triggers[12].requestAll=0
+  *obj.def.triggers[12].requestNone=0
+  *obj.def.triggers[12].scriptAll=0
+  *obj.def.triggers[12].scriptNone=0
+  *obj.def.triggers[12].opArg=23776
+  *obj.def.triggers[12].pad2A=78
+  *obj.def.triggers[12].type=0
+  *obj.def.triggers[12].pad2C[0]=224
+  *obj.def.triggers[12].pad2C[1]=246
+  *obj.def.triggers[12].pad2C[2]=128
+  *obj.def.triggers[12].pad2C[3]=0
+  *obj.def.triggers[12].pad2C[4]=93
+  *obj.def.triggers[12].pad2C[5]=0
+  *obj.def.triggers[12].pad2C[6]=0
+  *obj.def.triggers[12].pad2C[7]=0
+  *obj.def.triggers[12].pad2C[8]=68
+  *obj.def.triggers[12].pad2C[9]=36
+  *obj.def.triggers[12].pad2C[10]=0
+  *obj.def.triggers[12].pad2C[11]=0
+  *obj.def.triggers[12].pad2C[12]=128
+  *obj.def.triggers[12].pad2C[13]=201
+  *obj.def.triggers[12].pad2C[14]=135
+  *obj.def.triggers[12].pad2C[15]=0
+  *obj.def.triggers[13].flags=0
+  *obj.def.triggers[13].mode=0
+  *obj.def.triggers[13].buttons=0
+  *obj.def.triggers[13].edge=0
+  *obj.def.triggers[13].stateAll=0
+  *obj.def.triggers[13].stateNone=0
+  *obj.def.triggers[13].requestAll=0
+  *obj.def.triggers[13].requestNone=0
+  *obj.def.triggers[13].scriptAll=0
+  *obj.def.triggers[13].scriptNone=0
+  *obj.def.triggers[13].opArg=23776
+  *obj.def.triggers[13].pad2A=78
+  *obj.def.triggers[13].type=0
+  *obj.def.triggers[13].pad2C[0]=224
+  *obj.def.triggers[13].pad2C[1]=246
+  *obj.def.triggers[13].pad2C[2]=128
+  *obj.def.triggers[13].pad2C[3]=0
+  *obj.def.triggers[13].pad2C[4]=93
+  *obj.def.triggers[13].pad2C[5]=0
+  *obj.def.triggers[13].pad2C[6]=0
+  *obj.def.triggers[13].pad2C[7]=0
+  *obj.def.triggers[13].pad2C[8]=68
+  *obj.def.triggers[13].pad2C[9]=36
+  *obj.def.triggers[13].pad2C[10]=0
+  *obj.def.triggers[13].pad2C[11]=0
+  *obj.def.triggers[13].pad2C[12]=128
+  *obj.def.triggers[13].pad2C[13]=201
+  *obj.def.triggers[13].pad2C[14]=135
+  *obj.def.triggers[13].pad2C[15]=0
+  *obj.def.triggers[14].flags=0
+  *obj.def.triggers[14].mode=0
+  *obj.def.triggers[14].buttons=0
+  *obj.def.triggers[14].edge=0
+  *obj.def.triggers[14].stateAll=0
+  *obj.def.triggers[14].stateNone=0
+  *obj.def.triggers[14].requestAll=0
+  *obj.def.triggers[14].requestNone=0
+  *obj.def.triggers[14].scriptAll=0
+  *obj.def.triggers[14].scriptNone=0
+  *obj.def.triggers[14].opArg=23776
+  *obj.def.triggers[14].pad2A=78
+  *obj.def.triggers[14].type=0
+  *obj.def.triggers[14].pad2C[0]=224
+  *obj.def.triggers[14].pad2C[1]=246
+  *obj.def.triggers[14].pad2C[2]=128
+  *obj.def.triggers[14].pad2C[3]=0
+  *obj.def.triggers[14].pad2C[4]=93
+  *obj.def.triggers[14].pad2C[5]=0
+  *obj.def.triggers[14].pad2C[6]=0
+  *obj.def.triggers[14].pad2C[7]=0
+  *obj.def.triggers[14].pad2C[8]=68
+  *obj.def.triggers[14].pad2C[9]=36
+  *obj.def.triggers[14].pad2C[10]=0
+  *obj.def.triggers[14].pad2C[11]=0
+  *obj.def.triggers[14].pad2C[12]=128
+  *obj.def.triggers[14].pad2C[13]=201
+  *obj.def.triggers[14].pad2C[14]=135
+  *obj.def.triggers[14].pad2C[15]=0
+  *obj.def.triggers[15].flags=0
+  *obj.def.triggers[15].mode=0
+  *obj.def.triggers[15].buttons=0
+  *obj.def.triggers[15].edge=0
+  *obj.def.triggers[15].stateAll=0
+  *obj.def.triggers[15].stateNone=0
+  *obj.def.triggers[15].requestAll=0
+  *obj.def.triggers[15].requestNone=0
+  *obj.def.triggers[15].scriptAll=0
+  *obj.def.triggers[15].scriptNone=0
+  *obj.def.triggers[15].opArg=23776
+  *obj.def.triggers[15].pad2A=78
+  *obj.def.triggers[15].type=0
+  *obj.def.triggers[15].pad2C[0]=224
+  *obj.def.triggers[15].pad2C[1]=246
+  *obj.def.triggers[15].pad2C[2]=128
+  *obj.def.triggers[15].pad2C[3]=0
+  *obj.def.triggers[15].pad2C[4]=93
+  *obj.def.triggers[15].pad2C[5]=0
+  *obj.def.triggers[15].pad2C[6]=0
+  *obj.def.triggers[15].pad2C[7]=0
+  *obj.def.triggers[15].pad2C[8]=68
+  *obj.def.triggers[15].pad2C[9]=36
+  *obj.def.triggers[15].pad2C[10]=0
+  *obj.def.triggers[15].pad2C[11]=0
+  *obj.def.triggers[15].pad2C[12]=128
+  *obj.def.triggers[15].pad2C[13]=201
+  *obj.def.triggers[15].pad2C[14]=135
+  *obj.def.triggers[15].pad2C[15]=0
+  *obj.def.triggers[16].flags=0
+  *obj.def.triggers[16].mode=0
+  *obj.def.triggers[16].buttons=0
+  *obj.def.triggers[16].edge=0
+  *obj.def.triggers[16].stateAll=0
+  *obj.def.triggers[16].stateNone=0
+  *obj.def.triggers[16].requestAll=0
+  *obj.def.triggers[16].requestNone=0
+  *obj.def.triggers[16].scriptAll=0
+  *obj.def.triggers[16].scriptNone=0
+  *obj.def.triggers[16].opArg=23776
+  *obj.def.triggers[16].pad2A=78
+  *obj.def.triggers[16].type=0
+  *obj.def.triggers[16].pad2C[0]=224
+  *obj.def.triggers[16].pad2C[1]=246
+  *obj.def.triggers[16].pad2C[2]=128
+  *obj.def.triggers[16].pad2C[3]=0
+  *obj.def.triggers[16].pad2C[4]=93
+  *obj.def.triggers[16].pad2C[5]=0
+  *obj.def.triggers[16].pad2C[6]=0
+  *obj.def.triggers[16].pad2C[7]=0
+  *obj.def.triggers[16].pad2C[8]=68
+  *obj.def.triggers[16].pad2C[9]=36
+  *obj.def.triggers[16].pad2C[10]=0
+  *obj.def.triggers[16].pad2C[11]=0
+  *obj.def.triggers[16].pad2C[12]=128
+  *obj.def.triggers[16].pad2C[13]=201
+  *obj.def.triggers[16].pad2C[14]=135
+  *obj.def.triggers[16].pad2C[15]=0
+  *obj.def.triggers[17].flags=0
+  *obj.def.triggers[17].mode=0
+  *obj.def.triggers[17].buttons=0
+  *obj.def.triggers[17].edge=0
+  *obj.def.triggers[17].stateAll=0
+  *obj.def.triggers[17].stateNone=0
+  *obj.def.triggers[17].requestAll=0
+  *obj.def.triggers[17].requestNone=0
+  *obj.def.triggers[17].scriptAll=0
+  *obj.def.triggers[17].scriptNone=0
+  *obj.def.triggers[17].opArg=23776
+  *obj.def.triggers[17].pad2A=78
+  *obj.def.triggers[17].type=0
+  *obj.def.triggers[17].pad2C[0]=224
+  *obj.def.triggers[17].pad2C[1]=246
+  *obj.def.triggers[17].pad2C[2]=128
+  *obj.def.triggers[17].pad2C[3]=0
+  *obj.def.triggers[17].pad2C[4]=93
+  *obj.def.triggers[17].pad2C[5]=0
+  *obj.def.triggers[17].pad2C[6]=0
+  *obj.def.triggers[17].pad2C[7]=0
+  *obj.def.triggers[17].pad2C[8]=68
+  *obj.def.triggers[17].pad2C[9]=36
+  *obj.def.triggers[17].pad2C[10]=0
+  *obj.def.triggers[17].pad2C[11]=0
+  *obj.def.triggers[17].pad2C[12]=128
+  *obj.def.triggers[17].pad2C[13]=201
+  *obj.def.triggers[17].pad2C[14]=135
+  *obj.def.triggers[17].pad2C[15]=0
+  *obj.def.triggers[18].flags=0
+  *obj.def.triggers[18].mode=0
+  *obj.def.triggers[18].buttons=0
+  *obj.def.triggers[18].edge=0
+  *obj.def.triggers[18].stateAll=0
+  *obj.def.triggers[18].stateNone=0
+  *obj.def.triggers[18].requestAll=0
+  *obj.def.triggers[18].requestNone=0
+  *obj.def.triggers[18].scriptAll=0
+  *obj.def.triggers[18].scriptNone=0
+  *obj.def.triggers[18].opArg=23776
+  *obj.def.triggers[18].pad2A=78
+  *obj.def.triggers[18].type=0
+  *obj.def.triggers[18].pad2C[0]=224
+  *obj.def.triggers[18].pad2C[1]=246
+  *obj.def.triggers[18].pad2C[2]=128
+  *obj.def.triggers[18].pad2C[3]=0
+  *obj.def.triggers[18].pad2C[4]=93
+  *obj.def.triggers[18].pad2C[5]=0
+  *obj.def.triggers[18].pad2C[6]=0
+  *obj.def.triggers[18].pad2C[7]=0
+  *obj.def.triggers[18].pad2C[8]=68
+  *obj.def.triggers[18].pad2C[9]=36
+  *obj.def.triggers[18].pad2C[10]=0
+  *obj.def.triggers[18].pad2C[11]=0
+  *obj.def.triggers[18].pad2C[12]=128
+  *obj.def.triggers[18].pad2C[13]=201
+  *obj.def.triggers[18].pad2C[14]=135
+  *obj.def.triggers[18].pad2C[15]=0
+  *obj.def.triggers[19].flags=0
+  *obj.def.triggers[19].mode=0
+  *obj.def.triggers[19].buttons=0
+  *obj.def.triggers[19].edge=0
+  *obj.def.triggers[19].stateAll=0
+  *obj.def.triggers[19].stateNone=0
+  *obj.def.triggers[19].requestAll=0
+  *obj.def.triggers[19].requestNone=0
+  *obj.def.triggers[19].scriptAll=0
+  *obj.def.triggers[19].scriptNone=0
+  *obj.def.triggers[19].opArg=23776
+  *obj.def.triggers[19].pad2A=78
+  *obj.def.triggers[19].type=0
+  *obj.def.triggers[19].pad2C[0]=224
+  *obj.def.triggers[19].pad2C[1]=246
+  *obj.def.triggers[19].pad2C[2]=128
+  *obj.def.triggers[19].pad2C[3]=0
+  *obj.def.triggers[19].pad2C[4]=93
+  *obj.def.triggers[19].pad2C[5]=0
+  *obj.def.triggers[19].pad2C[6]=0
+  *obj.def.triggers[19].pad2C[7]=0
+  *obj.def.triggers[19].pad2C[8]=68
+  *obj.def.triggers[19].pad2C[9]=36
+  *obj.def.triggers[19].pad2C[10]=0
+  *obj.def.triggers[19].pad2C[11]=0
+  *obj.def.triggers[19].pad2C[12]=128
+  *obj.def.triggers[19].pad2C[13]=201
+  *obj.def.triggers[19].pad2C[14]=135
+  *obj.def.triggers[19].pad2C[15]=0
+  *obj.def.triggers[20].flags=0
+  *obj.def.triggers[20].mode=0
+  *obj.def.triggers[20].buttons=0
+  *obj.def.triggers[20].edge=0
+  *obj.def.triggers[20].stateAll=0
+  *obj.def.triggers[20].stateNone=0
+  *obj.def.triggers[20].requestAll=0
+  *obj.def.triggers[20].requestNone=0
+  *obj.def.triggers[20].scriptAll=0
+  *obj.def.triggers[20].scriptNone=0
+  *obj.def.triggers[20].opArg=23776
+  *obj.def.triggers[20].pad2A=78
+  *obj.def.triggers[20].type=0
+  *obj.def.triggers[20].pad2C[0]=224
+  *obj.def.triggers[20].pad2C[1]=246
+  *obj.def.triggers[20].pad2C[2]=128
+  *obj.def.triggers[20].pad2C[3]=0
+  *obj.def.triggers[20].pad2C[4]=93
+  *obj.def.triggers[20].pad2C[5]=0
+  *obj.def.triggers[20].pad2C[6]=0
+  *obj.def.triggers[20].pad2C[7]=0
+  *obj.def.triggers[20].pad2C[8]=68
+  *obj.def.triggers[20].pad2C[9]=36
+  *obj.def.triggers[20].pad2C[10]=0
+  *obj.def.triggers[20].pad2C[11]=0
+  *obj.def.triggers[20].pad2C[12]=128
+  *obj.def.triggers[20].pad2C[13]=201
+  *obj.def.triggers[20].pad2C[14]=135
+  *obj.def.triggers[20].pad2C[15]=0
+  *obj.def.triggers[21].flags=0
+  *obj.def.triggers[21].mode=0
+  *obj.def.triggers[21].buttons=0
+  *obj.def.triggers[21].edge=0
+  *obj.def.triggers[21].stateAll=0
+  *obj.def.triggers[21].stateNone=0
+  *obj.def.triggers[21].requestAll=0
+  *obj.def.triggers[21].requestNone=0
+  *obj.def.triggers[21].scriptAll=0
+  *obj.def.triggers[21].scriptNone=0
+  *obj.def.triggers[21].opArg=23776
+  *obj.def.triggers[21].pad2A=78
+  *obj.def.triggers[21].type=0
+  *obj.def.triggers[21].pad2C[0]=224
+  *obj.def.triggers[21].pad2C[1]=246
+  *obj.def.triggers[21].pad2C[2]=128
+  *obj.def.triggers[21].pad2C[3]=0
+  *obj.def.triggers[21].pad2C[4]=93
+  *obj.def.triggers[21].pad2C[5]=0
+  *obj.def.triggers[21].pad2C[6]=0
+  *obj.def.triggers[21].pad2C[7]=0
+  *obj.def.triggers[21].pad2C[8]=68
+  *obj.def.triggers[21].pad2C[9]=36
+  *obj.def.triggers[21].pad2C[10]=0
+  *obj.def.triggers[21].pad2C[11]=0
+  *obj.def.triggers[21].pad2C[12]=128
+  *obj.def.triggers[21].pad2C[13]=201
+  *obj.def.triggers[21].pad2C[14]=135
+  *obj.def.triggers[21].pad2C[15]=0
+  *obj.def.triggers[22].flags=0
+  *obj.def.triggers[22].mode=0
+  *obj.def.triggers[22].buttons=0
+  *obj.def.triggers[22].edge=0
+  *obj.def.triggers[22].stateAll=0
+  *obj.def.triggers[22].stateNone=0
+  *obj.def.triggers[22].requestAll=0
+  *obj.def.triggers[22].requestNone=0
+  *obj.def.triggers[22].scriptAll=0
+  *obj.def.triggers[22].scriptNone=0
+  *obj.def.triggers[22].opArg=23776
+  *obj.def.triggers[22].pad2A=78
+  *obj.def.triggers[22].type=0
+  *obj.def.triggers[22].pad2C[0]=224
+  *obj.def.triggers[22].pad2C[1]=246
+  *obj.def.triggers[22].pad2C[2]=128
+  *obj.def.triggers[22].pad2C[3]=0
+  *obj.def.triggers[22].pad2C[4]=93
+  *obj.def.triggers[22].pad2C[5]=0
+  *obj.def.triggers[22].pad2C[6]=0
+  *obj.def.triggers[22].pad2C[7]=0
+  *obj.def.triggers[22].pad2C[8]=68
+  *obj.def.triggers[22].pad2C[9]=36
+  *obj.def.triggers[22].pad2C[10]=0
+  *obj.def.triggers[22].pad2C[11]=0
+  *obj.def.triggers[22].pad2C[12]=128
+  *obj.def.triggers[22].pad2C[13]=201
+  *obj.def.triggers[22].pad2C[14]=135
+  *obj.def.triggers[22].pad2C[15]=0
+  *obj.def.triggers[23].flags=0
+  *obj.def.triggers[23].mode=0
+  *obj.def.triggers[23].buttons=0
+  *obj.def.triggers[23].edge=0
+  *obj.def.triggers[23].stateAll=0
+  *obj.def.triggers[23].stateNone=0
+  *obj.def.triggers[23].requestAll=0
+  *obj.def.triggers[23].requestNone=0
+  *obj.def.triggers[23].scriptAll=0
+  *obj.def.triggers[23].scriptNone=0
+  *obj.def.triggers[23].opArg=23776
+  *obj.def.triggers[23].pad2A=78
+  *obj.def.triggers[23].type=0
+  *obj.def.triggers[23].pad2C[0]=224
+  *obj.def.triggers[23].pad2C[1]=246
+  *obj.def.triggers[23].pad2C[2]=128
+  *obj.def.triggers[23].pad2C[3]=0
+  *obj.def.triggers[23].pad2C[4]=93
+  *obj.def.triggers[23].pad2C[5]=0
+  *obj.def.triggers[23].pad2C[6]=0
+  *obj.def.triggers[23].pad2C[7]=0
+  *obj.def.triggers[23].pad2C[8]=68
+  *obj.def.triggers[23].pad2C[9]=36
+  *obj.def.triggers[23].pad2C[10]=0
+  *obj.def.triggers[23].pad2C[11]=0
+  *obj.def.triggers[23].pad2C[12]=128
+  *obj.def.triggers[23].pad2C[13]=201
+  *obj.def.triggers[23].pad2C[14]=135
+  *obj.def.triggers[23].pad2C[15]=0
+  *obj.def.triggers[24].flags=0
+  *obj.def.triggers[24].mode=0
+  *obj.def.triggers[24].buttons=0
+  *obj.def.triggers[24].edge=0
+  *obj.def.triggers[24].stateAll=0
+  *obj.def.triggers[24].stateNone=0
+  *obj.def.triggers[24].requestAll=0
+  *obj.def.triggers[24].requestNone=0
+  *obj.def.triggers[24].scriptAll=0
+  *obj.def.triggers[24].scriptNone=0
+  *obj.def.triggers[24].opArg=23776
+  *obj.def.triggers[24].pad2A=78
+  *obj.def.triggers[24].type=0
+  *obj.def.triggers[24].pad2C[0]=224
+  *obj.def.triggers[24].pad2C[1]=246
+  *obj.def.triggers[24].pad2C[2]=128
+  *obj.def.triggers[24].pad2C[3]=0
+  *obj.def.triggers[24].pad2C[4]=93
+  *obj.def.triggers[24].pad2C[5]=0
+  *obj.def.triggers[24].pad2C[6]=0
+  *obj.def.triggers[24].pad2C[7]=0
+  *obj.def.triggers[24].pad2C[8]=68
+  *obj.def.triggers[24].pad2C[9]=36
+  *obj.def.triggers[24].pad2C[10]=0
+  *obj.def.triggers[24].pad2C[11]=0
+  *obj.def.triggers[24].pad2C[12]=128
+  *obj.def.triggers[24].pad2C[13]=201
+  *obj.def.triggers[24].pad2C[14]=135
+  *obj.def.triggers[24].pad2C[15]=0
+  *obj.def.triggers[25].flags=0
+  *obj.def.triggers[25].mode=0
+  *obj.def.triggers[25].buttons=0
+  *obj.def.triggers[25].edge=0
+  *obj.def.triggers[25].stateAll=0
+  *obj.def.triggers[25].stateNone=0
+  *obj.def.triggers[25].requestAll=0
+  *obj.def.triggers[25].requestNone=0
+  *obj.def.triggers[25].scriptAll=0
+  *obj.def.triggers[25].scriptNone=0
+  *obj.def.triggers[25].opArg=23776
+  *obj.def.triggers[25].pad2A=78
+  *obj.def.triggers[25].type=0
+  *obj.def.triggers[25].pad2C[0]=224
+  *obj.def.triggers[25].pad2C[1]=246
+  *obj.def.triggers[25].pad2C[2]=128
+  *obj.def.triggers[25].pad2C[3]=0
+  *obj.def.triggers[25].pad2C[4]=93
+  *obj.def.triggers[25].pad2C[5]=0
+  *obj.def.triggers[25].pad2C[6]=0
+  *obj.def.triggers[25].pad2C[7]=0
+  *obj.def.triggers[25].pad2C[8]=68
+  *obj.def.triggers[25].pad2C[9]=36
+  *obj.def.triggers[25].pad2C[10]=0
+  *obj.def.triggers[25].pad2C[11]=0
+  *obj.def.triggers[25].pad2C[12]=128
+  *obj.def.triggers[25].pad2C[13]=201
+  *obj.def.triggers[25].pad2C[14]=135
+  *obj.def.triggers[25].pad2C[15]=0
+  *obj.def.triggers[26].flags=0
+  *obj.def.triggers[26].mode=0
+  *obj.def.triggers[26].buttons=0
+  *obj.def.triggers[26].edge=0
+  *obj.def.triggers[26].stateAll=0
+  *obj.def.triggers[26].stateNone=0
+  *obj.def.triggers[26].requestAll=0
+  *obj.def.triggers[26].requestNone=0
+  *obj.def.triggers[26].scriptAll=0
+  *obj.def.triggers[26].scriptNone=0
+  *obj.def.triggers[26].opArg=23776
+  *obj.def.triggers[26].pad2A=78
+  *obj.def.triggers[26].type=0
+  *obj.def.triggers[26].pad2C[0]=224
+  *obj.def.triggers[26].pad2C[1]=246
+  *obj.def.triggers[26].pad2C[2]=128
+  *obj.def.triggers[26].pad2C[3]=0
+  *obj.def.triggers[26].pad2C[4]=93
+  *obj.def.triggers[26].pad2C[5]=0
+  *obj.def.triggers[26].pad2C[6]=0
+  *obj.def.triggers[26].pad2C[7]=0
+  *obj.def.triggers[26].pad2C[8]=68
+  *obj.def.triggers[26].pad2C[9]=36
+  *obj.def.triggers[26].pad2C[10]=0
+  *obj.def.triggers[26].pad2C[11]=0
+  *obj.def.triggers[26].pad2C[12]=128
+  *obj.def.triggers[26].pad2C[13]=201
+  *obj.def.triggers[26].pad2C[14]=135
+  *obj.def.triggers[26].pad2C[15]=0
+  *obj.def.triggers[27].flags=0
+  *obj.def.triggers[27].mode=0
+  *obj.def.triggers[27].buttons=0
+  *obj.def.triggers[27].edge=0
+  *obj.def.triggers[27].stateAll=0
+  *obj.def.triggers[27].stateNone=0
+  *obj.def.triggers[27].requestAll=0
+  *obj.def.triggers[27].requestNone=0
+  *obj.def.triggers[27].scriptAll=0
+  *obj.def.triggers[27].scriptNone=0
+  *obj.def.triggers[27].opArg=23776
+  *obj.def.triggers[27].pad2A=78
+  *obj.def.triggers[27].type=0
+  *obj.def.triggers[27].pad2C[0]=224
+  *obj.def.triggers[27].pad2C[1]=246
+  *obj.def.triggers[27].pad2C[2]=128
+  *obj.def.triggers[27].pad2C[3]=0
+  *obj.def.triggers[27].pad2C[4]=93
+  *obj.def.triggers[27].pad2C[5]=0
+  *obj.def.triggers[27].pad2C[6]=0
+  *obj.def.triggers[27].pad2C[7]=0
+  *obj.def.triggers[27].pad2C[8]=68
+  *obj.def.triggers[27].pad2C[9]=36
+  *obj.def.triggers[27].pad2C[10]=0
+  *obj.def.triggers[27].pad2C[11]=0
+  *obj.def.triggers[27].pad2C[12]=128
+  *obj.def.triggers[27].pad2C[13]=201
+  *obj.def.triggers[27].pad2C[14]=135
+  *obj.def.triggers[27].pad2C[15]=0
+  *obj.def.triggers[28].flags=0
+  *obj.def.triggers[28].mode=0
+  *obj.def.triggers[28].buttons=0
+  *obj.def.triggers[28].edge=0
+  *obj.def.triggers[28].stateAll=0
+  *obj.def.triggers[28].stateNone=0
+  *obj.def.triggers[28].requestAll=0
+  *obj.def.triggers[28].requestNone=0
+  *obj.def.triggers[28].scriptAll=0
+  *obj.def.triggers[28].scriptNone=0
+  *obj.def.triggers[28].opArg=23776
+  *obj.def.triggers[28].pad2A=78
+  *obj.def.triggers[28].type=0
+  *obj.def.triggers[28].pad2C[0]=224
+  *obj.def.triggers[28].pad2C[1]=246
+  *obj.def.triggers[28].pad2C[2]=128
+  *obj.def.triggers[28].pad2C[3]=0
+  *obj.def.triggers[28].pad2C[4]=93
+  *obj.def.triggers[28].pad2C[5]=0
+  *obj.def.triggers[28].pad2C[6]=0
+  *obj.def.triggers[28].pad2C[7]=0
+  *obj.def.triggers[28].pad2C[8]=68
+  *obj.def.triggers[28].pad2C[9]=36
+  *obj.def.triggers[28].pad2C[10]=0
+  *obj.def.triggers[28].pad2C[11]=0
+  *obj.def.triggers[28].pad2C[12]=128
+  *obj.def.triggers[28].pad2C[13]=201
+  *obj.def.triggers[28].pad2C[14]=135
+  *obj.def.triggers[28].pad2C[15]=0
+  *obj.def.triggers[29].flags=0
+  *obj.def.triggers[29].mode=0
+  *obj.def.triggers[29].buttons=0
+  *obj.def.triggers[29].edge=0
+  *obj.def.triggers[29].stateAll=0
+  *obj.def.triggers[29].stateNone=0
+  *obj.def.triggers[29].requestAll=0
+  *obj.def.triggers[29].requestNone=0
+  *obj.def.triggers[29].scriptAll=0
+  *obj.def.triggers[29].scriptNone=0
+  *obj.def.triggers[29].opArg=23776
+  *obj.def.triggers[29].pad2A=78
+  *obj.def.triggers[29].type=0
+  *obj.def.triggers[29].pad2C[0]=224
+  *obj.def.triggers[29].pad2C[1]=246
+  *obj.def.triggers[29].pad2C[2]=128
+  *obj.def.triggers[29].pad2C[3]=0
+  *obj.def.triggers[29].pad2C[4]=93
+  *obj.def.triggers[29].pad2C[5]=0
+  *obj.def.triggers[29].pad2C[6]=0
+  *obj.def.triggers[29].pad2C[7]=0
+  *obj.def.triggers[29].pad2C[8]=68
+  *obj.def.triggers[29].pad2C[9]=36
+  *obj.def.triggers[29].pad2C[10]=0
+  *obj.def.triggers[29].pad2C[11]=0
+  *obj.def.triggers[29].pad2C[12]=128
+  *obj.def.triggers[29].pad2C[13]=201
+  *obj.def.triggers[29].pad2C[14]=135
+  *obj.def.triggers[29].pad2C[15]=0
+  *obj.def.anims[0].chance=90
+  *obj.def.anims[1].chance=100
+  *obj.def.anims[2].chance=0
+  *obj.def.anims[3].chance=0
+  *obj.def.anims[4].chance=0
+  *obj.def.anims[5].chance=0
+  *obj.def.anims[6].chance=0
+  *obj.def.anims[7].chance=0
+  *obj.def.anims[8].chance=0
+  *obj.def.anims[9].chance=0
+  *obj.def.anims[10].chance=0
+  *obj.def.anims[11].chance=0
+  *obj.def.anims[12].chance=0
+  *obj.def.anims[13].chance=0
+  *obj.def.anims[14].chance=0
+  *obj.def.anims[15].chance=0
+  *obj.def.anims[16].chance=0
+  *obj.def.id=860498661
+  gte rot=3737,0,1677,0,4096,0,-1677,0,3737 tras=2925,704,-11581 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,3932160 h=400
+  vuelve=1
+  despues *obj.speed=0
+  despues *obj.spin.x=0
+  despues *obj.spin.y=0
+  despues *obj.onUpdate=&Player_UpdateDead
+  despues *obj.onDamage=0
+  despues *obj.onCollide=0
+  despues *obj.onTouch=0
+  despues *obj.parts[1].kind=7
+  despues *obj.parts[2].kind=7
+  despues *obj.parts[3].kind=7
+  despues gte rot=4096,0,0,0,4096,0,0,0,4096 tras=3043,701,-11359 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=0,0,0 ofs=16777216,3932160 h=400
+  mem D_80000000 (ram:80000000): 0 -> 2147745759
+  mem D_80000000+0x4 (ram:80000004): 0 -> 65196
+  mem g_HeapRover (ram:80039C40): 2148752048 -> 2148836848
+  mem g_HeapSerial (ram:80039D70): 11141120 -> 11272192
+  mem g_HeapUsed (ram:80039D78): 50652 -> 51000
+  mem g.g_HeapFree: 26019 -> 25671
+  mem g.g_KeyOnMask: 0 -> 4
+  mem g.g_VoiceState[2]: 0 -> 1
+  mem g.g_Voices[2].obj: 0 -> 262147
+  mem g.g_Voices[2].snd: 1 -> 3
+  mem g.g_Voices[2].bank: 0 -> 4
+  mem g.g_Voices[2].range: 3 -> 0
+  mem g.g_Voices[2].baseVolume: 196608 -> 131072
+  mem g.g_Voices[2].pitch: 65536 -> 32768
+  mem g.g_Voices[2].pitchRand: 32767 -> 6553
+  mem g.g_Voices[2].x: 3693 -> 3043
+  mem g.g_Voices[2].y: 551 -> 707
+  mem g.g_Voices[2].z: -10954 -> -11359
+  mem g.g_TextCount: 4 -> 7
+  mem g.g_Texts[4].src: ram:8009AE4C -> ram:8014E380
+  mem g.g_Texts[4].x: 140 -> 170
+  mem g.g_Texts[4].y: 18 -> 48
+  mem g.g_Texts[4].r: 0 -> 128
+  mem g.g_Texts[4].g: 0 -> 128
+  mem g.g_Texts[4].b: 0 -> 128
+  mem g.g_Texts[4].f: 1 -> 0
+  mem g.g_Texts[4].c: 0 -> -1
+  mem g.g_Texts[4].fadeTime: 0 -> -2
+  mem g.g_Texts[4].id: 5 -> 3
+  mem g.g_Texts[5].src: 0 -> ram:8014E3A0
+  mem g.g_Texts[5].x: 0 -> 170
+  mem g.g_Texts[5].y: 0 -> 60
+  mem g.g_Texts[5].r: 0 -> 128
+  mem g.g_Texts[5].g: 0 -> 128
+  mem g.g_Texts[5].b: 0 -> 128
+  mem g.g_Texts[5].c: 0 -> -1
+  mem g.g_Texts[5].fadeTime: 0 -> -2
+  mem g.g_Texts[5].mask: 0 -> 1
+  mem g.g_Texts[5].id: 0 -> 3
+  mem g.g_Texts[6].src: 0 -> ram:8014E3C0
+  mem g.g_Texts[6].x: 0 -> 170
+  mem g.g_Texts[6].y: 0 -> 72
+  mem g.g_Texts[6].r: 0 -> 128
+  mem g.g_Texts[6].g: 0 -> 128
+  mem g.g_Texts[6].b: 0 -> 128
+  mem g.g_Texts[6].c: 0 -> -1
+  mem g.g_Texts[6].fadeTime: 0 -> -2
+  mem g.g_Texts[6].mask: 0 -> 1
+  mem g.g_Texts[6].id: 0 -> 3
+  mem g.g_GteSaveStack[0]: 62 -> 0
+  mem g.g_GteSaveStack[1]: 29 -> 16
+  mem g.g_GteSaveStack[4]: 252 -> 0
+  mem g.g_GteSaveStack[5]: 242 -> 0
+  mem g.g_GteSaveStack[6]: 236 -> 0
+  mem g.g_GteSaveStack[7]: 255 -> 0
+  mem g.g_GteSaveStack[8]: 2 -> 0
+  mem g.g_GteSaveStack[9]: 20 -> 16
+  mem g.g_GteSaveStack[10]: 210 -> 0
+  mem g.g_GteSaveStack[11]: 255 -> 0
+  mem g.g_GteSaveStack[13]: 13 -> 0
+  mem g.g_GteSaveStack[14]: 82 -> 0
+  mem g.g_GteSaveStack[16]: 56 -> 0
+  mem g.g_GteSaveStack[17]: 29 -> 16
+  mem g.g_GteSaveStack[20]: 250 -> 227
+  mem g.g_GteSaveStack[21]: 255 -> 11
+  mem g.g_GteSaveStack[22]: 255 -> 0
+  mem g.g_GteSaveStack[23]: 255 -> 0
+  mem g.g_GteSaveStack[24]: 13 -> 189
+  mem g.g_GteSaveStack[25]: 0 -> 2
+  mem g.g_GteSaveStack[28]: 14 -> 161
+  mem g.g_GteSaveStack[29]: 2 -> 211
+  mem g.g_GteSaveStack[30]: 0 -> 255
+  mem g.g_GteSaveStack[31]: 0 -> 255
+  mem g.g_pDropOwner: 0 -> obj[00050004]
+  mem g_ObjectGenCounter (ram:80099458): 115 -> 116
+  mem g_ObjectTableCount (ram:8009945C): 23 -> 24
+  mem g.g_ObjectTable[23]: 0 -> obj[00740017]
+  mem g_ObjectGen+0x5C (ram:800998BC): 0 -> 116
+  mem g_FloorAtTri (ram:800AADEC): 449 -> 452
+  mem g_pFloorPos (ram:800AADF0): 22411620 -> 22411496
+  mem g_CrtSavedRa+0x4 (ram:800CA2A4): 1550313281 -> 1586148989
+  mem ram:800D17F0: 22529 -> 22181
+  mem ram:800D17FC: 894390990 -> 894391338
+  mem ram:80128240: 0 -> 268
+  mem ram:80128248: 0 -> 2158690304
+  mem ram:8012824C: 0 -> 884425363
+  mem ram:80129300: 0 -> 80
+  mem ram:80129304: 4294705096 -> 0
+  mem ram:80129308: 0 -> 2158624768
+  mem ram:8012930C: 0 -> 884491087
+  mem obj[00740017].handle: 0 -> 7602199
+  mem obj[00740017].next: 0 -> obj[00170016]
+  mem obj[00740017].type: 0 -> 101
+  mem obj[00740017].flags: 0 -> 1191313920
+  mem obj[00740017].flags2: 393221 -> 529
+  mem obj[00740017].collideMask: 2 -> 134217729
+  mem obj[00740017].rideFlags: 94699520 -> 0
+  mem obj[00740017].entity: x86:0232FE5C -> 0
+  mem obj[00740017].scriptBytes[2]: 225 -> 0
+  mem obj[00740017].scriptBytes[3]: 215 -> 0
+  mem obj[00740017].updateStamp: -262200 -> 0
+  mem obj[00740017].touchMuteFrames: 393221 -> 0
+  mem obj[00740017].vars[1]: 74 -> 0
+  mem obj[00740017].vars[2]: -2146264880 -> 0
+  mem obj[00740017].vars[4]: 894413445 -> 0
+  mem obj[00740017].vars[5]: 6750234 -> 0
+  mem obj[00740017].vars[6]: -2146179200 -> 0
+  mem obj[00740017].vars[7]: 102 -> 0
+  mem obj[00740017].vars[8]: 118095872 -> 0
+  mem obj[00740017].vars[9]: 531 -> 0
+  mem obj[00740017].vars[15]: 555 -> 0
+  mem obj[00740017].health: 0 -> 6553600
+  mem obj[00740017].render: 0 -> ram:80129708
+  mem obj[00740017].chan[0].toFrame: 0 -> -1
+  mem obj[00740017].chan[0].animIdx: 0 -> -1
+  mem obj[00740017].chan[0].calls[2].padE: 100 -> 0
+  mem obj[00740017].chan[0].calls[3].cmds: ram:8012974C -> 0
+  mem obj[00740017].chan[1].blendMask: -1 -> 0
+  mem obj[00740017].chan[1].toFrame: 0 -> -1
+  mem obj[00740017].chan[1].animIdx: 0 -> -1
+  mem obj[00740017].move.x: -1 -> 0
+  mem obj[00740017].pos.x: 0 -> 199426048
+  mem obj[00740017].pos.y: 0 -> 45940736
+  mem obj[00740017].pos.z: 0 -> -744423424
+  mem obj[00740017].velScale: 0 -> 65536
+  mem obj[00740017].prevRot.z: -20665639 -> 0
+  mem obj[00740017].scale.x: 49545216 -> 65536
+  mem obj[00740017].scale.y: -724767122 -> 65536
+  mem obj[00740017].scale.z: 0 -> 65536
+  mem obj[00740017].onGround: 65536 -> 1
+  mem obj[00740017].side: 0 -> 1
+  mem obj[00740017].sidePrev: 0 -> 1
+  mem obj[00740017].offscreenLeft: 0 -> 1
+  mem obj[00740017].offscreenFrames: 0 -> 1
+  mem obj[00740017].ambient[0]: 0 -> 64
+  mem obj[00740017].ambient[1]: 0 -> 64
+  mem obj[00740017].ambient[2]: 0 -> 64
+  mem obj[00740017].lights[0].color.vx: 0 -> 128
+  mem obj[00740017].lights[0].color.vy: 0 -> 128
+  mem obj[00740017].lights[0].color.vz: 0 -> 128
+  mem obj[00740017].lights[0].dir.vx: 0 -> 4096
+  mem obj[00740017].lights[0].dir.vy: 0 -> 4096
+  mem obj[00740017].lights[0].dir.vz: 0 -> 4096
+  mem obj[00740017].lights[2].dir.pad: 1 -> 0
+  mem obj[00740017].height: 65536 -> 10485760
+  mem obj[00740017].boundLocal.vy: 1 -> -29
+  mem obj[00740017].bound.vx: 0 -> 3043
+  mem obj[00740017].bound.vy: 0 -> 672
+  mem obj[00740017].bound.vz: 1 -> -11359
+  mem obj[00740017].boundRadius: 1 -> 56
+  mem obj[00740017].boundJoint: 0 -> -1
+  mem obj[00740017].radius: 1 -> 0
+  mem obj[00740017].boxLo.vx: 1 -> 0
+  mem obj[00740017].boxLo.vz: 1 -> 0
+  mem obj[00740017].planes: x86:00404040 -> 0
+  mem obj[00740017].parts: x86:00800080 -> ram:801297B8
+  mem obj[00740017].partsMin.x: 128 -> 0
+  mem obj[00740017].partsMin.z: 4096 -> 0
+  mem obj[00740017].partsMax.x: 4096 -> 0
+  mem obj[00740017].partsMax.y: 4096 -> 0
+  mem obj[00740017].m.m[0][0]: 0 -> 4096
+  mem obj[00740017].m.m[1][1]: 100 -> 4096
+  mem obj[00740017].m.m[1][2]: -1 -> 0
+  mem obj[00740017].m.m[2][2]: 0 -> 4096
+  mem obj[00740017].m.t[0]: 0 -> 3043
+  mem obj[00740017].m.t[1]: 0 -> 701
+  mem obj[00740017].m.t[2]: 0 -> -11359
+  mem obj[00740017].onUpdate: 0 -> &Powerup_Update
+  mem obj[00740017].onDraw: 0 -> &Obj_DefaultDraw
+  mem obj[00740017].onTouch: 0 -> &Powerup_OnTouchForce
+  mem obj[00740017].onDelete: 0 -> &ObjectDeleteHandler
+  mem obj[00740017].ctl: 0 -> ram:801296E0
+  mem obj[00740017].cell: 0 -> 8
+  mem obj[00740017].prevCell: 0 -> 65535
+  mem obj[00740017].poseStamp: 4096 -> 0
+  mem obj[00740017].goal.vz: 4096 -> 0
+  mem obj[00740017].goalRot.vz: 4096 -> 0
+  mem obj[00740017].pad3B4[0]: 196 -> 0
+  mem obj[00740017].pad3B4[1]: 254 -> 0
+  mem obj[00740017].pad3B4[2]: 255 -> 0
+  mem obj[00740017].pad3B4[3]: 255 -> 0
+  mem obj[00740017].pad3B4[4]: 244 -> 0
+  mem obj[00740017].pad3B4[5]: 2 -> 0
+  mem obj[00740017].boundsStamp: -11060 -> -1
+  mem obj[00740017].wallRadius: -18720 -> 100
+  mem obj[00740017].shotWeapon: 74 -> -1
+  mem obj[00740017].ctl.kind: 0 -> 14
+  mem obj[00740017].ctl.index: 0 -> 28
+  mem obj[00740017].ctl.model: 0 -> -422874410
+  mem obj[00740017].ctl.timer: 0 -> 900
+  mem obj[00740017].ctl.life: 0 -> 900
+  mem obj[00740017].ctl.respawn: 4742928 -> -1
+  mem obj[00740017].ctl.name: ram:80129740 -> ram:8009B1C0
+  mem obj[00740017].ctl.announceSnd: 0 -> 52
+  mem obj[00740017].ctl.hPlayer: 65535 -> 327684
+  mem obj[00740017].ctl.u.fx.time: 0 -> 1200
+  mem obj[00740017].render.buf: x86:0000FFFF -> ram:80128250
+  mem obj[00740017].render.flags: 0 -> 335
+  mem obj[00740017].render.def: 0 -> ram:801F5188
+  mem obj[00740017].render.tris: 0 -> ram:801F9724
+  mem obj[00740017].render.trisColored: x86:FFFFFFFF -> 0
+  mem obj[00740017].render.verts: 0 -> ram:801F9634
+  mem obj[00740017].render.blendAnim: -65436 -> -1
+  mem obj[00740017].render.blendFrame: 0 -> -1
+  mem obj[00740017].render.numVerts: 4 -> 20
+  mem obj[00740017].render.blend: 5 -> 0
+  mem obj[00740017].render.blendFrameFix: 16384 -> 0
+  mem obj[00740017].render.numNormals: 1 -> 0
+  mem obj[00740017].render.colors: 0 -> ram:801F96D4
+  mem obj[00740017].render.ownOt[0]: 0 -> ram:80128250
+  mem obj[00740017].render.ownOt[1]: 0 -> ram:80128A50
+  mem obj[00740017].render.sel[0].anim: 0 -> -1
+  mem obj[00740017].render.sel[0].shownAnim: 0 -> -1
+  mem obj[00740017].render.alpha: 0 -> 128
+  mem obj[00740017].render.prevRootPos.vx: -1 -> 0
+  mem obj[00740017].render.prevRootPos.pad: -1 -> 0
+  mem ram:801297BC: 0 -> 1
+  mem ram:801297C0: 0 -> 1
+  mem ram:801297C4: 0 -> 1
+  mem ram:801297C8: 0 -> 655360
+  mem ram:801297CC: 0 -> 655360
+  mem ram:801297D0: 0 -> 2148701960
+  mem ram:801297D4: 0 -> 131073
+  mem ram:801297E8: 0 -> 100
+  mem ram:801297EC: 0 -> 100
+  mem ram:801297F0: 0 -> 10000
+  mem ram:8014A700: 4220256478 -> 4286513073
+  mem ram:8014A704: 257359814 -> 267386609
+  mem ram:8014A708: 4134337310 -> 4145543339
+  mem ram:8014A70C: 100534838 -> 135661449
+  mem ram:8014A710: 78707944 -> 4209771703
+  mem ram:8014A714: 4136766370 -> 177927742
+  mem ram:8014A718: 152237844 -> 4138403997
+  mem ram:8014A71C: 4205185042 -> 119273850
+  mem ram:8014A720: 132315018 -> 118683512
+  mem ram:8014A724: 4165208036 -> 4150265766
+  mem ram:8014A728: 4128244796 -> 149485626
+  mem ram:8014A72C: 148830264 -> 4180412486
+  mem ram:8014A730: 4081977100 -> 188216610
+  mem ram:8014A734: 67566244 -> 4274324228
+  mem ram:8014A738: 4117496934 -> 179500108
+  mem ram:8014A73C: 76084686 -> 24576295
+  mem ram:8014A740: 4146395434 -> 4165597533
+  mem ram:8014A744: 109709662 -> 157091840
+  mem ram:8014A748: 4157077864 -> 4167366872
+  mem ram:8014A74C: 135989472 -> 147785813
+  mem ram:8014A750: 4130209518 -> 4141284585
+  mem ram:8014A754: 108792514 -> 130877966
+  mem ram:8014A758: 4165139519 -> 4176411393
+  mem ram:8014A75C: 169478376 -> 173017253
+  mem ram:8014A760: 4198299969 -> 4206033098
+  mem ram:8014A764: 214172595 -> 206963931
+  mem ram:8014A768: 4152621466 -> 4146591972
+  mem ram:8014A76C: 152242084 -> 141625181
+  mem ram:8014A770: 118227720 -> 118751874
+  mem ram:8014A774: 230358292 -> 233373106
+  mem ram:8014A778: 36308600 -> 22676884
+  mem ram:8014A77C: 192678092 -> 196610345
+  mem ram:8014A780: 4200267618 -> 4183686715
+  mem ram:8014A784: 171576040 -> 163121806
+  mem ram:8014A788: 4193187608 -> 4211734389
+  mem ram:8014A78C: 4276417596 -> 4259574709
+  mem ram:8014A790: 4226740606 -> 4236112230
+  mem ram:8014A794: 14613172 -> 4782738
+  mem ram:8014A798: 4237752734 -> 4247321012
+  mem ram:8014A79C: 4264882650 -> 4260360637
+  mem ram:8014A7A0: 325254 -> 4286903907
+  mem ram:8014A7A4: 64752714 -> 58395717
+  mem ram:8014A7A8: 4250074616 -> 4233690348
+  mem ram:8014A7AC: 183765800 -> 180292283
+  mem jugador.speed: 2293760 -> 0
+  mem jugador.spin.x: 131072 -> 0
+  mem jugador.spin.y: -1638400 -> 0
+  mem jugador.onUpdate: &Player_Update -> &Player_UpdateDead
+  mem jugador.onDamage: &Player_OnDamage -> 0
+  mem jugador.onCollide: &Player_OnCollide -> 0
+  mem jugador.onTouch: &Player_OnTouch -> 0
+  mem jugador.ctl.flags: 655872 -> 692736
+  mem jugador.ctl.body.blend: 0 -> 4
+  mem jugador.ctl.body.sel[0].anim: 14 -> 27
+  mem jugador.ctl.body.sel[0].frame: 12 -> 0
+  mem jugador.ctl.body.rootPos.vx: 0 -> -5
+  mem jugador.ctl.body.rootPos.vy: -141 -> -155
+  mem jugador.ctl.body.rootPos.vz: -7 -> -13
+  mem jugador.ctl.body.prevRootPos.vx: -22 -> 0
+  mem jugador.ctl.body.prevRootPos.vy: -130 -> -141
+  mem jugador.ctl.body.prevRootPos.vz: 4 -> -7
+  mem jugador.ctl.bodyFrame: 788640 -> 0
+  mem jugador.ctl.bodyAnimSpeed: 95424 -> 65536
+  mem jugador.ctl.bodyAnim: 2 -> 34
+  mem jugador.ctl.bodyAnimFlags: 0 -> 5
+  mem jugador.ctl.bodyLastFrame: 18 -> 52
+  mem jugador.ctl.scoreText[0][0]: 0 -> 74
+  mem jugador.ctl.scoreText[0][1]: 0 -> 73
+  mem jugador.ctl.scoreText[0][2]: 0 -> 77
+  mem jugador.ctl.scoreText[0][3]: 0 -> 77
+  mem jugador.ctl.scoreText[0][4]: 0 -> 89
+  mem jugador.ctl.scoreText[0][5]: 0 -> 32
+  mem jugador.ctl.scoreText[0][6]: 0 -> 32
+  mem jugador.ctl.scoreText[0][7]: 0 -> 32
+  mem ... (43 cambios más)

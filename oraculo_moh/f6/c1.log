@@ -1,0 +1,6 @@
+FMT_OK
+CLIPPY_OK
+WASM_OK
+TEST_OK
+REPLAY_OK
+46 grabaciones frente al nativo: 15 iguales, 0 cambian respecto a su .estado

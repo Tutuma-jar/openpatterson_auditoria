@@ -1,0 +1,19 @@
+# Game_SetLaunch src/shell/shell_main.c:882 firma: v launchMode:s32
+llamada 1 paso=375
+  desde TitleMenu_OnCommand
+  arg launchMode:s32=1
+  gte rot=-3745,0,1660,0,2560,0,-1660,0,-3745 tras=156,162,628 luz=0,0,0,0,0,0,0,0,0 color=0,0,0,0,0,0,0,0,0 fondo=2048,2048,2048 ofs=16711680,7798784 h=443
+  mem g.g_LevelResult+0x10: 0 -> 65535
+  mem g.g_LevelResult+0x14: 0 -> 65535
+  mem g.g_LevelResult+0x18: 0 -> 65535
+  mem g.g_LevelResult+0x1C: 0 -> 65535
+  mem g.g_LevelResult+0x20: 0 -> 65535
+  mem g.g_LevelResult+0x24: 0 -> 65535
+  mem g.g_LevelResult+0x28: 0 -> 65535
+  mem g.g_LevelResult+0x2C: 0 -> 65535
+  mem g.g_LevelResult+0x30: 0 -> 65535
+  mem g.g_LevelResult+0x34: 0 -> 65535
+  mem g.g_LevelResult+0x38: 0 -> 65535
+  mem g.g_LevelResult+0x3C: 0 -> 65535
+  mem g.g_LevelResult+0x40: 0 -> 65535
+  mem g.g_LaunchMode: 0 -> 1

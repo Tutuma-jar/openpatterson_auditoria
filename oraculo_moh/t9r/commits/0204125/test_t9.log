@@ -1,0 +1,19 @@
+warning: function `num` is never used
+  --> tools\oraculo\tests\t9_level2p.rs:74:4
+   |
+74 | fn num(l: &Llamada, arg: &str) -> i64 {
+   |    ^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `oraculo` (test "t9_level2p") generated 1 warning
+    Finished `release` profile [optimized] target(s) in 0.46s
+     Running tests\t9_level2p.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_tmp\release\build\oraculo/50db2d57bd8fabf4\out\t9_level2p-50db2d57bd8fabf4.exe)
+
+running 3 tests
+test powerup_init_health ... ok
+test powerup_init_potenciadores ... ok
+test player_init ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.52s
+

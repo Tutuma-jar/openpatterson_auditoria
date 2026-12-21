@@ -1,6 +1,6 @@
 # Cobertura de las 128 funciones de T4 en las 28 grabaciones del oráculo (22 niveles + 6 extra).
 import glob, json, os
-B = 'C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t4/'
+B = 'C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t4/'
 lista = [l.strip() for l in open(B + 'lista.txt') if l.strip()]
 niv = {}
 for f in glob.glob(B + 'w_*/nivel_*.cobertura.txt') + glob.glob(B + 'extra/*/*.cobertura.txt'):

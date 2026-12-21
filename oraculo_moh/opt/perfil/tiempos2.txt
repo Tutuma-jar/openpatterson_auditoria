@@ -1,0 +1,11 @@
+codigo_release 125 s (salida 0)
+codigo_pruebas 9 s (salida 0)
+run_t2_m02_release 36 s (salida 0) test result: ok. 74 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 13.68s
+run_t2_m02_pruebas 20 s (salida 0) test result: ok. 74 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 13.88s
+run_t4_m04_release 45 s (salida 0) test result: ok. 74 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 34.35s
+run_t4_m04_pruebas 36 s (salida 0) test result: ok. 74 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 33.86s
+run_t5_m03_release 42 s (salida 0) test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 35.22s
+run_t5_m03_pruebas 41 s (salida 0) test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 38.98s
+run_t7_m06_release 25 s (salida 0) test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 14.72s
+run_t7_m06_pruebas 18 s (salida 0) test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 14.82s
+fin

@@ -1,0 +1,5 @@
+pausa_12_5_2075 llamada 10 paso 2075: muere 00040003, vivo hasta 2074, dx -268 dz 62
+toma_12_2_633 llamada 18 paso 633: muere 00040003, vivo hasta 632, dx -301 dz -70
+toque_12_2_1663 llamada 6 paso 1660: muere 00040003, vivo hasta 1659, dx -121 dz -221
+toque_12_2_4657 llamada 8 paso 4658: muere 00050004, vivo hasta 4657, dx 214 dz 192
+pasos de muerte con choque registrado: 4

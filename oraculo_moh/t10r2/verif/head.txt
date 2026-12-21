@@ -1,0 +1,1 @@
+1cf54ae nativo: Comprueba que las voces de la shell acaban y queda voz libre (0 cambios)

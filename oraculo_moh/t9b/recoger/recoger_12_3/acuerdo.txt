@@ -1,0 +1,1 @@
+329 la bala de pistola del jugador 0 (Player_Fire en el 328, Projectile_Create) le da a él mismo en el 329 en el nativo (Projectile_OnTouch → Projectile_OnDamage → Player_OnDamage/Obj_Hurt, 0xC000 de salud) y no en el port: código de los proyectiles, no de esta tanda (hallazgo); lo primero que difiere es health del jugador 0 en el 329

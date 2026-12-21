@@ -1,7 +1,7 @@
 # T3 (tercera vez): las filas T3 que cambian con E5, E6 y las dos grabaciones nuevas. Deja vacías revisada_por y
 # revision_excepcion en cada fila que cambia.
 import csv
-P = 'C:/Users/Pablo/Documents/Proyectos/auditoria_openpatterson/revision/funciones.csv'
+P = 'C:/Proyectos/OpenPatterson/openpatterson_auditoria/auditoria_openpatterson/revision/funciones.csv'
 rows = list(csv.DictReader(open(P, encoding='utf-8', newline='')))
 campos = list(rows[0].keys())
 RO = 'replay oraculo (grabaciones/oraculo, 22 niveles + apuntar_1_1 + arma_fija_9_4 + apuntar_stick_1_1 + lanzar_stick_1_1 + level2p_12_1 + apuntar_level2p_12_1)'

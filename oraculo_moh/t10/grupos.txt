@@ -1,0 +1,468 @@
+===== (False, 'P') 69
+AudioMenu_OnDraw	1159	src/shell/audio_menu.c	crates/game/src/shell/flujo.rs:396 (paso); crates/game/src/shell/dibujo.rs:262 (pantalla)
+BriefMenu_OnDraw	5343	src/shell/brief_menu.c	crates/game/src/shell/flujo.rs:396 (paso); crates/game/src/shell/dibujo.rs:262 (pantalla)
+CommendMenu_OnDraw	1825	src/shell/commend_menu.c	crates/game/src/shell/flujo.rs:396 (paso); crates/game/src/shell/dibujo.rs:262 (pantalla)
+Eval_BuildText	3	src/shell/eval_menu.c	crates/game/src/shell/flujo.rs:800 (numeros_a)
+Eval_BuildBuffer	6	src/shell/eval_menu.c	crates/game/src/shell/flujo.rs:800 (numeros_a)
+Eval_BuildNumber	78	src/shell/eval_menu.c	crates/game/src/shell/flujo.rs:800 (numeros_a); crates/app/src/shell.rs:264 (primitivas)
+EvalMenu_OnDraw	1265	src/shell/eval_menu.c	crates/game/src/shell/flujo.rs:396 (paso); crates/game/src/shell/flujo.rs:800 (numeros_a); crates/game/src/she
+Eval_DrawText	1265	src/shell/eval_menu.c	crates/game/src/shell/flujo.rs:800 (numeros_a); crates/app/src/shell.rs:264 (primitivas)
+PlaySfx	220	src/shell/inlines.h	crates/game/src/shell/flujo.rs:360 (sonido); crates/app/src/shell.rs:234 (tocar)
+LoadMenu_OnDraw	287	src/shell/load_menu.c	crates/game/src/shell/dibujo.rs:262 (pantalla); crates/app/src/shell.rs:264 (primitivas)
+MedalsMenu_OnDraw	1177	src/shell/medals_menu.c	crates/game/src/shell/dibujo.rs:262 (pantalla); crates/app/src/shell.rs:264 (primitivas)
+MenuImage_Load	2691	src/shell/menu.c	crates/app/src/shell.rs:133 (cargar); crates/game/src/shell/mod.rs:76 (tim_de)
+Menu_LoadBackdrop	76	src/shell/menu.c	crates/app/src/shell.rs:133 (cargar)
+Menu_DrawBackdrop	26577	src/shell/menu.c	crates/game/src/shell/dibujo.rs:262 (pantalla); crates/game/src/shell/flujo.rs:588 (al_entrar)
+Menu_DrawOverlay	0	src/shell/menu.c	crates/game/src/shell/dibujo.rs:255 (suelto); crates/game/src/shell/dibujo.rs:262 (pantalla)
+Menu_LoadItems	76	src/shell/menu.c	crates/app/src/shell.rs:133 (cargar)
+Menu_DrawItems	26546	src/shell/menu.c	crates/game/src/shell/dibujo.rs:262 (pantalla); crates/game/src/shell/dibujo.rs:183 (elemento)
+MenuItem_DrawStyle1	0	src/shell/menu_draw.c	crates/game/src/shell/dibujo.rs:183 (elemento)
+MenuItem_DrawStyle2	0	src/shell/menu_draw.c	crates/game/src/shell/dibujo.rs:183 (elemento)
+MenuItem_DrawStyle3	0	src/shell/menu_draw.c	crates/game/src/shell/dibujo.rs:183 (elemento)
+MenuItem_DrawStyle5	3285	src/shell/menu_draw.c	crates/game/src/shell/dibujo.rs:183 (elemento)
+MenuItem_DrawStyle6	2249	src/shell/menu_draw.c	crates/game/src/shell/dibujo.rs:183 (elemento)
+MenuItem_DrawStyle8	71391	src/shell/menu_draw.c	crates/game/src/shell/dibujo.rs:183 (elemento)
+MenuItem_DrawStyle9	0	src/shell/menu_draw.c	crates/game/src/shell/dibujo.rs:183 (elemento)
+MenuItem_DrawStyle10	0	src/shell/menu_draw.c	crates/game/src/shell/dibujo.rs:183 (elemento)
+MenuItem_DrawStyle11	0	src/shell/menu_draw.c	crates/game/src/shell/dibujo.rs:183 (elemento)
+MenuItem_DrawStyle12	19966	src/shell/menu_draw.c	crates/game/src/shell/dibujo.rs:183 (elemento)
+MenuItem_DrawStyle13	17756	src/shell/menu_draw.c	crates/game/src/shell/dibujo.rs:183 (elemento)
+MenuItem_DrawStyle14	6974	src/shell/menu_draw.c	crates/game/src/shell/dibujo.rs:183 (elemento)
+MenuItem_DrawStyle15	0	src/shell/menu_draw.c	crates/game/src/shell/dibujo.rs:183 (elemento)
+MenuImage_Draw	465936	src/shell/menu_draw.c	crates/game/src/shell/dibujo.rs:140 (poner); crates/app/src/shell.rs:264 (primitivas)
+MissionMenu_OnDraw	1095	src/shell/mission_menu.c	crates/game/src/shell/dibujo.rs:262 (pantalla); crates/app/src/shell.rs:264 (primitivas)
+Movie_PlayFile	31	src/shell/movie.c	crates/app/src/lib.rs:1425 (atender_shell); crates/app/src/video.rs:47 (abrir)
+Movie_Play	31	src/shell/movie.c	crates/app/src/video.rs:47 (abrir); crates/app/src/video.rs:80 (avanzar); crates/app/src/lib.rs:1920 (tick)
+Movie_OnDecoded	0	src/shell/movie.c	crates/assets/src/movie/mdec.rs:328 (decode_frame)
+Movie_Init	31	src/shell/movie.c	crates/app/src/video.rs:47 (abrir)
+MovieMenu_OnDraw	31	src/shell/movie_menu.c	crates/app/src/video.rs:80 (avanzar); crates/app/src/shell.rs:259 (cd_en_mono)
+Movie_DrawBorder	0	src/shell/movie_menu.c	crates/game/src/shell/mod.rs:210 (poner); crates/app/src/video.rs:176 (imagen)
+OptionMenu_OnDraw	719	src/shell/option_menu.c	crates/game/src/shell/dibujo.rs:262 (pantalla); crates/app/src/shell.rs:264 (primitivas)
+PmEval_BuildText	9	src/shell/pm_eval_menu.c	crates/game/src/shell/flujo.rs:800 (numeros_a)
+PmEval_BuildBuffer	18	src/shell/pm_eval_menu.c	crates/game/src/shell/flujo.rs:800 (numeros_a)
+PmEval_BuildNumber	270	src/shell/pm_eval_menu.c	crates/game/src/shell/flujo.rs:800 (numeros_a)
+PmEvalMenu_OnDraw	2249	src/shell/pm_eval_menu.c	crates/game/src/shell/flujo.rs:800 (numeros_a); crates/game/src/shell/dibujo.rs:262 (pantalla); crates/app/src
+PmEval_DrawText	2249	src/shell/pm_eval_menu.c	crates/game/src/shell/flujo.rs:800 (numeros_a)
+PostMisMenu_OnDraw	2971	src/shell/post_mis_menu.c	crates/game/src/shell/dibujo.rs:262 (pantalla); crates/app/src/shell.rs:264 (primitivas)
+SaveMenu_OnDraw	0	src/shell/save_menu.c	crates/game/src/shell/dibujo.rs:262 (pantalla); crates/app/src/shell.rs:264 (primitivas)
+Snd_ApplyOptions	37	src/shell/screen.c	crates/app/src/shell.rs:249 (aplicar_opciones); crates/app/src/shell.rs:215 (volumen); crates/app/src/sonido.r
+Fade_Draw	969	src/shell/screen.c	crates/game/src/shell/dibujo.rs:90 (paso); crates/app/src/shell.rs:264 (primitivas)
+Screen_Draw	26546	src/shell/screen.c	crates/game/src/shell/dibujo.rs:262 (pantalla); crates/game/src/shell/flujo.rs:396 (paso)
+PlaySfx_AllocVoice	13	src/shell/screen.c	crates/app/src/sonido.rs:306 (efecto)
+PlaySfxV	13	src/shell/screen.c	crates/app/src/shell.rs:234 (tocar); crates/app/src/sonido.rs:306 (efecto)
+Sfx_MuteVoice	9	src/shell/screen.c	crates/app/src/shell.rs:249 (aplicar_opciones); crates/app/src/sonido.rs:340 (volumen_voz)
+Shell_ShowStill	114	src/shell/shell_main.c	crates/app/src/fija.rs:49 (legal); crates/app/src/fija.rs:91 (paso); crates/app/src/fija.rs:128 (primitivas); 
+Still_DrawFrame	146	src/shell/shell_main.c	crates/game/src/shell/mod.rs:129 (imagen_fija); crates/app/src/fija.rs:128 (primitivas)
+Sfx_LoadBank	14	src/shell/sound.c	crates/game/src/shell/mod.rs:55 (efectos)
+Sfx_OpenBank	14	src/shell/sound.c	crates/game/src/shell/mod.rs:55 (efectos)
+Snd_SetCdMix	31	src/shell/sound.c	crates/app/src/sonido.rs:615 (cd_en_mono); crates/app/src/shell.rs:259 (cd_en_mono)
+Snd_Init	14	src/shell/sound.c	crates/app/src/sonido.rs:178 (new)
+Vab_Open	14	src/shell/sound.c	crates/assets/src/vab.rs:80 (parse); crates/game/src/shell/mod.rs:55 (efectos)
+Sfx_AllocVoice	241	src/shell/sound.c	crates/app/src/sonido.rs:306 (efecto)
+Sfx_KeyOn	241	src/shell/sound.c	crates/app/src/sonido.rs:306 (efecto); crates/app/src/shell.rs:234 (tocar)
+Vab_Load	14	src/shell/sound.c	crates/assets/src/vab.rs:80 (parse)
+TexList_Load	2555	src/shell/texture.c	crates/app/src/shell.rs:133 (cargar); crates/game/src/shell/mod.rs:76 (tim_de)
+TexList_Create	2555	src/shell/texture.c	crates/assets/src/tim.rs:177 (parse_list); crates/game/src/shell/mod.rs:76 (tim_de); crates/app/src/shell.rs:1
+Tex_Upload	2737	src/shell/texture.c	crates/app/src/shell.rs:133 (cargar)
+TitleMenu_Create	14	src/shell/title_menu.c	crates/app/src/shell.rs:84 (crear_fondo); crates/game/src/shell/mod.rs:30 (menus_de)
+TitleMenu_OnDraw	5649	src/shell/title_menu.c	crates/game/src/shell/flujo.rs:765 (antes_de_dibujar); crates/game/src/shell/dibujo.rs:262 (pantalla); crates/
+PlaySfxP_A430	8	src/shell/title_menu.c	crates/game/src/shell/flujo.rs:360 (sonido); crates/app/src/shell.rs:234 (tocar)
+WarMenu_OnDraw	2807	src/shell/war_menu.c	crates/game/src/shell/dibujo.rs:262 (pantalla); crates/app/src/shell.rs:264 (primitivas)
+===== (False, 'T') 116
+AudioMenu_Create	14	src/shell/audio_menu.c	crates/game/src/shell/mod.rs:30 (menus_de); crates/game/src/shell/flujo.rs:273 (new); crates/game/src/shell/fl
+AudioMenu_OnEnter	1	src/shell/audio_menu.c	crates/game/src/shell/flujo.rs:588 (al_entrar)
+AudioMenu_OnCommand	1159	src/shell/audio_menu.c	crates/game/src/shell/flujo.rs:1069 (atender); crates/game/src/shell/flujo.rs:1816 (audio_cambiar); crates/gam
+AudioMenu_OnInput	1159	src/shell/audio_menu.c	crates/game/src/shell/flujo.rs:869 (leer)
+BriefMenu_Create	14	src/shell/brief_menu.c	crates/game/src/shell/mod.rs:30 (menus_de)
+BriefMenu_OnEnter	9	src/shell/brief_menu.c	crates/game/src/shell/flujo.rs:588 (al_entrar)
+Brief_SetImages	9	src/shell/brief_menu.c	crates/game/src/shell/flujo.rs:588 (al_entrar)
+BriefMenu_OnCommand	5343	src/shell/brief_menu.c	crates/game/src/shell/flujo.rs:1069 (atender); crates/game/src/shell/flujo.rs:1225 (elegir_siguiente)
+BriefMenu_OnInput	5343	src/shell/brief_menu.c	crates/game/src/shell/flujo.rs:869 (leer)
+CalibMenu_Create	14	src/shell/calib_menu.c	crates/game/src/shell/mod.rs:30 (menus_de)
+CommendMenu_Create	14	src/shell/commend_menu.c	crates/game/src/shell/mod.rs:30 (menus_de); crates/game/src/shell/flujo.rs:273 (new); crates/game/src/shell/fl
+CommendMenu_OnEnter	11	src/shell/commend_menu.c	crates/game/src/shell/flujo.rs:588 (al_entrar)
+Commend_ShowPage	15	src/shell/commend_menu.c	crates/game/src/shell/flujo.rs:1730 (commend_pagina)
+Commend_ShowMedals	15	src/shell/commend_menu.c	crates/game/src/shell/flujo.rs:1730 (commend_pagina)
+CommendMenu_OnCommand	1825	src/shell/commend_menu.c	crates/game/src/shell/flujo.rs:1069 (atender); crates/game/src/shell/flujo.rs:1225 (elegir_siguiente)
+CommendMenu_OnInput	1825	src/shell/commend_menu.c	crates/game/src/shell/flujo.rs:869 (leer)
+ConfigMenu_Create	14	src/shell/config_menu.c	crates/game/src/shell/mod.rs:30 (menus_de)
+CtrlMenu_Create	14	src/shell/ctrl_menu.c	crates/game/src/shell/mod.rs:30 (menus_de)
+DevMenu_Create	14	src/shell/dev_menu.c	crates/game/src/shell/mod.rs:30 (menus_de)
+DwiEmpMenu_Create	14	src/shell/dwi_emp_menu.c	crates/game/src/shell/mod.rs:30 (menus_de)
+EnigmaMenu_Create	14	src/shell/enigma_menu.c	crates/game/src/shell/mod.rs:30 (menus_de)
+EvalMenu_Create	14	src/shell/eval_menu.c	crates/game/src/shell/mod.rs:30 (menus_de)
+EvalMenu_OnEnter	3	src/shell/eval_menu.c	crates/game/src/shell/flujo.rs:588 (al_entrar); crates/game/src/shell/flujo.rs:1653 (eval_entrar)
+Eval_ShowGunEval	3	src/shell/eval_menu.c	crates/game/src/shell/flujo.rs:1653 (eval_entrar)
+Eval_ShowFavWeapon	3	src/shell/eval_menu.c	crates/game/src/shell/flujo.rs:1653 (eval_entrar)
+Eval_FormatStats	3	src/shell/eval_menu.c	crates/game/src/shell/flujo.rs:1653 (eval_entrar)
+EvalMenu_OnCommand	1265	src/shell/eval_menu.c	crates/game/src/shell/flujo.rs:1069 (atender); crates/game/src/shell/flujo.rs:1225 (elegir_siguiente)
+EvalMenu_OnInput	1265	src/shell/eval_menu.c	crates/game/src/shell/flujo.rs:869 (leer)
+GalleryMenu_Create	14	src/shell/gallery_menu.c	crates/game/src/shell/mod.rs:30 (menus_de)
+Any	37108	src/shell/inlines.h	crates/game/src/shell/flujo.rs:67 (alguno)
+Any4	7621	src/shell/inlines.h	crates/game/src/shell/flujo.rs:852 (cuatro)
+SetCurMenu	48	src/shell/inlines.h	crates/game/src/shell/flujo.rs:340 (ir); crates/game/src/shell/flujo.rs:384 (a)
+Menu_ParseRsc	378	src/shell/inlines.h	crates/game/src/shell/mod.rs:30 (menus_de)
+Next	57	src/shell/inlines.h	crates/game/src/shell/dibujo.rs:311 (siguiente)
+Prev	14	src/shell/inlines.h	crates/game/src/shell/dibujo.rs:323 (anterior)
+Left	12	src/shell/inlines.h	crates/game/src/shell/dibujo.rs:347 (izquierda)
+Right	23	src/shell/inlines.h	crates/game/src/shell/dibujo.rs:335 (derecha)
+LoadMenu_Create	14	src/shell/load_menu.c	crates/game/src/shell/mod.rs:30 (menus_de); crates/game/src/shell/flujo.rs:273 (new)
+LoadMenu_OnEnter	1	src/shell/load_menu.c	crates/game/src/shell/flujo.rs:588 (al_entrar)
+LoadMenu_OnCommand	287	src/shell/load_menu.c	crates/game/src/shell/flujo.rs:1069 (atender); crates/game/src/shell/flujo.rs:1225 (elegir_siguiente)
+Load_Step	274	src/shell/load_menu.c	crates/game/src/shell/flujo.rs:516 (cargado); crates/app/src/lib.rs:1425 (atender_shell)
+Load_ApplyGame	0	src/shell/load_menu.c	crates/game/src/shell/flujo.rs:516 (cargado)
+LoadMenu_OnInput	287	src/shell/load_menu.c	crates/game/src/shell/flujo.rs:869 (leer)
+MedalsMenu_Create	14	src/shell/medals_menu.c	crates/game/src/shell/mod.rs:30 (menus_de); crates/game/src/shell/flujo.rs:273 (new)
+MedalsMenu_OnEnter	3	src/shell/medals_menu.c	crates/game/src/shell/flujo.rs:588 (al_entrar)
+MedalsMenu_OnCommand	1177	src/shell/medals_menu.c	crates/game/src/shell/flujo.rs:1069 (atender); crates/game/src/shell/flujo.rs:1225 (elegir_siguiente)
+MedalsMenu_OnInput	1177	src/shell/medals_menu.c	crates/game/src/shell/flujo.rs:869 (leer)
+Menu_New	714	src/shell/menu.c	crates/game/src/shell/menus.rs:157 (leer)
+MenuItem_New	2450	src/shell/menu.c	crates/game/src/shell/menus.rs:157 (leer)
+MenuActor_New	28	src/shell/menu.c	crates/game/src/shell/menus.rs:157 (leer)
+MenuImage_New	14322	src/shell/menu.c	crates/game/src/shell/menus.rs:157 (leer)
+MenuModel_New	14	src/shell/menu.c	crates/game/src/shell/menus.rs:157 (leer)
+MenuMovie_New	336	src/shell/menu.c	crates/game/src/shell/menus.rs:157 (leer)
+Menu_FreeAll	2	src/shell/menu.c	crates/game/src/shell/flujo.rs:476 (volver)
+Menu_SyncSelection	90	src/shell/menu_draw.c	crates/game/src/shell/flujo.rs:588 (al_entrar)
+Menu_RunFrame	26577	src/shell/menu_draw.c	crates/game/src/shell/flujo.rs:396 (paso)
+MissionMenu_Create	14	src/shell/mission_menu.c	crates/game/src/shell/mod.rs:30 (menus_de); crates/game/src/shell/flujo.rs:273 (new)
+MissionMenu_OnEnter	2	src/shell/mission_menu.c	crates/game/src/shell/flujo.rs:588 (al_entrar)
+MissionMenu_OnCommand	1095	src/shell/mission_menu.c	crates/game/src/shell/flujo.rs:1069 (atender); crates/game/src/shell/flujo.rs:1225 (elegir_siguiente)
+Mission_HideAll	4	src/shell/mission_menu.c	crates/game/src/shell/flujo.rs:1429 (mision_refrescar)
+Mission_ShowLevels	2	src/shell/mission_menu.c	crates/game/src/shell/flujo.rs:1429 (mision_refrescar)
+Mission_ShowMissions	2	src/shell/mission_menu.c	crates/game/src/shell/flujo.rs:1429 (mision_refrescar)
+Mission_Refresh	4	src/shell/mission_menu.c	crates/game/src/shell/flujo.rs:1429 (mision_refrescar)
+MissionMenu_OnInput	1095	src/shell/mission_menu.c	crates/game/src/shell/flujo.rs:869 (leer)
+Movie_StartStream	31	src/shell/movie.c	crates/app/src/video.rs:47 (abrir)
+Movie_NextFrame	31	src/shell/movie.c	crates/app/src/video.rs:80 (avanzar); crates/assets/src/movie.rs:172 (push)
+MovieMenu_Create	14	src/shell/movie_menu.c	crates/game/src/shell/mod.rs:30 (menus_de); crates/game/src/shell/flujo.rs:273 (new)
+MovieMenu_OnEnter	31	src/shell/movie_menu.c	crates/game/src/shell/flujo.rs:588 (al_entrar); crates/game/src/shell/mod.rs:176 (leer); crates/app/src/shell.
+MovieMenu_OnLeave	31	src/shell/movie_menu.c	crates/app/src/lib.rs:1920 (tick)
+MovieMenu_OnCommand	31	src/shell/movie_menu.c	crates/game/src/shell/flujo.rs:441 (video_acabado)
+Movie_HasBriefItem	31	src/shell/movie_menu.c	crates/game/src/shell/flujo.rs:441 (video_acabado)
+Movie_HasGalleryItem	25	src/shell/movie_menu.c	crates/game/src/shell/flujo.rs:441 (video_acabado)
+Movie_PollSkip	0	src/shell/movie_menu.c	crates/app/src/lib.rs:1920 (tick)
+OptionMenu_Create	14	src/shell/option_menu.c	crates/game/src/shell/mod.rs:30 (menus_de); crates/game/src/shell/flujo.rs:273 (new)
+OptionMenu_OnEnter	4	src/shell/option_menu.c	crates/game/src/shell/flujo.rs:588 (al_entrar)
+OptionMenu_OnCommand	719	src/shell/option_menu.c	crates/game/src/shell/flujo.rs:1069 (atender); crates/game/src/shell/flujo.rs:1225 (elegir_siguiente)
+OptionMenu_OnInput	719	src/shell/option_menu.c	crates/game/src/shell/flujo.rs:869 (leer)
+Pad_Update	26579	src/shell/pad.c	crates/game/src/shell/flujo.rs:43 (actualizar); crates/app/src/shell.rs:114 (paso)
+Pad_Pressed	187307	src/shell/pad.c	crates/game/src/shell/flujo.rs:56 (pulsado)
+PmEvalMenu_Create	14	src/shell/pm_eval_menu.c	crates/game/src/shell/mod.rs:30 (menus_de); crates/game/src/shell/flujo.rs:273 (new)
+PmEvalMenu_OnEnter	9	src/shell/pm_eval_menu.c	crates/game/src/shell/flujo.rs:588 (al_entrar); crates/game/src/shell/flujo.rs:1529 (pmeval_entrar)
+PmEval_PickMedal	9	src/shell/pm_eval_menu.c	crates/game/src/shell/flujo.rs:1529 (pmeval_entrar); crates/game/src/shell/progreso.rs:431 (medallas_nuevas)
+PmEval_ShowResult	9	src/shell/pm_eval_menu.c	crates/game/src/shell/flujo.rs:1529 (pmeval_entrar)
+PmEval_ShowComplete	9	src/shell/pm_eval_menu.c	crates/game/src/shell/flujo.rs:1529 (pmeval_entrar); crates/game/src/shell/progreso.rs:389 (truco_ganado)
+PmEval_ShowGunEval	9	src/shell/pm_eval_menu.c	crates/game/src/shell/flujo.rs:1529 (pmeval_entrar)
+PmEval_ShowMission	9	src/shell/pm_eval_menu.c	crates/game/src/shell/flujo.rs:1529 (pmeval_entrar)
+PmEval_ShowFavWeapon	9	src/shell/pm_eval_menu.c	crates/game/src/shell/flujo.rs:1529 (pmeval_entrar)
+PmEval_FormatStats	9	src/shell/pm_eval_menu.c	crates/game/src/shell/flujo.rs:1529 (pmeval_entrar)
+PmEvalMenu_OnCommand	2249	src/shell/pm_eval_menu.c	crates/game/src/shell/flujo.rs:1069 (atender); crates/game/src/shell/flujo.rs:1225 (elegir_siguiente)
+PmEvalMenu_OnInput	2249	src/shell/pm_eval_menu.c	crates/game/src/shell/flujo.rs:869 (leer)
+PostMisMenu_Create	14	src/shell/post_mis_menu.c	crates/game/src/shell/mod.rs:30 (menus_de); crates/game/src/shell/flujo.rs:273 (new)
+PostMisMenu_OnEnter	9	src/shell/post_mis_menu.c	crates/game/src/shell/flujo.rs:588 (al_entrar)
+PostMis_EnableItem	93	src/shell/post_mis_menu.c	crates/game/src/shell/flujo.rs:1763 (postmis_preparar)
+PostMis_Setup	14	src/shell/post_mis_menu.c	crates/game/src/shell/flujo.rs:1763 (postmis_preparar)
+PostMisMenu_OnCommand	2971	src/shell/post_mis_menu.c	crates/game/src/shell/flujo.rs:1069 (atender); crates/game/src/shell/flujo.rs:1225 (elegir_siguiente)
+PostMisMenu_OnInput	2971	src/shell/post_mis_menu.c	crates/game/src/shell/flujo.rs:869 (leer)
+SaveMenu_Create	14	src/shell/save_menu.c	crates/game/src/shell/mod.rs:30 (menus_de); crates/game/src/shell/flujo.rs:273 (new)
+SaveMenu_OnEnter	0	src/shell/save_menu.c	crates/game/src/shell/flujo.rs:588 (al_entrar)
+SaveMenu_OnCommand	0	src/shell/save_menu.c	crates/game/src/shell/flujo.rs:1069 (atender); crates/game/src/shell/flujo.rs:1225 (elegir_siguiente)
+Save_Step	0	src/shell/save_menu.c	crates/game/src/shell/flujo.rs:539 (guardado); crates/game/src/shell/flujo.rs:1069 (atender); crates/app/src/l
+SaveMenu_OnInput	0	src/shell/save_menu.c	crates/game/src/shell/flujo.rs:869 (leer)
+Fade_StartIn	76	src/shell/screen.c	crates/game/src/shell/dibujo.rs:73 (new)
+Fade_StartOut	64	src/shell/screen.c	crates/game/src/shell/dibujo.rs:73 (new); crates/game/src/shell/flujo.rs:368 (fundir_salida)
+Screen_Enter	76	src/shell/screen.c	crates/game/src/shell/flujo.rs:588 (al_entrar); crates/app/src/shell.rs:133 (cargar)
+shell_entry	14	src/shell/shell_main.c	crates/app/src/lib.rs:1920 (tick); crates/app/src/shell.rs:114 (paso); crates/game/src/shell/flujo.rs:396 (pas
+Shell_Init	14	src/shell/shell_main.c	crates/app/src/shell.rs:58 (new); crates/game/src/shell/flujo.rs:273 (new); crates/game/src/shell/flujo.rs:476
+Shell_Exit	2	src/shell/shell_main.c	crates/app/src/lib.rs:1425 (atender_shell); crates/app/src/fija.rs:60 (hacia_nivel); crates/app/src/fija.rs:82
+TitleMenu_OnEnter	14	src/shell/title_menu.c	crates/game/src/shell/flujo.rs:588 (al_entrar); crates/app/src/shell.rs:94 (fondo)
+Title_EnableItems	14	src/shell/title_menu.c	crates/game/src/shell/flujo.rs:588 (al_entrar)
+TitleMenu_OnCommand	5649	src/shell/title_menu.c	crates/game/src/shell/flujo.rs:1069 (atender); crates/game/src/shell/flujo.rs:1225 (elegir_siguiente); crates/
+TitleMenu_OnInput	5649	src/shell/title_menu.c	crates/game/src/shell/flujo.rs:869 (leer)
+WarMenu_Create	14	src/shell/war_menu.c	crates/game/src/shell/mod.rs:30 (menus_de); crates/game/src/shell/flujo.rs:273 (new)
+WarMenu_OnEnter	10	src/shell/war_menu.c	crates/game/src/shell/flujo.rs:588 (al_entrar)
+War_ShowPrompt	10	src/shell/war_menu.c	crates/game/src/shell/flujo.rs:765 (antes_de_dibujar)
+WarMenu_OnCommand	2807	src/shell/war_menu.c	crates/game/src/shell/flujo.rs:1069 (atender); crates/game/src/shell/flujo.rs:1225 (elegir_siguiente); crates/
+WarMenu_OnInput	2807	src/shell/war_menu.c	crates/game/src/shell/flujo.rs:869 (leer)
+===== (False, 'V') 37
+Eval_FormatNumber	39	src/shell/eval_menu.c	crates/game/src/shell/flujo.rs:143 (cifras)
+File_Load	120	src/shell/file.c	crates/disc/src/lib.rs:122 (read_file)
+File_Read	120	src/shell/file.c	crates/disc/src/lib.rs:122 (read_file)
+File_MakePath	120	src/shell/file.c	crates/disc/src/lib.rs:90 (find)
+StrCmpNoCase	213928	src/shell/inlines.h	crates/game/src/shell/menus.rs:245 (buscar)
+FindMenuByName	426	src/shell/inlines.h	crates/game/src/shell/menus.rs:245 (buscar)
+FindItemByName	1051	src/shell/inlines.h	crates/game/src/shell/menus.rs:135 (elemento)
+Menu_Parse	392	src/shell/menu.c	crates/assets/src/sst.rs:244 (parse); crates/game/src/shell/menus.rs:157 (leer)
+Menu_ResolveLinks	14	src/shell/menu.c	crates/game/src/shell/menus.rs:235 (enlazar)
+ColorPulse_Step	197798	src/shell/menu_draw.c	crates/game/src/shell/dibujo.rs:23 (paso)
+ColorPulse_Setup	552	src/shell/menu_draw.c	crates/game/src/shell/dibujo.rs:23 (paso)
+Mission_LevelState	78	src/shell/mission_menu.c	crates/game/src/shell/flujo.rs:1421 (estado_nivel); crates/game/src/shell/progreso.rs:262 (abierto)
+Mission_LevelStars	7	src/shell/mission_menu.c	crates/game/src/shell/flujo.rs:1421 (estado_nivel); crates/game/src/shell/progreso.rs:267 (nota)
+Model_Create	28	src/shell/model.c	crates/assets/src/gfx.rs:70 (parse)
+Model_Load	28	src/shell/model.c	crates/assets/src/gfx.rs:70 (parse)
+ModelAnim_AddFrame	5040	src/shell/model.c	crates/assets/src/gfx.rs:70 (parse)
+Model_AddAnim	126	src/shell/model.c	crates/assets/src/gfx.rs:70 (parse)
+Movie_DecodeFrame	31	src/shell/movie.c	crates/assets/src/movie/mdec.rs:328 (decode_frame)
+PmEval_ShowOverall	9	src/shell/pm_eval_menu.c	crates/game/src/shell/progreso.rs:474 (calificar); crates/game/src/shell/flujo.rs:1529 (pmeval_entrar)
+PmEval_FormatNumber	135	src/shell/pm_eval_menu.c	crates/game/src/shell/flujo.rs:143 (cifras)
+Progress_Update	8	src/shell/progress.c	crates/game/src/shell/flujo.rs:551 (apuntar); crates/game/src/shell/progreso.rs:301 (apuntar)
+Progress_NextLevel	5	src/shell/progress.c	crates/game/src/shell/progreso.rs:364 (siguiente_nivel)
+Progress_SaveWeapons	8	src/shell/progress.c	crates/game/src/shell/progreso.rs:301 (apuntar); crates/game/src/partida.rs:210 (pasar)
+Progress_AddStats	8	src/shell/progress.c	crates/game/src/shell/progreso.rs:301 (apuntar)
+Progress_AwardMedals	8	src/shell/progress.c	crates/game/src/shell/progreso.rs:301 (apuntar)
+Progress_CompleteMission	8	src/shell/progress.c	crates/game/src/shell/progreso.rs:405 (completar_mision)
+GameOpts_HasCheat	6	src/shell/progress.c	crates/game/src/shell/progreso.rs:389 (truco_ganado)
+Progress_MissionCheatEarned	17	src/shell/progress.c	crates/game/src/shell/progreso.rs:389 (truco_ganado)
+Progress_MedalMask	22	src/shell/progress.c	crates/game/src/shell/progreso.rs:431 (medallas_nuevas)
+Rsc_Load	120	src/shell/resource.c	crates/assets/src/rsc.rs:33 (parse)
+Rsc_Find	2989	src/shell/resource.c	crates/assets/src/rsc.rs:58 (find)
+Save_MakeTitle	0	src/shell/save_menu.c	crates/game/src/shell/progreso.rs:486 (porcentaje); crates/game/src/shell/progreso.rs:239 (guardar)
+Opts_SetDefaults	14	src/shell/shell_main.c	crates/game/src/shell/progreso.rs:170 (default)
+MisTbl_Init	14	src/shell/shell_main.c	crates/game/src/shell/progreso.rs:20 (MISIONES); crates/game/src/campana.rs:19 (MISIONES)
+Opts_NewGame	14	src/shell/shell_main.c	crates/game/src/shell/flujo.rs:1375 (nueva_partida); crates/game/src/shell/progreso.rs:170 (default)
+Game_SetLaunch	9	src/shell/shell_main.c	crates/game/src/shell/progreso.rs:273 (lanzar); crates/game/src/shell/flujo.rs:563 (lanzar)
+Vab_TonePitch	3584	src/shell/sound.c	crates/assets/src/vab.rs:165 (tone_pitch)
+===== (True, 'P') 53
+Vec3_StepDelta	7840	src/shell/actor_track.c	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+Int_StepDelta	1470	src/shell/actor_track.c	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+VertsDelta	0	src/shell/actor_track.c	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+PoseFx_AddView	10962	src/shell/actor_track.c	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+ActorTrack_Step	11298	src/shell/actor_track.c	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+Model_ApplyPose	11298	src/shell/actor_track.c	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+CalibMenu_OnDraw	0	src/shell/calib_menu.c	Pantalla de calibrado del mando analógico no implementada: el port usa una zona muerta fija (docs/divergencias
+ConfigMenu_OnDraw	0	src/shell/config_menu.c	Pantalla de esquema de mando no implementada (las opciones de mando quedan fuera, docs/divergencias.md: pantal
+CtrlMenu_OnDraw	0	src/shell/ctrl_menu.c	Pantalla de opciones de mando no implementada; su entrada de m_option está deshabilitada (docs/divergencias.md
+DevMenu_OnDraw	0	src/shell/dev_menu.c	Menú de desarrollo (depuración) no implementado en la shell del port.
+DwiEmpMenu_OnDraw	0	src/shell/dwi_emp_menu.c	Créditos de DreamWorks no implementados (docs/divergencias.md: pantallas de la shell que faltan).
+EnigmaMenu_OnDraw	0	src/shell/enigma_menu.c	Pantalla de contraseñas no implementada; su entrada de m_option está deshabilitada (docs/divergencias.md: pant
+GalleryMenu_OnDraw	0	src/shell/gallery_menu.c	Galería no implementada; su entrada del título está deshabilitada (docs/divergencias.md: pantallas que faltan)
+Gfx_Init	14	src/shell/gfx.c	El port dibuja con wgpu (crates/render); no hay OT ni ResetGraph.
+Gfx_SetMode	45	src/shell/gfx.c	El port usa un área fija de 512x240 en crates/render; sin DrawEnv/DispEnv.
+Gfx_Shutdown	2	src/shell/gfx.c	Sin equivalente en el port (wgpu).
+Load_DrawList	0	src/shell/load_menu.c	no implementado: sin lista de la tarjeta (divergencia declarada)
+MenuModel_GetPose	0	src/shell/menu.c	Sin modelos 3D en la shell (docs/divergencias.md: la shell).
+MenuModel_Load	14	src/shell/menu.c	Sin modelos 3D en la shell (docs/divergencias.md: la shell).
+Menu_LoadActors	76	src/shell/menu.c	Sin actores animados en la shell (docs/divergencias.md: la shell).
+Menu_DrawActors	26546	src/shell/menu.c	Sin actores animados en la shell (docs/divergencias.md: la shell).
+MenuModel_Draw	5649	src/shell/menu_draw.c	Sin modelos 3D en la shell (docs/divergencias.md: la shell).
+Lights_ToFixed	0	src/shell/model.c	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+Lights_FromFixed	0	src/shell/model.c	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+LightBlend_Setup	0	src/shell/model.c	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+Model_Draw	11298	src/shell/model.c	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+Model_Nop	0	src/shell/model.c	Función vacía; No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La 
+Model_DrawBounds	0	src/shell/model.c	Código de depuración (g_ModelShowBounds nunca se pone); No implementado: el port no monta modelos 3D ni actore
+Model_InitEnvMap	0	src/shell/model.c	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+Model_UpdateEnvMap	0	src/shell/model.c	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+Movie_ResetAudio	14	src/shell/movie.c	El port mete el audio XA en su mezclador (crates/app/src/lib.rs:1920 tick); no hay CD que desmutear.
+Movie_Shutdown	31	src/shell/movie.c	El port corta el flujo de audio en lib.rs:1920 tick (sonidos.flujo(None)); no hay volumen serie que restaurar.
+Movie_ClearScreen	0	src/shell/movie.c	El port pone o quita una imagen a pantalla completa (set_image).
+Movie_FadeVolume	0	src/shell/movie.c	Inalcanzable en el original (vol siempre 0).
+MultOptMenu_OnDraw	0	src/shell/mult_opt_menu.c	no implementado: pantalla m_multopt (dos jugadores) fuera del port (divergencia declarada en docs/divergencias
+PlayMenu_OnDraw	0	src/shell/play_menu.c	no implementado: pantalla m_play (dos jugadores) fuera del port (divergencia declarada en docs/divergencias.md
+PNameMenu_OnDraw	0	src/shell/pname_menu.c	no implementado: pantalla m_pname (nombre del jugador) fuera del port (divergencia declarada en docs/divergenc
+Save_DrawList	0	src/shell/save_menu.c	no implementado: sin lista de la tarjeta (divergencia declarada)
+Screen_PlaySfx	13	src/shell/screen.c	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+SecretMenu_OnDraw	0	src/shell/secret_menu.c	no implementado: pantalla m_secret (trucos) fuera del port (divergencia declarada en docs/divergencias.md, «Pa
+Gfx_BeginFrame	26731	src/shell/shell_main.c	El port dibuja con wgpu sin OT (crates/render).
+Gfx_EndFrame	26723	src/shell/shell_main.c	El port dibuja con wgpu sin OT (crates/render).
+Shell_StepBar	122	src/shell/shell_main.c	Divergencia declarada: el port no da los pasos de barra de Shell_StepBar al volver (docs/divergencias.md, «Las
+SlideMenu_OnDraw	0	src/shell/slide_menu.c	no implementado: pantalla m_slide (diapositivas de la galería) fuera del port (divergencia declarada en docs/d
+Sfx_CloseBank	2	src/shell/sound.c	El port no cierra bancos; los efectos decodificados quedan en memoria.
+Snd_Shutdown	2	src/shell/sound.c	El port no cierra el audio al dejar la shell.
+Snd_SetCdVolume	14	src/shell/sound.c	No implementado: el volumen de música no se aplica (docs/divergencias.md, «Opciones de sonido»).
+Tex_SetStp	0	src/shell/texture.c	No implementado: el port no marca STP en las texturas de la shell (shell.rs:133 cargar).
+UniformMenu_OnDraw	0	src/shell/uniform_menu.c	no implementado: pantalla m_uniform (dos jugadores) fuera del port (divergencia declarada en docs/divergencias
+VideoMenu_OnDraw	0	src/shell/video_menu.c	no implementado: m_video es inalcanzable también en el original (OptionMenu_OnEnter oculta m_option_video; el 
+Pose_SetLight	11298	src/shell/view.c	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+Pose_SetMatrix	11298	src/shell/view.c	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+Vec3_Delta	552	src/shell/view.c	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+===== (True, 'T') 188
+ActorTrack_New	28	src/shell/actor_track.c	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+ActorTrack_Free	4	src/shell/actor_track.c	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+ActorTrack_AddKey	490	src/shell/actor_track.c	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+ActorKey_Free	70	src/shell/actor_track.c	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+SetAnim	388	src/shell/actor_track.c	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+ActorTrack_Prepare	28	src/shell/actor_track.c	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+FindAnim	0	src/shell/actor_track.c	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+ActorTrack_NextKey	24	src/shell/actor_track.c	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+AudioMenu_OnLeave	3	src/shell/audio_menu.c	El port no libera texturas al salir; app/shell.rs cargar sube las de la pantalla siguiente.
+AudioMenu_OnDestroy	2	src/shell/audio_menu.c	El port no destruye pantallas; volver (flujo.rs:476) las clona de nuevo desde las iniciales.
+BriefMenu_OnLeave	4	src/shell/brief_menu.c	El port no libera texturas al salir de la pantalla.
+BriefMenu_OnDestroy	2	src/shell/brief_menu.c	El port no destruye pantallas; volver (flujo.rs:476) las reconstruye.
+CalibMenu_OnEnter	0	src/shell/calib_menu.c	Pantalla de calibrado del mando analógico no implementada: el port usa una zona muerta fija (docs/divergencias
+CalibMenu_OnLeave	2	src/shell/calib_menu.c	Pantalla de calibrado del mando analógico no implementada: el port usa una zona muerta fija (docs/divergencias
+CalibMenu_OnDestroy	2	src/shell/calib_menu.c	Pantalla de calibrado del mando analógico no implementada: el port usa una zona muerta fija (docs/divergencias
+CalibMenu_OnCommand	0	src/shell/calib_menu.c	Pantalla de calibrado del mando analógico no implementada: el port usa una zona muerta fija (docs/divergencias
+Calib_PlaceMarker	0	src/shell/calib_menu.c	Pantalla de calibrado del mando analógico no implementada: el port usa una zona muerta fija (docs/divergencias
+Calib_ResetRange	56	src/shell/calib_menu.c	Pantalla de calibrado del mando analógico no implementada: el port usa una zona muerta fija (docs/divergencias
+Calib_ShowHint	0	src/shell/calib_menu.c	Pantalla de calibrado del mando analógico no implementada: el port usa una zona muerta fija (docs/divergencias
+Calib_ShowLabels	0	src/shell/calib_menu.c	Pantalla de calibrado del mando analógico no implementada: el port usa una zona muerta fija (docs/divergencias
+Calib_SetStep	0	src/shell/calib_menu.c	Pantalla de calibrado del mando analógico no implementada: el port usa una zona muerta fija (docs/divergencias
+CalibMenu_OnInput	0	src/shell/calib_menu.c	Pantalla de calibrado del mando analógico no implementada: el port usa una zona muerta fija (docs/divergencias
+CommendMenu_OnLeave	12	src/shell/commend_menu.c	El port no libera texturas al salir de la pantalla.
+CommendMenu_OnDestroy	2	src/shell/commend_menu.c	El port no destruye pantallas; volver (flujo.rs:476) las reconstruye.
+ConfigMenu_OnEnter	0	src/shell/config_menu.c	Pantalla de esquema de mando no implementada (las opciones de mando quedan fuera, docs/divergencias.md: pantal
+ConfigMenu_OnLeave	2	src/shell/config_menu.c	Pantalla de esquema de mando no implementada (las opciones de mando quedan fuera, docs/divergencias.md: pantal
+ConfigMenu_OnDestroy	2	src/shell/config_menu.c	Pantalla de esquema de mando no implementada (las opciones de mando quedan fuera, docs/divergencias.md: pantal
+ConfigMenu_OnCommand	0	src/shell/config_menu.c	Pantalla de esquema de mando no implementada (las opciones de mando quedan fuera, docs/divergencias.md: pantal
+ConfigMenu_OnInput	0	src/shell/config_menu.c	Pantalla de esquema de mando no implementada (las opciones de mando quedan fuera, docs/divergencias.md: pantal
+CtrlMenu_OnEnter	0	src/shell/ctrl_menu.c	Pantalla de opciones de mando no implementada; su entrada de m_option está deshabilitada (docs/divergencias.md
+CtrlMenu_OnLeave	2	src/shell/ctrl_menu.c	Pantalla de opciones de mando no implementada; su entrada de m_option está deshabilitada (docs/divergencias.md
+CtrlMenu_OnDestroy	2	src/shell/ctrl_menu.c	Pantalla de opciones de mando no implementada; su entrada de m_option está deshabilitada (docs/divergencias.md
+CtrlMenu_OnCommand	0	src/shell/ctrl_menu.c	Pantalla de opciones de mando no implementada; su entrada de m_option está deshabilitada (docs/divergencias.md
+Ctrl_BindItems	14	src/shell/ctrl_menu.c	Pantalla de opciones de mando no implementada; su entrada de m_option está deshabilitada (docs/divergencias.md
+Ctrl_EnableItems	0	src/shell/ctrl_menu.c	Pantalla de opciones de mando no implementada; su entrada de m_option está deshabilitada (docs/divergencias.md
+CtrlMenu_OnInput	0	src/shell/ctrl_menu.c	Pantalla de opciones de mando no implementada; su entrada de m_option está deshabilitada (docs/divergencias.md
+DevMenu_OnEnter	0	src/shell/dev_menu.c	Menú de desarrollo (depuración) no implementado en la shell del port.
+DevMenu_OnLeave	2	src/shell/dev_menu.c	Menú de desarrollo (depuración) no implementado en la shell del port.
+DevMenu_OnDestroy	2	src/shell/dev_menu.c	Menú de desarrollo (depuración) no implementado en la shell del port.
+DevMenu_OnCommand	0	src/shell/dev_menu.c	Menú de desarrollo (depuración) no implementado en la shell del port.
+Dev_HideList	0	src/shell/dev_menu.c	Menú de desarrollo (depuración) no implementado en la shell del port.
+Dev_ShowMissions	0	src/shell/dev_menu.c	Menú de desarrollo (depuración) no implementado en la shell del port.
+Dev_ShowLevels	0	src/shell/dev_menu.c	Menú de desarrollo (depuración) no implementado en la shell del port.
+Dev_SetPage	0	src/shell/dev_menu.c	Menú de desarrollo (depuración) no implementado en la shell del port.
+DevMenu_OnInput	0	src/shell/dev_menu.c	Menú de desarrollo (depuración) no implementado en la shell del port.
+DwiEmpMenu_OnEnter	0	src/shell/dwi_emp_menu.c	Créditos de DreamWorks no implementados (docs/divergencias.md: pantallas de la shell que faltan).
+DwiEmpMenu_OnLeave	2	src/shell/dwi_emp_menu.c	Créditos de DreamWorks no implementados (docs/divergencias.md: pantallas de la shell que faltan).
+DwiEmpMenu_OnDestroy	2	src/shell/dwi_emp_menu.c	Créditos de DreamWorks no implementados (docs/divergencias.md: pantallas de la shell que faltan).
+DwiEmpMenu_OnCommand	0	src/shell/dwi_emp_menu.c	Créditos de DreamWorks no implementados (docs/divergencias.md: pantallas de la shell que faltan).
+DwiEmpMenu_OnInput	0	src/shell/dwi_emp_menu.c	Créditos de DreamWorks no implementados (docs/divergencias.md: pantallas de la shell que faltan).
+EnigmaMenu_OnEnter	0	src/shell/enigma_menu.c	Pantalla de contraseñas no implementada; su entrada de m_option está deshabilitada (docs/divergencias.md: pant
+EnigmaMenu_OnLeave	2	src/shell/enigma_menu.c	Pantalla de contraseñas no implementada; su entrada de m_option está deshabilitada (docs/divergencias.md: pant
+EnigmaMenu_OnDestroy	2	src/shell/enigma_menu.c	Pantalla de contraseñas no implementada; su entrada de m_option está deshabilitada (docs/divergencias.md: pant
+EnigmaMenu_OnCommand	0	src/shell/enigma_menu.c	Pantalla de contraseñas no implementada; su entrada de m_option está deshabilitada (docs/divergencias.md: pant
+Enigma_PressKey	0	src/shell/enigma_menu.c	Pantalla de contraseñas no implementada; su entrada de m_option está deshabilitada (docs/divergencias.md: pant
+Enigma_Submit	0	src/shell/enigma_menu.c	Pantalla de contraseñas no implementada; su entrada de m_option está deshabilitada (docs/divergencias.md: pant
+Enigma_FindCode	0	src/shell/enigma_menu.c	Pantalla de contraseñas no implementada; su entrada de m_option está deshabilitada (docs/divergencias.md: pant
+Code_SetBonus	0	src/shell/enigma_menu.c	Pantalla de contraseñas no implementada; su entrada de m_option está deshabilitada (docs/divergencias.md: pant
+Code_SetCheat	0	src/shell/enigma_menu.c	Pantalla de contraseñas no implementada; su entrada de m_option está deshabilitada (docs/divergencias.md: pant
+Code_CompleteMission	0	src/shell/enigma_menu.c	Pantalla de contraseñas no implementada; su entrada de m_option está deshabilitada (docs/divergencias.md: pant
+Code_OpenMission	0	src/shell/enigma_menu.c	Pantalla de contraseñas no implementada; su entrada de m_option está deshabilitada (docs/divergencias.md: pant
+Code_Unlock	0	src/shell/enigma_menu.c	Pantalla de contraseñas no implementada; su entrada de m_option está deshabilitada (docs/divergencias.md: pant
+Code_OpenMpStage	0	src/shell/enigma_menu.c	Pantalla de contraseñas no implementada; su entrada de m_option está deshabilitada (docs/divergencias.md: pant
+Code_All	0	src/shell/enigma_menu.c	Pantalla de contraseñas no implementada; su entrada de m_option está deshabilitada (docs/divergencias.md: pant
+Code_SetMedalCode	0	src/shell/enigma_menu.c	Pantalla de contraseñas no implementada; su entrada de m_option está deshabilitada (docs/divergencias.md: pant
+EnigmaMenu_OnInput	0	src/shell/enigma_menu.c	Pantalla de contraseñas no implementada; su entrada de m_option está deshabilitada (docs/divergencias.md: pant
+EvalMenu_OnLeave	5	src/shell/eval_menu.c	El port no libera; los números se limpian al entrar en otra pantalla (al_entrar, flujo.rs:588).
+EvalMenu_OnDestroy	2	src/shell/eval_menu.c	El port no destruye pantallas; volver (flujo.rs:476) las reconstruye.
+File_AllocBuffer	28	src/shell/file.c	El port lee cada archivo a un Vec (crates/disc/src/lib.rs:122 read_file); no hay búfer fijo.
+File_FreeBuffer	16	src/shell/file.c	Sin búfer fijo en el port (Vec por archivo).
+Gallery_IsSetLocked	0	src/shell/gallery_menu.c	Galería no implementada; su entrada del título está deshabilitada (docs/divergencias.md: pantallas que faltan)
+GalleryMenu_OnEnter	0	src/shell/gallery_menu.c	Galería no implementada; su entrada del título está deshabilitada (docs/divergencias.md: pantallas que faltan)
+GalleryMenu_OnLeave	2	src/shell/gallery_menu.c	Galería no implementada; su entrada del título está deshabilitada (docs/divergencias.md: pantallas que faltan)
+GalleryMenu_OnDestroy	2	src/shell/gallery_menu.c	Galería no implementada; su entrada del título está deshabilitada (docs/divergencias.md: pantallas que faltan)
+Gallery_IsOpen	0	src/shell/gallery_menu.c	Galería no implementada; su entrada del título está deshabilitada (docs/divergencias.md: pantallas que faltan)
+GalleryMenu_OnCommand	0	src/shell/gallery_menu.c	Galería no implementada; su entrada del título está deshabilitada (docs/divergencias.md: pantallas que faltan)
+GalleryMenu_OnInput	0	src/shell/gallery_menu.c	Galería no implementada; su entrada del título está deshabilitada (docs/divergencias.md: pantallas que faltan)
+FindItemById	167	src/shell/inlines.h	El port indexa directamente el Vec de elementos (elementos[id]). [K: era V, pasa a T por no tener equivalente]
+FindOption	12735	src/shell/inlines.h	El port indexa directamente el Vec de opciones. [K: era V, pasa a T por no tener equivalente]
+FindOptionByTag	1149	src/shell/inlines.h	No implementado: el port usa índices fijos de opciones; sus llamadoras (calib, load) son pantallas que faltan 
+Menu_SetSoundFn	336	src/shell/inlines.h	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+Menu_EnableHandlers	714	src/shell/inlines.h	El port despacha por nombre de pantalla en flujo.rs (al_entrar, atender), sin banderas de manejadores.
+LoadMenu_OnLeave	3	src/shell/load_menu.c	el port no libera memoria ni texturas por pantalla (Rust; ShellApp::cargar sobrescribe la VRAM al entrar); tam
+LoadMenu_OnDestroy	2	src/shell/load_menu.c	el port no libera memoria ni texturas por pantalla (Rust; ShellApp::cargar sobrescribe la VRAM al entrar)
+Load_BuildList	0	src/shell/load_menu.c	no implementado: sin lista de bloques de la tarjeta (divergencia declarada «Partidas guardadas»)
+Load_ShowPrompt	275	src/shell/load_menu.c	no implementado: sin avisos de la tarjeta (divergencia declarada «Partidas guardadas»)
+Load_OnCardDone	0	src/shell/load_menu.c	no implementado: sin tarjeta de memoria (almacen síncrono)
+MedalsMenu_OnLeave	5	src/shell/medals_menu.c	el port no libera memoria ni texturas por pantalla (Rust; ShellApp::cargar sobrescribe la VRAM al entrar)
+MedalsMenu_OnDestroy	2	src/shell/medals_menu.c	el port no libera memoria ni texturas por pantalla (Rust; ShellApp::cargar sobrescribe la VRAM al entrar)
+MenuBox_New	0	src/shell/menu.c	El port ignora los registros Box (Menus::leer); nadie los lee en el original.
+Menu_Free	102	src/shell/menu.c	Liberación de memoria: en Rust la hace Drop; no hay código propio.
+MenuItem_Free	350	src/shell/menu.c	Liberación de memoria: en Rust la hace Drop; no hay código propio.
+MenuActor_Free	4	src/shell/menu.c	Liberación de memoria: en Rust la hace Drop; no hay código propio.
+MenuBox_Free	0	src/shell/menu.c	Liberación de memoria: en Rust la hace Drop; no hay código propio.
+MenuImage_Free	2046	src/shell/menu.c	Liberación de memoria: en Rust la hace Drop; no hay código propio.
+MenuModel_Free	2	src/shell/menu.c	Liberación de memoria: en Rust la hace Drop; no hay código propio.
+MenuMovie_Free	48	src/shell/menu.c	Liberación de memoria: en Rust la hace Drop; no hay código propio.
+Menu_UnloadActors	118	src/shell/menu.c	Sin actores en el port.
+Menu_UnloadBackdrop	118	src/shell/menu.c	El port no libera texturas al salir de la pantalla.
+Menu_SetMovieParams	31	src/shell/menu.c	El port fija 320x240 (mod.rs VIDEO) y pasa ruta/último/doble en Salida::Video (al_entrar).
+Menu_UnloadItems	220	src/shell/menu.c	El port no libera texturas al salir de la pantalla.
+FindOptionU	49	src/shell/mission_menu.c	el port indexa el Vec de opciones directamente (opciones.get) en mision_refrescar
+MissionMenu_OnLeave	3	src/shell/mission_menu.c	el port no libera memoria ni texturas por pantalla (Rust; ShellApp::cargar sobrescribe la VRAM al entrar)
+MissionMenu_OnDestroy	2	src/shell/mission_menu.c	el port no libera memoria ni texturas por pantalla (Rust; ShellApp::cargar sobrescribe la VRAM al entrar)
+ModelFrame_Free	4320	src/shell/model.c	El port usa Vec; no hay liberación explícita.
+ModelAnim_Free	108	src/shell/model.c	El port usa Vec; no hay liberación explícita.
+ModelAnim_FreeFrames	108	src/shell/model.c	El port usa Vec; no hay liberación explícita.
+Model_FreeAnims	24	src/shell/model.c	El port usa Vec; no hay liberación explícita.
+Model_Free	24	src/shell/model.c	El port usa Vec; no hay liberación explícita.
+Model_StepLightBlend	11298	src/shell/model.c	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+Movie_SetBuffers	31	src/shell/movie.c	El port no presta búferes de VLC.
+Movie_WaitFrame	0	src/shell/movie.c	El port no tiene doble búfer de vídeo: muestra el último fotograma completo de cada paso.
+Movie_SliceSize	0	src/shell/movie.c	El port no trabaja por franjas de MDEC. [K: era V, pasa a T por no tener equivalente]
+Movie_Width	155	src/shell/movie.c	El port no la necesita (RGBA de 8 bits). [K: era V, pasa a T por no tener equivalente]
+Movie_DctMode	0	src/shell/movie.c	El port no tiene modo de MDEC; decodifica siempre a RGBA. [K: era V, pasa a T por no tener equivalente]
+MovieMenu_OnDestroy	48	src/shell/movie_menu.c	el port no reserva datos por pantalla de vídeo
+Any6	0	src/shell/mult_opt_menu.c	no implementado: pantalla m_multopt (dos jugadores) fuera del port (divergencia declarada en docs/divergencias
+MultOptMenu_Create	14	src/shell/mult_opt_menu.c	no implementado: pantalla m_multopt (dos jugadores) fuera del port (divergencia declarada en docs/divergencias
+MultOptMenu_OnEnter	0	src/shell/mult_opt_menu.c	no implementado: pantalla m_multopt (dos jugadores) fuera del port (divergencia declarada en docs/divergencias
+MultOpt_EnableStages	0	src/shell/mult_opt_menu.c	no implementado: pantalla m_multopt (dos jugadores) fuera del port (divergencia declarada en docs/divergencias
+MultOptMenu_OnLeave	2	src/shell/mult_opt_menu.c	no implementado: pantalla m_multopt (dos jugadores) fuera del port (divergencia declarada en docs/divergencias
+MultOptMenu_OnDestroy	2	src/shell/mult_opt_menu.c	no implementado: pantalla m_multopt (dos jugadores) fuera del port (divergencia declarada en docs/divergencias
+MultOptMenu_OnCommand	0	src/shell/mult_opt_menu.c	no implementado: pantalla m_multopt (dos jugadores) fuera del port (divergencia declarada en docs/divergencias
+MultOptMenu_OnInput	0	src/shell/mult_opt_menu.c	no implementado: pantalla m_multopt (dos jugadores) fuera del port (divergencia declarada en docs/divergencias
+OptionMenu_OnLeave	6	src/shell/option_menu.c	el port no libera memoria ni texturas por pantalla (Rust; ShellApp::cargar sobrescribe la VRAM al entrar)
+OptionMenu_OnDestroy	2	src/shell/option_menu.c	el port no libera memoria ni texturas por pantalla (Rust; ShellApp::cargar sobrescribe la VRAM al entrar)
+Pad_CheckMode	26579	src/shell/pad.c	El port lee mandos por crates/platform (mando.rs) sin modos del hardware.
+PlayMenu_Create	14	src/shell/play_menu.c	no implementado: pantalla m_play (dos jugadores) fuera del port (divergencia declarada en docs/divergencias.md
+PlayMenu_OnEnter	0	src/shell/play_menu.c	no implementado: pantalla m_play (dos jugadores) fuera del port (divergencia declarada en docs/divergencias.md
+PlayMenu_OnLeave	2	src/shell/play_menu.c	no implementado: pantalla m_play (dos jugadores) fuera del port (divergencia declarada en docs/divergencias.md
+PlayMenu_OnDestroy	2	src/shell/play_menu.c	no implementado: pantalla m_play (dos jugadores) fuera del port (divergencia declarada en docs/divergencias.md
+PlayMenu_OnCommand	0	src/shell/play_menu.c	no implementado: pantalla m_play (dos jugadores) fuera del port (divergencia declarada en docs/divergencias.md
+PlayMenu_OnInput	0	src/shell/play_menu.c	no implementado: pantalla m_play (dos jugadores) fuera del port (divergencia declarada en docs/divergencias.md
+PmEvalMenu_OnLeave	11	src/shell/pm_eval_menu.c	el port no libera memoria ni texturas por pantalla (Rust; ShellApp::cargar sobrescribe la VRAM al entrar)
+PmEvalMenu_OnDestroy	2	src/shell/pm_eval_menu.c	el port no libera memoria ni texturas por pantalla (Rust; ShellApp::cargar sobrescribe la VRAM al entrar)
+PNameMenu_Create	14	src/shell/pname_menu.c	no implementado: pantalla m_pname (nombre del jugador) fuera del port (divergencia declarada en docs/divergenc
+PNameMenu_OnEnter	0	src/shell/pname_menu.c	no implementado: pantalla m_pname (nombre del jugador) fuera del port (divergencia declarada en docs/divergenc
+PNameMenu_OnLeave	2	src/shell/pname_menu.c	no implementado: pantalla m_pname (nombre del jugador) fuera del port (divergencia declarada en docs/divergenc
+PNameMenu_OnDestroy	2	src/shell/pname_menu.c	no implementado: pantalla m_pname (nombre del jugador) fuera del port (divergencia declarada en docs/divergenc
+PNameMenu_OnCommand	0	src/shell/pname_menu.c	no implementado: pantalla m_pname (nombre del jugador) fuera del port (divergencia declarada en docs/divergenc
+PName_PressKey	0	src/shell/pname_menu.c	no implementado: pantalla m_pname (nombre del jugador) fuera del port (divergencia declarada en docs/divergenc
+PNameMenu_OnInput	0	src/shell/pname_menu.c	no implementado: pantalla m_pname (nombre del jugador) fuera del port (divergencia declarada en docs/divergenc
+PostMisMenu_OnLeave	11	src/shell/post_mis_menu.c	el port no libera memoria ni texturas por pantalla (Rust; ShellApp::cargar sobrescribe la VRAM al entrar)
+PostMisMenu_OnDestroy	2	src/shell/post_mis_menu.c	el port no libera memoria ni texturas por pantalla (Rust; ShellApp::cargar sobrescribe la VRAM al entrar)
+Rsc_Free	2	src/shell/resource.c	El port suelta el Vec al salir de ámbito.
+SaveMenu_OnLeave	2	src/shell/save_menu.c	el port no libera memoria ni texturas por pantalla (Rust; ShellApp::cargar sobrescribe la VRAM al entrar); tam
+SaveMenu_OnDestroy	2	src/shell/save_menu.c	el port no libera memoria ni texturas por pantalla (Rust; ShellApp::cargar sobrescribe la VRAM al entrar)
+Save_BuildList	0	src/shell/save_menu.c	no implementado: sin lista de bloques de la tarjeta (divergencia declarada «Partidas guardadas»)
+Save_ShowPrompt	0	src/shell/save_menu.c	no implementado: sin avisos de la tarjeta (divergencia declarada «Partidas guardadas»)
+Save_OnCardDone	0	src/shell/save_menu.c	no implementado: sin tarjeta de memoria (almacen síncrono)
+Screen_Leave	118	src/shell/screen.c	El port no descarga pantallas: la siguiente sube sus texturas encima (shell.rs:133 cargar); la entrada se cort
+SecretMenu_Create	14	src/shell/secret_menu.c	no implementado: pantalla m_secret (trucos) fuera del port (divergencia declarada en docs/divergencias.md, «Pa
+SecretMenu_OnEnter	0	src/shell/secret_menu.c	no implementado: pantalla m_secret (trucos) fuera del port (divergencia declarada en docs/divergencias.md, «Pa
+SecretMenu_OnLeave	2	src/shell/secret_menu.c	no implementado: pantalla m_secret (trucos) fuera del port (divergencia declarada en docs/divergencias.md, «Pa
+SecretMenu_OnDestroy	2	src/shell/secret_menu.c	no implementado: pantalla m_secret (trucos) fuera del port (divergencia declarada en docs/divergencias.md, «Pa
+Secret_ShowUnlocked	0	src/shell/secret_menu.c	no implementado: pantalla m_secret (trucos) fuera del port (divergencia declarada en docs/divergencias.md, «Pa
+Cheat_SetFromOption	0	src/shell/secret_menu.c	no implementado: pantalla m_secret (trucos) fuera del port (divergencia declarada en docs/divergencias.md, «Pa
+SecretMenu_OnCommand	0	src/shell/secret_menu.c	no implementado: pantalla m_secret (trucos) fuera del port (divergencia declarada en docs/divergencias.md, «Pa
+SecretMenu_OnInput	0	src/shell/secret_menu.c	no implementado: pantalla m_secret (trucos) fuera del port (divergencia declarada en docs/divergencias.md, «Pa
+SlideMenu_Create	14	src/shell/slide_menu.c	no implementado: pantalla m_slide (diapositivas de la galería) fuera del port (divergencia declarada en docs/d
+SlideMenu_OnEnter	0	src/shell/slide_menu.c	no implementado: pantalla m_slide (diapositivas de la galería) fuera del port (divergencia declarada en docs/d
+SlideMenu_OnLeave	2	src/shell/slide_menu.c	no implementado: pantalla m_slide (diapositivas de la galería) fuera del port (divergencia declarada en docs/d
+SlideMenu_OnDestroy	2	src/shell/slide_menu.c	no implementado: pantalla m_slide (diapositivas de la galería) fuera del port (divergencia declarada en docs/d
+SlideMenu_OnCommand	0	src/shell/slide_menu.c	no implementado: pantalla m_slide (diapositivas de la galería) fuera del port (divergencia declarada en docs/d
+SlideMenu_OnInput	0	src/shell/slide_menu.c	no implementado: pantalla m_slide (diapositivas de la galería) fuera del port (divergencia declarada en docs/d
+Snd_FreeBuffers	2	src/shell/sound.c	El port usa Vec.
+Snd_ClearSlots	14	src/shell/sound.c	El port no tiene ranuras de VAB.
+TexList_Add	2737	src/shell/texture.c	El port usa un HashMap de texturas (shell.rs).
+TexList_Free	2340	src/shell/texture.c	El port no libera: las texturas se pisan en la VRAM.
+Tex_Free	2464	src/shell/texture.c	El port no libera: las texturas se pisan en la VRAM.
+TitleMenu_OnLeave	14	src/shell/title_menu.c	el port no libera memoria ni texturas por pantalla (Rust; ShellApp::cargar sobrescribe la VRAM al entrar)
+TitleMenu_OnDestroy	2	src/shell/title_menu.c	el port no libera memoria ni texturas por pantalla (Rust; ShellApp::cargar sobrescribe la VRAM al entrar)
+UniformMenu_Create	14	src/shell/uniform_menu.c	no implementado: pantalla m_uniform (dos jugadores) fuera del port (divergencia declarada en docs/divergencias
+UniformMenu_OnEnter	0	src/shell/uniform_menu.c	no implementado: pantalla m_uniform (dos jugadores) fuera del port (divergencia declarada en docs/divergencias
+Uniform_ShowUnlocked	0	src/shell/uniform_menu.c	no implementado: pantalla m_uniform (dos jugadores) fuera del port (divergencia declarada en docs/divergencias
+UniformMenu_OnLeave	2	src/shell/uniform_menu.c	no implementado: pantalla m_uniform (dos jugadores) fuera del port (divergencia declarada en docs/divergencias
+UniformMenu_OnDestroy	2	src/shell/uniform_menu.c	no implementado: pantalla m_uniform (dos jugadores) fuera del port (divergencia declarada en docs/divergencias
+UniformMenu_OnCommand	0	src/shell/uniform_menu.c	no implementado: pantalla m_uniform (dos jugadores) fuera del port (divergencia declarada en docs/divergencias
+UniformMenu_OnInput	0	src/shell/uniform_menu.c	no implementado: pantalla m_uniform (dos jugadores) fuera del port (divergencia declarada en docs/divergencias
+VideoMenu_Create	14	src/shell/video_menu.c	no implementado: m_video es inalcanzable también en el original (OptionMenu_OnEnter oculta m_option_video; el 
+VideoMenu_OnEnter	0	src/shell/video_menu.c	no implementado: m_video es inalcanzable también en el original (OptionMenu_OnEnter oculta m_option_video; el 
+VideoMenu_OnLeave	2	src/shell/video_menu.c	no implementado: m_video es inalcanzable también en el original (OptionMenu_OnEnter oculta m_option_video; el 
+VideoMenu_OnDestroy	2	src/shell/video_menu.c	no implementado: m_video es inalcanzable también en el original (OptionMenu_OnEnter oculta m_option_video; el 
+VideoMenu_OnCommand	0	src/shell/video_menu.c	no implementado: m_video es inalcanzable también en el original (OptionMenu_OnEnter oculta m_option_video; el 
+VideoMenu_OnInput	0	src/shell/video_menu.c	no implementado: m_video es inalcanzable también en el original (OptionMenu_OnEnter oculta m_option_video; el 
+View_Set	28	src/shell/view.c	No implementado: el port no monta modelos 3D ni actores de la shell (docs/divergencias.md, «La shell»: solo im
+WarMenu_OnLeave	11	src/shell/war_menu.c	el port no libera memoria ni texturas por pantalla (Rust; ShellApp::cargar sobrescribe la VRAM al entrar)
+WarMenu_OnDestroy	2	src/shell/war_menu.c	el port no libera memoria ni texturas por pantalla (Rust; ShellApp::cargar sobrescribe la VRAM al entrar)

@@ -1,0 +1,1 @@
+2d14da7 oraculo: Compara con el hitFrom del nativo lo que guarda el port (0 cambios)

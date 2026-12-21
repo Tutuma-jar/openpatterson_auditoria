@@ -1,0 +1,984 @@
+[0] \SLUS_009.74;1: 0x2A000 bytes en 0x80010000
+[0] 2 punteros a función corregidos en [(8002D4F8, 800361E0), (80037D90, 80039D90)]
+[0] printf: Custom heap initialization called (addr=0x800D17E8, size=1226768d.
+[0] printf: Returning from InitHeap()...
+[6] cargando SHELL.BIN
+[6] printf: 
+File \SHELL.BIN;1
+[6] printf: Pos 647 Size 351912
+[6] 61 punteros a función corregidos en [(8007A210, 8008FC38)]
+[7] printf: Custom heap initialization called (addr=0x800D17E8, size=1226768d.
+[7] printf: Returning from InitHeap()...
+[11] printf: 
+File \DATA\GLOBAL.RSC;1
+[11] printf: Pos 1304 Size 598872
+[11] printf: 
+File \DATA\GLOBAL2.RSC;1
+[11] printf: Pos 1597 Size 160008
+[11] spu: voz 12 on 0x14320 tono 0x0400
+[25] printf: 
+File \DATA\SCR2\MPMEVAL.RSC;1
+[25] printf: Pos 121775 Size 320696
+[401] spu: voz 13 on 0x1B7B0 tono 0x0800
+[419] printf: 
+File \DATA\SCR2\MPOSTMIS.RSC;1
+[419] printf: Pos 122023 Size 146692
+[689] spu: voz 13 on 0x1B7B0 tono 0x0800
+[707] printf: 
+File \DATA\SCR1\MSAVE.RSC;1
+[707] printf: Pos 119558 Size 209856
+[719] printf: 
+no card in slot 1
+[721] printf: 
+no card in slot 1
+[723] printf: 
+no card in slot 1
+[725] printf: 
+no card in slot 1
+[727] printf: 
+no card in slot 1
+[729] printf: 
+no card in slot 1
+[731] printf: 
+no card in slot 1
+[733] printf: 
+no card in slot 1
+[735] printf: 
+no card in slot 1
+[737] printf: 
+no card in slot 1
+[739] printf: 
+no card in slot 1
+[741] printf: 
+no card in slot 1
+[743] printf: 
+no card in slot 1
+[745] printf: 
+no card in slot 1
+[747] printf: 
+no card in slot 1
+[749] printf: 
+no card in slot 1
+[751] printf: 
+no card in slot 1
+[753] printf: 
+no card in slot 1
+[755] printf: 
+no card in slot 1
+[757] printf: 
+no card in slot 1
+[759] printf: 
+no card in slot 1
+[761] printf: 
+no card in slot 1
+[763] printf: 
+no card in slot 1
+[765] printf: 
+no card in slot 1
+[767] printf: 
+no card in slot 1
+[769] printf: 
+no card in slot 1
+[771] printf: 
+no card in slot 1
+[773] printf: 
+no card in slot 1
+[775] printf: 
+no card in slot 1
+[777] printf: 
+no card in slot 1
+[779] printf: 
+no card in slot 1
+[781] printf: 
+no card in slot 1
+[783] printf: 
+no card in slot 1
+[785] printf: 
+no card in slot 1
+[787] printf: 
+no card in slot 1
+[789] printf: 
+no card in slot 1
+[791] printf: 
+no card in slot 1
+[793] printf: 
+no card in slot 1
+[795] printf: 
+no card in slot 1
+[797] printf: 
+no card in slot 1
+[799] printf: 
+no card in slot 1
+[801] printf: 
+no card in slot 1
+[803] printf: 
+no card in slot 1
+[805] printf: 
+no card in slot 1
+[807] printf: 
+no card in slot 1
+[809] printf: 
+no card in slot 1
+[811] printf: 
+no card in slot 1
+[813] printf: 
+no card in slot 1
+[815] printf: 
+no card in slot 1
+[817] printf: 
+no card in slot 1
+[819] printf: 
+no card in slot 1
+[821] printf: 
+no card in slot 1
+[823] printf: 
+no card in slot 1
+[825] printf: 
+no card in slot 1
+[827] printf: 
+no card in slot 1
+[829] printf: 
+no card in slot 1
+[831] printf: 
+no card in slot 1
+[833] printf: 
+no card in slot 1
+[835] printf: 
+no card in slot 1
+[837] printf: 
+no card in slot 1
+[839] printf: 
+no card in slot 1
+[841] printf: 
+no card in slot 1
+[843] printf: 
+no card in slot 1
+[845] printf: 
+no card in slot 1
+[847] printf: 
+no card in slot 1
+[849] printf: 
+no card in slot 1
+[851] printf: 
+no card in slot 1
+[853] printf: 
+no card in slot 1
+[855] printf: 
+no card in slot 1
+[857] printf: 
+no card in slot 1
+[859] printf: 
+no card in slot 1
+[861] printf: 
+no card in slot 1
+[863] printf: 
+no card in slot 1
+[865] printf: 
+no card in slot 1
+[867] printf: 
+no card in slot 1
+[869] printf: 
+no card in slot 1
+[871] printf: 
+no card in slot 1
+[873] printf: 
+no card in slot 1
+[875] printf: 
+no card in slot 1
+[877] printf: 
+no card in slot 1
+[879] printf: 
+no card in slot 1
+[881] printf: 
+no card in slot 1
+[883] printf: 
+no card in slot 1
+[885] printf: 
+no card in slot 1
+[887] printf: 
+no card in slot 1
+[889] printf: 
+no card in slot 1
+[891] printf: 
+no card in slot 1
+[893] printf: 
+no card in slot 1
+[895] printf: 
+no card in slot 1
+[897] printf: 
+no card in slot 1
+[899] printf: 
+no card in slot 1
+[901] printf: 
+no card in slot 1
+[903] printf: 
+no card in slot 1
+[905] printf: 
+no card in slot 1
+[907] printf: 
+no card in slot 1
+[909] printf: 
+no card in slot 1
+[911] printf: 
+no card in slot 1
+[913] printf: 
+no card in slot 1
+[915] printf: 
+no card in slot 1
+[917] printf: 
+no card in slot 1
+[919] printf: 
+no card in slot 1
+[921] printf: 
+no card in slot 1
+[923] printf: 
+no card in slot 1
+[925] printf: 
+no card in slot 1
+[927] printf: 
+no card in slot 1
+[929] printf: 
+no card in slot 1
+[931] printf: 
+no card in slot 1
+[933] printf: 
+no card in slot 1
+[935] printf: 
+no card in slot 1
+[937] printf: 
+no card in slot 1
+[939] printf: 
+no card in slot 1
+[941] printf: 
+no card in slot 1
+[943] printf: 
+no card in slot 1
+[945] printf: 
+no card in slot 1
+[947] printf: 
+no card in slot 1
+[949] printf: 
+no card in slot 1
+[951] printf: 
+no card in slot 1
+[953] printf: 
+no card in slot 1
+[955] printf: 
+no card in slot 1
+[957] printf: 
+no card in slot 1
+[959] printf: 
+no card in slot 1
+[961] printf: 
+no card in slot 1
+[963] printf: 
+no card in slot 1
+[965] printf: 
+no card in slot 1
+[967] printf: 
+no card in slot 1
+[969] printf: 
+no card in slot 1
+[971] printf: 
+no card in slot 1
+[973] printf: 
+no card in slot 1
+[975] printf: 
+no card in slot 1
+[977] printf: 
+no card in slot 1
+[979] printf: 
+no card in slot 1
+[981] printf: 
+no card in slot 1
+[983] printf: 
+no card in slot 1
+[985] printf: 
+no card in slot 1
+[987] printf: 
+no card in slot 1
+[989] printf: 
+no card in slot 1
+[991] printf: 
+no card in slot 1
+[993] printf: 
+no card in slot 1
+[995] printf: 
+no card in slot 1
+[997] printf: 
+no card in slot 1
+[999] printf: 
+no card in slot 1
+[1001] printf: 
+no card in slot 1
+[1003] printf: 
+no card in slot 1
+[1005] printf: 
+no card in slot 1
+[1007] printf: 
+no card in slot 1
+[1009] printf: 
+no card in slot 1
+[1011] printf: 
+no card in slot 1
+[1013] printf: 
+no card in slot 1
+[1015] printf: 
+no card in slot 1
+[1017] printf: 
+no card in slot 1
+[1019] printf: 
+no card in slot 1
+[1021] printf: 
+no card in slot 1
+[1023] printf: 
+no card in slot 1
+[1025] printf: 
+no card in slot 1
+[1027] printf: 
+no card in slot 1
+[1029] printf: 
+no card in slot 1
+[1031] printf: 
+no card in slot 1
+[1033] printf: 
+no card in slot 1
+[1035] printf: 
+no card in slot 1
+[1037] printf: 
+no card in slot 1
+[1039] printf: 
+no card in slot 1
+[1041] printf: 
+no card in slot 1
+[1043] printf: 
+no card in slot 1
+[1045] printf: 
+no card in slot 1
+[1047] printf: 
+no card in slot 1
+[1049] printf: 
+no card in slot 1
+[1051] printf: 
+no card in slot 1
+[1053] printf: 
+no card in slot 1
+[1055] printf: 
+no card in slot 1
+[1057] printf: 
+no card in slot 1
+[1059] printf: 
+no card in slot 1
+[1061] printf: 
+no card in slot 1
+[1063] printf: 
+no card in slot 1
+[1065] printf: 
+no card in slot 1
+[1067] printf: 
+no card in slot 1
+[1069] printf: 
+no card in slot 1
+[1071] printf: 
+no card in slot 1
+[1073] printf: 
+no card in slot 1
+[1075] printf: 
+no card in slot 1
+[1077] printf: 
+no card in slot 1
+[1079] printf: 
+no card in slot 1
+[1081] printf: 
+no card in slot 1
+[1083] printf: 
+no card in slot 1
+[1085] printf: 
+no card in slot 1
+[1087] printf: 
+no card in slot 1
+[1089] printf: 
+no card in slot 1
+[1091] printf: 
+no card in slot 1
+[1093] printf: 
+no card in slot 1
+[1095] printf: 
+no card in slot 1
+[1097] printf: 
+no card in slot 1
+[1099] printf: 
+no card in slot 1
+[1101] printf: 
+no card in slot 1
+[1103] printf: 
+no card in slot 1
+[1105] printf: 
+no card in slot 1
+[1107] printf: 
+no card in slot 1
+[1109] printf: 
+no card in slot 1
+[1111] printf: 
+no card in slot 1
+[1113] printf: 
+no card in slot 1
+[1115] printf: 
+no card in slot 1
+[1117] printf: 
+no card in slot 1
+[1119] printf: 
+no card in slot 1
+[1121] printf: 
+no card in slot 1
+[1123] printf: 
+no card in slot 1
+[1125] printf: 
+no card in slot 1
+[1127] printf: 
+no card in slot 1
+[1129] printf: 
+no card in slot 1
+[1131] printf: 
+no card in slot 1
+[1133] printf: 
+no card in slot 1
+[1135] printf: 
+no card in slot 1
+[1137] printf: 
+no card in slot 1
+[1139] printf: 
+no card in slot 1
+[1141] printf: 
+no card in slot 1
+[1143] printf: 
+no card in slot 1
+[1145] printf: 
+no card in slot 1
+[1147] printf: 
+no card in slot 1
+[1149] printf: 
+no card in slot 1
+[1151] printf: 
+no card in slot 1
+[1153] printf: 
+no card in slot 1
+[1155] printf: 
+no card in slot 1
+[1157] printf: 
+no card in slot 1
+[1159] printf: 
+no card in slot 1
+[1161] printf: 
+no card in slot 1
+[1163] printf: 
+no card in slot 1
+[1165] printf: 
+no card in slot 1
+[1167] printf: 
+no card in slot 1
+[1169] printf: 
+no card in slot 1
+[1171] printf: 
+no card in slot 1
+[1173] printf: 
+no card in slot 1
+[1175] printf: 
+no card in slot 1
+[1177] printf: 
+no card in slot 1
+[1179] printf: 
+no card in slot 1
+[1181] printf: 
+no card in slot 1
+[1183] printf: 
+no card in slot 1
+[1185] printf: 
+no card in slot 1
+[1187] printf: 
+no card in slot 1
+[1189] printf: 
+no card in slot 1
+[1191] printf: 
+no card in slot 1
+[1193] printf: 
+no card in slot 1
+[1195] printf: 
+no card in slot 1
+[1197] printf: 
+no card in slot 1
+[1199] printf: 
+no card in slot 1
+[1201] printf: 
+no card in slot 1
+[1203] printf: 
+no card in slot 1
+[1205] printf: 
+no card in slot 1
+[1207] printf: 
+no card in slot 1
+[1209] printf: 
+no card in slot 1
+[1211] printf: 
+no card in slot 1
+[1213] printf: 
+no card in slot 1
+[1215] printf: 
+no card in slot 1
+[1217] printf: 
+no card in slot 1
+[1219] printf: 
+no card in slot 1
+[1221] printf: 
+no card in slot 1
+[1223] printf: 
+no card in slot 1
+[1225] printf: 
+no card in slot 1
+[1227] printf: 
+no card in slot 1
+[1229] printf: 
+no card in slot 1
+[1231] printf: 
+no card in slot 1
+[1233] printf: 
+no card in slot 1
+[1235] printf: 
+no card in slot 1
+[1237] printf: 
+no card in slot 1
+[1239] printf: 
+no card in slot 1
+[1241] printf: 
+no card in slot 1
+[1243] printf: 
+no card in slot 1
+[1245] printf: 
+no card in slot 1
+[1247] printf: 
+no card in slot 1
+[1249] printf: 
+no card in slot 1
+[1251] printf: 
+no card in slot 1
+[1253] printf: 
+no card in slot 1
+[1255] printf: 
+no card in slot 1
+[1257] printf: 
+no card in slot 1
+[1259] printf: 
+no card in slot 1
+[1261] printf: 
+no card in slot 1
+[1263] printf: 
+no card in slot 1
+[1265] printf: 
+no card in slot 1
+[1267] printf: 
+no card in slot 1
+[1269] printf: 
+no card in slot 1
+[1271] printf: 
+no card in slot 1
+[1273] printf: 
+no card in slot 1
+[1275] printf: 
+no card in slot 1
+[1277] printf: 
+no card in slot 1
+[1279] printf: 
+no card in slot 1
+[1281] printf: 
+no card in slot 1
+[1283] printf: 
+no card in slot 1
+[1285] printf: 
+no card in slot 1
+[1287] printf: 
+no card in slot 1
+[1289] printf: 
+no card in slot 1
+[1291] printf: 
+no card in slot 1
+[1293] printf: 
+no card in slot 1
+[1295] printf: 
+no card in slot 1
+[1297] printf: 
+no card in slot 1
+[1299] printf: 
+no card in slot 1
+[1301] printf: 
+no card in slot 1
+[1303] printf: 
+no card in slot 1
+[1305] printf: 
+no card in slot 1
+[1307] printf: 
+no card in slot 1
+[1309] printf: 
+no card in slot 1
+[1311] printf: 
+no card in slot 1
+[1313] printf: 
+no card in slot 1
+[1315] printf: 
+no card in slot 1
+[1317] printf: 
+no card in slot 1
+[1319] printf: 
+no card in slot 1
+[1321] printf: 
+no card in slot 1
+[1323] printf: 
+no card in slot 1
+[1325] printf: 
+no card in slot 1
+[1327] printf: 
+no card in slot 1
+[1329] printf: 
+no card in slot 1
+[1331] printf: 
+no card in slot 1
+[1333] printf: 
+no card in slot 1
+[1335] printf: 
+no card in slot 1
+[1337] printf: 
+no card in slot 1
+[1339] printf: 
+no card in slot 1
+[1341] printf: 
+no card in slot 1
+[1343] printf: 
+no card in slot 1
+[1345] printf: 
+no card in slot 1
+[1347] printf: 
+no card in slot 1
+[1349] printf: 
+no card in slot 1
+[1351] printf: 
+no card in slot 1
+[1353] printf: 
+no card in slot 1
+[1355] printf: 
+no card in slot 1
+[1357] printf: 
+no card in slot 1
+[1359] printf: 
+no card in slot 1
+[1361] printf: 
+no card in slot 1
+[1363] printf: 
+no card in slot 1
+[1365] printf: 
+no card in slot 1
+[1367] printf: 
+no card in slot 1
+[1369] printf: 
+no card in slot 1
+[1371] printf: 
+no card in slot 1
+[1373] printf: 
+no card in slot 1
+[1375] printf: 
+no card in slot 1
+[1377] printf: 
+no card in slot 1
+[1379] printf: 
+no card in slot 1
+[1381] printf: 
+no card in slot 1
+[1383] printf: 
+no card in slot 1
+[1385] printf: 
+no card in slot 1
+[1387] printf: 
+no card in slot 1
+[1389] printf: 
+no card in slot 1
+[1391] printf: 
+no card in slot 1
+[1393] printf: 
+no card in slot 1
+[1395] printf: 
+no card in slot 1
+[1397] printf: 
+no card in slot 1
+[1399] printf: 
+no card in slot 1
+[1401] printf: 
+no card in slot 1
+[1403] printf: 
+no card in slot 1
+[1405] printf: 
+no card in slot 1
+[1407] printf: 
+no card in slot 1
+[1409] printf: 
+no card in slot 1
+[1411] printf: 
+no card in slot 1
+[1413] printf: 
+no card in slot 1
+[1415] printf: 
+no card in slot 1
+[1417] printf: 
+no card in slot 1
+[1419] printf: 
+no card in slot 1
+[1421] printf: 
+no card in slot 1
+[1423] printf: 
+no card in slot 1
+[1425] printf: 
+no card in slot 1
+[1427] printf: 
+no card in slot 1
+[1429] printf: 
+no card in slot 1
+[1431] printf: 
+no card in slot 1
+[1433] printf: 
+no card in slot 1
+[1435] printf: 
+no card in slot 1
+[1437] printf: 
+no card in slot 1
+[1439] printf: 
+no card in slot 1
+[1441] printf: 
+no card in slot 1
+[1443] printf: 
+no card in slot 1
+[1445] printf: 
+no card in slot 1
+[1447] printf: 
+no card in slot 1
+[1449] printf: 
+no card in slot 1
+[1451] printf: 
+no card in slot 1
+[1453] printf: 
+no card in slot 1
+[1455] printf: 
+no card in slot 1
+[1457] printf: 
+no card in slot 1
+[1459] printf: 
+no card in slot 1
+[1461] printf: 
+no card in slot 1
+[1463] printf: 
+no card in slot 1
+[1465] printf: 
+no card in slot 1
+[1467] printf: 
+no card in slot 1
+[1469] printf: 
+no card in slot 1
+[1471] printf: 
+no card in slot 1
+[1473] printf: 
+no card in slot 1
+[1475] printf: 
+no card in slot 1
+[1477] printf: 
+no card in slot 1
+[1479] printf: 
+no card in slot 1
+[1481] printf: 
+no card in slot 1
+[1483] printf: 
+no card in slot 1
+[1485] printf: 
+no card in slot 1
+[1487] printf: 
+no card in slot 1
+[1489] printf: 
+no card in slot 1
+[1491] printf: 
+no card in slot 1
+[1493] printf: 
+no card in slot 1
+[1495] printf: 
+no card in slot 1
+[1497] printf: 
+no card in slot 1
+[1499] printf: 
+no card in slot 1
+[1501] printf: 
+no card in slot 1
+[1503] printf: 
+no card in slot 1
+[1505] printf: 
+no card in slot 1
+[1507] printf: 
+no card in slot 1
+[1509] printf: 
+no card in slot 1
+[1511] printf: 
+no card in slot 1
+[1513] printf: 
+no card in slot 1
+[1515] printf: 
+no card in slot 1
+[1517] printf: 
+no card in slot 1
+[1519] printf: 
+no card in slot 1
+[1521] printf: 
+no card in slot 1
+[1523] printf: 
+no card in slot 1
+[1525] printf: 
+no card in slot 1
+[1527] printf: 
+no card in slot 1
+[1529] printf: 
+no card in slot 1
+[1531] printf: 
+no card in slot 1
+[1533] printf: 
+no card in slot 1
+[1535] printf: 
+no card in slot 1
+[1537] printf: 
+no card in slot 1
+[1539] printf: 
+no card in slot 1
+[1541] printf: 
+no card in slot 1
+[1543] printf: 
+no card in slot 1
+[1545] printf: 
+no card in slot 1
+[1547] printf: 
+no card in slot 1
+[1549] printf: 
+no card in slot 1
+[1551] printf: 
+no card in slot 1
+[1553] printf: 
+no card in slot 1
+[1555] printf: 
+no card in slot 1
+[1557] printf: 
+no card in slot 1
+[1559] printf: 
+no card in slot 1
+[1561] printf: 
+no card in slot 1
+[1563] printf: 
+no card in slot 1
+[1565] printf: 
+no card in slot 1
+[1567] printf: 
+no card in slot 1
+[1569] printf: 
+no card in slot 1
+[1571] printf: 
+no card in slot 1
+[1573] printf: 
+no card in slot 1
+[1575] printf: 
+no card in slot 1
+[1577] printf: 
+no card in slot 1
+[1579] printf: 
+no card in slot 1
+[1581] printf: 
+no card in slot 1
+[1583] printf: 
+no card in slot 1
+[1585] printf: 
+no card in slot 1
+[1587] printf: 
+no card in slot 1
+[1589] printf: 
+no card in slot 1
+[1591] printf: 
+no card in slot 1
+[1593] printf: 
+no card in slot 1
+[1595] printf: 
+no card in slot 1
+[1597] printf: 
+no card in slot 1
+[1599] printf: 
+no card in slot 1
+[1601] printf: 
+no card in slot 1
+[1603] printf: 
+no card in slot 1
+[1605] printf: 
+no card in slot 1
+[1607] printf: 
+no card in slot 1
+[1609] printf: 
+no card in slot 1
+[1611] printf: 
+no card in slot 1
+[1613] printf: 
+no card in slot 1
+[1615] printf: 
+no card in slot 1
+[1617] printf: 
+no card in slot 1
+[1619] printf: 
+no card in slot 1
+[1621] printf: 
+no card in slot 1
+[1623] printf: 
+no card in slot 1
+[1625] printf: 
+no card in slot 1
+[1627] printf: 
+no card in slot 1
+[1629] printf: 
+no card in slot 1
+[1631] printf: 
+no card in slot 1
+[1633] printf: 
+no card in slot 1
+[1635] printf: 
+no card in slot 1
+[1637] printf: 
+no card in slot 1
+[1639] printf: 
+no card in slot 1
+[1641] printf: 
+no card in slot 1
+[1643] printf: 
+no card in slot 1
+[1645] printf: 
+no card in slot 1
+[1647] printf: 
+no card in slot 1
+[1649] printf: 
+no card in slot 1
+[1651] printf: 
+no card in slot 1
+[1653] printf: 
+no card in slot 1
+[1655] printf: 
+no card in slot 1
+[1657] printf: 
+no card in slot 1
+[1659] printf: 
+no card in slot 1
+[1661] printf: 
+no card in slot 1
+[1663] printf: 
+no card in slot 1
+[1665] spu: voz 13 on 0x1F340 tono 0x0800
+[1665] printf: 
+no card in slot 1
+[2153] spu: voz 13 on 0x1AB30 tono 0x0800
+[2241] spu: voz 13 on 0x1B7B0 tono 0x0800
+[2259] printf: 
+File \DATA\SCR2\MBRIEF\M1\2.RSC;1
+[2259] printf: Pos 122687 Size 380088
+[3160] nativo: pasos hechos; vsync=3160 paso=0000061C semilla=41C67EA6 menu=m_brief cursor=00000000:m_brief_page1 opcion=00000000 lanzar=00000001 mision=00000000 nivel=00000001 dificultad=00000000 hecho=00000000 opciones=C22A4402 mando=00000000 musica=00000004 efectos=00000004 estereo=00000000 fondo=00000000 en_curso=00000000 niveles=10000000 medallas=00000000 trucos=00000000 activos=00000000 abiertos=0000007F escenarios=0000001F totales=18691E96 misiones=3E45B73E sin_guardar=00000001 razon=00000005 nota=00000002 voz=00000000; DrawOTag=1574 primitivas=17028; spu órdenes=114 voces=6; CD lecturas=22 sectores=1147; lecturas bajas=0

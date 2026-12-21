@@ -1,6 +1,6 @@
 # La tabla de mutaciones del informe, de resultados*.txt y los logs.
 import re, os
-B = 'C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t6/mut/'
+B = 'C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t6/mut/'
 D = {
  'objetivo_no_se_anade': ('`objetivo`: el objetivo nuevo no se añade', 'guion.rs', 'Func_AddObjective, Objective_Add'),
  'ambito_propio_otro': ('`correr`: el ámbito propio lee el objeto del otro', 'guion.rs', 'inl_ScopeObj'),

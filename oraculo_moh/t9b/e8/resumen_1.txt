@@ -1,0 +1,15 @@
+ec2da2d oraculo: Los cortes de guiones_eventos siguen la vida nueva del port | fmt 0 clippy 0 wasm 0
+efedf92 oraculo: Añade verificar.sh, que corre cada tanda con sus vectores | fmt 0 clippy 0 wasm 0
+d31b722 workspace: Los guiones de bash van con LF en el repo | fmt 0 clippy 0 wasm 0
+1a0bcbc sim: El ojo agachado también hace el vaivén en los modos 0 y 1 | fmt 0 clippy 0 wasm 0
+00b2ae0 nativo: El ctl de los recogibles de LEVEL2P sale como PickupCtl | fmt 0 clippy 0 wasm 0
+a84f488 sim: Abre a las pruebas funciones del jugador, las armas y los choques | fmt 0 clippy 0 wasm 0
+0005a50 app: Los colores del anillo de salud salen de colores_anillo | fmt 0 clippy 0 wasm 0
+86013c8 sim: Con L3 mantenido no se leen la guiñada ni el cabeceo | fmt 0 clippy 0 wasm 0
+74d79a2 sim: En la partida no hay trucos de salto ni de daño | fmt 0 clippy 0 wasm 0
+64a1beb oraculo: Prueba GetCtlMode, Restart, Radar_Draw y PlayerPitchCenter | fmt 0 clippy 0 wasm 0
+e26651f oraculo: Añade t9_jugador, las funciones del jugador frente al nativo | fmt 0 clippy 0 wasm 0
+a637e9f sim: Los recogibles de la partida nacen y caen como en LEVEL2P | fmt 0 clippy 0 wasm 0
+c9923c2 sim: Los mandos al azar dan sticks y botones como en el original | fmt 0 clippy 101 wasm 0
+49cbc83 sim: Los golpes y la muerte de la partida siguen a LEVEL2P | fmt 0 clippy 0 wasm 0
+1153e3e oraculo: Prueba PlayerApplyOptions y corre las pruebas nuevas de T9 | fmt 0 clippy 0 wasm 0

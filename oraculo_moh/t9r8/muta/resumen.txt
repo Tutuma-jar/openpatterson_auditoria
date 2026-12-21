@@ -1,0 +1,11 @@
+ajk4 FALLA (168 s): Player_OnTouch: los muertos siguen chocando (OBJ_DEAD) [sobrevive esperado en player_on_touch: la prueba hace la condición] [t9_jugador rc 101 player_on_touch]
+q1 FALLA (282 s): T9R7: la voz de enfundar con volumen 0x1_0001 [t9_recogibles rc 0 ; t9_partida rc 0 ; t9_level2p rc 101 player_select_weapon]
+q2 FALLA (279 s): T9R7: la voz de enfundar con otra variación de tono (0x3330) [t9_recogibles rc 0 ; t9_partida rc 0 ; t9_level2p rc 101 player_select_weapon]
+h3 FALLA (45 s): T9H: la partida con la tabla de armas de LEVEL [t9_recogibles rc 101 powerup_on_touch_ammo,powerup_on_touch_drop]
+h4 FALLA (225 s): T9H: el quejido de la partida del banco 4 para los dos [t9_recogibles rc 0 ; t9_partida rc 101 player_on_damage_voces]
+h5 FALLA (209 s): T9H: el quejido de la partida con variación de tono 0x1998 [t9_recogibles rc 0 ; t9_partida rc 101 player_on_damage_voces]
+h6 FALLA (227 s): T9H: las voces del locutor se pierden en paso_sonidos [t9_recogibles rc 0 ; t9_partida rc 101 sound_queue_update]
+r8c12 FALLA (197 s): T9R8: 530cb4c deshecho: el quejido de la campaña también en la partida [t9_recogibles rc 0 ; t9_partida rc 101 player_on_damage_voces]
+q15 PASA (339 s): T9R7: el que acaba de morir (muerte 1) ya no choca [t9_recogibles rc 0 ; t9_partida rc 0 ; t9_level2p rc 0 ; t9_jugador rc 0 ; sim rc 0 ]
+h13 FALLA (122 s): T9H: el disparo nunca puede soltar casquillo [t9_recogibles rc 0 ; t9_partida rc 101 player_fire]
+fin

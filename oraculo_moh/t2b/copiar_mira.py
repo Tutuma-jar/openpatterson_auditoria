@@ -2,8 +2,8 @@
 # la prueba t2_m02::mira_del_jugador: las llamadas desde Player_UpdateAim (y las de Player_UpdateAim), y de
 # ellas los argumentos, los bytes, la vuelta y los campos de ctl y del objeto que hacen falta.
 import os, re, glob
-T2B = r'C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t2b'
-DST = r'C:/Users/Pablo/Documents/Proyectos/oraculo_moh/vectores_t2'
+T2B = r'C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t2b'
+DST = r'C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/vectores_t2'
 CAMPOS_OBJ = re.compile(r'^  (despues )?\*obj\.(handle|type|flags|flags2|pos\.[xyz]|rot\.[xyz]|scale\.[xyz]|bound\.v[xyz]|boundRadius|numPlanes|box(Lo|Hi)\.v[xyz])=')
 CAMPOS_CTL = re.compile(r'^  (despues )?\*ctl\.(flags|zoom|aim\.[xyz])=')
 def filtra(src, dst, quien):

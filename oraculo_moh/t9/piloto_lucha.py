@@ -5,8 +5,8 @@
 import sys, os, math, subprocess, random
 car, esc, pasos, trucos = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), int(sys.argv[4])
 limite = int(sys.argv[5]) if len(sys.argv) > 5 else 0
-N = r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target\i686-pc-windows-msvc\release\nativo_level2p.exe'
-D = r'C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)\Medal of Honor (USA).cue'
+N = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target\i686-pc-windows-msvc\release\nativo_level2p.exe'
+D = r'C:\Proyectos\OpenPatterson\MOH\Medal of Honor (USA).cue'
 TRAMO = int(os.environ.get('TRAMO', '30'))
 ARR, DER, IZQ, X, CIR, L1, R1 = 0x1000, 0x2000, 0x8000, 0x40, 0x20, 0x4, 0x8
 os.makedirs(car, exist_ok=True)

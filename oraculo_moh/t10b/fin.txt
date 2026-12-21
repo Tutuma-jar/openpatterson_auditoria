@@ -1,0 +1,2 @@
+nativo=0
+verif=0

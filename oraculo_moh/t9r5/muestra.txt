@@ -1,0 +1,24 @@
+223 filas; 85 igual; 119 con excepción; vistas 54
+== IGUAL
+inl_ApproxLen2 | src/level2p/player.c:65 | crates/sim/src/objetos.rs:580 (distancia_planta) | tools/oraculo/tests/t9_jugador.rs::inl_approx_len2 | 
+inl_LadderCheck | src/level/builtin.c:48 | crates/sim/src/jugador.rs:1265 (alcanza) | tools/oraculo/tests/t9_partida.rs::inl_ladder_check | 
+Powerup_OnTouchFreeze | src/level2p/powerup.c:381 | crates/sim/src/recogible.rs:459 (tocar_partida); crates/sim/src/partida.rs:664 (conceder) | tools/oraculo/tests/t9_recogibles.rs::powerup_on_touch_freeze (cogido por el vivo en parado_12_2, paso 1659: el potenciador al rival del dueño, en pausa porque está muerto; además, en todos los OnTouch, la munición, el cargador, la ranura y el enfundado de los dos jugadores y a quién se anuncia) | 
+Player_Fire | src/level2p/player.c:2402 | crates/sim/src/armas.rs:885 (disparar); crates/sim/src/proyectil.rs:1234 (disparar); crates/sim/src/proyectil.rs:1460 (s | tools/oraculo/tests/t9_partida.rs::player_fire | 
+Powerup_Announce | src/level2p/powerup.c:69 | crates/sim/src/recogible.rs:416 (anunciar) | tools/oraculo/tests/t9_recogibles.rs::powerup_announce | 
+Match_WeaponSet | src/level/load_scene.c:868 | crates/game/src/nivel.rs:163 (cargar_con) | tools/oraculo/tests/t9_jugador.rs::match_weapon_set | 
+Player_CenterCrosshair | src/level2p/player.c:2936 | crates/sim/src/jugador.rs:1035 (mira_movil) | tools/oraculo/tests/t9_jugador.rs::player_center_crosshair | 
+Powerups_Pause | src/level2p/powerup.c:1008 | crates/sim/src/partida.rs:583 (empezar_muerte) | tools/oraculo/tests/t9_partida.rs::powerups_pause | 
+Powerup_InitFireRate | src/level2p/powerup.c:534 | crates/sim/src/partida.rs:117 (duracion); crates/game/src/escenario.rs:347 (recogibles_partida) | tools/oraculo/tests/t9_level2p.rs::powerup_init_potenciadores | 
+== EXCEPCION
+Player_PoseBody | src/level2p/player.c:3310 | ninguno |  | sin equivalente en el port: No implementado: el cuerpo de los demás no se posa por cabeceo ni granada (divergencia declarada, Red).
+Decals_Draw | src/level2p/tsp.c:258 | crates/app/src/efectos.rs:269 (actualizar) |  | P: lo que dibuja no se compara: el port no tiene OT ni pantalla partida (cada jugador ve su vista entera en su equipo, docs/divergencias.md) y el comparador P solo compara los sonidos pedidos (informes/N3.md); Divergencia declarada (marcas adelantadas por su normal)
+DrawCtx_SetViewSize | src/level2p/display.c:21 | ninguno |  | sin equivalente en el port: la pantalla partida no existe en el port: cada jugador ve su vista a pantalla completa en su equipo (docs/divergencias.md, Red)
+Pause_StrafeEdge | src/level2p/main_loop.c:589 | crates/app/src/pausa.rs:42 (leer) |  | sin ejecutar: ninguna llamada en las 34 corridas de nativo_level2p (ni como asm_); El port lee teclas y botones; sin el flanco de stick analógico exacto
+PlayerBody_InitCam | src/level2p/player.c:1785 | ninguno |  | sin equivalente en el port: No implementado: sin cuerpo visible ni CAM_BODY (divergencia declarada: la muerte en red es la de LEVEL).
+Player_CountHit | src/level2p/player.c:3441 | ninguno |  | sin prueba por llamada: solo suma PlayerCtl.hits (player.c:3441), que nadie lee en LEVEL2P (level.h:2726); el port no guarda ese contador por jugador y pone las estadísticas a cero con varios jugadores (tools/oraculo/tests/t9_partida.rs (SIN_PRUEBA))
+Player_Create | src/level2p/player.c:1836 | crates/sim/src/mundo.rs:187 (add_jugador); crates/sim/src/jugador.rs:432 (new) |  | sin prueba por llamada: crea el objeto del jugador (player.c:1836: handle y ctl en el montón); lo que le pone Player_Init se compara en t9_level2p.rs::player_init (tools/oraculo/tests/t9_partida.rs (SIN_PRUEBA))
+Match_End | src/level2p/main_loop.c:1091 | crates/app/src/lib.rs:1354 (select); crates/app/src/lib.rs:1385 (abandonar) |  | sin ejecutar: ninguna llamada en las 34 corridas de nativo_level2p (ni como asm_)
+PlayerBody_Advance | src/level2p/player.c:463 | ninguno |  | sin equivalente en el port: No implementado: sin cuerpo visible animado (divergencia declarada, Red).
+Camera_FromTargetAnim | src/level/camera.c:83 | ninguno |  | sin equivalente en el port: No implementado: con varios jugadores el port usa la cámara de muerte de LEVEL, no CAM_BODY (docs/divergencias.md, Red: «La muerte en red es la de LEVEL»)
+Obj_PoseSkeletonThunk | src/level/pose.c:475 | ninguno |  | sin equivalente en el port: Los demás jugadores no se animan (docs/divergencias.md, Red)
+Pause_Update | src/level2p/main_loop.c:703 | crates/app/src/pausa.rs:131 (paso); crates/app/src/lib.rs:1373 (fundiendo); crates/app/src/lib.rs:1950 (tick) |  | sin prueba por llamada: el menú de pausa (main_loop.c:703): su única llamada guardada lo abre y solo cambia globales del menú; en el port la pausa es de la aplicación (tools/oraculo/tests/t9_partida.rs (SIN_PRUEBA))

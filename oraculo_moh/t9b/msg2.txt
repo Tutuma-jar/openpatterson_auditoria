@@ -1,0 +1,17 @@
+sim: El ojo agachado también hace el vaivén en los modos 0 y 1
+
+Player_UpdateAim, el único que mueve spin.y, corre en los modos 0 y 1
+(mode < CMODE_AIM_SNIPER) además de en el 7 y el 8; el port ponía
+girando a falso en todo lo que no era 7 u 8. Vale igual en LEVEL.
+decomp: level2p/player.c:3150-3226, :3289-3291; level/player.c:2411-2486,
+:2550-2551.
+
+La prueba partida_dos_jugadores compara ahora también la altura del ojo
+(CameraCtl.eyeHeight); con las corridas ojo_12_1 y ojo_12_2 de
+vectores_t9 falla sin el arreglo (ojo_12_1 paso 125, modo 0).
+divergencias.md: el cuerpo que gira hacia la mira en los cuatro modos, el
+vaivén (spin.y es la corrección del arma, que el port aproxima con el
+giro de la vista), la mira que también ve los objetos y al otro jugador,
+y los disparos después de los choques. Cambian las trazas de regresión
+de combate_1_1, combate_1_3 y las dos de dos jugadores.
+

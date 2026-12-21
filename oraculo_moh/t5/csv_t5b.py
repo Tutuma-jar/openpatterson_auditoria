@@ -1,8 +1,8 @@
 # REHAZ T5: rellena las 90 filas de la tanda (ejecucion, resultado, prueba, commit, excepcion) y, en las filas que
 # cambian respecto al CSV de antes, deja vacíos revisada_por y revision_excepcion. Uso: python csv_t5b.py <t5.log> [csv]
 import csv, json, re, sys
-B = 'C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t5/'
-P = sys.argv[2] if len(sys.argv) > 2 else 'C:/Users/Pablo/Documents/Proyectos/auditoria_openpatterson/revision/funciones.csv'
+B = 'C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t5/'
+P = sys.argv[2] if len(sys.argv) > 2 else 'C:/Proyectos/OpenPatterson/openpatterson_auditoria/auditoria_openpatterson/revision/funciones.csv'
 log = open(sys.argv[1], encoding='utf-8', errors='replace').read()
 cmp = {m.group(1): int(m.group(2)) for m in re.finditer(r'(\w+): (\d+) llamadas comparadas', log)}
 sal = {m.group(1): m.group(2) for m in re.finditer(r'(\w+): \d+ llamadas comparadas; saltadas (\{.*\})', log)}

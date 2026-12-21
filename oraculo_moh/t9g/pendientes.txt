@@ -1,0 +1,5 @@
+- mutv: repetir r7g ajc9 akw1 ajm4 aka2 y todas las PASA a la HEAD final.
+- act.py: PlayerAxisWith (c240df3, 77622b4: signo con cabeceo_del_andar); PlayerAxis (432f471, e4d6724: signo del stick
+  fuera de la zona muerta, EjeDigital::lectura; mata aka2 en azar_12_5 paso 969); Player_Update (1b01b4d zoomGoal);
+  Player_ThrowGrenade (d8acdfc); Player_OnTouch: ajk4 solo la mata sim (toque_12_2_1663 y toque_12_2_4657, a >=307).
+- Informe: «solo sim» (pwr pwk ahr3 ajc1 ajb3 ajk4 akk1 akk4 ajn4 …) con su razón medida.

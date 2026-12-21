@@ -1,0 +1,21 @@
+    Checking sim v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_e8\crates\sim)
+    Checking game v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_e8\crates\game)
+    Checking net v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_e8\crates\net)
+    Checking render v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_e8\crates\render)
+    Checking servidor v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_e8\tools\servidor)
+    Checking oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_e8\tools\oraculo)
+    Checking app v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_e8\crates\app)
+    Checking replay v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_e8\tools\replay)
+error[E0624]: method `contar_potenciadores` is private
+    --> tools\oraculo\tests\t9_recogibles.rs:1314:16
+     |
+1314 |             mm.contar_potenciadores(k, num(l, "flag") != 0);
+     |                ^^^^^^^^^^^^^^^^^^^^ private method
+     |
+    ::: crates\sim\src\partida.rs:725:5
+     |
+ 725 |     fn contar_potenciadores(&mut self, i: usize, todos: bool) {
+     |     --------------------------------------------------------- private method defined here
+
+For more information about this error, try `rustc --explain E0624`.
+error: could not compile `oraculo` (test "t9_recogibles") due to 1 previous error

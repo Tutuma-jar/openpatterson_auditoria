@@ -1,0 +1,19 @@
+== Player_UseWeapon 33 archivos
+   usa_arma_con_fire 127 ['t9f/vectores_t9_sin_locutor/azar_12_3@43', 't9f/vectores_t9_sin_locutor/azar_12_3@56', 't9f/vectores_t9_sin_locutor/azar_12_3@81', 't9f/vectores_t9_sin_locutor/azar_12_7@68', 't9f/vectores_t9_sin_locutor/azar_12_7@81']
+== Player_Fire 11 archivos
+   fire 38 ['t9b/partb/partb_recoger_12_2@62', 't9b/partb/partb_recoger_12_2@76', 't9b/partb/partb_recoger_12_2@90', 't9b/matav/mata2_12_6@64', 't9b/matav/mata2_12_6@78']
+== Player_OnTouch 21 archivos
+   contra_jugador 2110 ['t9b/potb/pot_12_1_301@1186', 't9b/potb/pot_12_1_301@1186', 't9b/potb/pot_12_1_301@1187', 't9b/potb/pot_12_5_305@556', 't9b/potb/pot_12_5_305@556']
+   se_empujan 548 ['t9b/potb/pot_12_1_301@1190', 't9b/potb/pot_12_1_301@1222', 't9b/potb/pot_12_1_301@1233', 't9b/potb/pot_12_5_305@560', 't9b/potb/pot_12_5_305@561']
+== Player_GetCtlMode 36 archivos
+== Player_ThrowGrenade 16 archivos
+   alemana_en_mano 226 ['t9b/modos/modos_12_2@183', 't9b/modos/modos_12_2@184', 't9b/modos/modos_12_2@185', 't9b/modos/modos_12_5@188', 't9b/modos/modos_12_5@189']
+   lanza_arma=3 corta 3 ['t9f/vectores_t9_sin_locutor/azar_12_2@3192 ch=11', 't9b/potb/pot_12_1_301@808 ch=6', 't9f/vectores_t9_sin_locutor/azar_12_3@1495 ch=10']
+   lanza_arma=3 larga 13 ['t9b/partb/partb_pot_12_1@2153 ch=30', 't9f/vectores_t9_sin_locutor/azar_12_1@2406 ch=30', 't9f/vectores_t9_sin_locutor/azar_12_7@1151 ch=21', 't9f/vectores_t9_sin_locutor/azar_12_7@2581 ch=24', 't9b/potb/pot_12_5_305@1343 ch=30']
+== Player_UpdateDead 17 archivos
+   bodyAnim_pared=27 38 ['t9b/matav/mata2_12_5@2907 sa=32 bf=5', 't9b/matav/mata2_12_5@2908 sa=32 bf=5', 't9b/matav/mata2_12_5@2909 sa=32 bf=5', 't9b/potb/pot_12_5_305@5022 sa=32 bf=5', 't9b/partb/partb_pot_12_1@2266 sa=32 bf=5']
+   bodyAnim_pared=28 17 ['t9b/potb/pot_12_5_305@1458 sa=33 bf=5', 't9b/potb/pot_12_5_305@1459 sa=33 bf=5', 't9b/potb/pot_12_5_305@1460 sa=33 bf=5', 't9b/partb/partb_recoger_12_2@1419 sa=33 bf=5', 't9b/partb/partb_recoger_12_2@1420 sa=33 bf=5']
+== PlayerScale 31 archivos
+   scope_mask 53 ['t9b/modos/modos_12_2@57', 't9b/modos/modos_12_2@58', 't9b/modos/modos_12_2@59', 't9b/modos/modos_12_3@60', 't9b/modos/modos_12_3@61']
+== PlayerBody_StartDeath 2 archivos
+== Player_Restart 43 archivos

@@ -1,0 +1,30 @@
+
+running 2 tests
+test pickup_create ... FAILED
+test pickup_create_for_entity ... ok
+
+failures:
+
+---- pickup_create stdout ----
+
+thread 'pickup_create' (17804) panicked at tools\oraculo\tests\t9_recogibles.rs:776:13:
+assertion `left == right` failed: apuntar_level2p_12_1 llamada 1 paso 0: cae y altura
+  left: (false, 9568256)
+ right: (true, 8716288)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    pickup_create
+
+test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 34 filtered out; finished in 0.16s
+
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_mut\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_mut\crates\game)
+   Compiling render v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_mut\crates\render)
+   Compiling net v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_mut\crates\net)
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_mut\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9B_mut\crates\app)
+    Finished `release` profile [optimized] target(s) in 19.00s
+     Running tests\t9_recogibles.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9b\target_mut\release\build\oraculo/086f6d33caaf18bc\out\t9_recogibles-086f6d33caaf18bc.exe)
+error: test failed, to rerun pass `-p oraculo --test t9_recogibles`

@@ -1,0 +1,17 @@
+SceneDef_RelocAnims
+SceneDef_RelocAnimKeys
+SceneDef_RelocBones
+SceneDef_RelocSkinMeshes
+SceneDef_RelocSkinVertSets
+SceneDef_RelocSkinVertGroups
+ObjDef_Relocate
+LoadPropertySets
+Entity_RelocBase
+Entity_RelocClass2
+Entity_RelocClass3
+Entity_RelocClass6
+Scene_InitEntities
+LoadPaths
+FindPlayerStart
+AlignUp
+Obj_SetBoundsFromBox

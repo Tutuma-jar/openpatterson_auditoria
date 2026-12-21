@@ -1,0 +1,35 @@
+bia3	(a) la rama B2 de Powerup_InitAmmo (munición de un arma que no está en la partida) no pasa nunca: 0 de 410 llamadas comparadas (443 nativas, también en modos_12_1..5 con los cinco juegos de armas); el log da «0 sin el arma en la partida»
+akt1	(b) `obj_def_init_from_tsp` solo compara la vuelta, numVerts y numNormals de las 144 llamadas; el árbol de nodos (los hijos de los interiores y su orden) no lo mira ninguna prueba
+akt2	(b) `obj_def_init_from_tsp` solo compara la vuelta, numVerts y numNormals de las 144 llamadas; las caras de cada hoja (child[0]) no se comparan
+akt3	(a) mutación equivalente con los datos: numNormals vale 0 en las 144 llamadas nativas (y en los 220 .TSP del disco), y 0.saturating_sub(1) sigue siendo 0
+brf1	(a) el rechazo por Grant NULL no pasa nunca: Powerup_ShowRefused tiene 0 llamadas en todos los llamadas.txt, y las 42 de Powerup_Grant dan un potenciador; los rechazos que ve la prueba son con el que lo toca muerto (CanTake), antes de esta rama
+bdr1	(a) el truco solo cambia algo si el dueño no es el que lo toca: en las 2 llamadas aceptadas de Powerup_OnTouchDrop (suelta_12_2@1660, suelta_12_5_3528@3528) ctl.hPlayer = other.handle = 0x50004, así que a == i
+bdr2	(a) el dueño muerto no pasa nunca: Powerup_ShowRefused 0 llamadas en todas las corridas; de las 178 llamadas, 176 fallan antes por el que lo toca muerto y las 2 aceptadas tienen dueño = el que lo toca, vivo
+bdr4	(a) anunciar al dueño o al que lo toca solo se distingue si no son el mismo: en las 2 llamadas aceptadas de OnTouchDrop ctl.hPlayer = other.handle (0x50004); el log da «0 anunciados al otro»
+bsw6	(a) en la única llamada aceptada de Powerup_OnTouchSwapAmmo (cambio_12_2@1608, con truco) ctl.hPlayer = player.handle = 0x50004: me y el que lo toca son el mismo, anunciar a uno u otro da igual
+bsw1	(a) con truco me = dueño, pero en la única llamada aceptada de OnTouchSwapAmmo (cambio_12_2@1608) el dueño es el que lo toca (hPlayer = player.handle), así que quitar el truco no cambia nada
+bsw2	(a) me muerto no pasa nunca: Powerup_ShowRefused 0 llamadas; de las 45 llamadas de OnTouchSwapAmmo, 44 fallan antes por el que lo toca muerto y la aceptada tiene me vivo
+bsw5	(a) nadie queda con −1 en la ranura de la mano: en la única llamada aceptada (cambio_12_2@1608) las municiones tras el cambio son 49/0, 40, 0, 1 y no hay Player_HolsterWeapon; comparar con −2 o −1 da lo mismo
+akw1	(b) el stick de andar como cabeceo solo actúa con stick analógico: 1 llamada con stick y *v≠0 (level2p_12_1@308) que `player_axis_with` salta (divergencia declarada del stick), y `partida_dos_jugadores` solo juega grabaciones sin stick
+akw3	(b) la rama solo corre con stick analógico (|andar|<127): `player_axis_with_flag` salta las llamadas con stick (26 con *v≠0) y `partida_dos_jugadores` solo juega grabaciones digitales, así que el cabeceo con el stick de andar no se compara nunca
+aks1	(a) PL_SCOPE_MASK con giro no pasa: 53 de 10863 llamadas de PlayerScale llevan SCOPE_MASK y en las 53 v = 0 (>>3 o >>2 de 0 da 0); en jugadores.txt 98 pasos con la mira telescópica, 0 con ctl.yaw cambiando
+akx3	(a) el borde derecho no se alcanza: en las 86 llamadas de Player_CenterCrosshair (crossRangeX 64) crossX después va de 208 a 256, ninguna llega a rx+0x100 = 320
+akc1	(a) POWER_SLOW no está en ningún paso comparado: powerFlags = 0 (y numPowerups = 0) en los 50726 pasos de jugador de `partida_dos_jugadores` (lento_12_2 lo tiene desde el 1673 pero su acuerdo es 121)
+akc2	(a) POWER_FREEZE no está en ningún paso comparado: powerFlags = 0 en los 50726 pasos de jugador de `partida_dos_jugadores` (parado_12_2 lo tiene desde el 1659 pero su acuerdo es 121)
+akc6	(b) cambia solo el cabeceo (ctl.pitch) en los modos 0/1, y `partida_dos_jugadores` compara pos, ctl.yaw, salud, altura, bajas, ranura y ojo, no ctl.pitch aunque jugadores.txt lo trae
+akc8	(b) `partida_dos_jugadores` no compara ctl.pitch (396 pasos comparados con el cabeceo cambiando, en centro_12_1), y `player_pitch_center` llama a `cabeceo_al_centro` directamente, no a `controlar`
+ajn2	(a) el potenciador de cadencia no está en ningún disparo: powerFlags con POWER_FIRE_RATE en 0 de 4290 llamadas a Player_Fire (mata2_12_2 lo tiene desde el 4658 sin disparar)
+ajn6	(b) solo cambia a dónde apunta la bala (alt), y `player_fire` compara clip, autoFire, fireWait y recoilAdd, no la dirección; en `partida_dos_jugadores` ningún disparo da (la salud no baja en ninguno de los 50726 pasos comparados)
+akh2	(b) `player_holster_weapon` compara PL_HOLSTERING, switching y chan[0].animIdx de las 145 llamadas, no el sonido que queda en g_Voices; el port lo hace en `mundo.rs`, fuera de `guardar`
+ajl3	(c) `player_on_damage` compara el knock del nativo con `empujon()` de la propia prueba (dir·96), no con el que deja `danar_jugador` del port; y en `partida_dos_jugadores` nadie recibe un golpe en los pasos comparados
+ajl7	(c) la prueba solo mira que en el nativo src.parts[part].kind quede en 1 (PART_NORMAL); lo que deja el port en la pieza no se compara
+ajl8	(c) `player_on_damage` compara el knockFrames del nativo con la constante PASOS_EMPUJE, no con lo que deja `danar_jugador` del port; en `partida_dos_jugadores` nadie recibe un golpe en los pasos comparados
+ajk4	(c) `player_on_touch` calcula ella misma la condición OBJ_DEAD y «es el 2» y solo llama al port para `separar`, así que la rama de choques de `mundo.rs` no corre; en `partida_dos_jugadores` nadie muere en los 50726 pasos comparados
+ajm2	(a) nadie lanza la granada alemana: throwDelay después vale 8 en todas las llamadas de Player_ThrowGrenade que lo cambian (13), ninguna con 0x12 o 0xF (modos_12_2/12_5 la llevan sin lanzarla)
+ajm4	(b) la colocación de la granada (`colocar_granada`) no se compara: `player_throw_grenade` solo cuenta que salga una (Some), y `partida_dos_jugadores` compara a los jugadores, no la granada
+ajm5	(b) la vuelta al punto de atrás está en `colocar_granada`, que no se compara: `player_throw_grenade` solo cuenta que salga la granada, y `partida_dos_jugadores` no mira la granada ni nadie pierde salud en sus pasos
+ajc1	(a) nadie cae por debajo del mundo: pos.y > 5000 en 0 de los 50726 pasos de jugador comparados por `partida_dos_jugadores`
+ajc11	(b) la subida de throwCharge en `Armas::antes` solo la corre `partida_dos_jugadores`, que no compara throwCharge ni la granada; `player_throw_grenade` y `player_use_weapon` cargan throwCharge de la llamada y no lo comparan después
+ajc14	(a) nadie tiene potenciadores en los pasos comparados: numPowerups y powerFlags = 0 en los 50726 pasos de `partida_dos_jugadores` (que además no los compara); `powerups_update` llama a `contar_potenciadores` directamente
+ajc6	(a) el empujón vale 0 en todos los pasos comparados: la salud no baja en ninguno de los 50726 pasos de jugador de `partida_dos_jugadores`, así que no hay knock que sumar
+aku5	(a) marcar enemigos con mucho zum solo cambia el giro (PlayerScale con ON_ENEMY): en los 98 pasos comparados con la mira telescópica (modos_12_2) ctl.yaw no cambia nunca

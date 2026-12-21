@@ -1,8 +1,8 @@
 import os, subprocess
-W = r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\worktrees\T7R'
+W = r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T7R'
 O = os.path.dirname(os.path.abspath(__file__))
-D = r'C:\Users\Pablo\Documents\Proyectos\Medal of Honor (USA)\Medal of Honor (USA).cue'
-ENV = dict(os.environ, CARGO_TARGET_DIR=r'C:\Users\Pablo\Documents\Proyectos\oraculo_moh\target_revision')
+D = r'C:\Proyectos\OpenPatterson\MOH\Medal of Honor (USA).cue'
+ENV = dict(os.environ, CARGO_TARGET_DIR=r'C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision')
 P = 'crates/sim/src/proyectil.rs'
 M = [('r13', P, '((p[k].0 >> 16) as i16).wrapping_sub((q[k].0 >> 16) as i16)', '(p[k].0.wrapping_sub(q[k].0) >> 16) as i16'),
      ('r17', P, 'if !humo.paso(p.pos, &mut self.rand) {', 'if !humo.paso(p.pos + p.vel, &mut self.rand) {')]

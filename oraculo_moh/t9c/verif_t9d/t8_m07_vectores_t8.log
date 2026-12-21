@@ -1,0 +1,43 @@
+    Finished `release` profile [optimized] target(s) in 0.27s
+     Running tests\t8_m07.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9b\target_verif\release\build\oraculo/697cf1f01a6b565a\out\t8_m07-697cf1f01a6b565a.exe)
+
+running 18 tests
+decal_init_prim: 592 primitivas
+test decal_init_prim ... ok
+camera_init: 86 llamadas
+test camera_init ... ok
+camera_shake: 484 sacudidas, 3629 pasos
+test camera_shake ... ok
+moon_draw: 4815 llamadas con la luna dibujada (el peor al 89 % del margen) y 15915 sin ella; 1 en el borde; 14 sin la cámara en la traza
+test moon_draw ... ok
+camara_de_la_muerte: 2064 pasos de la cámara de la muerte, 10320 puntos, el peor al 66 % del margen
+test camara_de_la_muerte ... ok
+camera_reset_offsets: 86 llamadas, 17 muertes (4 con el ojo bajado)
+test camera_reset_offsets ... ok
+camera_vista_animada: 2047 pasos
+test camera_vista_animada ... ok
+camera_step_offsets: 2047 pasos
+test camera_step_offsets ... ok
+sky_fill_gradient_alt: 1799 llamadas, 6788 palabras, 133 relámpagos, 19 truenos
+test sky_fill_gradient_alt ... ok
+camera_build_matrix: 58126 matrices (2064 de la cámara de la muerte); la derecha encoge hasta 39 %
+test camera_build_matrix ... ok
+objdef_init_from_tsp: 196 llamadas, 132 zonas
+test objdef_init_from_tsp ... ok
+sky_fill_gradient: 22544 llamadas, 2424 palabras
+test sky_fill_gradient ... ok
+stars_init: 49 llamadas, 24989 palabras
+test stars_init ... ok
+flash_init: 48 llamadas comparadas, 6 de dos jugadores saltadas
+test flash_init ... ok
+camera_update_primer_paso: 17 muertes del nativo, 9 del port
+test camera_update_primer_paso ... ok
+camera_from_anim: 2048 llamadas
+test camera_from_anim ... ok
+camera_pose_model: 2035 llamadas; saltadas 13 sin pose y 0 con la pose mezclada
+test camera_pose_model ... ok
+camera_update_muerte: 17 muertes (4 agachado), 2047 pasos: 2034 con las metas de la pose de un fotograma, 13 sin ella; 2047 poses; 209 con Obj_StopOnHit
+test camera_update_muerte ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 17.64s
+

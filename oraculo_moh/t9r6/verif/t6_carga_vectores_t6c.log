@@ -1,0 +1,44 @@
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R6\tools\oraculo)
+    Finished `pruebas` profile [optimized] target(s) in 4.79s
+     Running tests\t6_carga.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision\pruebas\build\oraculo/5186873bdd57048d\out\t6_carga-5186873bdd57048d.exe)
+
+running 17 tests
+Obj_SetBoundsFromBox: 6 llamadas comparadas en 2 grabaciones; saltadas {"BoxProp_Create (la caja de la entidad)": 1}
+test obj_set_bounds_from_box ... ok
+AlignUp: 35 llamadas comparadas en 13 grabaciones; saltadas {}
+test align_up ... ok
+LoadPaths: 26 llamadas comparadas en 26 grabaciones; saltadas {}
+test load_paths ... ok
+Entity_RelocClass6: 289 llamadas comparadas en 19 grabaciones; saltadas {}
+test entity_reloc_class6 ... ok
+LoadPropertySets: 28 llamadas comparadas en 28 grabaciones; saltadas {}
+test load_property_sets ... ok
+FindPlayerStart: 30 llamadas comparadas en 28 grabaciones; saltadas {}
+test find_player_start ... ok
+Scene_InitEntities: 28 llamadas comparadas en 28 grabaciones; saltadas {}
+test scene_init_entities_ ... ok
+Entity_RelocClass2: 576 llamadas comparadas en 28 grabaciones; saltadas {}
+test entity_reloc_class2 ... ok
+SceneDef_RelocAnims: 34 llamadas comparadas en 28 grabaciones; saltadas {}
+test scene_def_reloc_anims ... ok
+SceneDef_RelocSkinMeshes: 34 llamadas comparadas en 28 grabaciones; saltadas {}
+test scene_def_reloc_skin_meshes ... ok
+Entity_RelocClass3: 957 llamadas comparadas en 26 grabaciones; saltadas {}
+test entity_reloc_class3 ... ok
+SceneDef_RelocBones: 34 llamadas comparadas en 28 grabaciones; saltadas {}
+test scene_def_reloc_bones ... ok
+SceneDef_RelocAnimKeys: 34 llamadas comparadas en 28 grabaciones; saltadas {}
+test scene_def_reloc_anim_keys ... ok
+SceneDef_RelocSkinVertSets: 34 llamadas comparadas en 28 grabaciones; saltadas {}
+test scene_def_reloc_skin_vert_sets ... ok
+SceneDef_RelocSkinVertGroups: 34 llamadas comparadas en 28 grabaciones; saltadas {}
+SceneDef_RelocSkinVertGroups: 0 grupos sin conjunto (no los guarda el port)
+test scene_def_reloc_skin_vert_groups ... ok
+ObjDef_Relocate: 1018 llamadas comparadas en 28 grabaciones; saltadas {}
+ObjDef_Relocate: 0 disparadores con flags que el C borra y el port guarda (no los lee)
+test obj_def_relocate ... ok
+Entity_RelocBase: 3621 llamadas comparadas en 28 grabaciones; saltadas {}
+test entity_reloc_base_ ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.34s
+

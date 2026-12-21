@@ -1,0 +1,184 @@
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9H_v\tools\oraculo)
+    Finished `pruebas` profile [optimized] target(s) in 5.55s
+     Running tests\t4_m04.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\t9b\target_verif\pruebas\build\oraculo/1e4f1eea467c0b76\out\t4_m04-1e4f1eea467c0b76.exe)
+
+running 74 tests
+prueba saltada: no hay vectores de AnimCmd_ClearFlags
+AnimCmd_ClearFlags: 0 llamadas comparadas; saltadas {}
+test anim_cmd_clear_flags ... ok
+Ai_ClearMoveFlags: 472 llamadas comparadas; saltadas {}
+test ai_clear_move_flags ... ok
+AnimCmd_AndVar: 78 llamadas comparadas; saltadas {}
+test anim_cmd_and_var ... ok
+AnimCmd_ClearTriggers: 21 llamadas comparadas; saltadas {}
+test anim_cmd_clear_triggers ... ok
+prueba saltada: no hay vectores de AnimCmd_HasAnim
+AnimCmd_HasAnim: 0 llamadas comparadas; saltadas {}
+test anim_cmd_has_anim ... ok
+Ai_ResetSize: 688 llamadas comparadas; saltadas {}
+test ai_reset_size ... ok
+prueba saltada: no hay vectores de AnimCmd_MulVar
+AnimCmd_MulVar: 0 llamadas comparadas; saltadas {}
+test anim_cmd_mul_var ... ok
+prueba saltada: no hay vectores de AnimCmd_Nop11
+AnimCmd_Nop11: 0 llamadas comparadas; saltadas {}
+test anim_cmd_nop11 ... ok
+prueba saltada: no hay vectores de AnimCmd_Nop15
+AnimCmd_Nop15: 0 llamadas comparadas; saltadas {}
+test anim_cmd_nop15 ... ok
+prueba saltada: no hay vectores de AnimCmd_Nop43
+AnimCmd_Nop43: 0 llamadas comparadas; saltadas {}
+test anim_cmd_nop43 ... ok
+prueba saltada: no hay vectores de AnimCmd_Nop9
+AnimCmd_Nop9: 0 llamadas comparadas; saltadas {}
+test anim_cmd_nop9 ... ok
+prueba saltada: no hay vectores de AnimCmd_Null49
+AnimCmd_Null49: 0 llamadas comparadas; saltadas {}
+test anim_cmd_null49 ... ok
+  2_2 llamada 5 (paso 15): port false, nativo true; igual con el ojo del nativo (pose dibujada (mezclada))
+AnimCmd_AddVar: 339 llamadas comparadas; saltadas {}
+test anim_cmd_add_var ... ok
+AnimCmd_GetQuadrant: 1 iguales con el jugador muerto; sin el jugador en la traza, por corrida: {}
+AnimCmd_GetQuadrant: 26 llamadas comparadas; saltadas {"el otro objeto sale de una variable y no es el jugador": 4}
+test anim_cmd_get_quadrant ... ok
+Ai_FindScenePoint: 872 llamadas comparadas; saltadas {"mira los puntos ocupados": 108}
+test ai_find_scene_point ... ok
+prueba saltada: no hay vectores de AnimCmd_RandomVarRare
+AnimCmd_RandomVarRare: 0 llamadas comparadas; saltadas {}
+test anim_cmd_random_var_rare ... ok
+AnimCmd_OrVar: 290 llamadas comparadas; saltadas {}
+test anim_cmd_or_var ... ok
+AnimCmd_GetAnim1: 600 llamadas comparadas; saltadas {}
+test anim_cmd_get_anim1 ... ok
+AnimCmd_Goto: 813 llamadas comparadas; saltadas {}
+test anim_cmd_goto ... ok
+  4_1 llamada 55 (paso 146): port false, nativo true; igual con el ojo del nativo (pose dibujada (mezclada))
+AnimCmd_ForceAnim: 1125 llamadas comparadas; saltadas {}
+test anim_cmd_force_anim ... ok
+AnimCmd_SendMsgSelf: 0 iguales con el jugador muerto; sin el jugador en la traza, por corrida: {}
+AnimCmd_SendMsgSelf: 15 llamadas comparadas; saltadas {"sin su Msg_Send en los vectores": 239}
+test anim_cmd_send_msg_self ... ok
+prueba saltada: no hay vectores de AnimCmd_SetAnimChance
+AnimCmd_SetAnimChance: 0 llamadas comparadas; saltadas {}
+test anim_cmd_set_anim_chance ... ok
+AnimCmd_SetAlpha: 160 llamadas comparadas; saltadas {}
+test anim_cmd_set_alpha ... ok
+prueba saltada: no hay vectores de AnimCmd_SetMasks
+AnimCmd_SetMasks: 0 llamadas comparadas; saltadas {}
+test anim_cmd_set_masks ... ok
+AnimCmd_SetFlags: 66 llamadas comparadas; saltadas {}
+test anim_cmd_set_flags ... ok
+  5_1 llamada 11 (paso 243): port true, nativo false; igual con el ojo del nativo (sin pose dibujada)
+  5_1 llamada 12 (paso 243): port true, nativo false; igual con el ojo del nativo (sin pose dibujada)
+  5_1 llamada 13 (paso 245): port true, nativo false; igual con el ojo del nativo (sin pose dibujada)
+  5_3 llamada 13 (paso 37): port false, nativo true; igual con el ojo del nativo (pose dibujada (mezclada))
+  5_3 llamada 19 (paso 61): port false, nativo true; igual con el ojo del nativo (pose dibujada (mezclada))
+  5_3 llamada 60 (paso 130): port true, nativo false; igual con el ojo del nativo (pose dibujada (mezclada))
+AnimCmd_SetSemiTrans: 207 llamadas comparadas; saltadas {}
+test anim_cmd_set_semi_trans ... ok
+  7_1 llamada 47 (paso 132): port true, nativo false; igual con el ojo del nativo (sin pose dibujada)
+  7_1 llamada 48 (paso 145): port true, nativo false; igual con el ojo del nativo (sin pose dibujada)
+AnimCmd_SetAnim1: 475 llamadas comparadas; saltadas {}
+test anim_cmd_set_anim1 ... ok
+AnimCmd_If: 1121 llamadas comparadas; saltadas {"lee o escribe el mundo": 147}
+test anim_cmd_if ... ok
+AnimCmd_GotoB: 1260 llamadas comparadas; saltadas {}
+test anim_cmd_goto_b ... ok
+Ai_CanSee: llamadas del ojo dibujado por motivo {"pose dibujada (mezclada)": 5, "sin pose dibujada": 5}
+Ai_CanSee: 1332 llamadas comparadas; saltadas {"el ojo de la pose dibujada (divergencia declarada)": 10}
+test ai_can_see ... ok
+AnimCmd_Call: 1260 llamadas comparadas; saltadas {}
+test anim_cmd_call ... ok
+prueba saltada: no hay vectores de AnimCmd_XorVar
+AnimCmd_XorVar: 0 llamadas comparadas; saltadas {}
+test anim_cmd_xor_var ... ok
+AnimCmd_SetAnim: 747 llamadas comparadas; saltadas {}
+test anim_cmd_set_anim ... ok
+AnimCmd_FindScenePoint: 0 iguales con el jugador muerto; sin el jugador en la traza, por corrida: {}
+AnimCmd_FindScenePoint: 872 llamadas comparadas; saltadas {"mira los puntos ocupados": 108}
+test anim_cmd_find_scene_point ... ok
+Attachment_VertWorldPos: 387 llamadas comparadas; saltadas {"el fogonazo (Flash_Draw)": 101}
+test attachment_vert_world_pos ... ok
+inl_PoseFrame: 1214 llamadas comparadas; saltadas {}
+test inl_pose_frame ... ok
+inl_Slerp3Quarters: 1149 llamadas comparadas; saltadas {}
+test inl_slerp_3_quarters ... ok
+inl_SlerpHalf: 1177 llamadas comparadas; saltadas {}
+test inl_slerp_half ... ok
+inl_SlerpQuarter: 1155 llamadas comparadas; saltadas {}
+test inl_slerp_quarter ... ok
+Matrix_FromPosRotScale: 1319 llamadas comparadas; saltadas {"sin la matriz": 1}
+test matrix_from_pos_rot_scale ... ok
+Obj_AndVar: 78 llamadas comparadas; saltadas {}
+test obj_and_var ... ok
+Obj_AngleTo: 254 llamadas comparadas; saltadas {}
+test obj_angle_to ... ok
+AnimCmd_RandomVar: 1174 llamadas comparadas; saltadas {}
+test anim_cmd_random_var ... ok
+AnimCmd_StopAnim1: 486 llamadas comparadas; saltadas {}
+test anim_cmd_stop_anim1 ... ok
+AnimCmd_SetTriggerAlt: 857 llamadas comparadas; saltadas {}
+test anim_cmd_set_trigger_alt ... ok
+ObjDef_RelocAnims: 153 llamadas comparadas; saltadas {}
+test obj_def_reloc_anims ... ok
+AnimCmd_Return: 1260 llamadas comparadas; saltadas {}
+test anim_cmd_return ... ok
+Obj_ClearVars: 833 llamadas comparadas; saltadas {}
+test obj_clear_vars ... ok
+Obj_PoseSkeleton: 1317 llamadas comparadas; saltadas {"sin animación": 2, "ya calculada": 1}
+test obj_pose_skeleton ... ok
+AnimCmd_SetTrigger: 1268 llamadas comparadas; saltadas {}
+test anim_cmd_set_trigger ... ok
+Obj_JointPos: 864 llamadas comparadas; saltadas {"con la pose de la simulación (divergencia declarada)": 456}
+test obj_joint_pos ... ok
+AnimCmd_SubVar: 766 llamadas comparadas; saltadas {}
+test anim_cmd_sub_var ... ok
+Anim_EvalArg: 1308 llamadas comparadas; saltadas {}
+test anim_eval_arg ... ok
+prueba saltada: no hay vectores de Obj_XorVar
+Obj_XorVar: 0 llamadas comparadas; saltadas {}
+test obj_xor_var ... ok
+Obj_OrVar: 290 llamadas comparadas; saltadas {}
+test obj_or_var ... ok
+órdenes sin uso en 31 niveles: ["AnimCmd_AddSpeed", "AnimCmd_Move", "AnimCmd_Nop9", "AnimCmd_TurnBack", "AnimCmd_Nop11", "AnimCmd_SetAnimChance", "AnimCmd_Spawn", "AnimCmd_SetLightColor", "AnimCmd_SetLightDir", "AnimCmd_SetAmbient", "AnimCmd_ApplyLights", "AnimCmd_RandomVarRare", "AnimCmd_AddSpin", "AnimCmd_SetRot", "AnimCmd_XorVar", "AnimCmd_Nop43", "AnimCmd_MulVar", "AnimCmd_Null49", "AnimCmd_FindNearest", "AnimCmd_StateTo", "AnimCmd_HasAnim", "AnimCmd_SendMsg"]
+test ordenes_sin_uso ... ok
+Pose_Unpack: 1303 llamadas comparadas; saltadas {}
+test pose_unpack ... ok
+Anim_Exec: 1285 llamadas comparadas; saltadas {"lee o escribe el mundo": 35}
+test anim_exec ... ok
+personaje_al_nacer: 47 llamadas comparadas; saltadas {"no es desde Entity_SpawnPosed": 1183, "no es un soldado ni un perro": 38}
+test personaje_al_nacer ... ok
+RenderObj_UnpackPose: 1320 llamadas comparadas; saltadas {}
+test render_obj_unpack_pose ... ok
+nivel_3_2: obj(1402).pos.z Some((3, "paso 3 obj[000C000B].pos.z: nativo -369557504 port -369164288"))
+test soldado_avanza_con_la_matriz_del_paso_anterior ... ok
+RenderObj_SkinVerts: 1320 llamadas comparadas; saltadas {}
+test render_obj_skin_verts ... ok
+AnimCmd_Wait: 1261 llamadas comparadas; saltadas {}
+test anim_cmd_wait ... ok
+AnimCmd_SetVar: 1151 llamadas comparadas; saltadas {"lee o escribe el mundo": 121}
+test anim_cmd_set_var ... ok
+nivel_1_1: obj(1402).rot.y Some((168, "paso 168 obj[00080007].rot.y: nativo 203292672 port -59506688"))
+test soldado_con_la_matriz_de_antes_de_colocarlo ... ok
+nivel_3_2: obj(1402).rot.y Some((3, "paso 3 obj[000C000B].rot.y: nativo 63373312 port 38207488"))
+test soldado_da_su_primer_paso_en_el_origen ... ok
+RenderObj_JointToWorld: 549 llamadas comparadas; saltadas {"otra llamada": 771}
+test render_obj_joint_to_world ... ok
+Obj_GetVar: 1278 llamadas comparadas; saltadas {"de sistema": 42}
+test obj_get_var ... ok
+Obj_SetAnim: 1136 llamadas comparadas; saltadas {"modelo sin programas": 132}
+test obj_set_anim ... ok
+Obj_CheckAnimTriggers: 1320 llamadas comparadas; saltadas {}
+test obj_check_anim_triggers ... ok
+Obj_VarPtr: 978 llamadas comparadas; saltadas {}
+test obj_var_ptr ... ok
+AnimCmd_Query: 265 iguales con el jugador muerto; sin el jugador en la traza, por corrida: {"2_2": 2, "2_4": 11, "3_2": 5, "3_4": 4, "5_4": 6, "7_3": 6, "9_4": 2}
+AnimCmd_Query: 1125 llamadas comparadas; saltadas {"QRY_HEARS: mira los sonidos, no el sujeto": 365, "QRY_IN_SIGHTS: mira la mira del jugador": 6, "QRY_SELF: el puntero de su propio Obj": 47, "el ojo de la pose dibujada (divergencia declarada)": 5, "no es un soldado ni un perro": 2, "sin el jugador en la traza": 36}
+test anim_cmd_query ... ok
+Obj_UpdateAnim: 966 llamadas comparadas; saltadas {"lee o escribe el mundo": 291, "modelo sin programas": 63}
+test obj_update_anim ... ok
+Obj_SetVar: 1320 llamadas comparadas; saltadas {}
+test obj_set_var ... ok
+
+test result: ok. 74 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 33.81s
+

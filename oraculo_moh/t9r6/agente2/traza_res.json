@@ -1,0 +1,9981 @@
+{
+"t9f/vectores_t9_sin_locutor/pot_12_1/pot_12_1.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=101",
+"ultimo": 7199,
+"ev": {
+"disparos": [
+530,
+[
+"109",
+"122",
+"135",
+"297",
+"310",
+"323"
+]
+],
+"akx3_crossX_borde_dcho": [
+84,
+[
+"243p1 cx=140",
+"244p1 cx=140",
+"245p1 cx=140",
+"246p1 cx=140",
+"247p1 cx=140",
+"248p1 cx=140"
+]
+],
+"cambios_de_arma": [
+18,
+[
+"398p1",
+"1902p1",
+"2049p1",
+"2161p1",
+"2715p0",
+"3232p0"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+2261,
+[
+"593p1 r=0 a=10000",
+"594p1 r=8001 a=e000",
+"595p1 r=e002 a=c000",
+"596p1 r=12003 a=10000",
+"597p1 r=1a004 a=e000",
+"598p1 r=20005 a=c000"
+]
+],
+"ajd1_empieza_lanzamiento": [
+2,
+[
+"2153p1 w=3 td=8",
+"4914p1 w=3 td=8"
+]
+],
+"salud_baja": [
+10,
+[
+"2249p1",
+"2250p1",
+"2251p1",
+"2252p1",
+"3730p0",
+"5631p0"
+]
+],
+"ajc7_knock_agachado": [
+5,
+[
+"2250p1",
+"2251p1",
+"2252p1",
+"6905p1",
+"6996p1"
+]
+],
+"muertes": [
+2,
+[
+"2252p1",
+"3730p0"
+]
+],
+"ahb5_pared": [
+7,
+[
+"2265p1 ba=27 sa=20",
+"2266p1 ba=27 sa=20",
+"2267p1 ba=27 sa=20",
+"2268p1 ba=27 sa=20",
+"2269p1 ba=27 sa=20",
+"2270p1 ba=27 sa=20"
+]
+],
+"knock_de_pie": [
+38,
+[
+"2330p1",
+"2331p1",
+"2332p1",
+"2333p1",
+"2334p1",
+"2335p1"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+],
+"cerca_vivos": [
+20,
+[
+"5471",
+"5666",
+"5667",
+"5669",
+"5670",
+"5671"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+24,
+[
+"5632p0",
+"5633p0",
+"5634p0",
+"5635p0",
+"5636p0",
+"5637p0"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 10813440,
+"empuje_max": 1007000
+}
+},
+"t9f/vectores_t9_sin_locutor/pot_12_4_304/pot_12_4_304.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=0 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=304",
+"ultimo": 7199,
+"ev": {
+"disparos": [
+287,
+[
+"58",
+"71",
+"84",
+"123",
+"136",
+"149"
+]
+],
+"cambios_de_arma": [
+27,
+[
+"393p1",
+"596p0",
+"1064p0",
+"1794p1",
+"1886p1",
+"1957p0"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+1082,
+[
+"498p1 r=0 a=10000",
+"499p1 r=8001 a=e000",
+"500p1 r=e002 a=c000",
+"501p1 r=12003 a=10000",
+"502p1 r=1a004 a=e000",
+"503p1 r=20005 a=c000"
+]
+],
+"akx3_crossX_borde_dcho": [
+92,
+[
+"574p0 cx=140",
+"575p0 cx=140",
+"576p0 cx=140",
+"577p0 cx=140",
+"578p0 cx=140",
+"579p0 cx=140"
+]
+],
+"muertes": [
+3,
+[
+"1841p1",
+"2307p0",
+"3234p0"
+]
+],
+"salud_baja": [
+3,
+[
+"1841p1",
+"2307p0",
+"3234p0"
+]
+],
+"ahb5_pared": [
+1,
+[
+"1856p1 ba=27 sa=20"
+]
+],
+"knock_de_pie": [
+21,
+[
+"1887p1",
+"1888p1",
+"1889p1",
+"1890p1",
+"1891p1",
+"1892p1"
+]
+],
+"ajd1_empieza_lanzamiento": [
+6,
+[
+"2210p0 w=3 td=8",
+"4497p1 w=3 td=8",
+"4710p1 w=3 td=8",
+"4864p1 w=3 td=8",
+"5060p0 w=3 td=8",
+"5144p1 w=3 td=8"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 219676672
+}
+},
+"t9f/vectores_t9_sin_locutor/pot_12_1_301/pot_12_1_301.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=301",
+"ultimo": 7199,
+"ev": {
+"disparos": [
+471,
+[
+"98",
+"111",
+"124",
+"137",
+"150",
+"194"
+]
+],
+"akx3_crossX_borde_dcho": [
+99,
+[
+"449p1 cx=140",
+"450p1 cx=140",
+"451p1 cx=140",
+"452p1 cx=140",
+"453p1 cx=140",
+"454p1 cx=140"
+]
+],
+"cambios_de_arma": [
+20,
+[
+"474p1",
+"549p1",
+"770p1",
+"816p1",
+"867p0",
+"1424p0"
+]
+],
+"ajd1_empieza_lanzamiento": [
+3,
+[
+"808p1 w=3 td=8",
+"2327p0 w=3 td=8",
+"4476p1 w=3 td=8"
+]
+],
+"muertes": [
+2,
+[
+"904p1",
+"3436p1"
+]
+],
+"salud_baja": [
+29,
+[
+"904p1",
+"1256p1",
+"2429p0",
+"2430p0",
+"2431p0",
+"2432p0"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+2204,
+[
+"937p0 r=0 a=10000",
+"938p0 r=8001 a=e000",
+"939p0 r=e002 a=c000",
+"940p0 r=12003 a=10000",
+"941p0 r=1a004 a=e000",
+"942p0 r=20005 a=c000"
+]
+],
+"knock_de_pie": [
+22,
+[
+"965p1",
+"966p1",
+"967p1",
+"968p1",
+"969p1",
+"970p1"
+]
+],
+"cerca_vivos": [
+10,
+[
+"1190",
+"1222",
+"1233",
+"1268",
+"1269",
+"1270"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+8,
+[
+"1257p1",
+"1258p1",
+"1259p1",
+"1260p1",
+"1261p1",
+"1262p1"
+]
+],
+"ajc7_knock_agachado": [
+26,
+[
+"2430p0",
+"2431p0",
+"2432p0",
+"2433p0",
+"2434p0",
+"2435p0"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 10813440,
+"empuje_max": 1488310
+}
+},
+"t9f/vectores_t9_sin_locutor/pot_12_3_303/pot_12_3_303.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=2 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=303",
+"ultimo": 7199,
+"ev": {
+"cambios_de_arma": [
+22,
+[
+"11p1",
+"522p0",
+"813p0",
+"849p1",
+"883p1",
+"1058p1"
+]
+],
+"disparos": [
+238,
+[
+"56",
+"69",
+"122",
+"135",
+"154",
+"157"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+1050,
+[
+"154p1 r=0 a=10000",
+"155p1 r=8001 a=e000",
+"156p1 r=e002 a=c000",
+"157p1 r=12003 a=10000",
+"158p1 r=1a004 a=e000",
+"159p1 r=20005 a=c000"
+]
+],
+"akx3_crossX_borde_dcho": [
+61,
+[
+"567p1 cx=140",
+"568p1 cx=140",
+"569p1 cx=140",
+"570p1 cx=140",
+"571p1 cx=140",
+"572p1 cx=140"
+]
+],
+"salud_baja": [
+3,
+[
+"739p1",
+"1146p1",
+"5932p1"
+]
+],
+"knock_de_pie": [
+23,
+[
+"740p1",
+"741p1",
+"742p1",
+"743p1",
+"744p1",
+"745p1"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+16,
+[
+"740p1",
+"741p1",
+"742p1",
+"743p1",
+"744p1",
+"745p1"
+]
+],
+"ajd1_empieza_lanzamiento": [
+3,
+[
+"1050p1 w=3 td=8",
+"1209p0 w=3 td=8",
+"7140p1 w=3 td=8"
+]
+],
+"muertes": [
+1,
+[
+"1146p1"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 57606144
+}
+},
+"t9f/vectores_t9_sin_locutor/pot_12_4/pot_12_4.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=0 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=104",
+"ultimo": 7199,
+"ev": {
+"disparos": [
+336,
+[
+"45",
+"155",
+"168",
+"329",
+"332",
+"335"
+]
+],
+"cambios_de_arma": [
+26,
+[
+"213p0",
+"302p1",
+"648p1",
+"808p1",
+"970p1",
+"1431p1"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+1545,
+[
+"329p0 r=0 a=10000",
+"330p0 r=8001 a=e000",
+"331p0 r=e002 a=c000",
+"332p0 r=12003 a=10000",
+"333p0 r=1a004 a=e000",
+"334p0 r=20005 a=c000"
+]
+],
+"salud_baja": [
+4,
+[
+"793p1",
+"794p1",
+"2166p1",
+"6529p1"
+]
+],
+"muertes": [
+2,
+[
+"794p1",
+"2166p1"
+]
+],
+"knock_de_pie": [
+23,
+[
+"794p1",
+"809p1",
+"810p1",
+"811p1",
+"812p1",
+"813p1"
+]
+],
+"ahb5_pared": [
+22,
+[
+"797p1 ba=27 sa=20",
+"798p1 ba=27 sa=20",
+"799p1 ba=27 sa=20",
+"800p1 ba=27 sa=20",
+"801p1 ba=27 sa=20",
+"802p1 ba=27 sa=20"
+]
+],
+"akx3_crossX_borde_dcho": [
+9,
+[
+"1423p1 cx=140",
+"1424p1 cx=140",
+"1425p1 cx=140",
+"1426p1 cx=140",
+"1427p1 cx=140",
+"1428p1 cx=140"
+]
+],
+"ajd1_empieza_lanzamiento": [
+3,
+[
+"2070p1 w=3 td=8",
+"3231p0 w=3 td=8",
+"6543p1 w=3 td=8"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+8,
+[
+"6530p1",
+"6531p1",
+"6532p1",
+"6533p1",
+"6534p1",
+"6535p1"
+]
+],
+"cerca_vivos": [
+41,
+[
+"6624",
+"6625",
+"6626",
+"6627",
+"6628",
+"6634"
+]
+],
+"ajk1_ahm1_empuje>tope(fin de paso)": [
+3,
+[
+"6665 px=368547 pz=a8e89 d=c6a6b3",
+"6666 px=3e3eba pz=51fd8 d=bd33ba",
+"6667 px=3ea80d pz=4ae7a d=bdc1b5"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 219545600,
+"empuje_max": 4106253
+}
+},
+"t9f/vectores_t9_sin_locutor/lejos_12_3_6219/lejos_12_3_6219.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=2 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=303",
+"ultimo": 7199,
+"ev": {
+"cambios_de_arma": [
+22,
+[
+"11p1",
+"522p0",
+"813p0",
+"849p1",
+"883p1",
+"1058p1"
+]
+],
+"disparos": [
+238,
+[
+"56",
+"69",
+"122",
+"135",
+"154",
+"157"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+1050,
+[
+"154p1 r=0 a=10000",
+"155p1 r=8001 a=e000",
+"156p1 r=e002 a=c000",
+"157p1 r=12003 a=10000",
+"158p1 r=1a004 a=e000",
+"159p1 r=20005 a=c000"
+]
+],
+"akx3_crossX_borde_dcho": [
+61,
+[
+"567p1 cx=140",
+"568p1 cx=140",
+"569p1 cx=140",
+"570p1 cx=140",
+"571p1 cx=140",
+"572p1 cx=140"
+]
+],
+"salud_baja": [
+3,
+[
+"739p1",
+"1146p1",
+"5932p1"
+]
+],
+"knock_de_pie": [
+23,
+[
+"740p1",
+"741p1",
+"742p1",
+"743p1",
+"744p1",
+"745p1"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+16,
+[
+"740p1",
+"741p1",
+"742p1",
+"743p1",
+"744p1",
+"745p1"
+]
+],
+"ajd1_empieza_lanzamiento": [
+3,
+[
+"1050p1 w=3 td=8",
+"1209p0 w=3 td=8",
+"7140p1 w=3 td=8"
+]
+],
+"muertes": [
+1,
+[
+"1146p1"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 57606144
+}
+},
+"t9b/partb/partb_pot_12_1/partb_pot_12_1.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=101",
+"ultimo": 7199,
+"ev": {
+"disparos": [
+530,
+[
+"109",
+"122",
+"135",
+"297",
+"310",
+"323"
+]
+],
+"akx3_crossX_borde_dcho": [
+84,
+[
+"243p1 cx=140",
+"244p1 cx=140",
+"245p1 cx=140",
+"246p1 cx=140",
+"247p1 cx=140",
+"248p1 cx=140"
+]
+],
+"cambios_de_arma": [
+18,
+[
+"398p1",
+"1902p1",
+"2049p1",
+"2161p1",
+"2715p0",
+"3232p0"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+2261,
+[
+"593p1 r=0 a=10000",
+"594p1 r=8001 a=e000",
+"595p1 r=e002 a=c000",
+"596p1 r=12003 a=10000",
+"597p1 r=1a004 a=e000",
+"598p1 r=20005 a=c000"
+]
+],
+"ajd1_empieza_lanzamiento": [
+2,
+[
+"2153p1 w=3 td=8",
+"4914p1 w=3 td=8"
+]
+],
+"salud_baja": [
+10,
+[
+"2249p1",
+"2250p1",
+"2251p1",
+"2252p1",
+"3730p0",
+"5631p0"
+]
+],
+"ajc7_knock_agachado": [
+5,
+[
+"2250p1",
+"2251p1",
+"2252p1",
+"6905p1",
+"6996p1"
+]
+],
+"muertes": [
+2,
+[
+"2252p1",
+"3730p0"
+]
+],
+"ahb5_pared": [
+7,
+[
+"2265p1 ba=27 sa=20",
+"2266p1 ba=27 sa=20",
+"2267p1 ba=27 sa=20",
+"2268p1 ba=27 sa=20",
+"2269p1 ba=27 sa=20",
+"2270p1 ba=27 sa=20"
+]
+],
+"knock_de_pie": [
+38,
+[
+"2330p1",
+"2331p1",
+"2332p1",
+"2333p1",
+"2334p1",
+"2335p1"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+],
+"cerca_vivos": [
+20,
+[
+"5471",
+"5666",
+"5667",
+"5669",
+"5670",
+"5671"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+24,
+[
+"5632p0",
+"5633p0",
+"5634p0",
+"5635p0",
+"5636p0",
+"5637p0"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 10813440,
+"empuje_max": 1007000
+}
+},
+"t9f/vectores_t9_sin_locutor/pot_12_2/pot_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=102",
+"ultimo": 7199,
+"ev": {
+"disparos": [
+257,
+[
+"37",
+"50",
+"63",
+"145",
+"158",
+"171"
+]
+],
+"cambios_de_arma": [
+20,
+[
+"134p1",
+"325p1",
+"616p0",
+"2008p1",
+"2307p1",
+"2310p0"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+1049,
+[
+"259p1 r=0 a=10000",
+"260p1 r=8001 a=e000",
+"261p1 r=e002 a=c000",
+"262p1 r=12003 a=10000",
+"263p1 r=1a004 a=e000",
+"264p1 r=20005 a=c000"
+]
+],
+"akx3_crossX_borde_dcho": [
+134,
+[
+"1012p0 cx=140",
+"1013p0 cx=140",
+"1014p0 cx=140",
+"1015p0 cx=140",
+"1016p0 cx=140",
+"1017p0 cx=140"
+]
+],
+"salud_baja": [
+7,
+[
+"2290p1",
+"2818p0",
+"3962p0",
+"3963p0",
+"3964p0",
+"3965p0"
+]
+],
+"ajc7_knock_agachado": [
+1,
+[
+"2291p1"
+]
+],
+"ajd1_empieza_lanzamiento": [
+3,
+[
+"2299p1 w=3 td=8",
+"2721p0 w=3 td=8",
+"3839p0 w=3 td=8"
+]
+],
+"muertes": [
+1,
+[
+"2818p0"
+]
+],
+"knock_de_pie": [
+19,
+[
+"2874p0",
+"2875p0",
+"2876p0",
+"2877p0",
+"2878p0",
+"2879p0"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 51052544
+}
+},
+"t9f/vectores_t9_sin_locutor/pot_12_2_302/pot_12_2_302.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=302",
+"ultimo": 7199,
+"ev": {
+"cambios_de_arma": [
+24,
+[
+"11p0",
+"345p0",
+"1261p1",
+"1727p1",
+"2549p1",
+"2646p1"
+]
+],
+"disparos": [
+250,
+[
+"106",
+"119",
+"132",
+"145",
+"190",
+"203"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+1103,
+[
+"284p0 r=0 a=10000",
+"285p0 r=8001 a=e000",
+"286p0 r=e002 a=c000",
+"287p0 r=12003 a=10000",
+"288p0 r=1a004 a=e000",
+"289p0 r=20005 a=c000"
+]
+],
+"cerca_vivos": [
+8,
+[
+"847",
+"849",
+"853",
+"856",
+"859",
+"873"
+]
+],
+"ajd1_empieza_lanzamiento": [
+3,
+[
+"2638p1 w=3 td=8",
+"6120p1 w=3 td=8",
+"6784p0 w=3 td=8"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+],
+"akx3_crossX_borde_dcho": [
+5,
+[
+"4778p1 cx=140",
+"4779p1 cx=140",
+"4780p1 cx=140",
+"4781p1 cx=140",
+"4782p1 cx=140"
+]
+],
+"salud_baja": [
+2,
+[
+"5213p1",
+"5214p1"
+]
+],
+"muertes": [
+1,
+[
+"5214p1"
+]
+],
+"knock_de_pie": [
+8,
+[
+"5214p1",
+"5249p1",
+"5250p1",
+"5251p1",
+"5252p1",
+"5253p1"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 51380224,
+"empuje_max": 840274
+}
+},
+"t9b/apply/tipo_12_1_301/tipo_12_1_301.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=301",
+"ultimo": 7199,
+"ev": {
+"disparos": [
+471,
+[
+"98",
+"111",
+"124",
+"137",
+"150",
+"194"
+]
+],
+"akx3_crossX_borde_dcho": [
+99,
+[
+"449p1 cx=140",
+"450p1 cx=140",
+"451p1 cx=140",
+"452p1 cx=140",
+"453p1 cx=140",
+"454p1 cx=140"
+]
+],
+"cambios_de_arma": [
+20,
+[
+"474p1",
+"549p1",
+"770p1",
+"816p1",
+"867p0",
+"1424p0"
+]
+],
+"ajd1_empieza_lanzamiento": [
+3,
+[
+"808p1 w=3 td=8",
+"2327p0 w=3 td=8",
+"4476p1 w=3 td=8"
+]
+],
+"muertes": [
+2,
+[
+"904p1",
+"3436p1"
+]
+],
+"salud_baja": [
+29,
+[
+"904p1",
+"1256p1",
+"2429p0",
+"2430p0",
+"2431p0",
+"2432p0"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+2204,
+[
+"937p0 r=0 a=10000",
+"938p0 r=8001 a=e000",
+"939p0 r=e002 a=c000",
+"940p0 r=12003 a=10000",
+"941p0 r=1a004 a=e000",
+"942p0 r=20005 a=c000"
+]
+],
+"knock_de_pie": [
+22,
+[
+"965p1",
+"966p1",
+"967p1",
+"968p1",
+"969p1",
+"970p1"
+]
+],
+"cerca_vivos": [
+10,
+[
+"1190",
+"1222",
+"1233",
+"1268",
+"1269",
+"1270"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+8,
+[
+"1257p1",
+"1258p1",
+"1259p1",
+"1260p1",
+"1261p1",
+"1262p1"
+]
+],
+"ajc7_knock_agachado": [
+26,
+[
+"2430p0",
+"2431p0",
+"2432p0",
+"2433p0",
+"2434p0",
+"2435p0"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 10813440,
+"empuje_max": 1488310
+}
+},
+"t9f/vectores_t9_sin_locutor/pot_12_5_205/pot_12_5_205.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=205",
+"ultimo": 7199,
+"ev": {
+"disparos": [
+257,
+[
+"143",
+"198",
+"265",
+"278",
+"314",
+"327"
+]
+],
+"cambios_de_arma": [
+20,
+[
+"216p1",
+"383p1",
+"670p0",
+"704p1",
+"1279p0",
+"1830p1"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+1135,
+[
+"328p1 r=0 a=10000",
+"329p1 r=8001 a=e000",
+"330p1 r=e002 a=c000",
+"331p1 r=12003 a=10000",
+"332p1 r=1a004 a=e000",
+"333p1 r=20005 a=c000"
+]
+],
+"salud_baja": [
+8,
+[
+"669p1",
+"670p1",
+"3075p1",
+"3773p0",
+"4342p1",
+"4343p1"
+]
+],
+"muertes": [
+4,
+[
+"670p1",
+"3075p1",
+"3773p0",
+"4345p1"
+]
+],
+"knock_de_pie": [
+29,
+[
+"670p1",
+"705p1",
+"706p1",
+"707p1",
+"708p1",
+"709p1"
+]
+],
+"akx3_crossX_borde_dcho": [
+68,
+[
+"1116p1 cx=140",
+"1117p1 cx=140",
+"1118p1 cx=140",
+"1119p1 cx=140",
+"1120p1 cx=140",
+"1121p1 cx=140"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+],
+"ajd1_empieza_lanzamiento": [
+3,
+[
+"3676p0 w=3 td=8",
+"4246p1 w=3 td=8",
+"7046p0 w=3 td=8"
+]
+],
+"ahb5_pared": [
+12,
+[
+"3796p0 ba=28 sa=21",
+"3797p0 ba=28 sa=21",
+"3798p0 ba=28 sa=21",
+"4358p1 ba=27 sa=20",
+"4359p1 ba=27 sa=20",
+"4360p1 ba=27 sa=20"
+]
+],
+"ajc7_knock_agachado": [
+3,
+[
+"4343p1",
+"4344p1",
+"4345p1"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 6356992
+}
+},
+"t9f/vectores_t9_sin_locutor/pot_12_2_202/pot_12_2_202.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=202",
+"ultimo": 7199,
+"ev": {
+"disparos": [
+208,
+[
+"45",
+"58",
+"71",
+"239",
+"252",
+"261"
+]
+],
+"cambios_de_arma": [
+24,
+[
+"381p0",
+"437p0",
+"470p1",
+"547p0",
+"569p1",
+"643p0"
+]
+],
+"ajd1_empieza_lanzamiento": [
+3,
+[
+"635p0 w=3 td=8",
+"1489p1 w=3 td=8",
+"5636p1 w=3 td=8"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+893,
+[
+"922p0 r=0 a=10000",
+"923p0 r=8001 a=e000",
+"924p0 r=e002 a=c000",
+"925p0 r=12003 a=10000",
+"926p0 r=1a004 a=e000",
+"927p0 r=20005 a=c000"
+]
+],
+"akx3_crossX_borde_dcho": [
+71,
+[
+"1569p1 cx=140",
+"1570p1 cx=140",
+"1571p1 cx=140",
+"1572p1 cx=140",
+"1573p1 cx=140",
+"1574p1 cx=140"
+]
+],
+"salud_baja": [
+2,
+[
+"1585p1",
+"1586p1"
+]
+],
+"muertes": [
+1,
+[
+"1586p1"
+]
+],
+"ajc7_knock_agachado": [
+1,
+[
+"1586p1"
+]
+],
+"knock_de_pie": [
+7,
+[
+"1641p1",
+"1642p1",
+"1643p1",
+"1644p1",
+"1645p1",
+"1646p1"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+],
+"cerca_vivos": [
+2,
+[
+"6310",
+"6314"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 51052544,
+"empuje_max": 604307
+}
+},
+"t9b/potb/pot_12_5_305/pot_12_5_305.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=305",
+"ultimo": 7199,
+"ev": {
+"cambios_de_arma": [
+19,
+[
+"11p1",
+"101p1",
+"108p0",
+"1194p1",
+"1351p1",
+"3084p0"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+540,
+[
+"175p0 r=0 a=10000",
+"176p0 r=8001 a=e000",
+"177p0 r=e002 a=c000",
+"178p0 r=12003 a=10000",
+"179p0 r=1a004 a=e000",
+"180p0 r=20005 a=c000"
+]
+],
+"disparos": [
+159,
+[
+"175",
+"178",
+"181",
+"184",
+"187",
+"190"
+]
+],
+"cerca_vivos": [
+27,
+[
+"560",
+"561",
+"562",
+"563",
+"564",
+"565"
+]
+],
+"salud_baja": [
+6,
+[
+"653p1",
+"657p1",
+"1439p1",
+"1440p1",
+"1441p1",
+"5005p0"
+]
+],
+"ajc7_knock_agachado": [
+2,
+[
+"654p1",
+"658p1"
+]
+],
+"ajd1_empieza_lanzamiento": [
+2,
+[
+"1343p1 w=3 td=8",
+"3490p0 w=3 td=8"
+]
+],
+"knock_de_pie": [
+10,
+[
+"1440p1",
+"1441p1",
+"1494p1",
+"5052p0",
+"5053p0",
+"5054p0"
+]
+],
+"muertes": [
+2,
+[
+"1441p1",
+"5005p0"
+]
+],
+"ahb5_pared": [
+8,
+[
+"1457p1 ba=28 sa=21",
+"1458p1 ba=28 sa=21",
+"1459p1 ba=28 sa=21",
+"1460p1 ba=28 sa=21",
+"1461p1 ba=28 sa=21",
+"1462p1 ba=28 sa=21"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+],
+"akx3_crossX_borde_dcho": [
+12,
+[
+"4284p1 cx=140",
+"4285p1 cx=140",
+"4286p1 cx=140",
+"4287p1 cx=140",
+"4288p1 cx=140",
+"4289p1 cx=140"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 6356992,
+"empuje_max": 1328697
+}
+},
+"t9f/cob/pila_12_4/pila_12_4.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=0 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 6999,
+"ev": {
+"disparos": [
+112,
+[
+"84",
+"98",
+"112",
+"126",
+"140",
+"154"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 219414528
+}
+},
+"t9f/vectores_t9_sin_locutor/pot_12_5/pot_12_5.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=105",
+"ultimo": 7199,
+"ev": {
+"disparos": [
+219,
+[
+"100",
+"123",
+"126",
+"136",
+"139",
+"149"
+]
+],
+"cambios_de_arma": [
+25,
+[
+"254p0",
+"418p0",
+"498p0",
+"533p0",
+"2134p0",
+"2520p1"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+462,
+[
+"367p0 r=0 a=10000",
+"368p0 r=8001 a=e000",
+"369p0 r=e002 a=c000",
+"370p0 r=12003 a=10000",
+"371p0 r=1a004 a=e000",
+"372p0 r=20005 a=c000"
+]
+],
+"ajd1_empieza_lanzamiento": [
+3,
+[
+"525p0 w=3 td=8",
+"4331p1 w=3 td=8",
+"5244p1 w=3 td=8"
+]
+],
+"cerca_vivos": [
+21,
+[
+"1148",
+"1149",
+"1150",
+"1151",
+"1152",
+"1154"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+],
+"salud_baja": [
+4,
+[
+"4427p1",
+"4428p1",
+"4429p1",
+"4430p1"
+]
+],
+"ajc7_knock_agachado": [
+3,
+[
+"4428p1",
+"4429p1",
+"4430p1"
+]
+],
+"muertes": [
+1,
+[
+"4430p1"
+]
+],
+"ahb5_pared": [
+11,
+[
+"4432p1 ba=27 sa=20",
+"4433p1 ba=27 sa=20",
+"4434p1 ba=27 sa=20",
+"4435p1 ba=27 sa=20",
+"4436p1 ba=27 sa=20",
+"4437p1 ba=27 sa=20"
+]
+],
+"knock_de_pie": [
+7,
+[
+"4444p1",
+"4445p1",
+"4446p1",
+"4447p1",
+"4448p1",
+"4449p1"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 6619136,
+"empuje_max": 1684777
+}
+},
+"t9b/pot/pot_12_5_305/pot_12_5_305.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=305",
+"ultimo": 7199,
+"ev": {
+"cambios_de_arma": [
+19,
+[
+"11p1",
+"101p1",
+"108p0",
+"1194p1",
+"1351p1",
+"3084p0"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+540,
+[
+"175p0 r=0 a=10000",
+"176p0 r=8001 a=e000",
+"177p0 r=e002 a=c000",
+"178p0 r=12003 a=10000",
+"179p0 r=1a004 a=e000",
+"180p0 r=20005 a=c000"
+]
+],
+"disparos": [
+159,
+[
+"175",
+"178",
+"181",
+"184",
+"187",
+"190"
+]
+],
+"cerca_vivos": [
+27,
+[
+"560",
+"561",
+"562",
+"563",
+"564",
+"565"
+]
+],
+"salud_baja": [
+6,
+[
+"653p1",
+"657p1",
+"1439p1",
+"1440p1",
+"1441p1",
+"5005p0"
+]
+],
+"ajc7_knock_agachado": [
+2,
+[
+"654p1",
+"658p1"
+]
+],
+"ajd1_empieza_lanzamiento": [
+2,
+[
+"1343p1 w=3 td=8",
+"3490p0 w=3 td=8"
+]
+],
+"knock_de_pie": [
+10,
+[
+"1440p1",
+"1441p1",
+"1494p1",
+"5052p0",
+"5053p0",
+"5054p0"
+]
+],
+"muertes": [
+2,
+[
+"1441p1",
+"5005p0"
+]
+],
+"ahb5_pared": [
+8,
+[
+"1457p1 ba=28 sa=21",
+"1458p1 ba=28 sa=21",
+"1459p1 ba=28 sa=21",
+"1460p1 ba=28 sa=21",
+"1461p1 ba=28 sa=21",
+"1462p1 ba=28 sa=21"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+],
+"akx3_crossX_borde_dcho": [
+12,
+[
+"4284p1 cx=140",
+"4285p1 cx=140",
+"4286p1 cx=140",
+"4287p1 cx=140",
+"4288p1 cx=140",
+"4289p1 cx=140"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 6356992,
+"empuje_max": 1328697
+}
+},
+"t9f/cob/pila_12_3/pila_12_3.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=2 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 6999,
+"ev": {
+"disparos": [
+84,
+[
+"82",
+"96",
+"110",
+"124",
+"138",
+"152"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 57606144
+}
+},
+"t9e/pila/pila_12_4/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=3 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 7000,
+"ev": {
+"disparos": [
+86,
+[
+"84",
+"98",
+"112",
+"126",
+"140",
+"154"
+]
+],
+"cerca_vivos": [
+184,
+[
+"1873",
+"1874",
+"1875",
+"1876",
+"1877",
+"1878"
+]
+],
+"salud_baja": [
+10,
+[
+"2695p0",
+"2926p0",
+"3327p0",
+"3565p0",
+"5960p1",
+"6284p1"
+]
+],
+"knock_de_pie": [
+78,
+[
+"2696p0",
+"2697p0",
+"2698p0",
+"2699p0",
+"2700p0",
+"2701p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+78,
+[
+"2696p0",
+"2697p0",
+"2698p0",
+"2699p0",
+"2700p0",
+"2701p0"
+]
+],
+"muertes": [
+2,
+[
+"3565p0",
+"6687p1"
+]
+],
+"ajk4_muerto_a_menos_de_300": [
+69,
+[
+"3565 da=1 db=0 d=243",
+"3567 da=1 db=0 d=280",
+"3568 da=1 db=0 d=259",
+"3569 da=1 db=0 d=239",
+"3570 da=1 db=0 d=219",
+"3571 da=1 db=0 d=199"
+]
+],
+"ahb5_pared": [
+6,
+[
+"3587p0 ba=27 sa=20",
+"3588p0 ba=27 sa=20",
+"3589p0 ba=27 sa=20",
+"3590p0 ba=27 sa=20",
+"3591p0 ba=27 sa=20",
+"3592p0 ba=27 sa=20"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-1"
+]
+],
+"gana_jugador2": [
+1,
+[
+"3600"
+]
+],
+"air_vivo": [
+313,
+[
+"6688p0",
+"6689p0",
+"6690p0",
+"6691p0",
+"6692p0",
+"6693p0"
+]
+],
+"ajc14_numPowerups>0": [
+313,
+[
+"6688p0",
+"6689p0",
+"6690p0",
+"6691p0",
+"6692p0",
+"6693p0"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 25427968,
+"empuje_max": 2763602
+}
+},
+"t9f/vectores_t9_sin_locutor/pot_12_4_204/pot_12_4_204.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=0 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=204",
+"ultimo": 7199,
+"ev": {
+"disparos": [
+221,
+[
+"40",
+"53",
+"66",
+"77",
+"79",
+"90"
+]
+],
+"cambios_de_arma": [
+17,
+[
+"130p0",
+"183p0",
+"672p1",
+"905p1",
+"1871p0",
+"2083p0"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+669,
+[
+"724p1 r=0 a=10000",
+"725p1 r=8001 a=e000",
+"726p1 r=e002 a=c000",
+"727p1 r=12003 a=10000",
+"728p1 r=1a004 a=e000",
+"729p1 r=20005 a=c000"
+]
+],
+"ajd1_empieza_lanzamiento": [
+2,
+[
+"2075p0 w=3 td=8",
+"5828p0 w=3 td=8"
+]
+],
+"salud_baja": [
+6,
+[
+"2172p0",
+"2173p0",
+"6288p1",
+"6289p1",
+"6290p1",
+"6291p1"
+]
+],
+"muertes": [
+2,
+[
+"2173p0",
+"6291p1"
+]
+],
+"ajc7_knock_agachado": [
+4,
+[
+"2173p0",
+"6289p1",
+"6290p1",
+"6291p1"
+]
+],
+"knock_de_pie": [
+14,
+[
+"2249p0",
+"2250p0",
+"2251p0",
+"2252p0",
+"2253p0",
+"2254p0"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 220266496
+}
+},
+"t9e/pila/pila_12_3/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=2 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 7000,
+"ev": {
+"disparos": [
+84,
+[
+"82",
+"96",
+"110",
+"124",
+"138",
+"152"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 57606144
+}
+},
+"t9b/mata/mata_12_1/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 6000,
+"ev": {
+"disparos": [
+84,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"132"
+]
+],
+"cerca_vivos": [
+1696,
+[
+"143",
+"144",
+"145",
+"504",
+"505",
+"506"
+]
+],
+"salud_baja": [
+15,
+[
+"554p0",
+"568p0",
+"582p0",
+"596p0",
+"1421p0",
+"1659p0"
+]
+],
+"knock_de_pie": [
+118,
+[
+"555p0",
+"556p0",
+"557p0",
+"558p0",
+"559p0",
+"560p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+118,
+[
+"555p0",
+"556p0",
+"557p0",
+"558p0",
+"559p0",
+"560p0"
+]
+],
+"muertes": [
+2,
+[
+"1659p0",
+"4657p1"
+]
+],
+"ajk4_muerto_a_menos_de_300": [
+56,
+[
+"1659 da=1 db=0 d=280",
+"1660 da=1 db=0 d=280",
+"1661 da=1 db=0 d=249",
+"1662 da=1 db=0 d=219",
+"1663 da=1 db=0 d=188",
+"1664 da=1 db=0 d=157"
+]
+],
+"ajc14_numPowerups>0": [
+2508,
+[
+"1660p0",
+"1661p0",
+"1662p0",
+"1663p0",
+"1664p0",
+"1665p0"
+]
+],
+"force_acaba": [
+1,
+[
+"2913p0 otro=0"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-1"
+]
+],
+"gana_jugador2": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 51380224,
+"empuje_max": 2781991
+}
+},
+"t9e/pila/pila_12_5/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 6000,
+"ev": {
+"disparos": [
+87,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"140"
+]
+],
+"cerca_vivos": [
+577,
+[
+"192",
+"193",
+"194",
+"195",
+"196",
+"197"
+]
+],
+"salud_baja": [
+19,
+[
+"584p0",
+"826p0",
+"947p0",
+"1187p0",
+"1236p0",
+"1837p0"
+]
+],
+"knock_de_pie": [
+148,
+[
+"585p0",
+"586p0",
+"587p0",
+"588p0",
+"589p0",
+"590p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+148,
+[
+"585p0",
+"586p0",
+"587p0",
+"588p0",
+"589p0",
+"590p0"
+]
+],
+"muertes": [
+4,
+[
+"1236p0",
+"2074p0",
+"3527p0",
+"5303p1"
+]
+],
+"ajk4_muerto_a_menos_de_300": [
+119,
+[
+"1236 da=1 db=0 d=265",
+"2074 da=1 db=0 d=245",
+"2075 da=1 db=0 d=298",
+"2076 da=1 db=0 d=280",
+"2077 da=1 db=0 d=261",
+"2078 da=1 db=0 d=243"
+]
+],
+"blink_vivo": [
+1930,
+[
+"1237p1",
+"1238p1",
+"1239p1",
+"1240p1",
+"1241p1",
+"1242p1"
+]
+],
+"ajc14_numPowerups>0": [
+2627,
+[
+"1237p1",
+"1238p1",
+"1239p1",
+"1240p1",
+"1241p1",
+"1242p1"
+]
+],
+"ahb5_pared": [
+15,
+[
+"2097p0 ba=27 sa=20",
+"2098p0 ba=27 sa=20",
+"2099p0 ba=27 sa=20",
+"2100p0 ba=27 sa=20",
+"5316p1 ba=27 sa=20",
+"5317p1 ba=27 sa=20"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-3"
+]
+],
+"gana_jugador2": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 6356992,
+"empuje_max": 3163572
+}
+},
+"t9b/matav/mata2_12_2/mata2_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 5999,
+"ev": {
+"disparos": [
+84,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"132"
+]
+],
+"cerca_vivos": [
+1695,
+[
+"143",
+"144",
+"145",
+"504",
+"505",
+"506"
+]
+],
+"salud_baja": [
+15,
+[
+"554p0",
+"568p0",
+"582p0",
+"596p0",
+"1421p0",
+"1659p0"
+]
+],
+"knock_de_pie": [
+118,
+[
+"555p0",
+"556p0",
+"557p0",
+"558p0",
+"559p0",
+"560p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+118,
+[
+"555p0",
+"556p0",
+"557p0",
+"558p0",
+"559p0",
+"560p0"
+]
+],
+"muertes": [
+2,
+[
+"1659p0",
+"4657p1"
+]
+],
+"ajk4_muerto_a_menos_de_300": [
+56,
+[
+"1659 da=1 db=0 d=280",
+"1660 da=1 db=0 d=280",
+"1661 da=1 db=0 d=249",
+"1662 da=1 db=0 d=219",
+"1663 da=1 db=0 d=188",
+"1664 da=1 db=0 d=157"
+]
+],
+"ajc14_numPowerups>0": [
+2508,
+[
+"1660p0",
+"1661p0",
+"1662p0",
+"1663p0",
+"1664p0",
+"1665p0"
+]
+],
+"force_acaba": [
+1,
+[
+"2913p0 otro=0"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-1"
+]
+],
+"gana_jugador2": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 51380224,
+"empuje_max": 2781991
+}
+},
+"t9e/pila/pila_12_5s7/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 7000,
+"ev": {
+"disparos": [
+56,
+[
+"82",
+"96",
+"110",
+"124",
+"138",
+"152"
+]
+],
+"cerca_vivos": [
+108,
+[
+"266",
+"267",
+"268",
+"269",
+"270",
+"271"
+]
+],
+"salud_baja": [
+6,
+[
+"440p0",
+"1895p0",
+"2523p0",
+"2687p0",
+"2775p0",
+"2848p0"
+]
+],
+"knock_de_pie": [
+47,
+[
+"441p0",
+"442p0",
+"443p0",
+"444p0",
+"445p0",
+"446p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+47,
+[
+"441p0",
+"442p0",
+"443p0",
+"444p0",
+"445p0",
+"446p0"
+]
+],
+"muertes": [
+1,
+[
+"2848p0"
+]
+],
+"ajk4_muerto_a_menos_de_300": [
+16,
+[
+"2848 da=1 db=0 d=245",
+"2849 da=1 db=0 d=279",
+"2850 da=1 db=0 d=239",
+"2851 da=1 db=0 d=199",
+"2852 da=1 db=0 d=159",
+"2853 da=1 db=0 d=119"
+]
+],
+"air_vivo": [
+1256,
+[
+"2849p1",
+"2850p1",
+"2851p1",
+"2852p1",
+"2853p1",
+"2854p1"
+]
+],
+"ajc14_numPowerups>0": [
+1256,
+[
+"2849p1",
+"2850p1",
+"2851p1",
+"2852p1",
+"2853p1",
+"2854p1"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-1"
+]
+],
+"gana_jugador2": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 6356992,
+"empuje_max": 2609669
+}
+},
+"t9f/cob/pila_12_5s7/pila_12_5s7.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 6999,
+"ev": {
+"disparos": [
+56,
+[
+"82",
+"96",
+"110",
+"124",
+"138",
+"152"
+]
+],
+"cerca_vivos": [
+108,
+[
+"266",
+"267",
+"268",
+"269",
+"270",
+"271"
+]
+],
+"salud_baja": [
+6,
+[
+"440p0",
+"1895p0",
+"2523p0",
+"2687p0",
+"2775p0",
+"2848p0"
+]
+],
+"knock_de_pie": [
+47,
+[
+"441p0",
+"442p0",
+"443p0",
+"444p0",
+"445p0",
+"446p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+47,
+[
+"441p0",
+"442p0",
+"443p0",
+"444p0",
+"445p0",
+"446p0"
+]
+],
+"muertes": [
+1,
+[
+"2848p0"
+]
+],
+"ajk4_muerto_a_menos_de_300": [
+16,
+[
+"2848 da=1 db=0 d=245",
+"2849 da=1 db=0 d=279",
+"2850 da=1 db=0 d=239",
+"2851 da=1 db=0 d=199",
+"2852 da=1 db=0 d=159",
+"2853 da=1 db=0 d=119"
+]
+],
+"air_vivo": [
+1256,
+[
+"2849p1",
+"2850p1",
+"2851p1",
+"2852p1",
+"2853p1",
+"2854p1"
+]
+],
+"ajc14_numPowerups>0": [
+1256,
+[
+"2849p1",
+"2850p1",
+"2851p1",
+"2852p1",
+"2853p1",
+"2854p1"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-1"
+]
+],
+"gana_jugador2": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 6356992,
+"empuje_max": 2609669
+}
+},
+"t9e/expira/expira_12_5_2729/expira_12_5_2729.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 5999,
+"ev": {
+"disparos": [
+87,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"140"
+]
+],
+"cerca_vivos": [
+577,
+[
+"192",
+"193",
+"194",
+"195",
+"196",
+"197"
+]
+],
+"salud_baja": [
+19,
+[
+"584p0",
+"826p0",
+"947p0",
+"1187p0",
+"1236p0",
+"1837p0"
+]
+],
+"knock_de_pie": [
+148,
+[
+"585p0",
+"586p0",
+"587p0",
+"588p0",
+"589p0",
+"590p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+148,
+[
+"585p0",
+"586p0",
+"587p0",
+"588p0",
+"589p0",
+"590p0"
+]
+],
+"muertes": [
+4,
+[
+"1236p0",
+"2074p0",
+"3527p0",
+"5303p1"
+]
+],
+"ajk4_muerto_a_menos_de_300": [
+119,
+[
+"1236 da=1 db=0 d=265",
+"2074 da=1 db=0 d=245",
+"2075 da=1 db=0 d=298",
+"2076 da=1 db=0 d=280",
+"2077 da=1 db=0 d=261",
+"2078 da=1 db=0 d=243"
+]
+],
+"blink_vivo": [
+1930,
+[
+"1237p1",
+"1238p1",
+"1239p1",
+"1240p1",
+"1241p1",
+"1242p1"
+]
+],
+"ajc14_numPowerups>0": [
+2626,
+[
+"1237p1",
+"1238p1",
+"1239p1",
+"1240p1",
+"1241p1",
+"1242p1"
+]
+],
+"ahb5_pared": [
+15,
+[
+"2097p0 ba=27 sa=20",
+"2098p0 ba=27 sa=20",
+"2099p0 ba=27 sa=20",
+"2100p0 ba=27 sa=20",
+"5316p1 ba=27 sa=20",
+"5317p1 ba=27 sa=20"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-3"
+]
+],
+"gana_jugador2": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 6356992,
+"empuje_max": 3163572
+}
+},
+"t9b/mata/mata_12_2/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=2 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 6000,
+"ev": {
+"disparos": [
+91,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"132"
+]
+],
+"salud_baja": [
+9,
+[
+"329p0",
+"343p0",
+"511p0",
+"4613p1",
+"4627p1",
+"5550p1"
+]
+],
+"knock_de_pie": [
+72,
+[
+"330p0",
+"331p0",
+"332p0",
+"333p0",
+"334p0",
+"335p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+72,
+[
+"330p0",
+"331p0",
+"332p0",
+"333p0",
+"334p0",
+"335p0"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+],
+"cerca_vivos": [
+439,
+[
+"5516",
+"5517",
+"5518",
+"5519",
+"5520",
+"5537"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 57606144,
+"empuje_max": 2420113
+}
+},
+"t9b/matav/mata2_12_3/mata2_12_3.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=2 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 5999,
+"ev": {
+"disparos": [
+91,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"132"
+]
+],
+"salud_baja": [
+9,
+[
+"329p0",
+"343p0",
+"511p0",
+"4613p1",
+"4627p1",
+"5550p1"
+]
+],
+"knock_de_pie": [
+72,
+[
+"330p0",
+"331p0",
+"332p0",
+"333p0",
+"334p0",
+"335p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+72,
+[
+"330p0",
+"331p0",
+"332p0",
+"333p0",
+"334p0",
+"335p0"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+],
+"cerca_vivos": [
+439,
+[
+"5516",
+"5517",
+"5518",
+"5519",
+"5520",
+"5537"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 57606144,
+"empuje_max": 2420113
+}
+},
+"t9c/e4/prueba/t.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 6000,
+"ev": {
+"disparos": [
+119,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"132"
+]
+],
+"cerca_vivos": [
+791,
+[
+"642",
+"643",
+"644",
+"645",
+"646",
+"1270"
+]
+],
+"ajk1_ahm1_empuje>tope(fin de paso)": [
+12,
+[
+"1280 px=3efc00 pz=2784e9 d=99ea15",
+"1290 px=2217da pz=369220 d=af219b",
+"1295 px=213dfc pz=3a43e7 d=a95f7a",
+"1300 px=11e9c2 pz=34fa58 d=c2fdc9",
+"1304 px=9f427 pz=47d30c d=a5eaae",
+"1307 px=a6938 pz=53a760 d=8d4ab9"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 50790400,
+"empuje_max": 7431823
+}
+},
+"t9b/mata/mata_12_4/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 6000,
+"ev": {
+"disparos": [
+112,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"140"
+]
+],
+"cerca_vivos": [
+908,
+[
+"192",
+"193",
+"194",
+"195",
+"196",
+"197"
+]
+],
+"salud_baja": [
+13,
+[
+"584p0",
+"1252p0",
+"1397p0",
+"1474p0",
+"1545p0",
+"2570p0"
+]
+],
+"knock_de_pie": [
+101,
+[
+"585p0",
+"586p0",
+"587p0",
+"588p0",
+"589p0",
+"590p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+101,
+[
+"585p0",
+"586p0",
+"587p0",
+"588p0",
+"589p0",
+"590p0"
+]
+],
+"muertes": [
+3,
+[
+"1545p0",
+"2904p0",
+"4593p1"
+]
+],
+"ajk4_muerto_a_menos_de_300": [
+29,
+[
+"1545 da=1 db=0 d=246",
+"1546 da=1 db=0 d=285",
+"1547 da=1 db=0 d=251",
+"1548 da=1 db=0 d=217",
+"1549 da=1 db=0 d=183",
+"1550 da=1 db=0 d=148"
+]
+],
+"ajc14_numPowerups>0": [
+3105,
+[
+"1546p1",
+"1547p1",
+"1548p1",
+"1549p1",
+"1550p1",
+"1551p1"
+]
+],
+"ajk1_ahm1_empuje>tope(fin de paso)": [
+12,
+[
+"2141 px=2fa96a pz=4586cd d=84aecf",
+"2142 px=19e45d pz=4d7c18 d=8a5053",
+"2143 px=82cb4 pz=5c0631 d=80fd0b",
+"2144 px=d4a0a pz=5a899f d=7d87e2",
+"2145 px=1c0a9e pz=49b574 d=8f470f",
+"2146 px=29e4f3 pz=3fb82a d=956a79"
+]
+],
+"ahb5_pared": [
+22,
+[
+"2906p0 ba=27 sa=20",
+"2907p0 ba=27 sa=20",
+"2908p0 ba=27 sa=20",
+"2909p0 ba=27 sa=20",
+"2910p0 ba=27 sa=20",
+"2911p0 ba=27 sa=20"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-2"
+]
+],
+"gana_jugador2": [
+1,
+[
+"3600"
+]
+],
+"dano_updown_activo": [
+1222,
+[
+"4594p1 pf=40",
+"4595p1 pf=40",
+"4596p1 pf=40",
+"4597p1 pf=40",
+"4598p1 pf=40",
+"4599p1 pf=40"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 6356992,
+"empuje_max": 6030897
+}
+},
+"t9b/matav/mata2_12_4/mata2_12_4.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=0 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 5999,
+"ev": {
+"disparos": [
+140,
+[
+"64",
+"78",
+"92",
+"106",
+"120",
+"134"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 219480064
+}
+},
+"t9b/matav/mata2_12_5/mata2_12_5.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 5999,
+"ev": {
+"disparos": [
+112,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"140"
+]
+],
+"cerca_vivos": [
+908,
+[
+"192",
+"193",
+"194",
+"195",
+"196",
+"197"
+]
+],
+"salud_baja": [
+13,
+[
+"584p0",
+"1252p0",
+"1397p0",
+"1474p0",
+"1545p0",
+"2570p0"
+]
+],
+"knock_de_pie": [
+101,
+[
+"585p0",
+"586p0",
+"587p0",
+"588p0",
+"589p0",
+"590p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+101,
+[
+"585p0",
+"586p0",
+"587p0",
+"588p0",
+"589p0",
+"590p0"
+]
+],
+"muertes": [
+3,
+[
+"1545p0",
+"2904p0",
+"4593p1"
+]
+],
+"ajk4_muerto_a_menos_de_300": [
+29,
+[
+"1545 da=1 db=0 d=246",
+"1546 da=1 db=0 d=285",
+"1547 da=1 db=0 d=251",
+"1548 da=1 db=0 d=217",
+"1549 da=1 db=0 d=183",
+"1550 da=1 db=0 d=148"
+]
+],
+"ajc14_numPowerups>0": [
+3105,
+[
+"1546p1",
+"1547p1",
+"1548p1",
+"1549p1",
+"1550p1",
+"1551p1"
+]
+],
+"ajk1_ahm1_empuje>tope(fin de paso)": [
+12,
+[
+"2141 px=2fa96a pz=4586cd d=84aecf",
+"2142 px=19e45d pz=4d7c18 d=8a5053",
+"2143 px=82cb4 pz=5c0631 d=80fd0b",
+"2144 px=d4a0a pz=5a899f d=7d87e2",
+"2145 px=1c0a9e pz=49b574 d=8f470f",
+"2146 px=29e4f3 pz=3fb82a d=956a79"
+]
+],
+"ahb5_pared": [
+22,
+[
+"2906p0 ba=27 sa=20",
+"2907p0 ba=27 sa=20",
+"2908p0 ba=27 sa=20",
+"2909p0 ba=27 sa=20",
+"2910p0 ba=27 sa=20",
+"2911p0 ba=27 sa=20"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-2"
+]
+],
+"gana_jugador2": [
+1,
+[
+"3600"
+]
+],
+"dano_updown_activo": [
+1222,
+[
+"4594p1 pf=40",
+"4595p1 pf=40",
+"4596p1 pf=40",
+"4597p1 pf=40",
+"4598p1 pf=40",
+"4599p1 pf=40"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 6356992,
+"empuje_max": 6030897
+}
+},
+"t9b/rec/rec_12_1/rec_12_1.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 4999,
+"ev": {
+"disparos": [
+112,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"132"
+]
+],
+"cerca_vivos": [
+14,
+[
+"647",
+"648",
+"649",
+"650",
+"651",
+"652"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 10813440,
+"empuje_max": 765422
+}
+},
+"t9b/apply/mata2_12_6/mata2_12_6.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=3 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 5999,
+"ev": {
+"disparos": [
+56,
+[
+"64",
+"78",
+"92",
+"106",
+"120",
+"134"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 25690112
+}
+},
+"t9b/radar/radar_12_3/radar_12_3.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=2 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 4999,
+"ev": {
+"disparos": [
+56,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"132"
+]
+],
+"salud_baja": [
+7,
+[
+"329p0",
+"343p0",
+"3003p1",
+"4159p0",
+"4174p0",
+"4202p0"
+]
+],
+"knock_de_pie": [
+55,
+[
+"330p0",
+"331p0",
+"332p0",
+"333p0",
+"334p0",
+"335p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+55,
+[
+"330p0",
+"331p0",
+"332p0",
+"333p0",
+"334p0",
+"335p0"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+],
+"cerca_vivos": [
+620,
+[
+"3652",
+"3654",
+"3655",
+"3656",
+"3657",
+"3658"
+]
+],
+"ajk1_ahm1_empuje>tope(fin de paso)": [
+59,
+[
+"4504 px=39cd3b pz=6382a d=c4ea9b",
+"4505 px=478e72 pz=aad0 d=ae0822",
+"4506 px=4ff588 pz=160fb d=9e963e",
+"4507 px=5a9f74 pz=7a6a d=8af92f",
+"4508 px=640892 pz=4eba d=7605f8",
+"4509 px=570307 pz=1175f d=90f637"
+]
+],
+"muertes": [
+1,
+[
+"4936p0"
+]
+],
+"ajk4_muerto_a_menos_de_300": [
+1,
+[
+"4936 da=1 db=0 d=285"
+]
+],
+"ajc14_numPowerups>0": [
+63,
+[
+"4937p1",
+"4938p1",
+"4939p1",
+"4940p1",
+"4941p1",
+"4942p1"
+]
+],
+"dano_updown_activo": [
+63,
+[
+"4937p1 pf=40",
+"4938p1 pf=40",
+"4939p1 pf=40",
+"4940p1 pf=40",
+"4941p1 pf=40",
+"4942p1 pf=40"
+]
+],
+"ahb5_pared": [
+11,
+[
+"4953p0 ba=27 sa=20",
+"4954p0 ba=27 sa=20",
+"4955p0 ba=27 sa=20",
+"4956p0 ba=27 sa=20",
+"4957p0 ba=27 sa=20",
+"4958p0 ba=27 sa=20"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 57606144,
+"empuje_max": 8388559
+}
+},
+"t9b/mata/mata_12_5/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 6000,
+"ev": {
+"disparos": [
+58,
+[
+"64",
+"78",
+"92",
+"106",
+"120",
+"134"
+]
+],
+"salud_baja": [
+8,
+[
+"616p1",
+"981p1",
+"995p1",
+"1009p1",
+"1022p1",
+"1036p1"
+]
+],
+"knock_de_pie": [
+64,
+[
+"617p1",
+"618p1",
+"619p1",
+"620p1",
+"621p1",
+"622p1"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+64,
+[
+"617p1",
+"618p1",
+"619p1",
+"620p1",
+"621p1",
+"622p1"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 10813440
+}
+},
+"t9b/rec/rec_12_2/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=2 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 5000,
+"ev": {
+"disparos": [
+56,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"132"
+]
+],
+"salud_baja": [
+7,
+[
+"329p0",
+"343p0",
+"3003p1",
+"4159p0",
+"4174p0",
+"4202p0"
+]
+],
+"knock_de_pie": [
+55,
+[
+"330p0",
+"331p0",
+"332p0",
+"333p0",
+"334p0",
+"335p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+55,
+[
+"330p0",
+"331p0",
+"332p0",
+"333p0",
+"334p0",
+"335p0"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+],
+"cerca_vivos": [
+620,
+[
+"3652",
+"3654",
+"3655",
+"3656",
+"3657",
+"3658"
+]
+],
+"ajk1_ahm1_empuje>tope(fin de paso)": [
+59,
+[
+"4504 px=39cd3b pz=6382a d=c4ea9b",
+"4505 px=478e72 pz=aad0 d=ae0822",
+"4506 px=4ff588 pz=160fb d=9e963e",
+"4507 px=5a9f74 pz=7a6a d=8af92f",
+"4508 px=640892 pz=4eba d=7605f8",
+"4509 px=570307 pz=1175f d=90f637"
+]
+],
+"muertes": [
+1,
+[
+"4936p0"
+]
+],
+"ajk4_muerto_a_menos_de_300": [
+1,
+[
+"4936 da=1 db=0 d=285"
+]
+],
+"ajc14_numPowerups>0": [
+64,
+[
+"4937p1",
+"4938p1",
+"4939p1",
+"4940p1",
+"4941p1",
+"4942p1"
+]
+],
+"dano_updown_activo": [
+64,
+[
+"4937p1 pf=40",
+"4938p1 pf=40",
+"4939p1 pf=40",
+"4940p1 pf=40",
+"4941p1 pf=40",
+"4942p1 pf=40"
+]
+],
+"ahb5_pared": [
+11,
+[
+"4953p0 ba=27 sa=20",
+"4954p0 ba=27 sa=20",
+"4955p0 ba=27 sa=20",
+"4956p0 ba=27 sa=20",
+"4957p0 ba=27 sa=20",
+"4958p0 ba=27 sa=20"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 57606144,
+"empuje_max": 8388559
+}
+},
+"t9b/mata/mata_12_3/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=3 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 6000,
+"ev": {
+"disparos": [
+56,
+[
+"64",
+"78",
+"92",
+"106",
+"120",
+"134"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 25362432
+}
+},
+"t9e/expira/expira_12_2_1292/expira_12_2_1292.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 5999,
+"ev": {
+"disparos": [
+56,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"132"
+]
+],
+"cerca_vivos": [
+173,
+[
+"143",
+"144",
+"145",
+"504",
+"505",
+"506"
+]
+],
+"salud_baja": [
+10,
+[
+"554p0",
+"568p0",
+"582p0",
+"596p0",
+"610p0",
+"632p0"
+]
+],
+"knock_de_pie": [
+78,
+[
+"555p0",
+"556p0",
+"557p0",
+"558p0",
+"559p0",
+"560p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+78,
+[
+"555p0",
+"556p0",
+"557p0",
+"558p0",
+"559p0",
+"560p0"
+]
+],
+"muertes": [
+2,
+[
+"632p0",
+"1236p0"
+]
+],
+"ajk4_muerto_a_menos_de_300": [
+18,
+[
+"632 da=1 db=0 d=282",
+"673 da=1 db=0 d=292",
+"674 da=1 db=0 d=261",
+"675 da=1 db=0 d=226",
+"676 da=1 db=0 d=192",
+"677 da=1 db=0 d=159"
+]
+],
+"ajc14_numPowerups>0": [
+1313,
+[
+"633p0",
+"634p0",
+"635p0",
+"636p0",
+"637p0",
+"638p0"
+]
+],
+"dano_updown_activo": [
+659,
+[
+"633p0 pf=80",
+"634p0 pf=80",
+"635p0 pf=80",
+"636p0 pf=80",
+"637p0 pf=80",
+"638p0 pf=80"
+]
+],
+"herido_con_damage_updown_propio": [
+4,
+[
+"943p0",
+"1066p0",
+"1185p0",
+"1236p0"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-2"
+]
+],
+"gana_jugador2": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 50724864,
+"empuje_max": 2531873
+}
+},
+"t9e/pila/pila_12_2/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 6000,
+"ev": {
+"disparos": [
+56,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"132"
+]
+],
+"cerca_vivos": [
+173,
+[
+"143",
+"144",
+"145",
+"504",
+"505",
+"506"
+]
+],
+"salud_baja": [
+10,
+[
+"554p0",
+"568p0",
+"582p0",
+"596p0",
+"610p0",
+"632p0"
+]
+],
+"knock_de_pie": [
+78,
+[
+"555p0",
+"556p0",
+"557p0",
+"558p0",
+"559p0",
+"560p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+78,
+[
+"555p0",
+"556p0",
+"557p0",
+"558p0",
+"559p0",
+"560p0"
+]
+],
+"muertes": [
+2,
+[
+"632p0",
+"1236p0"
+]
+],
+"ajk4_muerto_a_menos_de_300": [
+18,
+[
+"632 da=1 db=0 d=282",
+"673 da=1 db=0 d=292",
+"674 da=1 db=0 d=261",
+"675 da=1 db=0 d=226",
+"676 da=1 db=0 d=192",
+"677 da=1 db=0 d=159"
+]
+],
+"ajc14_numPowerups>0": [
+1313,
+[
+"633p0",
+"634p0",
+"635p0",
+"636p0",
+"637p0",
+"638p0"
+]
+],
+"dano_updown_activo": [
+659,
+[
+"633p0 pf=80",
+"634p0 pf=80",
+"635p0 pf=80",
+"636p0 pf=80",
+"637p0 pf=80",
+"638p0 pf=80"
+]
+],
+"herido_con_damage_updown_propio": [
+4,
+[
+"943p0",
+"1066p0",
+"1185p0",
+"1236p0"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-2"
+]
+],
+"gana_jugador2": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 50724864,
+"empuje_max": 2531873
+}
+},
+"t9f/vectores_t9_sin_locutor/azar_12_4/azar_12_4.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=0 personaje1=1 personaje2=0 limite=0 armas=0 dificultad=1 semilla=14",
+"ultimo": 3599,
+"ev": {
+"disparos": [
+193,
+[
+"93",
+"106",
+"119",
+"209",
+"212",
+"215"
+]
+],
+"cambios_de_arma": [
+17,
+[
+"151p0",
+"575p1",
+"697p1",
+"865p1",
+"926p1",
+"1113p1"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+805,
+[
+"209p0 r=0 a=10000",
+"210p0 r=8001 a=e000",
+"211p0 r=e002 a=c000",
+"212p0 r=12003 a=10000",
+"213p0 r=1a004 a=e000",
+"214p0 r=20005 a=c000"
+]
+],
+"akx3_crossX_borde_dcho": [
+43,
+[
+"633p0 cx=140",
+"634p0 cx=140",
+"635p0 cx=140",
+"636p0 cx=140",
+"637p0 cx=140",
+"1161p0 cx=140"
+]
+],
+"ajd1_empieza_lanzamiento": [
+3,
+[
+"918p1 w=3 td=8",
+"2702p0 w=3 td=8",
+"3056p1 w=3 td=8"
+]
+],
+"salud_baja": [
+25,
+[
+"1014p1",
+"1015p1",
+"1016p1",
+"1017p1",
+"1018p1",
+"1019p1"
+]
+],
+"ajc7_knock_agachado": [
+21,
+[
+"1015p1",
+"1016p1",
+"1017p1",
+"1018p1",
+"1019p1",
+"1020p1"
+]
+],
+"knock_de_pie": [
+23,
+[
+"1035p1",
+"1036p1",
+"1037p1",
+"1038p1",
+"1039p1",
+"1040p1"
+]
+],
+"muertes": [
+2,
+[
+"1650p1",
+"3153p1"
+]
+],
+"ahb5_pared": [
+14,
+[
+"3161p1 ba=28 sa=21",
+"3162p1 ba=28 sa=21",
+"3163p1 ba=28 sa=21",
+"3164p1 ba=28 sa=21",
+"3165p1 ba=28 sa=21",
+"3166p1 ba=28 sa=21"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 0)"
+],
+"cheatsOn": [
+"0"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 219676672
+}
+},
+"t9f/vectores_t9_sin_locutor/azar_12_1/azar_12_1.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 dificultad=1 semilla=11",
+"ultimo": 3599,
+"ev": {
+"disparos": [
+176,
+[
+"83",
+"96",
+"109",
+"112",
+"125",
+"138"
+]
+],
+"akx3_crossX_borde_dcho": [
+31,
+[
+"381p0 cx=140",
+"382p0 cx=140",
+"383p0 cx=140",
+"384p0 cx=140",
+"385p0 cx=140",
+"386p0 cx=140"
+]
+],
+"cambios_de_arma": [
+8,
+[
+"456p1",
+"791p0",
+"1216p1",
+"1774p0",
+"2212p0",
+"2296p1"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+659,
+[
+"516p1 r=0 a=10000",
+"517p1 r=8001 a=e000",
+"518p1 r=e002 a=c000",
+"519p1 r=12003 a=10000",
+"520p1 r=1a004 a=e000",
+"521p1 r=20005 a=c000"
+]
+],
+"ajd1_empieza_lanzamiento": [
+1,
+[
+"2406p0 w=3 td=8"
+]
+],
+"salud_baja": [
+4,
+[
+"2503p0",
+"2504p0",
+"2505p0",
+"2506p0"
+]
+],
+"knock_de_pie": [
+10,
+[
+"2504p0",
+"2505p0",
+"2506p0",
+"2526p0",
+"2527p0",
+"2528p0"
+]
+],
+"muertes": [
+1,
+[
+"2506p0"
+]
+],
+"ahb5_pared": [
+11,
+[
+"2514p0 ba=27 sa=20",
+"2515p0 ba=27 sa=20",
+"2516p0 ba=27 sa=20",
+"2517p0 ba=27 sa=20",
+"2518p0 ba=27 sa=20",
+"2519p0 ba=27 sa=20"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 0)"
+],
+"cheatsOn": [
+"0"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 10813440
+}
+},
+"t9f/vectores_t9_sin_locutor/azar_12_5/azar_12_5.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 dificultad=1 semilla=15",
+"ultimo": 3599,
+"ev": {
+"disparos": [
+163,
+[
+"128",
+"141",
+"205",
+"218",
+"231",
+"244"
+]
+],
+"akx3_crossX_borde_dcho": [
+49,
+[
+"279p0 cx=140",
+"280p0 cx=140",
+"281p0 cx=140",
+"282p0 cx=140",
+"283p0 cx=140",
+"289p0 cx=140"
+]
+],
+"cambios_de_arma": [
+12,
+[
+"283p0",
+"457p0",
+"507p0",
+"537p0",
+"1146p1",
+"1259p0"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+511,
+[
+"404p0 r=0 a=10000",
+"405p0 r=8001 a=e000",
+"406p0 r=e002 a=c000",
+"407p0 r=12003 a=10000",
+"408p0 r=1a004 a=e000",
+"409p0 r=20005 a=c000"
+]
+],
+"ajd1_empieza_lanzamiento": [
+1,
+[
+"529p0 w=3 td=8"
+]
+],
+"cerca_vivos": [
+4,
+[
+"1213",
+"1214",
+"1216",
+"1218"
+]
+],
+"salud_baja": [
+2,
+[
+"1329p1",
+"2578p1"
+]
+],
+"ajc7_knock_agachado": [
+1,
+[
+"1330p1"
+]
+],
+"muertes": [
+1,
+[
+"2578p1"
+]
+],
+"knock_de_pie": [
+7,
+[
+"2635p1",
+"2636p1",
+"2637p1",
+"2638p1",
+"2639p1",
+"2640p1"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 0)"
+],
+"cheatsOn": [
+"0"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 6356992,
+"empuje_max": 1156321
+}
+},
+"t9b/dig/dig_12_5/dig_12_5.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=15",
+"ultimo": 3599,
+"ev": {
+"disparos": [
+156,
+[
+"128",
+"141",
+"205",
+"218",
+"231",
+"244"
+]
+],
+"akx3_crossX_borde_dcho": [
+49,
+[
+"279p0 cx=140",
+"280p0 cx=140",
+"281p0 cx=140",
+"282p0 cx=140",
+"283p0 cx=140",
+"289p0 cx=140"
+]
+],
+"cambios_de_arma": [
+13,
+[
+"283p0",
+"457p0",
+"507p0",
+"537p0",
+"1146p1",
+"1259p0"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+511,
+[
+"404p0 r=0 a=10000",
+"405p0 r=8001 a=e000",
+"406p0 r=e002 a=c000",
+"407p0 r=12003 a=10000",
+"408p0 r=1a004 a=e000",
+"409p0 r=20005 a=c000"
+]
+],
+"ajd1_empieza_lanzamiento": [
+2,
+[
+"529p0 w=3 td=8",
+"2749p1 w=3 td=8"
+]
+],
+"cerca_vivos": [
+23,
+[
+"1077",
+"1078",
+"1079",
+"1080",
+"1081",
+"1082"
+]
+],
+"salud_baja": [
+15,
+[
+"1336p1",
+"2845p1",
+"2846p1",
+"2847p1",
+"2848p1",
+"2866p0"
+]
+],
+"ajc7_knock_agachado": [
+14,
+[
+"1337p1",
+"2846p1",
+"2847p1",
+"2848p1",
+"2867p0",
+"2868p0"
+]
+],
+"muertes": [
+1,
+[
+"2848p1"
+]
+],
+"knock_de_pie": [
+7,
+[
+"2901p1",
+"2902p1",
+"2903p1",
+"2904p1",
+"2905p1",
+"2906p1"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 6356992,
+"empuje_max": 885328
+}
+},
+"t9b/dig/dig_12_1/dig_12_1.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=11",
+"ultimo": 3599,
+"ev": {
+"disparos": [
+178,
+[
+"83",
+"96",
+"109",
+"112",
+"125",
+"138"
+]
+],
+"akx3_crossX_borde_dcho": [
+31,
+[
+"381p0 cx=140",
+"382p0 cx=140",
+"383p0 cx=140",
+"384p0 cx=140",
+"385p0 cx=140",
+"386p0 cx=140"
+]
+],
+"cambios_de_arma": [
+8,
+[
+"456p1",
+"791p0",
+"1216p1",
+"1774p0",
+"2212p0",
+"2296p1"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+659,
+[
+"516p1 r=0 a=10000",
+"517p1 r=8001 a=e000",
+"518p1 r=e002 a=c000",
+"519p1 r=12003 a=10000",
+"520p1 r=1a004 a=e000",
+"521p1 r=20005 a=c000"
+]
+],
+"ajd1_empieza_lanzamiento": [
+1,
+[
+"2406p0 w=3 td=8"
+]
+],
+"salud_baja": [
+25,
+[
+"2508p0",
+"2509p0",
+"2510p0",
+"2511p0",
+"2512p0",
+"2513p0"
+]
+],
+"knock_de_pie": [
+32,
+[
+"2509p0",
+"2510p0",
+"2511p0",
+"2512p0",
+"2513p0",
+"2514p0"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 10813440
+}
+},
+"t9f/vectores_t9_sin_locutor/reinicio_12_1_2524/reinicio_12_1_2524.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 dificultad=1 semilla=11",
+"ultimo": 3599,
+"ev": {
+"disparos": [
+176,
+[
+"83",
+"96",
+"109",
+"112",
+"125",
+"138"
+]
+],
+"akx3_crossX_borde_dcho": [
+31,
+[
+"381p0 cx=140",
+"382p0 cx=140",
+"383p0 cx=140",
+"384p0 cx=140",
+"385p0 cx=140",
+"386p0 cx=140"
+]
+],
+"cambios_de_arma": [
+8,
+[
+"456p1",
+"791p0",
+"1216p1",
+"1774p0",
+"2212p0",
+"2296p1"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+659,
+[
+"516p1 r=0 a=10000",
+"517p1 r=8001 a=e000",
+"518p1 r=e002 a=c000",
+"519p1 r=12003 a=10000",
+"520p1 r=1a004 a=e000",
+"521p1 r=20005 a=c000"
+]
+],
+"ajd1_empieza_lanzamiento": [
+1,
+[
+"2406p0 w=3 td=8"
+]
+],
+"salud_baja": [
+4,
+[
+"2503p0",
+"2504p0",
+"2505p0",
+"2506p0"
+]
+],
+"knock_de_pie": [
+10,
+[
+"2504p0",
+"2505p0",
+"2506p0",
+"2526p0",
+"2527p0",
+"2528p0"
+]
+],
+"muertes": [
+1,
+[
+"2506p0"
+]
+],
+"ahb5_pared": [
+11,
+[
+"2514p0 ba=27 sa=20",
+"2515p0 ba=27 sa=20",
+"2516p0 ba=27 sa=20",
+"2517p0 ba=27 sa=20",
+"2518p0 ba=27 sa=20",
+"2519p0 ba=27 sa=20"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 0)"
+],
+"cheatsOn": [
+"0"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 10813440
+}
+},
+"t9b/dig/dig_12_4/dig_12_4.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=0 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=14",
+"ultimo": 3599,
+"ev": {
+"disparos": [
+186,
+[
+"93",
+"106",
+"119",
+"209",
+"212",
+"215"
+]
+],
+"cambios_de_arma": [
+17,
+[
+"151p0",
+"575p1",
+"697p1",
+"865p1",
+"926p1",
+"1113p1"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+805,
+[
+"209p0 r=0 a=10000",
+"210p0 r=8001 a=e000",
+"211p0 r=e002 a=c000",
+"212p0 r=12003 a=10000",
+"213p0 r=1a004 a=e000",
+"214p0 r=20005 a=c000"
+]
+],
+"akx3_crossX_borde_dcho": [
+43,
+[
+"633p0 cx=140",
+"634p0 cx=140",
+"635p0 cx=140",
+"636p0 cx=140",
+"637p0 cx=140",
+"1161p0 cx=140"
+]
+],
+"ajd1_empieza_lanzamiento": [
+3,
+[
+"918p1 w=3 td=8",
+"2702p0 w=3 td=8",
+"3056p1 w=3 td=8"
+]
+],
+"salud_baja": [
+23,
+[
+"1014p1",
+"1015p1",
+"1016p1",
+"1017p1",
+"1018p1",
+"1019p1"
+]
+],
+"ajc7_knock_agachado": [
+20,
+[
+"1015p1",
+"1016p1",
+"1017p1",
+"1018p1",
+"1019p1",
+"1020p1"
+]
+],
+"knock_de_pie": [
+16,
+[
+"1035p1",
+"1036p1",
+"1037p1",
+"1038p1",
+"1039p1",
+"1040p1"
+]
+],
+"muertes": [
+1,
+[
+"1650p1"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 219676672
+}
+},
+"t9b/rec/rec_12_2/rec_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 4999,
+"ev": {
+"disparos": [
+84,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"132"
+]
+],
+"salud_baja": [
+1,
+[
+"497p0"
+]
+],
+"knock_de_pie": [
+8,
+[
+"498p0",
+"499p0",
+"500p0",
+"501p0",
+"502p0",
+"503p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+8,
+[
+"498p0",
+"499p0",
+"500p0",
+"501p0",
+"502p0",
+"503p0"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 51380224
+}
+},
+"t9b/rec/rec_12_1/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 5000,
+"ev": {
+"disparos": [
+75,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"132"
+]
+],
+"cerca_vivos": [
+63,
+[
+"143",
+"144",
+"145",
+"754",
+"755",
+"756"
+]
+],
+"salud_baja": [
+4,
+[
+"1303p0",
+"1367p0",
+"1396p0",
+"1416p0"
+]
+],
+"knock_de_pie": [
+31,
+[
+"1304p0",
+"1305p0",
+"1306p0",
+"1307p0",
+"1308p0",
+"1309p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+31,
+[
+"1304p0",
+"1305p0",
+"1306p0",
+"1307p0",
+"1308p0",
+"1309p0"
+]
+],
+"muertes": [
+1,
+[
+"1416p0"
+]
+],
+"ajc14_numPowerups>0": [
+611,
+[
+"1417p0",
+"1418p0",
+"1419p0",
+"1420p0",
+"1421p0",
+"1422p0"
+]
+],
+"ahb5_pared": [
+11,
+[
+"1418p0 ba=28 sa=21",
+"1419p0 ba=28 sa=21",
+"1420p0 ba=28 sa=21",
+"1421p0 ba=28 sa=21",
+"1422p0 ba=28 sa=21",
+"1423p0 ba=28 sa=21"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-1"
+]
+],
+"gana_jugador2": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 50069504,
+"empuje_max": 2569971
+}
+},
+"t9b/apply/recoger_12_2/recoger_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 4999,
+"ev": {
+"disparos": [
+75,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"132"
+]
+],
+"cerca_vivos": [
+63,
+[
+"143",
+"144",
+"145",
+"754",
+"755",
+"756"
+]
+],
+"salud_baja": [
+4,
+[
+"1303p0",
+"1367p0",
+"1396p0",
+"1416p0"
+]
+],
+"knock_de_pie": [
+31,
+[
+"1304p0",
+"1305p0",
+"1306p0",
+"1307p0",
+"1308p0",
+"1309p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+31,
+[
+"1304p0",
+"1305p0",
+"1306p0",
+"1307p0",
+"1308p0",
+"1309p0"
+]
+],
+"muertes": [
+1,
+[
+"1416p0"
+]
+],
+"ajc14_numPowerups>0": [
+611,
+[
+"1417p0",
+"1418p0",
+"1419p0",
+"1420p0",
+"1421p0",
+"1422p0"
+]
+],
+"ahb5_pared": [
+11,
+[
+"1418p0 ba=28 sa=21",
+"1419p0 ba=28 sa=21",
+"1420p0 ba=28 sa=21",
+"1421p0 ba=28 sa=21",
+"1422p0 ba=28 sa=21",
+"1423p0 ba=28 sa=21"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-1"
+]
+],
+"gana_jugador2": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 50069504,
+"empuje_max": 2569971
+}
+},
+"t9b/apply/dig_12_3/dig_12_3.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=2 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=13",
+"ultimo": 3599,
+"ev": {
+"cambios_de_arma": [
+13,
+[
+"27p1",
+"1193p1",
+"1466p1",
+"1484p0",
+"1503p1",
+"1758p1"
+]
+],
+"disparos": [
+153,
+[
+"43",
+"56",
+"81",
+"84",
+"87",
+"90"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+751,
+[
+"81p1 r=0 a=10000",
+"82p1 r=8001 a=e000",
+"83p1 r=e002 a=c000",
+"84p1 r=12003 a=10000",
+"85p1 r=1a004 a=e000",
+"86p1 r=20005 a=c000"
+]
+],
+"ajd1_empieza_lanzamiento": [
+2,
+[
+"1495p1 w=3 td=8",
+"2984p0 w=3 td=8"
+]
+],
+"akx3_crossX_borde_dcho": [
+37,
+[
+"2846p1 cx=140",
+"2847p1 cx=140",
+"2848p1 cx=140",
+"2849p1 cx=140",
+"2850p1 cx=140",
+"2851p1 cx=140"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 57606144
+}
+},
+"t9f/vectores_t9_sin_locutor/azar_12_7/azar_12_7.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=6 personaje1=1 personaje2=0 limite=0 armas=0 dificultad=1 semilla=17",
+"ultimo": 3599,
+"ev": {
+"cambios_de_arma": [
+10,
+[
+"30p1",
+"722p1",
+"1019p1",
+"1103p0",
+"1159p1",
+"1451p0"
+]
+],
+"disparos": [
+134,
+[
+"68",
+"81",
+"153",
+"166",
+"187",
+"193"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+398,
+[
+"193p1 r=0 a=10000",
+"194p1 r=8001 a=e000",
+"195p1 r=e002 a=c000",
+"196p1 r=12003 a=10000",
+"197p1 r=1a004 a=e000",
+"198p1 r=20005 a=c000"
+]
+],
+"ajd1_empieza_lanzamiento": [
+2,
+[
+"1151p1 w=3 td=8",
+"2581p0 w=3 td=8"
+]
+],
+"cerca_vivos": [
+8,
+[
+"2870",
+"2871",
+"2872",
+"2873",
+"2874",
+"2875"
+]
+],
+"akx3_crossX_borde_dcho": [
+8,
+[
+"3412p1 cx=140",
+"3413p1 cx=140",
+"3414p1 cx=140",
+"3415p1 cx=140",
+"3416p1 cx=140",
+"3417p1 cx=140"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 0)"
+],
+"cheatsOn": [
+"0"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 18350080,
+"empuje_max": 2192910
+}
+},
+"t9f/vectores_t9_sin_locutor/bazuca_12_3_1432/bazuca_12_3_1432.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=2 personaje1=1 personaje2=0 limite=0 armas=0 dificultad=1 semilla=13",
+"ultimo": 3599,
+"ev": {
+"cambios_de_arma": [
+13,
+[
+"27p1",
+"1193p1",
+"1466p1",
+"1484p0",
+"1503p1",
+"1758p1"
+]
+],
+"disparos": [
+153,
+[
+"43",
+"56",
+"81",
+"84",
+"87",
+"90"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+751,
+[
+"81p1 r=0 a=10000",
+"82p1 r=8001 a=e000",
+"83p1 r=e002 a=c000",
+"84p1 r=12003 a=10000",
+"85p1 r=1a004 a=e000",
+"86p1 r=20005 a=c000"
+]
+],
+"ajd1_empieza_lanzamiento": [
+2,
+[
+"1495p1 w=3 td=8",
+"2984p0 w=3 td=8"
+]
+],
+"akx3_crossX_borde_dcho": [
+37,
+[
+"2846p1 cx=140",
+"2847p1 cx=140",
+"2848p1 cx=140",
+"2849p1 cx=140",
+"2850p1 cx=140",
+"2851p1 cx=140"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 0)"
+],
+"cheatsOn": [
+"0"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 57606144
+}
+},
+"t9f/vectores_t9_sin_locutor/azar_12_2/azar_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 dificultad=1 semilla=12",
+"ultimo": 3599,
+"ev": {
+"disparos": [
+117,
+[
+"92",
+"105",
+"111",
+"118",
+"124",
+"131"
+]
+],
+"cambios_de_arma": [
+7,
+[
+"1280p1",
+"2396p1",
+"3061p1",
+"3139p0",
+"3200p1",
+"3416p0"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+335,
+[
+"1352p1 r=0 a=10000",
+"1353p1 r=8001 a=e000",
+"1354p1 r=e002 a=c000",
+"1355p1 r=12003 a=10000",
+"1356p1 r=1a004 a=e000",
+"1357p1 r=20005 a=c000"
+]
+],
+"ajd1_empieza_lanzamiento": [
+1,
+[
+"3192p1 w=3 td=8"
+]
+],
+"salud_baja": [
+4,
+[
+"3288p1",
+"3289p1",
+"3290p1",
+"3291p1"
+]
+],
+"knock_de_pie": [
+10,
+[
+"3289p1",
+"3290p1",
+"3291p1",
+"3305p1",
+"3306p1",
+"3307p1"
+]
+],
+"muertes": [
+1,
+[
+"3291p1"
+]
+],
+"ahb5_pared": [
+11,
+[
+"3293p1 ba=28 sa=21",
+"3294p1 ba=28 sa=21",
+"3295p1 ba=28 sa=21",
+"3296p1 ba=28 sa=21",
+"3297p1 ba=28 sa=21",
+"3298p1 ba=28 sa=21"
+]
+],
+"akx3_crossX_borde_dcho": [
+31,
+[
+"3437p1 cx=140",
+"3438p1 cx=140",
+"3439p1 cx=140",
+"3440p1 cx=140",
+"3441p1 cx=140",
+"3442p1 cx=140"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 0)"
+],
+"cheatsOn": [
+"0"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 51183616
+}
+},
+"t9b/dig/dig_12_3/dig_12_3.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=2 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=13",
+"ultimo": 3599,
+"ev": {
+"cambios_de_arma": [
+13,
+[
+"27p1",
+"1193p1",
+"1466p1",
+"1484p0",
+"1503p1",
+"1758p1"
+]
+],
+"disparos": [
+153,
+[
+"43",
+"56",
+"81",
+"84",
+"87",
+"90"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+751,
+[
+"81p1 r=0 a=10000",
+"82p1 r=8001 a=e000",
+"83p1 r=e002 a=c000",
+"84p1 r=12003 a=10000",
+"85p1 r=1a004 a=e000",
+"86p1 r=20005 a=c000"
+]
+],
+"ajd1_empieza_lanzamiento": [
+2,
+[
+"1495p1 w=3 td=8",
+"2984p0 w=3 td=8"
+]
+],
+"akx3_crossX_borde_dcho": [
+37,
+[
+"2846p1 cx=140",
+"2847p1 cx=140",
+"2848p1 cx=140",
+"2849p1 cx=140",
+"2850p1 cx=140",
+"2851p1 cx=140"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 57606144
+}
+},
+"t9b/dig/dig_12_2/dig_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=12",
+"ultimo": 3599,
+"ev": {
+"disparos": [
+117,
+[
+"92",
+"105",
+"111",
+"118",
+"124",
+"131"
+]
+],
+"cambios_de_arma": [
+7,
+[
+"1280p1",
+"2396p1",
+"3061p1",
+"3139p0",
+"3200p1",
+"3416p0"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+335,
+[
+"1352p1 r=0 a=10000",
+"1353p1 r=8001 a=e000",
+"1354p1 r=e002 a=c000",
+"1355p1 r=12003 a=10000",
+"1356p1 r=1a004 a=e000",
+"1357p1 r=20005 a=c000"
+]
+],
+"ajd1_empieza_lanzamiento": [
+1,
+[
+"3192p1 w=3 td=8"
+]
+],
+"salud_baja": [
+4,
+[
+"3288p1",
+"3289p1",
+"3290p1",
+"3291p1"
+]
+],
+"knock_de_pie": [
+10,
+[
+"3289p1",
+"3290p1",
+"3291p1",
+"3305p1",
+"3306p1",
+"3307p1"
+]
+],
+"muertes": [
+1,
+[
+"3291p1"
+]
+],
+"ahb5_pared": [
+11,
+[
+"3293p1 ba=28 sa=21",
+"3294p1 ba=28 sa=21",
+"3295p1 ba=28 sa=21",
+"3296p1 ba=28 sa=21",
+"3297p1 ba=28 sa=21",
+"3298p1 ba=28 sa=21"
+]
+],
+"akx3_crossX_borde_dcho": [
+31,
+[
+"3437p1 cx=140",
+"3438p1 cx=140",
+"3439p1 cx=140",
+"3440p1 cx=140",
+"3441p1 cx=140",
+"3442p1 cx=140"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 51183616
+}
+},
+"t9f/vectores_t9_sin_locutor/azar_12_3/azar_12_3.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=2 personaje1=1 personaje2=0 limite=0 armas=0 dificultad=1 semilla=13",
+"ultimo": 3599,
+"ev": {
+"cambios_de_arma": [
+13,
+[
+"27p1",
+"1193p1",
+"1466p1",
+"1484p0",
+"1503p1",
+"1758p1"
+]
+],
+"disparos": [
+153,
+[
+"43",
+"56",
+"81",
+"84",
+"87",
+"90"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+751,
+[
+"81p1 r=0 a=10000",
+"82p1 r=8001 a=e000",
+"83p1 r=e002 a=c000",
+"84p1 r=12003 a=10000",
+"85p1 r=1a004 a=e000",
+"86p1 r=20005 a=c000"
+]
+],
+"ajd1_empieza_lanzamiento": [
+2,
+[
+"1495p1 w=3 td=8",
+"2984p0 w=3 td=8"
+]
+],
+"akx3_crossX_borde_dcho": [
+37,
+[
+"2846p1 cx=140",
+"2847p1 cx=140",
+"2848p1 cx=140",
+"2849p1 cx=140",
+"2850p1 cx=140",
+"2851p1 cx=140"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0",
+"8"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 0)"
+],
+"cheatsOn": [
+"0"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 57606144
+}
+},
+"t9b/dig/dig_12_6/dig_12_6.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=3 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=16",
+"ultimo": 3599,
+"ev": {
+"disparos": [
+101,
+[
+"57",
+"70",
+"83",
+"153",
+"166",
+"179"
+]
+],
+"cambios_de_arma": [
+12,
+[
+"132p0",
+"428p0",
+"1103p0",
+"1189p0",
+"1194p1",
+"1210p1"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+284,
+[
+"223p0 r=0 a=10000",
+"224p0 r=8001 a=e000",
+"225p0 r=e002 a=c000",
+"226p0 r=12003 a=10000",
+"227p0 r=1a004 a=e000",
+"228p0 r=20005 a=c000"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"2",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 28114944
+}
+},
+"t9b/rec/rec_12_3/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=3 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 4440,
+"ev": {
+"disparos": [
+56,
+[
+"64",
+"78",
+"92",
+"106",
+"120",
+"134"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 25362432
+}
+},
+"t9f/retiradas/cabeceo_12_1_210/cabeceo_12_1_210.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 dificultad=1 semilla=1",
+"ultimo": 1799,
+"ev": {
+"disparos": [
+111,
+[
+"66",
+"79",
+"92",
+"105",
+"118",
+"131"
+]
+],
+"akx3_crossX_borde_dcho": [
+338,
+[
+"67p0 cx=140",
+"68p0 cx=140",
+"69p0 cx=140",
+"70p0 cx=140",
+"71p0 cx=140",
+"72p0 cx=140"
+]
+],
+"cambios_de_arma": [
+1,
+[
+"754p1"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+372,
+[
+"806p1 r=0 a=10000",
+"807p1 r=8001 a=e000",
+"808p1 r=e002 a=c000",
+"809p1 r=12003 a=10000",
+"810p1 r=1a004 a=e000",
+"811p1 r=20005 a=c000"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 0)"
+],
+"cheatsOn": [
+"0"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 10813440
+}
+},
+"t9c/e4/prueba/t0.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 dificultad=1 semilla=1",
+"ultimo": 1800,
+"ev": {
+"disparos": [
+35,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"132"
+]
+],
+"cerca_vivos": [
+517,
+[
+"143",
+"144",
+"145",
+"504",
+"505",
+"506"
+]
+],
+"salud_baja": [
+6,
+[
+"554p0",
+"568p0",
+"582p0",
+"596p0",
+"1421p0",
+"1659p0"
+]
+],
+"knock_de_pie": [
+47,
+[
+"555p0",
+"556p0",
+"557p0",
+"558p0",
+"559p0",
+"560p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+47,
+[
+"555p0",
+"556p0",
+"557p0",
+"558p0",
+"559p0",
+"560p0"
+]
+],
+"muertes": [
+1,
+[
+"1659p0"
+]
+],
+"ajk4_muerto_a_menos_de_300": [
+16,
+[
+"1659 da=1 db=0 d=280",
+"1660 da=1 db=0 d=280",
+"1661 da=1 db=0 d=239",
+"1662 da=1 db=0 d=199",
+"1663 da=1 db=0 d=158",
+"1664 da=1 db=0 d=117"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 0)"
+],
+"cheatsOn": [
+"0"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 51380224,
+"empuje_max": 2781991
+}
+},
+"t9f/vectores_t9_sin_locutor/apuntar_level2p_12_1/apuntar_level2p_12_1.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 dificultad=1 semilla=1",
+"ultimo": 1799,
+"ev": {
+"disparos": [
+111,
+[
+"66",
+"79",
+"92",
+"105",
+"118",
+"131"
+]
+],
+"akx3_crossX_borde_dcho": [
+338,
+[
+"67p0 cx=140",
+"68p0 cx=140",
+"69p0 cx=140",
+"70p0 cx=140",
+"71p0 cx=140",
+"72p0 cx=140"
+]
+],
+"cambios_de_arma": [
+1,
+[
+"754p1"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+372,
+[
+"806p1 r=0 a=10000",
+"807p1 r=8001 a=e000",
+"808p1 r=e002 a=c000",
+"809p1 r=12003 a=10000",
+"810p1 r=1a004 a=e000",
+"811p1 r=20005 a=c000"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 0)"
+],
+"cheatsOn": [
+"0"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 10813440
+}
+},
+"t9c/muere1/corr/muere1_12_2/muere1_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 1759,
+"ev": {
+"disparos": [
+31,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"132"
+]
+],
+"cerca_vivos": [
+508,
+[
+"143",
+"144",
+"145",
+"504",
+"505",
+"506"
+]
+],
+"salud_baja": [
+6,
+[
+"554p0",
+"568p0",
+"582p0",
+"596p0",
+"1421p0",
+"1596p0"
+]
+],
+"knock_de_pie": [
+47,
+[
+"555p0",
+"556p0",
+"557p0",
+"558p0",
+"559p0",
+"560p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+47,
+[
+"555p0",
+"556p0",
+"557p0",
+"558p0",
+"559p0",
+"560p0"
+]
+],
+"muertes": [
+1,
+[
+"1596p0"
+]
+],
+"ajk4_muerto_a_menos_de_300": [
+32,
+[
+"1596 da=1 db=0 d=241",
+"1597 da=1 db=0 d=280",
+"1598 da=1 db=0 d=242",
+"1599 da=1 db=0 d=203",
+"1600 da=1 db=0 d=165",
+"1601 da=1 db=0 d=127"
+]
+],
+"blink_vivo": [
+163,
+[
+"1597p1",
+"1598p1",
+"1599p1",
+"1600p1",
+"1601p1",
+"1602p1"
+]
+],
+"ajc14_numPowerups>0": [
+163,
+[
+"1597p1",
+"1598p1",
+"1599p1",
+"1600p1",
+"1601p1",
+"1602p1"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 51380224,
+"empuje_max": 2781991
+}
+},
+"t9b/rec/rec_12_4/tramo.traza": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 4440,
+"ev": {
+"disparos": [
+28,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"140"
+]
+],
+"cerca_vivos": [
+1460,
+[
+"192",
+"193",
+"194",
+"195",
+"196",
+"197"
+]
+],
+"salud_baja": [
+2,
+[
+"584p0",
+"4202p0"
+]
+],
+"knock_de_pie": [
+16,
+[
+"585p0",
+"586p0",
+"587p0",
+"588p0",
+"589p0",
+"590p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+16,
+[
+"585p0",
+"586p0",
+"587p0",
+"588p0",
+"589p0",
+"590p0"
+]
+],
+"ajk1_ahm1_empuje>tope(fin de paso)": [
+27,
+[
+"2325 px=1044c pz=34bde0 d=d3f726",
+"3044 px=6198 pz=36e86a d=d0f75e",
+"3203 px=24fa9 pz=3930db d=ca3054",
+"3247 px=35cf52 pz=1aae3c d=b8d7f2",
+"3248 px=3fad91 pz=2a06ab d=968fd6",
+"3249 px=44683d pz=426456 d=7447ba"
+]
+],
+"fin_partida": [
+1,
+[
+"3600 0-0"
+]
+],
+"empate": [
+1,
+[
+"3600"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 6356992,
+"empuje_max": 7422488
+}
+},
+"t9c/e4/corr/suelta_12_2/suelta_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 dificultad=1 semilla=1",
+"ultimo": 1799,
+"ev": {
+"disparos": [
+35,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"132"
+]
+],
+"cerca_vivos": [
+517,
+[
+"143",
+"144",
+"145",
+"504",
+"505",
+"506"
+]
+],
+"salud_baja": [
+6,
+[
+"554p0",
+"568p0",
+"582p0",
+"596p0",
+"1421p0",
+"1659p0"
+]
+],
+"knock_de_pie": [
+47,
+[
+"555p0",
+"556p0",
+"557p0",
+"558p0",
+"559p0",
+"560p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+47,
+[
+"555p0",
+"556p0",
+"557p0",
+"558p0",
+"559p0",
+"560p0"
+]
+],
+"muertes": [
+1,
+[
+"1659p0"
+]
+],
+"ajk4_muerto_a_menos_de_300": [
+16,
+[
+"1659 da=1 db=0 d=280",
+"1660 da=1 db=0 d=280",
+"1661 da=1 db=0 d=239",
+"1662 da=1 db=0 d=199",
+"1663 da=1 db=0 d=158",
+"1664 da=1 db=0 d=117"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 0)"
+],
+"cheatsOn": [
+"0"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 51380224,
+"empuje_max": 2781991
+}
+},
+"t9f/vectores_t9_sin_locutor/level2p_12_1/level2p_12_1.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 dificultad=1 semilla=1",
+"ultimo": 1799,
+"ev": {
+"disparos": [
+111,
+[
+"64",
+"66",
+"77",
+"79",
+"90",
+"92"
+]
+],
+"akx3_crossX_borde_dcho": [
+152,
+[
+"288p1 cx=140",
+"289p1 cx=140",
+"290p1 cx=140",
+"291p1 cx=140",
+"292p1 cx=140",
+"293p1 cx=140"
+]
+],
+"cambios_de_arma": [
+1,
+[
+"754p1"
+]
+],
+"ajc12_recoil_o_recoilAdd!=0": [
+372,
+[
+"806p1 r=0 a=10000",
+"807p1 r=8001 a=e000",
+"808p1 r=e002 a=c000",
+"809p1 r=12003 a=10000",
+"810p1 r=1a004 a=e000",
+"811p1 r=20005 a=c000"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 0)"
+],
+"cheatsOn": [
+"0"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 10813440
+}
+},
+"t9b/centro/centro_12_1/centro_12_1.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=11",
+"ultimo": 208,
+"ev": {},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 10289152
+}
+},
+"t9b/ojo/ojo_12_1/ojo_12_1.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=11",
+"ultimo": 759,
+"ev": {
+"akx3_crossX_borde_dcho": [
+362,
+[
+"60p0 cx=140",
+"61p0 cx=140",
+"62p0 cx=140",
+"63p0 cx=140",
+"64p0 cx=140",
+"65p0 cx=140"
+]
+],
+"cambios_de_arma": [
+1,
+[
+"541p0"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 10289152
+}
+},
+"t9b/ojo/ojo_12_2/ojo_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=11",
+"ultimo": 919,
+"ev": {
+"akx3_crossX_borde_dcho": [
+352,
+[
+"60p0 cx=140",
+"61p0 cx=140",
+"62p0 cx=140",
+"63p0 cx=140",
+"64p0 cx=140",
+"65p0 cx=140"
+]
+],
+"cambios_de_arma": [
+1,
+[
+"711p0"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 10289152
+}
+},
+"t9c/e4/corr/rebote_12_2/rebote_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 1698,
+"ev": {
+"disparos": [
+31,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"132"
+]
+],
+"cerca_vivos": [
+523,
+[
+"143",
+"144",
+"145",
+"504",
+"505",
+"506"
+]
+],
+"salud_baja": [
+6,
+[
+"554p0",
+"568p0",
+"582p0",
+"596p0",
+"1421p0",
+"1660p0"
+]
+],
+"knock_de_pie": [
+40,
+[
+"555p0",
+"556p0",
+"557p0",
+"558p0",
+"559p0",
+"560p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+40,
+[
+"555p0",
+"556p0",
+"557p0",
+"558p0",
+"559p0",
+"560p0"
+]
+],
+"muertes": [
+1,
+[
+"1660p0"
+]
+],
+"ajk4_muerto_a_menos_de_300": [
+16,
+[
+"1660 da=1 db=0 d=272",
+"1661 da=1 db=0 d=284",
+"1662 da=1 db=0 d=253",
+"1663 da=1 db=0 d=222",
+"1664 da=1 db=0 d=191",
+"1665 da=1 db=0 d=159"
+]
+],
+"ajc14_numPowerups>0": [
+38,
+[
+"1661p1",
+"1662p1",
+"1663p1",
+"1664p1",
+"1665p1",
+"1666p1"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 51380224,
+"empuje_max": 2781991
+}
+},
+"t9c/centro/centro_12_2/centro_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=11",
+"ultimo": 559,
+"ev": {
+"cambios_de_arma": [
+8,
+[
+"51p0",
+"119p0",
+"186p0",
+"247p0",
+"307p0",
+"375p0"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 10289152
+}
+},
+"t9b/modos/modos_12_3/modos_12_3.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=2 trucos=0x1 dificultad=1 semilla=11",
+"ultimo": 559,
+"ev": {
+"cambios_de_arma": [
+8,
+[
+"59p0",
+"123p0",
+"187p0",
+"247p0",
+"315p0",
+"379p0"
+]
+],
+"ajc9_PL_SCOPE": [
+46,
+[
+"60p0",
+"61p0",
+"62p0",
+"63p0",
+"64p0",
+"65p0"
+]
+],
+"aku5_zoom>=0x191_sin_suave": [
+46,
+[
+"60p0",
+"61p0",
+"62p0",
+"63p0",
+"64p0",
+"65p0"
+]
+],
+"scope_mask": [
+46,
+[
+"60p0",
+"61p0",
+"62p0",
+"63p0",
+"64p0",
+"65p0"
+]
+],
+"ajo1_cambio_con_mira": [
+2,
+[
+"123p0 zoom=408",
+"379p0 zoom=408"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"11",
+"12",
+"3",
+"5"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(12, 5, 11, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+],
+"zoomGoal": [
+"2447"
+]
+},
+"maxima": {
+"pos.y_max": 10289152
+}
+},
+"t9e/mira0/mira0_12_2/mira0_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=11",
+"ultimo": 559,
+"ev": {
+"cambios_de_arma": [
+8,
+[
+"51p0",
+"119p0",
+"186p0",
+"247p0",
+"307p0",
+"375p0"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 10289152
+}
+},
+"t9b/modos/modos_12_2/modos_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=1 trucos=0x1 dificultad=1 semilla=11",
+"ultimo": 559,
+"ev": {
+"cambios_de_arma": [
+8,
+[
+"51p0",
+"123p0",
+"183p0",
+"242p0",
+"307p0",
+"379p0"
+]
+],
+"ajc9_PL_SCOPE": [
+52,
+[
+"57p0",
+"58p0",
+"59p0",
+"60p0",
+"61p0",
+"62p0"
+]
+],
+"aku5_zoom>=0x191_sin_suave": [
+52,
+[
+"57p0",
+"58p0",
+"59p0",
+"60p0",
+"61p0",
+"62p0"
+]
+],
+"scope_mask": [
+52,
+[
+"57p0",
+"58p0",
+"59p0",
+"60p0",
+"61p0",
+"62p0"
+]
+],
+"ajo1_cambio_con_mira": [
+2,
+[
+"123p0 zoom=408",
+"379p0 zoom=408"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"10",
+"5",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 5, 6, 10)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+],
+"zoomGoal": [
+"2447"
+]
+},
+"maxima": {
+"pos.y_max": 10289152
+}
+},
+"t9b/modos/modos_12_5/modos_12_5.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=4 trucos=0x1 dificultad=1 semilla=11",
+"ultimo": 559,
+"ev": {
+"cambios_de_arma": [
+8,
+[
+"59p0",
+"119p0",
+"188p0",
+"242p0",
+"315p0",
+"375p0"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"1",
+"10",
+"12",
+"4"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(12, 1, 4, 10)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 10289152
+}
+},
+"t9c/e4/corr/cambio_12_2/cambio_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 1698,
+"ev": {
+"disparos": [
+33,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"132"
+]
+],
+"cerca_vivos": [
+507,
+[
+"143",
+"144",
+"145",
+"504",
+"505",
+"506"
+]
+],
+"salud_baja": [
+6,
+[
+"554p0",
+"568p0",
+"582p0",
+"596p0",
+"1421p0",
+"1607p0"
+]
+],
+"knock_de_pie": [
+47,
+[
+"555p0",
+"556p0",
+"557p0",
+"558p0",
+"559p0",
+"560p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+47,
+[
+"555p0",
+"556p0",
+"557p0",
+"558p0",
+"559p0",
+"560p0"
+]
+],
+"muertes": [
+1,
+[
+"1607p0"
+]
+],
+"ajk4_muerto_a_menos_de_300": [
+50,
+[
+"1607 da=1 db=0 d=251",
+"1608 da=1 db=0 d=279",
+"1609 da=1 db=0 d=253",
+"1610 da=1 db=0 d=227",
+"1611 da=1 db=0 d=200",
+"1612 da=1 db=0 d=174"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 51380224,
+"empuje_max": 2781991
+}
+},
+"t9b/modos/modos_12_4/modos_12_4.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=3 trucos=0x1 dificultad=1 semilla=11",
+"ultimo": 559,
+"ev": {
+"cambios_de_arma": [
+8,
+[
+"60p0",
+"123p0",
+"186p0",
+"247p0",
+"316p0",
+"379p0"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"11",
+"2",
+"3",
+"4"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(4, 11, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 10289152
+}
+},
+"t9b/trucos/trucos_12_1/trucos_12_1.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=11",
+"ultimo": 221,
+"ev": {
+"disparos": [
+4,
+[
+"31",
+"44",
+"57",
+"70"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 10289152
+}
+},
+"t9b/modos/modos_12_1/modos_12_1.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=11",
+"ultimo": 559,
+"ev": {
+"cambios_de_arma": [
+8,
+[
+"51p0",
+"119p0",
+"186p0",
+"247p0",
+"307p0",
+"375p0"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 10289152
+}
+},
+"t9e/mira0_v1/mira0_12_2/mira0_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=5 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=11",
+"ultimo": 559,
+"ev": {
+"cambios_de_arma": [
+8,
+[
+"51p0",
+"119p0",
+"186p0",
+"247p0",
+"307p0",
+"375p0"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"2",
+"3",
+"6",
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 10289152
+}
+},
+"t9c/e4/corr/parado_12_2/parado_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 1698,
+"ev": {
+"disparos": [
+29,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"132"
+]
+],
+"cerca_vivos": [
+517,
+[
+"143",
+"144",
+"145",
+"504",
+"505",
+"506"
+]
+],
+"salud_baja": [
+6,
+[
+"554p0",
+"568p0",
+"582p0",
+"596p0",
+"1421p0",
+"1658p0"
+]
+],
+"knock_de_pie": [
+40,
+[
+"555p0",
+"556p0",
+"557p0",
+"558p0",
+"559p0",
+"560p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+40,
+[
+"555p0",
+"556p0",
+"557p0",
+"558p0",
+"559p0",
+"560p0"
+]
+],
+"muertes": [
+1,
+[
+"1658p0"
+]
+],
+"ajk4_muerto_a_menos_de_300": [
+16,
+[
+"1658 da=1 db=0 d=278",
+"1659 da=1 db=0 d=279",
+"1660 da=1 db=0 d=240",
+"1661 da=1 db=0 d=200",
+"1662 da=1 db=0 d=161",
+"1663 da=1 db=0 d=121"
+]
+],
+"ajc14_numPowerups>0": [
+40,
+[
+"1659p0",
+"1660p0",
+"1661p0",
+"1662p0",
+"1663p0",
+"1664p0"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 51380224,
+"empuje_max": 2781991
+}
+},
+"t9c/vuelta/vuelta_12_5b/vuelta_12_5b.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 1699,
+"ev": {
+"disparos": [
+28,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"140"
+]
+],
+"cerca_vivos": [
+409,
+[
+"192",
+"193",
+"194",
+"195",
+"196",
+"197"
+]
+],
+"salud_baja": [
+5,
+[
+"584p0",
+"1252p0",
+"1397p0",
+"1474p0",
+"1545p0"
+]
+],
+"knock_de_pie": [
+39,
+[
+"585p0",
+"586p0",
+"587p0",
+"588p0",
+"589p0",
+"590p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+39,
+[
+"585p0",
+"586p0",
+"587p0",
+"588p0",
+"589p0",
+"590p0"
+]
+],
+"muertes": [
+1,
+[
+"1545p0"
+]
+],
+"ajk4_muerto_a_menos_de_300": [
+15,
+[
+"1545 da=1 db=0 d=246",
+"1546 da=1 db=0 d=285",
+"1547 da=1 db=0 d=251",
+"1548 da=1 db=0 d=217",
+"1549 da=1 db=0 d=183",
+"1550 da=1 db=0 d=148"
+]
+],
+"ajc14_numPowerups>0": [
+154,
+[
+"1546p1",
+"1547p1",
+"1548p1",
+"1549p1",
+"1550p1",
+"1551p1"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 6356992,
+"empuje_max": 2657766
+}
+},
+"t9c/e4/corr/lento_12_2/lento_12_2.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=1 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 1698,
+"ev": {
+"disparos": [
+29,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"132"
+]
+],
+"cerca_vivos": [
+529,
+[
+"143",
+"144",
+"145",
+"504",
+"505",
+"506"
+]
+],
+"salud_baja": [
+7,
+[
+"554p0",
+"568p0",
+"582p0",
+"596p0",
+"1421p0",
+"1659p1"
+]
+],
+"knock_de_pie": [
+48,
+[
+"555p0",
+"556p0",
+"557p0",
+"558p0",
+"559p0",
+"560p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+48,
+[
+"555p0",
+"556p0",
+"557p0",
+"558p0",
+"559p0",
+"560p0"
+]
+],
+"muertes": [
+1,
+[
+"1672p0"
+]
+],
+"ajk4_muerto_a_menos_de_300": [
+27,
+[
+"1672 da=1 db=0 d=240",
+"1673 da=1 db=0 d=280",
+"1674 da=1 db=0 d=240",
+"1675 da=1 db=0 d=201",
+"1676 da=1 db=0 d=162",
+"1677 da=1 db=0 d=122"
+]
+],
+"ajc14_numPowerups>0": [
+26,
+[
+"1673p0",
+"1674p0",
+"1675p0",
+"1676p0",
+"1677p0",
+"1678p0"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 51380224,
+"empuje_max": 2781991
+}
+},
+"t9c/vuelta/vuelta_12_5c/vuelta_12_5c.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 1899,
+"ev": {
+"disparos": [
+28,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"140"
+]
+],
+"cerca_vivos": [
+409,
+[
+"192",
+"193",
+"194",
+"195",
+"196",
+"197"
+]
+],
+"salud_baja": [
+5,
+[
+"584p0",
+"1252p0",
+"1397p0",
+"1474p0",
+"1545p0"
+]
+],
+"knock_de_pie": [
+39,
+[
+"585p0",
+"586p0",
+"587p0",
+"588p0",
+"589p0",
+"590p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+39,
+[
+"585p0",
+"586p0",
+"587p0",
+"588p0",
+"589p0",
+"590p0"
+]
+],
+"muertes": [
+1,
+[
+"1545p0"
+]
+],
+"ajk4_muerto_a_menos_de_300": [
+26,
+[
+"1545 da=1 db=0 d=246",
+"1546 da=1 db=0 d=285",
+"1547 da=1 db=0 d=251",
+"1548 da=1 db=0 d=217",
+"1549 da=1 db=0 d=183",
+"1550 da=1 db=0 d=148"
+]
+],
+"ajc14_numPowerups>0": [
+354,
+[
+"1546p1",
+"1547p1",
+"1548p1",
+"1549p1",
+"1550p1",
+"1551p1"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 6356992,
+"empuje_max": 2657766
+}
+},
+"t9c/vuelta/vuelta_12_5a/vuelta_12_5a.traza.txt": {
+"header": "# traza del nativo v1 programa=level2p escenario=4 personaje1=1 personaje2=0 limite=0 armas=0 trucos=0x1 dificultad=1 semilla=1",
+"ultimo": 1699,
+"ev": {
+"disparos": [
+28,
+[
+"62",
+"76",
+"90",
+"104",
+"118",
+"140"
+]
+],
+"cerca_vivos": [
+409,
+[
+"192",
+"193",
+"194",
+"195",
+"196",
+"197"
+]
+],
+"salud_baja": [
+5,
+[
+"584p0",
+"1252p0",
+"1397p0",
+"1474p0",
+"1545p0"
+]
+],
+"knock_de_pie": [
+39,
+[
+"585p0",
+"586p0",
+"587p0",
+"588p0",
+"589p0",
+"590p0"
+]
+],
+"ajc6_knock_de_pie_knockx!=0": [
+39,
+[
+"585p0",
+"586p0",
+"587p0",
+"588p0",
+"589p0",
+"590p0"
+]
+],
+"muertes": [
+1,
+[
+"1545p0"
+]
+],
+"ajk4_muerto_a_menos_de_300": [
+15,
+[
+"1545 da=1 db=0 d=246",
+"1546 da=1 db=0 d=285",
+"1547 da=1 db=0 d=251",
+"1548 da=1 db=0 d=217",
+"1549 da=1 db=0 d=183",
+"1550 da=1 db=0 d=148"
+]
+],
+"ajc14_numPowerups>0": [
+154,
+[
+"1546p1",
+"1547p1",
+"1548p1",
+"1549p1",
+"1550p1",
+"1551p1"
+]
+]
+},
+"vistos": {
+"crossRangeX": [
+"64"
+],
+"crossRangeY": [
+"15"
+],
+"throwDelay": [
+"0"
+],
+"weapon": [
+"8"
+],
+"g_SlotCount": [
+"4"
+],
+"sets": [
+"(8, 6, 2, 3)"
+],
+"first_alt": [
+"(0, 0, 1)"
+],
+"cheatsOn": [
+"1"
+],
+"limites": [
+"(-1, 3600)"
+],
+"g_Weapons_flags": [
+"(12, 8, 10, 0, 8, 8, 8, 1, 12, 28, 0, 8, 8)"
+]
+},
+"maxima": {
+"pos.y_max": 6356992,
+"empuje_max": 2657766
+}
+}
+}

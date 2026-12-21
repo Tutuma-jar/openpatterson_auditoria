@@ -1,0 +1,259 @@
+$ cargo test --profile pruebas -p oraculo --test t9_partida --no-fail-fast -- --nocapture
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on shared package cache
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling windows-link v0.2.1
+   Compiling cfg-if v1.0.5
+   Compiling cfg_aliases v0.2.2
+   Compiling thiserror v2.0.21
+   Compiling log v0.4.35
+   Compiling foldhash v0.2.0
+   Compiling autocfg v1.5.1
+   Compiling bitflags v2.13.2
+   Compiling equivalent v1.0.3
+   Compiling windows-strings v0.5.1
+   Compiling windows-result v0.4.1
+   Compiling windows-threading v0.2.1
+   Compiling libm v0.2.16
+   Compiling khronos_api v3.1.0
+   Compiling hashbrown v0.17.2
+   Compiling serde_core v1.0.230
+   Compiling zerocopy v0.8.66
+   Compiling num-traits v0.2.19
+   Compiling rustc-hash v1.1.0
+   Compiling parking_lot_core v0.9.12
+   Compiling indexmap v2.14.2
+   Compiling raw-window-handle v0.6.2
+   Compiling serde v1.0.230
+   Compiling xml-rs v0.8.29
+   Compiling naga v31.0.1
+   Compiling gl_generator v0.14.0
+   Compiling libloading v0.8.9
+   Compiling pastey v0.2.3
+   Compiling smallvec v1.16.6
+   Compiling macro_rules_attribute-proc_macro v0.2.3
+   Compiling ash v0.38.0+1.3.281
+   Compiling syn v3.0.10
+   Compiling syn v2.0.119
+   Compiling scopeguard v1.2.0
+   Compiling unicode-width v0.2.3
+   Compiling libc v0.2.191
+   Compiling bit-vec v0.10.2
+   Compiling once_cell v1.21.4
+   Compiling codespan-reporting v0.13.1
+   Compiling bit-set v0.11.1
+   Compiling glutin_wgl_sys v0.6.1
+   Compiling lock_api v0.4.14
+   Compiling macro_rules_attribute v0.2.3
+   Compiling spirv v0.4.0+sdk-1.4.341.0
+   Compiling cpufeatures v0.3.2
+   Compiling static_assertions v1.1.0
+   Compiling arrayvec v0.7.9
+   Compiling libgte v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutA\crates\libgte)
+   Compiling typenum v1.20.1
+   Compiling khronos-egl v6.0.0
+   Compiling allocator-api2 v0.2.22
+   Compiling parking_lot v0.12.5
+   Compiling hybrid-array v0.4.16
+   Compiling hashbrown v0.16.1
+   Compiling wgpu-hal v31.0.1
+   Compiling memchr v2.8.4
+   Compiling windows_x86_64_gnu v0.52.6
+   Compiling presser v0.3.1
+   Compiling windows-link v0.101.0
+   Compiling windows-sys v0.101.0
+   Compiling thiserror-impl v2.0.21
+   Compiling windows-implement v0.60.2
+   Compiling windows-interface v0.59.3
+   Compiling bytemuck_derive v1.12.1
+   Compiling zerocopy-derive v0.8.66
+   Compiling serde_derive v1.0.230
+   Compiling aho-corasick v1.1.5
+   Compiling wgpu-sync v31.0.1
+   Compiling ordered-float v5.4.0
+   Compiling getrandom v0.4.4
+   Compiling profiling v1.0.18
+   Compiling range-alloc v0.1.5
+   Compiling regex-syntax v0.8.12
+   Compiling rand_core v0.10.1
+   Compiling simd-adler32 v0.3.10
+   Compiling windows-core v0.62.2
+   Compiling glow v0.18.0
+   Compiling renderdoc-sys v1.1.0
+   Compiling bytemuck v1.25.2
+   Compiling cobs v0.3.0
+   Compiling crossbeam-utils v0.8.23
+   Compiling windows-numerics v0.3.1
+   Compiling windows-future v0.3.2
+   Compiling windows-collections v0.3.2
+   Compiling naga-types v31.0.1
+   Compiling regex-automata v0.4.19
+   Compiling windows v0.62.2
+   Compiling wgpu-types v31.0.1
+   Compiling crypto-common v0.2.2
+   Compiling block-buffer v0.12.2
+   Compiling postcard v1.1.3
+   Compiling assets v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutA\crates\assets)
+   Compiling wgpu-core v31.0.1
+   Compiling const-oid v0.10.3
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutA\crates\sim)
+   Compiling adler2 v2.0.1
+   Compiling utf8parse v0.2.2
+   Compiling anstyle v1.0.15
+   Compiling httparse v1.10.1
+   Compiling crc32fast v1.5.6
+   Compiling litrs v1.1.0
+   Compiling once_cell_polyfill v1.70.2
+   Compiling anstyle-wincon v3.0.12
+   Compiling anstyle-parse v1.0.1
+   Compiling document-features v0.2.12
+   Compiling regex v1.13.2
+   Compiling digest v0.11.3
+   Compiling windows-targets v0.52.6
+   Compiling half v2.7.1
+   Compiling chacha20 v0.10.2
+   Compiling anstyle-query v1.1.6
+   Compiling winit v0.30.13
+   Compiling wgpu v31.0.1
+   Compiling bytes v1.12.2
+   Compiling itoa v1.0.19
+   Compiling gilrs v0.11.2
+   Compiling tracing-core v0.1.36
+   Compiling colorchoice v1.0.6
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling jiff-core v1.1.1
+   Compiling cpal v0.18.2
+   Compiling pin-project-lite v0.2.19
+   Compiling uuid v1.26.1
+   Compiling disc v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutA\crates\disc)
+   Compiling tracing v0.1.44
+   Compiling http v1.6.0
+   Compiling anstream v1.0.1
+   Compiling concurrent-queue v2.5.0
+   Compiling rand v0.10.5
+   Compiling jiff v1.1.1
+   Compiling env_filter v2.1.0
+   Compiling sha1 v0.11.0
+   Compiling windows-sys v0.52.0
+   Compiling miniz_oxide v0.9.1
+   Compiling game v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutA\crates\game)
+   Compiling dasp_sample v0.11.0
+   Compiling smol_str v0.2.2
+   Compiling unicode-segmentation v1.14.0
+   Compiling data-encoding v2.11.1
+   Compiling vec_map v0.8.2
+   Compiling dpi v0.1.2
+   Compiling cursor-icon v1.2.0
+   Compiling fnv v1.0.7
+   Compiling tungstenite v0.30.0
+   Compiling env_logger v0.11.13
+   Compiling flate2 v1.1.11
+   Compiling miniz_oxide v0.8.9
+   Compiling fdeflate v0.3.7
+   Compiling glam v0.34.3
+   Compiling pollster v1.0.3
+   Compiling web-time v1.1.0
+   Compiling png v0.18.1
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutA\tools\oraculo)
+   Compiling net v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutA\crates\net)
+   Compiling wgpu-naga-bridge v31.0.1
+   Compiling gpu-allocator v0.28.0
+   Compiling gilrs-core v0.6.8
+   Compiling platform v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutA\crates\platform)
+   Compiling wgpu-core-deps-windows v31.0.1
+   Compiling render v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutA\crates\render)
+   Compiling app v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9F_mutA\crates\app)
+    Finished `pruebas` profile [optimized] target(s) in 3m 46s
+     Running tests\t9_partida.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_t9f_mutA\pruebas\build\oraculo/4c027f9b2052a4a7\out\t9_partida-4c027f9b2052a4a7.exe)
+
+running 26 tests
+compartment_load_now: 56 llamadas
+inl_setup_player: 28 llamadas
+test compartment_load_now ... ok
+decals_reset: 14 llamadas
+test decals_reset ... ok
+inl_reset_player: 37 llamadas
+load_extra_obj_defs: 108 llamadas
+obj_def_init_from_tsp: 144 llamadas
+test inl_setup_player ... ok
+test load_extra_obj_defs ... ok
+test obj_def_init_from_tsp ... ok
+test inl_reset_player ... ok
+match_show_results: 9 voces
+match_show_results: 27 llamadas
+test match_show_results ... ok
+player_drop_powerup: 40 potenciadores, 34 con el PickupCtl a la vista, 15 palabras de la munición del DropCtl
+player_drop_powerup: 49 llamadas
+test player_drop_powerup ... ok
+player_add_kills: 0 llegan al límite
+player_add_kills: 187 llamadas
+test player_add_kills ... ok
+player_start_death: 49 muertes, 12 de pie (una de tres al azar), 49 con el rand() del tono del grito
+player_start_death: altura del golpe fuerte (out[1]) [-390, -390, -390, -389, -389, -381, -370, -368, -350, -338, -338, -338, -338, -337, -336, -330, -307, -307, -304, -304, -300, -300, -300, -299, -299, -292, -145, -145, -145, -130, -128, -106, -83, -76, -59, -59, 218]
+player_start_death: 49 con la pausa del rival a la vista, 1 en que se pausa alguno suyo
+player_start_death: 49 llamadas
+test player_start_death ... ok
+player_reset: 234 llamadas, 233 con la vuelta de los potenciadores del rival a la vista, 9 en que vuelve a contar alguno suyo
+player_reset: 234 llamadas
+player_aim_camera: 1 cabeceos distintos
+player_aim_camera: 4247 llamadas
+test player_reset ... ok
+powerups_pause: 49 llamadas, 1 potenciadores pausados
+powerups_pause: 49 llamadas
+test powerups_pause ... ok
+test player_aim_camera ... ok
+reset_level_stats: 14 llamadas
+test reset_level_stats ... ok
+sound_queue_update: 14 llamadas
+test sound_queue_update ... ok
+player_pick_spawn_point: 44 llamadas
+
+thread 'player_on_damage_herida' (17688) panicked at tools\oraculo\tests\t9_partida.rs:762:21:
+assertion `left == right` failed: azar_12_5 llamada 53 paso 1329: hitFrom (tipo 0x13F7)
+  left: [76972032, -4366336, -57253888]
+ right: [77398016, 2293760, -96337920]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test player_pick_spawn_point ... ok
+test player_on_damage_herida ... FAILED
+player_respawn: 39 llamadas
+test player_respawn ... ok
+player_new_life: 44 con respawn
+player_new_life: 138 llamadas
+player_on_damage_explosion: 66 llamadas, 66 iguales, 0 distintas
+test player_on_damage_explosion ... ok
+test player_new_life ... ok
+obj_hurt: 49 muertes, 0 invulnerables
+obj_hurt: 256 llamadas
+test obj_hurt ... ok
+player_update_dead: 1192 llamadas, 17 vueltas, 0 distintas, 2 que vuelven después de la ventana de los vectores
+test player_update_dead ... ok
+player_on_damage: 106 con daño, 1809 de su propio proyectil, 106 empujones (58 de un proyectil con la dirección a unas unidades de 4096 de la del nativo)
+player_on_damage: p. ej. azar_12_5 llamada 53 paso 1329 (tipo 0x13F7): port [-4224, -66336, 387648], nativo [-4224, -66048, 387648]
+player_on_damage: 2258 llamadas
+projectile_create: armas {2, 3, 6, 8}
+projectile_create: 2519 llamadas
+inl_ladder_check: 264 al alcance
+inl_ladder_check: 2400 llamadas
+test player_on_damage ... ok
+test projectile_create ... ok
+test inl_ladder_check ... ok
+test player_fire has been running for over 60 seconds
+player_fire: 80 disparos
+player_fire: 4264 llamadas
+test player_fire ... ok
+
+failures:
+
+failures:
+    player_on_damage_herida
+
+test result: FAILED. 25 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 85.73s
+
+error: test failed, to rerun pass `-p oraculo --test t9_partida`
+error: 1 target failed:
+    `-p oraculo --test t9_partida`
+

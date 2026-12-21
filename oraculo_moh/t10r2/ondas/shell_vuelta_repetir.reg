@@ -1,0 +1,38 @@
+[0] \SLUS_009.74;1: 0x2A000 bytes en 0x80010000
+[0] 2 punteros a función corregidos en [(8002D4F8, 800361E0), (80037D90, 80039D90)]
+[0] printf: Custom heap initialization called (addr=0x800D17E8, size=1226768d.
+[0] printf: Returning from InitHeap()...
+[6] cargando SHELL.BIN
+[6] printf: 
+File \SHELL.BIN;1
+[6] printf: Pos 647 Size 351912
+[6] 61 punteros a función corregidos en [(8007A210, 8008FC38)]
+[7] printf: Custom heap initialization called (addr=0x800D17E8, size=1226768d.
+[7] printf: Returning from InitHeap()...
+[11] printf: 
+File \DATA\GLOBAL.RSC;1
+[11] printf: Pos 1304 Size 598872
+[11] printf: 
+File \DATA\GLOBAL2.RSC;1
+[11] printf: Pos 1597 Size 160008
+[11] spu: voz 12 on 0x14320 tono 0x0400
+[25] printf: 
+File \DATA\SCR2\MPMEVAL.RSC;1
+[25] printf: Pos 121775 Size 320696
+[401] spu: voz 13 on 0x1B7B0 tono 0x0800
+[419] printf: 
+File \DATA\SCR2\MPOSTMIS.RSC;1
+[419] printf: Pos 122023 Size 146692
+[689] spu: voz 13 on 0x1AB30 tono 0x0800
+[777] spu: voz 13 on 0x1AB30 tono 0x0800
+[865] spu: voz 13 on 0x1B7B0 tono 0x0800
+[883] printf: 
+File \DATA\SCR3\MFRAME.RSC;1
+[883] printf: Pos 127717 Size 77688
+[883] printf: 
+File \MOVIE\INGAME\BRIEF\M1B.STR;1
+[883] printf: Pos 139799 Size 15360000
+[888] printf: 
+File \DATA\SCR2\MBRIEF\M1\1.RSC;1
+[888] printf: Pos 122501 Size 380088
+[1783] nativo: pasos hechos; vsync=1783 paso=0000036C semilla=41C67EA6 menu=m_brief cursor=00000000:m_brief_page1 opcion=00000000 lanzar=00000001 mision=00000000 nivel=00000000 dificultad=00000000 hecho=00000000 opciones=97B36592 mando=00000000 musica=00000004 efectos=00000004 estereo=00000000 fondo=00000000 en_curso=00000000 niveles=00000000 medallas=00000000 trucos=00000000 activos=00000000 abiertos=0000007F escenarios=0000001F totales=18691E96 misiones=3E45B73E sin_guardar=00000001 razon=00000005 nota=00000002 voz=00000000; DrawOTag=885 primitivas=10679; spu órdenes=112 voces=5; CD lecturas=25 sectores=1014; lecturas bajas=0

@@ -1,0 +1,27 @@
+223 filas; 112 igual/arreglado; 117 con excepción; vistas 99
+== IGUAL
+Powerup_OnTouchFireRate | src/level2p/powerup.c | igual | tools/oraculo/tests/t9_recogibles.rs::powerup_on_touch_fire_rate | 
+Obj_ApproxDistXZ | src/level/objects.c | igual | tools/oraculo/tests/t9_level2p.rs::obj_approx_dist_xz | 
+Player_NextSlot | src/level2p/player.c | igual | tools/oraculo/tests/t9_level2p.rs::player_next_slot | 
+SetPushDir | src/level/objects.c | igual | tools/oraculo/tests/t9_jugador.rs::set_push_dir | 
+Player_SetCrouching | src/level2p/player.c | arreglado | tools/oraculo/tests/t9_level2p.rs::player_set_crouching; también PL_CROUCHED | 
+Player_UpdateAim | src/level2p/player.c | arreglado | tools/oraculo/tests/t9_level2p.rs::partida_dos_jugadores (la recta de la mira: dig_12_2 fallaba en el paso 1067); también PL_ON_ENEMY con el zum de la mira por encima de 0x190 (no cambia: 98 pasos con zum) | 
+Player_SetStanding | src/level2p/player.c | igual | tools/oraculo/tests/t9_level2p.rs::player_set_standing; también PL_CROUCHED y PL_PITCH_LOCK quitados | 
+Powerup_InitRandom | src/level2p/powerup.c | igual | tools/oraculo/tests/t9_level2p.rs::powerup_init_potenciadores | 
+Pickup_CreateForEntity | src/level2p/pickup.c | arreglado | tools/oraculo/tests/t9_recogibles.rs::pickup_create_for_entity; tools/oraculo/tests/t9_level2p.rs::recogibles_de_la_escena (los 481 recogibles del paso 0 como los crea game::partida::crear, con su posición y sus tres ángulos, con los guiones y sin ellos) | 
+Powerup_CanTake | src/level2p/powerup.c | igual | tools/oraculo/tests/t9_recogibles.rs::powerup_can_take | 
+Player_OnDamage | src/level2p/player.c | arreglado | tools/oraculo/tests/t9_partida.rs::player_on_damage; tools/oraculo/tests/t9_partida.rs::player_on_damage_explosion; tools/oraculo/tests/t9_partida.rs::player_on_damage_herida (hurtAccum, PL_HURT_HARD y la mitad entre dos llamadas: 2320 llamadas, 170 golpes, 90 fuertes, 152 mitades; y hitFrom por el  | 
+Compartment_LoadNow | src/level2p/tsp.c | igual | tools/oraculo/tests/t9_partida.rs::compartment_load_now | 
+== EXCEPCION
+SpawnByType | src/level/builtin.c |  |  | sin ejecutar: ninguna llamada en las 34 corridas de nativo_level2p (ni como asm_); La pista (escenario.rs:118) era un campo; el port no restringe a TYPE_SOLID_PROP en los mapas de partida
+Level_ShowEndScreen | src/level2p/main_loop.c |  |  | sin ejecutar: ninguna llamada en las 34 corridas de nativo_level2p (ni como asm_); Divergencia declarada
+Level_SetState | src/level/event.c |  |  | sin ejecutar: ninguna llamada en las 34 corridas de nativo_level2p (ni como asm_); En LEVEL2P la música (1) y la alarma (4) no hacen nada; el port las hace también en los mapas de partida
+AnnounceLeader | src/level2p/player.c |  |  | P: pide voces del locutor o sonidos; el comparador P de sonidos (informes/N3.md) es de LEVEL y no tiene corridas de LEVEL2P; su cola (SoundQueue_Push) se compara aparte
+InitDisplay | src/level2p/display.c |  |  | P: lo que dibuja no se compara: el port no tiene OT ni pantalla partida (cada jugador ve su vista entera en su equipo, docs/divergencias.md) y el comparador P solo compara los sonidos pedidos (informes/N3.md); La pista (camara.rs:8) era un comentario; la pantalla partida no existe en el port: cada jugador ve su vista a pantalla completa en su equipo (docs/divergencias.md, Red)
+DrawFrame | src/level2p/display.c |  |  | P: lo que dibuja no se compara: el port no tiene OT ni pantalla partida (cada jugador ve su vista entera en su equipo, docs/divergencias.md) y el comparador P solo compara los sonidos pedidos (informes/N3.md); Una sola vista; la pantalla partida no existe en el port: cada jugador ve su vista a pantalla completa en su equipo (docs/divergencias.md, Red)
+FreeRenderObject | src/level/objects.c |  |  | sin equivalente en el port: Gestión de memoria del original; el port no la necesita
+PlayerBody_AnimSpeed | src/level2p/player.c |  |  | sin equivalente en el port: No implementado: sin cuerpo visible animado (divergencia declarada, Red). [K: era V, pasa a P por no tener equivalente]
+Level_ResetGraph | src/level2p/main_loop.c |  |  | sin equivalente en el port: Sin equivalente en wgpu
+inl_PadPressed | src/level2p/player.c |  |  | sin prueba por llamada: su única llamada (player.c:1077) mira el flanco de SELECT con g_PadButtons y g_PadPrevButtons, que la llamada no trae; en el port SELECT (el marcador) es de la aplicación (tools/oraculo/tests/t9_partida.rs (SIN_PRUEBA))
+PlayerBody_Update | src/level2p/player.c |  |  | sin equivalente en el port: No implementado: el cuerpo de los demás jugadores no se anima (divergencia declarada, Red).
+Frame_Begin | src/level2p/display.c |  |  | P: lo que dibuja no se compara: el port no tiene OT ni pantalla partida (cada jugador ve su vista entera en su equipo, docs/divergencias.md) y el comparador P solo compara los sonidos pedidos (informes/N3.md); Una vista por equipo

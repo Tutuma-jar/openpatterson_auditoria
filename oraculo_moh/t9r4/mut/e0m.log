@@ -1,0 +1,64 @@
+$ cargo test --release -p oraculo --test t9_level2p --no-fail-fast
+   Compiling sim v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R4_mut\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R4_mut\crates\game)
+   Compiling net v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R4_mut\crates\net)
+   Compiling render v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R4_mut\crates\render)
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R4_mut\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R4_mut\crates\app)
+    Finished `release` profile [optimized] target(s) in 21.32s
+     Running tests\t9_level2p.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_mut\release\build\oraculo/50db2d57bd8fabf4\out\t9_level2p-50db2d57bd8fabf4.exe)
+
+running 18 tests
+test player_pitch_center ... ok
+test match_read_limits ... ok
+test pickup_find_kind ... ok
+test player_next_slot ... ok
+test player_init ... ok
+test powerup_init_health ... ok
+test powerup_init_potenciadores ... ok
+test player_restart ... ok
+test player_set_crouching ... ok
+test recogibles_de_la_escena ... ok
+test partida_dos_jugadores ... ok
+test player_select_weapon ... ok
+test player_set_standing ... ok
+test spin_y_por_modo ... ok
+test player_get_ctl_mode ... ok
+test radar_draw ... ok
+test inl_rival ... ok
+test obj_approx_dist_xz ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 38.85s
+
+
+$ cargo test --release -p oraculo --test t9_jugador --no-fail-fast
+   Compiling oraculo v0.1.0 (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R4_mut\tools\oraculo)
+    Finished `release` profile [optimized] target(s) in 7.22s
+     Running tests\t9_jugador.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_mut\release\build\oraculo/86b9f600b79d7e24\out\t9_jugador-86b9f600b79d7e24.exe)
+
+running 21 tests
+test match_weapon_set ... ok
+test inl_to_sv ... ok
+test inl_min_of ... ok
+test player_center_crosshair ... ok
+test inl_approx_len2 ... ok
+test inl_dist_v ... ok
+test player_apply_options ... ok
+test pose_blend ... ok
+test match_character_name ... ok
+test player_holster_weapon ... ok
+test player_axis_with ... ok
+test pose_slerp_quarter ... ok
+test set_push_dir ... ok
+test player_axis ... ok
+test player_scale_aim ... ok
+test player_throw_grenade ... ok
+test player_pitch ... ok
+test player_scale ... ok
+test player_axis_with_flag ... ok
+test player_use_weapon ... ok
+test player_on_touch ... ok
+
+test result: ok. 21 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 15.54s
+
+

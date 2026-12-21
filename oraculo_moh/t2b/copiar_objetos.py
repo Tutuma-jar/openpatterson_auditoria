@@ -2,8 +2,8 @@
 # banderas (flags, flags2) de cada objeto del escenario (tipos 0x1770-0x177F) cada vez que cambian: para
 # t2_m02::objetos_que_ve_la_mira.
 import glob, os, re
-T2B = r'C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t2b'
-DST = r'C:/Users/Pablo/Documents/Proyectos/oraculo_moh/vectores_t2'
+T2B = r'C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t2b'
+DST = r'C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/vectores_t2'
 R = re.compile(r'^(obj\[[0-9A-F]+\])\.(type|flags|flags2)=(-?\d+)$')
 tot = 0
 for w in sorted(glob.glob(T2B + '/w_*')):

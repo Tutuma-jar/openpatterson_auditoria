@@ -1,6 +1,6 @@
 # Cuenta, en Enemy_Fire, las balas o cohetes nuevos (mem obj[H].handle) y cuántos traen en mem rot.x, rot.y, speed y prevPos.
 import glob, re, collections
-R = 'C:/Users/Pablo/Documents/Proyectos/oraculo_moh/vectores_t5'
+R = 'C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/vectores_t5'
 tot = collections.Counter()
 for p in sorted(glob.glob(R + '/*/Enemy_Fire.txt')):
     c = collections.Counter()

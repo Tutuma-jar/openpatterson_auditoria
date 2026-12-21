@@ -1,9 +1,9 @@
 # Recuento independiente (T5R): por grabación, primer paso con diferencia de soldado/perro/jugador en el .estado del
 # worktree T5R; por función de T5, llamadas totales y antes de ese paso en las 28 corridas (t5/w_*/*.llamadas.txt).
 import glob, os, re, csv, json, collections
-R = 'C:/Users/Pablo/Documents/Proyectos/oraculo_moh/worktrees/T5R/grabaciones/oraculo/'
-B = 'C:/Users/Pablo/Documents/Proyectos/oraculo_moh/t5/'
-fns = [r['funcion'] for r in csv.DictReader(open('C:/Users/Pablo/Documents/Proyectos/auditoria_openpatterson/revision/funciones.csv', encoding='utf-8')) if r['tanda'] == 'T5']
+R = 'C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/worktrees/T5R/grabaciones/oraculo/'
+B = 'C:/Proyectos/OpenPatterson/openpatterson_auditoria/oraculo_moh/t5/'
+fns = [r['funcion'] for r in csv.DictReader(open('C:/Proyectos/OpenPatterson/openpatterson_auditoria/auditoria_openpatterson/revision/funciones.csv', encoding='utf-8')) if r['tanda'] == 'T5']
 prim = {}; prim_any = {}
 for f in glob.glob(R + '*.estado'):
     g = os.path.basename(f)[:-7]

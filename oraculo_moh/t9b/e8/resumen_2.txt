@@ -1,0 +1,3 @@
+802f3f3 sim: Los mandos al azar dan sticks y botones como en el original | fmt 0 clippy 0 wasm 0
+5748c9e sim: Los golpes y la muerte de la partida siguen a LEVEL2P | fmt 0 clippy 0 wasm 0
+eb79003 oraculo: Prueba PlayerApplyOptions y corre las pruebas nuevas de T9 | fmt 0 clippy 0 wasm 0

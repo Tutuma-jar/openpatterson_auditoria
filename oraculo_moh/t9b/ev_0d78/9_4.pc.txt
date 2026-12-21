@@ -1,0 +1,1 @@
+7 (3, None, Some(17), None, Some(10), Some(Jugador(0)))

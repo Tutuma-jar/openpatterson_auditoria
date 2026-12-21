@@ -1,0 +1,100 @@
+   Compiling sim v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R4_mut\crates\sim)
+   Compiling game v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R4_mut\crates\game)
+   Compiling render v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R4_mut\crates\render)
+   Compiling net v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R4_mut\crates\net)
+   Compiling oraculo v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R4_mut\tools\oraculo)
+   Compiling app v0.1.0 (C:\Proyectos\Open Patterson\openpatterson_auditoria\oraculo_moh\worktrees\T9R4_mut\crates\app)
+warning: variable `SONDA` should have a snake case name
+   --> tools\oraculo\tests\t9_level2p.rs:626:13
+    |
+626 |     let mut SONDA: std::collections::BTreeMap<i64, (usize, usize, usize, Vec<String>)> = Default::default();
+    |             ^^^^^ help: convert the identifier to snake case: `sonda`
+    |
+    = note: `#[warn(non_snake_case)]` (part of `#[warn(nonstandard_style)]`) on by default
+
+warning: `oraculo` (test "t9_level2p") generated 1 warning
+    Finished `release` profile [optimized] target(s) in 18.20s
+     Running tests\t9_level2p.rs (C:\Proyectos\OpenPatterson\openpatterson_auditoria\oraculo_moh\target_revision_mut\release\build\oraculo/50db2d57bd8fabf4\out\t9_level2p-50db2d57bd8fabf4.exe)
+
+running 1 test
+partida_dos_jugadores: 48208 pasos de jugador; en el modo 1, 0 del primero, 0 girando en el port, 0 con el resto de una unidad
+SONDA modo 0: 48 pasos, 12 girando en el port, 15 distintos
+SONDA   centro_12_2 260 spin -983040 port false
+SONDA   centro_12_2 261 spin -65536 port false
+SONDA   centro_12_2 262 spin -65536 port false
+SONDA   centro_12_2 263 spin -65536 port false
+SONDA   centro_12_2 264 spin -65536 port false
+SONDA   centro_12_2 265 spin 0 port true
+SONDA   centro_12_2 266 spin 0 port true
+SONDA   centro_12_2 271 spin 65536 port false
+SONDA   centro_12_2 272 spin 65536 port false
+SONDA   centro_12_2 516 spin -1769472 port false
+SONDA   centro_12_2 517 spin -589824 port false
+SONDA   centro_12_2 518 spin -65536 port false
+SONDA   centro_12_2 519 spin -65536 port false
+SONDA   centro_12_2 520 spin -65536 port false
+SONDA   centro_12_2 522 spin 0 port true
+SONDA modo 1: 48 pasos, 12 girando en el port, 2 distintos
+SONDA   centro_12_2 335 spin 65536 port false
+SONDA   centro_12_2 336 spin 65536 port false
+SONDA modo 5: 52 pasos, 0 girando en el port, 0 distintos
+SONDA modo 6: 44 pasos, 0 girando en el port, 0 distintos
+SONDA modo 7: 10578 pasos, 1412 girando en el port, 4574 distintos
+SONDA   cambio_12_2 31 spin -3473408 port false
+SONDA   cambio_12_2 66 spin -65536 port false
+SONDA   cambio_12_2 67 spin -131072 port false
+SONDA   cambio_12_2 68 spin -131072 port false
+SONDA   cambio_12_2 70 spin -65536 port false
+SONDA   cambio_12_2 71 spin -131072 port false
+SONDA   cambio_12_2 72 spin -131072 port false
+SONDA   cambio_12_2 73 spin -131072 port false
+SONDA   cambio_12_2 74 spin -65536 port false
+SONDA   cambio_12_2 75 spin -65536 port false
+SONDA   cambio_12_2 77 spin -65536 port false
+SONDA   cambio_12_2 80 spin 65536 port false
+SONDA   cambio_12_2 81 spin 65536 port false
+SONDA   cambio_12_2 82 spin 65536 port false
+SONDA   cambio_12_2 83 spin 65536 port false
+SONDA   cambio_12_2 84 spin 65536 port false
+SONDA   cambio_12_2 85 spin 65536 port false
+SONDA   cambio_12_2 86 spin 65536 port false
+SONDA   cambio_12_2 87 spin 720896 port false
+SONDA   cambio_12_2 88 spin -65536 port false
+SONDA   cambio_12_2 91 spin -65536 port false
+SONDA   cambio_12_2 92 spin -65536 port false
+SONDA   cambio_12_2 93 spin -65536 port false
+SONDA   cambio_12_2 94 spin -131072 port false
+SONDA   cambio_12_2 95 spin -131072 port false
+SONDA   cambio_12_2 97 spin -131072 port false
+SONDA   cambio_12_2 98 spin -131072 port false
+SONDA   cambio_12_2 99 spin -589824 port false
+SONDA   cambio_12_2 104 spin -65536 port false
+SONDA   cambio_12_2 107 spin 65536 port false
+SONDA   cambio_12_2 108 spin 65536 port false
+SONDA   cambio_12_2 109 spin 65536 port false
+SONDA   cambio_12_2 110 spin 65536 port false
+SONDA   cambio_12_2 111 spin 65536 port false
+SONDA   cambio_12_2 112 spin 65536 port false
+SONDA   cambio_12_2 113 spin 65536 port false
+SONDA   cambio_12_2 114 spin 65536 port false
+SONDA   cambio_12_2 115 spin 65536 port false
+SONDA   cambio_12_2 120 spin -65536 port false
+SONDA   centro_12_1 31 spin -3080192 port false
+SONDA modo 8: 88 pasos, 2 girando en el port, 11 distintos
+SONDA   centro_12_2 103 spin 1114112 port false
+SONDA   centro_12_2 104 spin 65536 port false
+SONDA   centro_12_2 105 spin 65536 port false
+SONDA   centro_12_2 338 spin -131072 port false
+SONDA   centro_12_2 339 spin -131072 port false
+SONDA   centro_12_2 340 spin -131072 port false
+SONDA   centro_12_2 341 spin -65536 port false
+SONDA   centro_12_2 342 spin -65536 port false
+SONDA   centro_12_2 343 spin -65536 port false
+SONDA   centro_12_2 344 spin -65536 port false
+SONDA   centro_12_2 345 spin -65536 port false
+SONDA modo 9: 160 pasos, 0 girando en el port, 0 distintos
+test partida_dos_jugadores ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 17 filtered out; finished in 1.79s
+
+rc 0
