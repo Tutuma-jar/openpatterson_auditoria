@@ -2,7 +2,7 @@
 
 Plan: `C:\Users\Pablo\.claude\plans\existen-funciones-faltantes-qu-deep-pine-of-26304573-8501-4c2b-8bd0-f135dd37eb8d.md`
 Repo: `C:\Proyectos\Open Patterson\openpatterson_rust`, base `83fd4bf` (2026-12-20).
-Briefs: `prompts_f/` (COMUN.md, COMUN_R.md, F1.md … F9.md). Informes: `informes/Fn.md`, `informes/FnR.md`.
+Briefs: `prompts_f/` (COMUN.md, COMUN_R.md, F1.md … F10b.md). Informes: `informes/Fn.md`, `informes/FnR.md`.
 
 Fuera, por decisión del usuario: multijugador, motor y el límite de 5 soldados vivos (sigue como divergencia).
 
@@ -33,6 +33,10 @@ Las sesiones esperan «ADELANTE <id>» (las Fn aceptan además «REHAZ <id>»).
 | F8R | revisión F8 | local_ad645068-8675-456d-b010-f122bdc1add7 | hecha (F8R.md) | | | |
 | F9 | Arreglos menores de la shell | local_4b3d3ddc-4502-4009-afe1-7f6ebfc04c8b | cerrada 2026-12-21 | c61255d (1) | OK | |
 | F9R | revisión F9 | local_445b3ac4-8041-4165-8097-fe92fbcd6e5b | hecha (F9R.md) | | | |
+| F10a | Nivel a dos en pantalla partida | local_c2b553ca-5495-4c47-b8f0-f5a0747bc2b5 | cerrada 2026-12-22 | b1bc940..19c3ee7 (9) | OK (2.ª revisión) | |
+| F10aR | revisión F10a | local_d0ba64df-ac20-4336-a088-f1213a348dd8 | hecha (F10aR.md, F10aR_1.md) | | | |
+| F10b | Pantallas de dos jugadores y entrada del título | local_c8e1522f-2292-493e-83a0-dc3d0c074e84 | cerrada 2026-12-22 | 19c3ee7..f7ef47b (3) | OK | |
+| F10bR | revisión F10b | local_d33d8f99-ebcf-4728-8e48-621beaf65ed2 | hecha (F10bR.md) | | | |
 
 ## Bitácora
 
@@ -66,3 +70,11 @@ Las sesiones esperan «ADELANTE <id>» (las Fn aceptan además «REHAZ <id>»).
 - 2026-12-21: F8R: VEREDICTO OK a la primera (recuento propio: solo mtitle1/2 tienen actores; 13 de 14 mutaciones detectadas; O1 huella sin puesto en la OT). F8 cerrada; falta jugado_usuario. ADELANTE F9.
 - 2026-12-21: F9 entregada (c61255d): cifra suelta de m_pmeval visible (escenario shell_pmeval), frase de la mezcla de luces; los otros 5 puntos ya estaban arreglados. Comprobado árbol limpio, fmt, sin atribución. ADELANTE F9R.
 - 2026-12-21: F9R: VEREDICTO OK a la primera. **F1–F9 cerradas** (83fd4bf..c61255d, 32 commits locales, sin push). Falta jugado_usuario en todas. Pendientes no bloqueantes: O1 de F7R (mira_2p se pierde al reaparecer en LEVEL2P, anterior a F7), huecos de prueba de la conexión con la app (F3R O3, F9R O1/O2).
+- 2026-12-21: el usuario pide F10 (pantalla partida a dos con sus pantallas y entrada desde el título). Decide: J1 teclado+ratón o mando 1, J2 mando; franjas arriba/abajo como display.c. Plan aprobado: F10a (nivel) → F10aR → F10b (shell) → F10bR. F10a incluye O1 de F7R.
+- 2026-12-22: por falta de disco se borran (con permiso) los vectores intermedios de t9b…t9h y t10b y los directorios de compilación target_revision* y oraculo_moh/**/target* (7,7 GB → 202G libres). Quedan los vectores que usan las pruebas. Creadas las 4 sesiones de F10 con Opus 5.6 (lo pide el usuario); F10a en marcha sobre c61255d.
+- 2026-12-22: F10a entregada (b1bc940..637f767; los 3 commits c61255d..b1bc940 son ajenos a F10, ya en origin). Comprobado: fmt, sin atribución, árbol limpio salvo puertas_2_2/2_3.opgrab (ajenos). Avisa: `replay oraculo` cambia en nivel_4_2 y nivel_5_1 desde f4ed9d4. ADELANTE F10aR.
+- 2026-12-22: F10aR: SE REHACE por E1 (brazos y arma del rival sin la pose de la animación 24, Player_PoseBody). REHAZ F10a. Aparte: confirma que `replay oraculo` se rompe en f4ed9d4 (ajeno; nivel_4_2 se aleja del nativo, nivel_5_1 mixto: el port rompe objetos que el nativo no) y que `cargo test -p app --lib` se cuelga ~5 % desde antes de F10a.
+- 2026-12-22: F10a rehecha (637f767..19c3ee7): E1 corregido con prueba, 12 de 14 huecos cubiertos, lo que se ve en red declarado. ADELANTE F10aR (2.ª).
+- 2026-12-22: F10aR (2.ª): VEREDICTO OK. F10a cerrada; falta jugado_usuario. Pendientes ajenos: nivel_4_2/5_1 desde f4ed9d4 y el cuelgue de `cargo test -p app --lib`. ADELANTE F10b sobre 19c3ee7 (incluye la prueba de reparto::plazas).
+- 2026-12-22: F10b entregada (19c3ee7..f7ef47b), con build en builds/openpatterson_F10_f7ef47b. Comprobado fmt, sin atribución, árbol limpio salvo los puertas_2_* ajenos. ADELANTE F10bR.
+- 2026-12-22: F10bR: VEREDICTO OK a la primera. **F10 cerrada** (b1bc940..f7ef47b, 12 commits, sin push). Falta jugado_usuario (mandos físicos, dos personas, navegador). Pendientes: prueba de `arranque_de_shell` desde `base`; nivel_4_2/5_1 desde f4ed9d4; cuelgue de `cargo test -p app --lib`.
