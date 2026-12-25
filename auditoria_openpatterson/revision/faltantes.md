@@ -43,6 +43,12 @@ Las sesiones esperan «ADELANTE <id>» (las Fn aceptan además «REHAZ <id>»).
 | F11bR | revisión F11b | local_09487e38-a28f-46c9-a622-72c20f07dc13 | cerrada | 0b8d045..54a58c3 | OK (5.ª pasada) | |
 | F12 | Granadas, efectos y objetos rotos | local_580a7ba4-d86d-4d99-b7d9-9e3e799eba33 | cerrada | 54a58c3..2ec4c77 | OK | |
 | F12R | revisión F12 | local_8dd0d14c-894b-4a3d-913b-930a6bac2f73 | cerrada | 54a58c3..2ec4c77 | OK | |
+| F13 | Pantallas de guardar y cargar | local_86325177-bdb0-49fa-af95-8d6175b1b2ac | cerrada | 2ec4c77..ab0af7d, 28e0bf0..9d4ec6e | | |
+| F13R | revisión F13 | local_52e6c874-135f-4365-8383-19ea71283efb | revisada (2.ª) | 2ec4c77..ab0af7d | OK salvo una frase, corregida en 9085d08 | |
+| F14 | El tramado de la PS1 | local_35fedafd-99bb-4330-aaac-1b5b1ab1c1ae | cerrada | 978f379..c61aba4 | | |
+| F14R | revisión F14 | local_57baec3d-2174-4cc0-89cb-093744bc18d2 | revisada (2.ª) | 978f379..c61aba4 | OK | |
+| F15 | El sonido al sacar un arma vacía | local_2b9ed8a8-84a9-44b1-bbf7-cd8a30b1c883 | cerrada | ab0af7d..28e0bf0, 9d4ec6e..978f379 | | |
+| F15R | revisión F15 | local_911439e5-719c-4650-bb6b-4a9bd0f2bb0e | revisada (2.ª) | ab0af7d..28e0bf0, 9d4ec6e..978f379 | OK | |
 
 ## Bitácora
 
@@ -104,3 +110,16 @@ Las sesiones esperan «ADELANTE <id>» (las Fn aceptan además «REHAZ <id>»).
 - 2026-12-24: F11bR, 5.ª pasada: OK sobre 54a58c3. F11b cerrada. O15 (la bala que atraviesa la pared por truncar la rapidez) pasa a F12, en marcha sobre 54a58c3.
 - 2026-12-24: F12 entregada (54a58c3..2ec4c77, 7 commits, build openpatterson_F12_2ec4c77). Según su informe, verificar.sh da 0 en todo, también replay oraculo. Lanzada F12R.
 - 2026-12-24: F12R: OK sobre 2ec4c77, con seis observaciones que no bloquean. F12 cerrada: F1–F12 terminadas. Sin push desde f7ef47b.
+- 2026-12-24: F11 y F12 subidas (openpatterson_rust 2ec4c77, auditoría 95ef587). El usuario, jugando: en guardar y cargar no se puede elegir partida y el texto sale encimado. Reproducido con capturas: m_save y m_load están a medias (una sola ranura, sin Save_ShowPrompt). Abierta F13.
+- 2026-12-24: el usuario ve franjas de color en los cielos. Causa: se trunca a 5 bits sin el tramado que el original activa (drawEnv.dtd = 1). Elige el tramado de la PS1. Creadas F14 y F14R; F14 arranca al cerrar F13.
+- 2026-12-24: F13 entregada (2ec4c77..ab0af7d, 2 commits, build openpatterson_F13_ab0af7d). La orquestadora ha visto en capturas la lista, moverse por ella y la pregunta de sustituir. Lanzada F13R.
+- 2026-12-25: el usuario, jugando F13: la primera vez que saca un arma falta su sonido. Causa leída: el de recargar se apunta antes del Sound_FadeOutObj de sacarla (mundo.rs). F15 en marcha sobre ab0af7d; F14 pasa a después de F15. Si F13R pide rehacer, F13 espera a que F15 acabe de escribir.
+- 2026-12-25: F13R: SE REHACE. E1: las capturas de la shell no hacen caso a --mando; E2: faltan dos diferencias en divergencias.md. Jugando no afecta y las partidas no se pierden. El REHAZ se envía cuando F15 (d0e12d1..28e0bf0 ya en main, comprobándose) acabe.
+- 2026-12-25: F15 entregada (ab0af7d..28e0bf0; fmt, árbol limpio y 0 atribuciones comprobados por la orquestadora). F15R en marcha. REHAZ enviado a F13 (E1, E2) sobre 28e0bf0. F14 sigue esperando a las dos.
+- 2026-12-25: F13 2.ª entregada (28e0bf0..9d4ec6e); F13R 2.ª en marcha. F15R: SE REHACE, solo por dos pruebas que faltan; el código es fiel. REHAZ enviado a F15 sobre 9d4ec6e. F14 espera a las dos.
+- 2026-12-25: F13R 2.ª: código bien, SE REHACE por una frase de divergencias.md (E3) que la revisora da por cerrada al corregirla; la corrige F14 en su primer commit. F15 2.ª entregada (9d4ec6e..978f379, solo pruebas); F15R 2.ª en marcha. F14 arranca sobre 978f379 e investiga además el 0xC0000005 de render --test mundo (visto en F13R y F15).
+- 2026-12-25: F15R 2.ª: OK; F15 cerrada. F14 con los commits hechos (978f379..4302267), aún pasando pruebas y sin build.
+- 2026-12-25: F14 entregada (978f379..4302267) con build; la frase de F13 corregida en 9085d08, F13 cerrada. F14R en marcha. El 0xC0000005 de render --test mundo no se reprodujo (168 vueltas): sigue abierto.
+- 2026-12-25: F14R: SE REHACE solo por E1 (la mira en pausa se trama y en el original no). REHAZ enviado. Aparte, sin decidir por el usuario: hud.wgsl:29 pinta G3/Gt3 con el color del primer vértice (figuras del título a facetas), anterior a F14.
+- 2026-12-25: F14 2.ª entregada (4302267..c61aba4) con build; F14R 2.ª en marcha.
+- 2026-12-25: F14R 2.ª: OK. F13, F14 y F15 cerradas (2ec4c77..c61aba4), sin push. Abierto: 0xC0000005 de render --test mundo; G3/Gt3 a facetas (hud.wgsl:29), a decidir por el usuario; O4 de F14R (prueba de la mira automática en pausa).
