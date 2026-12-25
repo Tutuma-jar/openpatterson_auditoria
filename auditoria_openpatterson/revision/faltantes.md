@@ -2,7 +2,7 @@
 
 Plan: `C:\Users\Pablo\.claude\plans\existen-funciones-faltantes-qu-deep-pine-of-26304573-8501-4c2b-8bd0-f135dd37eb8d.md`
 Repo: `C:\Proyectos\Open Patterson\openpatterson_rust`, base `83fd4bf` (2026-12-20).
-Briefs: `prompts_f/` (COMUN.md, COMUN_R.md, F1.md … F10b.md). Informes: `informes/Fn.md`, `informes/FnR.md`.
+Briefs: `prompts_f/` (COMUN.md, COMUN_R.md, F1.md … F12.md). Informes: `informes/Fn.md`, `informes/FnR.md`.
 
 Fuera, por decisión del usuario: multijugador, motor y el límite de 5 soldados vivos (sigue como divergencia).
 
@@ -37,6 +37,12 @@ Las sesiones esperan «ADELANTE <id>» (las Fn aceptan además «REHAZ <id>»).
 | F10aR | revisión F10a | local_d0ba64df-ac20-4336-a088-f1213a348dd8 | hecha (F10aR.md, F10aR_1.md) | | | |
 | F10b | Pantallas de dos jugadores y entrada del título | local_c8e1522f-2292-493e-83a0-dc3d0c074e84 | cerrada 2026-12-22 | 19c3ee7..f7ef47b (3) | OK | |
 | F10bR | revisión F10b | local_d33d8f99-ebcf-4728-8e48-621beaf65ed2 | hecha (F10bR.md) | | | |
+| F11a | El cuerpo y el arma giran hacia la mira | local_8b231c07-f04b-491e-b1f9-2dc9b94aca20 | cerrada | f7ef47b..0b8d045 | | |
+| F11aR | revisión F11a | local_0204c3d8-924b-4a6d-8dec-c18a3f79922f | cerrada | f7ef47b..0b8d045 | OK (3.ª pasada) | |
+| F11b | El cuerpo en la partida a dos | local_d3f5f029-1733-4148-9754-ad17f1afe63e | cerrada | 0b8d045..54a58c3 | OK (5.ª pasada) | |
+| F11bR | revisión F11b | local_09487e38-a28f-46c9-a622-72c20f07dc13 | cerrada | 0b8d045..54a58c3 | OK (5.ª pasada) | |
+| F12 | Granadas, efectos y objetos rotos | local_580a7ba4-d86d-4d99-b7d9-9e3e799eba33 | cerrada | 54a58c3..2ec4c77 | OK | |
+| F12R | revisión F12 | local_8dd0d14c-894b-4a3d-913b-930a6bac2f73 | cerrada | 54a58c3..2ec4c77 | OK | |
 
 ## Bitácora
 
@@ -78,3 +84,23 @@ Las sesiones esperan «ADELANTE <id>» (las Fn aceptan además «REHAZ <id>»).
 - 2026-12-22: F10aR (2.ª): VEREDICTO OK. F10a cerrada; falta jugado_usuario. Pendientes ajenos: nivel_4_2/5_1 desde f4ed9d4 y el cuelgue de `cargo test -p app --lib`. ADELANTE F10b sobre 19c3ee7 (incluye la prueba de reparto::plazas).
 - 2026-12-22: F10b entregada (19c3ee7..f7ef47b), con build en builds/openpatterson_F10_f7ef47b. Comprobado fmt, sin atribución, árbol limpio salvo los puertas_2_* ajenos. ADELANTE F10bR.
 - 2026-12-22: F10bR: VEREDICTO OK a la primera. **F10 cerrada** (b1bc940..f7ef47b, 12 commits, sin push). Falta jugado_usuario (mandos físicos, dos personas, navegador). Pendientes: prueba de `arranque_de_shell` desde `base`; nivel_4_2/5_1 desde f4ed9d4; cuelgue de `cargo test -p app --lib`.
+- 2026-12-23: plan de F11a, F11b y F12 aprobado; briefs escritos. Humo de los cohetes con la imagen del de los guiones (decisión del usuario). Orden: F11a → F11aR → F11b → F11bR → F12 → F12R, sobre f7ef47b. La app no dejó crear las sesiones en este turno: faltan por crear, con Opus 5.6.
+- 2026-12-23: creadas las 6 sesiones de F11a a F12R (Opus 5.6). F11a en marcha sobre f7ef47b.
+- 2026-12-24: F11a entregada (f7ef47b..6f97a1d, 2 commits, build openpatterson_F11a_6f97a1d). Comprobado: árbol limpio, 0 coautores, fmt bien. Lanzada F11aR.
+- 2026-12-24: F11aR: SE REHACE. E1: al reaparecer no se rehace el desfase del cuerpo desde spin (LEVEL2P, transporte y vida nueva en LEVEL). El resto, bien. Enviado REHAZ F11a.
+- 2026-12-24: F11a rehecha (322a8b6, build openpatterson_F11a_322a8b6). Lanzada la segunda pasada de F11aR.
+- 2026-12-24: F11aR, 2.ª pasada: SE REHACE. E1 arreglado; E2: el arma se dibuja girada un paso al volver en LEVEL2P (solo dibujo); E3: dos frases falsas en F11a.md. Enviado REHAZ F11a.
+- 2026-12-24: F11a rehecha por 2.ª vez (0b8d045, build openpatterson_F11a_0b8d045). Lanzada la tercera pasada de F11aR.
+- 2026-12-24: F11aR, 3.ª pasada: OK sobre 0b8d045. F11a cerrada. O1 (cámara al entrar en red) y O2 (pruebas flojas de los saltos) pasan a F11b, en marcha sobre 0b8d045.
+- 2026-12-24: F11b entregada (0b8d045..168775d, 5 commits, build openpatterson_F11b_168775d). Lanzada F11bR.
+- 2026-12-24: F11bR: SE REHACE. E1: las balas no comprueban la esfera de límites antes de las piezas del cuerpo; E2: causas falsas en 5 acuerdo.txt y el empujón del golpe mortal que sigue 8 pasos tras volver no se lleva ni se declara. Enviado REHAZ F11b.
+- 2026-12-24: F11b rehecha (0b8d045..f3046f2, 5 commits más, build openpatterson_F11b_f3046f2; porta también Obj_TrackBounds). Lanzada la segunda pasada de F11bR.
+- 2026-12-24: F11bR, 2.ª pasada: SE REHACE. E1: la esfera se arrastra con la posición de antes de onUpdate (mira y transporte); E2: vida_nueva pierde el empujón en la campaña. Enviado REHAZ F11b. Recogibles y dieciseisavos de las balas, anteriores, pasan a F12.
+- 2026-12-24: F11b rehecha por 2.ª vez (f3046f2..5e4ec44, build openpatterson_F11b_5e4ec44). Lanzada la tercera pasada de F11bR.
+- 2026-12-24: F11bR, 3.ª pasada: SE REHACE por un solo error: en los 12_n, tocar a un muerto debe refrescar las dos esferas de límites. Enviado REHAZ F11b, con el recorrido entero de Obj_CollideAll.
+- 2026-12-24: F11b rehecha por 3.ª vez (5e4ec44..540e9f8, build openpatterson_F11b_540e9f8). La explosión un paso antes en los niveles pasa a F12. Lanzada la cuarta pasada de F11bR.
+- 2026-12-24: F11bR, 4.ª pasada: SE REHACE. E1: el cohete de lleno estalla en otro sitio en los 12_n; E2: dos frases falsas (escala del cohete, giro del recogible). Enviado REHAZ F11b. El cohete contra soldados en la campaña pasa a F12.
+- 2026-12-24: F11b rehecha por 4.ª vez (540e9f8..54a58c3, build openpatterson_F11b_54a58c3). La altura de los recogibles y el cohete contra el jugador de la campaña pasan a F12. Lanzada la quinta pasada de F11bR.
+- 2026-12-24: F11bR, 5.ª pasada: OK sobre 54a58c3. F11b cerrada. O15 (la bala que atraviesa la pared por truncar la rapidez) pasa a F12, en marcha sobre 54a58c3.
+- 2026-12-24: F12 entregada (54a58c3..2ec4c77, 7 commits, build openpatterson_F12_2ec4c77). Según su informe, verificar.sh da 0 en todo, también replay oraculo. Lanzada F12R.
+- 2026-12-24: F12R: OK sobre 2ec4c77, con seis observaciones que no bloquean. F12 cerrada: F1–F12 terminadas. Sin push desde f7ef47b.
